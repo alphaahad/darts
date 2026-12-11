@@ -24,6 +24,7 @@ Skilling collects the good ones, checks them properly, and credits the people wh
 |---|---|
 | [SAFETY.md](SAFETY.md) | What a skill must pass to be listed: risk classes, automatic-rejection rules, review checklist, sandbox testing, pinning, incident response. |
 | [CREDITS.md](CREDITS.md) | Which licences let us host a skill, how credit is shown, changes and converted versions, authors' rights. |
+| [TAXONOMY.md](TAXONOMY.md) | How skills are organised: 19 markets (from Everyday Life to Healthcare to Software Engineering), 135 roles, and who each skill is for. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest a skill, review one, or improve the standards. |
 | [SECURITY.md](SECURITY.md) | How to report a problem with a listed skill. |
 
@@ -39,8 +40,12 @@ skills/<skill-id>/          one folder per approved skill
 reviews/<skill-id>/         scan reports, sandbox reports, checklists
 reviews/rejected/           records of rejected skills, with reasons
 permissions/                public records of authors' permission
+candidates/                 skills found but not yet reviewed
+taxonomy/taxonomy.json      markets, roles and audiences (source of TAXONOMY.md)
 templates/                  blank source.json, checklist and letters
 schema/source.schema.json   the rules every source.json must follow
+scripts/scan_skill.py       first-pass automated safety scan
+scripts/build_taxonomy.py   regenerates TAXONOMY.md
 ```
 
 ## Get involved
@@ -59,8 +64,11 @@ schema/source.schema.json   the rules every source.json must follow
 
 ## Roadmap
 
-- [ ] First 20 skills reviewed and listed
-- [ ] Automated scanner (SAFETY.md section 9)
+- [x] First 50 candidates found and first-pass reviewed ([batch 001](candidates/batch-001/README.md))
+- [ ] First skills signed off by a human and listed
+- [x] Market and role taxonomy
+- [x] First-pass automated scanner (hidden text, injection phrases, risky shell patterns, credential paths, URLs)
+- [ ] Full scanner: add Gitleaks, Semgrep/Bandit and OSV-Scanner (SAFETY.md section 9)
 - [ ] Sandbox test harness (SAFETY.md section 10)
 - [ ] Static website with search and install buttons (Claude, Gemini, zip)
 - [ ] Claude Code plugin marketplace file

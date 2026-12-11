@@ -1,6 +1,6 @@
 # Safety Standard
 
-**Version 1.0 (draft) · 11 December 2026**
+**Version 1.1 (draft) · 12 December 2026**
 
 This document defines what it takes for a skill or plugin to enter this collection, how it is checked, and what happens when something goes wrong. Every skill we host has passed this standard. If a skill does not pass, we do not host it. No exceptions are made for popularity, convenience, or who wrote it, and that includes skills written by the maintainers.
 
@@ -139,6 +139,10 @@ A skill is rejected, without further review, if **any one** of the following is 
 **Provenance**
 
 - R22. Its origin cannot be established, or its licence does not allow redistribution. (See `CREDITS.md`. Such skills may be linked to, never hosted.)
+
+**Regulated fields**
+
+- R23. In a market marked **regulated** in [TAXONOMY.md](TAXONOMY.md) (finance, legal, health), it presents its output as professional advice, diagnosis or a substitute for a qualified professional, or it does not tell the user, in its instructions to the agent, to say when a qualified professional should be consulted.
 
 ## 7. Review process
 
@@ -295,6 +299,14 @@ Each hosted skill has a `source.json` file next to it. The credit fields are def
   "id": "pdf-form-filler",
   "name": "PDF Form Filler",
   "description": "Fills PDF form fields from a table of values.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": ["business/admin"],
+    "audience": ["everyone", "small-business"],
+    "level": "beginner",
+    "task": ["organise", "automate"],
+    "tools": ["claude"]
+  },
   "source": {
     "url": "https://github.com/example-author/skills",
     "path": "skills/pdf-form-filler",
@@ -326,7 +338,7 @@ Each hosted skill has a `source.json` file next to it. The credit fields are def
     "destructive_actions": []
   },
   "review": {
-    "standard_version": "1.0",
+    "standard_version": "1.1",
     "status": "approved",
     "reviewers": ["reviewer-one", "reviewer-two"],
     "ai_assisted": true,

@@ -1,0 +1,317 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-11",
+  "description": "How Skilling organises skills. Every skill has one primary role (market/role) and may list more. Facets describe who it is for and what it does. TAXONOMY.md is generated from this file.",
+  "markets": [
+    {
+      "id": "everyday",
+      "name": "Everyday Life",
+      "description": "For anyone, at home and in daily life. No technical knowledge needed.",
+      "roles": [
+        { "id": "writing-help", "name": "Writing & Messages", "examples": ["polite email or letter", "complaint letter", "rewrite in plain English"] },
+        { "id": "money", "name": "Personal Money & Budgeting", "examples": ["monthly budget", "bill tracker", "compare phone plans"] },
+        { "id": "home", "name": "Home & Household", "examples": ["cleaning schedule", "moving checklist", "repair troubleshooting"] },
+        { "id": "food", "name": "Cooking & Nutrition", "examples": ["meal plan from what's in the fridge", "scale a recipe", "grocery list"] },
+        { "id": "health-fitness", "name": "Fitness & Wellbeing", "examples": ["beginner workout plan", "sleep routine", "habit tracker"] },
+        { "id": "travel", "name": "Travel & Trips", "examples": ["itinerary planner", "packing list", "visa document checklist"] },
+        { "id": "learning", "name": "Learning & Self-Study", "examples": ["explain like I'm new", "flashcards from notes", "language practice"] },
+        { "id": "career", "name": "Jobs & Career", "examples": ["CV review", "cover letter", "interview practice"] },
+        { "id": "organising", "name": "Productivity & Organising", "examples": ["weekly planner", "to-do triage", "declutter digital files"] },
+        { "id": "family", "name": "Parenting & Family", "examples": ["kids' activity ideas", "family calendar", "bedtime story"] },
+        { "id": "shopping", "name": "Shopping & Consumer", "examples": ["compare products", "return and refund letter", "spot a scam"] },
+        { "id": "paperwork", "name": "Forms & Paperwork", "examples": ["fill in a government form", "understand a letter", "deadline tracker"] },
+        { "id": "digital-help", "name": "Tech Help & Digital Life", "examples": ["set up a new phone", "organise photos", "password hygiene"] },
+        { "id": "hobbies", "name": "Hobbies & Crafts", "examples": ["garden planner", "knitting pattern helper", "book club questions"] },
+        { "id": "events", "name": "Events & Celebrations", "examples": ["party planner", "wedding checklist", "speech writer"] }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Software Engineering",
+      "description": "Building, testing and running software.",
+      "roles": [
+        { "id": "backend", "name": "Backend Engineer", "examples": ["API design", "database migrations", "performance profiling"] },
+        { "id": "frontend", "name": "Frontend Engineer", "examples": ["component design", "accessibility audit", "web performance"] },
+        { "id": "fullstack", "name": "Full-Stack Engineer", "examples": ["scaffold an app", "end-to-end feature", "auth setup"] },
+        { "id": "mobile", "name": "Mobile Engineer", "examples": ["iOS/Android UI", "app store release", "offline sync"] },
+        { "id": "fde", "name": "Forward Deployed Engineer", "examples": ["customer integration", "data onboarding", "solution prototype"] },
+        { "id": "qa", "name": "QA & Test Engineer", "examples": ["test plan", "end-to-end tests", "bug report triage"] },
+        { "id": "devops", "name": "DevOps, SRE & Platform", "examples": ["CI pipeline", "infrastructure as code", "incident runbook"] },
+        { "id": "data-eng", "name": "Data Engineer", "examples": ["ETL pipeline", "SQL optimisation", "data quality checks"] },
+        { "id": "ml-ai", "name": "ML & AI Engineer", "examples": ["model evaluation", "prompt engineering", "build an agent or MCP server"] },
+        { "id": "security", "name": "Security Engineer", "examples": ["code security review", "threat model", "dependency audit"] },
+        { "id": "embedded", "name": "Embedded & Hardware", "examples": ["firmware review", "datasheet summary", "PCB checklist"] },
+        { "id": "games", "name": "Game Developer", "examples": ["game design doc", "shader help", "level design"] },
+        { "id": "architecture", "name": "Software Architect", "examples": ["architecture decision record", "system design review", "diagram as code"] },
+        { "id": "eng-management", "name": "Engineering Manager", "examples": ["1:1 notes", "sprint planning", "postmortem"] },
+        { "id": "code-review", "name": "Code Review & Quality", "examples": ["review a pull request", "refactor safely", "write docs from code"] }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "description": "Deciding what to build, for whom, and why.",
+      "roles": [
+        { "id": "pm", "name": "Product Manager", "examples": ["PRD", "prioritisation (RICE)", "user stories"] },
+        { "id": "analyst", "name": "Product Analyst", "examples": ["funnel analysis", "A/B test readout", "metric definitions"] },
+        { "id": "design", "name": "Product Designer (UX/UI)", "examples": ["design critique", "user flow", "design system"] },
+        { "id": "research", "name": "UX Researcher", "examples": ["interview guide", "synthesise interviews", "usability test plan"] },
+        { "id": "program", "name": "Program & Technical Program Manager", "examples": ["launch plan", "RAID log", "status report"] },
+        { "id": "ops", "name": "Product Operations", "examples": ["release notes", "feedback triage", "roadmap comms"] }
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Data & Analytics",
+      "description": "Turning data into answers.",
+      "roles": [
+        { "id": "analyst", "name": "Data Analyst", "examples": ["clean a spreadsheet", "pivot and chart", "SQL query help"] },
+        { "id": "bi", "name": "BI & Dashboards", "examples": ["dashboard design", "KPI definitions", "report automation"] },
+        { "id": "scientist", "name": "Data Scientist", "examples": ["exploratory analysis", "forecasting", "feature engineering"] },
+        { "id": "statistics", "name": "Statistician", "examples": ["choose a test", "power analysis", "check assumptions"] },
+        { "id": "spreadsheets", "name": "Spreadsheet Power User", "examples": ["Excel formulas", "Google Sheets automation", "financial model tidy-up"] }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Design & Creative",
+      "description": "Visual, audio and creative work.",
+      "roles": [
+        { "id": "graphic", "name": "Graphic Designer", "examples": ["poster layout", "colour palette", "typography pairing"] },
+        { "id": "brand", "name": "Brand Designer", "examples": ["brand guidelines", "logo brief", "tone of voice"] },
+        { "id": "motion", "name": "Motion & Animation", "examples": ["animation timing", "storyboard", "explainer video script"] },
+        { "id": "illustration", "name": "Illustrator & Artist", "examples": ["art prompt", "style reference", "portfolio write-up"] },
+        { "id": "photo-video", "name": "Photography & Video", "examples": ["shot list", "edit checklist", "YouTube script"] },
+        { "id": "music-audio", "name": "Music & Audio", "examples": ["songwriting help", "podcast show notes", "mix checklist"] },
+        { "id": "presentations", "name": "Presentations & Decks", "examples": ["slide deck", "speaker notes", "pitch deck"] }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing & Communications",
+      "description": "Reaching and persuading people.",
+      "roles": [
+        { "id": "content", "name": "Content Marketing", "examples": ["blog post", "content calendar", "repurpose a video"] },
+        { "id": "seo", "name": "SEO & Search", "examples": ["keyword research", "on-page audit", "meta descriptions"] },
+        { "id": "social", "name": "Social Media", "examples": ["post ideas", "caption writer", "community replies"] },
+        { "id": "performance", "name": "Paid & Performance", "examples": ["ad copy variants", "campaign report", "budget pacing"] },
+        { "id": "growth", "name": "Growth", "examples": ["experiment backlog", "onboarding emails", "referral programme"] },
+        { "id": "product-marketing", "name": "Product Marketing", "examples": ["positioning", "launch messaging", "competitor battlecard"] },
+        { "id": "email-crm", "name": "Email & CRM", "examples": ["newsletter", "lifecycle sequence", "segmentation"] },
+        { "id": "pr-comms", "name": "PR & Communications", "examples": ["press release", "crisis statement", "internal announcement"] },
+        { "id": "brand", "name": "Brand Marketing", "examples": ["campaign concept", "brand audit", "tagline options"] }
+      ]
+    },
+    {
+      "id": "sales",
+      "name": "Sales & Customers",
+      "description": "Winning and keeping customers.",
+      "roles": [
+        { "id": "sdr", "name": "Sales Development (SDR/BDR)", "examples": ["prospect research", "cold email", "call opener"] },
+        { "id": "ae", "name": "Account Executive", "examples": ["discovery questions", "proposal", "objection handling"] },
+        { "id": "revops", "name": "Sales & Revenue Operations", "examples": ["pipeline report", "CRM hygiene", "forecast review"] },
+        { "id": "success", "name": "Customer Success", "examples": ["QBR deck", "health score", "renewal plan"] },
+        { "id": "support", "name": "Customer Support", "examples": ["reply drafting", "help-centre article", "ticket triage"] },
+        { "id": "partnerships", "name": "Partnerships & BD", "examples": ["partner pitch", "co-marketing plan", "deal memo"] }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & Operations",
+      "description": "Running and growing organisations.",
+      "roles": [
+        { "id": "founder", "name": "Founder & Entrepreneur", "examples": ["business plan", "investor update", "pitch narrative"] },
+        { "id": "small-business", "name": "Small Business Owner", "examples": ["invoice", "price list", "local marketing"] },
+        { "id": "strategy", "name": "Strategy & Consulting", "examples": ["market sizing", "SWOT", "executive summary"] },
+        { "id": "operations", "name": "Operations", "examples": ["SOP writer", "process map", "vendor comparison"] },
+        { "id": "project-management", "name": "Project Manager", "examples": ["project plan", "Gantt from tasks", "meeting minutes"] },
+        { "id": "business-analyst", "name": "Business Analyst", "examples": ["requirements doc", "process gap analysis", "use cases"] },
+        { "id": "procurement", "name": "Procurement & Supply Chain", "examples": ["RFP", "supplier scorecard", "inventory plan"] },
+        { "id": "admin", "name": "Executive & Office Admin", "examples": ["calendar triage", "travel booking brief", "meeting agenda"] }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Accounting",
+      "description": "Money in organisations. Skills here inform; they do not give regulated financial advice.",
+      "regulated": true,
+      "roles": [
+        { "id": "accounting", "name": "Accounting & Bookkeeping", "examples": ["reconcile transactions", "categorise expenses", "month-end checklist"] },
+        { "id": "fpa", "name": "FP&A", "examples": ["budget vs actual", "three-statement model", "variance commentary"] },
+        { "id": "tax", "name": "Tax", "examples": ["tax document checklist", "explain a tax notice", "GST/VAT reconciliation"] },
+        { "id": "audit", "name": "Audit & Controls", "examples": ["control test plan", "sampling", "audit memo"] },
+        { "id": "investment-research", "name": "Investment Research", "examples": ["read an annual report", "comparable companies", "earnings call summary"] },
+        { "id": "insurance", "name": "Insurance", "examples": ["policy comparison", "claim letter", "coverage summary"] }
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People & HR",
+      "description": "Hiring, growing and supporting people.",
+      "roles": [
+        { "id": "recruiting", "name": "Recruiting & Talent", "examples": ["job description", "interview scorecard", "candidate outreach"] },
+        { "id": "hr-ops", "name": "HR Operations", "examples": ["policy draft", "onboarding plan", "leave tracker"] },
+        { "id": "learning-dev", "name": "Learning & Development", "examples": ["training plan", "workshop outline", "skills matrix"] },
+        { "id": "compensation", "name": "Compensation & Benefits", "examples": ["pay band review", "benefits summary", "offer letter"] },
+        { "id": "managers", "name": "People Managers", "examples": ["performance review", "feedback script", "team charter"] }
+      ]
+    },
+    {
+      "id": "legal",
+      "name": "Legal & Compliance",
+      "description": "Law, regulation and risk. Skills here assist; they are not legal advice.",
+      "regulated": true,
+      "roles": [
+        { "id": "contracts", "name": "Contracts", "examples": ["contract review checklist", "NDA summary", "clause comparison"] },
+        { "id": "compliance", "name": "Compliance & Regulatory", "examples": ["control mapping", "policy gap check", "regulatory change summary"] },
+        { "id": "privacy", "name": "Privacy & Data Protection", "examples": ["privacy notice", "DPIA", "data map"] },
+        { "id": "ip", "name": "Intellectual Property", "examples": ["licence identification", "trademark search brief", "prior art notes"] },
+        { "id": "litigation", "name": "Litigation & Disputes", "examples": ["case chronology", "document review", "brief outline"] },
+        { "id": "everyday-legal", "name": "Everyday Legal Questions", "examples": ["tenant rights explainer", "small claims letter", "read the fine print"] }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Healthcare & Life Sciences",
+      "description": "Care, health administration and research. Skills here support professionals and inform patients; they never replace a clinician.",
+      "regulated": true,
+      "roles": [
+        { "id": "clinicians", "name": "Doctors & Clinicians", "examples": ["clinical note structure", "guideline summary", "patient handout in plain language"] },
+        { "id": "nursing", "name": "Nursing & Allied Health", "examples": ["shift handover", "care plan template", "medication schedule"] },
+        { "id": "pharmacy", "name": "Pharmacy", "examples": ["drug information summary", "patient counselling sheet", "inventory check"] },
+        { "id": "mental-health", "name": "Mental Health Practitioners", "examples": ["session notes", "psychoeducation handout", "resource list"] },
+        { "id": "health-admin", "name": "Healthcare Administration", "examples": ["medical coding help", "appointment letters", "claims follow-up"] },
+        { "id": "life-sciences", "name": "Life Sciences & Biotech", "examples": ["protocol write-up", "literature review", "sequence analysis"] },
+        { "id": "patients", "name": "Patients & Caregivers", "examples": ["prepare for an appointment", "understand a test result", "caregiver schedule"] }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education & Research",
+      "description": "Teaching, studying and research.",
+      "roles": [
+        { "id": "teachers", "name": "Teachers (School)", "examples": ["lesson plan", "differentiated worksheet", "marking rubric"] },
+        { "id": "higher-ed", "name": "Lecturers & Higher Education", "examples": ["syllabus", "exam questions", "feedback on essays"] },
+        { "id": "students", "name": "Students", "examples": ["study plan", "essay structure", "exam revision"] },
+        { "id": "researchers", "name": "Researchers & Academics", "examples": ["literature review", "paper summary", "citation formatting"] },
+        { "id": "instructional-design", "name": "Instructional Designers", "examples": ["course outline", "learning objectives", "quiz builder"] },
+        { "id": "tutors", "name": "Tutors & Coaches", "examples": ["practice problems", "progress report", "session plan"] },
+        { "id": "librarians", "name": "Librarians & Archivists", "examples": ["catalogue record", "reading list", "research guide"] }
+      ]
+    },
+    {
+      "id": "science-eng",
+      "name": "Science & Engineering (Non-Software)",
+      "description": "Physical sciences and traditional engineering.",
+      "roles": [
+        { "id": "mechanical", "name": "Mechanical Engineering", "examples": ["design calculation check", "BOM review", "failure analysis"] },
+        { "id": "civil", "name": "Civil & Structural", "examples": ["load calculation notes", "site report", "spec review"] },
+        { "id": "electrical", "name": "Electrical Engineering", "examples": ["circuit analysis", "datasheet comparison", "wiring checklist"] },
+        { "id": "chemical", "name": "Chemistry & Chemical Engineering", "examples": ["lab notebook", "unit conversion", "safety data sheet summary"] },
+        { "id": "lab", "name": "Lab Scientists", "examples": ["experiment plan", "results write-up", "plot data"] },
+        { "id": "environment", "name": "Environment & Sustainability", "examples": ["carbon footprint estimate", "ESG report", "impact assessment"] }
+      ]
+    },
+    {
+      "id": "built",
+      "name": "Built Environment & Trades",
+      "description": "Buildings, property and skilled trades.",
+      "roles": [
+        { "id": "architecture", "name": "Architects", "examples": ["design brief", "planning application notes", "spec writing"] },
+        { "id": "construction", "name": "Construction", "examples": ["site safety checklist", "quote", "schedule of works"] },
+        { "id": "real-estate", "name": "Real Estate", "examples": ["listing description", "property comparison", "tenant screening checklist"] },
+        { "id": "interior", "name": "Interior Design", "examples": ["mood board brief", "room layout", "materials list"] },
+        { "id": "trades", "name": "Skilled Trades", "examples": ["job quote", "invoice", "materials estimate"] }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "Writing, Media & Publishing",
+      "description": "Words, stories and journalism.",
+      "roles": [
+        { "id": "journalism", "name": "Journalists", "examples": ["fact-check checklist", "interview prep", "story structure"] },
+        { "id": "editing", "name": "Editors & Proofreaders", "examples": ["style guide check", "line edit", "consistency check"] },
+        { "id": "copywriting", "name": "Copywriters", "examples": ["headline options", "landing page copy", "product descriptions"] },
+        { "id": "technical-writing", "name": "Technical Writers", "examples": ["user guide", "API docs", "release notes"] },
+        { "id": "creative-writing", "name": "Creative Writers", "examples": ["story outline", "character sheet", "poetry feedback"] },
+        { "id": "translation", "name": "Translation & Localisation", "examples": ["translate with glossary", "localisation QA", "tone adaptation"] },
+        { "id": "creators", "name": "Creators & Influencers", "examples": ["video script", "newsletter", "sponsorship pitch"] }
+      ]
+    },
+    {
+      "id": "public",
+      "name": "Public Sector & Nonprofit",
+      "description": "Government, policy and social impact.",
+      "roles": [
+        { "id": "government", "name": "Government & Civil Service", "examples": ["briefing note", "public consultation summary", "plain-language notice"] },
+        { "id": "policy", "name": "Policy Analysts", "examples": ["policy brief", "impact analysis", "stakeholder map"] },
+        { "id": "nonprofit", "name": "Nonprofit & NGO", "examples": ["programme report", "volunteer plan", "theory of change"] },
+        { "id": "fundraising", "name": "Fundraising & Grants", "examples": ["grant proposal", "donor email", "impact report"] },
+        { "id": "community", "name": "Community & Civic", "examples": ["meeting notice", "petition", "local event plan"] }
+      ]
+    },
+    {
+      "id": "services",
+      "name": "Hospitality, Retail & Services",
+      "description": "Serving customers in person and online.",
+      "roles": [
+        { "id": "food-service", "name": "Restaurants & Food Service", "examples": ["menu writing", "food cost calculator", "staff rota"] },
+        { "id": "hospitality", "name": "Hotels & Tourism", "examples": ["guest reply", "itinerary for guests", "review responses"] },
+        { "id": "retail", "name": "Retail & E-commerce", "examples": ["product listing", "inventory reorder", "store promotions"] },
+        { "id": "personal-services", "name": "Beauty, Fitness & Personal Services", "examples": ["booking reminders", "class plan", "client intake form"] },
+        { "id": "events-pro", "name": "Event Professionals", "examples": ["run sheet", "vendor brief", "budget tracker"] }
+      ]
+    },
+    {
+      "id": "industry",
+      "name": "Manufacturing, Logistics & Energy",
+      "description": "Making and moving physical things.",
+      "roles": [
+        { "id": "manufacturing", "name": "Manufacturing", "examples": ["work instruction", "OEE report", "root cause (5 whys)"] },
+        { "id": "quality", "name": "Quality Assurance (Industrial)", "examples": ["inspection checklist", "CAPA", "ISO audit prep"] },
+        { "id": "logistics", "name": "Logistics & Transport", "examples": ["route plan", "shipping documents", "carrier comparison"] },
+        { "id": "energy", "name": "Energy & Utilities", "examples": ["energy usage report", "maintenance schedule", "tariff comparison"] },
+        { "id": "agriculture", "name": "Agriculture & Farming", "examples": ["crop calendar", "farm records", "yield estimate"] }
+      ]
+    }
+  ],
+  "facets": {
+    "audience": {
+      "description": "Who the skill is written for. A skill may list several.",
+      "values": {
+        "everyone": "Anyone, no special knowledge",
+        "professional": "People who do this work",
+        "specialist": "Experts in the field",
+        "students": "Learners at school, college or university",
+        "parents": "Parents and carers",
+        "seniors": "Older adults; plain language, larger steps",
+        "small-business": "Owners and staff of small businesses",
+        "freelancers": "Self-employed and freelancers",
+        "accessibility": "Designed for people with disabilities or assistive tech",
+        "non-native": "People working in a second language"
+      }
+    },
+    "level": {
+      "description": "How much the user needs to know already.",
+      "values": { "beginner": "No experience needed", "intermediate": "Some familiarity", "advanced": "Experienced users" }
+    },
+    "task": {
+      "description": "What the skill mainly does.",
+      "values": {
+        "write": "Drafts or rewrites text",
+        "analyse": "Examines data or documents and reports",
+        "build": "Creates software, files or artefacts",
+        "plan": "Produces plans, schedules or checklists",
+        "learn": "Teaches or explains",
+        "create": "Produces creative or visual work",
+        "check": "Reviews against rules or quality standards",
+        "organise": "Sorts, tidies or tracks information",
+        "automate": "Runs repeatable workflows"
+      }
+    },
+    "tools": {
+      "description": "Agent tools the skill has been checked with.",
+      "values": { "claude": "Claude (apps and Claude Code)", "gemini": "Gemini (CLI and apps)", "codex": "OpenAI Codex", "other": "Other agents using the open SKILL.md format" }
+    }
+  }
+}

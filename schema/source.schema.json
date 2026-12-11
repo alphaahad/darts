@@ -6,23 +6,143 @@
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "id", "name", "description", "source", "authors", "license", "license_file",
-    "copyright", "basis", "modified", "labels", "content_sha256", "risk_class",
-    "capabilities", "review"
+    "id",
+    "name",
+    "description",
+    "categories",
+    "source",
+    "authors",
+    "license",
+    "license_file",
+    "copyright",
+    "basis",
+    "modified",
+    "labels",
+    "content_sha256",
+    "risk_class",
+    "capabilities",
+    "review"
   ],
   "properties": {
-    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
-    "name": { "type": "string", "minLength": 1, "maxLength": 100 },
-    "description": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "categories": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primary",
+        "audience",
+        "level",
+        "task"
+      ],
+      "description": "Where the skill sits in taxonomy/taxonomy.json. Role ids are market/role.",
+      "properties": {
+        "primary": {
+          "$ref": "#/$defs/roleId"
+        },
+        "also": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/roleId"
+          }
+        },
+        "audience": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "everyone",
+              "professional",
+              "specialist",
+              "students",
+              "parents",
+              "seniors",
+              "small-business",
+              "freelancers",
+              "accessibility",
+              "non-native"
+            ]
+          }
+        },
+        "level": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced"
+          ]
+        },
+        "task": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "write",
+              "analyse",
+              "build",
+              "plan",
+              "learn",
+              "create",
+              "check",
+              "organise",
+              "automate"
+            ]
+          }
+        },
+        "tools": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "claude",
+              "gemini",
+              "codex",
+              "other"
+            ]
+          }
+        }
+      }
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["url", "commit", "retrieved"],
+      "required": [
+        "url",
+        "commit",
+        "retrieved"
+      ],
       "properties": {
-        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
-        "path": { "type": "string" },
-        "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
-        "retrieved": { "type": "string", "format": "date" }
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "path": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "retrieved": {
+          "type": "string",
+          "format": "date"
+        }
       }
     },
     "authors": {
@@ -31,133 +151,410 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["name", "role"],
+        "required": [
+          "name",
+          "role"
+        ],
         "properties": {
-          "name": { "type": "string", "minLength": 1 },
-          "url": { "type": "string", "format": "uri" },
-          "role": { "enum": ["author", "co-author", "maintainer", "original-author"] }
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "role": {
+            "enum": [
+              "author",
+              "co-author",
+              "maintainer",
+              "original-author"
+            ]
+          }
         }
       }
     },
-    "license": { "type": "string", "minLength": 1, "description": "SPDX licence expression, e.g. MIT or MIT OR Apache-2.0" },
-    "license_file": { "type": "string", "minLength": 1 },
-    "copyright": { "type": ["string", "null"] },
-    "notice_file": { "type": ["string", "null"] },
-    "basis": { "enum": ["licence", "permission", "own-work"] },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "description": "SPDX licence expression, e.g. MIT or MIT OR Apache-2.0"
+    },
+    "license_file": {
+      "type": "string",
+      "minLength": 1
+    },
+    "copyright": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notice_file": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "basis": {
+      "enum": [
+        "licence",
+        "permission",
+        "own-work"
+      ]
+    },
     "permission": {
-      "type": ["object", "null"],
+      "type": [
+        "object",
+        "null"
+      ],
       "additionalProperties": false,
-      "required": ["date", "licence_granted", "record"],
+      "required": [
+        "date",
+        "licence_granted",
+        "record"
+      ],
       "properties": {
-        "date": { "type": "string", "format": "date" },
-        "licence_granted": { "type": "string" },
-        "record": { "type": "string" }
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "licence_granted": {
+          "type": "string"
+        },
+        "record": {
+          "type": "string"
+        }
       }
     },
     "inspired_by": {
-      "type": ["object", "null"],
+      "type": [
+        "object",
+        "null"
+      ],
       "additionalProperties": false,
-      "required": ["name", "url"],
+      "required": [
+        "name",
+        "url"
+      ],
       "properties": {
-        "name": { "type": "string" },
-        "author": { "type": "string" },
-        "url": { "type": "string", "format": "uri" }
+        "name": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
       }
     },
-    "modified": { "type": "boolean" },
-    "changes_file": { "type": ["string", "null"] },
+    "modified": {
+      "type": "boolean"
+    },
+    "changes_file": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
     "labels": {
       "type": "array",
       "uniqueItems": true,
-      "items": { "enum": ["non-commercial", "copyleft", "no-derivatives", "ai-assisted"] }
+      "items": {
+        "enum": [
+          "non-commercial",
+          "copyleft",
+          "no-derivatives",
+          "ai-assisted"
+        ]
+      }
     },
-    "content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
-    "risk_class": { "enum": ["A", "B", "C"] },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "risk_class": {
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
     "capabilities": {
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "executes_code", "filesystem", "network", "credentials",
-        "installs_packages", "persistent_changes", "destructive_actions"
+        "executes_code",
+        "filesystem",
+        "network",
+        "credentials",
+        "installs_packages",
+        "persistent_changes",
+        "destructive_actions"
       ],
       "properties": {
         "executes_code": {
           "oneOf": [
-            { "const": false },
-            { "type": "array", "minItems": 1, "items": { "type": "string" } }
+            {
+              "const": false
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
           ]
         },
         "filesystem": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["read", "write"],
+          "required": [
+            "read",
+            "write"
+          ],
           "properties": {
-            "read": { "$ref": "#/$defs/fsScope" },
-            "write": { "$ref": "#/$defs/fsScope" }
+            "read": {
+              "$ref": "#/$defs/fsScope"
+            },
+            "write": {
+              "$ref": "#/$defs/fsScope"
+            }
           }
         },
-        "network": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$" } },
-        "credentials": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]*$" } },
-        "installs_packages": { "type": "array", "items": { "type": "string", "pattern": "^[A-Za-z0-9@/._-]+(==|@)[0-9][A-Za-z0-9.+-]*$" } },
-        "persistent_changes": { "const": false },
-        "destructive_actions": { "type": "array", "items": { "type": "string" } }
+        "network": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$"
+          }
+        },
+        "credentials": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]*$"
+          }
+        },
+        "installs_packages": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9@/._-]+(==|@)[0-9][A-Za-z0-9.+-]*$"
+          }
+        },
+        "persistent_changes": {
+          "const": false
+        },
+        "destructive_actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
     "review": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["standard_version", "status", "reviewers", "ai_assisted", "checklist"],
+      "required": [
+        "standard_version",
+        "status",
+        "reviewers",
+        "ai_assisted",
+        "checklist"
+      ],
       "properties": {
-        "standard_version": { "type": "string" },
-        "status": { "enum": ["approved", "rejected", "delisted", "review-overdue"] },
-        "reviewers": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
-        "ai_assisted": { "type": "boolean" },
-        "scan_report": { "type": ["string", "null"] },
-        "sandbox_report": { "type": ["string", "null"] },
-        "checklist": { "type": "string" },
-        "approved": { "type": ["string", "null"], "format": "date" },
-        "next_review_due": { "type": ["string", "null"], "format": "date" }
+        "standard_version": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "rejected",
+            "delisted",
+            "review-overdue"
+          ]
+        },
+        "reviewers": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "ai_assisted": {
+          "type": "boolean"
+        },
+        "scan_report": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sandbox_report": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checklist": {
+          "type": "string"
+        },
+        "approved": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "next_review_due": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
       }
     }
   },
   "allOf": [
     {
-      "if": { "properties": { "basis": { "const": "permission" } } },
-      "then": { "required": ["permission"], "properties": { "permission": { "type": "object" } } }
-    },
-    {
-      "if": { "properties": { "modified": { "const": true } } },
-      "then": { "required": ["changes_file"], "properties": { "changes_file": { "type": "string" } } }
-    },
-    {
-      "if": { "properties": { "risk_class": { "enum": ["B", "C"] } } },
-      "then": {
+      "if": {
         "properties": {
-          "review": {
-            "properties": {
-              "reviewers": { "minItems": 2 },
-              "sandbox_report": { "type": "string" }
-            },
-            "required": ["sandbox_report"]
+          "basis": {
+            "const": "permission"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "permission"
+        ],
+        "properties": {
+          "permission": {
+            "type": "object"
           }
         }
       }
     },
     {
-      "if": { "properties": { "risk_class": { "const": "A" } } },
-      "then": { "properties": { "capabilities": { "properties": { "executes_code": { "const": false }, "network": { "maxItems": 0 } } } } }
+      "if": {
+        "properties": {
+          "modified": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "changes_file"
+        ],
+        "properties": {
+          "changes_file": {
+            "type": "string"
+          }
+        }
+      }
     },
     {
-      "if": { "properties": { "risk_class": { "const": "B" } } },
-      "then": { "properties": { "capabilities": { "properties": { "network": { "maxItems": 0 } } } } }
+      "if": {
+        "properties": {
+          "risk_class": {
+            "enum": [
+              "B",
+              "C"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "review": {
+            "properties": {
+              "reviewers": {
+                "minItems": 2
+              },
+              "sandbox_report": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "sandbox_report"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "risk_class": {
+            "const": "A"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "capabilities": {
+            "properties": {
+              "executes_code": {
+                "const": false
+              },
+              "network": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "risk_class": {
+            "const": "B"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "capabilities": {
+            "properties": {
+              "network": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      }
     }
   ],
   "$defs": {
     "fsScope": {
       "oneOf": [
-        { "enum": ["none", "working-folder"] },
-        { "type": "array", "minItems": 1, "items": { "type": "string" } }
+        {
+          "enum": [
+            "none",
+            "working-folder"
+          ]
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
       ]
+    },
+    "roleId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$"
     }
   }
 }

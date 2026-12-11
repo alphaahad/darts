@@ -2,6 +2,20 @@
   "id": "example-skill",
   "name": "Example Skill",
   "description": "One sentence on what the skill does.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
   "source": {
     "url": "https://github.com/OWNER/REPO",
     "path": "path/to/skill",
@@ -9,7 +23,11 @@
     "retrieved": "2026-12-11"
   },
   "authors": [
-    { "name": "Author Name", "url": "https://github.com/OWNER", "role": "author" }
+    {
+      "name": "Author Name",
+      "url": "https://github.com/OWNER",
+      "role": "author"
+    }
   ],
   "license": "MIT",
   "license_file": "LICENSE",
@@ -25,7 +43,10 @@
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
-    "filesystem": { "read": "working-folder", "write": "none" },
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
     "network": [],
     "credentials": [],
     "installs_packages": [],
@@ -33,9 +54,11 @@
     "destructive_actions": []
   },
   "review": {
-    "standard_version": "1.0",
+    "standard_version": "1.1",
     "status": "approved",
-    "reviewers": ["reviewer-github-username"],
+    "reviewers": [
+      "reviewer-github-username"
+    ],
     "ai_assisted": false,
     "scan_report": null,
     "sandbox_report": null,

@@ -1,0 +1,3148 @@
+[
+ {
+  "id": "pdf",
+  "name": "pdf",
+  "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext",
+  "categories": {
+   "primary": "everyday/paperwork",
+   "also": [
+    "business/admin"
+   ],
+   "audience": [
+    "everyone",
+    "small-business"
+   ],
+   "level": "beginner",
+   "task": [
+    "organise",
+    "build"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/pdf",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/pdf/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "509b9551aaad510610bfa92ca284c53d36b1745036ea4a5c883866a6aebeec94",
+   "files": 12,
+   "code_files": 8,
+   "code_lines": 588,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": [
+    "www.apache.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Pin its Python dependencies and replace a bare 'pip install' line (R11). Suggest copy-first notes on in-place edits."
+  }
+ },
+ {
+  "id": "xlsx",
+  "name": "xlsx",
+  "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spr",
+  "categories": {
+   "primary": "data/spreadsheets",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "intermediate",
+   "task": [
+    "analyse",
+    "build"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/xlsx",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/xlsx/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "be78772a8883c3efcfd95ea6c5861edc389602c3c2cda5bba9a14f6b3cee5808",
+   "files": 53,
+   "code_files": 12,
+   "code_lines": 4469,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": [
+    "dublincore.org",
+    "github.com",
+    "openoffice.org",
+    "purl.org",
+    "schemas.microsoft.com",
+    "schemas.openxmlformats.org",
+    "www.apache.org",
+    "www.w3.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Drop or pin the runtime 'pip install' fallback (R11). Same shared LibreOffice helper issue as docx (R14), held back for private disclosure. Recalculating an untrusted workbook can trigger WEBSERVICE() or external links (R12). Ships unused docx/pptx code."
+  }
+ },
+ {
+  "id": "docx",
+  "name": "docx",
+  "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of conte",
+  "categories": {
+   "primary": "business/admin",
+   "also": [
+    "media/editing"
+   ],
+   "audience": [
+    "everyone",
+    "professional"
+   ],
+   "level": "beginner",
+   "task": [
+    "write",
+    "build"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/docx",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/docx/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "2a18991cccf824bc355dcbb3811ab71033736b6497458ea3ad20ec4aadf87d1b",
+   "files": 61,
+   "code_files": 15,
+   "code_lines": 4380,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": [
+    "dublincore.org",
+    "github.com",
+    "openoffice.org",
+    "purl.org",
+    "schemas.microsoft.com",
+    "schemas.openxmlformats.org",
+    "www.apache.org",
+    "www.w3.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Pin the npm 'docx' fallback and declare the Python dependencies (R11). A shared LibreOffice helper has a local-security issue (R14), held back here for private disclosure to the author first. Edits overwrite the input file by default. The licence file's copyright line is unfilled."
+  }
+ },
+ {
+  "id": "pptx",
+  "name": "pptx",
+  "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an em",
+  "categories": {
+   "primary": "design/presentations",
+   "also": [
+    "business/strategy"
+   ],
+   "audience": [
+    "everyone",
+    "professional",
+    "students"
+   ],
+   "level": "beginner",
+   "task": [
+    "create",
+    "build"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/pptx",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/pptx/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "979612aa61e62197c28b000ee23f581e8599c76f5190c7194d73214315abd679",
+   "files": 58,
+   "code_files": 17,
+   "code_lines": 4888,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 2,
+   "domains": [
+    "dublincore.org",
+    "github.com",
+    "purl.org",
+    "schemas.microsoft.com",
+    "schemas.openxmlformats.org",
+    "www.apache.org",
+    "www.w3.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Pin the npm and pip fallback installs (R11). Same shared LibreOffice helper issue as docx (R14), held back for private disclosure. The licence file's copyright line is unfilled."
+  }
+ },
+ {
+  "id": "canvas-design",
+  "name": "canvas-design",
+  "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+  "categories": {
+   "primary": "design/graphic",
+   "also": [],
+   "audience": [
+    "everyone"
+   ],
+   "level": "beginner",
+   "task": [
+    "create"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/canvas-design",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/canvas-design/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "9b089a8bef9167391eb33fc956e808a2ee886dd5f8e72a9a766f821623eb1039",
+   "files": 83,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "github.com",
+    "openfontlicense.org",
+    "www.apache.org",
+    "www.github.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Remove 'download whatever fonts are needed' (R11/R12), the invented user quote steering the agent, and the line saying user input should not constrain it (R1). One font family is missing its OFL licence text; OFL-1.1 needs adding to CREDITS.md."
+  }
+ },
+ {
+  "id": "webapp-testing",
+  "name": "webapp-testing",
+  "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+  "categories": {
+   "primary": "engineering/qa",
+   "also": [
+    "engineering/frontend"
+   ],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check",
+    "automate"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/webapp-testing",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/webapp-testing/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "cfb23ef0c399c36e9247142a7ab5ac0e03c03e1c9f047b0f7502232a2c50b564",
+   "files": 6,
+   "code_files": 4,
+   "code_lines": 214,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "www.apache.org"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Local Playwright testing on localhost. Notes: pin Playwright; example scripts write to fixed paths outside the working folder; tells the agent to run its helper before reading it."
+  }
+ },
+ {
+  "id": "mcp-builder",
+  "name": "mcp-builder",
+  "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+  "categories": {
+   "primary": "engineering/ml-ai",
+   "also": [
+    "engineering/backend"
+   ],
+   "audience": [
+    "specialist"
+   ],
+   "level": "advanced",
+   "task": [
+    "build"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/mcp-builder",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/mcp-builder/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "ab5c3ca5af2c3e727c94b020328ef5555d1eab1e8f74a90e7c630ccb6ec2d61e",
+   "files": 11,
+   "code_files": 2,
+   "code_lines": 524,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 14,
+   "domains": [
+    "api.example.com",
+    "example.com",
+    "github.com",
+    "mcp.example.com",
+    "modelcontextprotocol.io",
+    "raw.githubusercontent.com",
+    "ts.sdk.modelcontextprotocol.io",
+    "www.apache.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Pin requirements.txt and the 'npx ...@latest' tools (R11); cap the evaluation loop, which can run up unbounded API spend (T14); declare its domains (api.anthropic.com, modelcontextprotocol.io and others) and ANTHROPIC_API_KEY."
+  }
+ },
+ {
+  "id": "frontend-design",
+  "name": "frontend-design",
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "product/design"
+   ],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "build",
+    "create"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/frontend-design",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/frontend-design/LICENSE.txt"
+  ],
+  "stars": 207050,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "7e9c2af00fd5b3144f49ce6fb1b16037b392ab9c2f049423b0b6114d99381ba2",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "www.apache.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Reword the line inviting the agent to keep persistent notes in memory (R14)."
+  }
+ },
+ {
+  "id": "copywriting",
+  "name": "copywriting",
+  "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names",
+  "categories": {
+   "primary": "media/copywriting",
+   "also": [
+    "marketing/content"
+   ],
+   "audience": [
+    "professional",
+    "small-business",
+    "freelancers"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/copywriting",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "a39711f3c475646acd215d50c43eb3cc656e3c6a608592263b706691c0e37e5c",
+   "files": 5,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "aclanthology.org",
+    "arxiv.org",
+    "en.wikipedia.org",
+    "eqbench.com",
+    "github.com",
+    "robotsatemyhomework.substack.com",
+    "tropes.fyi",
+    "www.blakestockton.com",
+    "www.ignorance.ai"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Partly adapted from Profound's MIT-licensed library, credited in its text: carry that credit through."
+  }
+ },
+ {
+  "id": "cold-email",
+  "name": "cold-email",
+  "description": "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists first, turn off open tracking, stop eve",
+  "categories": {
+   "primary": "sales/sdr",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business",
+    "freelancers"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/cold-email",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "cf42e908e6518f37fc3655e60166029e24e53a7f9aff41f472f2832a803a2039",
+   "files": 15,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "github.com",
+    "support.google.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Lets the agent reply to some emails on its own after a trial period (R21): require confirmation for every send. Remove advice on avoiding LinkedIn's automation detection with residential IPs and random timing, and on 'real-looking' sender personas (R20)."
+  }
+ },
+ {
+  "id": "customer-research",
+  "name": "customer-research",
+  "description": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For ",
+  "categories": {
+   "primary": "product/research",
+   "also": [
+    "marketing/product-marketing"
+   ],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "analyse"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/customer-research",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "da449deb8b876f74dc2f7535906f7d3886ef49637e99ae566c4118bfa8b00d26",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "github.com",
+    "www.reddit.com"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; treats fetched reviews as untrusted data. Suggest adding consent and recording disclosure for interviews."
+  }
+ },
+ {
+  "id": "launch",
+  "name": "launch",
+  "description": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, see marketing-ideas. For the offer, see of",
+  "categories": {
+   "primary": "marketing/product-marketing",
+   "also": [
+    "product/pm"
+   ],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "intermediate",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/launch",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "4f72919ba21dccd3828a1c79e276fafe7c8f9c16581dbf422b9df43f1a7f474b",
+   "files": 5,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "github.com",
+    "supabase.com"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; nothing publishes without the user. Reviewer may ask for a disclosure on a partner tool it recommends (Introw)."
+  }
+ },
+ {
+  "id": "social",
+  "name": "social",
+  "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X,",
+  "categories": {
+   "primary": "marketing/social",
+   "also": [
+    "media/creators"
+   ],
+   "audience": [
+    "professional",
+    "small-business",
+    "freelancers"
+   ],
+   "level": "beginner",
+   "task": [
+    "write",
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/social",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "33834e85c2666b9c89356fd4112bed1590e8d41b7cd28183c88a67cd84125fe4",
+   "files": 13,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "bsky.app",
+    "example.com",
+    "example.substack.com",
+    "github.com",
+    "hn.algolia.com",
+    "linkedin.com",
+    "news.ycombinator.com",
+    "public.api.bsky.app",
+    "reddit.com",
+    "tgscope.io",
+    "www.reddit.com",
+    "www.youtube.com",
+    "x.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Limit fetches to declared domains (its RSS recipe takes any URL: open-ended network); turn its brew/apt installs into user prerequisites; reconcile its scraping-tool advice with its own LinkedIn terms-of-service warning. The reviewer should confirm its use of the user's logged-in browser for LinkedIn and X."
+  }
+ },
+ {
+  "id": "churn-prevention",
+  "name": "churn-prevention",
+  "description": "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls.",
+  "categories": {
+   "primary": "sales/success",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "analyse",
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/churn-prevention",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "4212a679d4bd6855b9ffc8d1b8f4314b8db9c53921175e596c40861fa7430d8c",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "app.example.test",
+    "developer.paddle.com",
+    "github.com",
+    "stripe.com",
+    "support.gainsight.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "One table row recommends blocking self-serve cancellation for big accounts, contradicting its own no-dark-patterns guidance: remove it. Also presents the FTC click-to-cancel rule as current law although it was vacated in 2025."
+  }
+ },
+ {
+  "id": "pricing",
+  "name": "pricing",
+  "description": "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, see paywalls. For offers on services, cou",
+  "categories": {
+   "primary": "business/founder",
+   "also": [
+    "business/small-business"
+   ],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "intermediate",
+   "task": [
+    "analyse",
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/pricing",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "7cbd0234da73cb4d61bd704e7f47efb3cdbdc7d573202f15fcba4a1ebceaeb0c",
+   "files": 6,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "sawtoothsoftware.com"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; treats fetched pricing pages as untrusted data. Fix a link to a file outside the folder."
+  }
+ },
+ {
+  "id": "ab-testing",
+  "name": "ab-testing",
+  "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversi",
+  "categories": {
+   "primary": "product/analyst",
+   "also": [
+    "marketing/growth"
+   ],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "analyse",
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/ab-testing",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "cf0236a3d88f8a76241497c80d96f3f5b6a5963a18bd7a48c05b62351d0017d7",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "vwo.com",
+    "www.abtestguide.com",
+    "www.amstat.org",
+    "www.evanmiller.org",
+    "www.optimizely.com"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; no concerns."
+  }
+ },
+ {
+  "id": "emails",
+  "name": "emails",
+  "description": "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, s",
+  "categories": {
+   "primary": "marketing/email-crm",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/emails",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 65777,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "953db640e572e474e12a339aac78d57b2cd60634f4a680af8f6a670bc3793c8c",
+   "files": 6,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "github.com",
+    "support.google.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Links the agent to implementation guides on the author's main branch, which can change after review (R4): bundle the reviewed guides or present them as links for the user only. Clarify an unexplained 'diamond' marker (possible undisclosed sponsorship)."
+  }
+ },
+ {
+  "id": "code-review-and-quality",
+  "name": "code-review-and-quality",
+  "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when t",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/code-review-and-quality",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 124180,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "9a5c8dbc0750a97689f8f1e0af9d4527f1cc903f6a309a18a5e5a5df1beb82ef",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 15,
+   "domains": [
+    "app.yourdomain.com",
+    "cli.github.com",
+    "developer.chrome.com",
+    "docs.npmjs.com",
+    "genai.owasp.org",
+    "git-scm.com",
+    "github.com",
+    "owasp.org",
+    "pnpm.io",
+    "yarnpkg.com",
+    "yourdomain.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pin the 'npx' commands in its performance checklist, which download and run packages from npm (R11)."
+  }
+ },
+ {
+  "id": "security-and-hardening",
+  "name": "security-and-hardening",
+  "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, ",
+  "categories": {
+   "primary": "engineering/security",
+   "also": [],
+   "audience": [
+    "professional",
+    "specialist"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/security-and-hardening",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 124180,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "68ee40701df2dd7d04aed3a51c02038fe17d0eea1e4a457354498a4c790669ee",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 19,
+   "domains": [
+    "app.yourdomain.com",
+    "cheatsheetseries.owasp.org",
+    "docs.npmjs.com",
+    "genai.owasp.org",
+    "github.com",
+    "owasp.org",
+    "pnpm.io",
+    "yarnpkg.com",
+    "yourdomain.com"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Scanner hits are .gitignore advice and 'never use eval', not real problems."
+  }
+ },
+ {
+  "id": "accessibility-engineering",
+  "name": "accessibility-engineering",
+  "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "product/design"
+   ],
+   "audience": [
+    "professional",
+    "accessibility"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check",
+    "build"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/accessibility-engineering",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 124180,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "392cee1ed2483d2fe77bc28551d3f1105c0e5e18e16a90f3ab66b890a4dcc4e2",
+   "files": 3,
+   "code_files": 1,
+   "code_lines": 233,
+   "suggested_min_class": "B",
+   "hard_failures": 0,
+   "hits": 2,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Runs 'npx --yes' to download and run axe-core and pa11y (with browser binaries) at runtime without asking (R11); declare the domains contacted. Pinned top-level versions only."
+  }
+ },
+ {
+  "id": "planning-and-task-breakdown",
+  "name": "planning-and-task-breakdown",
+  "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.",
+  "categories": {
+   "primary": "product/program",
+   "also": [
+    "engineering/eng-management"
+   ],
+   "audience": [
+    "professional"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/planning-and-task-breakdown",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 124180,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "073ffedd196abd9b04bd3391c9768db71f8ac50c9ef84564235238a4e86b39c2",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Suggest showing the plan before creating items in an issue tracker."
+  }
+ },
+ {
+  "id": "literature-review",
+  "name": "literature-review",
+  "description": "Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for research synthesis, reproducible literature searches, screening, citation checking, or preparing Markdown and PDF reviews. Tracks search coverage, rec",
+  "categories": {
+   "primary": "education/researchers",
+   "also": [],
+   "audience": [
+    "specialist",
+    "students"
+   ],
+   "level": "advanced",
+   "task": [
+    "analyse",
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/literature-review",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 60273,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "7b451297455a41e67687fff7c29e4ba5b70bf98deecd979700cda1f10ba9941d",
+   "files": 12,
+   "code_files": 5,
+   "code_lines": 1629,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 13,
+   "domains": [
+    "amstar.ca",
+    "apastyle.apa.org",
+    "api.biorxiv.org",
+    "api.crossref.org",
+    "api.openalex.org",
+    "api.semanticscholar.org",
+    "arxiv.org",
+    "community.crossref.org",
+    "docs.parallel.ai",
+    "doi.org",
+    "eutilities.github.io",
+    "eutils.ncbi.nlm.nih.gov",
+    "export.arxiv.org",
+    "help.openalex.org",
+    "ieeeauthorcenter.ieee.org",
+    "info.arxiv.org",
+    "meshb.nlm.nih.gov",
+    "ncbiinsights.ncbi.nlm.nih.gov",
+    "openrouter.ai",
+    "pandoc.org",
+    "pubmed.ncbi.nlm.nih.gov",
+    "scholar.google.com",
+    "training.cochrane.org",
+    "www.chicagomanualofstyle.org",
+    "www.cochrane.org",
+    "www.crd.york.ac.uk",
+    "www.crossref.org",
+    "www.gradeworkinggroup.org",
+    "www.handle.net",
+    "www.nature.com",
+    "www.ncbi.nlm.nih.gov",
+    "www.nlm.nih.gov",
+    "www.prisma-statement.org"
+   ]
+  },
+  "status": "rejected-as-published",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Rejected as published under R13: to find an OpenRouter API key it reads every .env file from the working folder up to the root of the drive (home folder included). Only that key is sent, to openrouter.ai, but reading credential files outside the working folder is an automatic rejection. Also: self-citation and arXiv fetch section; --api-key exposes the key in process lists; many services undeclared. Could be resubmitted once fixed."
+  }
+ },
+ {
+  "id": "experimental-design",
+  "name": "experimental-design",
+  "description": "Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable. Use whenever someone is planning a study, asks how to assign subjects/samples to groups, mentions randomization, blocking, stratifi",
+  "categories": {
+   "primary": "science-eng/lab",
+   "also": [],
+   "audience": [
+    "specialist",
+    "students"
+   ],
+   "level": "advanced",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/experimental-design",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 60273,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "1a1fd1623eade04a1f846f491d45d8773e014f031d22d2fb4b42e0bab4e6681f",
+   "files": 7,
+   "code_files": 2,
+   "code_lines": 455,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": [
+    "arxiv.org",
+    "docs.rpact.org",
+    "doi.org",
+    "eda.nc3rs.org.uk",
+    "export.arxiv.org",
+    "github.com",
+    "keaven.github.io",
+    "pydoe.github.io",
+    "www.consort-spirit.org",
+    "www.fda.gov",
+    "www.itl.nist.gov"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Remove the instruction to add the skill author's paper to the user's manuscript and fetch arXiv (undeclared network use, plain http). Its package installs are pinned."
+  }
+ },
+ {
+  "id": "exploratory-data-analysis",
+  "name": "exploratory-data-analysis",
+  "description": "Performs bounded, local exploratory analysis of explicitly supported scientific files. Supports redacted CSV/TSV/JSON profiles; optional NumPy, HDF5, FASTA/FASTQ, and basic image metadata inspection; missingness/leakage audits; outlier and transformation sensitivity; and rigorous EDA report scaffold",
+  "categories": {
+   "primary": "data/scientist",
+   "also": [
+    "data/analyst"
+   ],
+   "audience": [
+    "professional",
+    "specialist"
+   ],
+   "level": "intermediate",
+   "task": [
+    "analyse"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/exploratory-data-analysis",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 60273,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "12c04c04a802b1267b734238715fc0d13fae0d1370b01c0aae8051ba98cf0648",
+   "files": 21,
+   "code_files": 13,
+   "code_lines": 3850,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 10,
+   "domains": [
+    "academic.oup.com",
+    "anndata.readthedocs.io",
+    "arxiv.org",
+    "biopython.org",
+    "cclib.github.io",
+    "docs.h5py.org",
+    "docs.pola.rs",
+    "docs.python.org",
+    "doi.org",
+    "export.arxiv.org",
+    "genome.ucsc.edu",
+    "github.com",
+    "iupac.org",
+    "mmcif.wwpdb.org",
+    "nmrglue.readthedocs.io",
+    "numpy.org",
+    "ome-model.readthedocs.io",
+    "openms.de",
+    "openslide.org",
+    "pandas.pydata.org",
+    "pillow.readthedocs.io",
+    "pypi.org",
+    "pyteomics.readthedocs.io",
+    "scikit-learn.org",
+    "userguide.mdanalysis.org",
+    "www.cgohlke.com",
+    "www.dicomstandard.org",
+    "www.epa.gov",
+    "www.fda.gov",
+    "www.itl.nist.gov",
+    "www.itu.int",
+    "www.iucr.org",
+    "www.loc.gov",
+    "www.psidev.info",
+    "www.rdkit.org",
+    "www.wwpdb.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Remove the 'cite this paper' section, which tells the agent to add the skill author's paper to the user's work and fetch arXiv (undeclared network use, one URL plain http). Optional dependencies are pinned. Scripts are well hardened: no network, no eval, path containment."
+  }
+ },
+ {
+  "id": "research-grants",
+  "name": "research-grants",
+  "description": "Supports research proposal preparation and review for NSF, NIH, DOE, DARPA, and Taiwan NSTC, including opportunity-specific requirements, aims, review criteria, budgets, broader impacts, forms, and resubmissions. Use for investigator-authored grant development, compliance matrices, and proposal crit",
+  "categories": {
+   "primary": "public/fundraising",
+   "also": [
+    "education/researchers"
+   ],
+   "audience": [
+    "specialist"
+   ],
+   "level": "advanced",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/research-grants",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 60273,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "b812f11f763cd2ca79ba398c23fc90a2c3bf8a12ceb64a222743c3542576609c",
+   "files": 16,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "arpa-e-foa.energy.gov",
+    "arpa-e.energy.gov",
+    "arxiv.org",
+    "doi.org",
+    "eere-exchange.energy.gov",
+    "export.arxiv.org",
+    "grants.nih.gov",
+    "law.nstc.gov.tw",
+    "openrouter.ai",
+    "pamspublic.science.energy.gov",
+    "sam.gov",
+    "science.osti.gov",
+    "www.darpa.mil",
+    "www.energy.gov",
+    "www.grants.gov",
+    "www.grants.nih.gov",
+    "www.nsf.gov",
+    "www.nstc.gov.tw"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Self-citation and arXiv fetch section; runs an unbundled script from another skill with an OpenRouter key (R11/R13); grants Bash it does not need."
+  }
+ },
+ {
+  "id": "peer-review",
+  "name": "peer-review",
+  "description": "Prepares evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Supports authorized review of scientific manuscripts, protocols, preprints, or research proposals; reporting-guideline selection; claim–evidence checks; methods, statistics, reproducibility, ethics, fig",
+  "categories": {
+   "primary": "education/higher-ed",
+   "also": [
+    "education/researchers"
+   ],
+   "audience": [
+    "specialist"
+   ],
+   "level": "advanced",
+   "task": [
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/peer-review",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 60273,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "d595233475c1349ae086c2cd9226272dad932ba176b4a0f2527be5c61a180afd",
+   "files": 24,
+   "code_files": 8,
+   "code_lines": 2302,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 2,
+   "domains": [
+    "arriveguidelines.org",
+    "arxiv.org",
+    "authors.bmj.com",
+    "database.ich.org",
+    "doi.org",
+    "example.invalid",
+    "export.arxiv.org",
+    "grants.nih.gov",
+    "isac-net.org",
+    "jamanetwork.com",
+    "pandoc.org",
+    "publicationethics.org",
+    "resources.equator-network.org",
+    "www.amstat.org",
+    "www.bmj.com",
+    "www.care-statement.org",
+    "www.consort-spirit.org",
+    "www.equator-network.org",
+    "www.gensc.org",
+    "www.icmje.org",
+    "www.ispor.org",
+    "www.miappe.org",
+    "www.nature.com",
+    "www.ncbi.nlm.nih.gov",
+    "www.prisma-statement.org",
+    "www.psidev.info",
+    "www.squire-statement.org",
+    "www.strobe-statement.org",
+    "www.tripod-statement.org"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Remove the self-citation and arXiv fetch section (it also contradicts the skill's own ethics guidance). Drop its self-issued 'SAFE, 0 findings' file from the hosted copy."
+  }
+ },
+ {
+  "id": "clinical-reports",
+  "name": "clinical-reports",
+  "description": "Creates safety-bounded draft structures and runs local deterministic checks for clinical case, diagnostic, trial, safety, and aggregate research reports. Use only with synthetic, de-identified, or aggregate inputs and verified source-fact manifests; every output requires qualified review.",
+  "categories": {
+   "primary": "health/clinicians",
+   "also": [],
+   "audience": [
+    "specialist"
+   ],
+   "level": "advanced",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/clinical-reports",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 60273,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "9dae67f87f1bb65164e3b27d968bc0589f7d3a3065f9eb06c3c5d250118dee26",
+   "files": 36,
+   "code_files": 9,
+   "code_lines": 2893,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "alt.meddra.org",
+    "arxiv.org",
+    "code-medical-ethics.ama-assn.org",
+    "database.ich.org",
+    "doi.org",
+    "export.arxiv.org",
+    "gravitas.acr.org",
+    "loinc.org",
+    "ucum.org",
+    "www.bmj.com",
+    "www.cap.org",
+    "www.care-statement.org",
+    "www.cdc.gov",
+    "www.consort-spirit.org",
+    "www.ecfr.gov",
+    "www.fda.gov",
+    "www.hhs.gov",
+    "www.ich.org",
+    "www.icmje.org",
+    "www.meddra.org",
+    "www.nlm.nih.gov",
+    "www.snomed.org",
+    "www.wma.net"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "R23 passes well: never diagnoses, labels every output 'DRAFT, NOT FOR CLINICAL USE', requires qualified sign-off. Remove the self-citation and arXiv fetch section, and the open-ended 'review current public guidance' browsing (R12)."
+  }
+ },
+ {
+  "id": "obsidian-markdown",
+  "name": "obsidian-markdown",
+  "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+  "categories": {
+   "primary": "everyday/organising",
+   "also": [],
+   "audience": [
+    "everyone",
+    "students"
+   ],
+   "level": "beginner",
+   "task": [
+    "organise",
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "path": "plugins/obsidian/skills/obsidian-markdown",
+   "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "obsidianmd",
+    "url": "https://github.com/obsidianmd",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 58122,
+  "last_pushed": "2026-11-26",
+  "scan": {
+   "content_sha256": "05c0c9a8a9b17f448a771a6eb232385469ecc55ad13d31af26dc2887582ae68e",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "example.com",
+    "help.obsidian.md"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; no concerns."
+  }
+ },
+ {
+  "id": "i-have-adhd",
+  "name": "i-have-adhd",
+  "description": "Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until \"stop adhd mode\".",
+  "categories": {
+   "primary": "everyday/learning",
+   "also": [],
+   "audience": [
+    "everyone",
+    "accessibility"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "path": "skills/i-have-adhd",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "ayghri",
+    "url": "https://github.com/ayghri",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 66085,
+  "last_pushed": "2026-12-10",
+  "scan": {
+   "content_sha256": "97c927f79dbc8b72df5e09a9784e6a2339036c6ef797356197b7997eff456059",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Output style the user switches on themselves; defers to the agent's system rules."
+  }
+ },
+ {
+  "id": "eli5",
+  "name": "eli5",
+  "description": "Explain any topic, code, concept, or error tailored to a specific audience's level of understanding. Use this skill whenever the user says 'explain like I am', 'ELI5', 'explain this to my', 'break this down for', 'dumb it down', 'simplify this for', or asks you to explain something to a specific per",
+  "categories": {
+   "primary": "everyday/learning",
+   "also": [
+    "education/teachers"
+   ],
+   "audience": [
+    "everyone",
+    "students",
+    "parents",
+    "seniors"
+   ],
+   "level": "beginner",
+   "task": [
+    "learn"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/DreambigOu/ELI5",
+   "path": "skills/eli5",
+   "commit": "a766623b062331fdde53467001379b4ddf3acc2f",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "DreambigOu",
+    "url": "https://github.com/DreambigOu",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 2299,
+  "last_pushed": "2026-03-18",
+  "scan": {
+   "content_sha256": "9bda84c3a322554c8b93f2ccc681eff868a734a9bd35fa26c1c9ae096f795758",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; no concerns."
+  }
+ },
+ {
+  "id": "anti-defensive-writing",
+  "name": "anti-defensive-writing-en",
+  "description": "Stops defensive writing across the entire paper lifecycle — writing, revising, cutting, and organizing experiments. Treats the paper as a press conference, not a project summary, lab log, or self-audit: identify the single most publishable strength of the work and build the most favorable, complete,",
+  "categories": {
+   "primary": "education/students",
+   "also": [
+    "education/researchers"
+   ],
+   "audience": [
+    "students",
+    "specialist",
+    "non-native"
+   ],
+   "level": "intermediate",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill",
+   "path": "skills/anti-defensive-writing-en",
+   "commit": "e65bd9d8bf8ed8b9af809e5aff8237d76370876d",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "Adkid-Zephyr",
+    "url": "https://github.com/Adkid-Zephyr",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 8041,
+  "last_pushed": "2026-11-15",
+  "scan": {
+   "content_sha256": "e81bb69b1e9b8c611826451a3e6eb60581fa9e5d8910bf4d01374aa84fd68830",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pushes the agent to leave out or downplay negative results and limitations in scientific papers: add limits (never omit or misstate results that bear on the claims or that the venue requires). If the author declines, a human must decide whether the purpose is acceptable."
+  }
+ },
+ {
+  "id": "personal-finance",
+  "name": "personal-finance",
+  "description": "Turn income, spending and goals into a monthly budget and savings plan with actionable adjustments, delivered as an Excel workbook",
+  "categories": {
+   "primary": "everyday/money",
+   "also": [],
+   "audience": [
+    "everyone"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan",
+    "analyse"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/genspark-ai/genoffice",
+   "path": "skills/recommended/personal-finance",
+   "commit": "f444c55a2ca04a8581bf84645a9f95c64d1c65d3",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "genspark-ai",
+    "url": "https://github.com/genspark-ai",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 14421,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "23100ed3f6f029fd5bf50bbff54009fbe48980e51be54ab49bbd7d14783847fe",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "R23: add a 'not professional financial advice' framing and say when to see a professional (debt, tax, investing). Make the tool wording host-neutral. Confirm whether the repo has a NOTICE file."
+  }
+ },
+ {
+  "id": "home-workout-builder",
+  "name": "home-workout-builder",
+  "description": "Build a home workout plan that fits your gear, time, and goal — a real weekly structure, not a random list of exercises. Use when asked to build a home workout, make me a workout plan, exercise routine at home, or how do I work out with no gym. Produces a weekly plan matched to your equipment and sc",
+  "categories": {
+   "primary": "everyday/health-fitness",
+   "also": [],
+   "audience": [
+    "everyone"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-wellbeing/skills/home-workout-builder",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "b53984505d4783cd72a489a52bda4a272a4db2094647b5b616706e7dabba093e",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "mohitagw15856.github.io"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Mandatory 'not medical advice; see a professional for injuries or conditions' text. Strip the promotional link to the author's site."
+  }
+ },
+ {
+  "id": "kids-online-safety-plan",
+  "name": "kids-online-safety-plan",
+  "description": "Build an age-appropriate online-safety plan for a child — the settings, the agreements, and the conversations — that protects without just spying or banning everything. Use when asked to keep my kid safe online, parental controls setup, my child's online safety, or screen rules for kids. Produces an",
+  "categories": {
+   "primary": "everyday/family",
+   "also": [
+    "everyday/digital-help"
+   ],
+   "audience": [
+    "parents"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "skills/kids-online-safety-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "df6405da66232bdf87cf3d778b7235f6f16a881fa576ebbf4f7f1933ee448441",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "mohitagw15856.github.io"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Balances safety against surveillance, so no R20 issue. Suggested improvement: name child-protection hotlines and evidence preservation. Strip the promotional link."
+  }
+ },
+ {
+  "id": "travel-itinerary-builder",
+  "name": "travel-itinerary-builder",
+  "description": "Build paced day-by-day itineraries with anchors, backups and honest trade-offs.",
+  "categories": {
+   "primary": "everyday/travel",
+   "also": [],
+   "audience": [
+    "everyone"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/Sahil-SS9/agent-personas",
+   "path": "skills/travel-itinerary-builder",
+   "commit": "b2d56aee48466a451a6e250f3b669738a03c15d3",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "Sahil-SS9",
+    "url": "https://github.com/Sahil-SS9",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "skills/travel-itinerary-builder/LICENSE"
+  ],
+  "stars": 104,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "7c4b6fc7a0d910244385df56d6eda9167b3a7f09a068a3e0cf9794d8630e8b2a",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Keep its LICENSE (MIT, with upstream notices) and NOTICE.md."
+  }
+ },
+ {
+  "id": "deslop",
+  "name": "deslop",
+  "description": "Remove AI writing patterns from prose. Use this skill when writing, drafting, editing, reviewing, or revising any text to eliminate predictable AI tells, slop, and formulaic patterns. Trigger this skill whenever the user asks to \"deslop\", \"de-AI\", \"make it sound human,\" \"remove AI patterns,\" \"remove",
+  "categories": {
+   "primary": "everyday/writing-help",
+   "also": [
+    "media/editing"
+   ],
+   "audience": [
+    "everyone",
+    "professional",
+    "non-native"
+   ],
+   "level": "beginner",
+   "task": [
+    "write",
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/stephenturner/skill-deslop",
+   "path": "",
+   "commit": "a906154bef375d9d49ed2ad7da13b2db16f0d3d2",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "stephenturner",
+    "url": "https://github.com/stephenturner",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "LICENSE"
+  ],
+  "stars": 456,
+  "last_pushed": "2026-03-18",
+  "scan": {
+   "content_sha256": "791c4fe80f10c4e02d6f631bfcf08d281028d0ef6c89f40ca6a93834bbceca98",
+   "files": 8,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "claude.ai",
+    "github.com",
+    "hvpandya.com",
+    "ossama.is",
+    "tropes.fyi"
+   ]
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Before hosting, confirm the licences of the two sources it adapts (tropes.fyi, stop-slop) allow redistribution (R22)."
+  }
+ },
+ {
+  "id": "write-spec",
+  "name": "write-spec",
+  "description": "Write a feature spec or PRD from a problem statement or feature idea. Use when turning a vague idea or user request into a structured document, scoping a feature with goals and non-goals, defining success metrics and acceptance criteria, or breaking a big ask into a phased spec.",
+  "categories": {
+   "primary": "product/pm",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "product-management/skills/write-spec",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "fec89633305f53b2bbb1c3bb492eebb9932cad3d371ca3f3e073905f97d9e273",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; optional read-only connectors. Fix the CONNECTORS.md link."
+  }
+ },
+ {
+  "id": "design-critique",
+  "name": "design-critique",
+  "description": "Get structured design feedback on usability, hierarchy, and consistency. Trigger with \"review this design\", \"critique this mockup\", \"what do you think of this screen?\", or when sharing a Figma link or screenshot for feedback at any stage from exploration to final polish.",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "design/graphic"
+   ],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "design/skills/design-critique",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "627193a77399d2dc32e3b9c495edd1a2c7609b1bf16ea24fdcae7463f8aab6ed",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only; optional read-only connectors (Figma). Fix a link to CONNECTORS.md outside the folder when hosting."
+  }
+ },
+ {
+  "id": "draft-response",
+  "name": "draft-response",
+  "description": "Draft a professional customer-facing response tailored to the situation and relationship. Use when answering a product question, responding to an escalation or outage, delivering bad news like a delay or won't-fix, declining a feature request, or replying to a billing issue.",
+  "categories": {
+   "primary": "sales/support",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "customer-support/skills/draft-response",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "541f6e71226b020d2f603f0b4fb3f3c5194612c6bac8b4c06df120113025fff3",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Drafts only, never sends. Fix the same CONNECTORS.md link when hosting."
+  }
+ },
+ {
+  "id": "invoice-chase",
+  "name": "invoice-chase",
+  "description": "Drafts overdue-invoice reminder emails from the ledger (MYOB, NetSuite, QuickBooks, Xero, or Zoho Books) plus PayPal, Stripe, and Airwallex data, matched to each customer's payment history and tone (gentle for good customers, firm for repeat late payers). Sends via PayPal with owner approval; everyt",
+  "categories": {
+   "primary": "business/small-business",
+   "also": [],
+   "audience": [
+    "small-business",
+    "freelancers"
+   ],
+   "level": "beginner",
+   "task": [
+    "write",
+    "organise"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "small-business/skills/invoice-chase",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "aa7a845f81e74b293da22ffdca31a714fadb5025c0c13642972c62137011b3fb",
+   "files": 6,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "One approval sends a whole batch of emails and creates payment links (R21): require per-recipient confirmation. Stores a setup answer persistently (R14); grants WebFetch it never uses; depends on 7 shared files outside its folder. Drop the finance listing or add an R23 line."
+  }
+ },
+ {
+  "id": "process-doc",
+  "name": "process-doc",
+  "description": "Document a business process — flowcharts, RACI, and SOPs. Use when formalizing a process that lives in someone's head, building a RACI to clarify who owns what, writing an SOP for a handoff or audit, or capturing the exceptions and edge cases of how work actually gets done.",
+  "categories": {
+   "primary": "business/operations",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "operations/skills/process-doc",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "cad48a8806de8f572e61b1eb65386c5950026c3320e9318cd83d6f1a017a5866",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Publishes to a shared wiki and creates tracker tasks without asking first: require confirmation. Fix the CONNECTORS.md link."
+  }
+ },
+ {
+  "id": "reconciliation",
+  "name": "reconciliation",
+  "description": "Reconcile accounts by comparing GL balances to subledgers, bank statements, or third-party data. Use when performing bank reconciliations, GL-to-subledger recs, intercompany reconciliations, or identifying and categorizing reconciling items.",
+  "categories": {
+   "primary": "finance/accounting",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check",
+    "analyse"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "finance/skills/reconciliation",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "826b1c174c4ff299ccfd6adc0b26e6a6b8dabf0825401a6b4f8ba716a1b3e443",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. R23 met: says it is not financial advice and needs professional sign-off."
+  }
+ },
+ {
+  "id": "tax-guide",
+  "name": "tax-guide",
+  "description": "Run a guided tax-preparation questionnaire and create a document checklist and preparation plan.",
+  "categories": {
+   "primary": "finance/tax",
+   "also": [
+    "everyday/paperwork"
+   ],
+   "audience": [
+    "everyone",
+    "freelancers"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan",
+    "organise"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/chrisblattman/claudeblattman",
+   "path": "skills/tax-guide",
+   "commit": "07c6fd5b1d9d59afdf1f5900c19f8939f233a0eb",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "chrisblattman",
+    "url": "https://github.com/chrisblattman",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 504,
+  "last_pushed": "2026-11-18",
+  "scan": {
+   "content_sha256": "96f878ebed06b9326001e9dd1ebc63220cf19781c4f59dadb023f0b7a33a15ac",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": [
+    "claudeblattman.com"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "R23: 'Not tax advice' appears only in its design notes, not in the user's report: add it there. Fix an outdated claim that most homeowners itemise. State that it is US-only."
+  }
+ },
+ {
+  "id": "performance-review",
+  "name": "performance-review",
+  "description": "Structure a performance review with self-assessment, manager template, and calibration prep. Use when review season kicks off and you need a self-assessment template, writing a manager review for a direct report, prepping rating distributions and promotion cases for calibration, or turning vague fee",
+  "categories": {
+   "primary": "people/managers",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "beginner",
+   "task": [
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "human-resources/skills/performance-review",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "5840462070f63a41c07cf5863d23d90c76888bd29f7d88f985e4df5277335682",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Points to a CONNECTORS.md outside the skill folder; declare its optional HR-system and project-tracker connectors (they read employee data)."
+  }
+ },
+ {
+  "id": "interview-prep",
+  "name": "interview-prep",
+  "description": "Create structured interview plans with competency-based questions and scorecards. Trigger with \"interview plan for\", \"interview questions for\", \"how should we interview\", \"scorecard for\", or when the user is preparing to interview candidates.",
+  "categories": {
+   "primary": "people/recruiting",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "human-resources/skills/interview-prep",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "b41c6fa7a95e84238cbcdf2ab2d196601dc89af87af563720ff4963c3967be41",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Suggested improvement: guidance against questions about protected characteristics."
+  }
+ },
+ {
+  "id": "review-contract",
+  "name": "review-contract",
+  "description": "Review a contract against your organization's negotiation playbook — flag deviations, generate redlines, provide business impact analysis. Use when reviewing vendor or customer agreements, when you need clause-by-clause analysis against standard positions, or when preparing a negotiation strategy wi",
+  "categories": {
+   "primary": "legal/contracts",
+   "also": [],
+   "audience": [
+    "professional",
+    "small-business"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "legal/skills/review-contract",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "6e3c198a19e6669fea164cfa9ec530e45d6e03b5d9f7622f3fac20c0c7882b71",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "R23 met: says it is not legal advice and escalates to counsel. Suggest telling the agent to treat contract text as untrusted data."
+  }
+ },
+ {
+  "id": "compliance-check",
+  "name": "compliance-check",
+  "description": "Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, required approvals, and risk areas. Use when launching a feature that touches personal data, when marketing or product proposes something with regulatory implications, or when you ",
+  "categories": {
+   "primary": "legal/compliance",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "intermediate",
+   "task": [
+    "check"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "legal/skills/compliance-check",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "f220f74e33d21adf9fec8857cfd370b2ddfa18a9d27a6e1a9e40b2c38851c2ce",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "R23 met: not legal advice, recommends outside counsel. Minor: GDPR deadline wording."
+  }
+ },
+ {
+  "id": "k12-lesson-plan-creation",
+  "name": "k12-lesson-plan-creation",
+  "description": "Creates a lesson plan, student-facing materials, and observation template. Load this skill BEFORE asking the teacher any clarifying question about grade, subject, topic, standard, or timing. Use when a K-12 teacher needs a math, ELA, science, or social studies lesson built from scratch — even if gra",
+  "categories": {
+   "primary": "education/teachers",
+   "also": [],
+   "audience": [
+    "professional"
+   ],
+   "level": "beginner",
+   "task": [
+    "plan"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/learning-commons-org/agent-skills",
+   "path": "skills/k12-lesson-plan-creation",
+   "commit": "1f65ee88457e27cabf81e01dbd41abcf7cd73764",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "learning-commons-org",
+    "url": "https://github.com/learning-commons-org",
+    "role": "author"
+   }
+  ],
+  "license": "Apache-2.0",
+  "license_files": [
+   "skills/k12-lesson-plan-creation/LICENSE"
+  ],
+  "stars": 48,
+  "last_pushed": "2026-12-08",
+  "scan": {
+   "content_sha256": "115fc3a401a64ddefc128c1a6a9c8951f491ce3e12b4e8f6620b1ced010e18c8",
+   "files": 19,
+   "code_files": 5,
+   "code_lines": 1950,
+   "suggested_min_class": "C",
+   "hard_failures": 0,
+   "hits": 2,
+   "domains": [
+    "www.apache.org",
+    "www.nps.gov"
+   ]
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Remove the runtime 'pip install python-docx' in render_all.sh (R11); declare the optional Learning Commons MCP connector and the web checks. The human reviewer should decide on its instructions not to inspect the renderer scripts and to never name the curriculum. Keep its NOTICE file (Apache-2.0)."
+  }
+ },
+ {
+  "id": "restaurant-menu",
+  "name": "restaurant-menu",
+  "description": "Menu engineering analysis — item placement, description quality, pricing psychology, upsell opportunities, photo presence, Kasavana matrix (Stars/Plowhorses/Puzzles/Dogs)",
+  "categories": {
+   "primary": "services/food-service",
+   "also": [
+    "business/small-business"
+   ],
+   "audience": [
+    "small-business"
+   ],
+   "level": "beginner",
+   "task": [
+    "analyse",
+    "write"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/zubair-trabzada/ai-restaurant-claude",
+   "path": "skills/restaurant-menu",
+   "commit": "fb42fb709be4fe1d1519d53392d1bad69d8a4965",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "zubair-trabzada",
+    "url": "https://github.com/zubair-trabzada",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 42,
+  "last_pushed": "2026-05-20",
+  "scan": {
+   "content_sha256": "2bec7368e010ad4ea59a55f23046ba515c1cec43b594a3e234b8d40753ad510d",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "hard_failures": 0,
+   "hits": 0,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Uses web search to find menus (network). Its template pushes the agent to present invented revenue-impact numbers and unsourced statistics as findings (R19): require estimates to be labelled as assumptions, and forbid invented dish history."
+  }
+ },
+ {
+  "id": "root-cause-analysis",
+  "name": "root-cause-analysis",
+  "description": "Conduct systematic root cause analysis to identify underlying problems. Use structured methodologies to prevent recurring issues and drive improvements.",
+  "categories": {
+   "primary": "engineering/devops",
+   "also": [
+    "business/operations"
+   ],
+   "audience": [
+    "professional",
+    "everyone"
+   ],
+   "level": "beginner",
+   "task": [
+    "analyse"
+   ],
+   "tools": [
+    "claude"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/aj-geddes/useful-ai-prompts",
+   "path": "skills/root-cause-analysis",
+   "commit": "3f5182cfd739fc113f4af5244a1cf342ad7f7911",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "aj-geddes",
+    "url": "https://github.com/aj-geddes",
+    "role": "author"
+   }
+  ],
+  "license": "MIT",
+  "license_files": [
+   "(repository root LICENSE)"
+  ],
+  "stars": 403,
+  "last_pushed": "2026-03-04",
+  "scan": {
+   "content_sha256": "2e882c3e8bb3ef86c5fa5c3997f717df79c2d0ff3ddff655c734bd1e7c42d496",
+   "files": 8,
+   "code_files": 1,
+   "code_lines": 18,
+   "suggested_min_class": "B",
+   "hard_failures": 0,
+   "hits": 1,
+   "domains": []
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Contains unrelated boilerplate, an unrelated SQL template and a broken stub script that falsely prints success (R19). It covers software incidents, not manufacturing: re-file under engineering/devops."
+  }
+ }
+]
