@@ -1,0 +1,50 @@
+name: Suggest a skill
+description: Point us to a skill or plugin you think belongs in Skilling.
+title: "[Suggest] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! You don't need to review it yourself. Every suggestion is checked against [SAFETY.md](../blob/main/SAFETY.md) and [CREDITS.md](../blob/main/CREDITS.md) before listing.
+        **Found something unsafe?** Don't post it here. Use the Security tab instead.
+  - type: input
+    id: url
+    attributes:
+      label: Link to the skill
+      description: The repository, or the folder inside it.
+      placeholder: https://github.com/owner/repo/tree/main/skills/example
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author (if known)
+  - type: input
+    id: licence
+    attributes:
+      label: Licence (if known)
+      placeholder: MIT, Apache-2.0, none found…
+  - type: dropdown
+    id: tools
+    attributes:
+      label: Which tools does it work with?
+      multiple: true
+      options:
+        - Claude
+        - Gemini
+        - Codex
+        - Other
+        - Not sure
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do, and why is it useful?
+    validations:
+      required: true
+  - type: checkboxes
+    id: relation
+    attributes:
+      label: Your relationship to it
+      options:
+        - label: I am the author (you can't be its approving reviewer)

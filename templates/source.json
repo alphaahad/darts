@@ -1,0 +1,46 @@
+{
+  "id": "example-skill",
+  "name": "Example Skill",
+  "description": "One sentence on what the skill does.",
+  "source": {
+    "url": "https://github.com/OWNER/REPO",
+    "path": "path/to/skill",
+    "commit": "0000000000000000000000000000000000000000",
+    "retrieved": "2026-12-11"
+  },
+  "authors": [
+    { "name": "Author Name", "url": "https://github.com/OWNER", "role": "author" }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) YEAR Author Name",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": { "read": "working-folder", "write": "none" },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.0",
+    "status": "approved",
+    "reviewers": ["reviewer-github-username"],
+    "ai_assisted": false,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/example-skill/YYYY-MM-DD-checklist.md",
+    "approved": "2026-12-11",
+    "next_review_due": "2027-12-11"
+  }
+}

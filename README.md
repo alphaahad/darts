@@ -1,0 +1,68 @@
+# Skilling
+
+**A free, open collection of AI agent skills, where every skill is safety-reviewed and fully credited.**
+
+Thousands of skills and plugins for AI agents (Claude, Gemini and others) are shared across GitHub, Reddit and the wider web. Most are useful. Some are broken. A few are dangerous: a skill is a set of instructions your agent will follow, often with code it will run on your machine.
+
+Skilling collects the good ones, checks them properly, and credits the people who made them.
+
+> **Status: early setup.** The standards are drafted; no skills are listed yet.
+
+---
+
+## What makes it different
+
+- **Every file is read.** Not just the README, and not just an automated scan. A named person signs off on every skill.
+- **Tested before listing.** Skills with code run in an isolated sandbox with bait credentials and blocked network access. Any undeclared behaviour means rejection.
+- **Pinned and hashed.** You get exactly the version we reviewed. Upstream changes reach you only after they are reviewed too.
+- **Credit always.** Every skill shows its author, a link to the original and its licence. Authors can correct, limit or remove their listing at any time.
+- **Free, forever.** No paid tiers, no sponsored placement, no ads.
+
+## How it works
+
+| Document | What it covers |
+|---|---|
+| [SAFETY.md](SAFETY.md) | What a skill must pass to be listed: risk classes, automatic-rejection rules, review checklist, sandbox testing, pinning, incident response. |
+| [CREDITS.md](CREDITS.md) | Which licences let us host a skill, how credit is shown, changes and converted versions, authors' rights. |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest a skill, review one, or improve the standards. |
+| [SECURITY.md](SECURITY.md) | How to report a problem with a listed skill. |
+
+## Repository layout
+
+```
+skills/<skill-id>/          one folder per approved skill
+  SKILL.md, scripts…        the skill's files, exactly as reviewed
+  LICENSE                   the original licence, verbatim
+  NOTICE                    only if the original has one
+  CHANGES.md                only if we changed anything
+  source.json               credit, capabilities and review record
+reviews/<skill-id>/         scan reports, sandbox reports, checklists
+reviews/rejected/           records of rejected skills, with reasons
+permissions/                public records of authors' permission
+templates/                  blank source.json, checklist and letters
+schema/source.schema.json   the rules every source.json must follow
+```
+
+## Get involved
+
+- **Suggest a skill:** open an issue using the *Suggest a skill* form.
+- **You wrote a listed skill?** Use the *Author request* form to correct your credit, switch to link-only, or remove it.
+- **Found a safety problem?** See [SECURITY.md](SECURITY.md). Please don't open a public issue for it.
+
+## Licences
+
+| What | Licence |
+|---|---|
+| Tooling and website code | [MIT](LICENSE) |
+| Documentation, including SAFETY.md and CREDITS.md | [CC BY 4.0](LICENSE-DOCS.md) |
+| Each skill in `skills/` | **Its own licence**, in its folder. Ours never replaces an author's. |
+
+## Roadmap
+
+- [ ] First 20 skills reviewed and listed
+- [ ] Automated scanner (SAFETY.md section 9)
+- [ ] Sandbox test harness (SAFETY.md section 10)
+- [ ] Static website with search and install buttons (Claude, Gemini, zip)
+- [ ] Claude Code plugin marketplace file
+- [ ] Code of conduct
+- [ ] Second maintainer, so skills with code can get two independent reviews

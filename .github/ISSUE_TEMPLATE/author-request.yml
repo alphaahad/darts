@@ -1,0 +1,31 @@
+name: Author request
+description: You wrote a listed skill and want its credit corrected, made link-only, or removed.
+title: "[Author] "
+labels: ["author-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can ask for any of these at any time, without giving a reason. We aim to act within 7 days (see [CREDITS.md section 8](../blob/main/CREDITS.md#8-authors-rights-corrections-and-removal)).
+        To confirm it's you, please open this issue from the GitHub account that owns the original repository, or tell us how else we can check.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill id or link
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like?
+      options:
+        - Correct my credit (name, link, co-authors)
+        - Make it link-only (don't host a copy)
+        - Remove it entirely
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a correction, what should it say?
