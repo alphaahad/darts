@@ -38,6 +38,17 @@ You may choose the model **and** effort level for every subagent and background 
 
 This chat's own model can't be switched by Claude. When a stretch of work would suit another model better, tell the user so they can switch it in the app.
 
+## Sign-off and fixes (standing rules from the user)
+
+- **The user is the named human approver.** Their sign-off together with Claude's reviews is enough to approve a skill, including Class B and C (SAFETY.md section 7 allows the second review to be a separate AI run while there is one maintainer).
+- **Modify and move.** When a skill has fixable problems and its licence allows changes, fix it yourself (record it in `CHANGES.md` and mark the changed files, per CREDITS.md section 6) and move it forward. Raise only big issues with the user: a rejection, anything harmful or deceptive, legal or licence doubt, or a security problem.
+- Prepared skills go into `skills/<id>/` with `review.status: "awaiting-sign-off"`. The user signs off in batches; only then does the status become `approved`.
+- **Verified creator** (CREDITS.md section 5) means the official publisher of the tool, e.g. Anthropic. It is a credit label, not a safety pass: verified creators' skills are reviewed like everyone else's.
+
+## Website
+
+- The site is built from `skills/*/source.json` and `taxonomy/taxonomy.json`. It must look exceptional: follow the user's design skills `unslop-ui`, `ui-motion`, `web-wow-effects` and `apple-design:apple-design` (load them with the Skill tool, or read `~/.claude/skills/<name>/SKILL.md`).
+
 ## Asking the user
 
 Ask decisions as short cards (one question each, with options), not long paragraphs.

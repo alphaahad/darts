@@ -2,6 +2,13 @@
 
 Changes to Skilling's standards and policies. Skill additions and removals are recorded in their own review records.
 
+## 2026-12-12 (later)
+
+- SAFETY.md v1.2: new rule R24 (a skill must not insert promotion, links or citations into the user's work unasked). While there is one maintainer, the second review for Class B/C may be a separate AI run; the named human still signs off.
+- CREDITS.md: new "Verified creator" label for official publishers. It is a credit, not a safety pass.
+- Schema: `verified-creator` label; review status `awaiting-sign-off`.
+- CLAUDE.md: standing rules for sign-off, fixing skills ("modify and move") and the website.
+
 ## 2026-12-12
 
 - **SAFETY.md v1.1:** new rule R23 for regulated fields (finance, legal, health): skills must not present themselves as professional advice, and must tell users when to see a qualified professional.

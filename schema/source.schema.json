@@ -267,7 +267,8 @@
           "non-commercial",
           "copyleft",
           "no-derivatives",
-          "ai-assisted"
+          "ai-assisted",
+          "verified-creator"
         ]
       }
     },
@@ -373,6 +374,7 @@
         },
         "status": {
           "enum": [
+            "awaiting-sign-off",
             "approved",
             "rejected",
             "delisted",

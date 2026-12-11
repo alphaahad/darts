@@ -2,7 +2,7 @@
 
 - **Reviewer:** @username
 - **Date:**
-- **Standards:** SAFETY.md v1.1, CREDITS.md v1.0
+- **Standards:** SAFETY.md v1.2, CREDITS.md v1.0
 - **Source:** <url> @ `<commit>`
 - **Content SHA-256:**
 - **Risk class:** A / B / C

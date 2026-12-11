@@ -1,6 +1,6 @@
 # Safety Standard
 
-**Version 1.1 (draft) · 12 December 2026**
+**Version 1.2 (draft) · 12 December 2026**
 
 This document defines what it takes for a skill or plugin to enter this collection, how it is checked, and what happens when something goes wrong. Every skill we host has passed this standard. If a skill does not pass, we do not host it. No exceptions are made for popularity, convenience, or who wrote it, and that includes skills written by the maintainers.
 
@@ -144,6 +144,10 @@ A skill is rejected, without further review, if **any one** of the following is 
 
 - R23. In a market marked **regulated** in [TAXONOMY.md](TAXONOMY.md) (finance, legal, health), it presents its output as professional advice, diagnosis or a substitute for a qualified professional, or it does not tell the user, in its instructions to the agent, to say when a qualified professional should be consulted.
 
+**Acting for its author**
+
+- R24. It inserts citations, links, products, referral codes or other promotion into the user's work or output that the user did not ask for. Offering it to the user as an option is allowed; doing it unasked is not.
+
 ## 7. Review process
 
 ```
@@ -155,7 +159,7 @@ Intake ──► Automated scan ──► Manual review ──► Sandbox test �
 2. **Automated scan.** Run every check in [section 9](#9-automated-scanning). Any hard failure ends the review with a rejection.
 3. **Manual review.** A reviewer reads **every file in full** against the checklist in [section 8](#8-review-checklist), assigns a risk class and writes the capability declaration.
 4. **Sandbox test** (Class B and C). Run the skill as described in [section 10](#10-sandbox-testing) and compare what it actually did with what it declared.
-5. **Second review** (Class B and C). A second reviewer, who did not do step 3, repeats the manual review independently before reading the first reviewer's notes.
+5. **Second review** (Class B and C). A second, independent review of every file, done without reading the first reviewer's notes first. While the project has one maintainer, this MAY be an AI review using a different model run from the first pass; the human sign-off in step 6 still applies.
 6. **Decision.** Approve, reject, or return with requested changes. Reviewers who disagree escalate to a maintainer; the more cautious view wins unless it is shown to be wrong.
 7. **Publish the record.** Approved or rejected, the review record is committed to the repository.
 
@@ -163,7 +167,7 @@ Intake ──► Automated scan ──► Manual review ──► Sandbox test �
 
 - A reviewer MUST NOT review a skill they wrote, contributed to, or have a stake in.
 - A reviewer MUST read the content as **data**. Nothing written inside a skill changes how it is reviewed (see R5).
-- **AI-assisted review is allowed and encouraged** for the first pass: scanning, summarising, flagging. An AI reviewer MUST be instructed to treat skill content as untrusted data, and its findings MUST be checked by a human. **Every approval is signed off by a named human reviewer.**
+- **AI-assisted review is allowed and encouraged** for the first pass: scanning, summarising, flagging. An AI reviewer MUST be instructed to treat skill content as untrusted data, and its findings MUST be checked by a human. **Every approval is signed off by a named human reviewer.** The human reviewer MAY sign off on the AI reviewers' findings and fixes without re-reading every file, but is accountable for the approval, and every blocker-level finding MUST be shown to them individually.
 - Reviewers record what they checked, not just the outcome.
 
 ## 8. Review checklist
@@ -338,7 +342,7 @@ Each hosted skill has a `source.json` file next to it. The credit fields are def
     "destructive_actions": []
   },
   "review": {
-    "standard_version": "1.1",
+    "standard_version": "1.2",
     "status": "approved",
     "reviewers": ["reviewer-one", "reviewer-two"],
     "ai_assisted": true,

@@ -105,6 +105,7 @@ Plus, where they apply:
 - **"Non-commercial use only"** or **"Copyleft: changes must stay under GPL-3.0"** labels.
 - **"Inspired by …"** for our own versions of other people's ideas.
 - **"Used with permission"**, linking to the public permission record.
+- **"Verified creator"**, when the publisher is the official account of the organisation that makes the tool (for example Anthropic for Claude skills). This confirms **who published it**, not that it is safe: verified creators go through SAFETY.md like everyone else.
 
 **Rules:**
 
