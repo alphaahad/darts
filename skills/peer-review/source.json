@@ -59,15 +59,17 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "reviewers": [
-      "Claude (AI first pass)"
+      "Claude (AI first pass)",
+      "Claude (AI second review, independent of the preparer)",
+      "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
     "scan_report": null,
     "checklist": "reviews/peer-review/2026-12-12-checklist.md",
-    "approved": null,
-    "next_review_due": null,
+    "approved": "2026-12-12",
+    "next_review_due": "2027-12-12",
     "sandbox_report": "reviews/peer-review/2026-12-12-sandbox-report.md"
   }
 }

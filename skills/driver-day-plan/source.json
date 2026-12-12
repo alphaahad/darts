@@ -25,7 +25,8 @@
   "source": {
     "url": "https://github.com/alphaahad/skilling",
     "path": "skills/driver-day-plan",
-    "retrieved": "2026-12-12"
+    "retrieved": "2026-12-12",
+    "commit": "8f274fec6d50d72fca672ee96bd131fac2239c1d"
   },
   "authors": [
     {
@@ -62,12 +63,17 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
-    "checklist": "reviews/driver-day-plan/first-pass-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "checklist": "reviews/driver-day-plan/2026-12-12-checklist.md",
+    "approved": "2026-12-12",
+    "next_review_due": "2027-12-12",
+    "reviewers": [
+      "Claude (AI first pass)",
+      "Claude (AI second review, independent of the preparer)",
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }
