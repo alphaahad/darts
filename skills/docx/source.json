@@ -1,0 +1,84 @@
+{
+  "id": "docx",
+  "name": "Word documents (docx)",
+  "description": "Create, read and edit Word documents and templates, including tracked changes and comments.",
+  "categories": {
+    "primary": "business/admin",
+    "also": [
+      "media/editing"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/skills",
+    "path": "skills/docx",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE.txt",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "2a18991cccf824bc355dcbb3811ab71033736b6497458ea3ad20ec4aadf87d1b",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "node"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "working-folder",
+        "system temporary folder (private per-run directories, removed after use)"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "docx@9.0.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "overwrites the input file when no --output is given; SKILL.md tells the agent to pass --output unless the user asked for an in-place edit"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/docx/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
