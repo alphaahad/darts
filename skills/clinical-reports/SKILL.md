@@ -9,7 +9,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv) and the open-ended web check from the compatibility line. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports
+> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv) the open-ended web check from the compatibility line, and noted that output paths must stay inside the working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports
 
 # Clinical Reports
 
@@ -116,6 +116,8 @@ ICH E3, CONSORT 2025, or SPIRIT 2025 structure:
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_trial_report.py \
   ./trial-report-manifest.json
 ```
+
+Output paths (`-o` / `--output`) must resolve inside the current working folder; the scripts refuse anything outside it (including `..` escapes and symlinks that lead out).
 
 Aggregate adverse-event table:
 

@@ -1,10 +1,21 @@
 #!/usr/bin/env python3
+# Modified by Skilling, 2026-12-12: input and output paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_pdf.py
 """Render reviewed Markdown with Pandoc/XeLaTeX and optional local CSL bibliography."""
 
 import argparse
 import os
 import subprocess
 from pathlib import Path
+
+
+def _inside_cwd(raw):
+    """Resolve a path (following symlinks) and refuse anything outside the current working folder."""
+    resolved = Path(raw).expanduser().resolve()
+    try:
+        resolved.relative_to(Path.cwd().resolve())
+    except ValueError:
+        raise ValueError(f'path is outside the current working folder: {raw}')
+    return resolved
 
 
 def check_dependencies():
@@ -29,8 +40,13 @@ def generate_pdf(markdown_file: str, output_pdf: str = None,
     A sibling .bib is detected automatically. Pandoc citation syntax [@key] is
     required for citeproc; manually typed reference text is not reformatted.
     """
-    source = Path(markdown_file).resolve()
-    destination = Path(output_pdf).resolve() if output_pdf else source.with_suffix('.pdf')
+    try:
+        source = _inside_cwd(markdown_file)
+        destination = _inside_cwd(output_pdf) if output_pdf else source.with_suffix('.pdf')
+        destination = _inside_cwd(destination)
+    except ValueError as exc:
+        print(f'[FAIL] {exc}')
+        return False
     if not source.is_file() or source == destination:
         print('[FAIL] Input must exist and output must differ from input')
         return False

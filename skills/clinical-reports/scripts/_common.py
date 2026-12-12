@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling, 2026-12-12: output (-o/--output) paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports/scripts/_common.py
 """Bounded local-file and validation helpers for clinical-reports scripts."""
 
 from __future__ import annotations
@@ -87,6 +88,10 @@ def local_output_path(
         raise ValidationError("output parent directory must already exist") from exc
     if not resolved_parent.is_dir():
         raise ValidationError("output parent is not a directory")
+    try:
+        resolved_parent.relative_to(Path.cwd().resolve())
+    except ValueError as exc:
+        raise ValidationError("output must be inside the current working folder") from exc
     return resolved_parent / path.name
 
 

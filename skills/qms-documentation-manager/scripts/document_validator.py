@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling, 2026-12-12: --output json no longer crashes; the Severity enum is serialised as its value. Original: https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/skills/quality-documentation-manager/scripts/document_validator.py
 """
 Document Validator - Quality Documentation Compliance Checker
 
@@ -637,7 +638,7 @@ def main():
     result = validator.validate()
 
     if args.output == "json":
-        print(json.dumps(asdict(result), indent=2))
+        print(json.dumps(asdict(result), indent=2, default=lambda o: o.value if isinstance(o, Enum) else str(o)))
     else:
         print(format_text_output(result))
 

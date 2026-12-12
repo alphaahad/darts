@@ -8,6 +8,8 @@ license: Complete terms in LICENSE.txt
 
 # Web Application Testing
 
+*Modified by Skilling, 2026-12-12: network scope. This skill connects to localhost only (the app under test, including servers started by `scripts/with_server.py`); it does not contact external hosts.*
+
 To test local web applications, write native Python Playwright scripts.
 
 **Prerequisite**: Python Playwright pinned to an exact version (`playwright==1.49.1`) with its Chromium browser installed. If it is missing, ask the user to install it; do not install packages yourself without their approval.

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling, 2026-12-12: input and -o paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/verify_citations.py
 """Check DOI registration and retrieve Crossref metadata for manual citation review.
 
 Registration does not establish that a citation supports a claim. Crossref does
@@ -171,13 +172,28 @@ class CitationVerifier:
                 f"{metadata.get('pages', '')} ({metadata.get('year', '')}).")
 
 
+def _inside_cwd(raw):
+    """Resolve a path (following symlinks) and refuse anything outside the current working folder."""
+    resolved = Path(raw).expanduser().resolve()
+    try:
+        resolved.relative_to(Path.cwd().resolve())
+    except ValueError:
+        raise ValueError(f'path is outside the current working folder: {raw}')
+    return resolved
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('markdown_file', type=Path)
     parser.add_argument('--email', help='Your contact email for the Crossref polite pool')
     parser.add_argument('-o', '--output', type=Path, help='JSON report path')
     args = parser.parse_args()
-    output = args.output or args.markdown_file.with_name(args.markdown_file.stem + '_citation_report.json')
+    try:
+        args.markdown_file = _inside_cwd(args.markdown_file)
+        output = _inside_cwd(args.output) if args.output else args.markdown_file.with_name(args.markdown_file.stem + '_citation_report.json')
+        output = _inside_cwd(output)
+    except ValueError as exc:
+        parser.exit(1, f'[FAIL] {exc}\n')
     if output.resolve() == args.markdown_file.resolve():
         parser.error('report path must differ from the input file')
     try:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Modified by Skilling, 2026-12-12: the OpenRouter key is read only from the OPENROUTER_API_KEY environment variable; removed the --api-key flag, the constructor key argument and the search of parent folders for key files; pinned requests in the install hint. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_schematic_ai.py
+# Modified by Skilling, 2026-12-12: the OpenRouter key is read only from the OPENROUTER_API_KEY environment variable; removed the --api-key flag, the constructor key argument and the search of parent folders for key files; pinned requests in the install hint; -o must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_schematic_ai.py
 """
 AI-powered scientific schematic generation using Nano Banana 2.
 
@@ -774,6 +774,11 @@ Environment:
                        help="Verbose output")
     
     args = parser.parse_args()
+
+    try:
+        Path(args.output).expanduser().resolve().relative_to(Path.cwd().resolve())
+    except ValueError:
+        parser.error("--output must resolve inside the current working folder")
     
     # The key comes only from the OPENROUTER_API_KEY environment variable
     api_key = _resolve_api_key()

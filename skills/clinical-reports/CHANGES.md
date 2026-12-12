@@ -11,6 +11,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `SKILL.md` | Removed the "Citing Scientific Agent Skills" section, which told the agent to add the skill authors' paper to the user's manuscript or report and to fetch arXiv (one URL over plain http) | SAFETY.md R24 (unrequested promotion in user output); R12 (undeclared network use) | not yet |
 | 2026-12-12 | `SKILL.md` | Compatibility line: replaced "network access is needed only to review current public guidance" (open-ended browsing) with: the agent does not browse; the qualified reviewer checks current guidance using references/sources.md | SAFETY.md R12 (undeclared, open-ended network use) | not yet |
 | 2026-12-12 | `LICENSE.md` | Added: copied verbatim from the repository root at the pinned commit (the skill folder had none) | CREDITS.md (licence must travel with the files) | not yet |
+| 2026-12-12 | `scripts/_common.py`, `SKILL.md` | `-o` / `--output` paths must resolve inside the current working folder (shared helper used by every script); documented in SKILL.md | Sandbox report: outputs could be written outside the working folder (checklist C) | not yet |
 
 Each changed file starts with a notice like:
 

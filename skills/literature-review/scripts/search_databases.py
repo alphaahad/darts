@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling, 2026-12-12: input and --output paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/search_databases.py
 """
 Literature Database Search Script
 Processes normalized search records locally; does not query databases.
@@ -13,6 +14,16 @@ from pathlib import Path
 from urllib.parse import unquote
 from typing import Dict, List
 from datetime import datetime
+
+def _inside_cwd(raw):
+    """Resolve a path (following symlinks) and refuse anything outside the current working folder."""
+    resolved = Path(raw).expanduser().resolve()
+    try:
+        resolved.relative_to(Path.cwd().resolve())
+    except ValueError:
+        raise ValueError(f'path is outside the current working folder: {raw}')
+    return resolved
+
 
 def format_search_results(results: List[Dict], output_format: str = 'json') -> str:
     """
@@ -241,6 +252,9 @@ def main():
     if args.year_start and args.year_end and args.year_start > args.year_end:
         parser.error('--year-start must not exceed --year-end')
     try:
+        args.results_file = _inside_cwd(args.results_file)
+        if args.output:
+            args.output = _inside_cwd(args.output)
         results = json.loads(args.results_file.read_text(encoding='utf-8'))
         if not isinstance(results, list) or any(not isinstance(r, dict) for r in results):
             raise ValueError('input must be a normalized JSON array of record objects, not a provider response')

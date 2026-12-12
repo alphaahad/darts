@@ -15,6 +15,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `SKILL.md` | Compatibility line declares the services contacted and that the key comes only from the environment variable; schematics run only when the user asks, with a warning that prompts go to a paid third-party API; Pandoc, XeLaTeX and parallel-cli are user prerequisites (no brew/apt/uv tool installs during a task); parallel-cli is used only when the user has set it up and asks | SAFETY.md R11, R12, section 5 | not yet |
 | 2026-12-12 | `references/core_workflow.md`, `references/example_workflow.md`, `references/search_and_citation.md` | parallel-cli use is qualified as optional, user-installed and only on the user's request | SAFETY.md R12 | not yet |
 | 2026-12-12 | `LICENSE.md` | Added: copied verbatim from the repository root at the pinned commit (the skill folder had none) | CREDITS.md (licence must travel with the files) | not yet |
+| 2026-12-12 | `scripts/search_databases.py`, `scripts/verify_citations.py`, `scripts/generate_pdf.py`, `scripts/generate_schematic.py`, `scripts/generate_schematic_ai.py` | Input and output paths (including `--output` / `-o`) must resolve, after following symlinks, inside the current working folder; anything outside is refused | Sandbox report: scripts read and wrote outside the working folder (checklist C) | not yet |
 
 Each changed file starts with a notice like:
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Modified by Skilling, 2026-12-12: the OpenRouter key is read only from the OPENROUTER_API_KEY environment variable; removed the --api-key flag and the search of parent folders for key files. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_schematic.py
+# Modified by Skilling, 2026-12-12: the OpenRouter key is read only from the OPENROUTER_API_KEY environment variable; removed the --api-key flag and the search of parent folders for key files; -o must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_schematic.py
 """
 Scientific schematic generation using Nano Banana 2.
 
@@ -123,6 +123,11 @@ Environment Variables:
     # lookup so an out-of-range value reports itself rather than an absent key.
     if not 1 <= args.iterations <= 2:
         parser.error("--iterations must be 1 or 2")
+
+    try:
+        Path(args.output).expanduser().resolve().relative_to(Path.cwd().resolve())
+    except ValueError:
+        parser.error("--output must resolve inside the current working folder")
 
     if Path(args.output).suffix.lower() != ".png":
         parser.error("--output must end in .png; format conversion is not supported")
