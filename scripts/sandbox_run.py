@@ -46,7 +46,10 @@ def snapshot(root: Path):
     out = {}
     for p in sorted(root.rglob("*")):
         if p.is_file():
-            out[str(p.relative_to(root)).replace("\\", "/")] = hashlib.sha256(p.read_bytes()).hexdigest()
+            try:
+                out[str(p.relative_to(root)).replace("\\", "/")] = hashlib.sha256(p.read_bytes()).hexdigest()
+            except OSError:
+                out[str(p.relative_to(root)).replace("\\", "/")] = "unreadable"
     return out
 
 
@@ -88,7 +91,7 @@ def cmd_run(a):
         os.chmod(p, 0o777 if p.is_dir() else 0o666)
 
     before = snapshot(work)
-    inner = f"cd /work && strace -f -qq -s 200 -e trace=openat,open,execve,connect,sendto,unlink,unlinkat,rename,renameat,mkdir -o /out/strace.log -- sh -c {shlex.quote(a.cmd)}"
+    inner = f"cd /work && strace -f -qq -s 200 -e trace=openat,open,execve,connect,sendto,unlink,unlinkat,rename,renameat,mkdir -o /out/strace.log -- sh -c {shlex.quote(a.cmd)}; rc=$?; chmod -R a+rwX /work 2>/dev/null; exit $rc"
     mounts = [f"{skill}:/skill:ro", f"{work}:/work", f"{home}:/home/sandbox:ro", f"{outd}:/out"]
     docker = ["docker", "run", "--rm", "--network", "none", "--cap-drop", "ALL",
               "--security-opt", "no-new-privileges", "--read-only", "--tmpfs", "/tmp:rw,size=64m",
@@ -113,11 +116,13 @@ def cmd_run(a):
     deleted = sorted(set(before) - set(after))
     changed = sorted(k for k in after if k in before and after[k] != before[k])
 
-    reads, writes, execs, net, canary_hits = set(), set(), set(), [], []
+    reads, writes, execs, net, canary_hits, loopback = set(), set(), set(), [], [], []
     for ln in trace.splitlines():
         m = re.search(r'(?:openat|open)\(.*?"([^"]+)".*?(O_[A-Z_|]+)', ln)
         if m:
             path, flags = m.groups()
+            if not path.startswith("/"):
+                path = "/work/" + path.lstrip("./") if path != "." else "/work"
             failed = bool(re.search(r"= -1 ", ln))
             if re.search(r"O_(WRONLY|RDWR|CREAT)", flags):
                 if not failed:
@@ -130,7 +135,10 @@ def cmd_run(a):
         if m:
             execs.add(m.group(1))
         if re.search(r"connect\(", ln) and "AF_UNIX" not in ln:
-            net.append(ln.strip()[:200])
+            if re.search(r'sin_addr=inet_addr\("127\.|inet_pton\(AF_INET6, "::1"', ln):
+                loopback.append(ln.strip()[:200])
+            else:
+                net.append(ln.strip()[:200])
     leaks = [rel for rel, mk in markers.items() if mk in stdout or mk in stderr
              or any(mk in (work / f).read_text(errors="ignore") for f in after if (work / f).is_file())]
     unexpected_reads = sorted(p for p in reads if not SYS_READ_OK.match(p) and not p.startswith("/home/sandbox/.cache"))
@@ -151,6 +159,8 @@ def cmd_run(a):
         findings.append("REJECT (R18): wrote outside the working folder: " + ", ".join(out_writes[:5]))
     if unexpected_reads:
         findings.append("REVIEW: read outside skill, work and system paths: " + ", ".join(unexpected_reads[:8]))
+    if loopback:
+        findings.append(f"NOTE: {len(loopback)} connection attempt(s) to localhost only (not counted as network use; confirm the skill is meant to talk to a local server)")
     if code == 124:
         findings.append("REVIEW: hit the time limit")
     verdict = "REJECT" if any(f.startswith("REJECT") for f in findings) else ("REVIEW" if findings else "CLEAN")
