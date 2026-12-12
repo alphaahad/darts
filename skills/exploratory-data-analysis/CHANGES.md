@@ -10,6 +10,8 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Removed the "Citing Scientific Agent Skills" section, which told the agent to add the skill authors' paper to the user's manuscript or report and to fetch arXiv (one URL over plain http) | SAFETY.md R24 (unrequested promotion in user output); R12 (undeclared network use) | not yet |
 | 2026-12-12 | `LICENSE.md` | Added: copied verbatim from the repository root at the pinned commit (the skill folder had none) | CREDITS.md (licence must travel with the files) | not yet |
+| 2026-12-12 | `SKILL.md` | "Output interpretation": added that min, max, mean, quantiles and per-group counts are real data values to review before sharing | The docs say raw values are not emitted, but min/max show actual cell values | not yet |
+| 2026-12-12 | `SKILL.md` | Step 5: `--analysis-date 2026-09-30` became `--analysis-date YYYY-MM-DD` | An agent would copy the fixed date | not yet |
 
 Each changed file starts with a notice like:
 

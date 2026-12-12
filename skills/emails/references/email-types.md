@@ -1,5 +1,7 @@
 # Email Types Reference
 
+*Modified by Skilling, 2026-12-12: marked the pricing-update notice period as typical, not a legal minimum. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/emails/references/email-types.md*
+
 A comprehensive guide to lifecycle and campaign emails. Use this as an audit checklist and implementation reference.
 
 ## Contents
@@ -460,7 +462,7 @@ A comprehensive guide to lifecycle and campaign emails. Use this as an audit che
 **Format**: Single email (or sequence for major changes)
 
 **Timeline**:
-- Announce 30-60 days before change
+- Typical, not a legal minimum (check the contract and local consumer law): announce 30-60 days before change
 - Reminder 14 days before
 - Final notice 7 days before
 

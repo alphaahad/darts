@@ -6,6 +6,9 @@
 
 The original author has not reviewed or approved these changes unless stated below.
 
-No changes to the author's files.
+| Date | Files | What changed | Why | Offered upstream |
+|---|---|---|---|---|
+| 2026-12-12 | `SKILL.md` | Added to Important Reminders: for health, legal, money or safety topics, do not simplify away warnings or limits; say when to ask a professional | Ruthless simplification can mislead on those topics | Not yet |
+| 2026-12-12 | `source.json` | Completed the cut-off `description` | Metadata fix | n/a |
 
 Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none).

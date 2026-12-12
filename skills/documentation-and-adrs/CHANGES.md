@@ -8,7 +8,8 @@ The original author has not reviewed or approved these changes unless stated bel
 
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
-| 2026-12-12 | `SKILL.md` | `git fetch --unshallow` now runs only after the user says yes; otherwise the answer is 'can't tell' | It contacts the user's git remote and downloads history, so it needs per-action confirmation | Not yet |
+| 2026-12-12 | `SKILL.md` | The agent no longer runs `git fetch --unshallow`; when the shallow boundary cuts the pair it answers "can't tell" and tells the user they can run it themselves, then re-run the check (replaces the earlier ask-then-run wording) | The agent running it is network use to an unknown remote, which Class B cannot declare | Not yet |
+| 2026-12-12 | `SKILL.md` | Agent instruction files (CLAUDE.md etc.): changes are proposed to the user, not made unasked; checklist item reworded to match | Checklist G, R14 | Not yet |
 
 Each changed file also starts with a notice like:
 

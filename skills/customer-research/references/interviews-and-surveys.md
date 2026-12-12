@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: casual tone no longer means hiding the research purpose; consent and recording are disclosed. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/customer-research/references/interviews-and-surveys.md*
+
 # Customer Research — Interviews & Surveys (Primary Research)
 
 Going to the source. Mode 2 mines what customers already said in public; this is Mode 3 — you *ask*. Customer research is your marketing cheat code, and the highest-signal version is talking to customers directly.
@@ -14,6 +16,8 @@ Three primary-research pillars, best used together:
 > The first rule of customer research: you do not talk about customer research.
 
 Keep it casual. The moment a customer thinks they're in "a research study" they perform — they give you the polished, socially-acceptable answer instead of the real one. Frame calls as a chat, not an interview. Don't lead. Don't pitch. Don't defend the product. You're there to listen and learn how they actually think, talk, and decide.
+
+Casual is about tone, not about hiding the purpose: still tell people who you are, why you are talking to them and how their answers (and any recording) will be used. See 'Consent and recording' in SKILL.md.
 
 **Prove yourself wrong, not right.** The point of research is not validation — it's disconfirmation. Go in trying to *break* your assumptions, not confirm them. If you only look for evidence you're right, you'll find it, and it'll be worthless.
 
@@ -83,7 +87,7 @@ Thanks either way,
 Notes:
 - "No pitch, no agenda" and "what's annoying" signal you actually want the truth.
 - One clear ask, two concrete time options, a booking link. Remove friction.
-- Never say "customer research study."
+- Avoid formal "research study" framing, but be honest about why you are asking.
 
 ---
 

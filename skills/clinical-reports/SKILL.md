@@ -9,7 +9,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv) the open-ended web check from the compatibility line, and noted that output paths must stay inside the working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports
+> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv), the open-ended web check from the compatibility line, and two other lines that told the agent to fetch the web; confined input and output paths to the working folder; labelled US-only privacy and laboratory rules as US. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports
 
 # Clinical Reports
 
@@ -31,7 +31,7 @@ Never:
 - use real PHI in examples, assets, tests, prompts, logs, or external services;
 - send report inputs, manifests, source locators, or clinical content to an external model, image service, API, or another skill.
 
-Public official guidance may be retrieved separately using only public URLs or generic topic queries; include no patient or unpublished study details.
+Do not browse or fetch web pages. The qualified reviewer checks current public guidance using references/sources.md; never put patient or unpublished study details in any query.
 
 All generated artifacts must remain visibly marked:
 
@@ -62,7 +62,7 @@ Do not accept raw free-text patient records when a structured source-fact manife
 | Case report for publication | CARE 2013 checklist and 2017 explanation | Publication consent, privacy, journal policy, and clinical accuracy require human verification |
 | Radiology draft scaffold | ACR 2025 communication practice parameter plus modality-specific ACR material | A qualified radiologist authors findings/impression and handles nonroutine communication |
 | Pathology draft scaffold | Current specimen-specific CAP Cancer Protocol, if applicable | A qualified pathologist selects the protocol/version and authors diagnosis |
-| Laboratory draft scaffold | 42 CFR 493.1291 and laboratory policy | The performing laboratory controls results, reference intervals, corrections, and release |
+| Laboratory draft scaffold | 42 CFR 493.1291 (US CLIA) and laboratory policy | The performing laboratory controls results, reference intervals, corrections, and release |
 | Randomized-trial results report | CONSORT 2025 plus every applicable current extension | CONSORT is reporting guidance, not a conduct or submission standard |
 | Randomized-trial protocol report | SPIRIT 2025 plus applicable extensions | SPIRIT is for protocols, not results or CSRs |
 | Clinical Study Report | ICH E3 plus E3 Q&A; consider ICH E6(R3) and regional requirements | E3 is adaptable guidance, not a rigid universal template |
@@ -71,7 +71,7 @@ Do not accept raw free-text patient records when a structured source-fact manife
 | Aggregate safety presentation | Protocol/SAP, ICH E3, CONSORT Harms, and applicable FDA/ICH guidance | Aggregate tables never determine individual-case reportability |
 | Aggregate research summary | Study-design-specific reporting guideline and source protocol/SAP | State population, estimand, denominator, missingness, and limitations exactly as verified |
 
-Read `references/report_type_routing.md` before choosing a route. Use the dated primary-source ledger in `references/sources.md`; check the live official source when requirements could have changed.
+Read `references/report_type_routing.md` before choosing a route. Use the dated primary-source ledger in `references/sources.md`; tell the user which entries the qualified reviewer must check against the live official source, because requirements may have changed after 2026-09-30.
 
 ## Safe Drafting Workflow
 
@@ -117,7 +117,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_trial_report.py \
   ./trial-report-manifest.json
 ```
 
-Output paths (`-o` / `--output`) must resolve inside the current working folder; the scripts refuse anything outside it (including `..` escapes and symlinks that lead out).
+Input and output paths (`-o` / `--output`) must resolve inside the current working folder; the scripts refuse anything outside it (including `..` escapes and symlinks that lead out).
 
 Aggregate adverse-event table:
 
@@ -209,6 +209,7 @@ Read `references/privacy_and_deidentification.md`.
 - Expert Determination must be performed and documented by an appropriately qualified expert.
 - A checklist or pattern scan cannot establish de-identification or HIPAA compliance.
 - Rare conditions, small cells, dates, free text, images, metadata, and combinations of quasi-identifiers can retain re-identification risk.
+- These are US (HIPAA) methods. Elsewhere, e.g. under EU/UK GDPR, other rules decide whether data is anonymous; Safe-Harbor-style data may still be personal data. The privacy reviewer applies the law that governs the data.
 
 ## Assets
 

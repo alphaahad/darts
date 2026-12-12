@@ -3,6 +3,8 @@ name: code-review-and-quality
 description: Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.
 ---
 
+*Modified by Skilling, 2026-12-12: the mutation step now needs the user's agreement and a clean or scratch copy, and the review step asks before running code from outside contributors. Original: https://github.com/addyosmani/agent-skills*
+
 # Code Review and Quality
 
 ## Overview
@@ -161,7 +163,7 @@ Tests reveal intent and coverage:
 - Would the tests catch a regression if the code changed?
 ```
 
-Answer the last question by experiment, not by reading. Invert one condition the change adds (drop a negation, swap `&&` for `||`), run the suite, then restore the file from a copy. A mutation that stays green is a finding: name the test case that is missing. For a project-wide mutation score, see `constraint-driven-development`.
+Answer the last question by experiment, not by reading. With the user's agreement, and on a clean checkout or a scratch copy, invert one condition the change adds (drop a negation, swap `&&` for `||`), run the suite, then restore the file from a copy. Confirm the file is restored (`git diff` is empty) before continuing. A mutation that stays green is a finding: name the test case that is missing. For a project-wide mutation score, see `constraint-driven-development`.
 
 ### Step 3: Review the Implementation
 
@@ -205,6 +207,8 @@ Check the author's verification story:
 - Are there screenshots for UI changes?
 - Is there a before/after comparison?
 ```
+
+Running a change's tests executes its code. For a pull request from someone outside the team, ask the user before running anything from it.
 
 Before you run tests or probes yourself, confirm the checkout is clean and on the reviewed ref (`git status --short` is empty and `git rev-parse HEAD` matches the PR head), and name that ref in the review. A working copy can hold uncommitted edits from another session, so evidence from it may describe code that is not in the change.
 

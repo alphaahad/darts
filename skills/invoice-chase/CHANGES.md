@@ -15,6 +15,11 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `reference/shared-rules.md` (new) | Condensed the parts of the plugin's shared files this skill needs (untrusted content, mailbox ownership, connector neutrality, currency, Airwallex call shapes, owner voice, page style), read at the pinned commit; dropped the rules that store answers or voice profiles between sessions | Self-contained skill without persistent storage (R9, R14); credited to the original files | Not yet |
 | 2026-12-12 | `SKILL.md` | Removed the 'build-connector'/Zapier expansion and the offers of other plugin skills that are not bundled | Undeclared capabilities (section 5) | Not yet |
 | 2026-12-12 | `reference/gotchas.md` | The PayPal-to-draft fallback applies only to recipients the owner approved earlier | SAFETY.md R21 | Not yet |
+| 2026-12-12 | `SKILL.md` | Declaring an earlier gate that was not recorded: creating a Notion page or Canva Doc now needs a named destination and the owner's yes (never overwrites an existing page) | Writes to the owner's account need confirmation | Not yet |
+| 2026-12-12 | `reference/gotchas.md` | Internal/test-account check now flags (does not drop) customers on the owner's business domain and names containing Test/Internal/Demo, lists them for the owner to confirm, and skips the domain check for public mail domains | An owner on gmail.com would silently lose every gmail.com customer | Not yet |
+| 2026-12-12 | `SKILL.md` | Approval gates: no late fees, interest, credit holds, collection-agency or legal-action wording unless the owner supplies it; suggest an accountant or lawyer | Nothing stopped a firm draft inventing statutory penalties; rules differ by country (R23) | Not yet |
+| 2026-12-12 | `reference/tone-matching.md`, `SKILL.md` | "QuickBooks payment history" became "the connected ledger's payment history"; subject lines use `[currency code] [amount]` instead of `$[amount]`; occasionally-late band reads "more than 25% and up to 50%" | Correct for owners not on QuickBooks or USD; at exactly 25% a customer matched two tiers | Not yet |
+| 2026-12-12 | `source.json` | `capabilities.filesystem.write` set to `working-folder` | The skill can write DOCX or markdown output | n/a |
 
 Each changed file starts with a notice like:
 

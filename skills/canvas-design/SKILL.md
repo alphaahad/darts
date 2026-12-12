@@ -4,7 +4,7 @@ description: Create beautiful visual art in .png and .pdf documents using design
 license: Complete terms in LICENSE.txt
 ---
 
-> Modified by Skilling, 2026-12-12: the user's input now guides the work, fonts come only from `./canvas-fonts` (no downloads), an invented user quote was removed, and the Instrument Serif fonts (no licence text) were dropped. Original: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design
+> Modified by Skilling, 2026-12-12: the user's input now guides the work, fonts come only from `./canvas-fonts` (no downloads), an invented user quote was removed, the Instrument Serif fonts (no licence text) were dropped, and rendering is limited to already-installed local libraries with no installs. Original: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design
 
 These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.
 
@@ -110,6 +110,8 @@ To create museum or magazine quality work, use the design philosophy as the foun
 **Text as a contextual element**: Text is always minimal and visual-first, but let context guide whether that means whisper-quiet labels or bold typographic gestures. A punk venue poster might have larger, more aggressive type than a minimalist ceramics studio identity. Most of the time, font should be thin. All use of fonts must be design-forward and prioritize visual communication. Regardless of text scale, nothing falls off the page and nothing overlaps. Every element must be contained within the canvas boundaries with proper margins. Check carefully that all text, graphics, and visual elements have breathing room and clear separation. This is non-negotiable for professional execution. **IMPORTANT: Use different fonts if writing text. Search the `./canvas-fonts` directory. Regardless of approach, sophistication is non-negotiable.**
 
 Use the fonts provided in `./canvas-fonts` (or fonts already installed on the system); do not download fonts or other files. Get creative by making the typography actually part of the art itself -- if the art is abstract, bring the font onto the canvas, not typeset digitally.
+
+Render the canvas with a local script using libraries already installed (for example Python with Pillow or reportlab). Do not install packages or download anything without asking the user first.
 
 To push boundaries, follow design instinct/intuition while using the philosophy as a guiding principle. Embrace ultimate design freedom and choice. Push aesthetics and design to the frontier. 
 

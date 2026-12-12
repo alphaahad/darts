@@ -3,7 +3,7 @@ name: accessibility-engineering
 description: Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.
 ---
 
-> Modified by Skilling, 2026-12-12: audit tools must be pre-installed at the pinned versions (npx --no) or downloaded only after the user explicitly agrees; named the download domains; removed links to files outside this skill's folder. Original: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/SKILL.md
+> Modified by Skilling, 2026-12-12: audit tools must be pre-installed at the pinned versions (npx --no) or downloaded only after the user explicitly agrees; named the download domains (added googlechromelabs.github.io); added an install-with-lockfile note and an unpinned-chromedriver warning; softened a universal legal claim; removed links to files outside this skill's folder. Original: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/SKILL.md
 
 # Accessibility Engineering
 
@@ -31,7 +31,7 @@ For component construction, interaction patterns, and focus-management guidance,
 
 Execute accessibility checks in this order:
 
-**Prerequisite tools.** The audit uses `@axe-core/cli@4.13.0` and `pa11y@9.1.1` (with the browser and driver they use), already installed by the user, for example as pinned dev dependencies in the project. The commands below use `npx --no`, which runs only an installed copy and never downloads. If the tools are not installed, stop and ask the user before any download: say that it fetches the two packages from the npm registry (registry.npmjs.org) and a browser/driver binary (from storage.googleapis.com), and go ahead only if the user explicitly agrees. Audit only URLs or files the user named (usually a local development server).
+**Prerequisite tools.** The audit uses `@axe-core/cli@4.13.0` and `pa11y@9.1.1` (with the browser and driver they use), already installed by the user, for example as pinned dev dependencies in the project. The commands below use `npx --no`, which runs only an installed copy and never downloads. If the tools are not installed, stop and ask the user before any download: say that it fetches the two packages from the npm registry (registry.npmjs.org) and a browser/driver binary (from storage.googleapis.com and googlechromelabs.github.io), and go ahead only if the user explicitly agrees. Install them as exact dev dependencies with a lockfile (`npm install --save-dev --save-exact @axe-core/cli@4.13.0 pa11y@9.1.1`) and tell the user that @axe-core/cli pulls the latest chromedriver, which is not pinned. Audit only URLs or files the user named (usually a local development server).
 
 ```bash
 # axe-core rules through pinned @axe-core/cli (the axe-core package ships no CLI)
@@ -96,7 +96,7 @@ Apply the accessibility checklist (`references/shared/accessibility-checklist.md
 | "We'll fix a11y later" | Delayed remediation compounds across components and can create legal liability. Audit before shipping. |
 | "Automated tools caught everything" | Automated checks cannot prove keyboard or screen reader behavior. Manual testing is mandatory. |
 | "Screen reader users are a tiny minority" | Accessibility is a requirement, not a usage-share calculation. Keyboard navigation, captions, and clear structure also help users across contexts. |
-| "This is an internal tool, it doesn't need a11y" | Internal tools are subject to the same regulations. Disabled employees and contractors need access. |
+| "This is an internal tool, it doesn't need a11y" | Internal tools are often covered by the same laws and policies (employment and public-sector rules vary by country). Disabled employees and contractors need access. |
 | "I'll just use aria-label everywhere" | ARIA is a bridge, not a foundation. Semantic HTML first. Overusing ARIA creates maintenance burden and can make things worse. |
 | "The design system handles accessibility" | Design systems provide accessible primitives. How you compose them determines whether the result is accessible. |
 | "The audit passed axe-core, so we're done" | Pass axe-core as a smoke test, then test with screen readers and keyboard. A green lighthouse score is not a clean bill of health. |

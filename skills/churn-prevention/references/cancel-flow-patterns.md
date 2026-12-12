@@ -1,4 +1,4 @@
-> Modified by Skilling, 2026-12-12: removed the row recommending blocking self-serve cancellation; corrected the status of the FTC Click-to-Cancel rule (vacated July 2025). Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/churn-prevention/references/cancel-flow-patterns.md
+> Modified by Skilling, 2026-12-12: removed the row recommending blocking self-serve cancellation; the $500-$2,000 row now offers a CS conversation while self-serve cancel stays available; corrected the status of the FTC Click-to-Cancel rule (vacated July 2025). Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/churn-prevention/references/cancel-flow-patterns.md
 
 # Cancel Flow Patterns
 
@@ -58,7 +58,7 @@ Cancel button → Exit survey → Offer (or route to CS) → Confirm → Post-ca
 |-------------|-------------|
 | <$100/mo | Automated flow with offers |
 | $100-$500/mo | Automated + flag for CS follow-up |
-| $500-$2,000/mo | Route to CS before cancel completes |
+| $500-$2,000/mo | Offer a CS conversation before cancel completes; self-serve cancel stays available |
 | $2,000+/mo | Offer a CS call before cancel completes; self-serve cancel stays available |
 
 ---

@@ -1,5 +1,7 @@
 # Worked Example — Lease Decoder
 
+*Modified by Skilling, 2026-12-12: removed unsupported market-rate claims and added the Assumptions and gaps block SKILL.md requires. Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-decoders/skills/lease-decoder/references/worked-example.md*
+
 ## The brief
 
 Maya, moving to Austin for a new job, pastes a 14-page lease for a $1,850/mo one-bedroom: 12-month term, $1,850 deposit, and asks "is this normal? I need to sign by Friday." She mentions she might get transferred again within the year.
@@ -8,7 +10,7 @@ Maya, moving to Austin for a new job, pastes a 14-page lease for a $1,850/mo one
 
 ### Lease Decode: 2200 Rio Vista Apt 4B
 
-**1. The one-paragraph verdict** — **Negotiate first.** The rent and deposit are market-normal, but §14 auto-renews you into a *full second year* unless you give 60 days' notice, and §9's early-termination fee (two months' rent + forfeited deposit ≈ **$5,550**) is exactly the clause that will hurt someone who may transfer. Two asks fix most of it.
+**1. The one-paragraph verdict** — **Negotiate first.** The rent and deposit amounts are not the problem here, but §14 auto-renews you into a *full second year* unless you give 60 days' notice, and §9's early-termination fee (two months' rent + forfeited deposit ≈ **$5,550**) is exactly the clause that will hurt someone who may transfer. Two asks fix most of it.
 
 **2. Clause-by-clause decode**
 
@@ -30,7 +32,12 @@ Maya, moving to Austin for a new job, pastes a 14-page lease for a $1,850/mo one
 
 **5. Questions to ask before signing** — 1) "Will you replace §9 with a re-rental clause? I may be transferred." 2) "Can renewal be month-to-month after year one?" 3) "What was deducted from the last tenant's deposit?" 4) "Is the 60-day notice window calendar-tracked anywhere you send reminders?"
 
-**6. What's negotiable** — Early-termination terms (routinely amended for corporate transfers), auto-renewal → month-to-month, the word "professional" in cleaning clauses. The rent itself, mid-market at $1,850, probably isn't.
+**6. What's negotiable** — Early-termination terms (routinely amended for corporate transfers), auto-renewal → month-to-month, the word "professional" in cleaning clauses. The rent itself is less likely to move.
+
+**Assumptions and gaps**
+- Assumed Texas law applies (Austin); not checked.
+- No market rent data was supplied, so the rent was not compared with the local market.
+- Pages and clauses not quoted above were not reviewed.
 
 *"This is a plain-language reading, not legal/financial advice — laws vary by jurisdiction; confirm anything load-bearing with a qualified professional."*
 

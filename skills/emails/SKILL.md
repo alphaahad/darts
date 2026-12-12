@@ -1,11 +1,11 @@
 ---
 name: emails
-description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, see cold-email. For in-app onboarding, see onboarding. For texts, see sms."
+description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, see cold-email. For in-app onboarding, see onboarding (if available). For texts, see sms (if available)."
 metadata:
   version: 2.2.4
 ---
 
-> Modified by Skilling, 2026-12-12: author's main-branch tool guides marked as links for the user only; removed an unexplained diamond marker from one tool listing and stated that listed tools are examples, not endorsements. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/emails
+> Modified by Skilling, 2026-12-12: author's main-branch tool guides marked as links for the user only; removed an unexplained diamond marker from one tool listing and stated that listed tools are examples, not endorsements; added a drafts-only rule for connected email tools, a consent and unsubscribe principle, and "if available" for sibling skills not in the collection. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/emails
 
 # Email Sequence Design
 
@@ -79,6 +79,9 @@ Within a sequence, each email brings something the one before didn't. A proof po
 - Every email moves them somewhere
 - Links should do something useful
 - Make next steps obvious
+
+### 5. Consent and Compliance
+- Send marketing email only to people who opted in where the law requires it, and include a working unsubscribe link and the sender's identity. Rules vary by country (for example CAN-SPAM, GDPR/PECR, CASL), so check local rules.
 
 ---
 
@@ -340,6 +343,8 @@ What to measure and benchmarks
 
 ## Tool Integrations
 
+This skill drafts. Do not create, schedule, activate or send any email, campaign or sequence in a connected email tool without showing it to the user and getting an explicit yes for that action.
+
 ### Gmail Third-Party Send As Migration
 
 **Checked December 6, 2026:** [Google ends third-party "Send as" in January 2027](https://support.google.com/mail/answer/22370). Check whether any sequence depends on personal Gmail sending as a non-Google address. Google-hosted Gmail-to-Gmail identities and Workspace Send as remain supported. A sequence sent directly by an ESP through its own authenticated domain is outside this Gmail feature change.
@@ -366,10 +371,10 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **lead-magnets**: For planning lead magnets that feed into nurture sequences
+- **lead-magnets** (if available): For planning lead magnets that feed into nurture sequences
 - **churn-prevention**: For cancel flows, save offers, and dunning strategy (email supports this)
-- **onboarding**: For in-app onboarding (email supports this)
+- **onboarding** (if available): For in-app onboarding (email supports this)
 - **copywriting**: For landing pages emails link to
 - **ab-testing**: For testing email elements
-- **popups**: For email capture popups
-- **revops**: For lifecycle stages that trigger email sequences
+- **popups** (if available): For email capture popups
+- **revops** (if available): For lifecycle stages that trigger email sequences

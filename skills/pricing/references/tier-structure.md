@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: softened an unsourced trial-conversion statistic. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/pricing*
+
 # Tier Structure and Packaging
 
 ## Contents
@@ -171,7 +173,7 @@ Different customers have different:
 - Credit card optional vs. required trade-off
 
 **Credit card upfront:**
-- Higher trial-to-paid conversion (40-50% vs. 15-25%)
+- Higher trial-to-paid conversion (often reported as markedly higher; figures vary widely)
 - Lower trial volume
 - Better qualified leads
 

@@ -38,7 +38,7 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
+  "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
   "content_sha256": "073ffedd196abd9b04bd3391c9768db71f8ac50c9ef84564235238a4e86b39c2",
@@ -47,7 +47,7 @@
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
-      "write": "none"
+      "write": "working-folder"
     },
     "network": [],
     "credentials": [],

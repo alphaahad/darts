@@ -3,7 +3,7 @@ name: "toolbox-talk-generator"
 description: "Write short safety toolbox talks for construction crews, based on the day's work, the weather and recent incidents or near misses. Produces a talk script with hazards, controls, key points and discussion questions, plus an optional blank attendance list."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the embedded Python code (it was not needed, had bugs, and made the skill Class B), removed an unsourced statistic, corrected the description to what the skill actually produces, labelled the regulatory thresholds as US OSHA examples with corrected wording, and removed the OpenClaw files `claw.json` and `instructions.md`. Original: https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/tree/410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8/3_DDC_Insights/Safety-Quality/toolbox-talk-generator*
+*Modified by Skilling, 2026-12-12: removed the embedded Python code (it was not needed, had bugs, and made the skill Class B), removed an unsourced statistic, corrected the description to what the skill actually produces, labelled the regulatory thresholds as US OSHA examples with corrected wording, removed the OpenClaw files `claw.json` and `instructions.md`, removed the `homepage` and OpenClaw `metadata` lines (author website link, python3 requirement) from the frontmatter, and made the disclaimer an instruction to relay it to the user. Original: https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction/tree/410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8/3_DDC_Insights/Safety-Quality/toolbox-talk-generator*
 
 # Toolbox Talk Generator
 
@@ -11,7 +11,7 @@ description: "Write short safety toolbox talks for construction crews, based on 
 
 Write a short (about 10 minute) safety toolbox talk that fits what the crew is doing today. Use the day's work, the weather, the season and any recent incidents or near misses to choose the topic, then write the talk in plain, direct language.
 
-This is general safety information, not a substitute for your site safety plan, your safety officer, or the law where you work. The figures below are examples from US OSHA rules. Check your own country's regulations and your site safety plan, and have a competent person approve the talk before it is used.
+Tell the user that this is general safety information, not a substitute for their site safety plan, their safety officer, or the law where they work, and that a competent person should approve the talk before it is used. The figures below are examples from US OSHA rules; the user should check their own country's regulations and their site safety plan.
 
 ## What to ask the user for
 

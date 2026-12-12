@@ -1,7 +1,7 @@
 {
   "id": "security-and-hardening",
   "name": "Security and Hardening",
-  "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, ",
+  "description": "Hardens code against vulnerabilities: threat modelling, OWASP Top 10 controls, secrets, dependency and supply-chain checks, personal-data handling and LLM-feature risks. Use when building or auditing features that take untrusted input, handle authentication, sessions or personal data, or call third-party services.",
   "categories": {
     "primary": "engineering/security",
     "also": [],
@@ -37,7 +37,7 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
+  "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
   "content_sha256": "68ee40701df2dd7d04aed3a51c02038fe17d0eea1e4a457354498a4c790669ee",
@@ -46,7 +46,7 @@
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
-      "write": "none"
+      "write": "working-folder"
     },
     "network": [],
     "credentials": [],

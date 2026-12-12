@@ -1,5 +1,7 @@
 # Health Evidence Review: Output Template
 
+*Modified by Skilling, 2026-12-12: hypothesis heading no longer says "Most likely"; fixed a garbled disclaimer sentence (this note is not part of the template). Original: https://github.com/DrCatHicks/informed-patient/tree/3b8583a065a0c37374e84b12877/references/output-template.md*
+
 This is the exact structure for the output artifact described in the informed-patient skill. Fill in every section using the interview, search, and evaluation results, adapting depth to what the user provided. Use "Possible Explanations" for differential diagnosis questions or "Possible Scenarios" for confirmed diagnosis with progression/risk questions — include only the relevant one, not both.
 
 ```
@@ -45,7 +47,7 @@ Generated: [date]
 
 ## Possible Explanations
 
-### Hypothesis 1: [Most likely / user's primary concern]
+### Hypothesis 1: [The user's primary concern]
 - How well it explains my symptoms:
 - What it doesn't explain:
 - What would confirm it:
@@ -79,7 +81,7 @@ Generated: [date]
 [Any specific studies, claims, or information the user wanted to evaluate, with plain-language quality assessment]
 
 ## How Clinicians Classify Conditions: what we explored
-[Include only if `references/classification-criteria.md` was consulted. For each framework: its name, what it classifies, a link to the source retrieved, and whether it is disputed or in parallel use. If no agreed criteria exist, say so and name what diagnosis depends on instead. If the source is not freely accessible, say that. Close with: "This describes what clinicians might typically use to evaluate whether a symptom picture like this one fits a certain classification criteria. Individual cases can always differ from the classification critera. does not mean the classification applies to you, and should not be taken as proof that it does. It is also possible for clinical practice to differ from what this tool was able to access in published research. How well a classification criteria might fit your case is a question for your clinician."]
+[Include only if `references/classification-criteria.md` was consulted. For each framework: its name, what it classifies, a link to the source retrieved, and whether it is disputed or in parallel use. If no agreed criteria exist, say so and name what diagnosis depends on instead. If the source is not freely accessible, say that. Close with: "This describes what clinicians might typically use to evaluate whether a symptom picture like this one fits a certain classification criteria. Individual cases can always differ from the classification criteria. This does not mean the classification applies to you, and should not be taken as proof that it does. It is also possible for clinical practice to differ from what this tool was able to access in published research. How well a classification criteria might fit your case is a question for your clinician."]
 
 ## Red Flags to Be Aware Of
 [1-3 relevant flags with plain-language explanation and suggested actions]

@@ -15,6 +15,11 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `references/listening.md` | Removed links to files outside the skill folder (`../../../tools/REGISTRY.md`, `../../../tools/integrations/mentiondrop.md`) | SAFETY.md R9 | not yet |
 | 2026-12-12 | `SKILL.md` | Scheduling through a connected tool: the user approves each post before it is scheduled | SAFETY.md R21 | not yet |
 | 2026-12-12 | `LICENSE` | Added: copied verbatim from the repository root at the pinned commit (the skill folder had none) | CREDITS.md (licence must travel with the files) | not yet |
+| 2026-12-12 | `SKILL.md`, `references/short-form-video.md` | Removed the "Check the tools registry" sentence (an unpinned, mutable file on an undeclared domain) and the dangling `tools/REGISTRY.md` reference | SAFETY.md R4, R12 | not yet |
+| 2026-12-12 | `references/platforms.md` | The influencer-marketing link is now plain text (it was an unpinned link to another skill) | SAFETY.md R4 | not yet |
+| 2026-12-12 | `SKILL.md`, `references/platforms.md` | Unsourced statistics replaced ("Captions increase watch time by 25-40%" and "Reels get 2x reach of static posts"); best-time lists marked as rough starting points to test | Honesty (unsourced claims) | not yet |
+| 2026-12-12 | `references/reverse-engineering.md`, `references/post-templates.md` | Added a line that SKILL.md's "No AI Tells" rules override the examples here (broetry, engagement bait and manufactured-vulnerability examples) | The skill contradicted its own rules | not yet |
+| 2026-12-12 | `references/reverse-engineering.md` | Step "SCRAPE" renamed "COLLECT"; "500-1000+ posts" replaced by a sample the user collects or exports; the checklist item matches; the "$50K" hook example is labelled hypothetical | Conflicted with the skill's own no-scraping rule; honesty | not yet |
 
 Each changed file starts with a notice like:
 

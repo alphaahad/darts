@@ -10,6 +10,7 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md`, `references/playbook.md`, `references/vocabulary.md` | Added a note that the food-safety temperatures are US (FDA Food Code / ServSafe) values and to follow the local food code | Region-specific rules should not read as universal | Not yet |
 | 2026-12-12 | `SKILL.md` | Clarified that the 3-minute rest for whole-muscle cuts comes from USDA consumer guidance | Accuracy | Not yet |
+| 2026-12-12 | `SKILL.md` | Ground meat 155°F hold time 15 sec -> 17 sec | Current FDA Food Code 3-401.11 and ServSafe value | Not yet |
 
 Each changed file starts with a notice like:
 

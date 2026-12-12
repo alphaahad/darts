@@ -1,4 +1,4 @@
-*Modified by Skilling, 2026-12-12: corrected the retention wording to "device lifetime, not less than 2 years from release". Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/skills/quality-documentation-manager/references/document-control-procedures.md*
+*Modified by Skilling, 2026-12-12: corrected the retention wording to "device lifetime, not less than 2 years from release" (including the Quality Records row). Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/skills/quality-documentation-manager/references/document-control-procedures.md*
 
 # Document Control Procedures
 
@@ -271,7 +271,7 @@ Revision: [Revision Number]
 | Device Master Record (DMR) | Device lifetime, not less than 2 years from release | ISO 13485 §4.2.3/§4.2.5 (legacy QSR 820.181, historical) |
 | Device History Record (DHR) | Device lifetime, not less than 2 years from release | ISO 13485 §4.2.5 (legacy QSR 820.184, historical) |
 | Design History File (DHF) | Device lifetime, not less than 2 years from release | ISO 13485 §7.3.10/§4.2.5 (legacy QSR 820.30, historical) |
-| Quality Records | 2 years beyond device discontinuation | ISO 13485 §4.2.5 |
+| Quality Records | Device lifetime, not less than 2 years from release | ISO 13485 §4.2.5 |
 | Training Records | Duration of employment + 3 years | Best practice |
 | Audit Records | 7 years | Best practice |
 | Complaint Records | Device lifetime, not less than 2 years from release | ISO 13485 §8.2.2/§4.2.5 + 21 CFR 820.35(b) (legacy QSR 820.198, historical) |

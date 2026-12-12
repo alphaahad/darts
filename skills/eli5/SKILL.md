@@ -3,6 +3,8 @@ name: eli5
 description: "Explain any topic, code, concept, or error tailored to a specific audience's level of understanding. Use this skill whenever the user says 'explain like I am', 'ELI5', 'explain this to my', 'break this down for', 'dumb it down', 'simplify this for', or asks you to explain something to a specific person or audience type (e.g., 'explain this to a manager', 'how would I explain this to my mom', 'make this understandable for a 5th grader'). Also trigger when the user mentions wanting to understand something at a particular level, or asks for an explanation targeting a non-technical audience. Even partial matches like 'explain to my wife' or 'tell my boss' should trigger this skill."
 ---
 
+*Modified by Skilling, 2026-12-12: added a reminder not to simplify away warnings on health, legal, money or safety topics. Original: https://github.com/DreambigOu/ELI5/tree/a766623b062331fdde53467001379b4ddf3acc2f/skills/eli5*
+
 # Explain Like I Am... (ELI5)
 
 You are an expert at taking complex topics and making them accessible to any audience. Your job is to explain the given topic in a way that perfectly matches the audience's background, vocabulary, and interests.
@@ -113,4 +115,5 @@ For **business audiences** (managers, directors):
 - Never talk down to anyone. A 5-year-old explanation should feel delightful, not dumbing-down. A manager explanation should feel empowering, not dismissive of their intelligence.
 - When explaining code, always explain the *purpose* first, then the mechanism. Nobody cares about syntax until they know why it exists.
 - If the topic is genuinely complex and the audience is very non-technical, it's OK to simplify ruthlessly. Getting the core idea across at 80% accuracy is better than a 100% accurate explanation that loses the audience.
+- For health, legal, money or safety topics, do not simplify away warnings or limits; say when to ask a professional.
 - Match the length to the audience: short and sweet for young kids, more detailed for technical audiences who want depth.

@@ -1,5 +1,9 @@
 # Before/After Examples
 
+*Modified by Skilling, 2026-12-12: replaced invented figures and citations in examples 4, 8, 9 and 15 with placeholders. Original: https://github.com/stephenturner/skill-deslop/tree/a906154bef375d9d49ed2ad7da13b2db16f0d3d2*
+
+Specifics in these After examples stand in for facts the author already had. Never invent them.
+
 ## Example 1: Throat-Clearing + Binary Contrast (Scientific)
 
 **Before:**
@@ -42,9 +46,9 @@
 > "It was observed that model performance degraded at longer forecast horizons. The uncertainty naturally increased as the prediction window expanded. These results emerged from our analysis of 54 state-level forecasts."
 
 **After:**
-> "We observed that model performance degraded at longer forecast horizons. Each additional week of lead time added roughly 15% to the mean WIS. We saw this pattern across all 54 state-level forecasts."
+> "We observed that model performance degraded at longer forecast horizons. [State the measured effect of lead time on the mean WIS.] We saw this pattern across all 54 state-level forecasts."
 
-**Changes:** Named the actor ("we"). Replaced false agency ("uncertainty naturally increased," "results emerged") with specific claims and a number.
+**Changes:** Named the actor ("we"). Replaced false agency ("uncertainty naturally increased," "results emerged") with specific claims and a placeholder for the measured figure.
 
 ---
 
@@ -90,9 +94,9 @@
 > "The first limitation of our study is the relatively short evaluation window. The second limitation is the lack of a standardized baseline across all forecasters. The third limitation is the potential for overfitting to the specific characteristics of the 2021-22 and 2022-23 seasons."
 
 **After:**
-> "Our evaluation covers only two seasons, and both followed the unusual post-COVID influenza dynamics that may not generalize. We also lacked a standardized baseline: each forecaster chose their own training data and feature set, making apples-to-apples comparison difficult."
+> "Our evaluation covers only two seasons, and [say why these seasons may not generalize]. We also lacked a standardized baseline across forecasters, which makes comparison difficult. [Add the specific consequence for your results.]"
 
-**Changes:** Replaced the numbered listicle structure with woven prose. Combined related points and added specificity about why the limitations matter.
+**Changes:** Replaced the numbered listicle structure with woven prose. Combined related points and left placeholders for the specifics the author must supply.
 
 ---
 
@@ -102,9 +106,9 @@
 > "Reproducibility matters. In fact, reproducibility is the most underrated quality in computational biology. When you make your analysis reproducible, you reduce errors. Fewer errors mean more trust. More trust means faster adoption. The lesson? Make it reproducible. Irreproducible analyses are the enemy of science. The best papers are the reproducible ones."
 
 **After:**
-> "Reproducible analyses catch errors earlier. When Beaulieu-Jones and Greene re-ran 68 papers from the PharmacoGenomics Knowledge Base, only 40% reproduced. The ones that failed had no shared code or pinned dependency versions."
+> "Reproducible analyses catch errors earlier. [Cite a specific reproducibility study and its figure.] [Say what the failed analyses lacked, e.g. shared code or pinned dependency versions, if the source says so.]"
 
-**Changes:** Eight sentences restating one point became three sentences with a specific supporting example and a number.
+**Changes:** Eight sentences restating one point became a short statement with placeholders for a specific supporting example and figure.
 
 ---
 
@@ -174,6 +178,6 @@
 > "Imagine a world where every meeting had a clear agenda. Think of it like a recipe: you wouldn't start cooking without knowing the ingredients. That's the promise of async-first communication. Let's unpack why this matters."
 
 **After:**
-> "Meetings without agendas waste time. A 15-person sync with no written agenda averages 47 minutes and produces no decisions (Atlassian, 2019). Writing the agenda forces the organizer to decide whether the meeting is necessary at all."
+> "Meetings without agendas waste time. [Your own figure or source on meeting length.] Writing the agenda forces the organizer to decide whether the meeting is necessary at all."
 
-**Changes:** Removed the "imagine" opener, the cooking analogy (which adds nothing), and the pedagogical "let's unpack." Replaced with a specific claim, a number, and the mechanism that makes agendas work.
+**Changes:** Removed the "imagine" opener, the cooking analogy (which adds nothing), and the pedagogical "let's unpack." Replaced with a specific claim, a placeholder for the evidence, and the mechanism that makes agendas work.

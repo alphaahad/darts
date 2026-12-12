@@ -3,7 +3,7 @@ name: whats-for-dinner
 description: "Decide what to cook tonight from what you already have and how much time/energy you've got — no shopping trip, no recipe rabbit hole. Use when asked what should I make for dinner, what can I cook with what's in my fridge, quick dinner ideas, or I don't know what to eat. Produces 3 doable options ranked by effort with a quick method for each, honest substitutions, and a 'need one thing' flag if a near-miss is worth a corner-shop run — respecting diets and dislikes."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the author's promotional link; added a food-safety quality check. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-kitchen/skills/whats-for-dinner*
+*Modified by Skilling, 2026-12-12: removed the author's promotional link; added a food-safety quality check and a packaged-ingredient allergen label reminder. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-kitchen/skills/whats-for-dinner*
 
 # What's for Dinner
 
@@ -52,6 +52,7 @@ Uses: … · Method: 1) … 2) … 3) … · Sub: [if missing X, use Y]
 - [ ] Substitutions are offered for likely-missing items
 - [ ] Method is concise steps with rough times — not a narrative
 - [ ] Food safety: if the user is unsure an ingredient is still fresh, say so plainly ("if in doubt, throw it out") and do not build a dish around it
+- [ ] If someone has an allergy, remind them to check the labels of packaged ingredients (stock, sauces, spice mixes) for hidden allergens and cross-contamination warnings
 
 ## Anti-Patterns
 - **Recipes that assume a shopping trip** for half the ingredients.

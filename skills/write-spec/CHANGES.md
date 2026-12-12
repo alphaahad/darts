@@ -9,6 +9,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Replaced the link to ../../CONNECTORS.md (outside the folder) with a short note on the optional read-only project-tracker, knowledge-base and design connectors | SAFETY.md R9 and section 5 | Not yet |
+| 2026-12-12 | `SKILL.md` | Changed the example acceptance criterion 'SSO login links to existing account if email matches' to link only when the identity provider has verified the email and the organisation's domain is verified | The original example models a known account-takeover pattern that PMs copy into real specs | Not yet |
 
 Each changed file starts with a notice like:
 

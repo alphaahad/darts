@@ -4,7 +4,7 @@ description: "Plan and reconcile a shop stock take: the count method, zones and 
 version: 1.0.0
 ---
 
-*Modified by Skilling, 2026-12-12: removed the author's web-runner link. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-retail-shopfloor/skills/stock-take-plan*
+*Modified by Skilling, 2026-12-12: removed the author's web-runner link; replaced an unsourced claim about the share of process errors with a list of process errors to rule out first. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-retail-shopfloor/skills/stock-take-plan*
 
 # Stock Take Plan
 
@@ -85,7 +85,7 @@ Ask for these if not provided:
 - **Do not adjust the system before investigating large variances.**
 - **Do not report only net variance.** Overs hide unders.
 - **Do not count while deliveries are being put away.**
-- **Do not blame theft first.** Process errors are usually the larger share.
+- **Do not blame theft first.** Rule out process errors (unbooked deliveries, mis-scans, unit-of-measure mix-ups, misplaced stock) before assuming theft.
 
 ## Example Trigger Phrases
 

@@ -122,7 +122,7 @@
     {
       "id": 9,
       "prompt": "Someone replied to our cold email on LinkedIn saying 'interesting, what does this cost?' but our email sequence is still running. What should happen now?",
-      "expected_output": "Should load the reply handling and multichannel cadence references. Should stop every sequence for that contact on all channels immediately (a reply on any channel stops all channels), classify the reply as an information request, answer the pricing question briefly and honestly or give a range, then offer two meeting times plus a booking link as a fallback, using placeholders such as [two available times] and [booking link] or asking the sender, since no calendar or booking link was given. Should respond within minutes during business hours, log reply type, channel, sequence and step in the CRM, and keep a human sending this kind of reply unless an agent has proven accuracy.",
+      "expected_output": "Should load the reply handling and multichannel cadence references. Should stop every sequence for that contact on all channels immediately (a reply on any channel stops all channels), classify the reply as an information request, answer the pricing question briefly and honestly or give a range, then offer two meeting times plus a booking link as a fallback, using placeholders such as [two available times] and [booking link] or asking the sender, since no calendar or booking link was given. Should respond within minutes during business hours, log reply type, channel, sequence and step in the CRM.",
       "assertions": [
         "Stops the email sequence and all other channels for that contact",
         "Classifies it as an information request",

@@ -8,7 +8,7 @@ The original author has not reviewed or approved these changes unless stated bel
 
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
-| 2026-12-12 | `SKILL.md` | Frontmatter name set to `volunteer-scheduling`; the $33.49/hour volunteer-time value is now attributed to Independent Sector, marked US-only and dated, with a check-current note | Invalid skill name; unsourced country-specific figure (R19) | Not yet |
+| 2026-12-12 | `SKILL.md` | Frontmatter name set to `volunteer-scheduling`; the $33.49/hour volunteer-time value is now attributed to Independent Sector, marked US-only and dated (worded as the figure published in 2024), with a check-current note; `source.json` author name corrected to 'Matt Lindell' | Invalid skill name; unsourced country-specific figure (R19) | Not yet |
 
 Each changed file also starts with a notice like:
 

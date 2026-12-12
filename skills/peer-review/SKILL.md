@@ -9,7 +9,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv) and the self-issued security validation record from the bundle. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/peer-review
+> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv) and the self-issued security validation record from the bundle; a duplicated phrase in the closing note was fixed. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/peer-review
 
 # Peer Review
 
@@ -298,4 +298,4 @@ Full schemas and exit codes: `references/tool_reference.md`.
 - `assets/reporting_guidelines.json` — local selector catalog
 - `assets/review_scaffold_template.md` — private structured draft
 
-The source ledger is dated. For a later review, ask the user to recheck live primary sources and the target venue policy for a later review, without exposing confidential manuscript text in search queries.
+The source ledger is dated. For a later review, ask the user to recheck live primary sources and the target venue policy, without exposing confidential manuscript text in search queries.

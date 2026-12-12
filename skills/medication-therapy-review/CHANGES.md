@@ -10,6 +10,7 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Added a section for patient or carer users (no prescriber recommendations; prepare questions for a pharmacist or doctor); removed the author's promotional link | SAFETY.md R23 (regulated health field) and R24 | Not yet |
 | 2026-12-12 | `references/worked-example.md` | Reclassified the self-stopped statin as an adherence problem with a probably untreated indication, raised harm to moderate, and changed the action to asking the prescriber and a shared decision | The original example was clinically wrong and taught stopping supply without prescriber input (R23) | Not yet |
+| 2026-12-12 | `references/worked-example.md` | Reconciliation line now reads 10 actually taken plus 1 OTC; "Declined to stop the halved antihypertensive" reworded as preferring to stay on the halved dose until discussed with the GP | The count contradicted the brief, and no recommendation proposed stopping the antihypertensive | Not yet |
 
 Each changed file also starts with a notice like:
 

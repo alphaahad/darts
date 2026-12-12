@@ -305,7 +305,7 @@ For reminders:
 ## Volunteer Value Calculation
 
 Help organizations calculate volunteer value:
-- US only: Independent Sector publishes an estimated value of volunteer time each year (the 2024 figure was $33.49/hour). Check the current figure at independentsector.org, or use your own country's equivalent; do not present this figure as universal.
+- US only: Independent Sector publishes an estimated value of volunteer time each year (the figure Independent Sector published in 2024 was $33.49/hour). Check the current figure at independentsector.org, or use your own country's equivalent; do not present this figure as universal.
 - Multiply hours × rate
 - Use for grant reporting, annual reports
 

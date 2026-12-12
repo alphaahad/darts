@@ -1,7 +1,9 @@
+*Modified by Skilling, 2026-12-12: softened a claim that these practices separate funded proposals from others. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/research-grants/references/writing_principles.md*
+
 # Writing Principles for Competitive Proposals
 
-Framing, specificity, reviewer psychology, and readability — the practices that separate
-funded proposals from merely competent ones.
+Framing, specificity, reviewer psychology, and readability — practices that make
+proposals clearer to reviewers.
 
 Reviewed 2026-10-01. These are writing heuristics, not agency rules or predictors of
 funding. Preserve investigator authorship, check the selected opportunity's AI policy,

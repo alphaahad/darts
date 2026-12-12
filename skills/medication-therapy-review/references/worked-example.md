@@ -1,6 +1,6 @@
 # Worked Example — Medication Therapy Review
 
-*Modified by Skilling, 2026-12-12: corrected row 5 (a self-stopped statin is an adherence problem with a probably untreated indication, not therapy without an indication). Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-pharmacy/skills/medication-therapy-review/references/worked-example.md*
+*Modified by Skilling, 2026-12-12: corrected row 5 (a self-stopped statin is an adherence problem with a probably untreated indication, not therapy without an indication); fixed the reconciliation count and the antihypertensive wording. Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-pharmacy/skills/medication-therapy-review/references/worked-example.md*
 
 ## The brief
 
@@ -10,7 +10,7 @@ A 78-year-old is referred for review after a fall. Record lists eleven medicines
 
 ### Medication review: [patient] · 2026-08-25 · [pharmacist]
 
-**Reconciliation:** 11 on record · 9 actually taking · **discrepancies:**
+**Reconciliation:** 11 on record · 10 of them actually taken (one self-stopped), plus 1 OTC not on any list · **discrepancies:**
 - One stopped on the ward six weeks ago, still on the GP repeat — patient has continued taking it
 - One self-discontinued three months ago (patient reports it "did nothing"), still issued monthly
 - One self-halved for dizziness — taking 50% of the prescribed dose
@@ -38,7 +38,7 @@ A 78-year-old is referred for review after a fall. Record lists eleven medicines
 
 **Monitoring & follow-up:** U&Es requested — GP, within 2 weeks · BP at the dose actually taken — practice nurse, 4 weeks · falls review — 6 weeks · pharmacist re-review once 1–3 are actioned.
 
-**Discussed with patient:** explained why the OTC sleep aid matters after a fall; they agreed to stop it pending an alternative. Declined to stop the halved antihypertensive entirely — wants the dizziness discussed with the GP first, which is recorded and reasonable.
+**Discussed with patient:** explained why the OTC sleep aid matters after a fall; they agreed to stop it pending an alternative. Prefers to stay on the halved antihypertensive dose until the dizziness is discussed with the GP, which is recorded and reasonable.
 
 > A structured reasoning and documentation framework for a licensed pharmacist. It does not diagnose or determine appropriateness for an individual, and recommends no specific drug or dose.
 

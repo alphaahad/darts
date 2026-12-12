@@ -3,7 +3,7 @@ name: tax-guide
 description: "Run a guided tax-preparation questionnaire and create a document checklist and preparation plan."
 ---
 
-> Modified by Skilling, 2026-12-12: stated US-federal-only scope; added user-visible 'not tax advice' wording and when to see a professional; corrected the claim that most homeowners itemize; marked the author's website pages and companion skills as optional links for the user. Original: https://github.com/chrisblattman/claudeblattman/tree/07c6fd5b1d9d59afdf1f5900c19f8939f233a0eb/skills/tax-guide
+> Modified by Skilling, 2026-12-12: stated US-federal-only scope; added user-visible 'not tax advice' wording and when to see a professional; corrected the claim that most homeowners itemize; marked the author's website pages and companion skills as optional links for the user; fixed a routing gap for self-employed and multi-income filers; removed two unrelated author-site rows and moved links out of report steps into an optional-reading line; added a row for other common tax forms. Original: https://github.com/chrisblattman/claudeblattman/tree/07c6fd5b1d9d59afdf1f5900c19f8939f233a0eb/skills/tax-guide
 
 # /tax-guide — Personalized Tax Prep Guide
 
@@ -118,14 +118,15 @@ Apply these rules to generate the recommendation:
 **Recommendation: Self-file with care**
 - `income_type` is (b) W-2 + side income, OR
 - `num_1099s` is (b) 1-2, OR
-- `itemize_status` is (a) yes AND `prior_method` is (c) first time
+- `itemize_status` is (a) yes AND `prior_method` is (c) first time, OR
+- `income_type` is (c) fully self-employed or (d) multiple types
 
 **Recommendation: Self-file**
 - `income_type` is (a) W-2 only, AND
 - `num_1099s` is (a) none, AND
 - No complexity flags
 
-(If rules conflict, use the higher-risk recommendation.)
+(If rules conflict, use the higher-risk recommendation. If no rule matches, use Self-file with care.)
 
 **Document checklist mapping:**
 
@@ -145,6 +146,7 @@ Apply these rules to generate the recommendation:
 | Childcare | Provider receipts, FSA statements |
 | Student loans | 1098-E |
 | Property tax (itemizer) | Tax bill from county assessor |
+| Other common forms (ask) | 1099-R (pensions, IRA withdrawals), SSA-1099 (Social Security), 1099-G (unemployment, state refund), 1098-T (tuition), 1095-A (Marketplace health insurance), 1099-SA/5498-SA (HSA) |
 | CPA or professional filing | Prior-year tax return (CPA needs it for carryforwards, depreciation, history) |
 
 Include rows that match the user's answers: income type, complexity flags, itemize status, and goal.
@@ -160,8 +162,6 @@ Include rows that match the user's answers: income type, complexity flags, itemi
 | Itemized deductions (self-filer) | `/tax-compile charitable`, `/tax-compile medical` |
 | Self-filing (not CPA) | [What AI Got Wrong](https://claudeblattman.com/tax-workflow/case-study/what-ai-got-wrong/) — read before filing |
 | CPA prep OR complexity flags | [When to Get Help](https://claudeblattman.com/tax-workflow/reference/when-to-get-help/) — includes "How to Use AI Tools When You Have a Professional" |
-| New to Claude Code | [Essentials](https://claudeblattman.com/essentials/), [How Skills Work](https://claudeblattman.com/toolkit/skills-guide/) |
-| Power user (ai_comfort = c) | [Architecture Patterns](https://claudeblattman.com/tax-workflow/build-your-own/architecture-patterns/), [Starter Templates](https://claudeblattman.com/tax-workflow/build-your-own/starter-templates/) |
 
 Only include rows that match the user's answers. If goal is (c) CPA prep, do NOT include "What AI Got Wrong" or self-filing workflow steps.
 
@@ -206,9 +206,11 @@ Based on your income and deductions, collect these:
 ─────────────────────
 Based on your setup and goals, here's your path:
 
-  Step 1: [Action] — [Link to relevant page/skill]
-  Step 2: [Action] — [Link to relevant page/skill]
+  Step 1: [Action]
+  Step 2: [Action]
   ...
+
+  Optional reading from the skill's author: [matching links]
 
 4. PRIVACY NOTES
 ────────────────

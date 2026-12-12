@@ -3,7 +3,7 @@ name: flight-delay-compensation
 description: "Work out whether a delayed, cancelled, or overbooked flight likely owes you compensation — and draft the claim with the right rule cited. Use when asked about flight delay compensation, my flight was cancelled/delayed/overbooked, am I owed money for this flight, or how do I claim EU261. Produces an eligibility read against the likely-applicable regime (EU261/UK261/US DOT-style and airline duty-of-care), the amount band, the claim letter with flight details, and the evidence to attach — flagging what to verify because rules and thresholds change."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the author's promotional link; added a not-legal-advice line and a note that US federal rules give no cash compensation for delays. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-lifeadmin/skills/flight-delay-compensation*
+*Modified by Skilling, 2026-12-12: removed the author's promotional link; added a not-legal-advice line and a note that US federal rules give no cash compensation for delays; reworded the inputs line to ask where you flew from and to and the airline; added an at-the-time-of-writing caveat to the US rule. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-lifeadmin/skills/flight-delay-compensation*
 
 # Flight-Delay Compensation
 
@@ -26,11 +26,11 @@ Ask for these if not provided:
 - **What happened** — delayed (how many hours at final destination), cancelled (how much notice), denied boarding/overbooked, or missed connection
 - **The times** — scheduled vs actual departure/arrival
 - **The reason given** — weather, technical, staffing, strike, "operational"
-- **Where you are based / flying from** — this drives which regime applies
+- **Where you flew from and to, and the airline** — these drive which regime applies (your nationality or where you live usually does not)
 
 ## Framework: From "Owed?" to Claim
 
-0. **Know the US position.** US federal rules give no cash compensation for delays or cancellations. They require a refund for a cancelled or significantly changed flight, and compensation for involuntary denied boarding (bumping). Do not imply a US delay payout; airline commitments and any state or contract terms are separate.
+0. **Know the US position.** US federal rules give no cash compensation for delays or cancellations (at the time of writing; US DOT rules have been proposed and withdrawn before, so check transportation.gov for the current position). They require a refund for a cancelled or significantly changed flight, and compensation for involuntary denied boarding (bumping). Do not imply a US delay payout; airline commitments and any state or contract terms are separate.
 1. **Pin the regime.** Compensation rights hinge on departure/arrival country and the airline's base — establish which rule set likely governs before anything else.
 2. **Measure at the *final destination*.** Delay compensation usually keys off arrival delay, not departure — and connections count end-to-end.
 3. **Separate the entitlements.** Refund/rebooking, duty-of-care (food, phone, hotel for overnight), and cash compensation are *different* rights — you can be owed more than one.

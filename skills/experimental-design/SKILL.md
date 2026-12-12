@@ -10,7 +10,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section, which told the agent to add the authors' paper to the user's work and fetch arXiv; made the pinned package install a user prerequisite. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/experimental-design
+> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section, which told the agent to add the authors' paper to the user's work and fetch arXiv; made the pinned package install a user prerequisite; pinned scipy; the virtual environment is created with `python3 -m venv` so uv cannot download a Python interpreter; noted that the related skills are not included. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/experimental-design
 
 # Experimental Design
 
@@ -43,8 +43,8 @@ This skill helps you choose among design types, generate the actual randomizatio
 The user installs these pinned packages once, before using the skill. During a task, ask the user before installing them.
 
 ```bash
-uv venv --python 3.13 .venv-design
-uv pip install --python .venv-design/bin/python "numpy==2.5.3" "pandas==3.0.6" "pydoe==1.5.0"
+python3 -m venv .venv-design
+uv pip install --python .venv-design/bin/python "numpy==2.5.3" "pandas==3.0.6" "pydoe==1.5.0" "scipy==1.18.1"
 ```
 
 `pyDOE3` was [archived in May 2026](https://github.com/relf/pyDOE3); active
@@ -228,14 +228,14 @@ These are structural — they can't be fixed in analysis, only in design.
    stratify, or randomize across each.
 3. **Pick the design** using the decision tree and reference files.
 4. **Decide replication** at the correct level (and get n from the
-   **statistical-power** skill for the chosen design).
+   **statistical-power** skill for the chosen design; separate skill, not included: if unavailable, say so and work the power calculation with the user).
 5. **Generate the layout** with `randomization.py` / `doe_designs.py`, seeded.
 6. **Randomize run/processing order** and plate/batch positions within the design
    restrictions; verify roster IDs, completed-block balance, range limits, and rank.
 7. **Document** the design, software versions, seed, and schedule. Pre-specify the
    analysis; restrict access to the seed and future assignments during enrollment.
 8. **Match the analysis to the design** — blocks, strata, clusters, and nesting must
-   appear in the model (hand off to **statistical-analysis** / **statsmodels**).
+   appear in the model (hand off to **statistical-analysis** / **statsmodels**, separate skills that are not included; if unavailable, say so).
 
 ---
 
@@ -261,9 +261,9 @@ These are structural — they can't be fixed in analysis, only in design.
   interim stopping, and adaptive sample-size re-estimation.
 
 ### Related skills
-- **statistical-power** — required sample size / power for the design you've chosen.
-- **statistical-analysis** — running and reporting the analysis after collection.
-- **statsmodels** / **pymc** — fitting the models the design implies.
+- **statistical-power** — required sample size / power for the design you've chosen (separate skills, not included; if unavailable, say so and work the power calculation with the user).
+- **statistical-analysis** — running and reporting the analysis after collection (separate skill, not included).
+- **statsmodels** / **pymc** — fitting the models the design implies (separate skills, not included).
 
 ### Key references
 - Fisher, R. A. (1935). *The Design of Experiments*.

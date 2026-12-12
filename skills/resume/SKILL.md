@@ -3,7 +3,7 @@ name: resume
 description: "Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. Use when asked to write or rewrite a resume or CV, turn experience into a resume, or tailor a resume to a job. Produces a clean, single-column, ATS-friendly resume — summary, experience as quantified accomplishment bullets, skills, and education. It produces text only, not a PDF or other file."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the instruction to invent missing resume details (placeholders and one question instead), removed the PDF-theme export claim, removed the author's promotional link. Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-personal/skills/resume/SKILL.md*
+*Modified by Skilling, 2026-12-12: removed the instruction to invent missing resume details (placeholders and one question instead), removed the PDF-theme export claim, removed the author's promotional link, reworded "quantifies" to "turns them into accomplishment bullets". Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-personal/skills/resume/SKILL.md*
 
 # Resume Skill
 
@@ -33,7 +33,7 @@ meta-commentary about what you did.
 ## Inputs (use `[placeholder]` for anything not provided)
 
 - **Target role / job description** — so the resume is tailored and keyword-aligned (generic resumes lose).
-- **Your experience** — roles, dates, and what you did/achieved (rough notes fine; the skill quantifies them).
+- **Your experience** — roles, dates, and what you did/achieved (rough notes fine; the skill turns them into accomplishment bullets).
 - **Skills, tools, education, certifications.**
 - **Seniority & format preference** — reverse-chronological (default) vs. functional; one page (most) vs. two.
 

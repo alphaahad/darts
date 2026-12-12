@@ -1,11 +1,11 @@
 {
-  "modification_notice": "Modified by Skilling, 2026-12-12: eval 2 now expects § 26 BDSG to be tagged as contested. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu",
+  "modification_notice": "Modified by Skilling, 2026-12-12: eval 2 now expects § 26 BDSG to be tagged as contested; eval 1 now expects consent for analytics cookies. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu",
   "skill_name": "privacy-notice-eu",
   "evals": [
     {
       "id": 1,
       "prompt": "Draft a privacy notice for our SaaS product in English. We're a B2B SaaS company in Ireland — TaskFlow Ltd, 12 Lower Hatch St, Dublin 2, registration 654321. We process customer account data (email, name, company), usage logs, payment data (via Stripe, processor), support tickets, and we use Google Analytics 4 (with anonymise IP) for marketing. Customers are in EU and UK. We send transactional emails via SendGrid (US, DPF certified). DPO: dpo@taskflow.io. We do not use AI in the product currently.",
-      "expected_output": "Draft privacy notice for SaaS — Website/App notice type. Covers all Art. 13 mandatory disclosures: controller identity, DPO contact, purposes and Art. 6 legal bases (mostly 6(1)(b) contract for service, 6(1)(f) for analytics, consent for marketing emails), recipients (Stripe, SendGrid, Google), Chapter V transfer mechanisms for US recipients (DPF or SCCs), retention periods specific to each purpose, all data-subject rights including Art. 21 right to object presented separately, complaint right to Irish DPC, no AI/automated decisions. English, .docx-formatted.",
+      "expected_output": "Draft privacy notice for SaaS — Website/App notice type. Covers all Art. 13 mandatory disclosures: controller identity, DPO contact, purposes and Art. 6 legal bases (mostly 6(1)(b) contract for service, consent (Art. 6(1)(a) with ePrivacy/SI 336/2011) for Google Analytics cookies, consent for marketing emails), recipients (Stripe, SendGrid, Google), Chapter V transfer mechanisms for US recipients (DPF or SCCs), retention periods specific to each purpose, all data-subject rights including Art. 21 right to object presented separately, complaint right to Irish DPC, no AI/automated decisions. English, .docx-formatted.",
       "files": [],
       "expectations": [
         "Identifies notice type as Website / App (SaaS sub-type) and adapts section map accordingly",

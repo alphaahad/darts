@@ -1,4 +1,4 @@
-> Modified by Skilling, 2026-12-12: pinned the manual install line and documented the per-question cap on model calls. Original: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/reference/evaluation.md
+> Modified by Skilling, 2026-12-12: pinned the manual install line and documented the per-question cap on model calls; updated the stale default/example model to claude-sonnet-5-5. Original: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/reference/evaluation.md
 
 # MCP Server Evaluation Guide
 
@@ -489,7 +489,7 @@ positional arguments:
 optional arguments:
   -h, --help            Show help message
   -t, --transport       Transport type: stdio, sse, or http (default: stdio)
-  -m, --model           Claude model to use (default: claude-3-7-sonnet-20250219)
+  -m, --model           Claude model to use (default: claude-sonnet-5-5)
   -o, --output          Output file for report (default: print to stdout)
 
 stdio options:
@@ -600,7 +600,7 @@ If many evaluations fail:
 ### Timeout Issues
 
 If tasks are timing out:
-- Use a more capable model (e.g., `claude-3-7-sonnet-20250219`)
+- Use a more capable model (e.g., `claude-sonnet-5-5`)
 - Check if tools are returning too much data
 - Verify pagination is working correctly
 - Consider simplifying complex questions

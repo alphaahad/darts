@@ -1,5 +1,7 @@
 # ELA — lesson pedagogy
 
+*Modified by Skilling, 2026-12-12: the Sojourner Truth example now states its provenance. Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/references/ela.md*
+
 Loaded by `k12-lesson-plan-creation` when the subject is **ELA**.
 
 ## Clarify
@@ -20,7 +22,7 @@ The anchor text's Materials line says where the text comes from, so the teacher 
 it in front of students. Public-domain text ships with the package. Copyrighted text
 is cited — title, author, date, source — and the teacher provides copies; say so in chat
 as well. Include a URL only after confirming it resolves; otherwise the citation stands
-on its own. Example: *"Ain't I a Woman?" — Sojourner Truth, 1851 — public domain, ships
+on its own. Example: *"Ain't I a Woman?" — Sojourner Truth, 1851 speech as published by Frances Gage, 1863 — public domain, ships
 on the student page; full text: https://www.nps.gov/articles/sojourner-truth.htm
 (confirmed).*
 

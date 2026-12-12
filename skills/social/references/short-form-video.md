@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: removed a dangling reference to `tools/REGISTRY.md`; the posting-times table is marked as a rough starting point. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/references/short-form-video.md*
+
 # Short-Form Video: Hooks, Scripts & Strategy
 
 Detailed reference for creating short-form video content on TikTok, Instagram Reels, and YouTube Shorts.
@@ -201,7 +203,7 @@ Best for: Relatable content, humor, niche communities
 
 ## Posting Strategy
 
-### Optimal Posting Times (test your audience)
+### Optimal Posting Times (rough starting points; test your audience)
 
 | Platform | Best Times (local) |
 |----------|-------------------|
@@ -250,7 +252,7 @@ Measure what the views produce: a tracked link in bio (UTM tags), App Store camp
 
 ### Post Once, Publish Everywhere
 
-Make each video once and send it to TikTok, Reels, Shorts, and the other short-form feeds. A scheduler that posts to several accounts and platforms through one API or MCP (Buffer, Post Bridge, and others in `tools/REGISTRY.md`) keeps the routine to about an hour a day.
+Make each video once and send it to TikTok, Reels, Shorts, and the other short-form feeds. A scheduler that posts to several accounts and platforms through one API or MCP (Buffer, Post Bridge, and others) keeps the routine to about an hour a day.
 
 ### Batch Creation Workflow
 

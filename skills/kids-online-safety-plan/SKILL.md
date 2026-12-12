@@ -2,7 +2,7 @@
 name: kids-online-safety-plan
 description: "Build an age-appropriate online-safety plan for a child — the settings, the agreements, and the conversations — that protects without just spying or banning everything. Use when asked to keep my kid safe online, parental controls setup, my child's online safety, or screen rules for kids. Produces an age-tuned plan covering device/platform settings, a family agreement, the ongoing conversations that matter more than any filter, warning signs to watch for, and how to respond to trouble — balancing safety with trust and independence."
 ---
-*Modified by Skilling, 2026-12-12: removed promotional link to the author's website (SAFETY.md R24). Original: https://github.com/mohitagw15856/pm-claude-skills*
+*Modified by Skilling, 2026-12-12: removed promotional link to the author's website (SAFETY.md R24); added an emergency and evidence rule and a no-invented-menu-paths rule. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/skills/kids-online-safety-plan*
 
 # Kids' Online-Safety Plan
 
@@ -28,10 +28,10 @@ Ask for these if not provided:
 ## Framework: Settings + Trust, By Age
 
 1. **Match to age and maturity.** A 7-year-old and a 15-year-old need very different plans — controls loosen and conversations deepen as they grow.
-2. **Set the technical baseline.** Age-appropriate content filters, privacy settings, screen-time tools, and safe defaults on the platforms they actually use.
+2. **Set the technical baseline.** Age-appropriate content filters, privacy settings, screen-time tools, and safe defaults on the platforms they actually use. Describe settings by what to look for; app menus change often, so point the parent to the platform's own family-safety or parental-controls help page rather than giving exact menu paths from memory.
 3. **Agree, don't just impose.** A family agreement the child helps write gets buy-in; pure surveillance invites secret accounts and lies.
 4. **Prioritize the open door.** The best protection is a kid who'll tell you when something's wrong — react to mistakes with calm, not punishment, so they keep coming to you.
-5. **Watch, and know how to respond.** Learn the warning signs and have a plan for bullying, contact from strangers, or exposure — including how to report and where to get help.
+5. **Watch, and know how to respond.** Learn the warning signs and have a plan for bullying, contact from strangers, or exposure — including how to report and where to get help. If a child may be in immediate danger, or an adult is asking a child for sexual images or to meet, tell the parent to contact the police or their country's child-exploitation reporting service now. Keep usernames, dates and links as evidence, but never copy, screenshot, save or forward a sexual image of a child, even as evidence: report it to the platform and the police instead. Reporting routes differ by country.
 
 ## Output Format
 

@@ -10,6 +10,8 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Removed the 'Run this skill in your browser' promotional link | SAFETY.md R24 | Not yet |
 | 2026-12-12 | `SKILL.md` | Added a 'not legal advice, rules vary' line and a note that US federal rules give no cash compensation for delays (only refunds and denied-boarding compensation) | Jurisdiction accuracy; avoid implying a US delay payout | Not yet |
+| 2026-12-12 | `SKILL.md` | Required Inputs now asks where you flew from and to and the airline (not where you live) | EU261/UK261 turn on departure airport and carrier | Not yet |
+| 2026-12-12 | `SKILL.md` | Added an 'at the time of writing, check transportation.gov' caveat to the US no-delay-compensation statement | Moving rule; keep the claim honest | Not yet |
 
 Each changed file starts with a notice like:
 

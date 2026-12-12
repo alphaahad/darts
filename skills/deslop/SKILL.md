@@ -5,6 +5,8 @@ description: Remove AI writing patterns from prose. Use this skill when writing,
 
 # Deslop: Remove AI Writing Patterns from Prose
 
+*Modified by Skilling, 2026-12-12: removed references/tropes.md, the links to it and the tropes catalogue rule (third-party licence unverified); added a rule against inventing facts and citations. Original: https://github.com/stephenturner/skill-deslop/tree/a906154bef375d9d49ed2ad7da13b2db16f0d3d2*
+
 Strip predictable AI patterns from writing. Make prose sound like a specific human wrote it, not like a language model generated it.
 
 ## When to Apply
@@ -24,39 +26,35 @@ Remove throat-clearing openers ("Here's the thing:"), emphasis crutches ("Let th
 
 Avoid binary contrasts ("Not X. Y."), negative listings ("Not a X. Not a Y. A Z."), dramatic fragmentation ("Speed. That's it. That's the tradeoff."), self-posed rhetorical questions ("The result? Devastating."), and anaphora/tricolon abuse. See [references/structures.md](references/structures.md) for patterns and fixes.
 
-### 3. Eliminate AI tropes
-
-Watch for the full catalog of AI writing tells: "quietly" and other magic adverbs, "delve" and its cousins, the "serves as" dodge, false ranges ("from X to Y" where the range is meaningless), superficial participle analyses ("highlighting its importance"), invented concept labels ("the supervision paradox"), grandiose stakes inflation, patronizing analogies, and false vulnerability.
-
-### 4. Use active voice with human subjects
+### 3. Use active voice with human subjects
 
 Prefer active constructions with named actors. "The complaint becomes a fix" is wrong. "The team fixed it" is right. If no specific person fits, use "we" in scientific prose or "you" in blog posts.
 
-### 5. Be specific
+### 4. Be specific
 
-No vague declaratives ("The reasons are structural"). Name the specific thing. No lazy extremes ("every," "always," "never") doing vague work. No vague attributions ("Experts argue..."). If you cannot name the expert, you do not have a source.
+No vague declaratives ("The reasons are structural"). Name the specific thing. No lazy extremes ("every," "always," "never") doing vague work. No vague attributions ("Experts argue..."). If you cannot name the expert, you do not have a source. Never add facts, numbers, names, dates or citations that are not in the user's text or given by the user. Where a specific is needed and you do not have it, ask, or leave a marked placeholder such as [specific figure] or [citation].
 
 In scientific writing, domain terminology is fine and expected. "Weighted interval score" is precise language, not jargon. The problem is business buzzwords ("leverage," "landscape," "ecosystem") and AI vocabulary tells ("delve," "tapestry," "nuanced") leaking into technical prose.
 
-### 6. Match register to context
+### 5. Match register to context
 
 In blog posts and newsletters, put the reader in the room. "You" beats "People." Specifics beat abstractions. No narrator-from-a-distance voice.
 
 In scientific writing, maintain appropriate formality. Use "we" for your own work, cite specific authors instead of "researchers have shown," and avoid both the distant narrator ("It has long been recognized that...") and the overly casual blog voice. State claims and back them with citations.
 
-### 7. Vary rhythm
+### 6. Vary rhythm
 
 Mix sentence lengths. Two items beat three. End paragraphs differently. No em dashes. Do not stack short punchy fragments for manufactured emphasis. Do not write listicles disguised as prose ("The first wall... The second wall...").
 
-### 8. Trust readers
+### 7. Trust readers
 
 State facts directly. Skip softening, justification, hand-holding. No "Let's break this down." No "Think of it as..." No pedagogical voice unless the audience genuinely needs it. No fractal summaries (telling the reader what you are about to say, saying it, then summarizing what you said).
 
-### 9. Watch formatting tells
+### 8. Watch formatting tells
 
 No bold-first bullets (every list item starting with a bolded keyword). No unicode arrows. No em dashes. No signposted conclusions ("In conclusion..."). No "Despite these challenges..." formulas. These are strong AI signals.
 
-### 10. Do not dilute
+### 9. Do not dilute
 
 One point per section. Do not restate the same argument in ten different ways across thousands of words. Do not beat a single metaphor to death. Do not stack historical analogies for false authority ("Apple didn't build Uber. Facebook didn't build Spotify...").
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling, 2026-12-12: the bundled template is read with its own folder as the allowed input root. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports/scripts/generate_report_template.py
 """Copy a fail-closed structured clinical-report template to a local path."""
 
 from __future__ import annotations
@@ -63,9 +64,10 @@ def generate_template(
         str(source),
         suffixes={suffix},
         max_bytes=1_000_000,
+        root=template_directory(),
     )
     if suffix == ".json":
-        load_json_object(str(validated_source))
+        load_json_object(str(validated_source), root=template_directory())
     output = local_output_path(
         raw_output,
         suffixes={suffix},

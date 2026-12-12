@@ -8,7 +8,7 @@ metadata:
   onet_soc_code: "35-2014.00"
 ---
 
-*Modified by Skilling, 2026-12-12: added a note that food-safety values are US-specific and clarified the whole-muscle rest wording. Original: https://github.com/wonsukchoi/domain-experts/tree/c05cb15e1bac9f2e5496074f4762357d92b3b3de/roles/restaurant-line-cook*
+*Modified by Skilling, 2026-12-12: added a note that food-safety values are US-specific and clarified the whole-muscle rest wording, ground-meat hold time corrected to 17 seconds. Original: https://github.com/wonsukchoi/domain-experts/tree/c05cb15e1bac9f2e5496074f4762357d92b3b3de/roles/restaurant-line-cook*
 
 # Restaurant Line Cook
 
@@ -95,6 +95,6 @@ Terse, call-and-response, standardized vocabulary (86, behind, corner, hot, hear
 - Anthony Bourdain, *Kitchen Confidential* (Bloomsbury, 2000) — mise en place as line-cook discipline, the culture of calling backs and 86s, station pressure under fire.
 - Michael Ruhlman, *The Making of a Chef* (Holt, 1997) — CIA-standard station training and cook-temperature discipline.
 - Thomas Keller, *The French Laundry Cookbook* (Artisan, 1999) — mise en place rigor and station-diagram plating discipline at the fine-dining execution level.
-- ServSafe (National Restaurant Association) — food-safety thresholds: cooking temps (poultry 165°F, ground meat 155°F/15 sec, whole-muscle 145°F; the 3-minute rest comes from USDA consumer guidance), cold holding ≤41°F, hot holding ≥135°F, and the cumulative 4-hour time/temperature-danger-zone rule.
+- ServSafe (National Restaurant Association) — food-safety thresholds: cooking temps (poultry 165°F, ground meat 155°F for 17 sec, whole-muscle 145°F; the 3-minute rest comes from USDA consumer guidance), cold holding ≤41°F, hot holding ≥135°F, and the cumulative 4-hour time/temperature-danger-zone rule.
 - **Region:** the food-safety temperatures and times in this skill are US values (FDA Food Code / ServSafe, in °F). Follow your local food code and your regulator's limits if you work elsewhere (for example, the UK uses different holding temperatures such as 8°C cold and 63°C hot). This is operational guidance, not a substitute for your food-safety plan or inspector.
 - Ticket-time and pull-rate specifics in the worked example are stated heuristics built from these sources' descriptions of line pacing, not a single cited benchmark — flag corrections via PR. No direct restaurant line-cook practitioner has reviewed this file yet.

@@ -1,4 +1,4 @@
-> Modified by Skilling, 2026-12-12: PayPal fallback limited to recipients the owner approved earlier. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/small-business/skills/invoice-chase/reference/gotchas.md
+> Modified by Skilling, 2026-12-12: PayPal fallback limited to recipients the owner approved earlier; internal/test-account check now flags instead of dropping. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/small-business/skills/invoice-chase/reference/gotchas.md
 
 # Gotchas
 
@@ -14,7 +14,7 @@ The PayPal cross-reference only catches PayPal payments. A customer who paid by 
 
 **QuickBooks AR includes internal or test accounts.**
 
-Some setups include internal billing accounts or test records in AR. Before drafting, filter out customers whose email domain matches the owner's domain, and flag any customer name containing "Test," "Internal," or "Demo."
+Some setups include internal billing accounts or test records in AR. Before drafting, flag (do not drop) customers whose email domain matches the owner's own business domain, and any customer name containing "Test," "Internal," or "Demo"; list them in the summary for the owner to confirm. Skip the domain check when the owner uses a public mail domain such as gmail.com or outlook.com.
 
 ---
 

@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: the qpdf repair example writes to a new file instead of overwriting the original. Original: https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/REFERENCE.md*
+
 # PDF Processing Advanced Reference
 
 This document contains advanced PDF processing features, detailed examples, and additional libraries not covered in the main skill instructions.
@@ -584,7 +586,7 @@ except Exception as e:
 ```bash
 # Use qpdf to repair
 qpdf --check corrupted.pdf
-qpdf --replace-input corrupted.pdf
+qpdf corrupted.pdf repaired.pdf  # writes a new file; the original is untouched
 ```
 
 ### Text Extraction Issues

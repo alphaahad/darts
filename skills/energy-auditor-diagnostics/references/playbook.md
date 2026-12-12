@@ -1,6 +1,6 @@
 # Energy Auditor — Playbook
 
-*Modified by Skilling, 2026-12-12: corrected the IECC duct-leakage figure and caveated the CAZ pressure bands. Original: https://github.com/wonsukchoi/domain-experts/tree/c05cb15e1bac9f2e5496074f4762357d92b3b3de/roles/energy-auditor/references/playbook.md*
+*Modified by Skilling, 2026-12-12: corrected the IECC duct-leakage figure caveated the CAZ pressure bands, and added occupant-safety steps while mitigation is tried. Original: https://github.com/wonsukchoi/domain-experts/tree/c05cb15e1bac9f2e5496074f4762357d92b3b3de/roles/energy-auditor/references/playbook.md*
 
 ## Diagnostic testing sequence and what each gates
 
@@ -54,7 +54,7 @@
 | -2 to -5 Pa | Marginal — attempt mitigation (make-up air, duct interlock) and retest before any other call |
 | Below -5 Pa with spillage failure | Fail — exclude zone from air-sealing scope until resolved; recommend mitigation attempt first, appliance replacement/power-vent conversion only if mitigation retest still fails |
 
-**Use:** Mitigation before replacement is the default sequence on cost grounds ($150 make-up air attempt vs. $1,200 power-vent conversion) — but if a mitigation retest still fails, don't attempt a second mitigation approach on the same visit; escalate to replacement rather than repeatedly re-testing a fix that already didn't work.
+**Use:** Mitigation before replacement is the default sequence on cost grounds ($150 make-up air attempt vs. $1,200 power-vent conversion) — but if a mitigation retest still fails, don't attempt a second mitigation approach on the same visit; escalate to replacement rather than repeatedly re-testing a fix that already didn't work. Until the retest passes, notify the occupant, confirm a working CO alarm, and follow the program's red-tag rules.
 
 ## Ambient CO action levels (BPI)
 

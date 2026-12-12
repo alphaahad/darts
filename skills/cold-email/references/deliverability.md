@@ -1,4 +1,4 @@
-> Modified by Skilling, 2026-12-12: mailboxes must belong to real people; removed 'real-looking person' persona advice. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/cold-email/references/deliverability.md
+> Modified by Skilling, 2026-12-12: mailboxes must belong to real people; removed 'real-looking person' persona advice; added a pointer for when the prospecting skill is missing and aligned the consent-country list. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/cold-email/references/deliverability.md
 
 # Cold Email Deliverability
 
@@ -63,7 +63,7 @@ Warmup networks still help new mailboxes, but a mailbox whose only engagement is
 - **Turn off click tracking** unless you need it, and then only with a custom tracking domain.
 - **Under about 80 words** for the first email.
 - **Vary the copy.** Identical bodies across thousands of sends look like bulk mail. Segment-specific copy and real personalization fix this naturally. Keep spintax as a last resort.
-- **Opt-out line.** A plain-text line ("If this isn't relevant, reply 'no' and I won't follow up") plus your postal address in the signature. CAN-SPAM requires both; in the EU, Germany and Italy additionally require the recipient's prior consent for the send itself. See the prospecting skill's compliance reference.
+- **Opt-out line.** A plain-text line ("If this isn't relevant, reply 'no' and I won't follow up") plus your postal address in the signature. CAN-SPAM requires both; in the EU, Germany, Austria and Italy additionally require the recipient's prior consent for the send itself. See the prospecting skill's compliance reference. If that skill is not installed, tell the user to check the anti-spam and data-protection rules for every recipient country (for example CAN-SPAM, CASL, PECR and GDPR) before sending.
 
 ## Verify before you send
 

@@ -3,7 +3,7 @@ name: plain-language-check
 description: Review text for plain language, civil-service register, reading age, and the GovTech Barbados word-swap list. Use when reviewing copy for any government service – form copy, error messages, content pages, privacy notices, weeknotes, public comms. Triggers on "plain language check", "is this plain", "review this copy", "rewrite for citizens", "swap list", "reading age", "is this clear".
 ---
 
-*Modified by Skilling, 2026-12-12: removed a broken link to a missing file, replaced an invented deadline in the worked example with a placeholder and added a no-invented-facts rule, replaced the author's toolkit name in the output template, fixed a word count and a duplicate table row. Original: https://github.com/govtech-bb/bimstack/tree/4063001d679f5b987e8cfff9d9467c9bac7facdf/skills/plain-language-check*
+*Modified by Skilling, 2026-12-12: removed a broken link to a missing file, replaced an invented deadline in the worked example with a placeholder and added a no-invented-facts rule, replaced the author's toolkit name in the output template, fixed a word count and a duplicate table row, corrected two worked-example labels and the grade-5 reading-age wording, and added a legal-text check. Original: https://github.com/govtech-bb/bimstack/tree/4063001d679f5b987e8cfff9d9467c9bac7facdf/skills/plain-language-check*
 
 # Plain Language Check
 
@@ -73,7 +73,7 @@ Words that appear on the swap list. Always flag them.
 
 ### 2. Reading age
 
-Aim for grade 5 reading age (a 9-year-old can follow). Flag anything over grade 8. Use Flesch–Kincaid or similar.
+Aim for grade 5 (about age 10 to 11; GOV.UK aims for a reading age of 9). Flag anything over grade 8. Use Flesch–Kincaid or similar.
 
 If you have access to a tool, calculate it. If not, eyeball it with these rules:
 
@@ -201,9 +201,9 @@ If any is missing, flag it.
 | "Pursuant to" – swap list | "Under" |
 | "applicants are hereby notified" – third person, passive, archaic | "you need to know" |
 | "submit" – swap list | "send" |
-| "documentation" – swap list | "documents" |
+| "documentation" – wordy | "documents" |
 | "prior to" – swap list | "before" |
-| "commencement" – swap list | "starts" |
+| "commencement" – wordy | "starts" |
 | "In the event that" – swap list | "If" |
 | "requisite" – jargon | (delete – "your documents" is enough) |
 | "in a timely fashion" – vague | give a date or a duration |
@@ -226,6 +226,7 @@ Rewrite: about 30 words, an estimated grade 6, active, and specific once the pla
 - Don't rewrite into Bajan vernacular by default. Use it only where it actively helps the citizen and where it's been tested with users. Standard 4 is plain *and* relatable, not folksy for the sake of it.
 - Don't drop important meaning to shorten. *"Send us your documents"* loses nothing important from the original; *"Send stuff"* would.
 - Don't make the rewrite condescending. Plain is not patronising.
+- For privacy notices, terms or other legal text, have the legal owner check that the rewrite keeps the legal meaning.
 - Don't over-rely on a Flesch–Kincaid score. It's a rough guide; user testing is the ground truth.
 
 ---

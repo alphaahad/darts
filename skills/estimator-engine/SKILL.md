@@ -9,7 +9,7 @@ metadata:
     tags: [estimator, pricing, small-business, service-quoting]
 ---
 
-*Modified by Skilling, 2026-12-12: description now matches the body; added confirm-before-create/send rules; removed references to a non-existent `estimator` Python module and corrected the worked-example totals. Original: https://github.com/hewi333/Mom-n-Pop-Skills/tree/70a22739efb5650a27fedba4082ba48b1d53e9fd/skills/estimator-engine*
+*Modified by Skilling, 2026-12-12: description now matches the body; added confirm-before-create/send rules; removed references to a non-existent `estimator` Python module, corrected the worked-example totals, made the rate-card instruction fit a no-code skill, noted that the agent keeps no estimate counter, and made the tier ranges non-overlapping. Original: https://github.com/hewi333/Mom-n-Pop-Skills/tree/70a22739efb5650a27fedba4082ba48b1d53e9fd/skills/estimator-engine*
 
 # Estimator Engine — Service Pricing Calculator
 
@@ -30,8 +30,7 @@ A pricing method for a service business. Takes property/job details and returns 
 
 ## Configuration
 
-All pricing is **config-driven**. Copy the config block below into a `pricing_config.json`
-file or environment variables, then plug in your own rates. The numbers shown are
+All pricing is **config-driven**. Give the agent your own rate card: paste it in chat or keep it in a file in your working folder. The numbers shown are
 **EXAMPLES** — replace them with your real rate card.
 
 ```python
@@ -116,10 +115,10 @@ PRICING_CONFIG = {
 | Square Footage | Rate (psf) | Ext Add-on (Cigarette >5yrs) |
 |---|---|---|
 | 1,000 sf or less | $1.55 psf (min $1,200) | +$350 |
-| 1,000–1,500 sf | $1.30 psf | +$450 |
-| 1,500–2,500 sf | $1.25 psf | +$550 |
-| 2,500–5,000 sf | $1.20 psf | +$650 |
-| 5,000–10,000 sf | $1.15 psf | +$750 |
+| 1,001–1,500 sf | $1.30 psf | +$450 |
+| 1,501–2,500 sf | $1.25 psf | +$550 |
+| 2,501–5,000 sf | $1.20 psf | +$650 |
+| 5,001–10,000 sf | $1.15 psf | +$750 |
 | 10,000 sf or more | $1.10 psf | +$850 |
 
 **Add-ons (Standard):**
@@ -146,9 +145,9 @@ PRICING_CONFIG = {
 | Square Footage | Rate (psf) | Ext Add-on (Cigarette >5yrs) |
 |---|---|---|
 | 1,500 sf or less | $1.70 psf (min $1,500) | +$450 |
-| 1,500–2,500 sf | $1.55 psf | +$550 |
-| 2,500–5,000 sf | $1.50 psf | +$650 |
-| 5,000–10,000 sf | $1.45 psf | +$750 |
+| 1,501–2,500 sf | $1.55 psf | +$550 |
+| 2,501–5,000 sf | $1.50 psf | +$650 |
+| 5,001–10,000 sf | $1.45 psf | +$750 |
 | 10,000 sf or more | $1.40 psf | +$850 |
 
 **Add-ons (Premium):**
@@ -266,5 +265,5 @@ Work through each property in turn, show the quotes as a table, and stop. Creati
 - [ ] Premium apartments add surcharge to flat rate
 - [ ] High Rise Condo adds configured flat fee
 - [ ] Range ±15% around calculated total
-- [ ] Estimate number format: EST-YYYY-NNNN (sequential)
+- [ ] Estimate number format: EST-YYYY-NNNN (sequential; ask the user for the next number, the agent keeps no counter)
 - [ ] Output includes assumptions list for transparency

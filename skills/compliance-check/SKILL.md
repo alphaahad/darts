@@ -4,7 +4,7 @@ description: Run a compliance check on a proposed action, product feature, or bu
 argument-hint: "<action or initiative to check>"
 ---
 
-> Modified by Skilling, 2026-12-12: removed a link to CONNECTORS.md outside this folder (the skill uses no connectors); GDPR and UK GDPR response deadlines restated as one month, extendable by two months (Art. 12(3)). Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/legal/skills/compliance-check
+> Modified by Skilling, 2026-12-12: removed a link to CONNECTORS.md outside this folder (the skill uses no connectors); GDPR and UK GDPR response deadlines restated as one month, extendable by two months (Art. 12(3)); POPIA row corrected to Information Officer registration and prior authorisation for some processing. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/legal/skills/compliance-check
 
 # /compliance-check -- Compliance Review
 
@@ -109,7 +109,7 @@ Describe what you're planning to do. Examples:
 | Regulation | Jurisdiction | Key Differentiators |
 |---|---|---|
 | **LGPD** (Brazil) | Brazil | Similar to GDPR; requires DPO appointment; National Data Protection Authority (ANPD) enforcement |
-| **POPIA** (South Africa) | South Africa | Information Regulator oversight; required registration of processing |
+| **POPIA** (South Africa) | South Africa | Information Regulator oversight; Information Officer registration; prior authorisation for some processing |
 | **PIPEDA** (Canada) | Canada (federal) | Consent-based framework; OPC oversight; being modernized |
 | **PDPA** (Singapore) | Singapore | Do Not Call registry; mandatory breach notification; PDPC enforcement |
 | **Privacy Act** (Australia) | Australia | Australian Privacy Principles (APPs); notifiable data breaches scheme |

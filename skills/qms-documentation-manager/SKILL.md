@@ -17,7 +17,7 @@ metadata:
     - record retention
 ---
 
-*Modified by Skilling, 2026-12-12: added an information-not-advice line; documented the demo version-control script and its file writes; stated that its signatures are not Part 11 compliant; no other content changed. Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/skills/quality-documentation-manager*
+*Modified by Skilling, 2026-12-12: added an information-not-advice line; documented the demo version-control script and its file writes; stated that its signatures are not Part 11 compliant; added that `signature_hash` is a plain checksum; no other content changed. Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/skills/quality-documentation-manager*
 
 # Quality Documentation Manager
 
@@ -374,7 +374,7 @@ python scripts/document_version_control.py --matrix --output json
 
 Notes and limits:
 - **File writes:** it creates and updates `./doc_store/` in the current folder only (`metadata.json`, `<id>_v<version>.md`, `archive/`). Nothing is sent over a network.
-- **Not Part 11 compliant:** the "signature" is a typed name plus a short hash. It has no authentication or audit trail, so it is a demonstration record only and must not be used for regulated records. Use a validated document management system for those.
+- **Not Part 11 compliant:** the "signature" is a typed name plus a short hash. The `signature_hash` is a plain checksum, not a Part 11 electronic signature. It has no authentication or audit trail, so it is a demonstration record only and must not be used for regulated records. Use a validated document management system for those.
 - New documents start as **Draft**; one recorded approval moves them to Approved, which is a demo simplification, not a real approval workflow.
 - `--revise` is **not implemented** (it prints a message and changes nothing). Refuses to overwrite an existing document with the same ID.
 

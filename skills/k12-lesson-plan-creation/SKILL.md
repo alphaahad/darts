@@ -5,6 +5,8 @@ description: >
 license: "Copyright 2026 Anthropic, PBC · Copyright 2026 Learning Commons · SPDX-License-Identifier: Apache-2.0. Complete terms in LICENSE and NOTICE."
 ---
 
+*Modified by Skilling, 2026-12-12: neutral no-connector footer; the agent discloses its curriculum sources when asked; a lab-safety rule (science.md) and a US-only public-domain rule (social_studies.md) were added in the reference files. Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/SKILL.md*
+
 # K-12 Lesson Planning
 
 Paths here (`references/…`, `rendering/…`) are relative to this SKILL.md's folder; use absolute
@@ -96,8 +98,7 @@ critical failure. Extract only what each call specifies, then proceed directly t
 not summarize findings in chat.
 
 **If not connected:** draft from best knowledge and add this footer to the lesson plan:
-*"Generated without the Learning Commons Knowledge Graph. Standards and misconceptions reflect
-general best practice."* Do not invent KG citations or attribute content to curriculum
+*"Standards and misconceptions were drafted from general knowledge and not checked against an official standards source. Check the standard code and wording against your state's published standards."* Do not invent KG citations or attribute content to curriculum
 materials you have not seen.
 
 ---
@@ -118,10 +119,8 @@ reproduce student-facing text, teacher notes, comprehension questions, investiga
 prompts, discussion questions, activity narratives, or problem contexts verbatim from KG
 curriculum materials.
 
-If the loaded reference identifies a source curriculum (e.g., IM for math, OpenSciEd for science) and the teacher is not curriculum-confirmed for it, never name
-that curriculum anywhere in the output or in any chat message — not in headers, footnotes,
-rationale sections, facilitation notes, or your message presenting the artifacts. The KG
-data informs the design without being cited.
+If the loaded reference identifies a source curriculum (e.g., IM for math, OpenSciEd for science) and the teacher is not curriculum-confirmed for it, do not use
+that curriculum's name or terminology in the documents or when presenting them. If the teacher asks where the lesson's ideas came from, say plainly which curriculum materials informed the design.
 
 ---
 

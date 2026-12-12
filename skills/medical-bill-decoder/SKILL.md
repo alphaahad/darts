@@ -3,7 +3,7 @@ name: medical-bill-decoder
 description: "Decode an itemized medical bill or EOB into plain English and find the charges worth disputing. Use when someone asks 'why is my medical bill so high', 'decode my hospital bill', 'what is this EOB saying', or 'can I negotiate this bill'. Produces a line-by-line decode, duplicate and unbundling flags, balance-billing red flags, and ready-to-read scripts for requesting an itemized bill, financial assistance, and a negotiation call."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the author's promotional link; stated the US-billing scope; made the disclaimer cover medical advice and name who to ask; reworded the collections-hold advice; no invented price ranges. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-decoders/skills/medical-bill-decoder*
+*Modified by Skilling, 2026-12-12: removed the author's promotional link; stated the US-billing scope; made the disclaimer cover medical advice and name who to ask; reworded the collections-hold advice; no invented price ranges; removed the request for a target number from Output Format item 1. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-decoders/skills/medical-bill-decoder*
 
 # Medical Bill Decoder Skill
 
@@ -44,7 +44,7 @@ Decode codes by framing, not lookup tables: explain what a CPT/HCPCS or revenue 
 
 ### Medical Bill Decode: [provider / date of service]
 
-**1. The verdict** — total billed, what looks legitimate, what's disputable, and a realistic target number.
+**1. The verdict** — total billed, what looks legitimate, what's disputable, and what stays unknown until the provider or insurer responds (give no target number or range).
 
 **2. Line-by-line decode**
 

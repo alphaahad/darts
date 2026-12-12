@@ -4,7 +4,7 @@ description: Write a feature spec or PRD from a problem statement or feature ide
 argument-hint: "<feature or problem statement>"
 ---
 
-> Modified by Skilling, 2026-12-12: replaced the link to CONNECTORS.md (outside this folder) with a short connectors note. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/product-management/skills/write-spec
+> Modified by Skilling, 2026-12-12: replaced the link to CONNECTORS.md (outside this folder) with a short connectors note, and made the SSO account-linking example criterion safer (verified email and domain only). Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/product-management/skills/write-spec
 
 # Write Spec
 
@@ -211,7 +211,7 @@ Example:
 - [ ] Admin can enter SSO provider URL in organization settings
 - [ ] Team members see "Log in with SSO" button on login page
 - [ ] SSO login creates a new account if one does not exist
-- [ ] SSO login links to existing account if email matches
+- [ ] SSO login links to an existing account only when the identity provider has verified the email and the organisation's domain is verified
 - [ ] Failed SSO attempts show a clear error message
 
 ### Tips for Acceptance Criteria

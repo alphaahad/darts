@@ -5,7 +5,7 @@ description: >
   structured methodologies to prevent recurring issues and drive improvements.
 ---
 
-> Modified by Skilling, 2026-12-12: replaced unrelated coding boilerplate in Best Practices with root-cause-analysis practices; removed the unrelated SQL migration template and a stub script that printed success without checking anything. Original: https://github.com/aj-geddes/useful-ai-prompts/tree/3f5182cfd739fc113f4af5244a1cf342ad7f7911/skills/root-cause-analysis
+> Modified by Skilling, 2026-12-12: replaced unrelated coding boilerplate in Best Practices with root-cause-analysis practices; removed the unrelated SQL migration template and a stub script that printed success without checking anything; corrected the worked example so its root cause matches its Whys. Original: https://github.com/aj-geddes/useful-ai-prompts/tree/3f5182cfd739fc113f4af5244a1cf342ad7f7911/skills/root-cause-analysis
 
 # Root Cause Analysis
 
@@ -53,7 +53,7 @@ Why 4: Why was index missing?
 Why 5: Why wasn't production-like data used?
   Answer: Load testing environment doesn't mirror production
 
-Root Cause: Load testing environment under-provisioned
+Root Cause: Load testing environment does not use production-like data volume
 
 Solution: Update load testing environment with production-like data
 

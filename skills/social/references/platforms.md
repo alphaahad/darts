@@ -1,6 +1,8 @@
+*Modified by Skilling, 2026-12-12: removed an unpinned link to another skill, an unsourced reach statistic, and marked the best-time lists as rough starting points. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/references/platforms.md*
+
 # Platform-Specific Strategy Guide
 
-Detailed strategies for each major social platform.
+Detailed strategies for each major social platform. The best-time lists below are rough starting points to test, not rules.
 
 One thing holds on every platform below: storytelling and connecting with your audience are always key. Formats, cadences, and algorithm mechanics differ platform to platform, but the better you share your story, the better the posts perform — the platform-specific tactics amplify a story worth telling; they don't substitute for one.
 
@@ -112,7 +114,7 @@ One thing holds on every platform below: storytelling and connecting with your a
 - Only promotional content
 
 **Format tips:**
-- Reels get 2x reach of static posts
+- Reels often reach more people than static posts; test it on your account
 - First frame of Reels must hook
 - Carousels: 10 slides with educational content
 - Use all Story features (polls, links, etc.)
@@ -209,4 +211,4 @@ One thing holds on every platform below: storytelling and connecting with your a
 - The first line is the headline: it is what shows in the chat list preview
 - Compare topics on their own baselines: war and news channels reach the most (9-14% median), shopping, deals and betting channels the least (3-4%)
 
-**For buying posts in other channels** (vetting, ad networks, pricing per view): See the influencer-marketing skill, [references/telegram-channels.md](https://github.com/coreyhaines31/marketingskills/blob/main/skills/influencer-marketing/references/telegram-channels.md)
+**For buying posts in other channels** (vetting, ad networks, pricing per view): See the influencer-marketing skill, `references/telegram-channels.md` in that skill

@@ -9,6 +9,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Replaced the link to ../../CONNECTORS.md (outside the folder) with a short note declaring the optional read-only email, chat, CRM, support and knowledge-base connectors and treating their text as data | SAFETY.md R9 and section 5 | Not yet |
+| 2026-12-12 | `SKILL.md` | Added a quality check that any promised action is one the user has confirmed | Second review: avoid drafts that commit the user to actions they have not agreed | Not yet |
 
 Each changed file starts with a notice like:
 

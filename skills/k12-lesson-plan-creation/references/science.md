@@ -1,5 +1,7 @@
 # Science — lesson pedagogy
 
+*Modified by Skilling, 2026-12-12: added a lab-safety rule under "For all lessons". Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/references/science.md*
+
 Loaded by `k12-lesson-plan-creation` when the subject is **science**.
 
 ## Clarify
@@ -34,6 +36,8 @@ proceed from best knowledge and add the disclaimer footer.
 include at least one visual scaffold with a teacher-facing rationale justifying the choice. 
 
 Also be sure that overall timing and timing for each section is realistic - do not overload the lesson.
+
+Any hands-on investigation names its safety needs in Materials and in the phase that uses them: eye protection, heat, sharp tools, allergens (food, latex, nuts), no tasting. Choose materials safe for the grade, and tell the teacher to check the school's lab-safety and allergy rules.
 
 ### Curriculum branching — apply before drafting
 

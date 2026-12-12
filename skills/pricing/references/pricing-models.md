@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: corrected the Pigford attribution and softened an unsourced churn statistic. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/pricing*
+
 # Pricing Models
 
 The eight core ways to structure *how* you charge. This is distinct from the value metric (what unit you charge on) and the tier structure (how you package). Most real products **combine** two or more of these.
@@ -59,8 +61,8 @@ If you can't articulate 10x value, the problem is usually the offer or the posit
 
 ## The Low-Price Retention Counterpoint
 
-Charging too little is not the safe choice. **Low prices hurt retention** (Patrick Campbell / ProfitWell data, echoed by operators like Josh Pigford of SpyFu and Tyler Tringas): under-priced customers churn *more*, not less, because a low price signals low value and attracts the least-committed, most price-sensitive buyers.
+Charging too little is not the safe choice. **Low prices hurt retention** (Patrick Campbell / ProfitWell data, echoed by operators like Josh Pigford of Baremetrics and Tyler Tringas): under-priced customers churn *more*, not less, because a low price signals low value and attracts the least-committed, most price-sensitive buyers.
 
-Related: the **discount-asker signal** — customers who negotiate for a discount tend to churn at roughly **2x** the rate of full-price customers. Discounting to close a deal often buys a customer who leaves anyway.
+Related: the **discount-asker signal** — customers who negotiate for a discount are often reported to churn faster than full-price customers (an operator rule of thumb, not a sourced figure). Discounting to close a deal often buys a customer who leaves anyway.
 
 **Implication:** when in doubt, price higher. It's easier to grandfather a price down than to claw one up, and a higher price selects for better-fit, longer-retained customers.

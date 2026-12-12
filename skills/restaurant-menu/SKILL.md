@@ -8,7 +8,7 @@ command: /restaurant menu <url-or-name>
 output: RESTAURANT-MENU-[Name].md
 ---
 
-> Modified by Skilling, 2026-12-12: added honesty rules (estimates labelled as assumptions, no invented dish history, no unsourced statistics), removed invented story and unsourced figures from the template, and the menu now comes from the user first, with web lookup only when the user asks. Original: https://github.com/zubair-trabzada/ai-restaurant-claude/blob/fb42fb709be4fe1d1519d53392d1bad69d8a4965/skills/restaurant-menu/SKILL.md
+> Modified by Skilling, 2026-12-12: added honesty rules (estimates labelled as assumptions, no invented dish history, no unsourced statistics), removed invented story and unsourced figures from the template, the description rubric no longer rewards invented stories, the popularity rule is stated correctly (70% rule), add-on and price-rise wording corrected, and the menu now comes from the user first, with web lookup only when the user asks. Original: https://github.com/zubair-trabzada/ai-restaurant-claude/blob/fb42fb709be4fe1d1519d53392d1bad69d8a4965/skills/restaurant-menu/SKILL.md
 
 # Menu Engineering Analysis
 
@@ -44,7 +44,7 @@ Every menu item plots on a 2x2 grid:
 
 **Definitions:**
 - **Margin** = menu price - food cost
-- **Popularity** = % of category orders > category mean
+- **High popularity** = item's share of category orders ≥ 70% of (1 ÷ number of items in the category) (Kasavana & Smith's 70% rule); **high margin** = contribution margin ≥ the category's weighted-average margin
 
 ---
 
@@ -97,7 +97,7 @@ Plot each item as Star / Plowhorse / Puzzle / Dog.
 | Dimension | What to Check | Score (0-20) |
 |-----------|---------------|--------------|
 | Menu Structure & Layout | Categories logical? Length appropriate? Star placement in golden triangle? | ... |
-| Description Quality | Sensory language, origin stories, ingredient highlights, length 15-30 words? | ... |
+| Description Quality | Sensory language, true origin details (owner-supplied), ingredient highlights, length 15-30 words? | ... |
 | Pricing Psychology | Charm pricing ($14.95 vs $15)? Decoy items? Anchoring (high-price first)? Currency symbols dropped? | ... |
 | Photo Presence | Photos for high-margin items? Quality? Consistency? | ... |
 | Upsell / Combo Engineering | Add-ons, combos, dessert nudges, drink pairings, sides upgrades? | ... |
@@ -133,8 +133,8 @@ A great menu description (15-30 words):
 
 ✅ Uses sensory language (crispy, slow-braised, hand-rolled, charred)
 ✅ Names 2-3 key ingredients
-✅ Mentions origin or technique (Sicilian, wood-fired, 36-month aged)
-✅ Hints at preparation (chef's signature, family recipe)
+✅ Mentions true origin or technique, only if the owner confirms it (e.g. wood-fired)
+✅ Hints at preparation, using only facts the owner supplied
 ✅ Differentiates from competitors
 
 ❌ Generic ("delicious chicken with vegetables")
@@ -197,7 +197,7 @@ Save to `RESTAURANT-MENU-[Name].md`:
 
 | Item | Price | Est. Margin | Pop. | Classification | Recommendation |
 |------|-------|-------------|------|----------------|----------------|
-| Spaghetti Carbonara | $19 | $14.25 | High | Star | Move to top-right of menu; add chef story |
+| Spaghetti Carbonara | $19 | $14.25 | High | Star | Move to top-right of menu; add the dish's real story, if the owner has one |
 | Lasagna | $17 | $11.50 | High | Plowhorse | Consider $18.50 (test first; estimate) |
 | Branzino | $32 | $22.40 | Low | Puzzle | Add photo, badge "Chef's Pick" |
 | Caesar Salad Entrée | $14 | $9.80 | Low | Dog | Remove or convert to half-portion side |
@@ -273,8 +273,8 @@ If the 5 quick wins are implemented:
 ## What to Implement First
 
 1. **This week:** Move Stars to golden triangle (zero cost, just menu redesign)
-2. **This week:** Add 3 strategic add-ons (zero food cost change)
-3. **Within 2 weeks:** Rewrite Plowhorse descriptions, raise prices
+2. **This week:** Add 3 strategic add-ons (each has its own food cost; price for margin)
+3. **Within 2 weeks:** Rewrite Plowhorse descriptions; test price rises
 4. **Within 30 days:** Reshoot photos for Puzzles + signature items
 5. **Within 60 days:** Full menu reprint with all changes
 

@@ -6,7 +6,7 @@ last_verified: 2026-07-16
 review_by: 2027-06-22
 ---
 
-*Modified by Skilling, 2026-12-12: added an instruction to tell the user these are templates needing lawyer review, a rule to confirm every commitment with the user before stating it, and removed "ready-to-use". Original: https://github.com/rshankras/claude-code-apple-skills/tree/b0ae414a3765452a7f16760f740e30b862ff7f30/skills/legal/privacy-policy/SKILL.md*
+*Modified by Skilling, 2026-12-12: added an instruction to tell the user these are templates needing lawyer review, a rule to confirm every commitment with the user before stating it, and removed "ready-to-use"; later also fixed the NOTE-line instruction and the health/financial row. Original: https://github.com/rshankras/claude-code-apple-skills/tree/b0ae414a3765452a7f16760f740e30b862ff7f30/skills/legal/privacy-policy/SKILL.md*
 
 # Privacy Policy & Legal Document Generator
 
@@ -125,7 +125,7 @@ A privacy policy is a public statement, and a false one is a legal risk in itsel
 
 - Before including any such statement, ask the user whether it is true for their app, and use the user's actual figures. If they do not know, leave a clearly marked `[CONFIRM: ...]` placeholder instead of a guess.
 - Flag contradictions to the user before writing. Examples: an advertising SDK (AdMob, AppLovin, Unity Ads) or an analytics SDK that uses device identifiers is present, but the draft says "no advertising profiles" or "anonymous"; the app shares data for advertising but the draft says "we do not sell" (which can matter under CCPA "sale" and "sharing" rules).
-- Do not copy the template's HTML-style authoring comments into the generated documents.
+- Remove every `[NOTE, remove from final document: ...]` line from the generated documents, and list any `[CONFIRM: ...]` item still open.
 
 ## Generation Process
 
@@ -141,7 +141,7 @@ Based on configuration answers, include or exclude sections:
 | Anonymous analytics | Analytics disclosure, third-party services list |
 | Account with email | Account data, authentication, data retention |
 | Personal info | Full data collection, user rights, data portability |
-| Health/financial | Sensitive data handling, enhanced security, additional consent |
+| Health/financial | Sensitive data handling, enhanced security, additional consent (templates.md has no section for this: draft one only from the user's facts, mark it [CONFIRM], and flag it for lawyer review) |
 | Children under 13 | COPPA section, parental consent, limited data collection |
 
 ### Step 2: Fill in App-Specific Details

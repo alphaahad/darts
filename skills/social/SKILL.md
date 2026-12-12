@@ -5,7 +5,7 @@ metadata:
   version: 2.7.1
 ---
 
-> Modified by Skilling, 2026-12-12: listening fetches are limited to named services; the user's logged-in browser is used only on explicit request each time; scheduling needs approval of each post. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/SKILL.md
+> Modified by Skilling, 2026-12-12: listening fetches are limited to named services; the user's logged-in browser is used only on explicit request each time; scheduling needs approval of each post. Second pass: removed the unpinned tools-registry link, replaced an unsourced captions statistic. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/SKILL.md
 
 # Social Content
 
@@ -350,7 +350,7 @@ work:
    scheduling tools (Typefully, Buffer, Post Bridge, Marky, Magister, and others)
    expose drafting and scheduling through an MCP server or an API, so you can
    create and schedule posts directly. Magister is built by this repository's
-   maintainer; say so if you name it. Check the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) for guides.
+   maintainer; say so if you name it.
 2. **Create posts as drafts first** — the user approves each post before it is
    scheduled. Never auto-publish without an explicit go-ahead for that post.
 3. **Schedule per the calendar you built** (spacing and platform rules from
@@ -425,7 +425,7 @@ All three should hit in the first second.
 
 ### Caption & Subtitle Best Practices
 
-Captions increase watch time by 25-40%. Most social video is watched without sound.
+Captions usually help retention, since many people watch without sound.
 
 - **MAX 2 lines** on screen at once
 - **3-5 words per line**

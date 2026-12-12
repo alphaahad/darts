@@ -3,7 +3,7 @@ name: parent-conference-prep
 description: "Prepare for a K-12 parent-teacher conference — including the hard ones. Use when asked to prep for a parent conference, plan what to say to a parent, or handle a difficult conversation about a student's behavior or grades. Produces a structured agenda, strengths-first talking points backed by specific evidence, a plan for the tough message, anticipated parent reactions with responses, and agreed next steps."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the author's promotional link and a reference to a skill not in this collection, added a short student-privacy note. Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-teaching/skills/parent-conference-prep/SKILL.md*
+*Modified by Skilling, 2026-12-12: removed the author's promotional link and a reference to a skill not in this collection, added a short student-privacy note, extended with a no-diagnosis and refer-to-staff line. Original: https://github.com/mohitagw15856/pm-claude-skills/blob/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-teaching/skills/parent-conference-prep/SKILL.md*
 
 # Parent Conference Prep Skill
 
@@ -40,7 +40,7 @@ The likely parent responses (defensiveness, blame, overwhelm, disengagement) and
 ## Student privacy
 
 Keep student details to what the conference needs. Do not include other students' names or information, and
-use only information the teacher has supplied.
+use only information the teacher has supplied. If the concern may involve special educational needs, a disability, health or safeguarding, do not suggest a diagnosis. Follow school policy and involve the right staff (for example the SEN coordinator, counsellor or safeguarding lead).
 
 ## Quality Checks
 

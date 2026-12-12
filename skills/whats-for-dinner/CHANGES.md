@@ -8,7 +8,7 @@ The original author has not reviewed or approved these changes unless stated bel
 
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
-| 2026-12-12 | `SKILL.md` | Removed the author's 'Run this skill in your browser' promotional link; added a food-safety quality check | SAFETY.md R24 (promotion); food safety | Not yet |
+| 2026-12-12 | `SKILL.md` | Removed the author's 'Run this skill in your browser' promotional link; added a food-safety quality check and an allergen-label reminder for packaged ingredients | SAFETY.md R24 (promotion); food safety | Not yet |
 
 Each changed file starts with a notice like:
 

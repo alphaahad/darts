@@ -11,6 +11,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `SKILL.md` | Removed the author's 'run in browser' link | Promotional link, kept out of agent context (R24 hygiene) | Not yet |
 | 2026-12-12 | `SKILL.md` | Made the pointer to the sibling `car-lease-decoder` skill conditional | Sibling skill may not be in the collection | Not yet |
 | 2026-12-12 | `SKILL.md` | Added a line telling the agent to point the user to a tenant organisation, legal aid or a lawyer for eviction, court papers, large sums or fixed deadlines | SAFETY.md R23 (regulated field: legal) | Not yet |
+| 2026-12-12 | `references/worked-example.md` | Removed the claims that the rent and deposit are "market-normal" and "mid-market"; added an Assumptions and gaps block | No market data was given, so the example taught asserting rates the agent cannot know; it also broke SKILL.md's own rule that every output ends with Assumptions and gaps | Not yet |
 
 Each changed file starts with a notice like:
 

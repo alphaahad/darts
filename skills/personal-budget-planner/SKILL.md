@@ -6,13 +6,15 @@ license: MIT
 
 # Personal Budget Planner
 
+*Modified by Skilling, 2026-12-12: added a line telling the agent to tell the user this is budgeting education, not licensed financial advice. Original: https://github.com/JayRHa/agent-skills/tree/f9a456bf34c297bd23fb234f410ec9b239ebed14/personal-budget-planner*
+
 ## Overview
 This skill turns income and spending into a clear monthly budget that funds essentials, savings goals, and debt payoff. It picks an appropriate budgeting method, categorizes expenses, finds room to redirect, and lays out an emergency-fund and debt strategy — in plain language, with the math shown.
 
 **Keywords**: budget, personal finance, household budget, saving, spending plan, 50/30/20, zero-based budget, envelope method, emergency fund, debt payoff, snowball, avalanche, cash flow.
 
 ## When to use vs. not
-Use this for everyday budgeting, saving, and consumer-debt payoff planning. This is **financial education, not licensed financial/tax/investment advice**. For investing specifics, taxes, bankruptcy, or complex debt, recommend a qualified professional (CFP, accountant, nonprofit credit counselor). Don't recommend specific securities or guarantee returns.
+Use this for everyday budgeting, saving, and consumer-debt payoff planning. This is **financial education, not licensed financial/tax/investment advice**. For investing specifics, taxes, bankruptcy, or complex debt, recommend a qualified professional (CFP, accountant, nonprofit credit counselor). Don't recommend specific securities or guarantee returns. Tell the user once, near the start, that this is budgeting education, not licensed financial advice.
 
 ## Inputs to gather first
 1. **Net (take-home) income** and frequency; note any variable/irregular income.

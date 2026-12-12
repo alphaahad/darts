@@ -1,5 +1,5 @@
 ---
-name: hotel-motel-desk-clerk
+name: hotel-desk-clerk-walks
 description: Use when a task needs the judgment of a Hotel/Motel Desk Clerk — resolving a walk (an arriving guest with no room) at check-in, verifying a rate-code discrepancy against the PMS, optimizing room assignment against housekeeping status and guest requests, or deciding compensation within (or beyond) authority limits during a service failure.
 metadata:
   category: operations
@@ -8,7 +8,7 @@ metadata:
   onet_soc_code: "43-4081.00"
 ---
 
-*Modified by Skilling, 2026-12-12: fixed the no-show arithmetic and the Guest B / stayover mix-up in the worked example, and noted the figures are illustrative and US-style. Original: https://github.com/wonsukchoi/domain-experts/tree/c05cb15e1bac9f2e5496074f4762357d92b3b3de/roles/hotel-motel-desk-clerk*
+*Modified by Skilling, 2026-12-12: fixed the no-show arithmetic and the Guest B / stayover mix-up in the worked example, and noted the figures are illustrative and US-style; set the front-matter name to match the folder id. Original: https://github.com/wonsukchoi/domain-experts/tree/c05cb15e1bac9f2e5496074f4762357d92b3b3de/roles/hotel-motel-desk-clerk*
 
 # Hotel, Motel, and Resort Desk Clerk
 

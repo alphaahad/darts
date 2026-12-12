@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Modified by Skilling, 2026-12-12: each server runs in its own process group and the whole group is terminated on exit (the original stopped only the shell, leaving the server running). Original: https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/scripts/with_server.py
+# Modified by Skilling, 2026-12-12: each server runs in its own process group and the whole group is terminated on exit (the original stopped only the shell, leaving the server running); server output goes to DEVNULL instead of unread pipes, which could fill and hang the server. Original: https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/scripts/with_server.py
 """
 Start one or more servers, wait for them to be ready, run a command, then clean up.
 
@@ -94,8 +94,8 @@ def main():
             process = subprocess.Popen(
                 server['cmd'],
                 shell=True,
-                stdout=subprocess.PIPE,
-                stderr=subprocess.PIPE,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
                 # Own process group so the whole tree can be stopped on exit
                 start_new_session=(os.name != 'nt'),
                 creationflags=(subprocess.CREATE_NEW_PROCESS_GROUP if os.name == 'nt' else 0)

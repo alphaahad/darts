@@ -55,7 +55,8 @@
     "installs_packages": [
       "numpy==2.5.3",
       "pandas==3.0.6",
-      "pydoe==1.5.0"
+      "pydoe==1.5.0",
+      "scipy==1.18.1"
     ],
     "persistent_changes": false,
     "destructive_actions": []

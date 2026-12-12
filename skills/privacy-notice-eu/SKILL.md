@@ -27,7 +27,7 @@ lq_ai:
   self_improvement: false
 ---
 
-*Modified by Skilling, 2026-12-12: flagged § 26 BDSG as contested and softened the "2 clicks" rule. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu*
+*Modified by Skilling, 2026-12-12: flagged § 26 BDSG as contested, softened the "2 clicks" rule, removed docx-js, the unverified DPA-gap and DPIA statements, and corrected the AI Act dates. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu*
 
 # Pan-EU GDPR Privacy Notice Generator
 
@@ -213,7 +213,7 @@ Present as a table for the user to confirm:
 - Verify a Data Processing Agreement (Art. 28 GDPR) is in place. If not, flag as a **compliance gap** requiring remediation before the notice is finalized.
 - **What to disclose in the notice**: processor name (or category), purpose, location, transfer mechanism. Do NOT include DPA terms, sub-processor lists, or TOMs in the privacy notice — these belong in the Art. 28 agreement.
 - **What NOT to disclose**: specific technical/organizational measures (Art. 32), sub-processor chains, pricing, SLA details.
-- If the user confirms no DPA exists for a processor: note this in the summary and recommend immediate remediation. The privacy notice should still name the processor/category but add a note that the controller is in the process of formalizing the agreement.
+- If the user confirms no DPA exists for a processor: note this in the summary and recommend immediate remediation. The privacy notice should still name the processor/category.
 - Joint controllership (Art. 26): if applicable, the arrangement's essence must be disclosed in the notice, including respective responsibilities and the contact point for data subjects.
 
 ### Group E — Cookies & Tracking
@@ -246,7 +246,7 @@ Check whether a Data Protection Impact Assessment may be required. If **2 or mor
 
 **If 2+ indicators are flagged**:
 - Inform the user: "Based on the processing activities described, a Data Protection Impact Assessment (DPIA) under Art. 35 GDPR appears to be required."
-- Explain the notice implications: the privacy notice should reference that a DPIA has been conducted (without disclosing the DPIA content itself)
+- Explain the notice implications: only if a DPIA has actually been completed, the notice may mention it (without disclosing the DPIA content); GDPR does not require this
 - Recommend: "A DPIA is a separate compliance exercise and should be conducted before the processing begins. This privacy notice skill can draft the notice, but the DPIA should be prepared as a standalone document."
 - Check national mandatory DPIA lists (DE: DSK-Liste; FR: CNIL list of processing operations requiring DPIA)
 
@@ -311,7 +311,7 @@ Last updated: [DATE]
 - **Art. 21 Right to Object**: Must be presented **prominently and separately** from other rights (GDPR Art. 21(4)). In German notices, a separate "WIDERSPRUCHSRECHT" section is standard practice.
 - **Legal bases**: Cite article numbers precisely (e.g., "Art. 6(1)(f) DSGVO" not just "legitimate interest").
 - **Retention periods**: Use specific durations with legal justification, not vague language.
-- **AI disclosure**: If AI is used, include a dedicated section even if Art. 22 doesn't strictly apply — the AI Act requires transparency.
+- **AI disclosure**: If AI is used, include a dedicated section even if Art. 22 doesn't strictly apply — Art. 50 AI Act transparency duties (AI interaction, synthetic content) apply from 2 August 2026 to the systems it covers; other AI Act dates are phased and may change under the Digital Omnibus proposal; verify.
 - **Tables**: Use tables for purposes/bases/retention and for cookie categories. They improve readability.
 - **No internal references**: The final document must not contain references to this skill, CNIL guides, or other drafting aids.
 - **Confidence marking**: Tag each legal position per **Confidence and what gets handed back**. Never render a contested or unverified position as settled prose — leave a highlighted **[TO CONFIRM WITH COUNSEL: …]** flag instead, and record it in the delivery summary.
@@ -374,7 +374,7 @@ Generate the final document using the docx generation skill (`/mnt/skills/public
 - **Header**: Company name or "Privacy Notice"
 - **Footer**: Page numbers, "Last updated: [DATE]"
 
-Read the docx skill instructions before generating the file. Use `docx-js` for new documents. Follow all critical rules from the docx skill (DXA widths, LevelFormat.BULLET for lists, ShadingType.CLEAR for tables, etc.).
+Read the docx skill instructions before generating the file. Use the docx skill's own method for new documents (this skill installs nothing itself). Follow all critical rules from the docx skill (DXA widths, LevelFormat.BULLET for lists, ShadingType.CLEAR for tables, etc.).
 
 ### Delivery
 

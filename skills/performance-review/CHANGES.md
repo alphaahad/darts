@@ -9,6 +9,8 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Replaced the link to ../../CONNECTORS.md (outside the skill folder) with a short connectors note, and declared the optional read-only HRIS and project-tracker connectors with a data-minimisation line | SAFETY.md R9 (files outside the folder) and section 5 (declared capabilities); HRIS data is personal data | Not yet |
+| 2026-12-12 | `SKILL.md` | Replaced the invented `Company Target` percentages in the Rating Distribution table with `[company target, if any]` | They were invented forced-distribution norms presented as the company's target | Not yet |
+| 2026-12-12 | `SKILL.md` | Added Tip 5, "Keep it fair and lawful" (documented work only, no protected characteristics, HR review before a plan, pay cut or dismissal) | HR output about real people with legal consequences; upstream had no fairness or escalation line | Not yet |
 
 Each changed file starts with a notice like:
 

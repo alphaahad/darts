@@ -16,6 +16,9 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `references/21cfr11-compliance-guide.md` | Removed 21 CFR 11.10(e) from the predicate-rule table; labelled password and session values as example policy | 11.10(e) is Part 11's own audit-trail clause; the values are not Part 11 requirements | Not yet |
 | 2026-12-12 | `references/document-control-procedures.md` | Retention wording changed from "Life of device + 2 years" to "Device lifetime, not less than 2 years from release" | Matches ISO 13485 clause 4.2.5 | Not yet |
 | 2026-12-12 | `scripts/document_validator.py` | `--output json` serialises the Severity enum as its value instead of crashing | Sandbox report: crash with `--output json` | not yet |
+| 2026-12-12 | `scripts/document_version_control.py` | (Previously undeclared) Typo fixed: the status string "OBsolete" became "Obsolete" in `withdraw_document` | Complete change record | Not yet |
+| 2026-12-12 | `references/document-control-procedures.md` | Quality Records retention row changed from "2 years beyond device discontinuation" to "Device lifetime, not less than 2 years from release" | Inconsistent with the corrected rows above it and with ISO 13485 4.2.5 | Not yet |
+| 2026-12-12 | `SKILL.md` | Added: the `signature_hash` is a plain checksum, not a Part 11 electronic signature | Avoids overstating compliance (R23) | Not yet |
 
 Each changed file starts with a notice like:
 

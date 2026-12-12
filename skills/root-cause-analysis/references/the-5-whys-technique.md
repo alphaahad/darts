@@ -1,5 +1,7 @@
 # The 5 Whys Technique
 
+*Modified by Skilling, 2026-12-12: corrected the worked example so its root cause matches its Whys. Original: https://github.com/aj-geddes/useful-ai-prompts/tree/3f5182cfd739fc113f4af5244a1cf342ad7f7911/skills/root-cause-analysis/references/the-5-whys-technique.md*
+
 ## The 5 Whys Technique
 
 ```yaml
@@ -22,7 +24,7 @@ Why 4: Why was index missing?
 Why 5: Why wasn't production-like data used?
   Answer: Load testing environment doesn't mirror production
 
-Root Cause: Load testing environment under-provisioned
+Root Cause: Load testing environment does not use production-like data volume
 
 Solution: Update load testing environment with production-like data
 

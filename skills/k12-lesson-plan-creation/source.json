@@ -1,7 +1,7 @@
 {
   "id": "k12-lesson-plan-creation",
   "name": "K-12 Lesson Plan Creation",
-  "description": "Creates a lesson plan, student-facing materials, and observation template. Load this skill BEFORE asking the teacher any clarifying question about grade, subject, topic, standard, or timing. Use when a K-12 teacher needs a math, ELA, science, or social studies lesson built from scratch — even if grade, subject, or topic isn't yet stated. Do NOT load for grading, a rubric, assessment feedback, a quiz, or a standards lookup — answer those directly. Triggers on explicit requests (lesson plan,...",
+  "description": "Builds a ready-to-teach US K-12 lesson package (lesson plan, student materials and an observation template) for math, ELA, science or social studies, aligned to Common Core, NGSS or state standards, as Word documents or Claude pages. Optionally uses the Learning Commons Knowledge Graph if you have connected it.",
   "categories": {
     "primary": "education/teachers",
     "also": [],

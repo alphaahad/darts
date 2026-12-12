@@ -1,6 +1,8 @@
-> Modified by Skilling, 2026-12-12: replaced scraping-tool advice that contradicted the LinkedIn terms warning with exports, official APIs and manual collection. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/references/reverse-engineering.md
+> Modified by Skilling, 2026-12-12: replaced scraping-tool advice that contradicted the LinkedIn terms warning with exports, official APIs and manual collection; second pass: renamed the "scrape" step, lowered the sample size to what the user can gather, labelled the $50K hook hypothetical, and added a note that SKILL.md's "No AI Tells" rules override the examples. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/references/reverse-engineering.md
 
 # Reverse Engineering Viral Content
+
+> SKILL.md's "No AI Tells" rules override the examples here.
 
 Instead of guessing what works, systematically analyze top-performing content in your niche and extract proven patterns.
 
@@ -27,9 +29,9 @@ Identify 10-20 creators in your space who consistently get high engagement:
 - Use tools like SparkToro, Followerwonk, or manual research
 - Look at who gets featured in industry newsletters
 
-### 2. SCRAPE — Collect Posts at Scale
+### 2. COLLECT — Gather Posts
 
-Gather 500-1000+ posts from your identified creators for analysis:
+Gather a sample of posts from your identified creators for analysis (a sample you collect or export yourself, as many as you can manage by hand or export):
 
 **Tools:**
 - **Export tools** — Platform-specific export features and official APIs
@@ -80,7 +82,7 @@ Example: "I stopped posting daily and my engagement doubled"
 Why it works: Curiosity gap + contrarian
 
 Pattern: "[Specific number] [things] that [outcome]:"
-Example: "7 pricing mistakes that cost me $50K:"
+Example (hypothetical): "7 pricing mistakes that cost me $50K:"
 Why it works: Specificity + loss aversion
 
 Pattern: "[Controversial take]"
@@ -186,7 +188,7 @@ Bridge from engagement to business results:
 ## Reverse Engineering Checklist
 
 - [ ] Identified 10-20 top creators in niche
-- [ ] Collected 500+ posts for analysis
+- [ ] Collected a sample of posts for analysis
 - [ ] Ranked by engagement rate
 - [ ] Documented top 10 hook patterns
 - [ ] Documented top 5 format patterns

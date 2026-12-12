@@ -51,12 +51,20 @@
       "node"
     ],
     "filesystem": {
-      "read": "working-folder",
-      "write": "working-folder"
+      "read": [
+        "working-folder",
+        "~/.browser-driver-manager/.env"
+      ],
+      "write": [
+        "working-folder",
+        "system temp (deleted on exit)",
+        "~/.npm and ~/.cache/puppeteer (only on the user-approved install)"
+      ]
     },
     "network": [
       "registry.npmjs.org",
-      "storage.googleapis.com"
+      "storage.googleapis.com",
+      "googlechromelabs.github.io"
     ],
     "credentials": [],
     "installs_packages": [

@@ -9,6 +9,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Replaced the instruction to invent missing employers, titles, dates and metrics with [placeholder] plus one question; removed the claim of PDF-theme export; removed the author's promotional link | SAFETY.md R19 (no invented facts) and R24 (no promotion); the skill cannot produce a PDF | Not yet |
+| 2026-12-12 | `SKILL.md` | "the skill quantifies them" -> "the skill turns them into accomplishment bullets" | Contradicted the never-invent-a-number rule (R19) | Not yet |
 
 Each changed file also starts with a notice like:
 

@@ -10,6 +10,7 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Removed the 'Run this skill in your browser' promotional link | SAFETY.md R24 | Not yet |
 | 2026-12-12 | `SKILL.md` | Added 'check the deadline to bring a claim and any pre-action steps' to the filing checklist; named cases where proper legal advice is needed; restated 'information, not legal advice' | Regulated field (R23); missing time-limit check | Not yet |
+| 2026-12-12 | `SKILL.md` | Framework item 1: if the time limit is close, check the deadline first and get advice rather than waiting for the demand's pay-by date | The demand-first advice could make a user near the limitation date lose the claim | not yet |
 
 Each changed file starts with a notice like:
 

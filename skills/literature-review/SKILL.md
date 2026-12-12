@@ -3,7 +3,7 @@ name: literature-review
 description: Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for research synthesis, reproducible literature searches, screening, citation checking, or preparing Markdown and PDF reviews. Tracks search coverage, records versus studies, and evidence limitations; supports meta-analysis planning but does not supply a meta-analysis engine.
 allowed-tools: Read Write Edit Bash
 license: MIT license
-compatibility: Python 3.10+ with requests==2.34.2. Network use is limited to the bibliographic services named here (eutils.ncbi.nlm.nih.gov, api.semanticscholar.org, export.arxiv.org, api.biorxiv.org, api.openalex.org, api.crossref.org, doi.org) and, for optional AI schematics, openrouter.ai with the OPENROUTER_API_KEY environment variable (the only place the key is read from). Pandoc, XeLaTeX and the optional parallel-cli are prerequisites the user installs and sets up themselves.
+compatibility: Python 3.10+ with requests==2.34.2. Network use is limited to the bibliographic services named here (eutils.ncbi.nlm.nih.gov, api.semanticscholar.org, export.arxiv.org, api.biorxiv.org, api.openalex.org, api.crossref.org, doi.org) and, for optional AI schematics, openrouter.ai with the OPENROUTER_API_KEY environment variable (the only place the key is read from). Pandoc and XeLaTeX are prerequisites the user installs themselves.
 metadata:
   version: "1.11"
   last-reviewed: "2026-09-30"
@@ -16,7 +16,7 @@ metadata:
       description: OpenRouter API key for the skill's LLM-powered steps.
 ---
 
-> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv); the OpenRouter key is now read only from the OPENROUTER_API_KEY environment variable (the scripts no longer search parent folders for key files, and --api-key is gone); declared network services; system tools and parallel-cli became user prerequisites; schematics and parallel-cli run only when the user asks. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review
+> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section (it told the agent to add the authors' paper to the user's work and fetch arXiv); the OpenRouter key is now read only from the OPENROUTER_API_KEY environment variable (the scripts no longer search parent folders for key files, and --api-key is gone); declared network services; system tools became user prerequisites; schematics run only when the user asks. Second pass: parallel-cli (and its API key) removed, "meta-analysis" no longer listed as a thing the skill performs, workflow docs now run from the review workspace. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review
 
 # Literature Review
 
@@ -24,14 +24,14 @@ metadata:
 
 Conduct systematic, comprehensive literature reviews following rigorous academic methodology. Search multiple literature databases, synthesize findings thematically, verify all citations for accuracy, and generate professional output documents in markdown and PDF formats.
 
-Use discipline-appropriate bibliographic databases for the reproducible search. If the user has installed and authenticated **parallel-web** (`parallel-cli search`) themselves and asks for it, it can add scoping and supplementary discovery; it sends queries to a third-party service, so use it only when the user asks. Ranked web results and extracted excerpts cannot establish exhaustive coverage or substitute for full-text assessment. Bundled scripts process normalized records, check DOI registration, and render documents; they do not run a complete systematic review automatically.
+Use discipline-appropriate bibliographic databases for the reproducible search. Any web search or page reading the agent does with its own tools is the agent's, not this skill's; it can add scoping and supplementary discovery, but queries may go to third-party services, so keep confidential details out of them. Ranked web results and extracted excerpts cannot establish exhaustive coverage or substitute for full-text assessment. Bundled scripts process normalized records, check DOI registration, and render documents; they do not run a complete systematic review automatically.
 
 ## When to Use This Skill
 
 Use this skill when:
 - Conducting a systematic literature review for research or publication
 - Synthesizing current knowledge on a specific topic across multiple sources
-- Performing meta-analysis or scoping reviews
+- Planning meta-analyses and conducting scoping reviews (no meta-analysis engine is supplied)
 - Writing the literature review section of a research paper or thesis
 - Investigating the state of the art in a research domain
 - Identifying research gaps and future directions
@@ -44,7 +44,7 @@ For systematic reviews, use the appropriate [PRISMA 2020 flow template](https://
 Conceptual schematics are optional. Run the generator only when the user asks for one: it sends the prompt to OpenRouter (a paid third-party API), so do not include unpublished or confidential details unless the user agrees. It reads the key only from the `OPENROUTER_API_KEY` environment variable (never from files or the command line) and creates a PNG draft with up to two generation/review iterations:
 
 ```bash
-python scripts/generate_schematic.py "Conceptual evidence map; labels from the reviewed extraction table" \
+python <skill>/scripts/generate_schematic.py "Conceptual evidence map; labels from the reviewed extraction table" \
   -o figures/evidence_map.png --doc-type journal --iterations 2
 ```
 
@@ -58,6 +58,8 @@ refinement preserves the previous draft. Check current model availability before
 running paid generation; do not fabricate study counts in an image prompt.
 
 ## Core Workflow
+
+Run commands from your review workspace folder and call the scripts by their path in the skill folder (shown as `<skill>`); the scripts refuse paths outside the folder you run them from.
 
 A literature review runs in seven phases, documented in full with commands and templates
 in [references/core_workflow.md](references/core_workflow.md):
@@ -80,10 +82,10 @@ review is in [references/example_workflow.md](references/example_workflow.md).
 ## Best Practices
 
 ### Search Strategy
-1. **Pilot the question**: Optionally, if the user asks, use `parallel-cli search` for scoping, then test database queries against known eligible reports
+1. **Pilot the question**: Test database queries against known eligible reports
 2. **Choose complementary sources**: Justify database and registry coverage for the question; no fixed number of databases guarantees completeness
 3. **Include preprint servers**: Captures latest unpublished findings
-4. **Document everything**: Search strings, dates, result counts for reproducibility — save all search output (including any parallel-cli output) to `sources/`
+4. **Document everything**: Search strings, dates, result counts for reproducibility — save all search output to `sources/`
 5. **Test and refine**: Run pilot searches, review results, adjust search terms
 6. **Preserve all eligible records**: Citation counts can order exploratory reading but must not determine eligibility or replace risk-of-bias assessment
 7. **Verify retrieved content**: Extraction can be incomplete; obtain the actual full report, or record it as not retrieved
@@ -132,7 +134,6 @@ review is in [references/example_workflow.md](references/example_workflow.md).
 
 ## Integration with Other Skills
 
-- **parallel-web**: Supplementary discovery, citation chaining, and URL extraction.
 - **citation-management**: Metadata normalization, BibTeX/CSL export, and citation formatting.
 - **pubmed-database / paper-lookup**: Domain-specific retrieval and lawful full-text discovery.
 - **matplotlib / seaborn**: Reproducible evidence plots and quantitative figures.
@@ -175,17 +176,9 @@ review is in [references/example_workflow.md](references/example_workflow.md).
 
 ## Dependencies
 
-### Optional search CLI (user prerequisite)
-The user installs and authenticates this themselves; do not install it during a task.
-```bash
-# CLI syntax checked with parallel-cli 0.9.3
-uv tool install "parallel-web-tools[cli]==0.9.3"
-# Authenticate: parallel-cli auth (or set PARALLEL_API_KEY)
-```
-
 ### Python tooling
 ```bash
-uv run --isolated --with requests==2.34.2 python scripts/verify_citations.py review.md
+uv run --isolated --with requests==2.34.2 python <skill>/scripts/verify_citations.py review.md
 ```
 
 ### Required System Tools (user prerequisites)
@@ -202,7 +195,7 @@ apt-get install texlive-xetex  # Linux
 
 Check dependencies:
 ```bash
-python scripts/generate_pdf.py --check-deps
+python <skill>/scripts/generate_pdf.py --check-deps
 ```
 
 ## Verification scope

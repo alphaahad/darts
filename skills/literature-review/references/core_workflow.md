@@ -1,8 +1,8 @@
-> Modified by Skilling, 2026-12-12: parallel-cli is used only when the user has set it up and asks for it. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/references/core_workflow.md
+> Modified by Skilling, 2026-12-12: parallel-cli passages removed; run-from-workspace instruction replaces run-from-skill-folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/references/core_workflow.md
 
 # Core Workflow
 
-Illustrative workflow; example queries, dates, counts, and numerical findings are not executed review results. Run commands from this skill directory, using paths to your review workspace.
+Illustrative workflow; example queries, dates, counts, and numerical findings are not executed review results. Run commands from your review workspace folder and call the scripts by their path in the skill folder (for example `python <skill>/scripts/search_databases.py ...`); copy `assets/review_template.md` from the skill folder into the workspace.
 
 All seven phases in full: planning and scoping, systematic search, screening and
 selection, data extraction and quality assessment, synthesis and analysis, citation
@@ -27,7 +27,6 @@ Literature reviews follow a structured, multi-phase workflow:
    - List synonyms, abbreviations, and related terms for each concept
    - Plan Boolean operators (AND, OR, NOT) to combine terms
    - Select complementary bibliographic databases and registries appropriate to the question
-   - **Optionally, if the user has set it up and asks for it, use parallel-web (`parallel-cli search`) for initial scoping** to quickly gauge the landscape before formal database searches
 
 4. **Set Inclusion/Exclusion Criteria**:
    - Date range (e.g., the explicitly historical interval 2015-2024)
@@ -40,28 +39,7 @@ Literature reviews follow a structured, multi-phase workflow:
 
 1. **Multi-Database Search**:
 
-   Select bibliographic databases and registries appropriate for the domain. Use optional web search for scoping and supplementary discovery; record it separately from database exports.
-
-   **Supplementary web discovery (parallel-web; only if the user has installed and authenticated it and asks for it, since queries go to a third-party service):**
-   - Use `parallel-cli search` with academic domain filtering for broad scholarly coverage
-   - Consider academic-focused and general searches; ranked samples do not guarantee complete retrieval
-   ```bash
-   mkdir -p sources
-   # Illustrative ranked sample; not a complete search
-   parallel-cli search "your research topic" -q "keyword1" -q "keyword2" \
-     --json --max-results 10 --excerpt-max-chars-total 27000 \
-     --include-domains "scholar.google.com,arxiv.org,pubmed.ncbi.nlm.nih.gov,semanticscholar.org,biorxiv.org,medrxiv.org,ncbi.nlm.nih.gov,nature.com,science.org,ieee.org,acm.org,springer.com,wiley.com,cell.com,pnas.org,nih.gov" \
-     -o sources/litreview_<topic>-academic.json
-
-   # General search for supplementary sources
-   parallel-cli search "your research topic" -q "keyword1" -q "keyword2" \
-     --json --max-results 10 --excerpt-max-chars-total 27000 \
-     -o sources/litreview_<topic>-general.json
-   ```
-   - Use `parallel-cli extract --full-content` to request content from accessible paper URLs; check for truncation and retrieval errors
-   ```bash
-   parallel-cli extract "https://arxiv.org/abs/1706.03762" --full-content --json
-   ```
+   Select bibliographic databases and registries appropriate for the domain. Record any supplementary discovery separately from database exports.
 
    **Biomedical & Life Sciences:**
    - Search PubMed via its interface or E-utilities; PMC has different full-text coverage
@@ -97,9 +75,9 @@ Literature reviews follow a structured, multi-phase workflow:
 3. **Export and Aggregate Results**:
    - Export results in JSON format from each database
    - Normalize raw provider responses into a JSON array, preserving raw exports and provenance separately
-   - Use `scripts/search_databases.py` for post-processing:
+   - Use `<skill>/scripts/search_databases.py` for post-processing:
      ```bash
-     python scripts/search_databases.py combined_results.json \
+     python <skill>/scripts/search_databases.py combined_results.json \
        --deduplicate \
        --format markdown \
        --output aggregated_results.md
@@ -109,7 +87,7 @@ Literature reviews follow a structured, multi-phase workflow:
 
 1. **Deduplication**:
    ```bash
-   python scripts/search_databases.py results.json --deduplicate --format json --output unique_results.json
+   python <skill>/scripts/search_databases.py results.json --deduplicate --format json --output unique_results.json
    ```
    - Keeps first normalized DOI; title fallback compares DOI-less records only. Review matches and retain raw duplicates for enrichment
    - Document number of duplicates removed
@@ -168,7 +146,7 @@ Literature reviews follow a structured, multi-phase workflow:
 
 1. **Create Review Document** from template:
    ```bash
-   cp assets/review_template.md my_literature_review.md
+   cp <skill>/assets/review_template.md my_literature_review.md
    ```
 
 2. **Write Thematic Synthesis** (NOT study-by-study summaries):
@@ -208,7 +186,7 @@ Literature reviews follow a structured, multi-phase workflow:
 
 1. **Verify All DOIs**:
    ```bash
-   python scripts/verify_citations.py my_literature_review.md
+   python <skill>/scripts/verify_citations.py my_literature_review.md
    ```
 
    This script:
@@ -234,7 +212,7 @@ Literature reviews follow a structured, multi-phase workflow:
 
 1. **Generate PDF**:
    ```bash
-   python scripts/generate_pdf.py my_literature_review.md \
+   python <skill>/scripts/generate_pdf.py my_literature_review.md \
      --bibliography my_literature_review.bib --csl styles/apa.csl \
      --output my_review.pdf
    ```

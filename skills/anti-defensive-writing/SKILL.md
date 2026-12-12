@@ -14,7 +14,7 @@ description: >
   experiments, defensive writing, AI-flavored academic writing.
 ---
 
-> Modified by Skilling, 2026-12-12: added honesty limits (section 0) so the agent never fabricates, misstates or hides results, limitations or negative findings that bear on the claims or that the venue requires; adjusted the description, experiment rule and decision rule 7 to match. Original: https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/tree/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/skills/anti-defensive-writing-en
+> Modified by Skilling, 2026-12-12: added honesty limits (section 0) so the agent never fabricates, misstates or hides results, limitations or negative findings that bear on the claims or that the venue requires; adjusted the description, experiment rule and decision rule 7 to match; pointed the 'Never say you lost' rule back to section 0. Original: https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill/tree/e65bd9d8bf8ed8b9af809e5aff8237d76370876d/skills/anti-defensive-writing-en
 
 # The Press-Release Principle (Paper as Press Conference)
 
@@ -86,7 +86,9 @@ offer an honest alternative (for example, narrowing the claim).
 - Banned self-weakening phrases: "unfortunately", "merely", "only achieves",
   "still lags far behind", "limited improvement", "severely insufficient".
 - **Never say you lost.** For unfavorable results, avoid "our method is weaker",
-  "performance drops", "fails to surpass". Judge in order:
+  "performance drops", "fails to surpass". Judge in order
+  (all within section 0: a loss that bears on a claim the paper makes is
+  reported plainly):
   ① must this result be discussed at all; ② can it be explained by different
   goals, constraints, or applicable scenarios; ③ does it reflect a reasonable
   trade-off; ④ can the claim be narrowed to avoid a head-on collision;

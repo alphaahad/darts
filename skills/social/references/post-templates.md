@@ -1,3 +1,7 @@
+*Modified by Skilling, 2026-12-12: added a note that SKILL.md's "No AI Tells" rules override these examples. Original: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/social/references/post-templates.md*
+
+> SKILL.md's "No AI Tells" rules override the examples here.
+
 # Post Format Templates
 
 Ready-to-use templates for different platforms and content types.

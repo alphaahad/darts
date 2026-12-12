@@ -24,7 +24,7 @@ Ask for (if not provided, else infer and label):
 
 ### Critical / priority items (fix first)
 The violations that shut kitchens — each with the standard and a pass/fail check:
-- **Temperature (US FDA Food Code values; other countries and local codes differ, e.g. the UK uses 8°C cold and 63°C hot holding, so confirm yours):** cold holding ≤ 41°F, hot holding ≥ 135°F, cooking temps, cooling (135→70°F in 2h, 70→41°F in 4h), thermometer calibrated.
+- **Temperature (US FDA Food Code values; other countries and local codes differ, e.g. England, Wales and Northern Ireland use 8°C cold and 63°C hot holding, and Scotland's rules differ, so confirm yours):** cold holding ≤ 41°F, hot holding ≥ 135°F, cooking temps, cooling (135→70°F in 2h, 70→41°F in 4h), thermometer calibrated.
 - **Cross-contamination:** raw-above-ready storage order, separate boards/utensils, sanitizer concentration.
 - **Hygiene:** handwash sinks stocked & accessible, no bare-hand contact with ready-to-eat food, sick-employee policy.
 - **Pests:** no activity/harborage, entry points sealed.

@@ -1,5 +1,7 @@
 # Learning Commons Knowledge Graph — call sequences
 
+*Modified by Skilling, 2026-12-12: the no-connector footer is now neutral and does not name a product. Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/references/learning-commons-kg.md*
+
 Used by `k12-lesson-plan-creation` Step 2 **only when the LC Knowledge Graph tools are available**.
 If they are not, skip this file entirely (SKILL.md Step 2 has the fallback).
 Each section below is the call sequence for one subject. Calling the KG when connected is
@@ -20,7 +22,7 @@ terms missed, so spend the remaining attempts with different keywords (the cours
 the era, the standard family) rather than falling back early. If no usable standard after
 3 calls to `find_standard_statement`, stop searching — proceed with the best-matching
 standard from training knowledge for the grade and topic, and add the partial-coverage
-footer to the lesson plan. Never call `find_curriculum_lessons` to locate a standard.
+footer (the same neutral footer text used when the KG is not connected: "Standards and misconceptions were drafted from general knowledge and not checked against an official standards source. Check the standard code and wording against your state's published standards.") to the lesson plan. Never call `find_curriculum_lessons` to locate a standard.
 
 From the chosen standard, extract: the verbatim statement text, its `code`, and `caseIdentifierUUID` (store — required for all subsequent calls). When the statement has lettered sub-parts, the verbatim quote is the sub-part(s) this lesson targets, with the parent named by code.
 
@@ -46,7 +48,7 @@ The only cross-call data dependencies are the standard's `caseIdentifierUUID` (u
 
 **Curriculum-terminology check (if not IM-confirmed):** Before proceeding, scan your working notes and verify they contain zero mentions of "Illustrative Mathematics," "IM," any MLR name (MLR 1–8), "Compare and Connect," "Stronger and Clearer Each Time," or any IM lesson/activity title. Remove any that remain — a teacher who has not confirmed IM must not receive IM-specific terminology in the lesson or in chat (the same rule as SKILL.md's Copyright guardrail).
 
-**If KG not connected:** draft from best knowledge; add footer: *"Generated without the Learning Commons Knowledge Graph. Standards and misconceptions reflect general best practice."*
+**If KG not connected:** draft from best knowledge; add footer: *"Standards and misconceptions were drafted from general knowledge and not checked against an official standards source. Check the standard code and wording against your state's published standards."*
 
 → **KG phase complete. Proceed immediately to Step 3.**
 
@@ -64,7 +66,7 @@ Call BEFORE drafting. Not calling when connected is a critical failure. Make all
 
 3. **Text complexity check**: If an anchor text is identified (from teacher or KG), note whether its Lexile falls in the correct CCSS grade-band range. Flag if outside band.
 
-**If KG not connected:** draft from best knowledge; add footer: *"Generated without the Learning Commons Knowledge Graph. Standards and misconceptions reflect general best practice."*
+**If KG not connected:** draft from best knowledge; add footer: *"Standards and misconceptions were drafted from general knowledge and not checked against an official standards source. Check the standard code and wording against your state's published standards."*
 
 → **KG phase complete. Proceed immediately to Step 3.**
 
@@ -82,7 +84,7 @@ Note: `find_learning_components_from_standard` and `find_standards_progression_f
 
 2. **OpenSciEd unit and lesson**: Call `find_curriculum_lessons(caseIdentifierUUID=<uuid from step 1>, author="OpenSciEd")` → select the single most relevant lesson (grade-level match first, then closest topic match). Call `find_materials_for_lesson(lessonIdentifier, materialSource=["activity"])` → extract: (a) unit anchoring phenomenon; (b) unit driving question; (c) this lesson's investigative phenomenon or question; (d) this lesson's position in the unit storyline; (e) which SEP(s) and CCC(s) are foregrounded; (f) any specific routines or activity structures used. **Do NOT reproduce OSE student-facing text, investigation prompts, or discussion questions verbatim — these must be rewritten as original content.**
 
-**If KG not connected:** draft from best knowledge; add footer: *"Generated without the Learning Commons Knowledge Graph. Standards and OpenSciEd alignment reflect general best practice."*
+**If KG not connected:** draft from best knowledge; add footer: *"Standards and curriculum alignment were drafted from general knowledge and not checked against an official standards source. Check the standard code and wording against your state's published standards."*
 
 → **KG phase complete. Proceed immediately to Step 3.**
 

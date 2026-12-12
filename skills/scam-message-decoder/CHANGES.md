@@ -15,3 +15,5 @@ Each changed file also starts with a notice like:
 ```
 Modified by Skilling, 2026-12-12: <short description>. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-decoders/skills/scam-message-decoder
 ```
+
+Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none).

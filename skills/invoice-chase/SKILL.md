@@ -13,7 +13,7 @@ description: >
 allowed-tools: Read
 ---
 
-> Modified by Skilling, 2026-12-12: per-recipient approval before any send, draft or pay link; setup answer and voice notes no longer stored; WebFetch grant removed; links to shared files outside the folder replaced by bundled reference/shared-rules.md; connector-building and cross-skill offers removed. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/small-business/skills/invoice-chase
+> Modified by Skilling, 2026-12-12: per-recipient approval before any send, draft or pay link; setup answer and voice notes no longer stored; WebFetch grant removed; links to shared files outside the folder replaced by bundled reference/shared-rules.md; connector-building and cross-skill offers removed; added a no-penalties-or-legal-threats gate; scoring uses the connected ledger's history. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/small-business/skills/invoice-chase
 
 # Invoice Chase
 
@@ -58,7 +58,7 @@ Do not ask again later in the same session. Stripe is not a setup question: when
 
    If Airwallex is connected, its side of the check is the invoice itself: an Airwallex invoice whose `payment_status` is `PAID` while the ledger still shows the balance open is "possibly paid — verify" too. No date window and no rate-limit retry are needed; it is one list call.
 
-3. **Score each customer.** Read [reference/tone-matching.md](reference/tone-matching.md) for scoring logic. Result: `good-payer`, `occasionally-late`, or `repeat-late`.
+3. **Score each customer.** Read [reference/tone-matching.md](reference/tone-matching.md) for scoring logic, using the connected ledger's payment history. Result: `good-payer`, `occasionally-late`, or `repeat-late`.
 
 4. **Draft reminder emails.** One email per customer — consolidate multiple overdue invoices into one email. Match tone to score. See [reference/examples/gentle-reminder.md](reference/examples/gentle-reminder.md) and [reference/examples/firm-reminder.md](reference/examples/firm-reminder.md).
 
@@ -87,6 +87,7 @@ Do not ask again later in the same session. Stripe is not a setup question: when
 - **Never include a customer who paid in the last 14 days.** Flag as "possibly paid — verify" instead.
 - **Never send to a customer not in the ledger's AR report** (or Stripe or Airwallex, if connected). No reminders from memory alone.
 - **One approval covers one recipient and the draft as shown.** Changing a draft or adding a customer after approval needs a new yes for that recipient.
+- **No penalties or legal threats the owner did not supply.** Do not add late fees, interest, credit holds, collection-agency or legal-action wording unless the owner gives it from their own terms. Rules on late-payment interest and debt-collection letters differ by country and contract; if the owner asks about charging interest or escalating, say so and suggest they check with their accountant or a lawyer.
 
 ## No connectors at all
 

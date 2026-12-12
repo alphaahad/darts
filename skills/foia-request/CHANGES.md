@@ -15,3 +15,5 @@ Each changed file also starts with a notice like:
 ```
 Modified by Skilling, 2026-12-12: <short description>. Original: <url>
 ```
+
+Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none).

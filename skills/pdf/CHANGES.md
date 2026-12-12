@@ -9,6 +9,8 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Added a Prerequisites section with exact versions (`pypdf==6.4.0`, `pdfplumber==0.11.4`, `reportlab==4.2.5`, `pypdfium2==4.30.0`, `pdf2image==1.17.0`, `pytesseract==0.3.13`, `Pillow==11.3.0`, optional `pdf-lib@1.17.1`), replaced the bare install comment, told the agent not to install without the user's approval, and added a note to write results to a new file; added the modification notice | R11, T11; copy-first for user files (R16) | not yet |
+| 2026-12-12 | `REFERENCE.md` | `qpdf --replace-input corrupted.pdf` (overwrites the original) replaced by `qpdf corrupted.pdf repaired.pdf`; added the modification notice | Contradicted the write-to-a-new-file rule (R16) | not yet |
+| 2026-12-12 | `source.json` | `executes_code` now also lists `shell` (the documented qpdf, pdftotext, pdftoppm, pdftk and tesseract commands) | Declaration must match the content | n/a |
 
 Each changed text or code file starts with (or, in `SKILL.md`, has just below its front matter) a notice like:
 

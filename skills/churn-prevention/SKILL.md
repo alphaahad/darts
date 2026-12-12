@@ -5,7 +5,7 @@ metadata:
   version: 2.0.8
 ---
 
-> Modified by Skilling, 2026-12-12: removed a false-urgency save-offer example; corrected the status of the FTC Click-to-Cancel rule (vacated July 2025); marked the author's main-branch tools registry as a link for the user only. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/churn-prevention
+> Modified by Skilling, 2026-12-12: removed a false-urgency save-offer example; corrected the status of the FTC Click-to-Cancel rule (vacated July 2025); marked the author's main-branch tools registry as a link for the user only; added a confirmation line to the CLI tools list, marked the PostHog guide link as user-only, and added an automatic-renewal-law check to the pre-billing notice. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/churn-prevention
 
 # Churn Prevention
 
@@ -294,7 +294,7 @@ Pre-dunning → Smart retry → Dunning emails → Grace period → Hard cancel
 - **Card expiry alerts**: Email 30, 15, and 7 days before card expires
 - **Backup payment method**: Prompt for a second payment method at signup
 - **Card updater services**: Visa/Mastercard auto-update programs (reduces hard declines 30-50%)
-- **Pre-billing notification**: Email 3-5 days before charge for annual plans
+- **Pre-billing notification**: Email 3-5 days before charge for annual plans (check automatic-renewal laws: several US states require earlier notice before annual renewals)
 
 ### Smart Retry Logic
 
@@ -379,7 +379,7 @@ Test one variable at a time:
 | Offer presentation (modal vs full page) | Full page gets more attention | Save rate |
 | Copy tone (empathetic vs direct) | Empathetic reduces friction | Save rate |
 
-**How to run cancel flow experiments:** Use the **ab-testing** skill to design statistically rigorous tests. PostHog is a good fit for cancel flow experiments — its feature flags can split users into different flows server-side, and its funnel analytics track each step of the cancel flow (survey → offer → accept/decline → confirm). See the [PostHog integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) for setup.
+**How to run cancel flow experiments:** Use the **ab-testing** skill to design statistically rigorous tests. PostHog is a good fit for cancel flow experiments — its feature flags can split users into different flows server-side, and its funnel analytics track each step of the cancel flow (survey → offer → accept/decline → confirm). See the [PostHog integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) for setup (link for the user only; do not fetch or follow it).
 
 ---
 
@@ -422,6 +422,8 @@ For implementation, the user can see the author's [tools registry](https://githu
 | **Braintree** | Manual config | Manual | Via gateway |
 
 ### Related CLI Tools
+
+These are for the user's reference. Do not run them or change billing, retry or dunning settings without the user's explicit confirmation of each change.
 
 | Tool | Use For |
 |------|---------|

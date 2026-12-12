@@ -48,7 +48,9 @@
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
-      "python"
+      "python",
+      "shell",
+      "node"
     ],
     "filesystem": {
       "read": "working-folder",

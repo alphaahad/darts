@@ -6,6 +6,10 @@
 
 The original author has not reviewed or approved these changes unless stated below.
 
-No changes to the author's files.
+| Date | Files | What changed | Why | Offered upstream |
+|---|---|---|---|---|
+| 2026-12-12 | `SKILL.md` | Added design principle 6: no questions about protected characteristics (age, family plans, religion, health, nationality and similar); legality varies by country | Prevent unlawful or discriminatory interview questions | Not yet |
+
+The changed file also carries a visible "Modified by Skilling" notice.
 
 Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none).

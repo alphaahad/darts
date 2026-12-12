@@ -2,7 +2,7 @@
 name: home-workout-builder
 description: "Build a home workout plan that fits your gear, time, and goal — a real weekly structure, not a random list of exercises. Use when asked to build a home workout, make me a workout plan, exercise routine at home, or how do I work out with no gym. Produces a weekly plan matched to your equipment and schedule, each session with warm-up, main work, sets/reps, and progression, swaps for missing gear, and a way to make it harder over time — with a plain 'this isn't medical advice, stop if it hurts' note."
 ---
-*Modified by Skilling, 2026-12-12: removed promotional link to the author's website (SAFETY.md R24). Original: https://github.com/mohitagw15856/pm-claude-skills*
+*Modified by Skilling, 2026-12-12: removed promotional link to the author's website (SAFETY.md R24); added a medical red-flag line to step 5. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-wellbeing/skills/home-workout-builder*
 
 # Home Workout Builder
 
@@ -31,7 +31,7 @@ Ask for these if not provided:
 2. **Cover the movement patterns.** Push, pull, squat/hinge, and core each session or across the week — not just the fun exercises.
 3. **Prescribe sets, reps, and rest.** Vague "do some push-ups" doesn't progress; give real numbers tied to the goal.
 4. **Build in progression.** Add reps/sets, slow the tempo, or move to a harder variation weekly — progressive overload is what makes it work.
-5. **Keep it safe and doable.** Warm-up, form cues, and honest scaling; flag that pain isn't "pushing through," and to see a professional for injuries/conditions.
+5. **Keep it safe and doable.** Warm-up, form cues, and honest scaling; flag that pain isn't "pushing through," and to see a professional for injuries/conditions. Before starting, suggest a check with a doctor if the person is pregnant, has a heart or lung condition, recent surgery or injury, or has been inactive with a health condition. Tell them to stop and seek medical help at once for chest pain, fainting or dizziness, or unusual breathlessness.
 
 ## Output Format
 

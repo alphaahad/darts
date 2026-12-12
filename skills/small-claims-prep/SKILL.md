@@ -3,7 +3,7 @@ name: small-claims-prep
 description: "Prepare a small-claims case end to end — the demand letter that often settles it first, the evidence pack, what to file, and a plain-English walkthrough of the hearing. Use when asked to take someone to small claims, sue in small claims court, prepare a small claims case, or someone owes me money and won't pay. Produces a final demand letter, the claim summary with amount and legal-ish basis, the organized evidence pack, a filing checklist, and a calm hearing script — flagging jurisdiction limits to verify. Not legal advice."
 ---
 
-*Modified by Skilling, 2026-12-12: removed the author's promotional link; added a time-limit and pre-action-steps check and when to seek advice. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-legal/skills/small-claims-prep*
+*Modified by Skilling, 2026-12-12: removed the author's promotional link; added a time-limit and pre-action-steps check and when to seek advice; warned not to let the demand deadline pass the limitation date. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/plugins/pm-legal/skills/small-claims-prep*
 
 # Small-Claims Prep
 
@@ -28,7 +28,7 @@ Ask for these if not provided:
 
 ## Framework: Settle If You Can, File If You Must
 
-1. **Demand first, in writing.** A dated final demand with a specific amount and a "or I will file on [date]" line resolves a large share of cases — and becomes evidence you tried.
+1. **Demand first, in writing.** A dated final demand with a specific amount and a "or I will file on [date]" line resolves a large share of cases — and becomes evidence you tried. If the time limit for bringing the claim is close, do not let the demand's pay-by date run past it: check the deadline first and get advice.
 2. **Tell the money story simply.** Amount + why you're owed it + how you calculated it. Judges reward a clear number over a grievance.
 3. **Order the evidence as a timeline.** Chronological, labeled, one point per document. Confusion loses winnable cases.
 4. **Get the defendant right.** The correct legal name and address is the boring detail that sinks claims when wrong — nail it before filing.

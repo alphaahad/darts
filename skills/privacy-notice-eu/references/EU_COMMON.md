@@ -1,4 +1,4 @@
-*Modified by Skilling, 2026-12-12: fixed the German age-threshold citation, reversed the multi-market age rule, corrected the nationality example. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu*
+*Modified by Skilling, 2026-12-12: fixed the German age-threshold citation, reversed the multi-market age rule, corrected the nationality example, fixed the AI Act Art. 50 date, updated Slovenia and added Bulgaria and Cyprus to the age table. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu*
 
 # EU-Wide GDPR Reference
 
@@ -158,7 +158,7 @@ If the service uses AI/ML for decisions that produce legal or similarly signific
 - Exceptions: contract, law, explicit consent — but even then, safeguards required (human intervention, express point of view, contest)
 
 ### EU AI Act Interplay (Regulation 2024/1689)
-Applicable from August 2025 onwards (phased):
+Art. 50 AI Act transparency duties (AI interaction, synthetic content) apply from 2 August 2026 to the systems it covers; other AI Act dates are phased and may change under the Digital Omnibus proposal; verify.
 
 **Transparency obligations for AI systems (Art. 50 AI Act)**:
 - AI-generated content must be disclosed (chatbots, deepfakes, synthetic text)
@@ -201,7 +201,9 @@ In accordance with the EU AI Act (Regulation 2024/1689), we inform you that [spe
 |---------|-----|--------|
 | Austria | 14 | § 4(4) DSG |
 | Belgium | 13 | Art. 7 loi du 30 juillet 2018 |
+| Bulgaria | 14 | national law (verify) |
 | Croatia | 16 | default |
+| Cyprus | 14 | national law (verify) |
 | Czech Republic | 15 | § 7 Zákon č. 110/2019 |
 | Denmark | 13 | § 6 Databeskyttelsesloven |
 | Estonia | 13 | § 8 IKS |
@@ -221,7 +223,7 @@ In accordance with the EU AI Act (Regulation 2024/1689), we inform you that [spe
 | Portugal | 13 | Art. 16 Lei n.º 58/2019 |
 | Romania | 16 | default |
 | Slovakia | 16 | default |
-| Slovenia | 16 | default |
+| Slovenia | 15 | Art. 9 ZVOP-2 (verify; some sources list 16) |
 | Spain | 14 | Art. 7 LOPDGDD |
 | Sweden | 13 | 2 § Kompletterande dataskyddslag |
 

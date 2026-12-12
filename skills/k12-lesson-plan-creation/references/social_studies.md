@@ -1,5 +1,7 @@
 # Social Studies — lesson pedagogy
 
+*Modified by Skilling, 2026-12-12: the public-domain rule now says published before 1929 or a U.S. federal government document. Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/references/social_studies.md*
+
 Loaded by `k12-lesson-plan-creation` when the subject is **social studies / history**. This subject
 follows the C3 inquiry arc, generates a **single lesson** positioned within a unit arc, and
 **points to** primary sources rather than reproducing them.
@@ -83,7 +85,7 @@ Be sure that overall timing and timing for each section is realistic - do not ov
    phase that delivers it.
 4. **Source set (2 sources)** — sources are real, high-quality, and specifically cited
    (title, author, date, archive). If you have web search, confirm before using. A
-   public-domain text source (pre-1929, government documents) gets an excerpt reproduced, sized to the analysis the questions ask of it
+   public-domain text source (published before 1929, or a U.S. federal government document) gets an excerpt reproduced, sized to the analysis the questions ask of it
    as a `source_card`; an image, photograph, political cartoon, or copyrighted text isn't
    reproduced — name it (title, citation, where to find it) in Materials and the phase that
    uses it. Register each reproduced source in `shared` under its own key. For each source:
@@ -151,7 +153,7 @@ compose `documents[]` like this:
 - `shared.supporting_question`: the supporting question (one sentence, student-facing).
 - Each source as its own key — `shared.source_a`, `shared.source_b`: a `source_card` block
   (title, author, date, origin, **excerpt** — reproduce a public-domain excerpt sized to the analysis when
-  the source is pre-1929 or government text). A source you cannot reproduce (an image,
+  the source was published before 1929 or is a U.S. federal government document). A source you cannot reproduce (an image,
   political cartoon, photograph, copyrighted text) is named in the lesson plan — title,
   citation, where to find it — not represented on the student page.
   When you write an excerpt that paraphrases or composites period

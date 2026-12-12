@@ -1,4 +1,4 @@
-> Modified by Skilling, 2026-12-12: npm installs save exact versions and `npx` tools are pinned instead of `@latest`. Original: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/reference/node_mcp_server_v2.md
+> Modified by Skilling, 2026-12-12: npm installs save exact versions and `npx` tools are pinned instead of `@latest`; the SDK example links under "More Features" are marked as links for the user to open. Original: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/reference/node_mcp_server_v2.md
 
 # Node/TypeScript MCP Server Implementation Guide (SDK v2)
 
@@ -690,7 +690,7 @@ console.error("Smoke test passed");
 
 ## More Features
 
-Each linked example is a runnable server and client pair from the SDK repository:
+Each linked example is a runnable server and client pair from the SDK repository. These github.com links are for the user to open; the agent should not fetch them (github.com is not among the domains this skill declares):
 
 | To... | See |
 |---|---|

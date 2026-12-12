@@ -9,3 +9,6 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Fixed the no-show arithmetic and the Guest B / stayover mix-up in the worked example; noted the figures are illustrative and US-style | Self-contradicting worked example; avoid presenting US practice as universal | Not yet |
+| 2026-12-12 | `SKILL.md` | Front-matter `name` changed from `hotel-motel-desk-clerk` to `hotel-desk-clerk-walks` | Match the folder id, which some agents expect | Not yet |
+
+Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none).

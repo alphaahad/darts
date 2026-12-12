@@ -4,7 +4,7 @@ description: Structure a performance review with self-assessment, manager templa
 argument-hint: "<employee name or review cycle>"
 ---
 
-> Modified by Skilling, 2026-12-12: replaced the link to CONNECTORS.md (outside this folder) with a short connectors note and declared the optional read-only HRIS and project-tracker connectors. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/human-resources/skills/performance-review
+> Modified by Skilling, 2026-12-12: replaced the link to CONNECTORS.md (outside this folder) with a short connectors note and declared the optional read-only HRIS and project-tracker connectors, replaced the invented rating-distribution targets with placeholders and added a fair-and-lawful tip. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/human-resources/skills/performance-review
 
 # /performance-review
 
@@ -111,9 +111,9 @@ If no mode is specified, ask what type of review they need.
 ### Rating Distribution
 | Rating | Count | % of Team | Company Target |
 |--------|-------|-----------|----------------|
-| Exceeds Expectations | [X] | [X]% | ~15-20% |
-| Meets Expectations | [X] | [X]% | ~60-70% |
-| Below Expectations | [X] | [X]% | ~10-15% |
+| Exceeds Expectations | [X] | [X]% | [company target, if any] |
+| Meets Expectations | [X] | [X]% | [company target, if any] |
+| Below Expectations | [X] | [X]% | [company target, if any] |
 
 ### Calibration Discussion Points
 1. **[Employee]** — [Why this rating may need discussion, e.g., borderline, first review at level, recent role change]
@@ -149,3 +149,4 @@ If **~~project tracker** is connected:
 2. **Balance positive and constructive** — Both are essential. Neither should be a surprise.
 3. **Focus on behaviors, not personality** — "Your documentation has been incomplete" vs. "You're careless."
 4. **Make development actionable** — "Improve communication" is vague. "Present at the next team all-hands" is actionable.
+5. **Keep it fair and lawful.** Base ratings on documented work. Leave out health, disability, pregnancy or family leave, age, religion and other protected characteristics. Ratings that lead to a performance plan, pay cut or dismissal should go past HR, because employment law differs by country.

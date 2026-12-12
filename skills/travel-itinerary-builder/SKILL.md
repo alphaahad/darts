@@ -3,6 +3,9 @@ name: "travel-itinerary-builder"
 description: "Build paced day-by-day itineraries with anchors, backups and honest trade-offs."
 license: "MIT"
 ---
+
+*Modified by Skilling, 2026-12-12: the skill no longer assumes a separate research skill, and it must not invent venues or claim checks it cannot make (unchecked details are labelled 'to verify'). Original: https://github.com/Sahil-SS9/agent-personas/tree/b2d56aee48466a451a6e250f3b669738a03c15d3/skills/travel-itinerary-builder*
+
 # Travel Itinerary Builder
 
 ## Use when
@@ -11,10 +14,11 @@ license: "MIT"
 
 ## Instructions
 
-1. Build day-by-day from the research output. Each day gets:
+1. Build day-by-day from what the user has decided (or from destination research, if it has been done). Each day gets:
    - ONE named anchor activity + ONE named backup (weather/closure cover)
    - Meals with named venues and the REASON for each pick
    - Realistic transit times between stops — never idealised map estimates
+   - Only name a venue, opening day or transit time you have from the user or a source you have actually checked; otherwise label it 'to verify' and tell the user to confirm opening hours, closures and accessibility before relying on it
 2. Pacing rules (non-negotiable):
    - 30-60 minutes buffer between major activities
    - Maximum 3-4 major attractions per day

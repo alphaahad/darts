@@ -5,7 +5,7 @@ metadata:
   version: 2.3.2
 ---
 
-> Modified by Skilling, 2026-12-12: every send now needs the user's explicit confirmation; author's main-branch tool guides marked as links for the user only. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/cold-email
+> Modified by Skilling, 2026-12-12: every send now needs the user's explicit confirmation (extended to invites, SMS/WhatsApp and public LinkedIn actions); a pointer for when the prospecting skill is missing; consent-country list made consistent; author's main-branch tool guides marked as links for the user only. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/cold-email
 
 # Cold Email Writing
 
@@ -166,7 +166,7 @@ If the facts give you no distinct problem or proof for a segment, say so in your
 
 ## Before You Send
 
-**You never send on the user's behalf without confirmation.** Every outgoing email, follow-up, LinkedIn request or message, and reply needs the user's explicit confirmation of that specific message (or that specific campaign step and recipient list) before it goes out, no matter how many replies have gone well before. Drafting, classifying replies, pausing sequences and suppressing unsubscribes need no confirmation; sending does.
+**You never send on the user's behalf without confirmation.** Every outgoing email, follow-up, LinkedIn request or message, reply, calendar invite, SMS or WhatsApp message, and public LinkedIn action (comments, reactions, follows) needs the user's explicit confirmation of that specific message (or that specific campaign step and recipient list) before it goes out, no matter how many replies have gone well before. Drafting, classifying replies, pausing sequences and suppressing unsubscribes need no confirmation; sending does.
 
 Copy only matters if it reaches the inbox. Before the first send:
 - Send from **secondary domains**, never your primary one, with SPF, DKIM, and DMARC set up and mailboxes warmed for 3–4 weeks.
@@ -174,7 +174,7 @@ Copy only matters if it reaches the inbox. Before the first send:
 - **Turn off open and click tracking.** Measure replies.
 - Include a plain-text **opt-out line and your postal address** in every email. Take the address from the brand's own published privacy policy or terms, never a personal or home address.
 - **Keep sister brands apart.** When brands share a workspace or a founder, one brand's copy never mentions the other (subjects, variables, signatures included), and each brand signs as its own owner, not as whoever runs the outreach.
-- **Check the EU and UK rules first.** Germany and Italy require the recipient's prior consent for a cold email, B2B included; the UK allows B2B email under legitimate interest but not to sole traders or partnerships without consent. The country-by-country rules and the exclusion checklist are in the prospecting skill's compliance reference.
+- **Check the EU and UK rules first.** Germany, Austria and Italy require the recipient's prior consent for a cold email, B2B included; the UK allows B2B email under legitimate interest but not to sole traders or partnerships without consent. The country-by-country rules and the exclusion checklist are in the prospecting skill's compliance reference. If that skill is not installed, tell the user to check the anti-spam and data-protection rules for every recipient country (for example CAN-SPAM, CASL, PECR and GDPR) before sending.
 
 Domain and mailbox math, the Google, Yahoo, and Microsoft rules, monitoring, and stop-loss thresholds are in [deliverability.md](references/deliverability.md). Running campaigns day to day (inbox admission, daily caps, capacity against lead counts, leads that never send, refills, and the daily plumbing check) is in [sending-ops.md](references/sending-ops.md).
 

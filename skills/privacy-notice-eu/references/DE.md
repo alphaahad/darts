@@ -1,4 +1,4 @@
-*Modified by Skilling, 2026-12-12: corrected the Saarland authority, the age-threshold citation, and flagged § 26 BDSG, traffic-data retention and "2 clicks" as contested or practice. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu*
+*Modified by Skilling, 2026-12-12: corrected the Saarland authority, the age-threshold citation, and flagged § 26 BDSG, traffic-data retention and "2 clicks" as contested or practice, and replaced the Universal Analytics IP-anonymization wording with GA4. Original: https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu*
 
 # Germany (DSGVO + BDSG + TDDDG)
 
@@ -123,7 +123,7 @@ Usercentrics, Cookiebot, Consentmanager, Borlabs Cookie (WordPress)
 
 ### Google Analytics Specific
 The DSK (Datenschutzkonferenz) has repeatedly raised concerns. If used:
-- Ensure Google Analytics 4 with IP anonymization
+- Ensure GA4 (no IP logging by default)
 - Server-side tagging preferred
 - Consent required (no legitimate interest)
 - Consider Matomo/Plausible as compliant alternatives

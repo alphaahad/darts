@@ -4,7 +4,7 @@ description: Decompose financial variances into drivers with narrative explanati
 argument-hint: "<line item> <period> vs <comparison>"
 ---
 
-*Modified by Skilling, 2026-12-12: corrected the three-way price/volume/mix and headcount/rate formulas so they reconcile to the total variance, made the professional-review line an instruction to the agent, and labelled the thresholds as rules of thumb. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/finance/skills/variance-analysis*
+*Modified by Skilling, 2026-12-12: corrected the three-way price/volume/mix and headcount/rate formulas so they reconcile to the total variance, made the professional-review line an instruction to the agent, labelled the thresholds as rules of thumb, added the missing volume term to the rate/mix formula, and clarified that headcount items 3–5 are not extra terms. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/finance/skills/variance-analysis*
 
 # Variance Analysis
 
@@ -64,6 +64,8 @@ Mix Effect  = Sum of (Budget Rate_i x (Actual Volume_i - Expected Volume_i at Bu
               where Expected Volume_i = Actual Total Volume x Budget Mix_i
 ```
 
+For dollar totals also add Volume Effect = (Actual Total Volume − Budget Total Volume) × Sum_i(Budget Rate_i × Budget Mix_i), so Rate + Mix + Volume = Total Variance.
+
 **Example — Gross margin variance:**
 - Product A: 60% margin, Product B: 40% margin
 - Budget mix: 50% A, 50% B → Blended margin 50%
@@ -86,6 +88,8 @@ Decompose into:
 4. Timing variance       = Hiring earlier/later than planned (partial-period effect)
 5. Attrition impact      = Savings from unplanned departures (partially offset by backfill costs)
 ```
+
+Items 3–5 explain parts of 1 and 2; they are not extra terms to add on top.
 
 ### Spend Category Decomposition
 

@@ -1,6 +1,6 @@
 # Legal Document Templates
 
-*Modified by Skilling, 2026-12-12: replaced HTML comments with visible bracketed notes, marked commitments as needing confirmation, reworded consent-by-use text, and added an Apple EULA minimum-terms note. Original: https://github.com/rshankras/claude-code-apple-skills/tree/b0ae414a3765452a7f16760f740e30b862ff7f30/skills/legal/privacy-policy/templates.md*
+*Modified by Skilling, 2026-12-12: replaced HTML comments with visible bracketed notes, marked commitments as needing confirmation, reworded consent-by-use text (also in section 9), removed a duplicated intro sentence, marked the section 6 security list, COPPA block and notification line as [CONFIRM], and added an Apple EULA minimum-terms note. Original: https://github.com/rshankras/claude-code-apple-skills/tree/b0ae414a3765452a7f16760f740e30b862ff7f30/skills/legal/privacy-policy/templates.md*
 
 Draft legal document templates for Apple platform apps (information, not legal advice). Replace placeholders with your app's details, confirm every factual statement is true for the app, and have a lawyer review the result before publishing.
 
@@ -28,7 +28,7 @@ Use these placeholders throughout all templates. The generator fills them automa
 
 [DEVELOPER_NAME] ("we," "our," or "us") built [APP_NAME] as a [commercial / freemium / free] app. This Privacy Policy explains how we collect, use, and protect your information when you use [APP_NAME].
 
-This Privacy Policy explains how [APP_NAME] handles your information. If you do not agree with these practices, please do not use the app. [NOTE, remove from final document: where GDPR applies, using the app is not valid consent for processing that needs consent; collect consent separately in the app.]
+If you do not agree with these practices, please do not use the app. [NOTE, remove from final document: where GDPR applies, using the app is not valid consent for processing that needs consent; collect consent separately in the app.]
 
 ---
 
@@ -100,7 +100,7 @@ We may share information in the following limited circumstances:
 - **Service providers:** We use third-party services to help operate [APP_NAME] (see Section 4). These providers only access data necessary to perform their services and are contractually required to protect it.
 - **Legal requirements:** We may disclose information if required by law, regulation, legal process, or government request.
 - **Safety:** We may disclose information to protect the safety, rights, or property of [DEVELOPER_NAME], our users, or the public.
-- **Business transfers:** If [DEVELOPER_NAME] is involved in a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction. We will notify you of any such change.
+- **Business transfers:** If [DEVELOPER_NAME] is involved in a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction. We will notify you of any such change. [CONFIRM you will actually notify users; otherwise remove this sentence]
 
 ---
 
@@ -136,6 +136,7 @@ We may share information in the following limited circumstances:
 
 We implement reasonable technical and organizational measures to protect your information, including:
 
+[CONFIRM each item below is true for this app; delete any that is not]
 - Encryption in transit (TLS/HTTPS) for all network communications
 - Encryption at rest for sensitive data stored on device (Keychain, encrypted Core Data)
 - Access controls limiting who within our organization can access user data
@@ -209,6 +210,8 @@ If you are located in India, you have rights under the Digital Personal Data Pro
 
 [NOTE, remove from final document: COPPA version (app targets or allows children under 13)]
 
+[CONFIRM: say we comply with COPPA and that we obtain verifiable parental consent only if the app really does; have a lawyer review this block]
+
 [APP_NAME] complies with the Children's Online Privacy Protection Act (COPPA). For users under 13:
 
 - We require verifiable parental consent before collecting any personal information.
@@ -230,7 +233,7 @@ We may update this Privacy Policy from time to time. When we make significant ch
 - Notify you through the app or via email (for significant changes)
 - Post the updated policy at [WEBSITE_URL]/privacy-policy
 
-Your continued use of [APP_NAME] after changes are posted constitutes acceptance of the updated Privacy Policy.
+Your continued use of [APP_NAME] after changes are posted constitutes acceptance of the updated Privacy Policy. [NOTE, remove from final document: where GDPR applies, continued use is not consent to new processing that needs consent.]
 
 ---
 

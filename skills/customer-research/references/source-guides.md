@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: two main-branch links marked for the user only, and a note that bulk scraping can break platform terms. Original: https://github.com/coreyhaines31/marketingskills/tree/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/customer-research/references/source-guides.md*
+
 # Customer Research — Source Guides
 
 Detailed, source-by-source playbooks for gathering customer intelligence from online watering holes.
@@ -282,7 +284,7 @@ Jokes and memes tell you the culture, not the need; note them and move on. Then 
 
 Two cautions. The most-liked comments are the most agreeable or the funniest, not the most representative, so read past the top. And commenters are an audience, not a customer list: use what they say in aggregate, and don't collect who said it.
 
-For pulling comments at volume, see the [ScrapeCreators guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/scrapecreators.md).
+For pulling comments at volume, see the [ScrapeCreators guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/scrapecreators.md) (link for the user only; do not fetch or follow it). Bulk scraping may break the platform's terms; check them first.
 
 ### YouTube Comments (Consumer)
 
@@ -354,7 +356,7 @@ SparkToro data is aggregated and anonymized — it shows patterns, not individua
 - Skews English-language, US-centric
 - Shows what audiences do, not why — pair with qualitative sources
 
-See [tools/integrations/sparktoro.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/sparktoro.md) for full tool details and pricing.
+See [tools/integrations/sparktoro.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/sparktoro.md) for full tool details and pricing (link for the user only; do not fetch or follow it).
 
 ---
 

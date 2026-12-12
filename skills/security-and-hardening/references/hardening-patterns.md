@@ -1,12 +1,14 @@
 # Hardening Patterns
 
+*Modified by Skilling, 2026-12-12: corrected "2021 ordering" to "2025 numbering". Original: https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/references/hardening-patterns.md*
+
 Code patterns and decision aids for the `security-and-hardening` skill. The skill states each rule; this file shows one concrete implementation of it. Open the section you need when you reach that code — it is not meant to be read top to bottom.
 
 Shared checklists (threat modeling, pre-commit checks, security headers, CORS, the package-manager matrix, install-script gate, and the OWASP quick-reference tables) live in `../references/shared/security-checklist.md`.
 
 ## OWASP Top 10 Prevention Patterns
 
-These are prevention patterns, not a ranking. For the 2021 ordering, see the quick-reference table in `../references/shared/security-checklist.md#owasp-top-10-quick-reference`.
+These are prevention patterns, not a ranking. For the 2025 numbering, see the quick-reference table in `../references/shared/security-checklist.md#owasp-top-10-quick-reference`.
 
 ### Injection
 

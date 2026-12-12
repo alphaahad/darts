@@ -4,7 +4,7 @@ description: Draft a professional customer-facing response tailored to the situa
 argument-hint: "<situation description>"
 ---
 
-> Modified by Skilling, 2026-12-12: replaced the link to CONNECTORS.md (outside this folder) with a short connectors note and declared the optional read-only connectors. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/customer-support/skills/draft-response
+> Modified by Skilling, 2026-12-12: replaced the link to CONNECTORS.md (outside this folder) with a short connectors note and declared the optional read-only connectors; added a quality check that promised actions are ones the user has confirmed. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/customer-support/skills/draft-response
 
 # /draft-response
 
@@ -98,6 +98,7 @@ Before presenting the draft, verify:
 
 - [ ] Tone matches the situation and relationship
 - [ ] No commitments beyond what's authorized
+- [ ] Any action promised (refund, credit, escalation, callback) is one the user has confirmed they will take
 - [ ] No product roadmap details that shouldn't be shared externally
 - [ ] Accurate references to previous conversations
 - [ ] Clear next steps and ownership

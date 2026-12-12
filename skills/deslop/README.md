@@ -65,17 +65,17 @@ deslop/
 └── references/
     ├── phrases.md        # Phrases to remove or replace
     ├── structures.md     # Structural patterns to avoid
-    ├── tropes.md         # Full catalog of AI writing tropes
     └── examples.md       # Before/after transformations
 ```
 
 ## Acknowledgments
 
-This skill was built in part by combining and synthesizing material from two open sources:
+This skill was built in part from open sources:
 
-- **AI writing tropes catalog** from [tropes.fyi](https://tropes.fyi/) by [Ossama Hassanein](https://ossama.is). The `references/tropes.md` file is adapted from this source, and trope patterns are integrated throughout the other reference files.
 - **stop-slop** from [github.com/hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) by [Hardik Pandya](https://hvpandya.com). The phrase lists, structural patterns, before/after examples, scoring rubric, and quick checks draw from this project.
 
 ## License
 
 MIT
+
+*Modified by Skilling, 2026-12-12: removed references to tropes.md and the tropes.fyi acknowledgment because Skilling does not ship that file or the material derived from it. Original: https://github.com/stephenturner/skill-deslop/tree/a906154bef375d9d49ed2ad7da13b2db16f0d3d2*

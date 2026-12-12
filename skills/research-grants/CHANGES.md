@@ -13,6 +13,8 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `SKILL.md` | Dropped Bash from allowed-tools (the skill bundles no code) | SAFETY.md principle 3 (least privilege) | not yet |
 | 2026-12-12 | `SKILL.md` | Compatibility line now limits web checks to the named official agency sites and drops the OpenRouter key | SAFETY.md R12, section 5 | not yet |
 | 2026-12-12 | `LICENSE.md` | Added: copied verbatim from the repository root at the pinned commit (the skill folder had none) | CREDITS.md (licence must travel with the files) | not yet |
+| 2026-12-12 | `references/broader_impacts.md` | Real partner names in the examples (North Carolina A&T, Howard, Morehouse, Spelman, the Navajo Nation, PATH, MSF, DHS, Museum of Science and Industry) replaced with bracketed placeholders; "a critical mistake that costs otherwise strong proposals their funding" changed to "a common weakness reviewers notice" | Copied examples would claim partnerships that do not exist; unsourced causal claim (honesty) | not yet |
+| 2026-12-12 | `references/writing_principles.md` | "the practices that separate funded proposals from merely competent ones" changed to "practices that make proposals clearer to reviewers" | Contradicted the file's own statement that these heuristics do not predict funding | not yet |
 
 Each changed file starts with a notice like:
 

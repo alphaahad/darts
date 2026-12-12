@@ -8,7 +8,7 @@ tags:
   - regulatory
 ---
 
-*Modified by Skilling, 2026-12-12: reworded 'legally compliant'/'satisfying' claims to a counsel-review draft, added a not-legal-advice line, removed the leftover editing changelog. Original: https://github.com/CaseMark/skills/tree/e59de9fef1d36bb567b616ab38daf82833631599/skills/legal/data-breach-consumer-notice*
+*Modified by Skilling, 2026-12-12: reworded 'legally compliant'/'satisfying' claims to a counsel-review draft, added a not-legal-advice line, removed the leftover editing changelog; added a Guidelines line telling the user the draft is not legal advice and keeping full SSNs and account numbers out of the chat. Original: https://github.com/CaseMark/skills/tree/e59de9fef1d36bb567b616ab38daf82833631599/skills/legal/data-breach-consumer-notice*
 
 # Consumer Data Breach Notification Letter
 
@@ -111,6 +111,7 @@ Use the following sections in order:
 - If law enforcement requests delay, follow statutory delay procedures. [VERIFY]
 - Assume the letter will be exhibit A in subsequent litigation — every sentence must be legally defensible.
 - Counsel review required before issuance in each affected jurisdiction.
+- Tell the user, with the draft, that it is not legal advice and must be reviewed by an attorney in each affected jurisdiction before it is sent, and do not ask for or repeat full SSNs or account numbers in the conversation.
 
 ## Troubleshooting
 

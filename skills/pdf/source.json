@@ -50,7 +50,8 @@
   "capabilities": {
     "executes_code": [
       "python",
-      "node"
+      "node",
+      "shell"
     ],
     "filesystem": {
       "read": "working-folder",

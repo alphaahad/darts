@@ -1,5 +1,7 @@
 # Literature Search Strategy: Source Hierarchy and Query Templates
 
+*Modified by Skilling, 2026-12-12: added non-US regulators to the regulatory-information step. Original: https://github.com/DrCatHicks/informed-patient/tree/3b8583a065a0c37374e84b12877/references/literature-search-strategy.md*
+
 This reference gives the exact search queries, source-by-source rationale, and warning conditions for the **structured search** mode described in the informed-patient skill's Phase 2. Use it when running the source hierarchy; refer back to the skill for when to use open search instead, and for how to present results (transparency, tagging, the Evidence Snapshot).
 
 ## Source hierarchy: query templates by source type
@@ -27,7 +29,7 @@ Search for current guidelines from major bodies (ACP, NICE, WHO, relevant specia
 
 If systematic reviews are thin, search PubMed for the best available primary studies, prioritizing RCTs and prospective cohorts over retrospective and case studies. Search: `[condition] [key symptoms] RCT PubMed` and `[condition] cohort study PubMed`.
 
-### 4. FDA/regulatory information
+### 4. FDA/regulatory information (for users outside the US, also their own national regulator, e.g. the EMA in the EU or the MHRA in the UK; approved uses and warnings differ by country)
 
 If treatments are being discussed, check for FDA-approved indications, black box warnings, or recent safety communications. This applies to drug classes as well as specific drug names. Search: `FDA [drug class or drug name] [condition]` (e.g., `FDA ACE inhibitors hypertension` or `FDA lisinopril approval`).
 

@@ -1,3 +1,5 @@
+*Modified by Skilling, 2026-12-12: real partner names in the examples replaced by bracketed placeholders, and an unsourced causal claim softened. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/research-grants/references/broader_impacts.md*
+
 # Broader Impacts: Strategies and Best Practices
 
 Reviewed 2026-10-01. All sample partnerships, results, numbers and budgets are
@@ -9,7 +11,7 @@ heading remains required in the Project Description even when activities are int
 
 ## Overview
 
-**Broader Impacts** are one of two review criteria for NSF proposals, receiving full consideration alongside Intellectual Merit, without a fixed numerical weighting. Despite this, broader impacts are often treated as an afterthought—a critical mistake that costs otherwise strong proposals their funding.
+**Broader Impacts** are one of two review criteria for NSF proposals, receiving full consideration alongside Intellectual Merit, without a fixed numerical weighting. Despite this, broader impacts are often treated as an afterthought—a common weakness reviewers notice.
 
 **NSF Definition**: "The potential to benefit society and contribute to the achievement of specific, desired societal outcomes"
 
@@ -71,7 +73,7 @@ These five groupings are drafting aids, not a mandatory NSF taxonomy. Choose a c
 - Work with TCUs (Tribal Colleges and Universities)
 - Engage with community colleges
 
-*Example*: "We will establish formal research partnerships with 4 regional HBCUs (North Carolina A&T, Howard University, Morehouse College, and Spelman College). Each summer, 2 students from partner institutions will participate in 10-week research internships, including stipends ($6,000), housing, travel to field sites, and participation in our weekly research seminar series. A faculty liaison from each partner institution will co-mentor students and facilitate year-round engagement."
+*Example*: "We will establish formal research partnerships with 4 regional HBCUs ([partner HBCU 1], [partner HBCU 2], [partner HBCU 3] and [partner HBCU 4]). Each summer, 2 students from partner institutions will participate in 10-week research internships, including stipends ($6,000), housing, travel to field sites, and participation in our weekly research seminar series. A faculty liaison from each partner institution will co-mentor students and facilitate year-round engagement."
 
 **Recruitment and Retention**:
 - Targeted recruitment at conferences (SACNAS, ABRCMS, NSBE, SWE)
@@ -87,7 +89,7 @@ These five groupings are drafting aids, not a mandatory NSF taxonomy. Choose a c
 - Engagement with indigenous communities
 - Bilingual materials and outreach
 
-*Example*: "In partnership with the Navajo Nation, we will conduct participatory research on water quality in reservation communities. Community members will co-design the research questions, participate in data collection, and contribute indigenous knowledge about local hydrology. Results will be shared through community presentations in both English and Navajo, and will inform tribal water management policies."
+*Example*: "In partnership with [tribal partner], we will conduct participatory research on water quality in reservation communities. Community members will co-design the research questions, participate in data collection, and contribute indigenous knowledge about local hydrology. Results will be shared through community presentations in both English and [tribal language], and will inform tribal water management policies."
 
 **Addressing Systemic Barriers**:
 - Flexible schedules for non-traditional students
@@ -161,7 +163,7 @@ These five groupings are drafting aids, not a mandatory NSF taxonomy. Choose a c
 - Citizen science projects
 - Community workshops
 
-*Example*: "We will collaborate with the Museum of Science and Industry to create a permanent interactive exhibit on climate modeling. The exhibit will allow visitors to manipulate climate variables and observe predicted outcomes using simplified versions of our models. We anticipate 500,000 annual visitors. We will also host quarterly 'Climate Science Saturday' public lectures reaching 2,000 community members annually."
+*Example*: "We will collaborate with [partner science museum] to create a permanent interactive exhibit on climate modeling. The exhibit will allow visitors to manipulate climate variables and observe predicted outcomes using simplified versions of our models. We anticipate 500,000 annual visitors. We will also host quarterly 'Climate Science Saturday' public lectures reaching 2,000 community members annually."
 
 **Media and Communications**:
 - Blog posts and articles
@@ -202,7 +204,7 @@ These five groupings are drafting aids, not a mandatory NSF taxonomy. Choose a c
 - Mental health resources
 - Environmental health
 
-*Example*: "Our diagnostic tool will reduce costs of malaria diagnosis from $10 to $0.50 per test, enabling deployment in resource-limited settings. We will partner with PATH and Médecins Sans Frontières to conduct field trials in 3 African countries and develop manufacturing partnerships for at-scale production. We project this technology could reach 10 million patients annually within 5 years."
+*Example*: "Our diagnostic tool will reduce costs of malaria diagnosis from $10 to $0.50 per test, enabling deployment in resource-limited settings. We will partner with [global health partner 1] and [global health partner 2] to conduct field trials in 3 African countries and develop manufacturing partnerships for at-scale production. We project this technology could reach 10 million patients annually within 5 years."
 
 **Economic Development**:
 - Technology commercialization
@@ -229,7 +231,7 @@ These five groupings are drafting aids, not a mandatory NSF taxonomy. Choose a c
 - Emergency response
 - Intelligence capabilities
 
-*Example*: "We will work with the Department of Homeland Security to adapt our threat detection algorithms for transportation security screening. Technology will be piloted at 3 major airports, with the goal of reducing false-positive rates by 40% while maintaining security effectiveness, decreasing passenger wait times and improving screening efficiency."
+*Example*: "We will work with [federal agency partner] to adapt our threat detection algorithms for transportation security screening. Technology will be piloted at 3 major airports, with the goal of reducing false-positive rates by 40% while maintaining security effectiveness, decreasing passenger wait times and improving screening efficiency."
 
 **Social and Cultural Benefits**:
 - Preservation of cultural heritage

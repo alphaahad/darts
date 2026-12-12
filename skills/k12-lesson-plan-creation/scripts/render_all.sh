@@ -2,7 +2,7 @@
 # Copyright 2026 Anthropic, PBC
 # Copyright 2026 Learning Commons
 # SPDX-License-Identifier: Apache-2.0
-# Modified by Skilling, 2026-12-12: removed the runtime pip-install step; python-docx==1.1.2 is now a user prerequisite. Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/scripts/render_all.sh
+# Modified by Skilling, 2026-12-12: removed the runtime pip-install step; python-docx==1.1.2 is now a user prerequisite; the import check runs from the script's own folder so a stray docx.py in the current folder is not imported. Original: https://github.com/learning-commons-org/agent-skills/blob/1f65ee88457e27cabf81e01dbd41abcf7cd73764/skills/k12-lesson-plan-creation/scripts/render_all.sh
 
 # Render every document in lesson.json (lesson plan, student materials, observation, and any
 # others the model authored) from one material-source JSON. It holds a `documents[]` array;
@@ -21,7 +21,7 @@ mkdir -p "$outdir"
 # python-docx powers the .docx output; the .html twins render without it. python-docx==1.1.2
 # is a prerequisite the user installs beforehand; this script never installs anything. If it
 # is missing, render html now so the twins always exist.
-if python3 -c "import docx" 2>/dev/null; then
+if (cd "$here" && python3 -c "import docx") 2>/dev/null; then
   python3 "$here/render_documents.py" "$json" --format both --outdir "$outdir"
 else
   # Render the html twins so a readable preview still exists, then fail loudly: the

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Modified by Skilling, 2026-12-12: output (-o/--output) paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports/scripts/_common.py
+# Modified by Skilling, 2026-12-12: input and output (-o/--output) paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports/scripts/_common.py
 """Bounded local-file and validation helpers for clinical-reports scripts."""
 
 from __future__ import annotations
@@ -39,8 +39,9 @@ def local_input_path(
     *,
     suffixes: Iterable[str],
     max_bytes: int,
+    root: Path | None = None,
 ) -> Path:
-    """Resolve a bounded, regular, non-symlink local input file."""
+    """Resolve a bounded, regular, non-symlink local input file inside root (default: the current working folder)."""
     _reject_nonlocal(raw)
     path = Path(raw).expanduser()
     if path.is_symlink():
@@ -49,6 +50,10 @@ def local_input_path(
         resolved = path.resolve(strict=True)
     except FileNotFoundError as exc:
         raise ValidationError(f"input file does not exist: {path}") from exc
+    try:
+        resolved.relative_to((root or Path.cwd()).resolve())
+    except ValueError as exc:
+        raise ValidationError("input must be inside the working folder") from exc
     if not resolved.is_file():
         raise ValidationError("input must be a regular file")
     allowed = {suffix.lower() for suffix in suffixes}
@@ -131,12 +136,13 @@ def _check_tree(value: Any, *, depth: int = 0, counter: list[int] | None = None)
         raise ValidationError("non-finite numbers are not allowed")
 
 
-def load_json_object(raw_path: str) -> tuple[Path, dict[str, Any]]:
+def load_json_object(raw_path: str, root: Path | None = None) -> tuple[Path, dict[str, Any]]:
     """Load a bounded JSON object with duplicate-key and depth checks."""
     path = local_input_path(
         raw_path,
         suffixes={".json"},
         max_bytes=MAX_JSON_BYTES,
+        root=root,
     )
     try:
         value = json.loads(

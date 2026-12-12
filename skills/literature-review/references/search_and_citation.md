@@ -1,4 +1,4 @@
-> Modified by Skilling, 2026-12-12: parallel-cli is used only when the user has set it up and asks for it. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/references/search_and_citation.md
+> Modified by Skilling, 2026-12-12: parallel-cli section removed (replaced by a short note on supplementary web search). Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/references/search_and_citation.md
 
 # Search, citation chaining, and source verification
 
@@ -8,28 +8,12 @@ illustrative discovery recipes, not executed searches or complete corpora.
 
 ## Supplementary web search
 
-Parallel CLI 0.9.3 supports the flags below. The user installs it and authenticates it
-themselves (`parallel-cli auth` or `PARALLEL_API_KEY`); use it only when the user asks. Installation and authentication are described in the
-[official CLI guide](https://docs.parallel.ai/integrations/cli). It is optional
-for the review workflow and may incur provider charges.
-
-```bash
-mkdir -p sources
-parallel-cli search "CRISPR sickle cell clinical studies" \
-  -q 'CRISPR sickle cell clinical trial' --json --max-results 10 \
-  --excerpt-max-chars-total 27000 \
-  --include-domains 'pubmed.ncbi.nlm.nih.gov,biorxiv.org,medrxiv.org' \
-  -o sources/scoping-web.json
-
-parallel-cli extract 'https://arxiv.org/abs/1706.03762' \
-  --full-content --json -o sources/paper-extract.json
-```
-
-`--max-results` is a cap on ranked returned hits, not the database total.
-`--full-content` requests a fuller extraction; unavailable or truncated content
-still requires retrieval from the original source. Save the URL, extraction
-status, date, and exact text supporting each inference. Never report a title,
-web excerpt, or machine summary as if the full paper was assessed.
+Ranked web results are a cap on returned hits, not the database total, and cannot
+establish complete coverage. If you use any web search for scoping, record it
+separately from database exports. Unavailable or truncated page content still
+requires retrieval from the original source. Save the URL, retrieval status, date,
+and exact text supporting each inference. Never report a title, web excerpt, or
+machine summary as if the full paper was assessed.
 
 ## Citation chaining
 

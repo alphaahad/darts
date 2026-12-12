@@ -10,7 +10,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section, which told the agent to add the authors' paper to the user's work and fetch arXiv. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/exploratory-data-analysis
+> Modified by Skilling, 2026-12-12: removed the "Citing Scientific Agent Skills" section, which told the agent to add the authors' paper to the user's work and fetch arXiv; added a warning that numeric summaries are real data values; the example analysis date is now a placeholder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/exploratory-data-analysis
 
 # Exploratory Data Analysis
 
@@ -242,7 +242,7 @@ Read the one relevant format reference. Do not load every reference:
 python scripts/report_scaffold.py \
   --input data.csv \
   --root /approved/project \
-  --analysis-date 2026-09-30 \
+  --analysis-date YYYY-MM-DD \
   --output data.eda.md
 ```
 
@@ -253,6 +253,7 @@ raw values, paths, and sensitive metadata out of the report.
 ## Output interpretation
 
 - “Not detected” means not detected within the bounded scanned scope.
+- Numeric summaries are real data values: minimum, maximum, mean and quantiles, and per-group counts, can single out a person in a small group or reveal a sensitive numeric column. Review them before sharing a report.
 - A row cap scans the beginning of a CSV/TSV, not a random sample of the file.
   Check whether rows are ordered by date, batch, site, outcome, or split before
   generalizing missingness, leakage, or distribution summaries. A bounded

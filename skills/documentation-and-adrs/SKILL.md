@@ -3,7 +3,7 @@ name: documentation-and-adrs
 description: Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with the code they describe, when working out which module docs are still accurate, or when setting up a check so docs cannot silently go out of date again.
 ---
 
-*Modified by Skilling, 2026-12-12: `git fetch --unshallow` now needs the user's confirmation first. Original: https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs*
+*Modified by Skilling, 2026-12-12: the agent no longer runs `git fetch --unshallow` (it hands that to the user); proposes, rather than makes, edits to agent instruction files (CLAUDE.md etc.). Original: https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs*
 
 # Documentation and ADRs
 
@@ -254,7 +254,7 @@ For shipped features:
 
 Special consideration for AI agent context:
 
-- **CLAUDE.md / rules files** — Document project conventions so agents follow them
+- **CLAUDE.md / rules files** — Document project conventions so agents follow them (propose changes to the user; don't edit agent instruction files unasked)
 - **Spec files** — Keep specs updated so agents build the right thing
 - **ADRs** — Help agents understand why past decisions were made (prevents re-deciding)
 - **Inline gotchas** — Prevent agents from falling into known traps
@@ -284,7 +284,7 @@ elif git merge-base --is-ancestor "$code" "$doc"; then echo "current: doc change
 else echo "can't tell"; fi
 ```
 
-Unordered history (divergent branches, a rebase, a pair cut apart by a shallow boundary) means "can't tell". Say that; never report it as current. A shallow clone fails at its boundary, where git treats the oldest fetched commit as a root: every path last changed below the cut resolves to that commit, so two such paths compare equal and the check reports "current: changed together" for files that never moved together. With `--depth 1` that boundary is the tip, which is why every path resolves to it. When both commits are newer than the boundary, nothing the check reads was cut off and the normal answer stands, so don't bail out on the clone merely being shallow. CI checkouts are shallow by default, so ask the user before running `git fetch --unshallow` (it contacts their git remote and downloads the full history), and only run it if they say yes; otherwise answer "can't tell" when the answer matters. Two empty answers — a path that was renamed, a typo, an untracked file — are no evidence of a shared change either.
+Unordered history (divergent branches, a rebase, a pair cut apart by a shallow boundary) means "can't tell". Say that; never report it as current. A shallow clone fails at its boundary, where git treats the oldest fetched commit as a root: every path last changed below the cut resolves to that commit, so two such paths compare equal and the check reports "current: changed together" for files that never moved together. With `--depth 1` that boundary is the tip, which is why every path resolves to it. When both commits are newer than the boundary, nothing the check reads was cut off and the normal answer stands, so don't bail out on the clone merely being shallow. CI checkouts are shallow by default, so when the answer matters and the shallow boundary cuts the pair, answer "can't tell" and tell the user they can run `git fetch --unshallow` themselves (it contacts their git remote and downloads the full history), then re-run the check. Two empty answers — a path that was renamed, a typo, an untracked file — are no evidence of a shared change either.
 
 When you correct a doc that has a change log, append a dated entry that says why it changed. Never rewrite or collapse earlier entries: git keeps the old text, but the log is the only record of the reasons.
 
@@ -320,7 +320,7 @@ After documenting:
 - [ ] API functions have parameter and return type documentation
 - [ ] Known gotchas are documented inline where they matter
 - [ ] No commented-out code remains
-- [ ] Rules files (CLAUDE.md etc.) are current and accurate
+- [ ] Rules files (CLAUDE.md etc.) checked; any needed updates proposed to the user
 - [ ] Prose edits preserve source details, decision trade-offs, and qualifiers without adding unsupported guarantees
 - [ ] Change logs were appended to rather than rewritten
 - [ ] A doc whose staleness could not be determined is reported as "can't tell", not as current

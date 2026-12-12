@@ -10,6 +10,8 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-12 | `SKILL.md` | Added user-visible 'not professional financial advice' wording and a list of situations in which to see a qualified professional (debt trouble, tax, investing, major decisions) | SAFETY.md R23 (finance is a regulated market) | Not yet |
 | 2026-12-12 | `SKILL.md` | Made the tool wording host-neutral ('whatever spreadsheet tools are available') | The original assumed its own app's tools | Not yet |
+| 2026-12-12 | `SKILL.md` | Replaced "Tax, social insurance and housing-fund rules follow current local regulations" with country-dependent wording that tells the user to check locally | "Housing-fund" is a China-specific scheme presented as universal | Not yet |
+| 2026-12-12 | `SKILL.md` | Added a fallback: if no spreadsheet tool is available, give the same sheets as tables or CSV and say so | The skill failed silently on hosts without Excel tooling | Not yet |
 
 Each changed file starts with a notice like:
 

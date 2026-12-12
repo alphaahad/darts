@@ -5,6 +5,8 @@ description: Create structured interview plans with competency-based questions a
 
 # Interview Prep
 
+*Modified by Skilling, 2026-12-12: added a rule against questions about protected characteristics. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/human-resources/skills/interview-prep*
+
 Create structured interview plans to evaluate candidates consistently and fairly.
 
 ## Interview Design Principles
@@ -14,6 +16,7 @@ Create structured interview plans to evaluate candidates consistently and fairly
 3. **Evidence-based**: Use behavioral and situational questions
 4. **Diverse panel**: Multiple perspectives reduce bias
 5. **Scored**: Use rubrics, not gut feelings
+6. **Lawful**: Do not include questions about protected characteristics (age, family plans, religion, health, nationality and similar); what is unlawful to ask varies by country.
 
 ## Interview Plan Components
 

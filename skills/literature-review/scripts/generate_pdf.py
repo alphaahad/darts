@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Modified by Skilling, 2026-12-12: input and output paths must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_pdf.py
+# Modified by Skilling, 2026-12-12: input and output paths (including --bibliography, --csl and --template) must resolve inside the current working folder. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/scripts/generate_pdf.py
 """Render reviewed Markdown with Pandoc/XeLaTeX and optional local CSL bibliography."""
 
 import argparse
@@ -61,7 +61,11 @@ def generate_pdf(markdown_file: str, output_pdf: str = None,
         cmd.extend(['--toc', '--toc-depth=3'])
     if number_sections:
         cmd.append('--number-sections')
-    bib = Path(bibliography).resolve() if bibliography else source.with_suffix('.bib')
+    try:
+        bib = _inside_cwd(bibliography) if bibliography else source.with_suffix('.bib')
+    except ValueError as exc:
+        print(f'[FAIL] {exc}')
+        return False
     if bibliography and not bib.is_file():
         print(f'[FAIL] Bibliography not found: {bib}')
         return False
@@ -74,12 +78,22 @@ def generate_pdf(markdown_file: str, output_pdf: str = None,
         if not style.is_file():
             print('[FAIL] Supply an existing CSL file with --csl; style names are not downloaded automatically')
             return False
-        cmd.extend(['--csl', str(style.resolve())])
+        try:
+            style = _inside_cwd(style)
+        except ValueError as exc:
+            print(f'[FAIL] {exc}')
+            return False
+        cmd.extend(['--csl', str(style)])
     if template:
-        if not Path(template).is_file():
+        try:
+            template_path = _inside_cwd(template)
+        except ValueError as exc:
+            print(f'[FAIL] {exc}')
+            return False
+        if not template_path.is_file():
             print(f'[FAIL] Template not found: {template}')
             return False
-        cmd.extend(['--template', str(Path(template).resolve())])
+        cmd.extend(['--template', str(template_path)])
     try:
         result = subprocess.run(cmd, capture_output=True, text=True, check=True)
         if result.stderr:

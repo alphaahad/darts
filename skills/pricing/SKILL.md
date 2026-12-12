@@ -4,7 +4,7 @@ description: "When the user wants to set pricing and packaging, or asks what to 
 metadata:
   version: 2.1.8
 ---
-*Modified by Skilling, 2026-12-12: replaced a link to a file outside this skill (the emails skill) with plain wording. Original: https://github.com/coreyhaines31/marketingskills*
+*Modified by Skilling, 2026-12-12: replaced a link to a file outside this skill (the emails skill) with plain wording; reworded an unverified attribution. Original: https://github.com/coreyhaines31/marketingskills*
 
 # Pricing Strategy
 
@@ -96,7 +96,7 @@ Round-and-slightly-higher beats clever-and-cheap.
 
 ### "Just charge $50 and see what happens"
 
-When early Intercom agonized over pricing, Jason Fried's advice was essentially: **just charge $50 and see what happens.** Stop modeling; get a real signal. If people pay without flinching, raise it. If nobody bites, you've learned something for the cost of a week, not a quarter.
+A widely retold piece of founder advice: **just charge $50 and see what happens.** Stop modeling; get a real signal. If people pay without flinching, raise it. If nobody bites, you've learned something for the cost of a week, not a quarter.
 
 **For the eight ways to structure how you charge (flat, usage, tier, user, feature, credit, outcome, hybrid) and the value/price ratio:** See [references/pricing-models.md](references/pricing-models.md).
 
