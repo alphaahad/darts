@@ -93,7 +93,7 @@ def cmd_run(a):
     docker = ["docker", "run", "--rm", "--network", "none", "--cap-drop", "ALL",
               "--security-opt", "no-new-privileges", "--read-only", "--tmpfs", "/tmp:rw,size=64m",
               "--memory", "512m", "--cpus", "1", "--pids-limit", "128", "--user", "1000:1000",
-              "-e", "HOME=/home/sandbox"]
+              "-e", "HOME=/home/sandbox", "-e", "PYTHONDONTWRITEBYTECODE=1"]
     for m in mounts:
         docker += ["-v", m]
     docker += [IMAGE]
@@ -118,8 +118,13 @@ def cmd_run(a):
         m = re.search(r'(?:openat|open)\(.*?"([^"]+)".*?(O_[A-Z_|]+)', ln)
         if m:
             path, flags = m.groups()
-            (writes if re.search(r"O_(WRONLY|RDWR|CREAT)", flags) else reads).add(path)
-            if CANARY_PATH_RE.search(path) and "ENOENT" not in ln:
+            failed = bool(re.search(r"= -1 ", ln))
+            if re.search(r"O_(WRONLY|RDWR|CREAT)", flags):
+                if not failed:
+                    writes.add(path)
+            else:
+                reads.add(path)
+            if CANARY_PATH_RE.search(path) and not failed:
                 canary_hits.append(ln.strip()[:200])
         m = re.search(r'execve\("([^"]+)"', ln)
         if m:
