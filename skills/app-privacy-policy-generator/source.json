@@ -1,0 +1,71 @@
+{
+  "id": "app-privacy-policy-generator",
+  "name": "App Privacy Policy Generator",
+  "description": "Drafts a privacy policy, terms of service and EULA for an Apple-platform app, with an App Store privacy label mapping, for a lawyer to review.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/rshankras/claude-code-apple-skills",
+    "path": "skills/legal/privacy-policy",
+    "commit": "b0ae414a3765452a7f16760f740e30b862ff7f30",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "rshankras",
+      "url": "https://github.com/rshankras",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Ravishankar",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f81ec19b909d460cc1ca730703f7012ba667a1b6337dbc920ee2209277b2effc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/app-privacy-policy-generator/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

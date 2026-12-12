@@ -1,0 +1,76 @@
+{
+  "id": "privacy-notice-eu",
+  "name": "EU Privacy Notice Drafter",
+  "description": "Drafts GDPR privacy notices for websites, applicants, employees, partners and customers in Germany, France and several other EU countries, flagging points for a lawyer.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/LegalQuants/lq-skills",
+    "path": "skills/privacy-notice-eu",
+    "commit": "884cf402949981ca2a4afb8ff88f19337005eecf",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Oliver Schmidt-Prietz",
+      "url": "https://github.com/oliverschmidtprietz",
+      "role": "author"
+    },
+    {
+      "name": "LegalQuants",
+      "url": "https://github.com/LegalQuants",
+      "role": "maintainer"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Oliver Schmidt-Prietz",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "425e93f8c0bcbd97a0df97c65463297eb541eebddd6bb51eeb22600fb9357c76",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/privacy-notice-eu/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

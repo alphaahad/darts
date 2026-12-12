@@ -1,0 +1,70 @@
+{
+  "id": "plain-language-check-gov",
+  "name": "Plain Language Check (Government)",
+  "description": "Reviews government service text against a plain-language standard and suggests rewrites (written for Barbados, useful elsewhere).",
+  "categories": {
+    "primary": "public/government",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/plain-language-check",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "GovTech Barbados",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 GovTech Barbados Limited and contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5383103c7c7fb60d74286bce31db570da1dc7c2f938eb34c8d8a90a69aa6264b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/plain-language-check-gov/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

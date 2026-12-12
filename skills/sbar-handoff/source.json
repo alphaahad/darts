@@ -1,0 +1,70 @@
+{
+  "id": "sbar-handoff",
+  "name": "SBAR Handoff",
+  "description": "Sorts your own nursing or care handoff notes into SBAR without adding any clinical judgement, with safety items and a read-back check.",
+  "categories": {
+    "primary": "health/nursing",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hermes-hq/hodios-dist",
+    "path": "skills/write-sbar-handoff",
+    "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "hermes-hq",
+      "url": "https://github.com/hermes-hq",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "aba1618704f94289859d73ae42d04533a377dd1e66b3642787747fbccf46288d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/sbar-handoff/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

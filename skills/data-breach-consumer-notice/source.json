@@ -1,0 +1,70 @@
+{
+  "id": "data-breach-consumer-notice",
+  "name": "Data Breach Consumer Notice",
+  "description": "Drafts a US consumer data-breach notification letter, with scoping tables and a delivery checklist, for review by a lawyer before it is sent.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/CaseMark/skills",
+    "path": "skills/legal/data-breach-consumer-notice",
+    "commit": "e59de9fef1d36bb567b616ab38daf82833631599",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "CaseMark",
+      "url": "https://github.com/CaseMark",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1feb77c191c2480efdd68b73b8ac1955ee193523431dd0ecfa99419070e20d77",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/data-breach-consumer-notice/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

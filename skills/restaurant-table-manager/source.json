@@ -1,0 +1,71 @@
+{
+  "id": "restaurant-table-manager",
+  "name": "Restaurant Table Manager",
+  "description": "Advises on restaurant table turns, reservation rules, table assignment and waitlists to raise revenue per seat; advisory only.",
+  "categories": {
+    "primary": "services/food-service",
+    "also": [],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cosmicstack-labs/mercury-agent-skills",
+    "path": "categories/shop-restaurant/table-manager",
+    "commit": "30392fbf6be2c6621bbd9577916ceb06bb39076f",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Cosmic Stack Labs",
+      "url": "https://github.com/cosmicstack-labs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Cosmic Stack Labs",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b12a4e99465c81eca53fbecff8f55fe0dae2537f4f6fe18e562f71c4c277d6e8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/restaurant-table-manager/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

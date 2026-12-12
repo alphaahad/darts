@@ -1,0 +1,69 @@
+{
+  "id": "prior-authorization-letter",
+  "name": "Prior Authorization Letter",
+  "description": "Drafts a prior-authorization, medical-necessity or appeal letter to an insurer for a clinician to verify and sign (US-oriented).",
+  "categories": {
+    "primary": "health/health-admin",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-health/skills/prior-authorization-letter",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal (mohitagw15856)",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "983eabea6877201be1a0b981a5250e5bef44b5e3f4329bf81ec24ea65d1a62fe",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/prior-authorization-letter/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "toolbox-talk-generator",
+  "name": "Toolbox Talk Generator",
+  "description": "Writes short safety toolbox talks for construction crews from the day's work, the weather and recent incidents.",
+  "categories": {
+    "primary": "built/construction",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+    "path": "3_DDC_Insights/Safety-Quality/toolbox-talk-generator",
+    "commit": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "DataDrivenConstruction",
+      "url": "https://github.com/datadrivenconstruction",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 DataDrivenConstruction",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2786e3465f2d9e8d87389872645b1dee777b4cbe0c8707f441ef86b71a3f773d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/toolbox-talk-generator/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

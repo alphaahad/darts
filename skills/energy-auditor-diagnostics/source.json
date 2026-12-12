@@ -1,0 +1,70 @@
+{
+  "id": "energy-auditor-diagnostics",
+  "name": "Energy Auditor Diagnostics",
+  "description": "Expert guidance for a home energy audit: blower-door and duct tests, combustion safety, and ranking upgrades by savings-to-investment ratio.",
+  "categories": {
+    "primary": "industry/energy",
+    "also": [],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wonsukchoi/domain-experts",
+    "path": "roles/energy-auditor",
+    "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Wonsuk Choi",
+      "url": "https://github.com/wonsukchoi",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Wonsuk Choi and Domain Experts contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "64fc26e3393c0f9cf0844f4c362059f3f6dc6e85c4b3dbe60e47fd3a44e6a46a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/energy-auditor-diagnostics/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

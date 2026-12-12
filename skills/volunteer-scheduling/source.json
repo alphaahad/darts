@@ -1,0 +1,71 @@
+{
+  "id": "volunteer-scheduling",
+  "name": "Volunteer Scheduling",
+  "description": "Helps a nonprofit draft volunteer schedules, recruitment messages, role descriptions, shift reminders and hour logs.",
+  "categories": {
+    "primary": "public/nonprofit",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mattlindell/photon-plugins",
+    "path": "plugins/ph-npo/skills/volunteer-scheduling",
+    "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "mattlindell",
+      "url": "https://github.com/mattlindell",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Matt Lindell",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "737d6cb2575b71940b2a10776312d417a4ee9ba197e3116a19477529c99ee580",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/volunteer-scheduling/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

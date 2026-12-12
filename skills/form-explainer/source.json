@@ -1,0 +1,72 @@
+{
+  "id": "form-explainer",
+  "name": "Form Explainer",
+  "description": "Explains an official form box by box (what it means, what to put, documents needed, deadline) without inventing your personal details.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [],
+    "audience": [
+      "everyone",
+      "seniors",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-decoders/skills/form-explainer",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "150238bba3b676b61c74deef1b62da60e1dc96931baa4ae5550a8338a7332fd4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/form-explainer/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

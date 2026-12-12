@@ -1,0 +1,70 @@
+{
+  "id": "moving-house-checklist",
+  "name": "Moving House Checklist",
+  "description": "Turns a move date into a week-by-week plan for address changes, utilities, deposit recovery, packing and first-night essentials.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-lifeadmin/skills/moving-house-checklist",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "23de875e6e27dad26ac601a840b3491d0b7c17c53c20e9d0fa9d57a13b41bf61",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/moving-house-checklist/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

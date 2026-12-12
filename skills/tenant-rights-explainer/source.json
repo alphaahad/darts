@@ -1,0 +1,72 @@
+{
+  "id": "tenant-rights-explainer",
+  "name": "Tenant Rights Explainer",
+  "description": "Explains in plain English the renter rights likely to apply in a situation, the next written step, evidence to keep and where to get local help.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "everyday/home"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-legal/skills/tenant-rights-explainer",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal (mohitagw15856)",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4d8d4c34f3a5c304bcaa318bdb15b1f7b6032e9dad4382f239ff75bd2f11e501",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/tenant-rights-explainer/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

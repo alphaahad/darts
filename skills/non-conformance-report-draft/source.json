@@ -1,0 +1,70 @@
+{
+  "id": "non-conformance-report-draft",
+  "name": "Non-Conformance Report Draft",
+  "description": "Drafts a non-conformance report with the requirement versus actual, extent, containment and disposition options, without choosing the disposition.",
+  "categories": {
+    "primary": "industry/quality",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-manufacturing/skills/non-conformance-report-draft",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9c8dc7df13f2c0e1cc05ca4326c66146e47a108b96cac13df162a47058a71ffa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/non-conformance-report-draft/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

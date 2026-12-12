@@ -1,0 +1,72 @@
+{
+  "id": "scam-message-decoder",
+  "name": "Scam Message Decoder",
+  "description": "Checks a suspicious text, email, call or DM against known scam types and gives a verdict, safe ways to verify, and what to do if you already responded.",
+  "categories": {
+    "primary": "everyday/shopping",
+    "also": [
+      "everyday/digital-help",
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-decoders/skills/scam-message-decoder",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "mohitagw15856",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "55248f62b3f193cadbe2e0f4cf2d61cb4cf6073dc45ffaa541b004de0c24756e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/scam-message-decoder/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hotel-desk-clerk-walks",
+  "name": "Hotel Desk Clerk: Walks and Front-Desk Judgement",
+  "description": "Front-desk guidance for resolving a walked guest, rate discrepancies, room assignment and compensation limits, with clear escalation.",
+  "categories": {
+    "primary": "services/hospitality",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wonsukchoi/domain-experts",
+    "path": "roles/hotel-motel-desk-clerk",
+    "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Wonsuk Choi",
+      "url": "https://github.com/wonsukchoi",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Wonsuk Choi and Domain Experts contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ef6356af22f0a4ff8ad3199ee2dcf2dff79fc86b8d18e510649f8f8ba741a33c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/hotel-desk-clerk-walks/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

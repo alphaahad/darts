@@ -1,0 +1,77 @@
+{
+  "id": "informed-patient",
+  "name": "Informed Patient",
+  "description": "Helps you prepare for a medical appointment: organises your symptoms, searches published evidence with sources shown, flags weak evidence, and writes questions for your clinician. Does not diagnose.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "learn",
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/DrCatHicks/informed-patient",
+    "path": "informed-patient/skills/informed-patient",
+    "commit": "3b8583a065a0c37374e84b12877c02b808bd06b8",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Dr. Cat Hicks",
+      "url": "https://github.com/DrCatHicks",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_file": "LICENSE",
+  "copyright": "Dr. Cat Hicks (Creative Commons Attribution 4.0 International; the repository states no separate copyright line)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5831e36c7e5514967ea1c8c50b1f599ab33a08a5ce839ccd38a70d7c2301835a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "cochranelibrary.com",
+      "nice.org.uk",
+      "effectivehealthcare.ahrq.gov",
+      "fda.gov"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/informed-patient/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

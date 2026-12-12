@@ -1,0 +1,70 @@
+{
+  "id": "personal-budget-planner",
+  "name": "Personal Budget Planner",
+  "description": "Builds a personal or household budget from income and spending, with a savings, emergency-fund and debt-payoff plan.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/JayRHa/agent-skills",
+    "path": "personal-budget-planner",
+    "commit": "f9a456bf34c297bd23fb234f410ec9b239ebed14",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "JayRHa",
+      "url": "https://github.com/JayRHa",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Jannik Reinhard",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "df5154dae6d8bfe085c71a37aefcd734097250f9faf63cd41c2c89235261de04",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/personal-budget-planner/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

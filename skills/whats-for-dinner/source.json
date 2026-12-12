@@ -1,0 +1,71 @@
+{
+  "id": "whats-for-dinner",
+  "name": "What's for Dinner",
+  "description": "Suggests three doable dinners ranked by effort from what you already have, with short methods and swaps, treating allergies and diets as hard limits.",
+  "categories": {
+    "primary": "everyday/food",
+    "also": [],
+    "audience": [
+      "everyone",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "plugins/pm-kitchen/skills/whats-for-dinner",
+    "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2d23416c38faa58eeb71ca687eb66a9de7f51596ee6bff7f72eb0c082c8ef932",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/whats-for-dinner/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

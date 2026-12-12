@@ -1,0 +1,70 @@
+{
+  "id": "home-energy-efficiency-audit",
+  "name": "Home Energy Efficiency Audit",
+  "description": "Guides a home energy audit and a prioritised upgrade roadmap with rough payback estimates, based on US practice.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jeffreytse/grimoire-core",
+    "path": "skills/home/renovation/skills/audit-home-energy-efficiency",
+    "commit": "8556c2c664f41b2c23cea5128104d985b5a2a5f7",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "jeffreytse",
+      "url": "https://github.com/jeffreytse",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Jeffrey Tse",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4e9235598688113cad17935eb06b8c00d5348644ae1221d92e7fe7b2fca91bb1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/home-energy-efficiency-audit/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

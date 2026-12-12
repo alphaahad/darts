@@ -1,0 +1,17 @@
+# Changes from the original
+
+**Skill:** `privacy-notice-eu`
+**Original:** https://github.com/LegalQuants/lq-skills/tree/884cf402949981ca2a4afb8ff88f19337005eecf/skills/privacy-notice-eu
+**Original licence:** Apache-2.0 (unchanged; our changes are offered under the same licence)
+
+The original author has not reviewed or approved these changes unless stated below.
+
+| Date | Files | What changed | Why | Offered upstream |
+|---|---|---|---|---|
+| 2026-12-12 | `references/EU_COMMON.md` | Reversed the multi-market age rule (use each user's national threshold, or the highest, never the lowest); fixed the German age citation (GDPR Art. 8(1) default, not TDDDG); corrected the nationality example | Wrong legal rule and an invented citation (R19) | Not yet |
+| 2026-12-12 | `references/DE.md` | Corrected the Saarland authority (UDZ Saarland); fixed the German age citation; tagged § 26 BDSG as contested; softened the "2 clicks" and Planet49 attributions; flagged the traffic-data retention rule as unenforceable; corrected the authority count | Factual errors and contested law presented as settled | Not yet |
+| 2026-12-12 | `references/NOTICE_TYPES.md`, `SKILL.md`, `evals/evals.json` | Tagged § 26 BDSG as contested (with Art. 6(1)(b)/(c) GDPR fallback); softened the "2 clicks" checklist item; updated eval 2 and added a notice key | Contested law shown as settled (CJEU C-34/21) | Not yet |
+| 2026-12-12 | `references/FR.md` | Cookie consent proof limitation period 5 years, not 6 | Art. 2224 Code civil sets 5 years | Not yet |
+| 2026-12-12 | `references/OTHER_EU.md` | Replaced the stale DPDI Bill reference with the Data (Use and Access) Act 2025; aligned the other-Member-State rule with SKILL.md (stop and tell the user) | Stale law; internal contradiction | Not yet |
+| 2026-12-12 | `references/templates.md` | Said no package is installed by this skill; told the agent to restore umlauts and accents in German and French text | Pinning/R11 clarity; unprofessional output | Not yet |
+| 2026-12-12 | `README.md` | Removed the author's promotional link to their other skills | R24 | Not yet |
