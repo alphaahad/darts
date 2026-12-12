@@ -24,3 +24,6 @@ node_modules/
 __pycache__/
 *.pyc
 .venv/
+
+# Built website (python scripts/build_site.py)
+/site/dist/

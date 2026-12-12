@@ -1,0 +1,13 @@
+<div class="wrap search-page">
+<h1>Search skills</h1>
+<form class="search" role="search" action="./" method="get" data-search-form data-search-full>
+  <label for="q" class="search-label">What do you need help with?</label>
+  <div class="search-row">
+    <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: budget, recipe, CV, lesson plan" data-search-input aria-describedby="search-status">
+    <button class="btn btn-primary" type="submit">Search</button>
+  </div>
+  <p id="search-status" class="search-status" aria-live="polite" data-search-status></p>
+</form>
+<div class="search-results search-results-full" data-search-results></div>
+<noscript><p class="note">Search needs JavaScript. You can still <a href="${root}markets/">browse by field</a>.</p></noscript>
+</div>

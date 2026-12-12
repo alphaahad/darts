@@ -1,0 +1,76 @@
+<section class="hero">
+  <div class="wrap hero-grid$hero_class">
+    <div class="hero-text">
+      <h1>Teach your AI assistant to help with everyday jobs, at home and at work.</h1>
+      <p class="lead">A <strong>skill</strong> is a short set of instructions that shows an assistant like Claude or Gemini how to do one job well: plan a week of meals, write a polite complaint, get ready for a job interview. Every skill here has been read line by line for safety, and names the person who made it.</p>
+      <form class="search" role="search" action="search/" method="get" data-search-form>
+        <label for="q" class="search-label">What do you need help with?</label>
+        <div class="search-row">
+          <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: budget, recipe, CV, lesson plan" data-search-input aria-describedby="search-status">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </div>
+        <p class="search-try">Try <a href="search/?q=travel">travel</a>, <a href="search/?q=exercise">exercise</a>, <a href="search/?q=explain">explain something simply</a> or <a href="search/?q=interview">interview</a>.</p>
+        <p id="search-status" class="visually-hidden" aria-live="polite" data-search-status></p>
+        <div class="search-results" data-search-results hidden></div>
+      </form>
+      <p class="hero-meta">Free. No ads, no tracking, no account. <a href="markets/">$count</a> across $n_markets fields.</p>
+    </div>
+    <div class="hero-card">
+      $card
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="everyday">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="everyday">Start with everyday life</h2>
+      <p>No technical knowledge needed. These are for home, money, family, health and getting things done.</p>
+    </div>
+    <ul class="role-grid" role="list">$everyday_roles</ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="fields">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="fields">And for your work, whatever it is</h2>
+      <p>$n_roles kinds of work across $n_markets fields: teachers, nurses, builders, shopkeepers, lawyers, scientists, programmers and more.</p>
+    </div>
+    <ul class="field-grid" role="list">$fields</ul>
+  </div>
+</section>
+
+<section class="band band-label" aria-labelledby="how">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="how">What we check before a skill goes on this site</h2>
+      <p>A skill is instructions your assistant will follow, sometimes with programs it will run on your computer. So we treat it like software, not like an article.</p>
+    </div>
+    <div class="how-grid">
+      <div>
+        <h3>Checked for safety</h3>
+        <ol class="steps">
+          <li><b>We keep one exact version.</b> If the author changes it later, the change is reviewed before it reaches you.</li>
+          <li><b>A scanner looks for hidden tricks:</b> invisible text, secret instructions, risky commands.</li>
+          <li><b>Every file is read in full</b>, not only the description.</li>
+          <li><b>Skills that run programs are tested</b> in a sealed test computer with fake passwords, to see what they really do.</li>
+          <li><b>A named person signs off.</b> Anything that hides what it does, grabs passwords or ignores you is turned away.</li>
+        </ol>
+        <p><a href="safety/">Read the safety standard in plain words</a></p>
+      </div>
+      <div>
+        <h3>Credited to the person who made it</h3>
+        <p>Every skill shows its author, a link to the original, the exact version we checked and its licence, right on the page. If we changed anything, we say what and why.</p>
+        <p>Authors can correct their credit or ask us to take a skill down at any time.</p>
+        <p><a href="credits/">How credit works</a></p>
+        <h3 class="mt">Three kinds of skill</h3>
+        <dl class="risk-table">
+          <div><dt><span class="risk-letter">A</span>Instructions only</dt><dd>Text your assistant reads. Runs nothing, doesn't go online.</dd></div>
+          <div><dt><span class="risk-letter">B</span>Runs programs</dt><dd>Small programs on your own computer. Never goes online.</dd></div>
+          <div><dt><span class="risk-letter">C</span>Goes online</dt><dd>Only to the named services on its label.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>

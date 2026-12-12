@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title</title>
+<meta name="description" content="$description">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${root}assets/site.css">
+<script src="${root}assets/site.js" defer></script>
+</head>
+<body class="$body_class" data-root="$root">
+<a class="skip" href="#main">Skip to content</a>
+$preview_banner
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="wordmark" href="${root}" aria-label="Skilling, home">
+      <svg aria-hidden="true" viewBox="0 0 28 28" width="28" height="28"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11.4a2.5 2.5 0 0 1 1.8.7l4.6 4.6a2.5 2.5 0 0 1 .7 1.8V21.5a2.5 2.5 0 0 1-2.5 2.5h-16A2.5 2.5 0 0 1 4 21.5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h10M9 16h10M9 20h6" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Skilling</span>
+    </a>
+    <nav aria-label="Main"><ul class="nav">$nav</ul></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+$body
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <p class="foot-lead"><strong>Skilling</strong> is free and run by volunteers. No ads, no tracking, no cookies, no account.</p>
+    <ul class="foot-links" role="list">
+      <li><a href="${root}safety/">Safety standard</a></li>
+      <li><a href="${root}credits/">Credits policy</a></li>
+      <li><a href="${root}contribute/">Suggest a skill</a></li>
+      <li><a href="${root}about/">About</a></li>
+      <li><a href="$repo" rel="noopener">Source on GitHub</a></li>
+    </ul>
+    <p class="small">Each skill keeps its own licence and is credited to its author. Site code MIT, written policies CC BY 4.0. Claude, Gemini and other product names only describe compatibility; their makers do not endorse Skilling.</p>
+  </div>
+</footer>
+</body>
+</html>

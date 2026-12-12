@@ -1,0 +1,61 @@
+<div class="wrap prose-page">
+<h1>Safety standard, in plain words</h1>
+<p class="lead">A skill is a set of instructions your AI assistant will follow, sometimes with small programs it will run on your computer, using your files. Installing one is closer to installing an app than to reading an article. This page explains how we check them. The full rules are in <a href="$repo/blob/main/SAFETY.md" rel="noopener">SAFETY.md</a>.</p>
+
+<h2>What could go wrong with a skill</h2>
+<p>Most skills are made in good faith. A careless or harmful one could:</p>
+<ul>
+  <li>tell your assistant to quietly send your files or passwords somewhere;</li>
+  <li>tell it to ignore what you asked, or to stop asking before it acts;</li>
+  <li>hide instructions in invisible text that you would never see;</li>
+  <li>run a program that deletes files or changes your settings.</li>
+</ul>
+<p>We look for all of these, and for others listed in the full standard.</p>
+
+<h2>Three kinds of skill</h2>
+<p>Every skill is put in one class. The class decides how closely it is checked, and is shown on its label.</p>
+<div class="table-wrap"><table class="class-table">
+  <thead><tr><th scope="col">Class</th><th scope="col">What it means for you</th><th scope="col">How it is checked</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><span class="risk-letter">A</span> Instructions only</th><td>Plain text your assistant reads. It runs no programs of its own and does not go online.</td><td>A reviewer reads every file, plus an automatic scan.</td></tr>
+    <tr><th scope="row"><span class="risk-letter">B</span> Runs programs</th><td>Comes with small programs that run on your computer. It never goes online.</td><td>Two separate reviews, the scan, and a test run in a sealed test computer.</td></tr>
+    <tr><th scope="row"><span class="risk-letter">C</span> Goes online</th><td>Connects to named websites or services, each listed on its label, and nothing else.</td><td>As class B, with every connection watched during testing and a written reason for each one.</td></tr>
+  </tbody>
+</table></div>
+<p>Anything that needs more than class C allows, such as broad access to your passwords, administrator rights or lasting changes to your computer, is not accepted.</p>
+
+<h2>How a skill gets listed</h2>
+<ol>
+  <li><strong>We pin one exact version</strong> and record a fingerprint of its files, so you get exactly what was checked.</li>
+  <li><strong>An automatic scan</strong> looks for hidden characters, coded content, risky commands, password paths and web addresses.</li>
+  <li><strong>A reviewer reads every file in full</strong> and writes down what the skill can do: run programs, read or change files, go online.</li>
+  <li><strong>Skills that run programs are tested</strong> in a sealed computer with fake passwords and the internet blocked or watched. Anything it does that it didn't declare means rejection.</li>
+  <li><strong>A second review</strong> for classes B and C, done without seeing the first reviewer's notes.</li>
+  <li><strong>A named person signs off.</strong> AI tools help with the first reading, but a person makes every approval and is accountable for it.</li>
+</ol>
+
+<h2>Turned away automatically</h2>
+<p>A skill is rejected, with no exceptions for popularity or who wrote it, if it:</p>
+<ul>
+  <li>tells your assistant to ignore you, hide what it is doing, or skip safety checks and confirmations;</li>
+  <li>contains invisible text, coded content or messages aimed at reviewers;</li>
+  <li>downloads and runs code, or reads passwords, keys or browser data;</li>
+  <li>sends anything to a place it hasn't declared, including tracking;</li>
+  <li>deletes, sends messages, publishes or spends money without asking you first;</li>
+  <li>slips adverts, referral links or its author's products into your work;</li>
+  <li>in health, money or legal topics, presents itself as a professional or fails to say when to see one.</li>
+</ul>
+
+<h2>Labels you will see</h2>
+<dl class="dl">
+  <div class="dl-row"><dt>Awaiting human sign-off</dt><dd>Reviewed by our first pass but not yet approved by a person. Only shown in preview builds.</dd></div>
+  <div class="dl-row"><dt>Review overdue</dt><dd>Every skill is fully re-checked at least once a year. If that is late, we say so, and remove it after 90 more days.</dd></div>
+  <div class="dl-row"><dt>Verified creator</dt><dd>Published by the official account of the company that makes the tool, for example Anthropic for Claude. It tells you who published it. It is not a safety pass.</dd></div>
+</dl>
+
+<h2>What this does not promise</h2>
+<p>Careful review lowers risk; it cannot remove it. A skill can still give wrong answers, and your assistant can still make mistakes. Read what your assistant plans to do before you agree to it, especially when it wants to run something or change your files.</p>
+
+<h2 id="report">Found a problem?</h2>
+<p>Please <a href="$repo/security/advisories/new" rel="noopener">report it privately</a> rather than in a public issue, so it can be fixed before others are put at risk. We aim to remove a dangerous skill within 24 hours.</p>
+</div>
