@@ -7,3 +7,4 @@ A candidate moves into `skills/` only after it passes [SAFETY.md](../SAFETY.md) 
 | Batch | Date | Skills | Ready for human review | Needs changes | Rejected |
 |---|---|---|---|---|---|
 | [001](batch-001/README.md) | 2026-12-12 | 50 | 22 | 27 | 1 |
+| [002](batch-002/README.md) | 2026-12-12 | 53 | 29 | 21 | 3 dropped |

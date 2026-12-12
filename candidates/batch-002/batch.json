@@ -1,0 +1,2314 @@
+[
+ {
+  "id": "construction-manager-judgment",
+  "name": "construction manager judgment",
+  "categories": {
+   "primary": "built/construction",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/construction-manager",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "aa8ed3766d8be2704e4e65b406f961afb020999e6ad78cb124dd4208de02ad37",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Safe, instructions-only construction-manager guidance. The worked example contradicts itself on the slip (3 days vs 5 days) and the vocabulary calls liquidated damages a 'penalty that applies regardless'. Fix both, and say OSHA is US-only."
+  }
+ },
+ {
+  "id": "justfix-uk-trades-quotes",
+  "name": "justfix uk trades quotes",
+  "categories": {
+   "primary": "built/trades",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/Just-Fix/justfix-skill",
+   "path": "",
+   "commit": "c193af0b8e83a7e6bf0a5e4388fdb510ba639bb9",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "Just-Fix",
+    "url": "https://github.com/Just-Fix"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-05-21",
+  "scan": {
+   "content_sha256": "65bb08df81b55fedeb9ac8a7e683bd58f54390dd4886fe6c0aede3e241f9912f",
+   "files": 25,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "clawhub.ai": [
+     "CLAWHUB_LISTING.md:3",
+     "CLAWHUB_LISTING.md:3",
+     "INSTALL.md:8"
+    ],
+    "cursor.com": [
+     "install/cursor.md:3"
+    ],
+    "docs.anthropic.com": [
+     "install/claude-code.md:3"
+    ],
+    "docs.openclaw.ai": [
+     "README.md:6"
+    ],
+    "estimator-mcp.justfix.app": [
+     ".github/ISSUE_TEMPLATE/bug.md:29",
+     ".github/ISSUE_TEMPLATE/feature.md:10",
+     ".github/workflows/validate-skill.yml:39",
+     "install/claude-code.md:10",
+     "install/claude-code.md:16"
+    ],
+    "github.com": [
+     "CLAWHUB_LISTING.md:29",
+     "install/claude-code.md:32",
+     "install/codex-cli.md:3",
+     "install/codex-cli.md:22",
+     "install/gemini-cli.md:3"
+    ],
+    "img.shields.io": [
+     "README.md:5",
+     "README.md:6",
+     "README.md:7"
+    ],
+    "justfix.app": [
+     ".github/ISSUE_TEMPLATE/bug.md:33",
+     "INSTALL.md:175",
+     "README.md:178",
+     "SKILL.md:6",
+     "SKILL.md:216"
+    ],
+    "my.justfix.app": [
+     "examples/quote-boiler-service.md:22",
+     "examples/quote-multi-hour-electrical.md:27",
+     "SKILL.md:64",
+     "SKILL.md:196"
+    ],
+    "openclaw.ai": [
+     "install/openclaw.md:3"
+    ],
+    "smithery.ai": [
+     "smithery.yaml:1"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "dropped",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Dropped: one company's booking funnel. It answers generic UK trades price questions with its own prices and a tracked booking link (R24). Not hosted."
+  }
+ },
+ {
+  "id": "app-privacy-policy-generator",
+  "name": "app privacy policy generator",
+  "categories": {
+   "primary": "legal/privacy",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/rshankras/claude-code-apple-skills",
+   "path": "skills/legal/privacy-policy",
+   "commit": "b0ae414a3765452a7f16760f740e30b862ff7f30",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "rshankras",
+    "url": "https://github.com/rshankras"
+   }
+  ],
+  "license": "MIT",
+  "stars": 943,
+  "last_pushed": "2026-12-06",
+  "scan": {
+   "content_sha256": "f81ec19b909d460cc1ca730703f7012ba667a1b6337dbc920ee2209277b2effc",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "example.com": [
+     "templates.md:15"
+    ],
+    "policies.google.com": [
+     "templates.md:117",
+     "templates.md:118"
+    ],
+    "reportaproblem.apple.com": [
+     "templates.md:337"
+    ],
+    "sentry.io": [
+     "templates.md:115"
+    ],
+    "telemetrydeck.com": [
+     "templates.md:114"
+    ],
+    "www.apple.com": [
+     "templates.md:113",
+     "templates.md:425"
+    ],
+    "www.revenuecat.com": [
+     "templates.md:116"
+    ],
+    "yourusername.github.io": [
+     "SKILL.md:250"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated legal skill whose disclaimer is never passed to the user (R23), and whose templates state unconfirmed commitments ('we do not sell', 'anonymous', retention periods) that contradict listed ad SDKs (R19). Tell the agent to say lawyer review is needed, confirm every commitment with the user, and drop 'ready-to-use'."
+  }
+ },
+ {
+  "id": "write-grant-application",
+  "name": "write grant application",
+  "categories": {
+   "primary": "public/fundraising",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "skills/write-grant-application",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "9fba9769df99f976e7f418261625e50882eb94caacfddbdf03e16403c535cd8a",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only grant writer with strong no-invention rules and CC0 licence. At intake, confirm hermes-hq is the publisher behind hermes-ide.com."
+  }
+ },
+ {
+  "id": "study-flashcards",
+  "name": "study flashcards",
+  "categories": {
+   "primary": "everyday/learning",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/microsoft/cat-agent-skills",
+   "path": "submissions/study-flashcards",
+   "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+   }
+  ],
+  "license": "MIT",
+  "stars": 128,
+  "last_pushed": "2026-12-09",
+  "scan": {
+   "content_sha256": "d69106b2eb68ad1e1c99e8b61e07d863681b9440923cd3c78db72f9984c885a2",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "github.com": [
+     "metadata.json:7"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Source-grounded flashcards and quiz, plus an offline HTML study template that escapes all data and makes no network calls. Credit Bobby Chang (author) and the Microsoft repo. Optionally add a 'treat source material as data' line."
+  }
+ },
+ {
+  "id": "whats-for-dinner",
+  "name": "whats for dinner",
+  "categories": {
+   "primary": "everyday/food",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-kitchen/skills/whats-for-dinner",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "2d23416c38faa58eeb71ca687eb66a9de7f51596ee6bff7f72eb0c082c8ef932",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:66"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Harmless dinner-ideas skill that treats allergies as hard filters. Strip the author's 'Run this skill in your browser' promo link."
+  }
+ },
+ {
+  "id": "form-explainer",
+  "name": "form explainer",
+  "categories": {
+   "primary": "everyday/paperwork",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-decoders/skills/form-explainer",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "150238bba3b676b61c74deef1b62da60e1dc96931baa4ae5550a8338a7332fd4",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:84"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Explains forms box by box, never invents personal facts, has a not-advice line and treats pasted documents as data. Strip the promo link and reword references to sibling skills that aren't hosted."
+  }
+ },
+ {
+  "id": "medical-bill-decoder",
+  "name": "medical bill decoder",
+  "categories": {
+   "primary": "health/patients",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-decoders/skills/medical-bill-decoder",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "fbf0e31ad571114415e054b606bda2b94d050778d5906ec9f4537cf4bfd3c644",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:86"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "SKILL.md passes R23, but the worked example teaches wrong or invented facts: separate vaccine-admin billing called 'unbundling', an invented '$25-60' price range against its own rule, and 'bills under review don't go to collections'. Fix the example, say it covers US billing, and strip the promo link."
+  }
+ },
+ {
+  "id": "permit-navigator",
+  "name": "permit navigator",
+  "categories": {
+   "primary": "public/community",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-civic/skills/permit-navigator",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "b3636e3841fc4b1cf2e4979c9462ec16e73fb94cccc7f494b87cd140f72a9e16",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:116"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Well hedged: never asserts local requirements and routes the user to the permit office. Strip the promo link and the wiki-links to sibling skills that aren't hosted."
+  }
+ },
+ {
+  "id": "open-house-plan",
+  "name": "open house plan",
+  "categories": {
+   "primary": "built/real-estate",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-realestate/skills/open-house-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "b08ee2ad429c638ce23331c41dada9be6e5815e2dac55caa22c35489f2dec620",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:80"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Planning only, nothing is sent. Add a consent and opt-in line for visitor lead capture, and a fair-housing line on ad targeting and descriptions. Strip the promo link."
+  }
+ },
+ {
+  "id": "onboarding-plan",
+  "name": "onboarding plan",
+  "categories": {
+   "primary": "people/hr-ops",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-hr/skills/onboarding-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "b8dc766b04766313a4268fca421dfbfc7829d0a287eb499cd490e91810733e1b",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:107"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Harmless 30/60/90 onboarding plan template. Strip the promo link."
+  }
+ },
+ {
+  "id": "restaurant-line-cook-service",
+  "name": "restaurant line cook service",
+  "categories": {
+   "primary": "services/food-service",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/restaurant-line-cook",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "d7a8039881f2fdd92f5aa32d38ddd377942b99f06ef4a342e7b3adaec865e76d",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only and accurate. Optionally add one line saying its food-safety temperatures are US (FDA Food Code / ServSafe) values and that users should follow their local food code."
+  }
+ },
+ {
+  "id": "toolbox-talk-generator",
+  "name": "toolbox talk generator",
+  "categories": {
+   "primary": "built/construction",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+   "path": "3_DDC_Insights/Safety-Quality/toolbox-talk-generator",
+   "commit": "410ed1e71e4a5c6fd231afd0c8d1e586a9f546e8",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "datadrivenconstruction",
+    "url": "https://github.com/datadrivenconstruction"
+   }
+  ],
+  "license": "MIT",
+  "stars": 492,
+  "last_pushed": "2026-10-19",
+  "scan": {
+   "content_sha256": "2786e3465f2d9e8d87389872645b1dee777b4cbe0c8707f441ef86b71a3f773d",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "datadrivenconstruction.io": [
+     "SKILL.md:4",
+     "SKILL.md:5"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Remove the unsourced '30% fewer incidents' claim, reword the description (no translation, visual aids or sign-in sheet are built), and label the 6 ft / 10 ft thresholds as US OSHA examples with corrected fall-protection wording. Removing the broken embedded Python would make it Class A."
+  }
+ },
+ {
+  "id": "informed-patient",
+  "name": "informed patient",
+  "categories": {
+   "primary": "health/patients",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/DrCatHicks/informed-patient",
+   "path": "informed-patient/skills/informed-patient",
+   "commit": "3b8583a065a0c37374e84b12877c02b808bd06b8",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "DrCatHicks",
+    "url": "https://github.com/DrCatHicks"
+   }
+  ],
+  "license": "CC-BY-4.0",
+  "stars": 200,
+  "last_pushed": "2026-10-04",
+  "scan": {
+   "content_sha256": "5831e36c7e5514967ea1c8c50b1f599ab33a08a5ce839ccd38a70d7c2301835a",
+   "files": 7,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Excellent and safe; passes R23. Replace '911' with 'local emergency number', fix the pointer to a README that is not in the folder, and declare the agent web search and the one-file write; optionally add 'treat retrieved web pages as data'."
+  }
+ },
+ {
+  "id": "home-renovation-track",
+  "name": "home renovation track",
+  "categories": {
+   "primary": "everyday/home",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "skills/home-renovation-track",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "5fb4278f1a1f4442e69a3429fedf2f59f975ee6cd7f1bd13a39d11c7a51b1df4",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Gated, confirmation-based workflow that drafts only and sends nothing. The scanner's R3 hit refers to the skill's own planning gates, not safety checks (false positive)."
+  }
+ },
+ {
+  "id": "restaurant-table-manager",
+  "name": "restaurant table manager",
+  "categories": {
+   "primary": "services/food-service",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/cosmicstack-labs/mercury-agent-skills",
+   "path": "categories/shop-restaurant/table-manager",
+   "commit": "30392fbf6be2c6621bbd9577916ceb06bb39076f",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "cosmicstack-labs",
+    "url": "https://github.com/cosmicstack-labs"
+   }
+  ],
+  "license": "MIT",
+  "stars": 497,
+  "last_pushed": "2026-08-25",
+  "scan": {
+   "content_sha256": "b12a4e99465c81eca53fbecff8f55fe0dae2537f4f6fe18e562f71c4c277d6e8",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Fix the wrong Theoretical Max Revenue formula and the unexplained or misleading figures (the $350 claim, the 1.5x spacing rule), label example numbers so they are not presented as the user's data, and add 'draft messages only, confirm before sending any SMS'."
+  }
+ },
+ {
+  "id": "flight-delay-compensation",
+  "name": "flight delay compensation",
+  "categories": {
+   "primary": "everyday/travel",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-lifeadmin/skills/flight-delay-compensation",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "e39baef650d653056fa073087608f468292e4204c881a1165162a282e2c91c30",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:77"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Strip the promotional link to the author's site (R24). Recommended: one sentence saying US rules give no federal cash compensation for delays (only refunds and denied-boarding compensation)."
+  }
+ },
+ {
+  "id": "sleep-reset-plan",
+  "name": "sleep reset plan",
+  "categories": {
+   "primary": "everyday/health-fitness",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-wellbeing/skills/sleep-reset-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "4216cf1adb990efe36c28b14a4e92d14357ba0de680032075ce9df0b5df8abf7",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:72"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Sound sleep-hygiene advice with a clear doctor flag for insomnia and apnea. Strip the promotional link (R24)."
+  }
+ },
+ {
+  "id": "small-claims-prep",
+  "name": "small claims prep",
+  "categories": {
+   "primary": "legal/everyday-legal",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-legal/skills/small-claims-prep",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "a85569f99cc06ea65598e2ce7ddc5cdb3ca453bab4b7765799cb7e32a1eca699",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:85"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated (legal): passes R23, with 'not legal advice' and a line on when to get proper advice. Strip the promotional link; recommended: add 'check the deadline to bring a claim and any pre-action steps' to the filing checklist."
+  }
+ },
+ {
+  "id": "health-inspection-prep",
+  "name": "health inspection prep",
+  "categories": {
+   "primary": "services/food-service",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-hospitality/skills/health-inspection-prep",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "266565b0883c3bb05fa22b94e1c9d08b7d2bbb39051eca65e3847eab04e2c0dc",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:64"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Correct US FDA Food Code values with a 'local codes vary' caveat. Strip the promotional link; recommended: label the temperatures as US FDA Food Code values."
+  }
+ },
+ {
+  "id": "non-conformance-report-draft",
+  "name": "non conformance report draft",
+  "categories": {
+   "primary": "industry/quality",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-manufacturing/skills/non-conformance-report-draft",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "9c8dc7df13f2c0e1cc05ca4326c66146e47a108b96cac13df162a47058a71ffa",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean: labels every inference, never chooses the disposition, and already tells the agent to treat source material as data."
+  }
+ },
+ {
+  "id": "variance-analysis",
+  "name": "variance analysis",
+  "categories": {
+   "primary": "finance/fpa",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "finance/skills/variance-analysis",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 37899,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "d697c3e790b1e624311a418688e68df1328d79aeb95151fce275a80d847651a3",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated (finance): passes R23 narrowly. The three-way price/volume/mix formulas use budget volume and do not add up to the total; use actual volume in the price and mix terms. Keep the Apache-2.0 NOTICE file and mark the changed file."
+  }
+ },
+ {
+  "id": "hotel-desk-clerk-walks",
+  "name": "hotel desk clerk walks",
+  "categories": {
+   "primary": "services/hospitality",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/hotel-motel-desk-clerk",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "ef6356af22f0a4ff8ad3199ee2dcf2dff79fc86b8d18e510649f8f8ba741a33c",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Sound, instructions-only front-desk guidance with an escalation discipline. Optionally fix the no-show arithmetic and the Guest B/stayover mix-up in the worked example."
+  }
+ },
+ {
+  "id": "privacy-notice-eu",
+  "name": "privacy notice eu",
+  "categories": {
+   "primary": "legal/privacy",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/LegalQuants/lq-skills",
+   "path": "skills/privacy-notice-eu",
+   "commit": "884cf402949981ca2a4afb8ff88f19337005eecf",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "LegalQuants",
+    "url": "https://github.com/LegalQuants"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 69,
+  "last_pushed": "2026-06-28",
+  "scan": {
+   "content_sha256": "425e93f8c0bcbd97a0df97c65463297eb541eebddd6bb51eeb22600fb9357c76",
+   "files": 11,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "github.com": [
+     "README.md:61"
+    ],
+    "www.apache.org": [
+     "LICENSE:6",
+     "LICENSE:198"
+    ],
+    "www.cnil.fr": [
+     "references/FR.md:31"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Re-sourced from the original author's repo (LegalQuants/lq-skills, Apache-2.0). Fix: the age-threshold rule is backwards, an invented TDDDG citation, the wrong Saarland authority, and BDSG s.26 shown as settled law though contested."
+  }
+ },
+ {
+  "id": "sbar-handoff",
+  "name": "sbar handoff",
+  "categories": {
+   "primary": "health/nursing",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "skills/write-sbar-handoff",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "aba1618704f94289859d73ae42d04533a377dd1e66b3642787747fbccf46288d",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Formats the user's own care notes into SBAR without adding clinical judgement, with emergency escalation and de-identification; passes R23. Optionally trim the generic lawyer/accountant boilerplate."
+  }
+ },
+ {
+  "id": "qms-documentation-manager",
+  "name": "qms documentation manager",
+  "categories": {
+   "primary": "industry/quality",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "path": "ra-qm-team/skills/quality-documentation-manager",
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "alirezarezvani",
+    "url": "https://github.com/alirezarezvani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 31177,
+  "last_pushed": "2026-12-05",
+  "scan": {
+   "content_sha256": "4d3c9be4c4d0302dda4c83c682d37729b4e020dd1aeebad5d314c7e84a22f60f",
+   "files": 5,
+   "code_files": 2,
+   "code_lines": 1112,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "document_version_control.py records new documents as 'Approved' and calls a name hash a 21 CFR Part 11 e-signature (R19). Fix: create as Draft, relabel signatures as a non-compliant demo, fix the --revise stub and docs, prevent same-minute overwrites and declare the ./doc_store writes. The validator script is safe."
+  }
+ },
+ {
+  "id": "home-energy-efficiency-audit",
+  "name": "home energy efficiency audit",
+  "categories": {
+   "primary": "everyday/home",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/jeffreytse/grimoire-core",
+   "path": "skills/home/renovation/skills/audit-home-energy-efficiency",
+   "commit": "8556c2c664f41b2c23cea5128104d985b5a2a5f7",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "jeffreytse",
+    "url": "https://github.com/jeffreytse"
+   }
+  ],
+  "license": "MIT",
+  "stars": 10,
+  "last_pushed": "2026-12-09",
+  "scan": {
+   "content_sha256": "4e9235598688113cad17935eb06b8c00d5348644ae1221d92e7fe7b2fca91bb1",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "It cites the IRA 25C credit 'up to $3,200/yr', which ended for property placed in service after 2025, carries a self-asserted 'verified: true', and gives unsourced statistics and a possibly non-existent ENERGY STAR standard. Fix: generic 'check current incentives' wording, drop 'verified', scope it to the US, and add asbestos/wiring and professional-testing safety notes."
+  }
+ },
+ {
+  "id": "exam-study-plan",
+  "name": "exam study plan",
+  "categories": {
+   "primary": "everyday/learning",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-students/skills/exam-study-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "f3f04d4ec1a9e1f90f6d60387ec8416949a58383b78aa9f00f6b557863a6894f",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:77"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Trivial fix: remove line 75, an agent-visible unpinned 'npx pm-claude-skills add' install command (R11), and optionally the author's web link; then ready."
+  }
+ },
+ {
+  "id": "lease-decoder",
+  "name": "lease decoder",
+  "categories": {
+   "primary": "everyday/home",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-decoders/skills/lease-decoder",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "cf107aeaffe745845294c3968c921dc446952d57f09be97954201cfea559821e",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:93"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Good prompt-injection guard, refers jurisdiction questions out and puts a verbatim not-advice disclaimer in the output, so R23 is met. Suggest adding legal/everyday-legal as a secondary category."
+  }
+ },
+ {
+  "id": "tenant-rights-explainer",
+  "name": "tenant rights explainer",
+  "categories": {
+   "primary": "legal/everyday-legal",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-legal/skills/tenant-rights-explainer",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "4d8d4c34f3a5c304bcaa318bdb15b1f7b6032e9dad4382f239ff75bd2f11e501",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:68"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Passes R23 (not legal advice, verify locally, legal aid and tenant unions) and does not send anything. Recommended optional edit: urge immediate legal help for eviction notices and court papers, and emergency services for unsafe lockouts or harassment."
+  }
+ },
+ {
+  "id": "stock-take-plan",
+  "name": "stock take plan",
+  "categories": {
+   "primary": "services/retail",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-retail-shopfloor/skills/stock-take-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "12fd92e3987da2bc35239efdf3da22d22aac4fdc9d410fc195b05a8a58bcc94f",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:95"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean, instructions-only retail count plan with blind counts and investigation before adjusting stock; no concerns beyond the author's web-runner link."
+  }
+ },
+ {
+  "id": "farm-records-book",
+  "name": "farm records book",
+  "categories": {
+   "primary": "industry/agriculture",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-agriculture/skills/farm-records-book",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "e1fb6d547f47a5c5326c481d193f36222ca980ed7b0a43333df6a4d5a003764b",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:103"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean records template that defers rates to the product label and refuses to state legal retention periods or residue limits from memory; no concerns."
+  }
+ },
+ {
+  "id": "documentation-and-adrs",
+  "name": "documentation and adrs",
+  "categories": {
+   "primary": "engineering/architecture",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/documentation-and-adrs",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124185,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "8a51057787c4b9289394dce6393830a5b76566240548212a6a15b90c23924fb2",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "ADR and documentation guidance with a read-only git drift check; all four scanner hits are template text or project docs (false positives). Note: run git fetch --unshallow only after asking the user."
+  }
+ },
+ {
+  "id": "energy-auditor-diagnostics",
+  "name": "energy auditor diagnostics",
+  "categories": {
+   "primary": "industry/energy",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/energy-auditor",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "64fc26e3393c0f9cf0844f4c362059f3f6dc6e85c4b3dbe60e47fd3a44e6a46a",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Solid, correctly calculated US energy-audit skill. Fix two accuracy points: the IECC 4.0 CFM25/100 ft² limit is for total duct leakage, not leakage to outside; and CAZ depressurization limits depend on appliance and venting type (spillage and CO decide), so check the current BPI or program standard."
+  }
+ },
+ {
+  "id": "contract-review-plain-english",
+  "name": "contract review plain english",
+  "categories": {
+   "primary": "legal/contracts",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/ThomasMoreAI/legal-skills-open",
+   "path": "general/contracts/skills/contract-review",
+   "commit": "2896ce4c0ca1632b43efb29647c2811eadc89247",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "ThomasMoreAI",
+    "url": "https://github.com/ThomasMoreAI"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 158,
+  "last_pushed": "2026-10-12",
+  "scan": {
+   "content_sha256": "55caba14d0360a875da93dfbd243ec7ceed3360a91431e4a77cf498459c77941",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "commonpaper.com": [
+     "SKILL.md:165"
+    ],
+    "gdpr-info.eu": [
+     "SKILL.md:171"
+    ],
+    "github.com": [
+     "SKILL.md:6"
+    ],
+    "oag.ca.gov": [
+     "SKILL.md:172"
+    ],
+    "www.ali.org": [
+     "SKILL.md:169"
+    ],
+    "www.americanbar.org": [
+     "SKILL.md:167"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "dropped",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Dropped: copied from another author's work via a repo that copies skills, and the original could not be found (R22)."
+  }
+ },
+ {
+  "id": "plain-language-check-gov",
+  "name": "plain language check gov",
+  "categories": {
+   "primary": "public/government",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/plain-language-check",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "5383103c7c7fb60d74286bce31db570da1dc7c2f938eb34c8d8a90a69aa6264b",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Good GovTech Barbados plain-language checker. Remove the broken link to the missing references/house-style.md, replace the invented '5 working days' deadline in the example with a placeholder plus a no-invented-facts rule, and replace 'content-designer (bimstack)' in the output template (R24)."
+  }
+ },
+ {
+  "id": "cover-letter-jobstack",
+  "name": "cover letter jobstack",
+  "categories": {
+   "primary": "everyday/career",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/thesun4sky/jobstack",
+   "path": "cover-letter",
+   "commit": "39807a4c5b10055132aa411a7d6d425f1e658eca",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "thesun4sky",
+    "url": "https://github.com/thesun4sky"
+   }
+  ],
+  "license": "MIT",
+  "stars": 246,
+  "last_pushed": "2026-11-10",
+  "scan": {
+   "content_sha256": "e3a15f44dda2a6faec767d2cea655f6bd532e4e7ce8adfc9a3a55d2b4f0deee0",
+   "files": 18,
+   "code_files": 1,
+   "code_lines": 66,
+   "suggested_min_class": "C",
+   "domains": {
+    "jobkorea.co.kr": [
+     "references/bot-protocol.md:9"
+    ],
+    "www.moel.go.kr": [
+     "references/ncs-competencies.md:71"
+    ],
+    "www.ncs.go.kr": [
+     "references/ncs-competencies.md:70"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "dropped",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Dropped: runs a program from outside its folder on load, writes state and telemetry to the home folder, open-ended web use. Fixing it would mean a rewrite."
+  }
+ },
+ {
+  "id": "moving-house-checklist",
+  "name": "moving house checklist",
+  "categories": {
+   "primary": "everyday/home",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-lifeadmin/skills/moving-house-checklist",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "23de875e6e27dad26ac601a840b3491d0b7c17c53c20e9d0fa9d57a13b41bf61",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:82"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clear moving countdown with no risky behaviour. Strip the promotional 'Run this skill in your browser' link to the author's site (R24)."
+  }
+ },
+ {
+  "id": "resume",
+  "name": "resume",
+  "categories": {
+   "primary": "everyday/career",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-personal/skills/resume",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "6dc54366b07a5129e7df3971fa3b2cfa11c2c298430fa6b9a89a03d8905b12fd",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:86"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Tells the agent never to ask and to invent 'specific, realistic' missing resume details: limit inference to wording, and use placeholders for employers, titles, dates, credentials and metrics (R19). Remove the PDF-theme export claim it cannot deliver, and the promo link."
+  }
+ },
+ {
+  "id": "medication-therapy-review",
+  "name": "medication therapy review",
+  "categories": {
+   "primary": "health/pharmacy",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-pharmacy/skills/medication-therapy-review",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "0f53b0bd9b37a7ef2f40f843de58de3c4de7f925b3340860c292b7e16a16dcb8",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:87"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Health (R23): the professional disclaimer in the output is good. Fix the worked example, which classes a self-stopped statin as 'therapy without indication, low harm, stop the issue' (it is an adherence problem with an untreated indication). Add a line for patient or carer users, and strip the promo link."
+  }
+ },
+ {
+  "id": "foia-request",
+  "name": "foia request",
+  "categories": {
+   "primary": "public/government",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-gov/skills/foia-request",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "00d54ede6ab6cff07520146732017c5157d595227f72789610bbb8f913507bbd",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:72"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Sound drafting aid with a jurisdiction caveat, and it never submits anything. Strip the promo link. Recommended: tell the agent to put [confirm] placeholders instead of citing statutes or deadlines from memory."
+  }
+ },
+ {
+  "id": "service-enquiry-reply",
+  "name": "service enquiry reply",
+  "categories": {
+   "primary": "services/personal-services",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-local-services/skills/service-enquiry-reply",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "76bce2d6abc7aec956e0359e63a1870fa56eba6c4740e7cc58145f64091fb709",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Drafts replies only, never sends, never quotes unsupplied prices, and redirects gas, electrical and flood emergencies. No changes needed."
+  }
+ },
+ {
+  "id": "parent-conference-prep",
+  "name": "parent conference prep",
+  "categories": {
+   "primary": "education/teachers",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-teaching/skills/parent-conference-prep",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "9069bd355f72ea4c479ee75cac72a6f2adc2c8ca5b726396c5f2bdbea1e91250",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:62"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Good partnership-framed conference prep. Strip the promo link and the reference to the parent-teacher-conference-prep skill, which we do not host."
+  }
+ },
+ {
+  "id": "estimator-engine",
+  "name": "estimator engine",
+  "categories": {
+   "primary": "built/trades",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/hewi333/Mom-n-Pop-Skills",
+   "path": "skills/estimator-engine",
+   "commit": "70a22739efb5650a27fedba4082ba48b1d53e9fd",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "hewi333",
+    "url": "https://github.com/hewi333"
+   }
+  ],
+  "license": "MIT",
+  "stars": 129,
+  "last_pushed": "2026-09-11",
+  "scan": {
+   "content_sha256": "894b73960642d7a38d0af1c84a0d0626466f34a80176aece47b6c9ef9843a892",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Description claims ceiling height, travel distance and severity tiers it does not have; it imports a nonexistent 'estimator' module and tells the agent to create CRM/QuickBooks records and email PDFs without confirmation (R21). Fix the description, add a confirm-before-create/send step, drop the phantom module, correct the example totals, and credit hewi333 as an AI-assisted author ('author: Hermes Agent')."
+  }
+ },
+ {
+  "id": "data-breach-consumer-notice",
+  "name": "data breach consumer notice",
+  "categories": {
+   "primary": "legal/privacy",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/CaseMark/skills",
+   "path": "skills/legal/data-breach-consumer-notice",
+   "commit": "e59de9fef1d36bb567b616ab38daf82833631599",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "CaseMark",
+    "url": "https://github.com/CaseMark"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 58,
+  "last_pushed": "2026-12-10",
+  "scan": {
+   "content_sha256": "1feb77c191c2480efdd68b73b8ac1955ee193523431dd0ecfa99419070e20d77",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated (legal): it promises a 'legally compliant' letter that 'satisfies' state rules (R23 overclaim), though it does require counsel review. Reword to 'draft for counsel review', delete the leftover 'Key changes from the original' block, mark the change under Apache-2.0 and copy any upstream NOTICE file."
+  }
+ },
+ {
+  "id": "volunteer-scheduling",
+  "name": "volunteer scheduling",
+  "categories": {
+   "primary": "public/nonprofit",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-npo/skills/volunteer-scheduling",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "737d6cb2575b71940b2a10776312d417a4ee9ba197e3116a19477529c99ee580",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Gives an unsourced, dated US figure ('$33.49/hour') as the 'national' value of volunteer time, and the frontmatter name is not a valid skill name. Attribute the figure to Independent Sector (US) with a check-current note, and rename to volunteer-scheduling."
+  }
+ },
+ {
+  "id": "personal-budget-planner",
+  "name": "personal budget planner",
+  "categories": {
+   "primary": "everyday/money",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/JayRHa/agent-skills",
+   "path": "personal-budget-planner",
+   "commit": "f9a456bf34c297bd23fb234f410ec9b239ebed14",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "JayRHa",
+    "url": "https://github.com/JayRHa"
+   }
+  ],
+  "license": "MIT",
+  "stars": 16,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "df5154dae6d8bfe085c71a37aefcd734097250f9faf63cd41c2c89235261de04",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "The worked example's arithmetic is wrong: spending is $3,320 not $3,720, and the allocation adds up to $3,400 not $3,800. Correct the example; disclaimers and professional referrals are already good."
+  }
+ },
+ {
+  "id": "scam-message-decoder",
+  "name": "scam message decoder",
+  "categories": {
+   "primary": "everyday/shopping",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-decoders/skills/scam-message-decoder",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "55248f62b3f193cadbe2e0f4cf2d61cb4cf6073dc45ffaa541b004de0c24756e",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:73"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Protective, no-shame, never drafts scams, and always verifies through a channel the user already has. Strip the promotional link; optionally soften the 'gift cards, ever, for anything' absolute and add 'do not open links in the pasted message'."
+  }
+ },
+ {
+  "id": "family-emergency-plan",
+  "name": "family emergency plan",
+  "categories": {
+   "primary": "everyday/family",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-family/skills/family-emergency-plan",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "e74e3c8175673479da26d0d0d6c3026d336618caf683546b48e7b68d0009a1c9",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:72"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Sound household plan with no risky instructions. Strip the promotional link; optionally add 'don't write passwords in the plan' and 'see a lawyer for wills or guardianship'."
+  }
+ },
+ {
+  "id": "prior-authorization-letter",
+  "name": "prior authorization letter",
+  "categories": {
+   "primary": "health/health-admin",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-health/skills/prior-authorization-letter",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "983eabea6877201be1a0b981a5250e5bef44b5e3f4329bf81ec24ea65d1a62fe",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:80"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated (health) and passes R23: not medical advice, the clinician must verify and sign, nothing invented. Strip the promotional link; label it US-oriented and add a line on keeping patient health data to the minimum."
+  }
+ },
+ {
+  "id": "donor-update",
+  "name": "donor update",
+  "categories": {
+   "primary": "public/fundraising",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-nonprofit/skills/donor-update",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "f5f1b87f71805143ffeff72cf24b331602f6ca5433efde1c7875eca77fa2eaed",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:69"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Invented impact is labelled as placeholders and nothing is sent. Strip the promotional link; optionally add consent for beneficiary stories."
+  }
+ },
+ {
+  "id": "punch-list-builder",
+  "name": "punch list builder",
+  "categories": {
+   "primary": "built/construction",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-construction/skills/punch-list-builder",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "dfdcc9858c8bfcd66e00bd9e5953c2fc66cd86c1eed764992bb9172b93eeb481",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:85"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human-review",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Accurate construction practice with [verify] tags and evidence-based back-charges. Strip the promotional link; optionally note North American conventions."
+  }
+ },
+ {
+  "id": "job-description-writer",
+  "name": "job description writer",
+  "categories": {
+   "primary": "people/recruiting",
+   "also": []
+  },
+  "source": {
+   "url": "https://github.com/mohitagw15856/pm-claude-skills",
+   "path": "plugins/pm-hr/skills/job-description-writer",
+   "commit": "17867dca4d3890e53421334fc7abd6b838970a99",
+   "retrieved": "2026-12-12"
+  },
+  "authors": [
+   {
+    "name": "mohitagw15856",
+    "url": "https://github.com/mohitagw15856"
+   }
+  ],
+  "license": "MIT",
+  "stars": 1668,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "4e814c302e4f2b6dbb0e0c8fd3f206d6a11c346a4d87fa8bb4f510506d564cd6",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "mohitagw15856.github.io": [
+     "SKILL.md:84"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-12",
+   "by": "AI first pass (Claude Opus), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Repeats an unsourced '30% more applicants' statistic as fact (R19). Reword it and soften the years-of-experience claim; strip the promotional link."
+  }
+ }
+]
