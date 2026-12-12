@@ -1,6 +1,8 @@
 # Sandbox harness
 
-Implements SAFETY.md section 10 for Class B and C skills. **Status: written, not yet tested end to end** (Docker was not running when it was written).
+Implements SAFETY.md section 10 for Class B and C skills. **Status: tested on GitHub's runners (2026-12-12).** A clean run came back CLEAN; a run that read a canary file was REJECTED. It has not been run on a local Docker (the maintainer's machine cannot run it).
+
+**Run it on GitHub (no local Docker needed):** Actions tab, "Sandbox run", Run workflow; give the skill id, the command and an optional seed folder from `sandbox/seeds/`. The report is attached to the run as an artifact.
 
 ```
 python scripts/sandbox_run.py build
