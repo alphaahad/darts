@@ -1,0 +1,88 @@
+{
+  "id": "literature-review",
+  "name": "Literature Review",
+  "description": "Conducts systematic, scoping, and narrative literature reviews using PubMed, arXiv, bioRxiv, Semantic Scholar, and other appropriate sources. Use for research synthesis, reproducible literature searches, screening, citation checking, or preparing Markdown and PDF reviews. Tracks search coverage, records versus studies, and evidence limitations; supports meta-analysis planning but does not supply a meta-analysis engine.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [],
+    "audience": [
+      "specialist",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/literature-review",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "K-Dense Inc.",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7b451297455a41e67687fff7c29e4ba5b70bf98deecd979700cda1f10ba9941d",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "pandoc"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "eutils.ncbi.nlm.nih.gov",
+      "api.semanticscholar.org",
+      "export.arxiv.org",
+      "api.biorxiv.org",
+      "api.openalex.org",
+      "api.crossref.org",
+      "doi.org",
+      "openrouter.ai",
+      "pypi.org",
+      "files.pythonhosted.org"
+    ],
+    "credentials": [
+      "OPENROUTER_API_KEY"
+    ],
+    "installs_packages": [
+      "requests==2.34.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/literature-review/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

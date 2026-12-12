@@ -1,0 +1,72 @@
+{
+  "id": "garden-season-plan",
+  "name": "Garden Season Plan",
+  "description": "Makes a realistic growing plan for a garden, allotment or balcony: plant list, layout, month-by-month jobs and easier gardening options.",
+  "categories": {
+    "primary": "everyday/hobbies",
+    "also": [
+      "industry/agriculture"
+    ],
+    "audience": [
+      "everyone",
+      "seniors",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/garden-season-plan",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "675aca8a48f21fce555820d67f52b27588a3bbaaebad8a93353c62308c0ab793",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/garden-season-plan/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "second-language-writing-check",
+  "name": "Second-Language Writing Check",
+  "description": "Checks and improves a message written in a second language, keeping the writer's meaning and voice, with a tone check, main-mistake notes and a meaning check in their own language.",
+  "categories": {
+    "primary": "media/translation",
+    "also": [
+      "everyday/writing-help",
+      "everyday/career"
+    ],
+    "audience": [
+      "non-native",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/second-language-writing-check",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "7bc8d915d5e28d6ce104f46665065cda4d211a0520b456d21323b7fad06f98cf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/second-language-writing-check/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

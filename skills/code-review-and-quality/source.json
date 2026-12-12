@@ -1,0 +1,69 @@
+{
+  "id": "code-review-and-quality",
+  "name": "Code Review and Quality",
+  "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/addyosmani/agent-skills",
+    "path": "skills/code-review-and-quality",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Addy Osmani",
+      "url": "https://github.com/addyosmani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Addy Osmani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9a5c8dbc0750a97689f8f1e0af9d4527f1cc903f6a309a18a5e5a5df1beb82ef",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/code-review-and-quality/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

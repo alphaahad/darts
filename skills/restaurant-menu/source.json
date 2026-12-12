@@ -1,0 +1,72 @@
+{
+  "id": "restaurant-menu",
+  "name": "Restaurant Menu Engineering",
+  "description": "Menu engineering analysis — item placement, description quality, pricing psychology, upsell opportunities, photo presence, Kasavana matrix (Stars/Plowhorses/Puzzles/Dogs)",
+  "categories": {
+    "primary": "services/food-service",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/zubair-trabzada/ai-restaurant-claude",
+    "path": "skills/restaurant-menu",
+    "commit": "fb42fb709be4fe1d1519d53392d1bad69d8a4965",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Zubair Trabzada",
+      "url": "https://github.com/zubair-trabzada",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Zubair Trabzada",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2bec7368e010ad4ea59a55f23046ba515c1cec43b594a3e234b8d40753ad510d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/restaurant-menu/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

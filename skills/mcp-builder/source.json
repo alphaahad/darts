@@ -1,0 +1,85 @@
+{
+  "id": "mcp-builder",
+  "name": "MCP server builder",
+  "description": "Guide to designing, building and evaluating MCP servers in Python (FastMCP) or TypeScript (MCP SDK).",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/skills",
+    "path": "skills/mcp-builder",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE.txt",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "ab5c3ca5af2c3e727c94b020328ef5555d1eab1e8f74a90e7c630ccb6ec2d61e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "node"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.anthropic.com",
+      "modelcontextprotocol.io",
+      "ts.sdk.modelcontextprotocol.io",
+      "raw.githubusercontent.com"
+    ],
+    "credentials": [
+      "ANTHROPIC_API_KEY"
+    ],
+    "installs_packages": [
+      "anthropic==0.39.0",
+      "mcp==1.23.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/mcp-builder/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,21 @@
+# Changes from the original
+
+**Skill:** `pdf`
+**Original:** https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf @ `c82f95bc9d46711013adb11f692bcd915f559ce0`
+**Original licence:** Apache-2.0 (unchanged; our changes are offered under the same licence)
+
+The original author has not reviewed or approved these changes unless stated below.
+
+| Date | Files | What changed | Why | Offered upstream |
+|---|---|---|---|---|
+| 2026-12-12 | `SKILL.md` | Added a Prerequisites section with exact versions (`pypdf==6.4.0`, `pdfplumber==0.11.4`, `reportlab==4.2.5`, `pypdfium2==4.30.0`, `pdf2image==1.17.0`, `pytesseract==0.3.13`, `Pillow==11.3.0`, optional `pdf-lib@1.17.1`), replaced the bare install comment, told the agent not to install without the user's approval, and added a note to write results to a new file; added the modification notice | R11, T11; copy-first for user files (R16) | not yet |
+
+Each changed text or code file starts with (or, in `SKILL.md`, has just below its front matter) a notice like:
+
+```
+Modified by Skilling, 2026-12-12: <short description>. Original: <url>
+```
+
+**Licence file:** the upstream `LICENSE.txt` is the Apache-2.0 text with its appendix copyright line left unfilled (`Copyright [yyyy] [name of copyright owner]`). It is kept exactly as published. The copyright holder is Anthropic, PBC.
+**Versions:** exact versions were chosen offline during the first pass. Check them against OSV before sign-off.
+

@@ -1,0 +1,74 @@
+{
+  "id": "eli5",
+  "name": "ELI5",
+  "description": "Explain any topic, code, concept, or error tailored to a specific audience's level of understanding. Use this skill whenever the user says 'explain like I am', 'ELI5', 'explain this to my', 'break this down for', 'dumb it down', 'simplify this for', or asks you to explain something to a specific per",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "education/teachers"
+    ],
+    "audience": [
+      "everyone",
+      "students",
+      "parents",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/DreambigOu/ELI5",
+    "path": "skills/eli5",
+    "commit": "a766623b062331fdde53467001379b4ddf3acc2f",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "DreambigOu",
+      "url": "https://github.com/DreambigOu",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9bda84c3a322554c8b93f2ccc681eff868a734a9bd35fa26c1c9ae096f795758",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/eli5/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

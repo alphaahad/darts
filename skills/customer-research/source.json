@@ -1,0 +1,71 @@
+{
+  "id": "customer-research",
+  "name": "Customer Research",
+  "description": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For ",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/customer-research",
+    "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "da449deb8b876f74dc2f7535906f7d3886ef49637e99ae566c4118bfa8b00d26",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/customer-research/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

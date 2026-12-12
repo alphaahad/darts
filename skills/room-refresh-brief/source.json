@@ -1,0 +1,73 @@
+{
+  "id": "room-refresh-brief",
+  "name": "Room Refresh Brief",
+  "description": "Plans a room makeover: design brief, layout options in words, materials and paint quantities, budget split and jobs that need a professional.",
+  "categories": {
+    "primary": "built/interior",
+    "also": [
+      "everyday/home"
+    ],
+    "audience": [
+      "everyone",
+      "seniors",
+      "accessibility",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/room-refresh-brief",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "df508a51006d5e13ad80611aa56f943225d2a3bf9c909130b039adcac06cf601",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/room-refresh-brief/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

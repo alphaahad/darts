@@ -1,0 +1,72 @@
+{
+  "id": "occasion-speech-helper",
+  "name": "Occasion Speech Helper",
+  "description": "Helps write and practise a short wedding, funeral, retirement or birthday speech from the speaker's own memories, timed and laid out to read aloud.",
+  "categories": {
+    "primary": "everyday/events",
+    "also": [
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "everyone",
+      "seniors",
+      "non-native",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/occasion-speech-helper",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "225fbb42e620e76992f982dd834466794b4dc60680bf04fc46b67bb57d7b2057",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/occasion-speech-helper/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

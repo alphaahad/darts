@@ -1,0 +1,73 @@
+{
+  "id": "anti-defensive-writing",
+  "name": "Anti-Defensive Academic Writing",
+  "description": "Helps researchers write papers that lead with their strongest contribution instead of defensive, self-undermining prose, within firm honesty limits.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "students",
+      "specialist",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill",
+    "path": "skills/anti-defensive-writing-en",
+    "commit": "e65bd9d8bf8ed8b9af809e5aff8237d76370876d",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Adkid-Zephyr",
+      "url": "https://github.com/Adkid-Zephyr",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Adkid-Zephyr",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e81bb69b1e9b8c611826451a3e6eb60581fa9e5d8910bf4d01374aa84fd68830",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/anti-defensive-writing/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

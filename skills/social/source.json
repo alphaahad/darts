@@ -1,0 +1,86 @@
+{
+  "id": "social",
+  "name": "Social Content",
+  "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "media/creators"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/social",
+    "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "33834e85c2666b9c89356fd4112bed1590e8d41b7cd28183c88a67cd84125fe4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "www.reddit.com",
+      "hn.algolia.com",
+      "public.api.bsky.app",
+      "www.youtube.com",
+      "linkedin.com",
+      "www.linkedin.com",
+      "x.com",
+      "www.xiaohongshu.com",
+      "www.douyin.com",
+      "weibo.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/social/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

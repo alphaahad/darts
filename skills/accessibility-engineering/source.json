@@ -1,0 +1,81 @@
+{
+  "id": "accessibility-engineering",
+  "name": "Accessibility Engineering",
+  "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional",
+      "accessibility"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/addyosmani/agent-skills",
+    "path": "skills/accessibility-engineering",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Addy Osmani",
+      "url": "https://github.com/addyosmani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Addy Osmani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "392cee1ed2483d2fe77bc28551d3f1105c0e5e18e16a90f3ab66b890a4dcc4e2",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "node"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "registry.npmjs.org",
+      "storage.googleapis.com"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "@axe-core/cli@4.13.0",
+      "pa11y@9.1.1"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/accessibility-engineering/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

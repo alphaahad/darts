@@ -1,0 +1,72 @@
+{
+  "id": "insurance-claim-organiser",
+  "name": "Insurance Claim Organiser",
+  "description": "Organises a personal insurance claim: timeline, loss and evidence table, policy sections and deadlines, contact log and draft letters. Not professional advice.",
+  "categories": {
+    "primary": "finance/insurance",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "seniors",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/insurance-claim-organiser",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "fe6712adc44b91eabdd6988179b6fd1bb7b1c85c4f97112ec85f0fa9fbc53a76",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/insurance-claim-organiser/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "event-run-sheet",
+  "name": "Event Run Sheet",
+  "description": "Builds an event run sheet with cues and owners, supplier briefs, a contact sheet by role, a budget tracker and a what-if plan.",
+  "categories": {
+    "primary": "services/events-pro",
+    "also": [
+      "everyday/events",
+      "public/community"
+    ],
+    "audience": [
+      "professional",
+      "everyone",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/event-run-sheet",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "d0d94fe3bcfa60893b0387aa16c537fe863b7d08bfd3cac9a8d8d4281d55609f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/event-run-sheet/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

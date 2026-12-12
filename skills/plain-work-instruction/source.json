@@ -1,0 +1,73 @@
+{
+  "id": "plain-work-instruction",
+  "name": "Plain Work Instruction",
+  "description": "Turns a messy description of a production-line or workshop task into a clear, safety-first one-page work instruction draft for approval.",
+  "categories": {
+    "primary": "industry/manufacturing",
+    "also": [
+      "industry/quality",
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/plain-work-instruction",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "198f0ded5f3846d9e9b6f712b8cc33cd29d74d33c57837c6cf01a37bfdc981fb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/plain-work-instruction/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

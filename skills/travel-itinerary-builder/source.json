@@ -1,0 +1,77 @@
+{
+  "id": "travel-itinerary-builder",
+  "name": "Travel Itinerary Builder",
+  "description": "Build paced day-by-day itineraries with anchors, backups and honest trade-offs.",
+  "categories": {
+    "primary": "everyday/travel",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/Sahil-SS9/agent-personas",
+    "path": "skills/travel-itinerary-builder",
+    "commit": "b2d56aee48466a451a6e250f3b669738a03c15d3",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Sahil Saghir",
+      "url": "https://github.com/Sahil-SS9",
+      "role": "author"
+    },
+    {
+      "name": "Nous Research (credited in upstream LICENSE)",
+      "role": "original-author"
+    },
+    {
+      "name": "Jesse Vincent (credited in upstream LICENSE)",
+      "role": "original-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Sahil Saghir",
+  "notice_file": "NOTICE.md",
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7c4b6fc7a0d910244385df56d6eda9167b3a7f09a068a3e0cf9794d8630e8b2a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/travel-itinerary-builder/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "copywriting",
+  "name": "Copywriting",
+  "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/copywriting",
+    "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    },
+    {
+      "name": "Profound (skills-marketing-library, MIT; adapted in part, credited in the skill text)",
+      "url": "https://github.com/retieedra-profound/skills-marketing-library",
+      "role": "original-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a39711f3c475646acd215d50c43eb3cc656e3c6a608592263b706691c0e37e5c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/copywriting/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

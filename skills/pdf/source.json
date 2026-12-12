@@ -1,0 +1,77 @@
+{
+  "id": "pdf",
+  "name": "PDF toolkit",
+  "description": "Read, merge, split, fill in, create and OCR PDF files with Python libraries and command-line tools.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "everyone",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/skills",
+    "path": "skills/pdf",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE.txt",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "509b9551aaad510610bfa92ca284c53d36b1745036ea4a5c883866a6aebeec94",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "node"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/pdf/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

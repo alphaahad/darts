@@ -1,0 +1,15 @@
+# Changes from the original
+
+**Skill:** `kids-online-safety-plan`
+**Original:** https://github.com/mohitagw15856/pm-claude-skills/tree/17867dca4d3890e53421334fc7abd6b838970a99/skills/kids-online-safety-plan
+**Original licence:** MIT (unchanged; our changes are offered under the same licence)
+
+The original author has not reviewed or approved these changes unless stated below.
+
+| Date | Files | What changed | Why | Offered upstream |
+|---|---|---|---|---|
+| 2026-12-12 | `SKILL.md` | Removed the closing line linking to the author's own website | SAFETY.md R24 (no promotional links) | Not yet |
+
+Each changed file also starts (after any front matter) with a notice: `Modified by Skilling, 2026-12-12: <short description>. Original: <url>`.
+
+Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none).

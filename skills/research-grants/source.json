@@ -1,0 +1,85 @@
+{
+  "id": "research-grants",
+  "name": "Research Grants",
+  "description": "Supports research proposal preparation and review for NSF, NIH, DOE, DARPA, and Taiwan NSTC, including opportunity-specific requirements, aims, review criteria, budgets, broader impacts, forms, and resubmissions. Use for investigator-authored grant development, compliance matrices, and proposal critiques.",
+  "categories": {
+    "primary": "public/fundraising",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/research-grants",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "K-Dense Inc.",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b812f11f763cd2ca79ba398c23fc90a2c3bf8a12ceb64a222743c3542576609c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "www.nsf.gov",
+      "grants.nih.gov",
+      "www.grants.nih.gov",
+      "www.grants.gov",
+      "www.energy.gov",
+      "arpa-e.energy.gov",
+      "arpa-e-foa.energy.gov",
+      "eere-exchange.energy.gov",
+      "pamspublic.science.energy.gov",
+      "science.osti.gov",
+      "www.darpa.mil",
+      "sam.gov",
+      "www.nstc.gov.tw",
+      "law.nstc.gov.tw"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/research-grants/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

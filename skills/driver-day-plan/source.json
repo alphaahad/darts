@@ -1,0 +1,73 @@
+{
+  "id": "driver-day-plan",
+  "name": "Driver Day Plan",
+  "description": "Turns a list of delivery stops into a day plan with stop order, rough timings, loading order, breaks, a vehicle check and an end-of-day log, and drafts customer messages.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/driver-day-plan",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "c304faded6cb26f46d37902daab3602d5f5de1a906a914e3140a56477eb3a479",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/driver-day-plan/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

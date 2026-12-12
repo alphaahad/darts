@@ -1,0 +1,70 @@
+{
+  "id": "personal-finance",
+  "name": "Personal Finance Planner",
+  "description": "Turns income, spending and goals into a monthly budget and savings plan workbook with concrete adjustments; a budgeting aid, not financial advice.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/genspark-ai/genoffice",
+    "path": "skills/recommended/personal-finance",
+    "commit": "f444c55a2ca04a8581bf84645a9f95c64d1c65d3",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Genspark (Mainfunc, Inc.)",
+      "url": "https://github.com/genspark-ai",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Mainfunc, Inc.",
+  "notice_file": "NOTICE",
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "23100ed3f6f029fd5bf50bbff54009fbe48980e51be54ab49bbd7d14783847fe",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/personal-finance/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

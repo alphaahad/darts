@@ -1,0 +1,80 @@
+{
+  "id": "invoice-chase",
+  "name": "Invoice Chase",
+  "description": "Drafts tone-matched overdue-invoice reminders from the connected ledger and payment tools, and sends or queues each one only after the owner approves that recipient.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "small-business/skills/invoice-chase",
+    "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "aa7a845f81e74b293da22ffdca31a714fadb5025c0c13642972c62137011b3fb",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "mcp.airwallex.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Send a reminder via PayPal or Stripe (only after the owner approves that recipient)",
+      "Queue a reminder as a draft in the owner's mailbox (only after the owner approves that recipient)",
+      "Create an Airwallex payment link (only after the owner approves that recipient's reminder)",
+      "Create a Notion page or Canva Doc (only if asked and the destination is confirmed)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/invoice-chase/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

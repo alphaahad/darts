@@ -1,0 +1,74 @@
+{
+  "id": "easy-read-rewrite",
+  "name": "Easy Read Rewrite",
+  "description": "Rewrites a document into an Easy Read version with picture suggestions and layout guidance, keeping every key fact and listing anything left out.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "public/government",
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "accessibility",
+      "seniors",
+      "non-native",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/skilling",
+    "path": "skills/easy-read-rewrite",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Skilling contributors",
+      "url": "https://github.com/alphaahad/skilling",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Skilling contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "e6bff0c2dd54168703b9a203c55bd91659c4025670f7a81b1ce4cabe8ed0841d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/easy-read-rewrite/first-pass-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

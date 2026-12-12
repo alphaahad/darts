@@ -1,0 +1,72 @@
+{
+  "id": "root-cause-analysis",
+  "name": "Root Cause Analysis",
+  "description": "Conduct systematic root cause analysis to identify underlying problems. Use structured methodologies to prevent recurring issues and drive improvements.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/aj-geddes/useful-ai-prompts",
+    "path": "skills/root-cause-analysis",
+    "commit": "3f5182cfd739fc113f4af5244a1cf342ad7f7911",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "AJ Geddes",
+      "url": "https://github.com/aj-geddes",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 AJ Geddes",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2e882c3e8bb3ef86c5fa5c3997f717df79c2d0ff3ddff655c734bd1e7c42d496",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/root-cause-analysis/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

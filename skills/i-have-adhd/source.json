@@ -1,0 +1,70 @@
+{
+  "id": "i-have-adhd",
+  "name": "I Have ADHD",
+  "description": "Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until \"stop adhd mode\".",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [],
+    "audience": [
+      "everyone",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ayghri/i-have-adhd",
+    "path": "skills/i-have-adhd",
+    "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Ayoub Ghriss",
+      "url": "https://github.com/ayghri",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Ayoub Ghriss",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "97c927f79dbc8b72df5e09a9784e6a2339036c6ef797356197b7997eff456059",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/i-have-adhd/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

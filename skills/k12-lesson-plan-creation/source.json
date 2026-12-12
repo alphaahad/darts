@@ -1,0 +1,78 @@
+{
+  "id": "k12-lesson-plan-creation",
+  "name": "K-12 Lesson Plan Creation",
+  "description": "Creates a lesson plan, student-facing materials, and observation template. Load this skill BEFORE asking the teacher any clarifying question about grade, subject, topic, standard, or timing. Use when a K-12 teacher needs a math, ELA, science, or social studies lesson built from scratch — even if grade, subject, or topic isn't yet stated. Do NOT load for grading, a rubric, assessment feedback, a quiz, or a standards lookup — answer those directly. Triggers on explicit requests (lesson plan,...",
+  "categories": {
+    "primary": "education/teachers",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/learning-commons-org/agent-skills",
+    "path": "skills/k12-lesson-plan-creation",
+    "commit": "1f65ee88457e27cabf81e01dbd41abcf7cd73764",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Learning Commons",
+      "url": "https://github.com/learning-commons-org",
+      "role": "author"
+    },
+    {
+      "name": "Anthropic, PBC",
+      "url": "https://github.com/anthropics",
+      "role": "co-author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Anthropic, PBC; Copyright 2026 Learning Commons",
+  "notice_file": "NOTICE",
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "115fc3a401a64ddefc128c1a6a9c8951f491ce3e12b4e8f6620b1ced010e18c8",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "python-docx==1.1.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/k12-lesson-plan-creation/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

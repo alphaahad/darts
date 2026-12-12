@@ -1,0 +1,71 @@
+{
+  "id": "obsidian-markdown",
+  "name": "Obsidian Markdown",
+  "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [],
+    "audience": [
+      "everyone",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/obsidianmd/obsidian-skills",
+    "path": "plugins/obsidian/skills/obsidian-markdown",
+    "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Steph Ango (kepano)",
+      "url": "https://github.com/obsidianmd",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Steph Ango (@kepano)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "05c0c9a8a9b17f448a771a6eb232385469ecc55ad13d31af26dc2887582ae68e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/obsidian-markdown/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

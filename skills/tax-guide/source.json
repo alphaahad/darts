@@ -1,0 +1,73 @@
+{
+  "id": "tax-guide",
+  "name": "Tax Prep Guide (US)",
+  "description": "Guided questionnaire that produces a US federal tax-preparation plan: whether to self-file or hire a professional, a document checklist, a workflow and privacy notes. Not tax advice.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/chrisblattman/claudeblattman",
+    "path": "skills/tax-guide",
+    "commit": "07c6fd5b1d9d59afdf1f5900c19f8939f233a0eb",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Chris Blattman",
+      "url": "https://github.com/chrisblattman",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Chris Blattman",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "96f878ebed06b9326001e9dd1ebc63220cf19781c4f59dadb023f0b7a33a15ac",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/tax-guide/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
