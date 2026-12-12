@@ -12,6 +12,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-12 | `LICENSE.md` | Added: copied verbatim from the repository root at the pinned commit (the skill folder had none) | CREDITS.md (licence must travel with the files) | not yet |
 | 2026-12-12 | `SKILL.md` | "Output interpretation": added that min, max, mean, quantiles and per-group counts are real data values to review before sharing | The docs say raw values are not emitted, but min/max show actual cell values | not yet |
 | 2026-12-12 | `SKILL.md` | Step 5: `--analysis-date 2026-09-30` became `--analysis-date YYYY-MM-DD` | An agent would copy the fixed date | not yet |
+| 2026-12-12 | `SKILL.md`, `references/microscopy_imaging_formats.md`, `scripts/image_inspector.py`, `scripts/_capabilities.py` | `pillow==12.3.0` raised to `pillow==13.0.0` | OSV check found known critical vulnerabilities in the older pin (SAFETY.md R17); 13.0.0 had none. Not yet run against 13.0.0 | Not yet |
 
 Each changed file starts with a notice like:
 

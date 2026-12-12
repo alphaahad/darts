@@ -8,7 +8,7 @@ Pixels are never decoded by bundled tools.
 
 | Format | Bundled inspection | Depth |
 |---|---|---|
-| `.png`, `.jpg`, `.jpeg` | Optional, `pillow==12.3.0` | Width, height, mode, frame count, format, and metadata-entry count |
+| `.png`, `.jpg`, `.jpeg` | Optional, `pillow==13.0.0` | Width, height, mode, frame count, format, and metadata-entry count |
 | `.tif`, `.tiff` | Optional, `tifffile==2026.9.20` | Bounded pages and generic series, shape/dtype, BigTIFF/OME flags |
 | `.ome.tif`, `.ome.tiff` | Optional, `tifffile==2026.9.20` | Same structural metadata; OME-XML values are not emitted or semantically validated |
 | ND2/CZI/LIF and other vendor microscopy | No | Reference-only vendor/Bio-Formats workflow |
@@ -168,7 +168,7 @@ before tile generation to prevent leakage.
 
 ```bash
 uv pip install \
-  "pillow==12.3.0" \
+  "pillow==13.0.0" \
   "tifffile==2026.9.20" \
   "numpy==2.5.3"
 ```

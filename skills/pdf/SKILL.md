@@ -8,7 +8,7 @@ license: Complete terms in LICENSE.txt
 
 ## Prerequisites (stated by Skilling)
 
-This skill does not install anything itself. It uses these Python packages, pinned to exact versions: `pypdf==6.4.0`, `pdfplumber==0.11.4`, `reportlab==4.2.5`, `pypdfium2==4.30.0`, `pdf2image==1.17.0`, `pytesseract==0.3.13`, `Pillow==11.3.0`. The command-line tools `qpdf`, `pdftotext`/`pdftoppm` (poppler-utils), `pdftk` and `tesseract`, and the JavaScript library `pdf-lib@1.17.1`, are optional. If something needed is missing, tell the user which exact package and version is needed and let them install it; do not install packages without their approval.
+This skill does not install anything itself. It uses these Python packages, pinned to exact versions: `pypdf==7.3.1`, `pdfplumber==0.11.4`, `reportlab==4.2.5`, `pypdfium2==4.30.0`, `pdf2image==1.17.0`, `pytesseract==0.3.13`, `Pillow==13.0.0`. The command-line tools `qpdf`, `pdftotext`/`pdftoppm` (poppler-utils), `pdftk` and `tesseract`, and the JavaScript library `pdf-lib@1.17.1`, are optional. If something needed is missing, tell the user which exact package and version is needed and let them install it; do not install packages without their approval.
 
 Write results to a new file (for example `output.pdf`) and do not overwrite the user's original PDF unless they ask for that.
 

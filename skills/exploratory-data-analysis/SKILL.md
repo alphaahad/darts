@@ -67,7 +67,7 @@ uv pip install \
   "numpy==2.5.3" \
   "h5py==3.16.0" \
   "biopython==1.88" \
-  "pillow==12.3.0" \
+  "pillow==13.0.0" \
   "tifffile==2026.9.20"
 ```
 

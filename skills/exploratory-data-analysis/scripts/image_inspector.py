@@ -72,7 +72,7 @@ def _inspect_pillow(path: Path) -> dict[str, Any]:
         from PIL import Image
     except ImportError as exc:
         raise CliError(
-            'optional dependency missing; install with: uv pip install "pillow==12.3.0"'
+            'optional dependency missing; install with: uv pip install "pillow==13.0.0"'
         ) from exc
     previous_limit = Image.MAX_IMAGE_PIXELS
     try:
