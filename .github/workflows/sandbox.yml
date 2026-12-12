@@ -1,0 +1,63 @@
+name: Sandbox run (SAFETY.md section 10)
+
+# Manual only. Runs one command from a skill inside the sandbox container
+# (no network, canary files, strace) on a disposable GitHub runner, and
+# uploads the report. Skill code is untrusted and only ever runs in the container.
+on:
+  workflow_dispatch:
+    inputs:
+      skill:
+        description: "Skill folder id under skills/ (lowercase, digits, hyphens)"
+        required: true
+      cmd:
+        description: "Command to run inside the sandbox, from the skill folder, e.g. python scripts/x.py sample.txt"
+        required: true
+      seed:
+        description: "Optional folder under sandbox/seeds/ to use as the working folder"
+        required: false
+      timeout:
+        description: "Seconds before the run is stopped"
+        required: false
+        default: "60"
+
+permissions:
+  contents: read
+
+jobs:
+  sandbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Check inputs
+        env:
+          SKILL: ${{ inputs.skill }}
+          SEED: ${{ inputs.seed }}
+          TIMEOUT: ${{ inputs.timeout }}
+        run: |
+          [[ "$SKILL" =~ ^[a-z0-9-]+$ ]] || { echo "bad skill id"; exit 1; }
+          [ -f "skills/$SKILL/SKILL.md" ] || { echo "no such skill"; exit 1; }
+          [[ -z "$SEED" || "$SEED" =~ ^[a-z0-9-]+$ ]] || { echo "bad seed"; exit 1; }
+          [[ "$TIMEOUT" =~ ^[0-9]{1,3}$ ]] || { echo "bad timeout"; exit 1; }
+      - name: Build sandbox image
+        run: python3 scripts/sandbox_run.py build
+      - name: Run in sandbox
+        env:
+          SKILL: ${{ inputs.skill }}
+          CMD: ${{ inputs.cmd }}
+          SEED: ${{ inputs.seed }}
+          TIMEOUT: ${{ inputs.timeout }}
+        run: |
+          args=(run "skills/$SKILL" --cmd "$CMD" --timeout "$TIMEOUT" --out "$RUNNER_TEMP/report")
+          [ -n "$SEED" ] && args+=(--seed "sandbox/seeds/$SEED")
+          python3 scripts/sandbox_run.py "${args[@]}" | tee "$RUNNER_TEMP/summary.txt"
+          { echo '```'; cat "$RUNNER_TEMP/summary.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: sandbox-report-${{ inputs.skill }}
+          path: ${{ runner.temp }}/report
+          if-no-files-found: warn
