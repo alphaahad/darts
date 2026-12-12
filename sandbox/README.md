@@ -4,7 +4,7 @@ Implements SAFETY.md section 10 for Class B and C skills. **Status: written, not
 
 ```
 python scripts/sandbox_run.py build
-python scripts/sandbox_run.py run skills/<id> --cmd "python scripts/x.py arg" --out <folder>
+python scripts/sandbox_run.py run skills/<id> --cmd "python /skill/scripts/x.py arg" --out <folder>
 python scripts/sandbox_run.py run skills/<id> --shell      # run an AI agent or commands by hand inside the same sandbox
 ```
 

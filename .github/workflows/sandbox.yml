@@ -10,7 +10,7 @@ on:
         description: "Skill folder id under skills/ (lowercase, digits, hyphens)"
         required: true
       cmd:
-        description: "Command to run inside the sandbox, from the skill folder, e.g. python scripts/x.py sample.txt"
+        description: "Command to run inside the sandbox. Skill is at /skill (read-only), working folder is /work. e.g. python /skill/scripts/x.py sample.txt"
         required: true
       seed:
         description: "Optional folder under sandbox/seeds/ to use as the working folder"
