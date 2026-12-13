@@ -1,0 +1,404 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "skilling",
+  "version": "1.0.0",
+  "description": "Skilling: 107 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
+  "owner": {
+    "name": "Ahad Nadeem",
+    "url": "https://github.com/alphaahad"
+  },
+  "plugins": [
+    {
+      "name": "skilling-everyday",
+      "description": "Everyday Life: For anyone, at home and in daily life. No technical knowledge needed. (25 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/deslop",
+        "./skills/eli5",
+        "./skills/exam-study-plan",
+        "./skills/family-emergency-plan",
+        "./skills/flight-delay-compensation",
+        "./skills/form-explainer",
+        "./skills/garden-season-plan",
+        "./skills/home-energy-efficiency-audit",
+        "./skills/home-renovation-track",
+        "./skills/home-workout-builder",
+        "./skills/i-have-adhd",
+        "./skills/kids-online-safety-plan",
+        "./skills/lease-decoder",
+        "./skills/moving-house-checklist",
+        "./skills/obsidian-markdown",
+        "./skills/occasion-speech-helper",
+        "./skills/pdf",
+        "./skills/personal-budget-planner",
+        "./skills/personal-finance",
+        "./skills/resume",
+        "./skills/scam-message-decoder",
+        "./skills/sleep-reset-plan",
+        "./skills/study-flashcards",
+        "./skills/travel-itinerary-builder",
+        "./skills/whats-for-dinner"
+      ],
+      "category": "everyday",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-engineering",
+      "description": "Software Engineering: Building, testing and running software. (8 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/accessibility-engineering",
+        "./skills/code-review-and-quality",
+        "./skills/documentation-and-adrs",
+        "./skills/frontend-design",
+        "./skills/mcp-builder",
+        "./skills/root-cause-analysis",
+        "./skills/security-and-hardening",
+        "./skills/webapp-testing"
+      ],
+      "category": "engineering",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-product",
+      "description": "Product: Deciding what to build, for whom, and why. (5 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ab-testing",
+        "./skills/customer-research",
+        "./skills/design-critique",
+        "./skills/planning-and-task-breakdown",
+        "./skills/write-spec"
+      ],
+      "category": "product",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-data",
+      "description": "Data & Analytics: Turning data into answers. (1 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/exploratory-data-analysis"
+      ],
+      "category": "data",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-design",
+      "description": "Design & Creative: Visual, audio and creative work. (1 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/canvas-design"
+      ],
+      "category": "design",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-marketing",
+      "description": "Marketing & Communications: Reaching and persuading people. (3 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/emails",
+        "./skills/launch",
+        "./skills/social"
+      ],
+      "category": "marketing",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-sales",
+      "description": "Sales & Customers: Winning and keeping customers. (3 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/churn-prevention",
+        "./skills/cold-email",
+        "./skills/draft-response"
+      ],
+      "category": "sales",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-business",
+      "description": "Business & Operations: Running and growing organisations. (3 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/invoice-chase",
+        "./skills/pricing",
+        "./skills/process-doc"
+      ],
+      "category": "business",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-finance",
+      "description": "Finance & Accounting: Money in organisations. Skills here inform; they do not give regulated financial advice. (4 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/insurance-claim-organiser",
+        "./skills/reconciliation",
+        "./skills/tax-guide",
+        "./skills/variance-analysis"
+      ],
+      "category": "finance",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-people",
+      "description": "People & HR: Hiring, growing and supporting people. (4 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/interview-prep",
+        "./skills/job-description-writer",
+        "./skills/onboarding-plan",
+        "./skills/performance-review"
+      ],
+      "category": "people",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-legal",
+      "description": "Legal & Compliance: Law, regulation and risk. Skills here assist; they are not legal advice. (7 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/app-privacy-policy-generator",
+        "./skills/compliance-check",
+        "./skills/data-breach-consumer-notice",
+        "./skills/privacy-notice-eu",
+        "./skills/review-contract",
+        "./skills/small-claims-prep",
+        "./skills/tenant-rights-explainer"
+      ],
+      "category": "legal",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-health",
+      "description": "Healthcare & Life Sciences: Care, health administration and research. Skills here support professionals and inform patients; they never replace a clinician. (6 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/clinical-reports",
+        "./skills/informed-patient",
+        "./skills/medical-bill-decoder",
+        "./skills/medication-therapy-review",
+        "./skills/prior-authorization-letter",
+        "./skills/sbar-handoff"
+      ],
+      "category": "health",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-education",
+      "description": "Education & Research: Teaching, studying and research. (6 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/anti-defensive-writing",
+        "./skills/homework-help-for-parents",
+        "./skills/k12-lesson-plan-creation",
+        "./skills/literature-review",
+        "./skills/parent-conference-prep",
+        "./skills/peer-review"
+      ],
+      "category": "education",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-science-eng",
+      "description": "Science & Engineering (Non-Software): Physical sciences and traditional engineering. (1 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/experimental-design"
+      ],
+      "category": "science-eng",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-built",
+      "description": "Built Environment & Trades: Buildings, property and skilled trades. (6 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/construction-manager-judgment",
+        "./skills/estimator-engine",
+        "./skills/open-house-plan",
+        "./skills/punch-list-builder",
+        "./skills/room-refresh-brief",
+        "./skills/toolbox-talk-generator"
+      ],
+      "category": "built",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-media",
+      "description": "Writing, Media & Publishing: Words, stories and journalism. (3 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/copywriting",
+        "./skills/easy-read-rewrite",
+        "./skills/second-language-writing-check"
+      ],
+      "category": "media",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-public",
+      "description": "Public Sector & Nonprofit: Government, policy and social impact. (7 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/donor-update",
+        "./skills/foia-request",
+        "./skills/permit-navigator",
+        "./skills/plain-language-check-gov",
+        "./skills/research-grants",
+        "./skills/volunteer-scheduling",
+        "./skills/write-grant-application"
+      ],
+      "category": "public",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-services",
+      "description": "Hospitality, Retail & Services: Serving customers in person and online. (8 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/event-run-sheet",
+        "./skills/health-inspection-prep",
+        "./skills/hotel-desk-clerk-walks",
+        "./skills/restaurant-line-cook-service",
+        "./skills/restaurant-menu",
+        "./skills/restaurant-table-manager",
+        "./skills/service-enquiry-reply",
+        "./skills/stock-take-plan"
+      ],
+      "category": "services",
+      "homepage": "https://github.com/alphaahad/skilling"
+    },
+    {
+      "name": "skilling-industry",
+      "description": "Manufacturing, Logistics & Energy: Making and moving physical things. (6 safety-reviewed skills).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Ahad Nadeem and Skilling contributors",
+        "url": "https://github.com/alphaahad/skilling"
+      },
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/driver-day-plan",
+        "./skills/energy-auditor-diagnostics",
+        "./skills/farm-records-book",
+        "./skills/non-conformance-report-draft",
+        "./skills/plain-work-instruction",
+        "./skills/qms-documentation-manager"
+      ],
+      "category": "industry",
+      "homepage": "https://github.com/alphaahad/skilling"
+    }
+  ]
+}

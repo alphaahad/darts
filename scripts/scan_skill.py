@@ -1,6 +1,6 @@
 """First-pass automated scan of one skill folder (SAFETY.md section 9).
 
-Usage: python -I scripts/scan_skill.py <skill-folder> [--json]
+Usage: python -I scripts/scan_skill.py <skill-folder> [--json] [--osv]
 
 It reads files as data and never runs them. A hit is not a verdict: every hit
 must be explained by a human reviewer. Checks marked HARD map to an automatic
@@ -175,6 +175,27 @@ def main():
     if not root.is_dir():
         sys.exit(f"not a folder: {root}")
     report = scan(root)
+    if "--osv" in sys.argv:
+        try:
+            import check_osv  # sibling in scripts/
+        except ImportError:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import check_osv
+        pkgs = check_osv.collect_from_skill(root)
+        osv_hits = check_osv.query_osv(pkgs) if pkgs else []
+        report["osv"] = {"checked": len(pkgs), "findings": osv_hits}
+        for item in osv_hits:
+            for v in item["vulns"]:
+                hard = str(v["severity"]).upper() in {"CRITICAL", "HIGH"}
+                report["findings"].append({
+                    "rule": "R17",
+                    "check": "osv",
+                    "file": item["source"],
+                    "line": 0,
+                    "detail": f"{item['ecosystem']} {item['name']}=={item['version']}: {v['id']} ({v['severity']})",
+                    "hard": hard,
+                })
+        report["hard_failures"] = sum(f["hard"] for f in report["findings"])
     if "--json" in sys.argv:
         print(json.dumps(report, indent=1, ensure_ascii=False))
         return

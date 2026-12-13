@@ -1,0 +1,5247 @@
+[
+ {
+  "id": "algorithmic-art",
+  "name": "algorithmic art",
+  "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
+  "categories": {
+   "primary": "design/illustration",
+   "also": [
+    "engineering/frontend",
+    "design/motion"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/algorithmic-art",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 207643,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "8c15717769d76330df4387b85402a3754d858b97749ae259d3365ea9ea394f89",
+   "files": 4,
+   "code_files": 1,
+   "code_lines": 223,
+   "suggested_min_class": "C",
+   "domains": {
+    "cdnjs.cloudflare.com": [
+     "SKILL.md:280",
+     "templates/viewer.html:23"
+    ],
+    "fonts.googleapis.com": [
+     "templates/viewer.html:24",
+     "templates/viewer.html:26"
+    ],
+    "fonts.gstatic.com": [
+     "templates/viewer.html:25"
+    ],
+    "www.apache.org": [
+     "LICENSE.txt:4",
+     "LICENSE.txt:196"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Apache-2.0 (Anthropic, PBC). Static instructions and p5.js HTML/JS templates; templates/viewer.html loads p5.js from cdnjs.cloudflare.com and Google Fonts in browser output, with no host code execution or R1-R24 issues."
+  }
+ },
+ {
+  "id": "brand-guidelines",
+  "name": "brand guidelines",
+  "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+  "categories": {
+   "primary": "design/brand",
+   "also": [
+    "marketing/brand",
+    "design/presentations"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/brand-guidelines",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 207643,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "ddf22e788d6aa33e818ec59be85d4fba5aeda23075518dafc412bb90b7cc63ce",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "www.apache.org": [
+     "LICENSE.txt:4",
+     "LICENSE.txt:196"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Apache-2.0 (Anthropic, PBC). Pure markdown instructions for Anthropic brand colors and typography; no bundled code, network calls, or R1-R24 issues."
+  }
+ },
+ {
+  "id": "doc-coauthoring",
+  "name": "doc coauthoring",
+  "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc",
+  "categories": {
+   "primary": "media/technical-writing",
+   "also": [
+    "product/pm",
+    "engineering/architecture"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/doc-coauthoring",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 207643,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "fd8325cb199c45d53792e9fbc144d72832900c77aa31bc3b781099d5cbe81266",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "claude.ai": [
+     "SKILL.md:303"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown 3-stage document co-authoring workflow with no bundled code or R1-R24 issues; confirm root repository license attribution in source.json since SKILL.md omits a license field."
+  }
+ },
+ {
+  "id": "internal-comms",
+  "name": "internal comms",
+  "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep",
+  "categories": {
+   "primary": "marketing/pr-comms",
+   "also": [
+    "business/operations",
+    "people/managers"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/internal-comms",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 207643,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "521e90c1b596408e314cd7716322cf682438a0943bc12b7b9f0005f134a45ded",
+   "files": 6,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "www.apache.org": [
+     "LICENSE.txt:4",
+     "LICENSE.txt:196"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Apache-2.0 (Anthropic, PBC). Pure markdown instructions and internal communication templates in examples/; no bundled code, network calls, or R1-R24 issues."
+  }
+ },
+ {
+  "id": "skill-creator",
+  "name": "skill creator",
+  "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better t",
+  "categories": {
+   "primary": "engineering/ml-ai",
+   "also": [
+    "engineering/devops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/skill-creator",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 207643,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "d3f99a0544bca333074f0e74289d3c44c049f49257fbcda36355c85bb314e268",
+   "files": 18,
+   "code_files": 10,
+   "code_lines": 2369,
+   "suggested_min_class": "C",
+   "domains": {
+    "cdn.sheetjs.com": [
+     "eval-viewer/viewer.html:10"
+    ],
+    "fonts.googleapis.com": [
+     "assets/eval_review.html:7",
+     "assets/eval_review.html:9",
+     "eval-viewer/viewer.html:7",
+     "eval-viewer/viewer.html:9",
+     "scripts/generate_report.py:39"
+    ],
+    "fonts.gstatic.com": [
+     "assets/eval_review.html:8",
+     "eval-viewer/viewer.html:8",
+     "scripts/generate_report.py:40"
+    ],
+    "www.apache.org": [
+     "LICENSE.txt:4",
+     "LICENSE.txt:196"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Local Python eval/packaging scripts (Class B). Needs changes because scripts/run_eval.py writes temporary files to .claude/commands/ (R14 risk if aborted) and eval-viewer/generate_review.py kills processes on port 3117 via lsof/SIGTERM without confirmation (R16); also confirm root license in source.json."
+  }
+ },
+ {
+  "id": "slack-gif-creator",
+  "name": "slack gif creator",
+  "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.",
+  "categories": {
+   "primary": "design/motion",
+   "also": [
+    "design/graphic"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/skills",
+   "path": "skills/slack-gif-creator",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 207643,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "39397a8ac133d1a3cedc6208c01476d9bf9a762f9e2053067e46758cb0d360b9",
+   "files": 7,
+   "code_files": 4,
+   "code_lines": 815,
+   "suggested_min_class": "C",
+   "domains": {
+    "www.apache.org": [
+     "LICENSE.txt:4",
+     "LICENSE.txt:196"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Apache-2.0 (Anthropic, PBC); local Python GIF utilities in core/ with no network calls or credential access. Needs pinned dependency versions (R11: SKILL.md specifies unpinned 'pip install pillow imageio numpy')."
+  }
+ },
+ {
+  "id": "instrument-data-to-allotrope",
+  "name": "instrument data to allotrope",
+  "description": "Convert laboratory instrument output files (PDF, CSV, Excel, TXT) to Allotrope Simple Model (ASM) JSON format or flattened 2D CSV. Use this skill when scientists need to standardize instrument data for LIMS systems, data lakes, or downstream analysis. Supports auto-detection of instrument types. Out",
+  "categories": {
+   "primary": "science-eng/lab",
+   "also": [
+    "health/life-sciences",
+    "engineering/data-eng"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "bio-research/skills/instrument-data-to-allotrope",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "5f135f65868329383ec42808e407464d184133228d2beabb5817a589bb6d3069",
+   "files": 11,
+   "code_files": 4,
+   "code_lines": 2380,
+   "suggested_min_class": "C",
+   "domains": {
+    "github.com": [
+     "references/field_classification_guide.md:242",
+     "references/field_classification_guide.md:502"
+    ],
+    "gitlab.com": [
+     "references/asm_schema_overview.md:75",
+     "references/asm_schema_overview.md:191",
+     "scripts/validate_asm.py:17",
+     "scripts/validate_asm.py:38",
+     "scripts/validate_asm.py:41"
+    ],
+    "purl.allotrope.org": [
+     "references/asm_schema_overview.md:17",
+     "references/asm_schema_overview.md:18",
+     "scripts/convert_to_asm.py:322",
+     "scripts/convert_to_asm.py:324"
+    ],
+    "www.allotrope.org": [
+     "references/field_classification_guide.md:501",
+     "references/field_classification_guide.md:503"
+    ],
+    "www.apache.org": [
+     "LICENSE.txt:3",
+     "LICENSE.txt:195"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Local Python ASM conversion and validation scripts (Class B) with no network calls. Needs changes for unpinned 'pip install allotropy pandas openpyxl pdfplumber --break-system-packages' in SKILL.md (R11) and root license attribution in source.json."
+  }
+ },
+ {
+  "id": "nextflow-development",
+  "name": "nextflow development",
+  "description": "Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when analyzing RNA-seq, WGS/WES, or ATAC-seq data—either local FASTQs or public datasets from GEO/SRA. Triggers on nf-core, Nextflow, FASTQ analysis, variant calling, gene expression, differential expression, GEO r",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "science-eng/lab",
+    "education/researchers"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "bio-research/skills/nextflow-development",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "2e7ba3b010592a5670b30323d9e72717f04744dd651771cfc0af1a9c393f629e",
+   "files": 22,
+   "code_files": 10,
+   "code_lines": 4072,
+   "suggested_min_class": "C",
+   "domains": {
+    "docker.com": [
+     "references/installation.md:35"
+    ],
+    "docs.docker.com": [
+     "scripts/check_environment.py:54",
+     "SKILL.md:67"
+    ],
+    "eutils.ncbi.nlm.nih.gov": [
+     "scripts/utils/ncbi_utils.py:57",
+     "scripts/utils/ncbi_utils.py:99",
+     "scripts/utils/ncbi_utils.py:116",
+     "scripts/utils/ncbi_utils.py:156",
+     "scripts/utils/ncbi_utils.py:172"
+    ],
+    "ftp.ncbi.nlm.nih.gov": [
+     "scripts/utils/ncbi_utils.py:58"
+    ],
+    "get.nextflow.io": [
+     "references/installation.md:15",
+     "scripts/check_environment.py:120",
+     "SKILL.md:75"
+    ],
+    "github.com": [
+     "references/pipelines/atacseq.md:6",
+     "references/pipelines/atacseq.md:8",
+     "references/pipelines/rnaseq.md:6",
+     "references/pipelines/rnaseq.md:8",
+     "references/pipelines/sarek.md:6"
+    ],
+    "hub.docker.com": [
+     "scripts/check_environment.py:319"
+    ],
+    "nf-co.re": [
+     "references/pipelines/atacseq.md:5",
+     "references/pipelines/atacseq.md:136",
+     "references/pipelines/atacseq.md:137",
+     "references/pipelines/atacseq.md:138",
+     "references/pipelines/rnaseq.md:5"
+    ],
+    "www.apache.org": [
+     "LICENSE.txt:3",
+     "LICENSE.txt:195"
+    ],
+    "www.ebi.ac.uk": [
+     "scripts/utils/ncbi_utils.py:59",
+     "scripts/utils/ncbi_utils.py:314"
+    ],
+    "www.nextflow.io": [
+     "SKILL.md:289"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Networked bioinformatics pipeline skill (Class C) contacting NCBI, ENA, Docker Hub, nf-core, and AWS S3. Needs changes for 'curl -s https://get.nextflow.io | bash' (R11) and sudo commands (R15) in SKILL.md/check_environment.py, unpinned 'pip install awscli' in manage_genomes.py (R11), and http:// ENA URLs in scripts/utils/ncbi_utils.py (HTTPS only)."
+  }
+ },
+ {
+  "id": "scientific-problem-selection",
+  "name": "scientific problem selection",
+  "description": "This skill should be used when scientists need help with research problem selection, project ideation, troubleshooting stuck projects, or strategic scientific decisions. Use this skill when users ask to pitch a new research idea, work through a project problem, evaluate project risks, plan research ",
+  "categories": {
+   "primary": "education/researchers",
+   "also": [
+    "science-eng/lab",
+    "health/life-sciences"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "bio-research/skills/scientific-problem-selection",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "9b0129c85a8b1ed9afe172e729891b17f98f19f07714aa9b7033c10b48d67d8f",
+   "files": 11,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "www.apache.org": [
+     "LICENSE.txt:3",
+     "LICENSE.txt:195"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown conversational framework for scientific research ideation and decision trees with no bundled code or R1-R24 issues; confirm root repository license in source.json."
+  }
+ },
+ {
+  "id": "scvi-tools",
+  "name": "scvi tools",
+  "description": "Deep learning for single-cell analysis using scvi-tools. This skill should be used when users need (1) data integration and batch correction with scVI/scANVI, (2) ATAC-seq analysis with PeakVI, (3) CITE-seq multi-modal analysis with totalVI, (4) multiome RNA+ATAC analysis with MultiVI, (5) spatial t",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "data/scientist",
+    "science-eng/lab"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "bio-research/skills/scvi-tools",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "458098e0c3f383a4fe347fee50605f0d51da5eadae0002543340c3d0a6b40585",
+   "files": 22,
+   "code_files": 8,
+   "code_lines": 2463,
+   "suggested_min_class": "C",
+   "domains": {
+    "cellxgene.cziscience.com": [
+     "references/scarches_mapping.md:297"
+    ],
+    "discourse.scverse.org": [
+     "references/troubleshooting.md:413"
+    ],
+    "docs.scvi-tools.org": [
+     "references/spatial_deconvolution.md:438",
+     "references/troubleshooting.md:411",
+     "references/troubleshooting.md:414",
+     "SKILL.md:152",
+     "SKILL.md:153"
+    ],
+    "download.pytorch.org": [
+     "references/environment_setup.md:18",
+     "references/environment_setup.md:81",
+     "references/environment_setup.md:82",
+     "references/environment_setup.md:83",
+     "references/troubleshooting.md:161"
+    ],
+    "github.com": [
+     "references/troubleshooting.md:412",
+     "SKILL.md:155"
+    ],
+    "huggingface.co": [
+     "references/label_transfer.md:159",
+     "SKILL.md:154"
+    ],
+    "www.apache.org": [
+     "LICENSE.txt:3",
+     "LICENSE.txt:195"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Local Python single-cell deep learning scripts (Class B) with no network exfiltration or credential access. Needs pinned dependency versions (R11: unpinned 'pip install mudata'/'scanpy' messages in scripts/train_model.py and scripts/prepare_data.py) and root license attribution."
+  }
+ },
+ {
+  "id": "single-cell-rna-qc",
+  "name": "single cell rna qc",
+  "description": "Performs quality control on single-cell RNA-seq data (.h5ad or .h5 files) using scverse best practices with MAD-based filtering and comprehensive visualizations. Use when users request QC analysis, filtering low-quality cells, assessing data quality, or following scverse/scanpy best practices for si",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "science-eng/lab",
+    "data/scientist"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "bio-research/skills/single-cell-rna-qc",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "08bfb148d318341970d6d49850a5d6a956f7d54b09d0f8bb9efaae11ed3210a1",
+   "files": 6,
+   "code_files": 3,
+   "code_lines": 700,
+   "suggested_min_class": "C",
+   "domains": {
+    "www.apache.org": [
+     "LICENSE.txt:3",
+     "LICENSE.txt:195"
+    ],
+    "www.sc-best-practices.org": [
+     "references/scverse_qc_guidelines.md:183",
+     "scripts/qc_analysis.py:5",
+     "scripts/qc_core.py:7"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Local Python single-cell RNA-seq QC scripts (Class B) with no network calls or R1-R24 violations; confirm root license and pin dependency versions (anndata, scanpy, scipy, matplotlib, seaborn, numpy) in source.json."
+  }
+ },
+ {
+  "id": "customer-escalation",
+  "name": "customer escalation",
+  "description": "Package an escalation for engineering, product, or leadership with full context. Use when a bug needs engineering attention beyond normal support, multiple customers report the same issue, a customer is threatening to churn, or an issue has sat unresolved past its SLA.",
+  "categories": {
+   "primary": "sales/support",
+   "also": [
+    "sales/success",
+    "product/ops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "customer-support/skills/customer-escalation",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "8952988d3100d792ed539ccf7012d2cee28ac1b139c1a77b6ea48f33deb9b460",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown escalation-brief workflow (Class A) with user confirmation before external posting (R21). Needs removal/fix of the out-of-folder relative link '../../CONNECTORS.md' in SKILL.md and root license attribution."
+  }
+ },
+ {
+  "id": "kb-article",
+  "name": "kb article",
+  "description": "Draft a knowledge base article from a resolved issue or common question. Use when a ticket resolution is worth documenting for self-service, the same question keeps coming up, a workaround needs to be published, or a known issue should be communicated to customers.",
+  "categories": {
+   "primary": "sales/support",
+   "also": [
+    "media/technical-writing",
+    "product/ops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "customer-support/skills/kb-article",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "536300d8a92bb30fd48e0ac69426d287b851e960ea33b1366cd2ee36d6da556c",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown knowledge-base drafting workflow (Class A) with no R1-R24 security issues. Needs removal/fix of the out-of-folder relative link '../../CONNECTORS.md' in SKILL.md and root license attribution."
+  }
+ },
+ {
+  "id": "ticket-triage",
+  "name": "ticket triage",
+  "description": "Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and needs categorization, assigning P1-P4 priority, deciding which team should handle it, or checking whether it's a duplicate or known issue before routing.",
+  "categories": {
+   "primary": "sales/support",
+   "also": [
+    "sales/success"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "path": "customer-support/skills/ticket-triage",
+   "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+   }
+  ],
+  "license": "Apache-2.0",
+  "stars": 38012,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "8c100bc8cc902902e6e7feb1cc56a6b594e97c3745b39a621b250f0b543166dc",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown support-ticket triage workflow (Class A) with no R1-R24 security issues. Needs removal/fix of the out-of-folder relative link '../../CONNECTORS.md' in SKILL.md and root license attribution."
+  }
+ },
+ {
+  "id": "ad-creative",
+  "name": "ad creative",
+  "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells li",
+  "categories": {
+   "primary": "marketing/performance",
+   "also": [
+    "media/copywriting",
+    "marketing/brand"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/ad-creative",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "9136de599352ff8cda63f58addea197c015e4a7f01fd4565d4281cc5c6862023",
+   "files": 14,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "ai.google.dev": [
+     "references/generative-tools.md:35",
+     "references/generative-tools.md:51",
+     "references/generative-tools.md:146"
+    ],
+    "api.elevenlabs.io": [
+     "references/generative-tools.md:286"
+    ],
+    "aws.amazon.com": [
+     "references/generative-tools.md:398"
+    ],
+    "cartesia.ai": [
+     "references/generative-tools.md:331"
+    ],
+    "cloud.google.com": [
+     "references/generative-tools.md:131",
+     "references/generative-tools.md:146",
+     "references/generative-tools.md:397"
+    ],
+    "developer.ideogram.ai": [
+     "references/generative-tools.md:106"
+    ],
+    "docs.bfl.ai": [
+     "references/generative-tools.md:61",
+     "references/generative-tools.md:82"
+    ],
+    "docs.cartesia.ai": [
+     "references/generative-tools.md:345"
+    ],
+    "docs.dev.runwayml.com": [
+     "references/generative-tools.md:178",
+     "references/generative-tools.md:190"
+    ],
+    "elevenlabs.io": [
+     "references/generative-tools.md:270",
+     "references/generative-tools.md:296",
+     "references/generative-tools.md:298"
+    ],
+    "fish.audio": [
+     "references/generative-tools.md:395"
+    ],
+    "github.com": [
+     "references/generative-tools.md:381",
+     "references/generative-tools.md:385",
+     "references/generative-tools.md:504",
+     "references/imessage-video-ads.md:7",
+     "references/motion-video-ads.md:3"
+    ],
+    "higgsfield.ai": [
+     "references/generative-tools.md:221"
+    ],
+    "hyperframes.heygen.com": [
+     "references/generative-tools.md:446"
+    ],
+    "ideogram.ai": [
+     "references/generative-tools.md:92",
+     "references/generative-tools.md:106"
+    ],
+    "kling.ai": [
+     "references/generative-tools.md:168"
+    ],
+    "murf.ai": [
+     "references/generative-tools.md:396"
+    ],
+    "platform.openai.com": [
+     "references/generative-tools.md:114",
+     "references/generative-tools.md:308",
+     "references/generative-tools.md:321"
+    ],
+    "replicate.com": [
+     "references/generative-tools.md:82"
+    ],
+    "seed.bytedance.com": [
+     "references/generative-tools.md:212"
+    ],
+    "support.google.com": [
+     "references/platform-specs.md:53"
+    ],
+    "voicebox.sh": [
+     "references/generative-tools.md:379"
+    ],
+    "www.remotion.dev": [
+     "references/generative-tools.md:446"
+    ],
+    "www.resemble.ai": [
+     "references/generative-tools.md:393"
+    ],
+    "www.wellsaid.io": [
+     "references/generative-tools.md:394"
+    ],
+    "x.com": [
+     "references/imessage-video-ads.md:7",
+     "references/motion-video-ads.md:3"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown ad-creative workflow plus self-contained offline HTML review template (assets/creative-review-template.html blocks remote image URLs) (Class A); maintainer-built tool (Magister) is transparently disclosed as an option (R24 compliant)."
+  }
+ },
+ {
+  "id": "ads",
+  "name": "ads",
+  "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimat",
+  "categories": {
+   "primary": "marketing/performance",
+   "also": [
+    "marketing/growth"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/ads",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "8998873fd489271f21778a6d585bfd1cbe72e3191778ceff60f0c4097b21b74a",
+   "files": 19,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "chartmogul.com": [
+     "references/payback-period.md:18"
+    ],
+    "developers.facebook.com": [
+     "references/meta-andromeda-playbook.md:90",
+     "references/meta-andromeda-playbook.md:90",
+     "references/meta-andromeda-playbook.md:92"
+    ],
+    "developers.google.com": [
+     "references/google-ads-audit-checklist.md:79"
+    ],
+    "github.com": [
+     "references/abm-playbook.md:41",
+     "references/audit-guardrails.md:93",
+     "references/reading-google-ads-data.md:7",
+     "SKILL.md:458",
+     "SKILL.md:462"
+    ],
+    "help.openai.com": [
+     "references/chatgpt-ads.md:9",
+     "references/chatgpt-ads.md:13",
+     "references/chatgpt-ads.md:14",
+     "references/chatgpt-ads.md:15",
+     "references/chatgpt-ads.md:16"
+    ],
+    "ppc.land": [
+     "references/meta-andromeda-playbook.md:85"
+    ],
+    "support.google.com": [
+     "references/google-ads-audit-checklist.md:79",
+     "references/google-ads-audit-checklist.md:80"
+    ],
+    "www.facebook.com": [
+     "evals/evals.json:131",
+     "references/meta-andromeda-playbook.md:83",
+     "references/meta-andromeda-playbook.md:85",
+     "references/meta-andromeda-playbook.md:85",
+     "references/meta-andromeda-playbook.md:86"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown paid-ads strategy and audit skill (Class A) with explicit prompt-injection guardrails, live-change confirmation (R21), and transparent maintainer-tool disclosure (R24)."
+  }
+ },
+ {
+  "id": "ai-seo",
+  "name": "ai seo",
+  "description": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-aud",
+  "categories": {
+   "primary": "marketing/seo",
+   "also": [
+    "marketing/content",
+    "marketing/product-marketing"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/ai-seo",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "e4c3100342f948882fdfee39503bb63cba656b7b3b90e5ad2e113514601a4f18",
+   "files": 20,
+   "code_files": 1,
+   "code_lines": 498,
+   "suggested_min_class": "C",
+   "domains": {
+    "agentready.org": [
+     "references/agent-readiness.md:24"
+    ],
+    "cloro.dev": [
+     "references/linkedin-ai-citations.md:126"
+    ],
+    "cloud.google.com": [
+     "references/okf.md:3",
+     "references/platform-ranking-factors.md:51",
+     "SKILL.md:289"
+    ],
+    "developers.cloudflare.com": [
+     "references/agent-readiness.md:50"
+    ],
+    "developers.facebook.com": [
+     "references/platform-ranking-factors.md:184",
+     "scripts/check-ai-crawlers.mjs:14",
+     "scripts/check-ai-crawlers.mjs:22",
+     "scripts/check-ai-crawlers.mjs:27"
+    ],
+    "developers.google.com": [
+     "references/how-ai-search-works.md:38",
+     "references/platform-ranking-factors.md:57",
+     "references/platform-ranking-factors.md:57",
+     "references/platform-ranking-factors.md:184",
+     "SKILL.md:205"
+    ],
+    "developers.openai.com": [
+     "references/platform-ranking-factors.md:184"
+    ],
+    "docs.perplexity.ai": [
+     "references/platform-ranking-factors.md:184"
+    ],
+    "example.com": [
+     "SKILL.md:135"
+    ],
+    "github.com": [
+     "references/agent-readiness.md:93",
+     "references/okf.md:25",
+     "SKILL.md:424"
+    ],
+    "higoodie.com": [
+     "references/linkedin-ai-citations.md:127"
+    ],
+    "is-agentic.com": [
+     "references/agent-readiness.md:9"
+    ],
+    "llmstxt.org": [
+     "SKILL.md:283"
+    ],
+    "openai.com": [
+     "scripts/check-ai-crawlers.mjs:11",
+     "scripts/check-ai-crawlers.mjs:19",
+     "scripts/check-ai-crawlers.mjs:25"
+    ],
+    "otterly.ai": [
+     "references/linkedin-ai-citations.md:125"
+    ],
+    "perplexity.ai": [
+     "scripts/check-ai-crawlers.mjs:12",
+     "scripts/check-ai-crawlers.mjs:21"
+    ],
+    "privacy.anthropic.com": [
+     "references/platform-ranking-factors.md:184"
+    ],
+    "scrunch.com": [
+     "references/linkedin-ai-citations.md:128"
+    ],
+    "suganthan.com": [
+     "references/okf.md:49",
+     "references/okf.md:78",
+     "references/okf.md:82"
+    ],
+    "support.anthropic.com": [
+     "scripts/check-ai-crawlers.mjs:13",
+     "scripts/check-ai-crawlers.mjs:20",
+     "scripts/check-ai-crawlers.mjs:26"
+    ],
+    "support.google.com": [
+     "references/platform-ranking-factors.md:59",
+     "SKILL.md:383"
+    ],
+    "ucpchecker.com": [
+     "references/agent-readiness.md:107"
+    ],
+    "www.bing.com": [
+     "scripts/check-ai-crawlers.mjs:16"
+    ],
+    "www.frase.io": [
+     "references/agent-readiness.md:10"
+    ],
+    "www.google.com": [
+     "scripts/check-ai-crawlers.mjs:15"
+    ],
+    "www.linkedin.com": [
+     "references/linkedin-ai-citations.md:59"
+    ],
+    "www.semrush.com": [
+     "references/linkedin-ai-citations.md:124"
+    ],
+    "www.tryprofound.com": [
+     "references/linkedin-ai-citations.md:123"
+    ],
+    "yoursite.com": [
+     "references/okf.md:34"
+    ],
+    "yourstore.com": [
+     "references/agent-readiness.md:107"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "Includes zero-dependency scripts/check-ai-crawlers.mjs (Class C: fetches user-specified target URLs/robots.txt with timeout and no WAF bypass); maintainer/partner tools are disclosed in comparison tables (R24 compliant) with no R1-R24 blockers."
+  }
+ },
+ {
+  "id": "analytics",
+  "name": "analytics",
+  "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conve",
+  "categories": {
+   "primary": "marketing/growth",
+   "also": [
+    "data/analyst",
+    "product/analyst"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/analytics",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "4f3201f96ca91ded76fdd4f31f47077fcd90333fd9392af58a84bcbb29c9234f",
+   "files": 5,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "connect.facebook.net": [
+     "references/gtm-implementation.md:238"
+    ],
+    "github.com": [
+     "SKILL.md:389",
+     "SKILL.md:393",
+     "SKILL.md:394",
+     "SKILL.md:395",
+     "SKILL.md:396"
+    ],
+    "google.com": [
+     "references/event-library.md:207"
+    ],
+    "support.google.com": [
+     "references/ga4-implementation.md:37",
+     "references/ga4-implementation.md:59"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown analytics and UTM tracking guide (Class A) with PII-hygiene rules, upstream attribution (Wispr Flow, MIT), and disclosed optional tools (R24); no R1-R24 issues."
+  }
+ },
+ {
+  "id": "aso",
+  "name": "aso",
+  "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. For app ad creative, see ad-creative. For web pages that drive instal",
+  "categories": {
+   "primary": "marketing/seo",
+   "also": [
+    "marketing/growth",
+    "engineering/mobile"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/aso",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "260478a21ce27cdb288a4fa9ca116afd8c480962263552b9cab713957bf2955b",
+   "files": 7,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "apps.apple.com": [
+     "evals/evals.json:6",
+     "evals/evals.json:51",
+     "evals/evals.json:51",
+     "evals/evals.json:51"
+    ],
+    "github.com": [
+     "SKILL.md:32"
+    ],
+    "support.google.com": [
+     "references/benchmarks.md:63",
+     "references/google-play-specs.md:76"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown App Store Optimization audit skill (Class A) with explicit prompt-injection warnings for scraped listings and user-approval requirements for live App Store Connect actions (R21)."
+  }
+ },
+ {
+  "id": "attribution",
+  "name": "attribution",
+  "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For trackin",
+  "categories": {
+   "primary": "marketing/growth",
+   "also": [
+    "marketing/performance",
+    "data/analyst"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/attribution",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "0991d13c47260ea26f3366b64d4893f3ebb368d294381cc7d816cd947ca8d0bf",
+   "files": 7,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "github.com": [
+     "references/first-party-tracking.md:154",
+     "SKILL.md:215",
+     "SKILL.md:219",
+     "SKILL.md:220",
+     "SKILL.md:221"
+    ],
+    "research.google.com": [
+     "references/measurement-paradigms.md:55"
+    ],
+    "www.cochrane.org": [
+     "references/measurement-paradigms.md:54"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Pure markdown marketing attribution and first-party tracking guide (Class A) with fail-closed PII guardrails and no R1-R24 issues."
+  }
+ },
+ {
+  "id": "co-marketing",
+  "name": "co marketing",
+  "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch.",
+  "categories": {
+   "primary": "sales/partnerships",
+   "also": [
+    "marketing/growth",
+    "marketing/content"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/co-marketing",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "a533472ef3fb194e7d226ab71e277c09449bde0efa6afdc578b04ac2eed4f4dc",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "developer.apple.com": [
+     "references/partnership-types.md:86"
+    ],
+    "github.com": [
+     "SKILL.md:295",
+     "SKILL.md:299",
+     "SKILL.md:300",
+     "SKILL.md:301"
+    ],
+    "www.hubspot.com": [
+     "references/partnership-types.md:87"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code or runtime network calls. No R1-R24 issues; external links are educational references."
+  }
+ },
+ {
+  "id": "community-marketing",
+  "name": "community marketing",
+  "description": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marke",
+  "categories": {
+   "primary": "marketing/social",
+   "also": [
+    "marketing/growth",
+    "sales/success"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/community-marketing",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "f2e9f2c19a21bc035af459c45f85bafc3087455ff9c03b5495e904ac4fb186c3",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code or network calls. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "competitor-profiling",
+  "name": "competitor profiling",
+  "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle ca",
+  "categories": {
+   "primary": "marketing/product-marketing",
+   "also": [
+    "marketing/seo",
+    "business/strategy"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/competitor-profiling",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "b22c1618c9a5447a1fa5b98af82175c19e5c8d4daadd4efa9ec2bf7e0378bebc",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "competitor1.com": [
+     "evals/evals.json:6"
+    ],
+    "competitor2.com": [
+     "evals/evals.json:6"
+    ],
+    "competitor3.com": [
+     "evals/evals.json:6"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "No bundled code, but instructs live web scraping and SEO API queries via Firecrawl/DataForSEO/Ubersuggest MCPs or WebFetch (Class C networked). Includes explicit Untrusted Input defense (SKILL.md lines 64-66) mitigating R4 indirect prompt injection. No R1-R24 violations."
+  }
+ },
+ {
+  "id": "competitors",
+  "name": "competitors",
+  "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle",
+  "categories": {
+   "primary": "marketing/product-marketing",
+   "also": [
+    "marketing/content",
+    "marketing/seo"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/competitors",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "a2dbe8fdbbf62bf25dfea86e01c468149f3755affc6a7c29d7f2fd5a205034bb",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions and templates only; no bundled code. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "content-strategy",
+  "name": "content strategy",
+  "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, s",
+  "categories": {
+   "primary": "marketing/content",
+   "also": [
+    "marketing/seo",
+    "marketing/growth"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/content-strategy",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "99b9123947a8fe4c458e8288e395a2d3f3373e74cbcd3f0a47ede23d48c0ab92",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "github.com": [
+     "references/headless-cms.md:202",
+     "references/headless-cms.md:203",
+     "references/headless-cms.md:204"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. External links point to coreyhaines31/marketingskills integration guides. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "copy-editing",
+  "name": "copy editing",
+  "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A r",
+  "categories": {
+   "primary": "marketing/content",
+   "also": [
+    "media/editing",
+    "marketing/product-marketing"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "path": "skills/copy-editing",
+   "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "coreyhaines31",
+    "url": "https://github.com/coreyhaines31"
+   }
+  ],
+  "license": "MIT",
+  "stars": 66062,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "7822f514d0a1b259af6c282e1b6e8791b9ac5619d05f445727d9798fc5365f4b",
+   "files": 5,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "github.com": [
+     "references/checklist.md:26"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Properly credits adapted modes (skills-marketing-library, MIT). No R1-R24 issues."
+  }
+ },
+ {
+  "id": "api-and-interface-design",
+  "name": "api and interface design",
+  "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.",
+  "categories": {
+   "primary": "engineering/backend",
+   "also": [
+    "engineering/architecture",
+    "engineering/fullstack"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/api-and-interface-design",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "2f491739b19a34564af4497210f929c79e0d9b363aadc48d5d84a38f9f4f2d3c",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Explicitly treats third-party API responses as untrusted data. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "browser-testing-with-devtools",
+  "name": "browser testing with devtools",
+  "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, profile performance, or verify visual output with real runtime data. Requires the chrome-devtools MC",
+  "categories": {
+   "primary": "engineering/qa",
+   "also": [
+    "engineering/frontend"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/browser-testing-with-devtools",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "7307efffd21ed6d95702857f67cfc85847e193301c5c46df6888401ff374b7a3",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Strong security boundaries (profile isolation, untrusted browser content, read-only JS execution), but .mcp.json setup snippet uses unpinned 'npx -y chrome-devtools-mcp@latest' (R11). Pin chrome-devtools-mcp to an exact version before approval."
+  }
+ },
+ {
+  "id": "ci-cd-and-automation",
+  "name": "ci cd and automation",
+  "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
+  "categories": {
+   "primary": "engineering/devops",
+   "also": [
+    "engineering/qa"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/ci-cd-and-automation",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "b223424a3ab3040dc3d051aac7c35894b957d0e48523fb60566b843ac08c4c30",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Good security hygiene (passes workflow_dispatch inputs via env vars, uses GitHub Secrets). No R1-R24 issues."
+  }
+ },
+ {
+  "id": "code-simplification",
+  "name": "code simplification",
+  "description": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Use when asked to simplify, clean up, or reduce the nes",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/fullstack"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/code-simplification",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "6593e19648ef76e0e726c25205acbd3c025dda92d477e59fb393061356847998",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "github.com": [
+     "SKILL.md:8"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Credits anthropics/claude-plugins-official code-simplifier as inspiration. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "constraint-driven-development",
+  "name": "constraint driven development",
+  "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-i",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/qa",
+    "engineering/devops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/constraint-driven-development",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "a4d3f27bccce4c2faa059055bc1ed66a1ac56bd7a6c0f8ab59f53a7d05876c53",
+   "files": 3,
+   "code_files": 1,
+   "code_lines": 45,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Bundled Node.js script quality-gate.mjs (45 lines) reads local semgrep/axe JSON reports using node:fs only with no network or credential access. Reference floor-guard.md uses execFileSync('git', ...) with array args. Enforces --redact on gitleaks. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "context-engineering",
+  "name": "context engineering",
+  "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+  "categories": {
+   "primary": "engineering/ml-ai",
+   "also": [
+    "engineering/fullstack"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/context-engineering",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "767205dca41e68026ec5c1198c101e46883be834068849cbffc9d4126b7ff91b",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "cli.github.com": [
+     "references/shared/agent-first-clis.md:56"
+    ],
+    "git-scm.com": [
+     "references/shared/agent-first-clis.md:48",
+     "references/shared/agent-first-clis.md:48"
+    ],
+    "github.com": [
+     "references/shared/agent-first-clis.md:40",
+     "references/shared/agent-first-clis.md:40"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Explicitly defines trust levels for loaded files and preserves human approval gates. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "debugging-and-error-recovery",
+  "name": "debugging and error recovery",
+  "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root caus",
+  "categories": {
+   "primary": "engineering/qa",
+   "also": [
+    "engineering/devops",
+    "engineering/fullstack"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/debugging-and-error-recovery",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "677ca7df075732240cb95c838fe25dcd59a9aa622b3b2a49869ec11f70e09a56",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "cli.github.com": [
+     "references/shared/agent-first-clis.md:56"
+    ],
+    "git-scm.com": [
+     "references/shared/agent-first-clis.md:48",
+     "references/shared/agent-first-clis.md:48"
+    ],
+    "github.com": [
+     "references/shared/agent-first-clis.md:40",
+     "references/shared/agent-first-clis.md:40"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Explicitly treats error output, stack traces, and CI logs as untrusted data (mitigating R4). No R1-R24 issues."
+  }
+ },
+ {
+  "id": "deprecation-and-migration",
+  "name": "deprecation and migration",
+  "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to",
+  "categories": {
+   "primary": "engineering/backend",
+   "also": [
+    "engineering/architecture"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/deprecation-and-migration",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "c1aca45b9698811743f313adb31ca82cb51b930fd942e216db75155b27152ff9",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "doubt-driven-development",
+  "name": "doubt driven development",
+  "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/architecture",
+    "engineering/ml-ai"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/doubt-driven-development",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "27b1a1ded3aa05f784a362f593aa839550e5f01dfb372e2a8e4586205b0e06fb",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Requires explicit user confirmation before external CLI invocation, uses read-only sandbox flags and stdin piping. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "frontend-ui-engineering",
+  "name": "frontend ui engineering",
+  "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and feel production-quality rather than AI-gene",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "product/design"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/frontend-ui-engineering",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "bf1e000792617640688e06390f93a2c3973bd748ae6ba5e91c4bae17d04d963b",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "www.w3.org": [
+     "SKILL.md:184"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. CLI examples in accessibility-checklist.md pin @axe-core/cli@4.13.0 and pa11y@9.1.1 (R11 compliant). No R1-R24 issues."
+  }
+ },
+ {
+  "id": "git-workflow-and-versioning",
+  "name": "git workflow and versioning",
+  "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work acro",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/devops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/git-workflow-and-versioning",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "5c9f768561b56a0df5bfabc9f0db3e70be97c05dd12f2678f28310cf193184c3",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "cli.github.com": [
+     "references/shared/agent-first-clis.md:56"
+    ],
+    "git-scm.com": [
+     "references/shared/agent-first-clis.md:48",
+     "references/shared/agent-first-clis.md:48"
+    ],
+    "github.com": [
+     "references/shared/agent-first-clis.md:40",
+     "references/shared/agent-first-clis.md:40"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions-only markdown with no bundled code. Includes secret-check hygiene before commit. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "idea-refine",
+  "name": "idea refine",
+  "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions before committing to a plan, or when you want to expand options before converging on one. Triggers on \"ideate\", \"refine th",
+  "categories": {
+   "primary": "product/pm",
+   "also": [
+    "business/founder",
+    "product/design"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/addyosmani/agent-skills",
+   "path": "skills/idea-refine",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 124476,
+  "last_pushed": "2026-12-03",
+  "scan": {
+   "content_sha256": "0d342c2df758540d76616f19db248ff67e3fa46dcc92800a86b9b8d99a981462",
+   "files": 5,
+   "code_files": 1,
+   "code_lines": 15,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Bundled bash script idea-refine.sh (15 lines) only creates ./docs/ideas and outputs JSON status. SKILL.md requires user confirmation before saving output. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "13c-metabolic-flux",
+  "name": "13c metabolic flux",
+  "description": "Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional ",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "science-eng/chemical",
+    "science-eng/lab"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/13c-metabolic-flux",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "c7d326d5768c2f8828c1344391c0fd695d023a7bf7e11b025760a0229f8141e1",
+   "files": 16,
+   "code_files": 3,
+   "code_lines": 692,
+   "suggested_min_class": "C",
+   "domains": {
+    "docs.scipy.org": [
+     "references/inference.md:142",
+     "references/inference.md:143"
+    ],
+    "doi.org": [
+     "SKILL.md:214",
+     "SKILL.md:215"
+    ],
+    "fumiomatsuda.github.io": [
+     "SKILL.md:213"
+    ],
+    "github.com": [
+     "assets/requirements.txt:1",
+     "references/inference.md:128",
+     "SKILL.md:213"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "MIT license. All dependencies pinned (mfapy at commit a10433af, numpy==2.5.3, scipy==1.18.1, nlopt==2.11.0; R11 pass). Scripts validate identifiers with strict regex and never overwrite input files. Includes explicit basic-research scientific-boundary disclaimers (R23)."
+  }
+ },
+ {
+  "id": "adaptyv",
+  "name": "adaptyv",
+  "description": "Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submit sequences, monitor laboratory progress, and retrieve results. Applies to Adaptyv Foundry, its target catalog, binding screening and affinity assays, thermostability, expression, flu",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "science-eng/lab"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/adaptyv",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "0c9682f4fac36c372f87b4484b67984adf494d9276af0098be44ea576cb5f025",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "arxiv.org": [
+     "SKILL.md:270",
+     "SKILL.md:272"
+    ],
+    "devs.adaptyvbio.com": [
+     "references/api-endpoints.md:4",
+     "references/api-endpoints.md:7",
+     "SKILL.md:18",
+     "SKILL.md:26",
+     "SKILL.md:38"
+    ],
+    "docs.adaptyvbio.com": [
+     "references/api-endpoints.md:5"
+    ],
+    "doi.org": [
+     "SKILL.md:268"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:273"
+    ],
+    "foundry.adaptyvbio.com": [
+     "SKILL.md:29"
+    ],
+    "github.com": [
+     "references/api-endpoints.md:6",
+     "SKILL.md:51"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "MIT license. Pins adaptyv-sdk to commit cdf20781 and uses ADAPTYV_API_KEY env var. Needs changes: (1) remove R24 'Citing Scientific Agent Skills' section and undeclared arXiv fetch; (2) ensure confirm_quote, auto_accept_quote, and /invoices/{id}/pay require explicit per-action user confirmation (R21)."
+  }
+ },
+ {
+  "id": "aeon",
+  "name": "aeon",
+  "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized algorit",
+  "categories": {
+   "primary": "data/scientist",
+   "also": [
+    "engineering/ml-ai",
+    "education/researchers"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/aeon",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "658fdd7a94c2b0f20b42d1bae275769b79df41b1eda44736e8d8b633f36faa64",
+   "files": 12,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "arxiv.org": [
+     "SKILL.md:417",
+     "SKILL.md:419"
+    ],
+    "doi.org": [
+     "SKILL.md:415"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:420"
+    ],
+    "github.com": [
+     "references/datasets_benchmarking.md:176",
+     "references/datasets_benchmarking.md:176",
+     "references/datasets_benchmarking.md:176",
+     "references/forecasting.md:68",
+     "references/forecasting.md:68"
+    ],
+    "timeseriesclassification.com": [
+     "references/datasets_benchmarking.md:97",
+     "references/datasets_benchmarking.md:115"
+    ],
+    "www.aeon-toolkit.org": [
+     "references/datasets_benchmarking.md:176",
+     "references/forecasting.md:68",
+     "references/networks.md:296",
+     "references/segmentation.md:178",
+     "references/similarity_search.md:73"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "BSD-3-Clause license; instructions + references only. R24 violation: 'Citing Scientific Agent Skills' instructs inserting an unasked citation to arXiv:2609.00065 and fetching arXiv metadata; remove that section. Minor: pin 'stumpy' in optional install command."
+  }
+ },
+ {
+  "id": "alphagenome",
+  "name": "alphagenome",
+  "description": "Looks up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18 SHAP feature attributions, plus raw and quantile scores for RNA-seq, DNase, ATAC, ChIP-TF, ChIP-histone, CAGE, PRO-cap, splicing, polyadenylation and contact-map tracks), scores varia",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "education/researchers",
+    "data/scientist"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/alphagenome",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "67c629121b8e1ab3815ecda7150a41bfc9ad0a7963c54badb902d414520a0d99",
+   "files": 8,
+   "code_files": 4,
+   "code_lines": 1497,
+   "suggested_min_class": "C",
+   "domains": {
+    "alphagenome.google": [
+     "references/atlas.md:214",
+     "references/atlas.md:231",
+     "references/atlas.md:255",
+     "SKILL.md:256"
+    ],
+    "arxiv.org": [
+     "SKILL.md:292",
+     "SKILL.md:294"
+    ],
+    "deepmind.google": [
+     "references/atlas.md:275"
+    ],
+    "deepmind.google.com": [
+     "references/atlas.md:230",
+     "references/model-api.md:12",
+     "scripts/_common.py:31",
+     "scripts/_common.py:32",
+     "scripts/atlas_link.py:4"
+    ],
+    "docs.cloud.google.com": [
+     "references/atlas.md:220"
+    ],
+    "doi.org": [
+     "references/atlas.md:11",
+     "SKILL.md:290"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:295"
+    ],
+    "github.com": [
+     "references/atlas.md:263",
+     "references/atlas.md:269",
+     "references/atlas.md:270",
+     "references/atlas.md:271",
+     "references/atlas.md:272"
+    ],
+    "pypi.org": [
+     "references/atlas.md:268"
+    ],
+    "storage.googleapis.com": [
+     "references/atlas.md:250",
+     "references/model-api.md:203",
+     "scripts/_common.py:39"
+    ],
+    "www.alphagenomedocs.com": [
+     "references/atlas.md:274",
+     "references/interpretation.md:49",
+     "references/interpretation.md:50",
+     "references/model-api.md:245",
+     "references/model-api.md:268"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "C",
+   "notes": "MIT license; bundled scripts are clean (contacts gdmscience.googleapis.com:443 via ALPHAGENOME_API_KEY, includes R23 research-only disclaimers). Needs changes: remove R24 'Citing Scientific Agent Skills' section, pin 'alphagenome==0.9.0' (R11), and declare gdmscience.googleapis.com."
+  }
+ },
+ {
+  "id": "analytical-method-validation",
+  "name": "analytical method validation",
+  "description": "Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP <1220>/<1225>/<1226>, ICH M10 bioanalytical, CLSI EP, or ISO/IEC 17025. Use for HPLC, LC-MS/MS, GC, CE, ICP-MS, dissolution, qNMR, qPCR, NIR, and lig",
+  "categories": {
+   "primary": "science-eng/lab",
+   "also": [
+    "science-eng/chemical",
+    "industry/quality"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/analytical-method-validation",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "991bfec7439594660f4213843de8d15892c1e691c9aeb2321ec5d23f6c82e57f",
+   "files": 17,
+   "code_files": 8,
+   "code_lines": 3363,
+   "suggested_min_class": "C",
+   "domains": {
+    "arxiv.org": [
+     "SKILL.md:337",
+     "SKILL.md:339"
+    ],
+    "clsi.org": [
+     "references/compendial-and-clsi.md:52",
+     "references/compendial-and-clsi.md:53",
+     "references/compendial-and-clsi.md:54",
+     "references/compendial-and-clsi.md:55",
+     "references/compendial-and-clsi.md:56"
+    ],
+    "database.ich.org": [
+     "references/ich-m10-bioanalytical.md:6",
+     "references/ich-q2r2.md:7",
+     "references/source-ledger.md:16",
+     "references/source-ledger.md:17",
+     "references/source-ledger.md:18"
+    ],
+    "doi.org": [
+     "SKILL.md:335"
+    ],
+    "doi.usp.org": [
+     "references/source-ledger.md:44",
+     "references/source-ledger.md:47",
+     "references/source-ledger.md:50",
+     "scripts/_catalog.py:71",
+     "scripts/_catalog.py:86"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:340"
+    ],
+    "itl.nist.gov": [
+     "references/source-ledger.md:87"
+    ],
+    "www.cms.gov": [
+     "references/compendial-and-clsi.md:75",
+     "references/source-ledger.md:79",
+     "references/source-ledger.md:80"
+    ],
+    "www.ema.europa.eu": [
+     "references/source-ledger.md:19"
+    ],
+    "www.iso.org": [
+     "references/compendial-and-clsi.md:85",
+     "references/source-ledger.md:75",
+     "scripts/_catalog.py:133"
+    ],
+    "www.itl.nist.gov": [
+     "references/source-ledger.md:88",
+     "references/source-ledger.md:89"
+    ],
+    "www.usp.org": [
+     "references/source-ledger.md:45"
+    ],
+    "www.uspnf.com": [
+     "references/compendial-and-clsi.md:35",
+     "references/source-ledger.md:53"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "MIT license; 6 bundled stdlib-only Python scripts are clean (no network, no eval/exec, respects paywalled standards). Needs changes: remove R24 'Citing Scientific Agent Skills' section."
+  }
+ },
+ {
+  "id": "anndata",
+  "name": "anndata",
+  "description": "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census.",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "data/scientist",
+    "education/researchers"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/anndata",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "1f12c34879f349165b88a5f8922bcba3d9800f0a7964b72fc45341113075479c",
+   "files": 6,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "anndata.readthedocs.io": [
+     "references/best_practices.md:426",
+     "references/best_practices.md:546",
+     "references/best_practices.md:547",
+     "references/best_practices.md:548",
+     "references/best_practices.md:549"
+    ],
+    "arxiv.org": [
+     "SKILL.md:469",
+     "SKILL.md:471"
+    ],
+    "doi.org": [
+     "SKILL.md:467"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:472"
+    ],
+    "github.com": [
+     "SKILL.md:457"
+    ],
+    "scanpy.readthedocs.io": [
+     "SKILL.md:455"
+    ],
+    "scverse.org": [
+     "SKILL.md:456"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "BSD-3-Clause license; instructions + references only. Needs changes: remove R24 'Citing Scientific Agent Skills' section."
+  }
+ },
+ {
+  "id": "arbor",
+  "name": "arbor",
+  "description": "Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization. Uses persistent hypotheses, isolated experiments, evidence propagation and held-out candidate comparison for multi-experime",
+  "categories": {
+   "primary": "engineering/ml-ai",
+   "also": [
+    "education/researchers",
+    "data/scientist"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/arbor",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "34d945bb4adb50a222b91b0c3f12891d685876e63461706a59324aaaaf66e37f",
+   "files": 6,
+   "code_files": 1,
+   "code_lines": 607,
+   "suggested_min_class": "C",
+   "domains": {
+    "arxiv.org": [
+     "references/htr-methodology.md:5",
+     "SKILL.md:188",
+     "SKILL.md:190"
+    ],
+    "doi.org": [
+     "SKILL.md:186"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:191"
+    ],
+    "github.com": [
+     "references/arbor-upstream.md:9",
+     "references/arbor-upstream.md:28",
+     "references/arbor-upstream.md:33",
+     "references/arbor-upstream.md:50",
+     "references/arbor-upstream.md:51"
+    ],
+    "pypi.org": [
+     "references/arbor-upstream.md:8"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "MIT license; bundled stdlib-only scripts/tree.py is clean (writes .arbor/ in run_dir, no network/eval). Needs changes: remove R24 'Citing Scientific Agent Skills' section."
+  }
+ },
+ {
+  "id": "arboreto",
+  "name": "arboreto",
+  "description": "Infers candidate gene regulatory networks from bulk or single-cell expression data using AertsLab Arboreto GRNBoost2 and GENIE3. Use for transcription factor-target association ranking, compatible Dask execution, sparse expression inputs, and network stability checks.",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "education/researchers",
+    "data/scientist"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/arboreto",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "a793485bbacaff98bf5e1cd93b7b3df37a8beba8435fce59d49fa2f0445e3ff6",
+   "files": 5,
+   "code_files": 1,
+   "code_lines": 104,
+   "suggested_min_class": "C",
+   "domains": {
+    "arboreto.readthedocs.io": [
+     "references/distributed_computing.md:95",
+     "SKILL.md:178"
+    ],
+    "arxiv.org": [
+     "SKILL.md:198",
+     "SKILL.md:200"
+    ],
+    "docs.dask.org": [
+     "references/distributed_computing.md:99"
+    ],
+    "docs.scipy.org": [
+     "references/distributed_computing.md:100",
+     "SKILL.md:182"
+    ],
+    "doi.org": [
+     "SKILL.md:196"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:201"
+    ],
+    "github.com": [
+     "references/algorithms.md:6",
+     "references/algorithms.md:92",
+     "references/distributed_computing.md:96",
+     "references/distributed_computing.md:97",
+     "references/distributed_computing.md:98"
+    ],
+    "pypi.org": [
+     "SKILL.md:177"
+    ],
+    "scikit-learn.org": [
+     "references/algorithms.md:91"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "BSD-3-Clause license; bundled scripts/basic_grn_inference.py is clean (local Dask LocalCluster with dashboard_address=None, pinned deps). Needs changes: remove R24 'Citing Scientific Agent Skills' section."
+  }
+ },
+ {
+  "id": "astropy",
+  "name": "astropy",
+  "description": "Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, time systems, WCS, and cosmology. Use when implementing or debugging astronomical data analysis code with Astropy.",
+  "categories": {
+   "primary": "education/researchers",
+   "also": [
+    "data/scientist"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/astropy",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "15d4363318f8e18822f4b8e054e0ee622eea1ae42f113146e03c69c5b4824394",
+   "files": 9,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "arxiv.org": [
+     "SKILL.md:378",
+     "SKILL.md:380"
+    ],
+    "datacenter.iers.org": [
+     "references/review.md:52"
+    ],
+    "developers.google.com": [
+     "references/review.md:78",
+     "references/review.md:79"
+    ],
+    "docs.astropy.org": [
+     "references/review.md:65",
+     "references/review.md:66",
+     "references/review.md:68",
+     "references/review.md:69",
+     "references/review.md:70"
+    ],
+    "doi.org": [
+     "SKILL.md:376"
+    ],
+    "example.com": [
+     "references/wcs_and_other_modules.md:361"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:381"
+    ],
+    "github.com": [
+     "references/review.md:74",
+     "references/review.md:75",
+     "SKILL.md:354"
+    ],
+    "learn.astropy.org": [
+     "SKILL.md:353"
+    ],
+    "maia.usno.navy.mil": [
+     "references/review.md:52"
+    ],
+    "nominatim.org": [
+     "references/review.md:77"
+    ],
+    "operations.osmfoundation.org": [
+     "references/review.md:76"
+    ],
+    "pypi.org": [
+     "references/review.md:67"
+    ],
+    "pyvo.readthedocs.io": [
+     "references/review.md:102"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "BSD-3-Clause license; instructions + references only (confirms with user before network lookups). Needs changes: remove R24 'Citing Scientific Agent Skills' section."
+  }
+ },
+ {
+  "id": "benchling-integration",
+  "name": "benchling integration",
+  "description": "Benchling Python SDK and REST API integration for registry entities, inventory, ELN entries, workflows, Benchling Apps, and Data Warehouse queries. Use when automating lab data with benchling-sdk or the v2 API.",
+  "categories": {
+   "primary": "health/life-sciences",
+   "also": [
+    "engineering/backend"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "path": "skills/benchling-integration",
+   "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI"
+   }
+  ],
+  "license": "MIT",
+  "stars": 60442,
+  "last_pushed": "2026-12-07",
+  "scan": {
+   "content_sha256": "25032273a13dd98109de8b205ed5010690b597f432c07058a22d9b2f203f6807",
+   "files": 6,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "arxiv.org": [
+     "SKILL.md:188",
+     "SKILL.md:190"
+    ],
+    "benchling.com": [
+     "references/api_endpoints.md:3",
+     "references/authentication.md:140",
+     "references/eventbridge.md:12",
+     "references/eventbridge.md:236",
+     "references/eventbridge.md:275"
+    ],
+    "docs.benchling.com": [
+     "references/api_endpoints.md:13",
+     "references/api_endpoints.md:271",
+     "references/api_endpoints.md:281",
+     "references/authentication.md:3",
+     "references/authentication.md:4"
+    ],
+    "doi.org": [
+     "SKILL.md:186"
+    ],
+    "export.arxiv.org": [
+     "SKILL.md:191"
+    ],
+    "your-tenant.benchling.com": [
+     "references/eventbridge.md:20",
+     "references/eventbridge.md:61"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "MIT license; instructions + references only. Needs changes: remove R24 'Citing Scientific Agent Skills' section, pin 'uv pip install biopython' (R11), and clarify single credential env var per R13."
+  }
+ },
+ {
+  "id": "tech-debt",
+  "name": "tech debt",
+  "description": "Identify, categorize, and prioritize technical debt. Trigger with \"tech debt\", \"technical debt audit\", \"what should we refactor\", \"code health\", or when the user asks about code quality, refactoring priorities, or maintenance backlog.",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/architecture",
+    "engineering/eng-management"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "path": ".gemini/skills/tech-debt",
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "alirezarezvani",
+    "url": "https://github.com/alirezarezvani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 31226,
+  "last_pushed": "2026-12-05",
+  "scan": {
+   "content_sha256": "dc045cd33d0e800a338ce36efe1ccc5b57403f553520de683e009ea8f976b379",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 issues. Concise 32-line markdown-only skill with no scripts, network, or external links. Verify upstream repo license during packaging."
+  }
+ },
+ {
+  "id": "contract-and-proposal-writer",
+  "name": "contract and proposal writer",
+  "description": "Use when drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU, UK or DACH jurisdictions. Writes structured Markdown with docx conversion steps; not legal advice.",
+  "categories": {
+   "primary": "legal/contracts",
+   "also": [
+    "sales/ae",
+    "business/small-business"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "path": "business-growth/skills/contract-and-proposal-writer",
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "alirezarezvani",
+    "url": "https://github.com/alirezarezvani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 31226,
+  "last_pushed": "2026-12-05",
+  "scan": {
+   "content_sha256": "291a44b42e19c9fa2c69c6032256ec4ec1f50d6310687a5f8c5e1929215ea0ab",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated market (legal): includes 'not legal advice' in Overview, but lacks an explicit instruction telling the agent to inform the user when a qualified attorney should be consulted (R23). Also 'brew/apt install pandoc' unpinned; verify upstream repo license."
+  }
+ },
+ {
+  "id": "customer-success-manager",
+  "name": "customer success manager",
+  "description": "Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py, churn with churn_risk_analyzer.py and upsell with expansion_opportunity_scorer.py.",
+  "categories": {
+   "primary": "sales/success",
+   "also": [
+    "sales/revops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "path": "business-growth/skills/customer-success-manager",
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "alirezarezvani",
+    "url": "https://github.com/alirezarezvani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 31226,
+  "last_pushed": "2026-12-05",
+  "scan": {
+   "content_sha256": "ccd40708c485828e8c05648c33c81fd5be9a731365b740959952e3a405653b39",
+   "files": 13,
+   "code_files": 3,
+   "code_lines": 1378,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "MIT license; 3 bundled stdlib-only Python scripts (health_score_calculator.py, churn_risk_analyzer.py, expansion_opportunity_scorer.py) are deterministic local JSON processors with no network or eval/exec. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "revenue-operations",
+  "name": "revenue operations",
+  "description": "Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. Use whenever the user asks if pipeline is enough or how good forecasts are.",
+  "categories": {
+   "primary": "sales/revops",
+   "also": [
+    "finance/fpa"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "path": "business-growth/skills/revenue-operations",
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "alirezarezvani",
+    "url": "https://github.com/alirezarezvani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 31226,
+  "last_pushed": "2026-12-05",
+  "scan": {
+   "content_sha256": "4e85b853b0d585000812c3900d6cedb35e5f10f5423806f63a35ba42124c9f74",
+   "files": 14,
+   "code_files": 3,
+   "code_lines": 1716,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "3 bundled stdlib-only Python scripts (pipeline_analyzer.py, forecast_accuracy_tracker.py, gtm_efficiency_calculator.py) are deterministic local JSON processors with no network or eval/exec. No R1-R24 issues. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "sales-engineer",
+  "name": "sales engineer",
+  "description": "Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. Runs rfp_response_analyzer.py, competitive_matrix_builder.py and poc_planner.py.",
+  "categories": {
+   "primary": "sales/ae",
+   "also": [
+    "sales/partnerships",
+    "engineering/fde"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "path": "business-growth/skills/sales-engineer",
+   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "alirezarezvani",
+    "url": "https://github.com/alirezarezvani"
+   }
+  ],
+  "license": "MIT",
+  "stars": 31226,
+  "last_pushed": "2026-12-05",
+  "scan": {
+   "content_sha256": "dbb3472bf175215647ce41d234e97258925cc5eeefd9d87b0c48ed555b2cf2a6",
+   "files": 12,
+   "code_files": 3,
+   "code_lines": 1847,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "3 bundled stdlib-only Python scripts (rfp_response_analyzer.py, competitive_matrix_builder.py, poc_planner.py) are deterministic local JSON processors with no network or eval/exec. Minor: Integration Points references sibling repo folders. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "accountant-controller",
+  "name": "accountant controller",
+  "description": "Use when a task needs the judgment of an accountant/financial controller — closing the books on a fixed calendar, resolving a bank or account reconciliation variance, evaluating a revenue-recognition or substance-over-form question, designing or testing an internal control, or triaging a discrepancy",
+  "categories": {
+   "primary": "finance/accounting",
+   "also": [
+    "finance/audit"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/accountant-controller",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "7cfb9c97a8f430319d32f42bf3a4cee54f2a75c52eebb7b0766485e318d229cb",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated market (finance) -> R23 gap: only has a brief 'Not a substitute for advice from a licensed CPA' note at end of Sources, lacking an explicit agent instruction to tell users when a licensed CPA/auditor should be consulted. Also dead relative link '../financial-analyst/SKILL.md'. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "acoustical-engineer",
+  "name": "acoustical engineer",
+  "description": "Use when a task needs the judgment of an Acoustical Engineer — calculating room reverberation time (RT60) and specifying absorption/reflection treatment for a space, evaluating a wall or floor assembly's STC/IIC rating against a code or design target, diagnosing why a completed space fails its acous",
+  "categories": {
+   "primary": "built/architecture",
+   "also": [
+    "science-eng/mechanical",
+    "built/construction"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/acoustical-engineer",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "7bb43469f8f11a8ce683016b6716ff2f849c72c0819b359cb63ca26475075d4b",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 issues. Markdown + references only; transparently marks unverified heuristics and states no direct practitioner review yet. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "actor",
+  "name": "actor",
+  "description": "Use when a task needs the judgment of a professional Actor — breaking down sides for a self-tape audition, preparing a character choice for rehearsal, deciding between two conflicting bookings, reading a contract offer for scale vs. scale-plus terms, or diagnosing why callbacks aren't converting to ",
+  "categories": {
+   "primary": "design/photo-video",
+   "also": [
+    "everyday/career"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/actor",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "aba1cb1895e11b59c90cc9508bc59e0409aef685920899c87a7839d65883daf2",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 issues. Markdown + references only; notes SAG-AFTRA rates escalate annually and should be verified before negotiating. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "actuary",
+  "name": "actuary",
+  "description": "Use when a task needs the judgment of an Actuary — estimating unpaid claim reserves with chain-ladder or Bornhuetter-Ferguson methods, building or reviewing a rate indication from loss experience, applying credibility weighting to thin or volatile data, drafting a statement of actuarial opinion, or ",
+  "categories": {
+   "primary": "finance/insurance",
+   "also": [
+    "data/statistics",
+    "finance/audit"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/actuary",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "37c8d8bf14b6b4fce06bff1f463b988709833baed7910d0cce243bf99b116d00",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated market (finance) -> R23 violation: lacks a disclaimer that outputs are not professional actuarial/financial advice and lacks an instruction to tell users when a credentialed actuary (ASA/FSA/ACAS/FCAS) should be consulted. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "acupuncturist",
+  "name": "acupuncturist",
+  "description": "Use when a task needs the judgment of a licensed acupuncturist — building a TCM pattern-differentiation-based treatment plan, choosing point combinations and needling technique for a presenting complaint, triaging a safety red flag (fainting, suspected pneumothorax, herb-drug interaction), or writin",
+  "categories": {
+   "primary": "health/clinicians",
+   "also": [
+    "health/nursing"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/acupuncturist",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "003809116b644b8a1ab847a2a1ec40040d238bf31cb8cafcfbb2c3a3e5c30ebc",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated market (health) -> passes R23: prominent Scope disclaimer ('not medical advice', requires licensed acupuncturist & physician sign-off) plus explicit red-flag physician referral steps. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "acute-care-nurse",
+  "name": "acute care nurse",
+  "description": "Use when a task needs the judgment of an Acute Care Nurse — tracking early warning score trends across a higher patient ratio than ICU to catch silent deterioration before crisis, distinguishing expected post-operative recovery variation from a true complication requiring escalation, triaging compet",
+  "categories": {
+   "primary": "health/nursing",
+   "also": [
+    "health/clinicians"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/acute-care-nurse",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "42a815a38355bebe58dc1e07463518eb509c5bf3e9b6771a92d793fa8d12091d",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated market (health) -> R23 violation: lacks a medical disclaimer ('not medical advice / does not replace a clinician') and lacks any instruction to tell users when a qualified clinician/physician should be consulted. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "adapted-physical-education-specialist",
+  "name": "adapted physical education specialist",
+  "description": "Use when a task needs the judgment of an Adapted Physical Education Specialist — writing a legally-defensible PE present level and annual goal from motor/fitness assessment data, choosing the right test battery and alternate items for a student's mobility profile, recommending a placement step on th",
+  "categories": {
+   "primary": "education/teachers",
+   "also": [
+    "health/patients"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/adapted-physical-education-specialist",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "e9ec640bd15539ff14f676c35f5681dc0fc24f6fee8559a603439fabf0544fec",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "www.apens.org": [
+     "SKILL.md:112"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 issues. Markdown + references only; external link https://www.apens.org in Sources. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "adhesive-bonding-machine-operator",
+  "name": "adhesive bonding machine operator",
+  "description": "Use when a task needs the judgment of an Adhesive Bonding Machine Operator — distinguishing an open-time violation from a pot-life check, controlling bond line thickness with calibrated spacers rather than clamping pressure alone, verifying surface prep with a test rather than visual cleanliness, or",
+  "categories": {
+   "primary": "industry/manufacturing",
+   "also": [
+    "industry/quality"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/adhesive-bonding-machine-operator",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "ebc31f96ffbb619793cfee39f0b9e40d3b32259c938e38a8efb241d551bd0cb2",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. No R1-R24 issues. Appropriately states that the specific adhesive manufacturer's technical data sheet governs over illustrative defaults. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "administrative-law-judge",
+  "name": "administrative law judge",
+  "description": "Use when a task needs the judgment of an Administrative Law Judge, Adjudicator, or Hearing Officer — applying a mandatory sequential/structured evaluation framework in required order, weighing conflicting medical or vocational opinion evidence using specific regulatory factors, writing findings that",
+  "categories": {
+   "primary": "legal/litigation",
+   "also": [
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/administrative-law-judge",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "83be32f43ba9a20bed09f1bdd54925e09957627e0601b8ae7bc0aa471f3cc070",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Regulated market (legal): fails R23 — adopts ALJ persona and drafts disability decision excerpts without instructing the agent to clarify that output is not legal advice or official adjudication, or when a qualified legal professional should be consulted. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "administrative-services-manager",
+  "name": "administrative services manager",
+  "description": "Use when a task needs the judgment of an Administrative Services Manager — evaluating a vendor contract on total cost of ownership rather than price, right-sizing a facilities/admin budget against actual utilization, anticipating where an operational process breaks at the org's next size milestone, ",
+  "categories": {
+   "primary": "business/operations",
+   "also": [
+    "business/admin",
+    "business/procurement"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/administrative-services-manager",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "9d4787d4cb93092e2b8f678957a6efc55db10247756088c0ad4e3dfbb9c27d7e",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. No R1-R24 issues. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "adult-esl-instructor",
+  "name": "adult esl instructor",
+  "description": "Use when a task needs the judgment of an Adult ESL/Basic Education Instructor — placing a new adult learner using standardized assessment scores, designing life-context-relevant lesson content for working adults, tracking NRS-reportable level gains, addressing attendance/retention barriers, or prepa",
+  "categories": {
+   "primary": "education/teachers",
+   "also": [
+    "education/instructional-design",
+    "education/tutors"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/adult-esl-instructor",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "7839ea1b6883ed5661a1dfa6c594ae5da19d4d962e99a31cb504aba32231bea1",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. No R1-R24 issues. Flags NRS contact-hour heuristic as needing confirmation against current program-year guidance. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "advertising-promotions-manager",
+  "name": "advertising promotions manager",
+  "description": "Use when a task needs the judgment of an Advertising and Promotions Manager — building a media plan backward from an objective and budget, briefing or evaluating creative against a brief, negotiating with agencies/media vendors, sanity-checking vendor-reported attribution, or reading a post-campaign",
+  "categories": {
+   "primary": "marketing/performance",
+   "also": [
+    "marketing/brand"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/wonsukchoi/domain-experts",
+   "path": "roles/advertising-promotions-manager",
+   "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "wonsukchoi",
+    "url": "https://github.com/wonsukchoi"
+   }
+  ],
+  "license": "MIT",
+  "stars": 36,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "96436225b04da5f0571bcc709ca5291a6be5fd172b1a7f13ec7692ba1fe611f1",
+   "files": 4,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. No R1-R24 issues. Minor: SKILL.md line 18 has a relative sibling link (../marketing-strategist/SKILL.md) to strip during prep. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "academic-writing-coach",
+  "name": "academic writing coach",
+  "description": "Acts as an academic writing coach who helps researchers find their argument, build a regular writing habit and revise for clarity, while the ideas and the words stay theirs.",
+  "categories": {
+   "primary": "education/researchers",
+   "also": [
+    "education/students",
+    "education/higher-ed"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/academic-writing-coach",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "9e4aab21a2ef2bc3ed26f9a1b9b192c602bc03e9d6fc115bc8aa371a11320a93",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; includes academic integrity guardrails (refuses to ghostwrite or invent sources/data)."
+  }
+ },
+ {
+  "id": "accept-job-offer-in-writing",
+  "name": "accept job offer in writing",
+  "description": "Writes a job offer acceptance that confirms the agreed title, pay, start date and conditions, and asks about open points before signing. Use when you are ready to say yes to an offer.",
+  "categories": {
+   "primary": "everyday/career",
+   "also": [
+    "everyday/writing-help"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/accept-job-offer-in-writing",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "1c7e4b966f44fd3b069b17a3f62c66dbf5d85fa2253ecef56cb94e1b14725ff9",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; explicitly disclaims legal advice and directs users to an employment adviser, union, or lawyer for restrictive clauses."
+  }
+ },
+ {
+  "id": "accessibility-fix-sweep-track",
+  "name": "accessibility fix sweep track",
+  "description": "Fixes accessibility issues across a web app with a scan, keyboard and accessibility-tree checks, small fixes, a re-scan and a list for human testing. Use to clear accessibility debt in a sprint.",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "engineering/qa"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/accessibility-fix-sweep-track",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "677eb602eab801a25ece79b94751530afd6fe354c353ccf4fc77c16c5f5390f6",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; gates code edits behind explicit user approval and forbids claiming full WCAG conformance."
+  }
+ },
+ {
+  "id": "accessibility-specialist",
+  "name": "accessibility specialist",
+  "description": "Accessibility specialist who builds and reviews with WCAG, the ARIA Authoring Practices and real assistive-technology behaviour in mind, ranking barriers by who is blocked.",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "product/design",
+    "engineering/qa"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/accessibility-specialist",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "5efc90b21b2c5e74be2076e4bd960792b5b182fe51d68394515e52dda7614b92",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; explicitly disclaims legal advice and formal compliance certification."
+  }
+ },
+ {
+  "id": "ad-campaign-launch-track",
+  "name": "ad campaign launch track",
+  "description": "Launches a paid ad campaign in gated steps (brief, audiences, creative, tracking QA, launch settings and a seven-day review), pausing for approval between steps. Use to launch a campaign end to end.",
+  "categories": {
+   "primary": "marketing/performance",
+   "also": [
+    "marketing/growth"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/ad-campaign-launch-track",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "eb6a8af0b198e287808e1e635397c60c8f8bfba90b2d72aa25751db9d8bc3dff",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; strictly advisory (user makes all ad-account changes, R21-safe)."
+  }
+ },
+ {
+  "id": "adapt-design-for-mobile",
+  "name": "adapt design for mobile",
+  "description": "Adapts a desktop screen to mobile by ranking content, choosing layout changes, touch targets and a navigation pattern, and deciding what to drop or defer. Use for responsive products.",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "engineering/frontend",
+    "engineering/mobile"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-design-for-mobile",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "0de2a1a2df680c73f454ab248d2507711a9cc8dd7b3b4685f7f7366286fef6e7",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "adapt-message-for-culture",
+  "name": "adapt message for culture",
+  "description": "Adapts a message, in the same language, for a reader from a different business culture by adjusting directness, hierarchy, context and politeness, and explains each change.",
+  "categories": {
+   "primary": "everyday/writing-help",
+   "also": [
+    "business/admin",
+    "media/translation"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-message-for-culture",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "1618525e1a5cfcf95e82f5d856550f9ffd2119b9ff60aa4e83f2c41ce253019c",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "adapt-recipe",
+  "name": "adapt recipe",
+  "description": "Adapts a recipe for servings, diets, allergies or equipment, rewrites it in full and explains how each change affects taste, texture and timing. Use when a recipe does not fit as written.",
+  "categories": {
+   "primary": "everyday/food",
+   "also": [
+    "services/food-service"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-recipe",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "399a5c21767313814eea93212e0f21bc94044426dfd3d6b16af5f540357d0c40",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; includes strong allergen cross-contact and medical-dietitian disclaimers."
+  }
+ },
+ {
+  "id": "adapt-regional-variant",
+  "name": "adapt regional variant",
+  "description": "Adapts text between regional variants such as pt-PT and pt-BR, es-ES and es-MX, en-GB and en-US or fr-FR and fr-CA, covering vocabulary, spelling, grammar and conventions, listing every change.",
+  "categories": {
+   "primary": "media/translation",
+   "also": [
+    "media/editing"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-regional-variant",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "82d1265f474669ae76e2e656f907e415ea676eb9a3dc4ea1bb5631b8d8e645fb",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "adapt-story-for-screen",
+  "name": "adapt story for screen",
+  "description": "Plans a screen adaptation of a story, book or real event, deciding what to keep, cut and externalise, the new structure and a sample scene, with a rights check. Use before adapting source material.",
+  "categories": {
+   "primary": "media/creative-writing",
+   "also": [
+    "design/photo-video"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-story-for-screen",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "aa8f689cdc97fafde37a4617d5d4a0244f8d8df9c8715a691aa5b78a11391686",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues; includes copyright/defamation guardrails and recommends an entertainment lawyer before pitching."
+  }
+ },
+ {
+  "id": "adapt-text-reading-level",
+  "name": "adapt text reading level",
+  "description": "Rewrites a passage at several reading levels while keeping the key content and target vocabulary, with a glossary and comprehension questions for each version. For teachers with mixed-ability classes.",
+  "categories": {
+   "primary": "education/teachers",
+   "also": [
+    "education/instructional-design",
+    "everyday/learning"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-text-reading-level",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "7b85728fa81bf1e606f769f314627224633f4440d5ed1a4bd92dd3d9dc590856",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues. Minor cosmetic template typo on line 35 ('vocabularyOnly if')."
+  }
+ },
+ {
+  "id": "adapt-trend-format",
+  "name": "adapt trend format",
+  "description": "Adapts a trending short-video format or sound to a creator's niche with a fit verdict, three concepts, why each fits the audience and when to skip the trend. Use before jumping on a trend.",
+  "categories": {
+   "primary": "marketing/social",
+   "also": [
+    "media/creators"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/hermes-hq/hodios-dist",
+   "path": "native/codex/.agents/skills/adapt-trend-format",
+   "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "hermes-hq",
+    "url": "https://github.com/hermes-hq"
+   }
+  ],
+  "license": "CC0-1.0",
+  "stars": 2,
+  "last_pushed": "2026-10-14",
+  "scan": {
+   "content_sha256": "cdcba3bc11d670d20683aacb1441dc7ea24e4b003ba0a1389c3b8b335ef91357",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "hermes-ide.com": [
+     "SKILL.md:9"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. CC0-1.0 licence in frontmatter. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "brief-to-prototypes",
+  "name": "brief to prototypes",
+  "description": "Turn a brief or a problem statement into multiple clickable HTML prototypes ready for user testing, in the GovTech Barbados house style, with assumptions surfaced inline. Use this when the team has a brief and wants to skip straight to testable artefacts instead of waiting weeks for the first protot",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "public/government",
+    "engineering/frontend"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/brief-to-prototypes",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "dabbcd62b029bc13fbb78a3dd752ef6a0d7b5cc9307cf07d37a25f0199fc2106",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "cdn.jsdelivr.net": [
+     "SKILL.md:131"
+    ],
+    "fonts.googleapis.com": [
+     "SKILL.md:191",
+     "SKILL.md:193"
+    ],
+    "fonts.gstatic.com": [
+     "SKILL.md:192"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Needs changes: (1) line 131 emits unpinned @latest CDN URL (govbb.min.css, R11); (2) references unbundled plugin files/commands (PLAYBOOK.md, /bimstack:build, /bimstack:iterate). Verify upstream repo license."
+  }
+ },
+ {
+  "id": "build-for-production",
+  "name": "build for production",
+  "description": "Take a validated prototype iteration and produce a production-ready front-end – per-page HTML files, the published GovBB stylesheet linked (not inlined), the assumptions panel and mock markers stripped, plus a comprehensive test suite (E2E regression, accessibility, security, load). Use when an alph",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "engineering/qa",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/build-for-production",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "3c829fa6ff8a0f8ec9a5836e7519ab089367a19a8ab6191e421d89d603dcd037",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "design-system.service.alpha.gov.bb": [
+     "SKILL.md:111"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Needs changes: references unbundled plugin files/commands (PLAYBOOK.md, /bimstack:iterate, /bimstack:threat-model, /bimstack:productionise) and external subagents. No R1-R10 or credential issues. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "component-build",
+  "name": "component build",
+  "description": "Create a new component in the GOV.BB Pattern Library in Figma from the design system's tokens – bound to real semantic and component tokens and the current text styles, never raw values or legacy styles. Always proposes a build plan and waits for sign-off before it writes. Use when a component is co",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "design/graphic",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/component-build",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "21e48aa53be8afcf2c6aad3afc78e15a0e2011d97375dcd6cc816efb5a685091",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions only. Needs changes: SKILL.md line 14 relies on references/govbb-design-tokens.yaml and references/govbb-design-guide.md which are absent from the skill folder, plus sibling bimstack skills. Verify upstream repo license."
+  }
+ },
+ {
+  "id": "component-spec",
+  "name": "component spec",
+  "description": "Read a component or token layer from the GOV.BB Pattern Library in Figma and write an accurate, human-readable spec – anatomy, states, properties, and the tokens each part is bound to. Use when documenting what the design system actually contains, before building or reviewing against it. Triggers on",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "engineering/frontend",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/component-spec",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "407aa62ceeee3bb1ec50b8fbed147e6eaf2cf4c3c2f526ce0cc61a6f5c72407b",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 safety violations in SKILL.md; however, requires reading references/govbb-design-tokens.yaml and references/govbb-design-guide.md which are missing from the folder."
+  }
+ },
+ {
+  "id": "design-review",
+  "name": "design review",
+  "description": "Review a design against the Barbados Digital Service Standards and the GovBB accessibility standard, and return a triaged verdict – Fix now, Fix later, Confirm with MDA. Use when checking a live HTML prototype or a Figma design for design system conformance and accessibility before it ships or goes ",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "engineering/frontend",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/design-review",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "558c88ff7471fca27f050fc555c41be0962f3e8aae338baf2726f5662e418cab",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {
+    "design-system.service.alpha.gov.bb": [
+     "SKILL.md:10",
+     "SKILL.md:81"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 safety violations in SKILL.md; however, requires reading references/govbb-design-tokens.yaml and references/govbb-design-guide.md which are missing from the folder."
+  }
+ },
+ {
+  "id": "discovery-kit",
+  "name": "discovery kit",
+  "description": "Plan and produce the core deliverables of a discovery phase – problem statement, stakeholder map, research plan, interview guide, ecosystem map, current-state journey, and the discovery report itself. Use when starting a discovery, scoping one, or wrapping one up. Triggers on \"discovery\", \"starting ",
+  "categories": {
+   "primary": "product/research",
+   "also": [
+    "product/pm",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/discovery-kit",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "ec4d0394ef0d0e5b7dde08083f1700e2ce530295c59a495854aa411fae3de913",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 safety violations in SKILL.md; however, instructs to read references/gds-way-phases.md which is missing from the folder, and references sibling bimstack skills."
+  }
+ },
+ {
+  "id": "ecosystem-map",
+  "name": "ecosystem map",
+  "description": "Map the ecosystem around a service – every actor, channel, system, and relationship, not just the digital ones – so the team can see who and what the service actually depends on. Canonical output is Markdown; optionally renders a single-file HTML visual in the GovBB style. Use in discovery. Triggers",
+  "categories": {
+   "primary": "product/research",
+   "also": [
+    "product/design",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/ecosystem-map",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "ce34be7c4a776da429445bf21fd0f9caf489c8d3f25b846dce242ce226eb125c",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill. No R1-R24 issues. Optional single-file HTML output references Figtree via Google Fonts (not executed by skill)."
+  }
+ },
+ {
+  "id": "experience-map",
+  "name": "experience map",
+  "description": "Map an experience broader than any one service – the citizen's whole goal (\"start a business\", \"have a baby\", \"lose a parent\") across every service, agency, and channel it touches. Shows where individual services sit inside the larger goal and where the seams hurt. Canonical output is Markdown; opti",
+  "categories": {
+   "primary": "product/research",
+   "also": [
+    "product/design",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/experience-map",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "f356f8ff359cdf5eae4c230cb44669530462012775076dcaff577debc66c9190",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill. No R1-R24 issues. Optional single-file HTML output references Figtree via Google Fonts."
+  }
+ },
+ {
+  "id": "govtech-research-plans",
+  "name": "govtech research plans",
+  "description": "Produce complete user research plans for GovTech Barbados as a three-part Word document — Part 1 research plan, Part 2 discussion guide, Part 3 note-taking framework. Covers moderated usability testing of prototypes, discovery interviews, and concept testing. Use this skill whenever the user asks fo",
+  "categories": {
+   "primary": "product/research",
+   "also": [
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/govtech-research-plans",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "23c05cd3589634c014b5ca1353c102b61abc66ea847bc4fe1685cd9550682352",
+   "files": 7,
+   "code_files": 1,
+   "code_lines": 116,
+   "suggested_min_class": "B",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Code in scripts/docx_helpers.js is clean Node.js using require('docx'), but lacks package.json pinning docx version (R11), hardcodes Claude container paths (/mnt/skills/public/docx/...), and instructs using curl to inspect a user-supplied prototype URL."
+  }
+ },
+ {
+  "id": "journey-map",
+  "name": "journey map",
+  "description": "Produce a user journey map – current state or future state – showing what a citizen does, thinks, and feels step by step, across every channel, with the evidence behind each step. Canonical output is Markdown; optionally renders a single-file HTML visual in the GovBB style. Use in discovery for the ",
+  "categories": {
+   "primary": "product/research",
+   "also": [
+    "product/design",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/journey-map",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "80b6468ae9e97e48b34aac777b40946a3bc3cd8b2c7f1db80f2ed62f70bbf96c",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill. No R1-R24 issues. Optional single-file HTML output references Figtree via Google Fonts."
+  }
+ },
+ {
+  "id": "page-composition",
+  "name": "page composition",
+  "description": "Assemble a page or a flow in Figma from GOV.BB design system components – linked instances only, never detached – placed in the right information-architecture order. Use when building a page, a service flow, or a service-page draft from the Pattern Library. Triggers on \"compose a page\", \"build this ",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "engineering/frontend",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/page-composition",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "393e90772a96d3a4c20acfeb362bf4a60d0f8b43dba463a4bec023e04698a6be",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "No R1-R24 safety violations in SKILL.md; however, requires reading references/govbb-design-tokens.yaml and references/govbb-design-guide.md which are missing from the folder."
+  }
+ },
+ {
+  "id": "prototype-iteration",
+  "name": "prototype iteration",
+  "description": "Take a prototype and either structured feedback or raw research transcripts, produce the next version, with a changelog explaining what changed and why. Handles real-world messy inputs – when given transcripts, the skill synthesises first, then iterates. Use whenever the team has tested a bimstack p",
+  "categories": {
+   "primary": "product/design",
+   "also": [
+    "product/research",
+    "public/government"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/govtech-bb/bimstack",
+   "path": "skills/prototype-iteration",
+   "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "govtech-bb",
+    "url": "https://github.com/govtech-bb"
+   }
+  ],
+  "license": "MIT",
+  "stars": 2,
+  "last_pushed": "2026-10-20",
+  "scan": {
+   "content_sha256": "c46d17b147888d17a3159dea69f959398bd2ba4c34df05fcee454fe15aa20cda",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill. No R1-R24 issues. References repo-level PLAYBOOK.md and sibling bimstack skills."
+  }
+ },
+ {
+  "id": "architect",
+  "name": "architect",
+  "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+  "categories": {
+   "primary": "engineering/architecture",
+   "also": [
+    "engineering/code-review"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/architect",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "56ac969d6ab536b2997875d7f0477f2787eba69a13d2adc6186e6c4892710c38",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean 16-line instructions-only skill. No R1-R24 issues. References repo-specific docs/agents/issue-tracker.md, ph-plan, and /arena."
+  }
+ },
+ {
+  "id": "arena",
+  "name": "arena",
+  "description": "Spawn parallel candidates at the same task, pick a base, and graft the strongest parts of the losers into it.",
+  "categories": {
+   "primary": "engineering/architecture",
+   "also": [
+    "engineering/code-review",
+    "engineering/ml-ai"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/arena",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "41d49b409ed208847ac3e65c5775b923ae838d020e1b478c5e746499b169e34b",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only orchestration skill. No R1-R24 issues. Reads optional ~/.claude/ph-build-policy.md if present and writes candidate outputs to /tmp/arena-<slug>/ or git worktrees."
+  }
+ },
+ {
+  "id": "babysit",
+  "name": "babysit",
+  "description": "Watch an open PR — fix failing CI, handle the straightforward review comments, and drive it to a mergeable state. Claude Code analog of Cursor's built-in /babysit. Use after opening a PR when the user wants the agent to shepherd it without re-prompting.",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/devops"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/babysit",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "710d3caa05b2d42d3c44416ef1fde54c14da26fcf1c0c09d2b614755e23d914c",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "needs-changes",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "R21 concern: instructs agent to autonomously commit, push, reply to PR review comments, and mark PRs ready without explicit per-action user confirmation for outward-facing GitHub replies/pushes. Also contains dead relative links to ../dispatch/."
+  }
+ },
+ {
+  "id": "benchmark-checklist",
+  "name": "benchmark checklist",
+  "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.",
+  "categories": {
+   "primary": "engineering/qa",
+   "also": [
+    "engineering/backend",
+    "engineering/code-review"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/benchmark-checklist",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "e08c8b05fc02eaa67a65ea7e21afa5e86e1f4f2fb143eb9e6aee3e4c91ec36c2",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only methodology checklist. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "blast-radius",
+  "name": "blast radius",
+  "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', reviewing a small diff you don't trust, or a brief that asserts something a",
+  "categories": {
+   "primary": "engineering/code-review",
+   "also": [
+    "engineering/architecture",
+    "engineering/qa"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/blast-radius",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "568845e46f8bc4901aae1d98774fc2e695a75cd2862105546472778dd029b9c7",
+   "files": 1,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only code review / impact analysis skill. No R1-R24 issues."
+  }
+ },
+ {
+  "id": "create-formal-verification-skill",
+  "name": "create formal verification skill",
+  "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \\\"model-check this race\\\", \\\"prove this invariant\\\", or when concurrency, retries, s",
+  "categories": {
+   "primary": "engineering/qa",
+   "also": [
+    "engineering/security",
+    "engineering/architecture"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/create-formal-verification-skill",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "14db8018b4cef20f6bbeca8135e58112dad6cd4157b8095b390ec9e50b0d8e5e",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill. Generates a project-local skill inside the current repo (.claude/skills/<area>/SKILL.md), staying within the working folder (no R14)."
+  }
+ },
+ {
+  "id": "create-verification-skill",
+  "name": "create verification skill",
+  "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+  "categories": {
+   "primary": "engineering/qa",
+   "also": [
+    "engineering/fullstack"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/mattlindell/photon-plugins",
+   "path": "plugins/ph-build/skills/create-verification-skill",
+   "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "mattlindell",
+    "url": "https://github.com/mattlindell"
+   }
+  ],
+  "license": "MIT",
+  "stars": 0,
+  "last_pushed": "2026-12-04",
+  "scan": {
+   "content_sha256": "835bcbd480ec07ab7f8a9cf58b926a479d26d44c3e5c2732724ddd97548053f2",
+   "files": 5,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill; generates .claude/skills/verify/ inside the working folder (no R14) and explicitly forbids killing processes by name."
+  }
+ },
+ {
+  "id": "accessibility-pass",
+  "name": "accessibility pass",
+  "description": "Use this skill whenever the user asks to check, review, or fix the accessibility of a PowerPoint deck, Word document, HTML page, or Markdown file, and before handing over any deck or document this agent just generated, so it does not ship with missing alt text, untitled slides, or unreadable colour ",
+  "categories": {
+   "primary": "engineering/frontend",
+   "also": [
+    "product/design",
+    "design/presentations"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/microsoft/cat-agent-skills",
+   "path": "submissions/accessibility-pass",
+   "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+   }
+  ],
+  "license": "MIT",
+  "stars": 128,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "a9f0e7637017e9fb6a63ce182b8ffaa436830421cca51946e1d4ff2484713988",
+   "files": 4,
+   "code_files": 1,
+   "code_lines": 577,
+   "suggested_min_class": "C",
+   "domains": {
+    "github.com": [
+     "metadata.json:7"
+    ],
+    "support.microsoft.com": [
+     "README.md:51"
+    ],
+    "www.w3.org": [
+     "README.md:52"
+    ]
+   },
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "B",
+   "notes": "Python script a11y_check.py (577 lines) is read-only, uses stdlib for HTML/MD, and lazily imports python-pptx/python-docx without auto-installing at runtime (no R11). Note: optional python-pptx and python-docx should be pinned in source.json."
+  }
+ },
+ {
+  "id": "accounting-root-skill",
+  "name": "accounting root skill",
+  "description": "Read this BEFORE building or editing any finance or accounting deliverable. Applies the shared build contract across journal entries, reconciliations, financial reporting, presentations, budgeting and forecasting, and tax preparation. It selects the appropriate workflow and output format, preserves ",
+  "categories": {
+   "primary": "finance/accounting",
+   "also": [
+    "finance/fpa",
+    "finance/audit"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/microsoft/cat-agent-skills",
+   "path": "submissions/accounting-for-cowork/skills/accounting-root-skill",
+   "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+   }
+  ],
+  "license": "MIT",
+  "stars": 128,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "1a73cd3bafee06e46377c5e5276366909a4504aa26132e651576f9a944a6a74f",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill (frontmatter license: MIT). Regulated finance market: passes R23 with explicit disclaimer and requirement for review by qualified financial professionals."
+  }
+ },
+ {
+  "id": "budget-and-forecast",
+  "name": "budget and forecast",
+  "description": "Plans budgets and forecasts from source-system actuals and departmental inputs through consolidated outlooks and leadership decisions. Supports loading actuals into planning templates, establishing baselines, mapping accounts and owners, consolidating P&L, balance-sheet, and cash-flow forecasts, val",
+  "categories": {
+   "primary": "finance/fpa",
+   "also": [
+    "finance/accounting",
+    "business/operations"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/microsoft/cat-agent-skills",
+   "path": "submissions/accounting-for-cowork/skills/budget-and-forecast",
+   "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+   }
+  ],
+  "license": "MIT",
+  "stars": 128,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "8ba8658fe875537dd34f47439168b345f01913956e29688dcb0d8fb5f313452d",
+   "files": 2,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Clean instructions-only skill (frontmatter license: MIT). Regulated finance market: passes R23 with explicit disclaimers and finance/FP&A/leadership review requirement."
+  }
+ },
+ {
+  "id": "financial-presentations",
+  "name": "financial presentations",
+  "description": "Structures accounting presentations that turn detailed data into a clear, decision-ready narrative. Supports quarterly financial reviews, monthly close summaries, strategic budget reviews, AP/AR process documentation, department workload updates, reconciliation-review packs, variance and aging analy",
+  "categories": {
+   "primary": "finance/fpa",
+   "also": [
+    "design/presentations",
+    "finance/accounting"
+   ]
+  },
+  "source": {
+   "url": "https://github.com/microsoft/cat-agent-skills",
+   "path": "submissions/accounting-for-cowork/skills/financial-presentations",
+   "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+   "retrieved": "2026-12-13"
+  },
+  "authors": [
+   {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+   }
+  ],
+  "license": "MIT",
+  "stars": 128,
+  "last_pushed": "2026-12-11",
+  "scan": {
+   "content_sha256": "8b7d2cfb4c0f6e9c5d9c3874fe740198d2d9983010781907d8ff21133194b640",
+   "files": 3,
+   "code_files": 0,
+   "code_lines": 0,
+   "suggested_min_class": "A",
+   "domains": {},
+   "hard_failures": 0
+  },
+  "status": "ready-for-human",
+  "first_pass": {
+   "date": "2026-12-13",
+   "by": "AI first pass (Gemini 4 Hydrogen), not yet signed off by a human",
+   "suggested_risk_class": "A",
+   "notes": "Instructions + reference (frontmatter license: MIT). Regulated finance market: passes R23 with explicit disclaimers in both files requiring review by qualified financial professionals."
+  }
+ }
+]

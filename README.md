@@ -68,12 +68,13 @@ scripts/build_site.py       builds the static site and skill zip bundles
 
 - [x] First 50 candidates found and first-pass reviewed ([batch 001](candidates/batch-001/README.md))
 - [x] Second batch (53 candidates for thin markets) found and reviewed ([batch 002](candidates/batch-002/README.md))
+- [x] Batch 3 (100 candidates across thin markets & 11 collections) found and first-pass reviewed ([batch 003](candidates/batch-003/README.md))
 - [x] First 107 skills signed off by a human and listed
 - [x] Market and role taxonomy (19 markets, 135 roles)
-- [x] First-pass automated scanner (hidden text, injection phrases, risky shell patterns, credential paths, URLs)
-- [ ] Full scanner: add Gitleaks, Semgrep/Bandit and OSV-Scanner (SAFETY.md section 9)
+- [x] First-pass automated scanner (hidden text, injection phrases, risky shell patterns, credential paths, URLs, plus `--osv` / `scripts/check_osv.py` for dependency CVEs)
+- [ ] Full scanner: add Gitleaks and Semgrep/Bandit (SAFETY.md section 9)
 - [x] Sandbox test harness ([sandbox/README.md](sandbox/README.md), SAFETY.md section 10 — script tracing live; agent-behaviour prompt tests pending)
 - [x] Static website with search, skill facts labels, and zip downloads ([site/README.md](site/README.md))
-- [ ] Claude Code plugin marketplace file
+- [x] Claude Code plugin marketplace file ([`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) via `scripts/build_marketplace.py`)
 - [ ] Code of conduct
 - [ ] Second maintainer, so skills with code can get two independent human reviews
