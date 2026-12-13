@@ -27,3 +27,6 @@ __pycache__/
 
 # Built website (python scripts/build_site.py)
 /site/dist/
+
+.vercel
+.env*
