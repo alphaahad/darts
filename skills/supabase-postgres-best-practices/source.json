@@ -1,0 +1,74 @@
+{
+  "id": "supabase-postgres-best-practices",
+  "name": "Supabase Postgres Best Practices",
+  "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/data-eng",
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/supabase/agent-skills",
+    "path": "skills/supabase-postgres-best-practices",
+    "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "supabase",
+      "url": "https://github.com/supabase",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Supabase",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "742470c95d2efccedba7a12b8fbc4f2dc41eb10a1f55edd80a8801e23b086b16",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/supabase-postgres-best-practices/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

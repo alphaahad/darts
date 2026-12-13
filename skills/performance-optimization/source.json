@@ -1,0 +1,74 @@
+{
+  "id": "performance-optimization",
+  "name": "Performance Optimization",
+  "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend",
+      "engineering/fullstack"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/addyosmani/agent-skills",
+    "path": "skills/performance-optimization",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Addy Osmani",
+      "url": "https://github.com/addyosmani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Addy Osmani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "63a83f118a00c66d4a5e03f3f2fb09265994e9612ee767d2fe6a32114cf5545e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/performance-optimization/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

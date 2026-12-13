@@ -1,0 +1,71 @@
+{
+  "id": "expo-app-clip",
+  "name": "Expo App Clip",
+  "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/expo/skills",
+    "path": "plugins/expo/skills/expo-app-clip",
+    "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "expo",
+      "url": "https://github.com/expo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "124f0d72c0fcf4d0973f26677af4c738fbb4ac26de6f6572266307adb99b0ed9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/expo-app-clip/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

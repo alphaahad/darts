@@ -1,0 +1,74 @@
+{
+  "id": "wrangler",
+  "name": "wrangler",
+  "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and...",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/backend",
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cloudflare/skills",
+    "path": "skills/wrangler",
+    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "cloudflare",
+      "url": "https://github.com/cloudflare",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "f375db715dc3625a2e670ed65651a1bdec19a80e8326df73260c032043f24b4b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/wrangler/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

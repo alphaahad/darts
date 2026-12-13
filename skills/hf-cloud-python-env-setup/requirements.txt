@@ -1,0 +1,18 @@
+# Modified by Skilling, 2026-12-14: pinned boto3 and awscli versions per SAFETY.md R11. Original: https://github.com/huggingface/skills/blob/b6c2970abe68217cdca8236c92c1cb82cbb1b0c7/skills/hf-cloud-python-env-setup/requirements.txt
+
+# Core AWS dependencies for SageMaker deployment.
+#
+# Pinned for repeatable, reviewable installs (SAFETY.md R11). Update intentionally
+# after reviewing release notes when newer API surfaces are required.
+#
+# We do NOT depend on the SageMaker Python SDK (sagemaker / sagemaker-core /
+# sagemaker-serve). The deployment scripts call boto3 directly, and image URIs
+# are read from AWS's published catalog page rather than resolved via the SDK.
+# See hf-cloud-python-env-setup SKILL.md ("Why no SageMaker SDK").
+#
+# Add per-deployment extras (huggingface_hub for model inspection, transformers
+# for tokenizer validation) to a deployment-specific requirements file alongside
+# this one. Do not pin versions here unless you have a documented reason.
+
+boto3==1.44.23
+awscli==1.46.3

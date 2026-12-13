@@ -1,0 +1,71 @@
+{
+  "id": "create-react-native-library",
+  "name": "Create React Native Library",
+  "description": "Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views. Use when creating or working on React Native libraries or adding native functionality in an existing app.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/callstackincubator/agent-skills",
+    "path": "skills/create-react-native-library",
+    "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Callstack Incubator",
+      "url": "https://github.com/callstackincubator",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Callstack Incubator",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "6054f2e46c4bcdd0f75a049052cfd18897d2ae8fdc769b015fea2be62c48aabc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/create-react-native-library/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

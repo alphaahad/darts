@@ -1,0 +1,74 @@
+{
+  "id": "huggingface-hf-sandbox",
+  "name": "Hugging Face Sandboxes",
+  "description": "Provision and drive stateful, interactive Linux cloud sandboxes (CPU or GPU) on Hugging Face infrastructure with hf_sandbox_create, hf_sandbox_exec, hf_sandbox_fs_read, hf_sandbox_fs_write and hf_sandbox_terminate: iterative development, running and debugging scripts, exploring mounted Hub datasets and buckets, and multi-step experiments. Use when the user needs a remote shell, a scratch machine, a GPU to try code on, or step-by-step execution with state kept between commands.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/devops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "mcp-skills/review/ptc/hf-sandbox",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "b3a6c2095710549d742db7f3f82951543420e02f9040a7cead088237b581efcd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/huggingface-hf-sandbox/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "skill-writer",
+  "name": "Skill Writer",
+  "description": "Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. Use when asked to \"create a skill\", \"write a skill\", \"synthesize sources into a skill\", \"improve a skill from positive/negative examples\", \"update a skill\", or \"maintain skill docs and registration\". Handles source capture, precision passes, authoring, registration, and validation.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/code-review"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/getsentry/skills",
+    "path": "skills/skill-writer",
+    "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Sentry",
+      "url": "https://github.com/getsentry",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 Functional Software, Inc. dba Sentry",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d48e9f00ab2f98e5fbb2aa8b38a8cad17fe396cefe7a140353bd9fbb9bbcf9a1",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "pyyaml==6.0.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "AI first pass",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/skill-writer/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

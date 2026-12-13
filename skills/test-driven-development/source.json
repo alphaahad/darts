@@ -1,0 +1,72 @@
+{
+  "id": "test-driven-development",
+  "name": "Test Driven Development",
+  "description": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or...",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/fullstack",
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/addyosmani/agent-skills",
+    "path": "skills/test-driven-development",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "addyosmani",
+      "url": "https://github.com/addyosmani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Addy Osmani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2c15a855f72991444254b666ac3a34f6f0b82c7b96bd41ee93deb82e2c85a1ba",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/test-driven-development/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

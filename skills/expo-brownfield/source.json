@@ -1,0 +1,73 @@
+{
+  "id": "expo-brownfield",
+  "name": "Expo Brownfield",
+  "description": "Integrate Expo and React Native into an existing native iOS or Android app. Use for brownfield, embedding a React Native screen in SwiftUI/UIKit or Kotlin, or AAR/XCFramework packaging. Covers isolated and integrated approaches. For building or distributing a purely native app with EAS, use eas-app-stores.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/expo/skills",
+    "path": "plugins/expo/skills/expo-brownfield",
+    "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "expo",
+      "url": "https://github.com/expo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "ec22f7673cb1d8168c1c5433a23f9c938959d671547a46a30be13b83ace374be",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/expo-brownfield/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

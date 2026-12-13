@@ -1,0 +1,74 @@
+{
+  "id": "creating-mermaid-dbt-dag",
+  "name": "Creating Mermaid Dbt Dag",
+  "description": "Generates a Mermaid flowchart diagram of dbt model lineage using MCP tools, manifest.json, or direct code parsing as fallbacks. Use when visualizing dbt model lineage and dependencies as a Mermaid diagram in markdown...",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "data/analyst",
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "path": "skills/dbt-extras/skills/creating-mermaid-dbt-dag",
+    "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "dbt-labs",
+      "url": "https://github.com/dbt-labs",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "4c9bba08509b4288f18dd01d0d64982392a99633096017b99217b6761d659f4c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/creating-mermaid-dbt-dag/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

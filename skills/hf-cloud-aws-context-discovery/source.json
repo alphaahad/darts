@@ -1,0 +1,81 @@
+{
+  "id": "hf-cloud-aws-context-discovery",
+  "name": "AWS Context Discovery",
+  "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work \u2014 deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the r...",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/ml-ai"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "skills/hf-cloud-aws-context-discovery",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "a8c26bdd9872cf565e03ab23768dff71fffe3fd10cc855638a8c58d79d7d914a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.aws/config",
+        "~/.aws/credentials"
+      ],
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_SESSION_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/hf-cloud-aws-context-discovery/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

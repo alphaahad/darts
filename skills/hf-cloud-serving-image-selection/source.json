@@ -1,0 +1,97 @@
+{
+  "id": "hf-cloud-serving-image-selection",
+  "name": "Serving Image Selection",
+  "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen \u2014 including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep L...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/devops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "skills/hf-cloud-serving-image-selection",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "a4798f02698abfbba2ef75919024ff3d0c41ac539b8a05166844978c8a32770e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "docker",
+      "aws-cli"
+    ],
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.aws/config",
+        "~/.aws/credentials"
+      ],
+      "write": "working-folder"
+    },
+    "network": [
+      "amazonaws.com",
+      "public.ecr.aws",
+      "ghcr.io",
+      "aws.github.io",
+      "api.github.com",
+      "raw.githubusercontent.com",
+      "huggingface.co"
+    ],
+    "credentials": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_SESSION_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Mirrors container images into user's AWS ECR repository via mirror_image.py"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/hf-cloud-serving-image-selection/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

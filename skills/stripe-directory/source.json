@@ -1,0 +1,75 @@
+{
+  "id": "stripe-directory",
+  "name": "Stripe Directory",
+  "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find...",
+  "categories": {
+    "primary": "engineering/backend",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/devops",
+      "business/operations"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/stripe/ai",
+    "path": "providers/agent-plugins/plugin/skills/stripe-directory",
+    "commit": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Stripe",
+      "url": "https://github.com/stripe",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2024–2025 Stripe",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "2326652f77fd2b565efcbf3a810486413c034d58c1a462eb792d0d9a46d03e1a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/stripe-directory/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "huggingface-vision-trainer",
+  "name": "Huggingface Vision Trainer",
+  "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models \u2014 MobileNetV3, MobileViT, ResNet, ViT/DINOv3 \u2014 plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "data/scientist"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "skills/huggingface-vision-trainer",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 Hugging Face",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "783687ae6862e7caee471f243ed2913d1ca5e26590f0f73338d3d9d3289f285c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "scripts/dataset_inspector.py",
+      "scripts/estimate_cost.py",
+      "scripts/image_classification_training.py",
+      "scripts/object_detection_training.py",
+      "scripts/sam_segmentation_training.py"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "huggingface.co",
+      "datasets-server.huggingface.co",
+      "pypi.org"
+    ],
+    "credentials": [
+      "HF_TOKEN"
+    ],
+    "installs_packages": [
+      "transformers==5.27.1",
+      "accelerate==1.16.0",
+      "timm==1.0.32",
+      "datasets==5.2.0",
+      "evaluate==0.4.6",
+      "scikit-learn==1.10.0",
+      "torchvision==0.29.2",
+      "albumentations==2.0.8",
+      "torchmetrics==1.9.0",
+      "pycocotools==2.0.11",
+      "monai==1.6.2",
+      "trackio==0.47.0",
+      "huggingface_hub==2.7.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "launches paid HF Jobs compute runs",
+      "pushes trained models to Hugging Face Hub"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/huggingface-vision-trainer/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "expo-migrate-module",
+  "name": "Expo Migrate Module",
+  "description": "Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while preserving its JavaScript and TypeScript contract. Use when converting...",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/expo/skills",
+    "path": "plugins/expo-experiments/skills/expo-migrate-module",
+    "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "expo",
+      "url": "https://github.com/expo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "06b6553e89c242f9fa874a913c600a156e9a375c5472080787f2c20ca3db5567",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/expo-migrate-module/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

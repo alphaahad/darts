@@ -1,0 +1,74 @@
+{
+  "id": "expo-web-to-native",
+  "name": "Expo Web to Native",
+  "description": "Migrate an existing web React app to a native iOS/Android app with Expo. Use when the user wants to turn a website into a mobile app, port a Next.js/Vite/CRA React codebase to React Native, reuse web code on native incrementally, or asks how web idioms (the DOM, CSS, React Router, localStorage, window) map to native. This is the end-to-end migration guide; use the `expo-dom` skill for the DOM-component mechanism itself.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/expo/skills",
+    "path": "plugins/expo/skills/expo-web-to-native",
+    "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Expo",
+      "url": "https://github.com/expo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "a216d1ee71d0b78cd239e1a23295a2636353334b82469442cccf0c01a10ab6a4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/expo-web-to-native/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

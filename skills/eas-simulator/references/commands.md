@@ -1,0 +1,31 @@
+> Modified by Skilling, 2026-12-14: require pre-installed CLIs (npx --no instead of npx --yes ...@latest / bunx). Original: https://github.com/expo/skills/blob/6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f/plugins/expo/skills/eas-simulator/references/commands.md
+
+# Commands at a glance
+
+Query the installed CLI for the complete current flag set before using non-default start
+flags, machine-readable/config output, list filters, or session events:
+
+```bash
+# Replace `start` with the simulator subcommand you are about to run.
+npx --no eas-cli simulator:start --help
+```
+
+The examples below cover the common workflow; they are intentionally not an exhaustive
+copy of the CLI surface. Keep non-obvious behavioral guidance from this skill—especially
+[Session lifetime](../SKILL.md#session-lifetime)—even when constructing the command from `--help`.
+
+| Command | Purpose |
+|---|---|
+| `npx --no eas-cli simulator:availability [--json] [--non-interactive]` | Check access without creating a session. |
+| `npx --no eas-cli simulator:start --platform ios\|android --name "<description>" [flags]` | Create a session; boot the sim + selected interface; write `.env.eas-simulator` by default; print the preview + job-run URLs. **Always pass `--name`**. `--json` does not suppress the dotenv; use `--out-config-type env` when no file should be written (it prints only the controller `export` lines, without `EAS_SIMULATOR_SESSION_ID`, so use `--id` with commands that select the session by ID, including the inspection commands). |
+| `npx --no eas-cli simulator:exec <cmd> [args…]` | Load `.env.eas-simulator`, then run `<cmd>` with that env. The bridge to the controller. |
+| `npx --no eas-cli simulator:get [--id <id>] [--json] [--non-interactive]` | Session status + connection details, including the session name. **Use this to confirm readiness** (see *Operating principles* in [SKILL.md](../SKILL.md#operating-principles)). |
+| `npx --no eas-cli simulator:list [filters] [--limit N] [--after <cursor>] [--json]` | List and paginate project sessions; filter by status, type, platform, name prefix, and tags. |
+| `npx --no eas-cli simulator:events [--id <id>] [--follow\|--json]` | Show recorded activity events; `--follow` watches until the session ends. |
+| `npx --no eas-cli simulator:logs [--id <id>] [--follow\|--json] [--scope user-apps\|all] [--limit N]` | iOS app logs. Live sessions: the newest buffered lines (100 by default, installed apps only by default), or `--follow` to stream; `--scope all` (system logs too) needs `--follow`. Stopped sessions: `--output <path>` downloads the saved `app-logs.ndjson` (first 30 minutes only). See [logs-and-crashes.md](./logs-and-crashes.md). |
+| `npx --no eas-cli simulator:crashes --id <id>` | List iOS crash reports or download a saved `.ips`. Check command availability and see [logs-and-crashes.md](./logs-and-crashes.md). |
+| `npx --no eas-cli simulator:network-requests --id <id>` | Inspect completed requests or save a HAR from an iOS session with capture. Check command availability and see [network-requests.md](./network-requests.md). |
+| `npx --no eas-cli simulator:control [<action> [values…]] [--id <id>] [--output <path>] [--import <file>]` | Run direct actions on an iOS session (any session type, private links are fine), such as `screenshot.capture`, `app.launch`, `app.openUrl`, `app.install`, `appearance.set`, `location.set`, or `tap`. See [simulator-actions.md](./simulator-actions.md). |
+| `npx --no eas-cli simulator:stop [--id <id>] [--json] [--non-interactive]` | Stop a session (idempotent). |
+
+`sim:` is a short alias for the `simulator:` topic (for example, `eas sim:start`). This skill uses the full name.

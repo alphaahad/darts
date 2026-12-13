@@ -1,0 +1,71 @@
+{
+  "id": "react-navigation",
+  "name": "React Navigation",
+  "description": "Provides React Navigation UI patterns for stacks, tabs, drawers etc. Use when building navigation UIs with React Navigation, configuring headers, bottom sheets or handling safe areas and insets.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/callstackincubator/agent-skills",
+    "path": "skills/react-navigation",
+    "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "callstackincubator",
+      "url": "https://github.com/callstackincubator",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Callstack Incubator",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5a319debfe20a2a715ef4bf837ef41cc95a0b53454d6029084701516196cf2b0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/react-navigation/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

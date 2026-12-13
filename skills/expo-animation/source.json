@@ -1,0 +1,74 @@
+{
+  "id": "expo-animation",
+  "name": "Expo Animation",
+  "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which thread it runs on, which properties, spring or timing, how the gesture...",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "design/motion",
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/expo/skills",
+    "path": "plugins/expo/skills/expo-animation",
+    "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "expo",
+      "url": "https://github.com/expo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Emil Kowalski",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "c7e2bd7180b8576aab858b9563bb9b64a789a1118911bafa5798c6b877f3df01",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/expo-animation/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

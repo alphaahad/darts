@@ -1,0 +1,74 @@
+{
+  "id": "huggingface-gradio",
+  "name": "Gradio",
+  "description": "Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "skills/huggingface-gradio",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "2a8bd80e2cc97e7c79bad23328b1621def54ff91b2deb41eed089ef3c1cacca9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/huggingface-gradio/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

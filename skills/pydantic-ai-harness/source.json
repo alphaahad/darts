@@ -1,0 +1,73 @@
+{
+  "id": "pydantic-ai-harness",
+  "name": "Pydantic Ai Harness",
+  "description": "Extend Pydantic AI agents with capabilities from pydantic-ai-harness -- the Coder coding agent, file and shell tools in local or sandboxed workspaces (Modal, E2B, Sprites, smolvm), Code Mode, sub-agents and planning,...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pydantic/skills",
+    "path": "plugins/pydantic-ai-harness/skills/pydantic-ai-harness",
+    "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Pydantic Services Inc. and individual contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "9d71c13727ad9ca561c30346daf42fe51cc02af0f02c2efd506ba59344d84931",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/pydantic-ai-harness/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

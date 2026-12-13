@@ -1,0 +1,77 @@
+{
+  "id": "skill-scanner",
+  "name": "Skill Scanner",
+  "description": "Scan agent skills for security issues. Use when asked to \"scan a skill\",",
+  "categories": {
+    "primary": "engineering/security",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/ml-ai"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/getsentry/skills",
+    "path": "skills/skill-scanner",
+    "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Sentry",
+      "url": "https://github.com/getsentry",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 Functional Software, Inc. dba Sentry",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "203e4cd5d9fd1c9077d270b30f2d844035aa09da02826e65f352b256de703f1c",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "pyyaml==6.0.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "AI first pass",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/skill-scanner/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

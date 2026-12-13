@@ -1,0 +1,75 @@
+{
+  "id": "upgrading-react-native",
+  "name": "Upgrading React Native",
+  "description": "Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and Android configuration, resolving CocoaPods and Gradle changes, and handling breaking API updates. Use when upgrading React Native, bumping RN version, updating from RN 0.x to 0.y, or migrating Expo SDK alongside a React Native upgrade.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/callstackincubator/agent-skills",
+    "path": "skills/upgrading-react-native",
+    "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Callstack Incubator",
+      "url": "https://github.com/callstackincubator",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Callstack Incubator",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "60fb86ce10542d897972cabb6fcd98bf0f7823a6e359caa2435920112f2dd022",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "raw.githubusercontent.com",
+      "registry.npmjs.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "AI first pass",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/upgrading-react-native/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

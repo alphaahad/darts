@@ -1,0 +1,95 @@
+{
+  "id": "hf-cloud-sagemaker-production-defaults",
+  "name": "SageMaker Production Defaults",
+  "description": "Create a SageMaker endpoint (real-time, real-time scale-to-zero, or async) with autoscaling, CloudWatch alarms, and tagging enabled by default. Use this skill whenever about to create a SageMaker endpoint, write deployment code that calls `create_endpoint`, or finalize a deployment after the image URI and IAM role are known. Provides deploy.py for real-time endpoints, deploy_ic.py for real-time endpoints that scale to zero instances via inference components, and deploy_async.py for async endp...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/devops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "skills/hf-cloud-sagemaker-production-defaults",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "9ee5cfb88f3275f27b0258657af8738dc3ea8673d7749139ac1e7a41b7b656af",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "aws-cli"
+    ],
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.aws/config",
+        "~/.aws/credentials"
+      ],
+      "write": "working-folder"
+    },
+    "network": [
+      "sagemaker.amazonaws.com",
+      "sts.amazonaws.com",
+      "monitoring.amazonaws.com",
+      "application-autoscaling.amazonaws.com",
+      "logs.amazonaws.com"
+    ],
+    "credentials": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_SESSION_TOKEN",
+      "HF_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Deploys billable SageMaker endpoints (deploy.py, deploy_ic.py, deploy_async.py) and deletes endpoints/resources (teardown.py) with explicit user confirmation"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/hf-cloud-sagemaker-production-defaults/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

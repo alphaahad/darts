@@ -1,0 +1,74 @@
+{
+  "id": "logfire-query",
+  "name": "Logfire Query",
+  "description": "Query and analyze Logfire telemetry data \u2014 traces, logs, spans, metrics, summaries, and SQL results. Use this skill when the user asks to \"query logfire\", \"search traces\", \"find logs\", \"query data\", \"search spans\",...",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "data/analyst",
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pydantic/skills",
+    "path": "plugins/logfire/skills/logfire-query",
+    "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Pydantic Services Inc. and individual contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "9a997afc48b631d4886638f06af1abbcb8f8caab51ea2ca2bb0b0c7f44220017",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/logfire-query/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

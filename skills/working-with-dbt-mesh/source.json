@@ -1,0 +1,74 @@
+{
+  "id": "working-with-dbt-mesh",
+  "name": "Working With Dbt Mesh",
+  "description": "Use when changing a dbt model in a way that could break its consumers \u2014 renaming, removing, or retyping a column, or changing a model that downstream models, exposures, dashboards, or BI tools depend on \u2014 to judge...",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "engineering/architecture",
+      "data/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "path": "skills/dbt/skills/working-with-dbt-mesh",
+    "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "dbt-labs",
+      "url": "https://github.com/dbt-labs",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "0834b545094c30ab8b992ed30ad5374eae100b6ca3a969743107e66dd8267959",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/working-with-dbt-mesh/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

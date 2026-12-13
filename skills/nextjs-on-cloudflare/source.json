@@ -1,0 +1,74 @@
+{
+  "id": "nextjs-on-cloudflare",
+  "name": "Nextjs On Cloudflare",
+  "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up...",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/frontend",
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cloudflare/skills",
+    "path": "skills/nextjs-on-cloudflare",
+    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "cloudflare",
+      "url": "https://github.com/cloudflare",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "22256c093abb1eb38b4a716e667907c670a4cbe5bf7d4de3ada9f5f8974346d9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/nextjs-on-cloudflare/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

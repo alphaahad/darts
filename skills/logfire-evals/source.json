@@ -1,0 +1,73 @@
+{
+  "id": "logfire-evals",
+  "name": "Logfire Evals",
+  "description": "Run offline Python (`pydantic_evals`) or Node.js (`logfire/evals`) evaluations and review them in Logfire. Also redirect existing Braintrust `Eval()` suites. Use for eval setup, test datasets, AI scoring, agent...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pydantic/skills",
+    "path": "plugins/logfire/skills/logfire-evals",
+    "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Pydantic Services Inc. and individual contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "a56a1b5890a0fa64c815b083e45f30725dd06e47a2ee7205f5aa475a23ff22f2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/logfire-evals/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "shipping-and-launch",
+  "name": "Shipping and Launch",
+  "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack",
+      "product/ops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/addyosmani/agent-skills",
+    "path": "skills/shipping-and-launch",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Addy Osmani",
+      "url": "https://github.com/addyosmani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Addy Osmani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "db4e9090338c2c0843d1811cd9d904198158015a10d4aec571b4a8aa3e27ee67",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/shipping-and-launch/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

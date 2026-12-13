@@ -1,0 +1,73 @@
+{
+  "id": "agents-sdk",
+  "name": "Agents Sdk",
+  "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cloudflare/skills",
+    "path": "skills/agents-sdk",
+    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "cloudflare",
+      "url": "https://github.com/cloudflare",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "7f3d20f1a346194b7006a72dbd4da8b2414ebd186249c618ffcb64a79c741f1d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/agents-sdk/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

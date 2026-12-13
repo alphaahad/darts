@@ -1,0 +1,74 @@
+{
+  "id": "prisma-compute",
+  "name": "Prisma Compute",
+  "description": "Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use whenever the user mentions Prisma Compute, deploying or hosting a Prisma app, `prisma deploy`, `prisma dev module.ts`, Prisma Composer apps...",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/backend",
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/prisma/skills",
+    "path": "prisma-compute",
+    "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "prisma",
+      "url": "https://github.com/prisma",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Prisma",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "f328f8acb0bbbb124882345a9fa5f28c5279d2e6564bec6fa516d146aaa722aa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/prisma-compute/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+  "name": "Migrating Vercel Ai Sdk And Eve To Pydantic Ai",
+  "description": "Migrate TypeScript Vercel AI SDK or Eve applications to Python with Pydantic AI and, only when needed, Pydantic AI Harness. Use when source code imports `ai`, `@ai-sdk/*`, or `eve`, or relies on `generateText`,...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/backend",
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pydantic/skills",
+    "path": "plugins/ai/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+    "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Pydantic Services Inc. and individual contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "40fb7289032047826d7ff18ffd5309bc6282acef42ec9eea43822a94eed59c98",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

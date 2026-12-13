@@ -1,0 +1,71 @@
+{
+  "id": "django-perf-review",
+  "name": "Django Perf Review",
+  "description": "Django performance code review. Use when asked to \"review Django performance\", \"find N+1 queries\", \"optimize Django\", \"check queryset performance\", \"database performance\", \"Django ORM issues\", or audit Django code...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/getsentry/skills",
+    "path": "skills/django-perf-review",
+    "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "getsentry",
+      "url": "https://github.com/getsentry",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e7b65f62cda6eefa3fc767b3e7ea596b097922f7f091273c1770fbf83569837e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/django-perf-review/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

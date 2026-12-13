@@ -1,0 +1,74 @@
+{
+  "id": "cloudflare-one",
+  "name": "Cloudflare One",
+  "description": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. Also use when an agent, script, crawler, or other...",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/devops",
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cloudflare/skills",
+    "path": "skills/cloudflare-one",
+    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "cloudflare",
+      "url": "https://github.com/cloudflare",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "927421fdbc3100909214e746879f07a6bc3ff9903d1fe0133fe20f730bcdf0cc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/cloudflare-one/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

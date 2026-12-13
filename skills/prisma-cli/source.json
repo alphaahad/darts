@@ -1,0 +1,74 @@
+{
+  "id": "prisma-cli",
+  "name": "Prisma Cli",
+  "description": "Prisma ORM 7 CLI reference for existing Prisma 7 applications or explicitly selected Prisma 7 workflows. Covers prisma init, generate, migrate, db, dev, studio, and mcp. For setup, connection repair, or Prisma 8, use...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fullstack",
+      "engineering/data-eng"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/prisma/skills",
+    "path": "prisma-cli",
+    "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "prisma",
+      "url": "https://github.com/prisma",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Prisma",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "048d200022a039bac3722e49b4a0587e2d62ac08f7b9c00dae539973fdcce5c9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/prisma-cli/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

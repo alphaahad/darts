@@ -1,0 +1,74 @@
+{
+  "id": "prisma-orm-setup",
+  "name": "Prisma Orm Setup",
+  "description": "Set up Prisma ORM in an application, connect its database, or troubleshoot the connection of an existing Prisma 6, 7, or 8 app, including a `DATABASE_URL` that is missing, a placeholder, or unreachable. Defaults new...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fullstack",
+      "engineering/data-eng"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/prisma/skills",
+    "path": "prisma-orm-setup",
+    "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "prisma",
+      "url": "https://github.com/prisma",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Prisma",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "9b6efa0b56cce34e21f54ac464abb4b4ea7f9f06d5322c85602020abb6ef975f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/prisma-orm-setup/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

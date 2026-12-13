@@ -1,0 +1,75 @@
+{
+  "id": "stripe-projects",
+  "name": "Stripe Projects",
+  "description": "Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\", \"add a vector DB\", \"get me an API key for X\", \"get credentials for X\", \"sign up for a service\", \"set up monitoring\", \"show me the catalog\", \"what can I provision\", \"browse providers\", \"add an LLM provider\", \"configure model provider\", \"add email sending\", \"set...",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack",
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/stripe/ai",
+    "path": "providers/agent-plugins/plugin/skills/stripe-projects",
+    "commit": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Stripe",
+      "url": "https://github.com/stripe",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2024–2025 Stripe",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "959bc1ea5a553feeddf076dd7e5212f7be70c688dd234d99094b2dfebee31d74",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/stripe-projects/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

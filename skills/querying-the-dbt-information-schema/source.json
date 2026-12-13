@@ -1,0 +1,73 @@
+{
+  "id": "querying-the-dbt-information-schema",
+  "name": "Querying The Dbt Information Schema",
+  "description": "Use when answering questions about a dbt v2 project's own metadata \u2014 which models, sources, tests, columns, configs, tags, packages or lineage exist, what is untested or undocumented, what depends on what, how long...",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "path": "skills/dbt/skills/querying-the-dbt-information-schema",
+    "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "dbt-labs",
+      "url": "https://github.com/dbt-labs",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "682335484a27e8f9d3ddf68403f0f7649a29f4c325b9d03b426c4d508f3dbc5d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/querying-the-dbt-information-schema/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

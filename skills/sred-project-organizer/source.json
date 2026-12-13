@@ -1,0 +1,73 @@
+{
+  "id": "sred-project-organizer",
+  "name": "SR&ED Project Organizer",
+  "description": "Take a list of projects and their related documentation, and organize them into the SRED format for submission.",
+  "categories": {
+    "primary": "finance/tax",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/project-management",
+      "engineering/eng-management"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/getsentry/skills",
+    "path": "skills/sred-project-organizer",
+    "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Sentry",
+      "url": "https://github.com/getsentry",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 Functional Software, Inc. dba Sentry",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "88f3f5264d646440ed679a58df42a15a47cb052abb75a47cd13fef19b34e8055",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "AI first pass"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/sred-project-organizer/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

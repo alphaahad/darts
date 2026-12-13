@@ -1,0 +1,76 @@
+{
+  "id": "cf-cli",
+  "name": "Cloudflare CLI (cf)",
+  "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cloudflare/skills",
+    "path": "skills/cf-cli",
+    "commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Cloudflare",
+      "url": "https://github.com/cloudflare",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "531c9c60c175539d86e25e32b10344a020ad64cebe09684787f576599c6247e9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/cf-cli/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

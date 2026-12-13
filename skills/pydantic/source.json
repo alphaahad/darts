@@ -1,0 +1,74 @@
+{
+  "id": "pydantic",
+  "name": "pydantic",
+  "description": "Pydantic is a Python data validation and serialization library, based on type hints. Use this skill whenever you need to do relatively complex data modeling using Pydantic, e.g. when adding constraints, defining a...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/data-eng",
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pydantic/skills",
+    "path": "plugins/pydantic/skills/pydantic",
+    "commit": "06d0f39341721a983bd6ac931e3629d2006ed70d",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "pydantic",
+      "url": "https://github.com/pydantic",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Pydantic Services Inc. and individual contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "aaaab8d5d3dc64137303ffe4bcbb4532255d6faaa49a9929fa15525e02fe7e09",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/pydantic/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

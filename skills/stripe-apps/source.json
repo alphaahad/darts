@@ -1,0 +1,75 @@
+{
+  "id": "stripe-apps",
+  "name": "Stripe Apps",
+  "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, script extensions, extension interfaces, custom workflow actions, and apps that authenticate to Stripe or react to events. Also use when deciding whether a Stripe extension can support the user's billing or workflow requirements.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend",
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/stripe/ai",
+    "path": "providers/agent-plugins/plugin/skills/stripe-apps",
+    "commit": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Stripe",
+      "url": "https://github.com/stripe",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2024–2025 Stripe",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "323a917b770dee0d9e41b9b2c6a7abe61aed7a0e0756e0792ff3cde1d6a9b7f0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/stripe-apps/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

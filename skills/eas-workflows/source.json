@@ -1,0 +1,86 @@
+{
+  "id": "eas-workflows",
+  "name": "Eas Workflows",
+  "description": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/mobile"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/expo/skills",
+    "path": "plugins/expo/skills/eas-workflows",
+    "commit": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "expo",
+      "url": "https://github.com/expo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-present 650 Industries, Inc. (aka Expo)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "8d4b87f2f2e90aae587e5acaaeff89c7b66109c4ada3ea5c1d1f91b8ac46487e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "scripts/fetch.js"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "working-folder",
+        "os.tmpdir()"
+      ]
+    },
+    "network": [
+      "api.expo.dev",
+      "raw.githubusercontent.com"
+    ],
+    "credentials": [
+      "EXPO_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "triggers paid EAS Workflow CI/CD runs"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/eas-workflows/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

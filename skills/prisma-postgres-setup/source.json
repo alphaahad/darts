@@ -1,0 +1,74 @@
+{
+  "id": "prisma-postgres-setup",
+  "name": "Prisma Postgres Setup",
+  "description": "Obtain or reuse a Prisma Postgres database and connect an application. Use when the user needs a database and has none configured (\"I need a database\", \"add a Postgres database\", \"set up a database for this app\"), is...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fullstack",
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/prisma/skills",
+    "path": "prisma-postgres-setup",
+    "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "prisma",
+      "url": "https://github.com/prisma",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Prisma",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "b0085508538cbe6998e9cae7b01d9fff7edce0fe0893e3e97413ad30fb8c4ae4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/prisma-postgres-setup/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

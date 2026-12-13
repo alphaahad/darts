@@ -1,0 +1,92 @@
+{
+  "id": "hf-cloud-sagemaker-iam-preflight",
+  "name": "SageMaker IAM Preflight",
+  "description": "Ensure a usable SageMaker execution role exists before deploying or training. Use this skill whenever about to create a SageMaker endpoint, model, training job, or any resource that requires an execution role. Use it especially when the user has not provided a role ARN explicitly, when scripts are about to call `iam:CreateRole`, or when an AccessDenied error mentions an IAM action. Never blindly call `iam:CreateRole` \u2014 always check for existing roles first. This skill prevents the most common...",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/security",
+      "engineering/ml-ai"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/huggingface/skills",
+    "path": "skills/hf-cloud-sagemaker-iam-preflight",
+    "commit": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "huggingface",
+      "url": "https://github.com/huggingface",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "3f496db0794646930085ebcaf1ae9fa19f2b2dd559312ae566ea8063a52d8ccf",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "aws-cli"
+    ],
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.aws/config",
+        "~/.aws/credentials"
+      ],
+      "write": "none"
+    },
+    "network": [
+      "iam.amazonaws.com",
+      "sts.amazonaws.com"
+    ],
+    "credentials": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_SESSION_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Creates IAM roles and attaches inline policies via create_role.py (requires explicit user confirmation)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/hf-cloud-sagemaker-iam-preflight/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

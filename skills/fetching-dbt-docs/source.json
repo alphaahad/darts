@@ -1,0 +1,80 @@
+{
+  "id": "fetching-dbt-docs",
+  "name": "Fetching Dbt Docs",
+  "description": "Retrieves and searches dbt documentation pages in LLM-friendly markdown format. Use when fetching dbt documentation, looking up dbt features, or answering questions about dbt Cloud, dbt Core, or the dbt Semantic Layer.",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "path": "skills/dbt/skills/fetching-dbt-docs",
+    "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "dbt-labs",
+      "url": "https://github.com/dbt-labs",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "9fe2a6057158209e4c1279c4ba748957a7f1faafa280dac11933d64802ff4969",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "~/.cache/dbt-docs"
+      ]
+    },
+    "network": [
+      "docs.getdbt.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/fetching-dbt-docs/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

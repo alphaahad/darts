@@ -1,0 +1,74 @@
+{
+  "id": "troubleshooting-dbt-job-errors",
+  "name": "Troubleshooting Dbt Job Errors",
+  "description": "Diagnoses dbt Cloud/platform job failures by analyzing run logs, querying the Admin API, reviewing git history, and investigating data issues. Use when a dbt Cloud/platform job fails and you need to diagnose the root...",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "engineering/devops",
+      "data/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "path": "skills/dbt/skills/troubleshooting-dbt-job-errors",
+    "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "dbt-labs",
+      "url": "https://github.com/dbt-labs",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "a878e8ae210dfbfbf43ecceebe9e681ec8c0510d8dd6f9836a9b91d64e1747b5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/troubleshooting-dbt-job-errors/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "assess-react-native-migration",
+  "name": "Assess React Native Migration",
+  "description": "Assesses whether and how an existing mobile product should migrate to React Native. Use when auditing one or more product repositories for migration readiness, including products whose iOS, Android, and other clients...",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/architecture",
+      "engineering/eng-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/callstackincubator/agent-skills",
+    "path": "skills/assess-react-native-migration",
+    "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "callstackincubator",
+      "url": "https://github.com/callstackincubator",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Callstack Incubator",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "50bb93ac272f5277f778280be050fe88462e83e65d1bb01be2140c03e5edf8bc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/assess-react-native-migration/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

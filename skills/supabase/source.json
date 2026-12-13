@@ -1,0 +1,75 @@
+{
+  "id": "supabase",
+  "name": "supabase",
+  "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr)...",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fullstack",
+      "engineering/data-eng",
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/supabase/agent-skills",
+    "path": "skills/supabase",
+    "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "supabase",
+      "url": "https://github.com/supabase",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Supabase",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "90000b98cad804f46881a06a8a25a06c82c65648c24a236cce60954f5679a13d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/supabase/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

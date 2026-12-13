@@ -1,0 +1,80 @@
+{
+  "id": "upgrading-dbt",
+  "name": "Upgrading dbt",
+  "description": "Use when a user wants to upgrade, update, or migrate a dbt project to the latest version \u2014 e.g. \"upgrade my dbt project,\" \"migrate this off dbt 1.5,\" \"get this project running on the latest dbt,\" \"bump the dbt version.\" Upgrades a dbt v1 project (on 1.3, 1.4, 1.5, 1.6, or 1.7) all the way to 1.12, applying the required breaking, behavior, and deprecated changes from a data-driven issue corpus. Inputs \u2014 starting_version (the project's current dbt minor, one of 1.3/1.4/1.5/1.6/1.7) and adapter_...",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "data/analyst"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/dbt-labs/dbt-agent-skills",
+    "path": "skills/dbt-migration/skills/upgrading-dbt",
+    "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "dbt Labs",
+      "url": "https://github.com/dbt-labs",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 dbt Labs",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "715c43bf350f652a541045d1dca9168ea400b49319915ae0f2a733ca2c3f5ae4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "pyyaml==6.0.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "AI first pass",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/upgrading-dbt/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "react-native-tv-best-practices",
+  "name": "React Native Tv Best Practices",
+  "description": "Reviews React Native TV apps for focus/D-pad navigation, 10-foot UI layout, TV playback/DRM integration, low-memory TV performance, and TV accessibility. Use when building, debugging, or reviewing react-native-tvos,...",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/callstackincubator/agent-skills",
+    "path": "skills/react-native-tv-best-practices",
+    "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "callstackincubator",
+      "url": "https://github.com/callstackincubator",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Callstack Incubator",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e76f5b70592bd18b9aac07f7bf35d0cbec3f80ccbe49007fac43dfe7e8cdd1e9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/react-native-tv-best-practices/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

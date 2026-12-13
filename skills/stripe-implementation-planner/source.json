@@ -1,0 +1,74 @@
+{
+  "id": "stripe-implementation-planner",
+  "name": "Stripe Implementation Planner",
+  "description": ">-",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "engineering/backend",
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/stripe/ai",
+    "path": "providers/agent-plugins/plugin/skills/stripe-implementation-planner",
+    "commit": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "stripe",
+      "url": "https://github.com/stripe",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2024\u20132025 Stripe",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "31a74dabb86d36771f412e9468dc4dff5f9c3d7a97066989d779202e6f2f7a0d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/stripe-implementation-planner/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
