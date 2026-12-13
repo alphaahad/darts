@@ -1,0 +1,75 @@
+{
+  "id": "component-spec",
+  "name": "Component Spec",
+  "description": "Read a component or token layer from the GOV.BB Pattern Library in Figma and write an accurate, human-readable spec – anatomy, states, properties, and the tokens each part is bound to. Use when documenting what the design system actually contains, before building or reviewing against it. Triggers on",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "engineering/frontend",
+      "public/government"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/component-spec",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "govtech-bb",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "407aa62ceeee3bb1ec50b8fbed147e6eaf2cf4c3c2f526ce0cc61a6f5c72407b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/component-spec/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

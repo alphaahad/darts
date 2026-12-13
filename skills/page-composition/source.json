@@ -1,0 +1,74 @@
+{
+  "id": "page-composition",
+  "name": "Page Composition",
+  "description": "Assemble a page or a flow in Figma from GOV.BB design system components – linked instances only, never detached – placed in the right information-architecture order. Use when building a page, a service flow, or a service-page draft from the Pattern Library. Triggers on \"compose a page\", \"build this",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "engineering/frontend",
+      "public/government"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/page-composition",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "govtech-bb",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "393e90772a96d3a4c20acfeb362bf4a60d0f8b43dba463a4bec023e04698a6be",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/page-composition/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

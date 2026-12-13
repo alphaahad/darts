@@ -1,0 +1,76 @@
+{
+  "id": "doc-coauthoring",
+  "name": "Doc Coauthoring",
+  "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "product/pm",
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/skills",
+    "path": "skills/doc-coauthoring",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "fd8325cb199c45d53792e9fbc144d72832900c77aa31bc3b781099d5cbe81266",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/doc-coauthoring/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

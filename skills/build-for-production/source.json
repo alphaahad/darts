@@ -1,0 +1,73 @@
+{
+  "id": "build-for-production",
+  "name": "Build For Production",
+  "description": "Take a validated prototype iteration and produce a production-ready front-end – per-page HTML files, the published GovBB stylesheet linked (not inlined), the assumptions panel and mock markers stripped, plus a comprehensive test suite (E2E regression, accessibility, security, load). Use when an alph",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/qa",
+      "public/government"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/build-for-production",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "govtech-bb",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "3c829fa6ff8a0f8ec9a5836e7519ab089367a19a8ab6191e421d89d603dcd037",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/build-for-production/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

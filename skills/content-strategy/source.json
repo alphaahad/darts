@@ -1,0 +1,75 @@
+{
+  "id": "content-strategy",
+  "name": "Content Strategy",
+  "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, s",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "marketing/seo",
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/content-strategy",
+    "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "99b9123947a8fe4c458e8288e395a2d3f3373e74cbcd3f0a47ede23d48c0ab92",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/content-strategy/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

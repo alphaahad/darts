@@ -1,0 +1,75 @@
+{
+  "id": "actuary",
+  "name": "Actuary",
+  "description": "Use when a task needs the judgment of an Actuary — estimating unpaid claim reserves with chain-ladder or Bornhuetter-Ferguson methods, building or reviewing a rate indication from loss experience, applying credibility weighting to thin or volatile data, drafting a statement of actuarial opinion, or",
+  "categories": {
+    "primary": "finance/insurance",
+    "also": [
+      "data/statistics",
+      "finance/audit"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wonsukchoi/domain-experts",
+    "path": "roles/actuary",
+    "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "wonsukchoi",
+      "url": "https://github.com/wonsukchoi",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Wonsuk Choi and Domain Experts contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "37c8d8bf14b6b4fce06bff1f463b988709833baed7910d0cce243bf99b116d00",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/actuary/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "instrument-data-to-allotrope",
+  "name": "Instrument Data To Allotrope",
+  "description": "Convert laboratory instrument output files (PDF, CSV, Excel, TXT) to Allotrope Simple Model (ASM) JSON format or flattened 2D CSV. Use this skill when scientists need to standardize instrument data for LIMS systems, data lakes, or downstream analysis. Supports auto-detection of instrument types. Out",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "health/life-sciences",
+      "engineering/data-eng"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "bio-research/skills/instrument-data-to-allotrope",
+    "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE.txt",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "5f135f65868329383ec42808e407464d184133228d2beabb5817a589bb6d3069",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/instrument-data-to-allotrope/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ad-campaign-launch-track",
+  "name": "Ad Campaign Launch Track",
+  "description": "Launches a paid ad campaign in gated steps (brief, audiences, creative, tracking QA, launch settings and a seven-day review), pausing for approval between steps. Use to launch a campaign end to end.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hermes-hq/hodios-dist",
+    "path": "native/codex/.agents/skills/ad-campaign-launch-track",
+    "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "hermes-hq",
+      "url": "https://github.com/hermes-hq",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "eb6a8af0b198e287808e1e635397c60c8f8bfba90b2d72aa25751db9d8bc3dff",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/ad-campaign-launch-track/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

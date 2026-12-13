@@ -1,0 +1,73 @@
+{
+  "id": "copy-editing",
+  "name": "Copy Editing",
+  "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A r",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "media/editing",
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/copy-editing",
+    "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "coreyhaines31",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7822f514d0a1b259af6c282e1b6e8791b9ac5619d05f445727d9798fc5365f4b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/copy-editing/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sales-engineer",
+  "name": "Sales Engineer",
+  "description": "Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. Runs rfp_response_analyzer.py, competitive_matrix_builder.py and poc_planner.py.",
+  "categories": {
+    "primary": "sales/ae",
+    "also": [
+      "sales/partnerships",
+      "engineering/fde"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "business-growth/skills/sales-engineer",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Alireza Rezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "dbb3472bf175215647ce41d234e97258925cc5eeefd9d87b0c48ed555b2cf2a6",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/sales-engineer/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "accept-job-offer-in-writing",
+  "name": "Accept Job Offer In Writing",
+  "description": "Writes a job offer acceptance that confirms the agreed title, pay, start date and conditions, and asks about open points before signing. Use when you are ready to say yes to an offer.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hermes-hq/hodios-dist",
+    "path": "native/codex/.agents/skills/accept-job-offer-in-writing",
+    "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "hermes-hq",
+      "url": "https://github.com/hermes-hq",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1c7e4b966f44fd3b069b17a3f62c66dbf5d85fa2253ecef56cb94e1b14725ff9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/accept-job-offer-in-writing/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

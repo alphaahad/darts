@@ -1,0 +1,72 @@
+{
+  "id": "architect",
+  "name": "Architect",
+  "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mattlindell/photon-plugins",
+    "path": "plugins/ph-build/skills/architect",
+    "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "mattlindell",
+      "url": "https://github.com/mattlindell",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "56ac969d6ab536b2997875d7f0477f2787eba69a13d2adc6186e6c4892710c38",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/architect/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

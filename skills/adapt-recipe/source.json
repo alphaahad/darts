@@ -1,0 +1,72 @@
+{
+  "id": "adapt-recipe",
+  "name": "Adapt Recipe",
+  "description": "Adapts a recipe for servings, diets, allergies or equipment, rewrites it in full and explains how each change affects taste, texture and timing. Use when a recipe does not fit as written.",
+  "categories": {
+    "primary": "everyday/food",
+    "also": [
+      "services/food-service"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hermes-hq/hodios-dist",
+    "path": "native/codex/.agents/skills/adapt-recipe",
+    "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "hermes-hq",
+      "url": "https://github.com/hermes-hq",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "399a5c21767313814eea93212e0f21bc94044426dfd3d6b16af5f540357d0c40",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/adapt-recipe/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

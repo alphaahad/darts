@@ -1,0 +1,73 @@
+{
+  "id": "journey-map",
+  "name": "Journey Map",
+  "description": "Produce a user journey map – current state or future state – showing what a citizen does, thinks, and feels step by step, across every channel, with the evidence behind each step. Canonical output is Markdown; optionally renders a single-file HTML visual in the GovBB style. Use in discovery for the",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "product/design",
+      "public/government"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/journey-map",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "govtech-bb",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "80b6468ae9e97e48b34aac777b40946a3bc3cd8b2c7f1db80f2ed62f70bbf96c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/journey-map/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

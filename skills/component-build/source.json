@@ -1,0 +1,75 @@
+{
+  "id": "component-build",
+  "name": "Component Build",
+  "description": "Create a new component in the GOV.BB Pattern Library in Figma from the design system's tokens – bound to real semantic and component tokens and the current text styles, never raw values or legacy styles. Always proposes a build plan and waits for sign-off before it writes. Use when a component is co",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/graphic",
+      "public/government"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/component-build",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "govtech-bb",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "21e48aa53be8afcf2c6aad3afc78e15a0e2011d97375dcd6cc816efb5a685091",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/component-build/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

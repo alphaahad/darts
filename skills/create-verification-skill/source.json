@@ -1,0 +1,72 @@
+{
+  "id": "create-verification-skill",
+  "name": "Create Verification Skill",
+  "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mattlindell/photon-plugins",
+    "path": "plugins/ph-build/skills/create-verification-skill",
+    "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "mattlindell",
+      "url": "https://github.com/mattlindell",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "835bcbd480ec07ab7f8a9cf58b926a479d26d44c3e5c2732724ddd97548053f2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/create-verification-skill/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

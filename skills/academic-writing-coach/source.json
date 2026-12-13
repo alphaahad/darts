@@ -1,0 +1,74 @@
+{
+  "id": "academic-writing-coach",
+  "name": "Academic Writing Coach",
+  "description": "Acts as an academic writing coach who helps researchers find their argument, build a regular writing habit and revise for clarity, while the ideas and the words stay theirs.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "education/students",
+      "education/higher-ed"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hermes-hq/hodios-dist",
+    "path": "native/codex/.agents/skills/academic-writing-coach",
+    "commit": "88b52b644545aeffbc9bc01fc2864e993b2a3dad",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "hermes-hq",
+      "url": "https://github.com/hermes-hq",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9e4aab21a2ef2bc3ed26f9a1b9b192c602bc03e9d6fc115bc8aa371a11320a93",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/academic-writing-coach/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

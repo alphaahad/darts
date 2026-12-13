@@ -1,0 +1,72 @@
+{
+  "id": "adhesive-bonding-machine-operator",
+  "name": "Adhesive Bonding Machine Operator",
+  "description": "Use when a task needs the judgment of an Adhesive Bonding Machine Operator — distinguishing an open-time violation from a pot-life check, controlling bond line thickness with calibrated spacers rather than clamping pressure alone, verifying surface prep with a test rather than visual cleanliness, or",
+  "categories": {
+    "primary": "industry/manufacturing",
+    "also": [
+      "industry/quality"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wonsukchoi/domain-experts",
+    "path": "roles/adhesive-bonding-machine-operator",
+    "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "wonsukchoi",
+      "url": "https://github.com/wonsukchoi",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Wonsuk Choi and Domain Experts contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ebc31f96ffbb619793cfee39f0b9e40d3b32259c938e38a8efb241d551bd0cb2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/adhesive-bonding-machine-operator/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

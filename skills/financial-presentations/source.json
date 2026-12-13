@@ -1,0 +1,73 @@
+{
+  "id": "financial-presentations",
+  "name": "Financial Presentations",
+  "description": "Structures accounting presentations that turn detailed data into a clear, decision-ready narrative. Supports quarterly financial reviews, monthly close summaries, strategic budget reviews, AP/AR process documentation, department workload updates, reconciliation-review packs, variance and aging analy",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "design/presentations",
+      "finance/accounting"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/cat-agent-skills",
+    "path": "submissions/accounting-for-cowork/skills/financial-presentations",
+    "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.txt",
+  "copyright": "Copyright (c) Microsoft Corporation",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8b7d2cfb4c0f6e9c5d9c3874fe740198d2d9983010781907d8ff21133194b640",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/financial-presentations/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

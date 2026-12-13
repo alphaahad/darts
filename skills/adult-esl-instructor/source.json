@@ -1,0 +1,75 @@
+{
+  "id": "adult-esl-instructor",
+  "name": "Adult Esl Instructor",
+  "description": "Use when a task needs the judgment of an Adult ESL/Basic Education Instructor — placing a new adult learner using standardized assessment scores, designing life-context-relevant lesson content for working adults, tracking NRS-reportable level gains, addressing attendance/retention barriers, or prepa",
+  "categories": {
+    "primary": "education/teachers",
+    "also": [
+      "education/instructional-design",
+      "education/tutors"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wonsukchoi/domain-experts",
+    "path": "roles/adult-esl-instructor",
+    "commit": "c05cb15e1bac9f2e5496074f4762357d92b3b3de",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "wonsukchoi",
+      "url": "https://github.com/wonsukchoi",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Wonsuk Choi and Domain Experts contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7839ea1b6883ed5661a1dfa6c594ae5da19d4d962e99a31cb504aba32231bea1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/adult-esl-instructor/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

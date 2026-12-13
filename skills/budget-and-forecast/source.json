@@ -1,0 +1,73 @@
+{
+  "id": "budget-and-forecast",
+  "name": "Budget And Forecast",
+  "description": "Plans budgets and forecasts from source-system actuals and departmental inputs through consolidated outlooks and leadership decisions. Supports loading actuals into planning templates, establishing baselines, mapping accounts and owners, consolidating P&L, balance-sheet, and cash-flow forecasts, val",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "finance/accounting",
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/cat-agent-skills",
+    "path": "submissions/accounting-for-cowork/skills/budget-and-forecast",
+    "commit": "8ae0d398403a7dc41b15773a2c93f48586297df6",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.txt",
+  "copyright": "Copyright (c) Microsoft Corporation",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8ba8658fe875537dd34f47439168b345f01913956e29688dcb0d8fb5f313452d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/budget-and-forecast/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

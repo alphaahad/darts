@@ -1,0 +1,73 @@
+{
+  "id": "discovery-kit",
+  "name": "Discovery Kit",
+  "description": "Plan and produce the core deliverables of a discovery phase – problem statement, stakeholder map, research plan, interview guide, ecosystem map, current-state journey, and the discovery report itself. Use when starting a discovery, scoping one, or wrapping one up. Triggers on \"discovery\", \"starting",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "product/pm",
+      "public/government"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/govtech-bb/bimstack",
+    "path": "skills/discovery-kit",
+    "commit": "4063001d679f5b987e8cfff9d9467c9bac7facdf",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "govtech-bb",
+      "url": "https://github.com/govtech-bb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ec4d0394ef0d0e5b7dde08083f1700e2ce530295c59a495854aa411fae3de913",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/discovery-kit/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

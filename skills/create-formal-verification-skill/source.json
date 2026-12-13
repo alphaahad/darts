@@ -1,0 +1,73 @@
+{
+  "id": "create-formal-verification-skill",
+  "name": "Create Formal Verification Skill",
+  "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \\\"model-check this race\\\", \\\"prove this invariant\\\", or when concurrency, retries, s",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/security",
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mattlindell/photon-plugins",
+    "path": "plugins/ph-build/skills/create-formal-verification-skill",
+    "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "mattlindell",
+      "url": "https://github.com/mattlindell",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "14db8018b4cef20f6bbeca8135e58112dad6cd4157b8095b390ec9e50b0d8e5e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/create-formal-verification-skill/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

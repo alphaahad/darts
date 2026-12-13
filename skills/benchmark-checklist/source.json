@@ -1,0 +1,73 @@
+{
+  "id": "benchmark-checklist",
+  "name": "Benchmark Checklist",
+  "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/backend",
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mattlindell/photon-plugins",
+    "path": "plugins/ph-build/skills/benchmark-checklist",
+    "commit": "5364a66c55cfbeda87c2249286db2421ae950ec7",
+    "retrieved": "2026-12-13"
+  },
+  "authors": [
+    {
+      "name": "mattlindell",
+      "url": "https://github.com/mattlindell",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e08c8b05fc02eaa67a65ea7e21afa5e86e1f4f2fb143eb9e6aee3e4c91ec36c2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/benchmark-checklist/2026-12-13-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
