@@ -391,7 +391,7 @@ After creating your evaluation file, you can use the provided evaluation harness
 
    Or install manually (exact versions):
    ```bash
-   pip install anthropic==0.39.0 mcp==1.23.0
+   pip install anthropic==0.39.0 mcp==1.30.0
    ```
 
 2. **Set API Key**

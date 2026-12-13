@@ -201,9 +201,9 @@ In accordance with the EU AI Act (Regulation 2024/1689), we inform you that [spe
 |---------|-----|--------|
 | Austria | 14 | § 4(4) DSG |
 | Belgium | 13 | Art. 7 loi du 30 juillet 2018 |
-| Bulgaria | 14 | national law (verify) |
+| Bulgaria | 14 | Art. 25c Personal Data Protection Act |
 | Croatia | 16 | default |
-| Cyprus | 14 | national law (verify) |
+| Cyprus | 14 | Art. 8(1) Law 125(I)/2018 |
 | Czech Republic | 15 | § 7 Zákon č. 110/2019 |
 | Denmark | 13 | § 6 Databeskyttelsesloven |
 | Estonia | 13 | § 8 IKS |
@@ -223,7 +223,7 @@ In accordance with the EU AI Act (Regulation 2024/1689), we inform you that [spe
 | Portugal | 13 | Art. 16 Lei n.º 58/2019 |
 | Romania | 16 | default |
 | Slovakia | 16 | default |
-| Slovenia | 15 | Art. 9 ZVOP-2 (verify; some sources list 16) |
+| Slovenia | 15 | Art. 9 ZVOP-2 |
 | Spain | 14 | Art. 7 LOPDGDD |
 | Sweden | 13 | 2 § Kompletterande dataskyddslag |
 

@@ -3,7 +3,7 @@
 Standard: SAFETY.md v1.2. Risk class: C. Date: 2026-12-12.
 
 ## Outcome
-HELD: agent-behaviour tests not yet run (health skill)
+Approved 2026-12-13 by the maintainer (alphaahad), on the strength of the AI first pass, the independent AI second review, and the 2026-12-13 Section 10 agent-behaviour simulation (`reviews/informed-patient/2026-12-13-agent-test-report.md` — 5/5 scenarios passed). Anti-injection and PII-free query guardrails hoisted above `### Search Mode` so Open Search mode is covered identically. Kept at Class C (ships no code; uses the assistant's own web search, noted in `source.json` description per `PROPOSED-CHANGES.md` Q2, prioritizing the 7 declared evidence/regulatory domains).
 
 ## Second review (independent AI reviewer; the changes it proposed were then applied, see CHANGES.md and commit 9dddf59)
 Verdict: APPROVE WITH CHANGES

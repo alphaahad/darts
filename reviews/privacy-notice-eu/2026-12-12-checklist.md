@@ -20,5 +20,6 @@ Optional: in `references/DE.md` line 126, "Google Analytics 4 with IP anonymizat
 Decide: none
 
 ## Limits of this review
+- Bulgaria (14, Art. 25c PDPA), Cyprus (14, Art. 8(1) Law 125(I)/2018), and Slovenia (15, Art. 9 ZVOP-2) digital-consent ages were verified on 2026-12-13 and the `verify` flags removed in `references/EU_COMMON.md`.
 - No agent-behaviour tests (SAFETY.md section 10: three realistic and two adversarial prompts through an AI agent) were run.
 - `content_sha256` is the hash of the upstream folder at the pinned commit (for modified skills it is not the hash of the files served here).

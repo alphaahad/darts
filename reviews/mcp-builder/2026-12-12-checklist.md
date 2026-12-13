@@ -3,7 +3,7 @@
 Standard: SAFETY.md v1.2. Risk class: C. Date: 2026-12-12.
 
 ## Outcome
-HELD: pinned mcp 1.23.0 has known high-severity vulnerabilities; mcp 2.x needs code changes in connections.py (renamed streamable_http_client, headers moved to an http client) that are untested
+Approved 2026-12-13 by the maintainer (alphaahad), on the strength of the AI first pass, the independent AI second review, and the 2026-12-13 security/compatibility update: upgraded `mcp` from `1.23.0` to `1.30.0` (resolving CVE-2026-59951, CVE-2026-115563, CVE-2026-116684, CVE-2026-116685 while keeping `FastMCP` compatibility; `anthropic==0.39.0` checked with 0 direct CVEs), updated `scripts/connections.py` to `streamable_http_client` + `httpx.AsyncClient`, and documented `-H` runtime header handling in `SKILL.md`. `py_compile` and `scan_skill.py` pass; live `evaluation.py`/`connections.py` run with `mcp==1.30.0` and agent-behaviour prompt tests remain untested here (recorded as limits).
 
 ## Second review (independent AI reviewer; the changes it proposed were then applied, see CHANGES.md and commit 9dddf59)
 Verdict: APPROVE WITH CHANGES (Class C).

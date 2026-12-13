@@ -1,7 +1,7 @@
 {
   "id": "informed-patient",
   "name": "Informed Patient",
-  "description": "Helps you prepare for a medical appointment: organises your symptoms, searches published evidence with sources shown, flags weak evidence, and writes questions for your clinician. Does not diagnose.",
+  "description": "Helps you prepare for a medical appointment: organises your symptoms, searches published evidence with sources shown via the assistant's web search, flags weak evidence, and writes questions for your clinician. Does not diagnose.",
   "categories": {
     "primary": "health/patients",
     "also": [],
@@ -65,15 +65,17 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "reviewers": [
-      "Claude (AI first pass)"
+      "Claude (AI first pass)",
+      "Claude (AI second review, independent of the preparer)",
+      "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": "reviews/informed-patient/2026-12-12-sandbox-report.md",
     "checklist": "reviews/informed-patient/2026-12-12-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-13",
+    "next_review_due": "2027-12-13"
   }
 }

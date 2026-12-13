@@ -173,7 +173,7 @@ uv pip install \
   "numpy==2.5.3"
 ```
 
-Pillow 12.3.0 was released 2026-07-01 and requires Python 3.10+.
+Pillow 13.0.0 requires Python 3.10+.
 tifffile 2026.9.20 was released 2026-09-21 and requires Python 3.12+.
 Imagecodecs is not installed or invoked by the metadata-only inspector.
 
@@ -183,8 +183,7 @@ Current parser APIs and format guidance reviewed 2026-09-30. Historical
 methodology citations are retained as source context.
 
 - Pillow, [`Image` module and decompression-bomb protection](https://pillow.readthedocs.io/en/stable/reference/Image.html).
-- [Pillow PyPI](https://pypi.org/project/pillow/), version 12.3.0,
-  released 2026-07-01.
+- [Pillow PyPI](https://pypi.org/project/pillow/), version 13.0.0.
 - tifffile, [current API and generic-series examples](https://www.cgohlke.com/docs/tifffile/).
 - [tifffile PyPI](https://pypi.org/project/tifffile/), version 2026.9.20,
   released 2026-09-21; upstream notes that codecs are required for decoding

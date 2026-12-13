@@ -8,7 +8,8 @@ The original author has not reviewed or approved these changes unless stated bel
 
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
-| 2026-12-12 | `scripts/requirements.txt` | `anthropic>=0.39.0`, `mcp>=1.1.0` pinned to `anthropic==0.39.0`, `mcp==1.23.0` (mcp raised past versions with published advisories) | R11, R17 | not yet |
+| 2026-12-12 | `scripts/requirements.txt` | `anthropic>=0.39.0`, `mcp>=1.1.0` pinned to `anthropic==0.39.0`, `mcp==1.23.0` (later raised to `1.30.0` below) | R11, R17 | not yet |
+| 2026-12-13 | `scripts/requirements.txt`, `scripts/connections.py`, `reference/evaluation.md`, `SKILL.md` | Raised `mcp` pin from `1.23.0` to `1.30.0` (resolving CVE-2026-59951, CVE-2026-115563, CVE-2026-116684, CVE-2026-116685); updated `MCPConnectionHTTP` to `streamable_http_client` with `httpx.AsyncClient`; documented `-H` runtime header in `SKILL.md` | R17 security fix (`mcp==1.23.0` had high-severity CVEs; `anthropic==0.39.0` has 0 direct CVEs); `connections.py` updated for `1.30.0` (`py_compile` verified, live HTTP run still untested without `mcp` installed in sandbox) | not yet |
 | 2026-12-12 | `scripts/evaluation.py` | Agent loop capped at `--max-turns` model calls per question (default 20) | Unbounded API spend (T14) | not yet |
 | 2026-12-12 | `SKILL.md`, `reference/node_mcp_server_v2.md` | `npx ...@latest` and unversioned `npx` tools replaced by an exact, user-approved `@<version>`; npm installs use `--save-exact`; added a statement of the domains contacted and of `ANTHROPIC_API_KEY` and its cost; added modification notices | R11, R12 (declared domains), checklist F | not yet |
 | 2026-12-12 | `reference/evaluation.md` | Manual install line pinned; documented the per-question cap | R11, T14 | not yet |
@@ -23,5 +24,5 @@ Modified by Skilling, 2026-12-12: <short description>. Original: <url>
 ```
 
 **Licence file:** the upstream `LICENSE.txt` is the Apache-2.0 text with its appendix copyright line left unfilled (`Copyright [yyyy] [name of copyright owner]`). It is kept exactly as published. The copyright holder is Anthropic, PBC.
-**Versions:** exact versions were chosen offline during the first pass. Check them against OSV before sign-off (the maintainer's review pass does this; not done in this edit round).
+**Versions:** checked against public CVE/advisory records on 2026-12-13 (`anthropic==0.39.0` has no direct CVEs; `mcp==1.30.0` patches CVE-2026-59951, CVE-2026-115563, CVE-2026-116684, and CVE-2026-116685 while keeping `FastMCP` v1 APIs). Live execution of `connections.py` and `evaluation.py` against an installed `mcp==1.30.0` environment remains untested here.
 

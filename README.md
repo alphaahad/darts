@@ -6,7 +6,7 @@ Thousands of skills and plugins for AI agents (Claude, Gemini and others) are sh
 
 Skilling collects the good ones, checks them properly, and credits the people who made them.
 
-> **Status: early setup.** The standards are drafted; no skills are listed yet.
+> **Status: 107 skills approved.** The standards, scanner, GitHub Actions sandbox harness, and static site generator are in place; 107 skills are approved and 3 Office skills remain held out of git pending disclosure.
 
 ---
 
@@ -45,7 +45,9 @@ taxonomy/taxonomy.json      markets, roles and audiences (source of TAXONOMY.md)
 templates/                  blank source.json, checklist and letters
 schema/source.schema.json   the rules every source.json must follow
 scripts/scan_skill.py       first-pass automated safety scan
+scripts/sandbox_run.py      Docker/strace sandbox harness for Class B/C
 scripts/build_taxonomy.py   regenerates TAXONOMY.md
+scripts/build_site.py       builds the static site and skill zip bundles
 ```
 
 ## Get involved
@@ -65,12 +67,13 @@ scripts/build_taxonomy.py   regenerates TAXONOMY.md
 ## Roadmap
 
 - [x] First 50 candidates found and first-pass reviewed ([batch 001](candidates/batch-001/README.md))
-- [ ] First skills signed off by a human and listed
-- [x] Market and role taxonomy
+- [x] Second batch (53 candidates for thin markets) found and reviewed ([batch 002](candidates/batch-002/README.md))
+- [x] First 107 skills signed off by a human and listed
+- [x] Market and role taxonomy (19 markets, 135 roles)
 - [x] First-pass automated scanner (hidden text, injection phrases, risky shell patterns, credential paths, URLs)
 - [ ] Full scanner: add Gitleaks, Semgrep/Bandit and OSV-Scanner (SAFETY.md section 9)
-- [ ] Sandbox test harness (SAFETY.md section 10)
-- [ ] Static website with search and install buttons (Claude, Gemini, zip)
+- [x] Sandbox test harness ([sandbox/README.md](sandbox/README.md), SAFETY.md section 10 — script tracing live; agent-behaviour prompt tests pending)
+- [x] Static website with search, skill facts labels, and zip downloads ([site/README.md](site/README.md))
 - [ ] Claude Code plugin marketplace file
 - [ ] Code of conduct
-- [ ] Second maintainer, so skills with code can get two independent reviews
+- [ ] Second maintainer, so skills with code can get two independent human reviews

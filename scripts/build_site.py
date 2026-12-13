@@ -270,6 +270,12 @@ class Site:
     def __init__(self, args):
         self.args = args
         self.preview = args.preview or args.sample
+        bp = (args.base_path or "/").strip()
+        if not bp.startswith("/"):
+            bp = "/" + bp
+        if not bp.endswith("/"):
+            bp += "/"
+        self.base_path = bp
         self.tpl = {p.stem: string.Template(p.read_text(encoding="utf-8")) for p in (SRC / "templates").glob("*.html")}
         self.taxonomy, self.markets, self.roles = load_taxonomy()
         statuses = {"approved"} | ({"awaiting-sign-off"} if self.preview else set())
@@ -287,9 +293,9 @@ class Site:
                 self.by_role[r].append(s)
 
     # -- layout
-    def page(self, rel_path: str, title: str, body: str, description: str, current: str = "", body_class: str = ""):
+    def page(self, rel_path: str, title: str, body: str, description: str, current: str = "", body_class: str = "", root_override: str | None = None):
         depth = rel_path.count("/")
-        root = "../" * depth
+        root = root_override if root_override is not None else ("../" * depth)
         nav = []
         for key, href, label in [("browse", "markets/", "Browse"), ("safety", "safety/", "Safety"),
                                  ("credits", "credits/", "Credits"), ("contribute", "contribute/", "Suggest a skill"),
@@ -571,11 +577,11 @@ class Site:
       <summary>Add to Claude (website or desktop app)</summary>
       <ol>
         <li>Download the zip above. Keep it as a zip; don't open it.</li>
-        <li>In Claude, open <strong>Settings</strong>, then <strong>Capabilities</strong>, and find <strong>Skills</strong>. (If your screen looks different, look for Skills in Settings.)</li>
-        <li>Choose <strong>Upload skill</strong> and pick <code>{sid}.zip</code>.</li>
+        <li>In Claude, open <strong>Customize</strong> → <strong>Skills</strong> (or <strong>Settings</strong> → <strong>Capabilities</strong> → <strong>Skills</strong>).</li>
+        <li>Choose <strong>+</strong> / <strong>Upload a skill</strong> and pick <code>{sid}.zip</code>.</li>
         <li>Make sure the skill is switched on. Claude uses it when your request matches what it's for.</li>
       </ol>
-      <p class="small">Skills need a Claude plan that includes them, and code execution turned on in Settings.</p>
+      <p class="small">Skills need a Claude plan that includes them, with file creation and code execution turned on in Settings → Capabilities.</p>
     </details>
     <details>
       <summary>Add to Claude Code</summary>
@@ -590,8 +596,9 @@ class Site:
       <summary>Use with Gemini or another assistant</summary>
       <p>Skills are plain folders with a <code>SKILL.md</code> file, an open format that more assistants are adopting.</p>
       <ul>
-        <li><strong>Gemini CLI:</strong> recent versions read skills from <code>~/.gemini/skills/</code>. Unzip the folder there and start a new session.</li>
-        <li><strong>Other assistants that support SKILL.md</strong> (for example OpenAI Codex): put the unzipped folder where that assistant looks for skills. Its own help pages name the folder.</li>
+        <li><strong>Gemini CLI:</strong> unzip the folder into <code>~/.gemini/skills/</code> (or <code>~/.agents/skills/</code>), or into <code>.gemini/skills/</code> / <code>.agents/skills/</code> inside a project, then start a new session or run <code>/skills reload</code>.</li>
+        <li><strong>OpenAI Codex:</strong> unzip the folder into <code>~/.codex/skills/</code> (or <code>~/.agents/skills/</code>), or into <code>.codex/skills/</code> inside a project, then use <code>/skills</code> or <code>${sid}</code>.</li>
+        <li><strong>Antigravity:</strong> unzip the folder into <code>.agents/skills/</code> inside your project.</li>
         <li><strong>Any chat assistant:</strong> open <code>SKILL.md</code> from the zip and paste it at the start of your conversation, or attach it as a file. This works for instructions-only skills (Class A); skills with programs need an assistant that can run them.</li>
       </ul>
     </details>
@@ -825,8 +832,8 @@ class Site:
         for key, (title, desc, cur) in pages.items():
             body = self.tpl[key].substitute(root="../", repo=REPO_URL)
             self.page(f"{key}/index.html", title, body, desc, cur)
-        body = self.tpl["notfound"].substitute(root="/", repo=REPO_URL)
-        self.page("404.html", "Page not found | Skilling", body, "Page not found.")
+        body = self.tpl["notfound"].substitute(root=self.base_path, repo=REPO_URL)
+        self.page("404.html", "Page not found | Skilling", body, "Page not found.", root_override=self.base_path)
 
     def build_index(self):
         idx = []
@@ -868,6 +875,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--preview", action="store_true", help="also include skills awaiting human sign-off")
     ap.add_argument("--sample", action="store_true", help="preview plus batch candidates as sample data")
+    ap.add_argument("--base-path", default="/", help="mount path used for 404.html root links (default: /)")
     args = ap.parse_args(argv)
     site = Site(args)
     site.build()
