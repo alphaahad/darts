@@ -1,0 +1,73 @@
+{
+  "id": "sox-testing",
+  "name": "Sox Testing",
+  "description": "Generate SOX sample selections, testing workpapers, and control assessments. Use when planning quarterly or annual SOX 404 testing, pulling a sample for a control (revenue, P2P, ITGC, close), building a testing...",
+  "categories": {
+    "primary": "finance/audit",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "finance/skills/sox-testing",
+    "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "228539e3a060f904b72e1143858f9aba2b5528b628850f2bb2d345c29cc70ba1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/sox-testing/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

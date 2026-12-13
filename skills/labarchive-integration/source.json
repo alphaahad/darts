@@ -1,0 +1,91 @@
+{
+  "id": "labarchive-integration",
+  "name": "LabArchives Integration",
+  "description": "Integrates with the official LabArchives ELN REST-like API and Inventory API v1. Supports regional endpoint selection, signed-request construction, user authorization and UID flows, local LA container validation, and verified LabArchives integration workflows.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "health/life-sciences",
+      "engineering/backend"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "automate",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/labarchive-integration",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4ca4209d785f609b9e497399f4c7c6b59013887fa696e7f283b8bab030f2a964",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.labarchives.com",
+      "auapi.labarchives.com",
+      "ukapi.labarchives.com",
+      "euapi.labarchives.com",
+      "iapi.labarchives.com",
+      "caapi.labarchives.com"
+    ],
+    "credentials": [
+      "LABARCHIVES_ACCESS_KEY_ID",
+      "LABARCHIVES_ACCESS_PASSWORD",
+      "LABARCHIVES_ELN_API_URL",
+      "LABARCHIVES_INVENTORY_LAB_ID",
+      "LABARCHIVES_USER_ID"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/labarchive-integration/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "pi-agent",
+  "name": "Pi Agent",
+  "description": "Builds with and operates Pi, the minimal terminal coding harness. Use for installing Pi, configuring providers/models/settings/environment variables, creating Pi skills/extensions/packages/themes/prompt templates, embedding Pi through the SDK, integrating over RPC or JSON event streams, parsing sessions, running local models through the llama.cpp router, developing custom Pi providers and TUI components, or using ecosystem packages such as pi-subagents (delegation/orchestration),...",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/fullstack",
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pi-agent",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "26b5f5deece2b6cf45cd77eb6c2e2af5fc4210cb8a48a092673be57192a903a7",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "pi.dev",
+      "registry.npmjs.org"
+    ],
+    "credentials": [
+      "ANTHROPIC_API_KEY"
+    ],
+    "installs_packages": [
+      "@earendil-works/pi-coding-agent@0.99.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/pi-agent/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "consciousness-council",
+  "name": "Consciousness Council",
+  "description": "Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges. Simulates thinking archetypes, separates evidence from assumptions and values, and synthesizes a...",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/consciousness-council",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b9bff69a6f534239218e3fcab90f600aebf5385c7de95318c25015baeced1e92",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/consciousness-council/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

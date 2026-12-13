@@ -1,0 +1,81 @@
+{
+  "id": "ontology-term-resolution",
+  "name": "Ontology Term Resolution",
+  "description": "Resolves free-text scientific labels to ontology term IDs and validates existing CURIEs against the EBI Ontology Lookup Service (OLS4). Also looks up prefixes in Bioregistry, resolves compact identifiers via Identifiers.org, maps lab shorthand with ZOOMA, and builds Ontobee term pages. Use whenever an ontology identifier must be produced or checked - annotating tissue, cell type, disease, phenotype, assay, chemical, organism, sex, or developmental stage fields; preparing metadata for GEO,...",
+  "categories": {
+    "primary": "health/life-sciences",
+    "also": [
+      "science-eng/lab",
+      "engineering/data-eng"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/ontology-term-resolution",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5a2de445a0157e9acdc43a8a0bc3ea7fe3af85b5f242077f34e6a0ade741aff0",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "www.ebi.ac.uk",
+      "bioregistry.io",
+      "resolver.api.identifiers.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/ontology-term-resolution/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

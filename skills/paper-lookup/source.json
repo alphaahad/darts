@@ -1,0 +1,99 @@
+{
+  "id": "paper-lookup",
+  "name": "Paper Lookup",
+  "description": "Searches 18 scholarly APIs for papers, preprints, citations, open-access full text, repository records, and journal OA status, and returns results with reproducible provenance. Covers PubMed, PMC, Europe PMC, bioRxiv, medRxiv, arXiv, OpenAlex, Crossref, Semantic Scholar, CORE, Unpaywall, OpenCitations, PubTator3, Zenodo, Figshare, ROR, BioStudies, and DOAJ. Use when searching for papers, citations, DOI/PMID/arXiv lookups, abstracts, full text, open-access PDFs, preprints, citation graphs,...",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "health/life-sciences",
+      "education/students"
+    ],
+    "audience": [
+      "specialist",
+      "professional",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/paper-lookup",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "efc55a65b7dd5e3f13c6f7ea5f24ad6af951b22f803c52847c2aefad9b7605cd",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "eutils.ncbi.nlm.nih.gov",
+      "www.ebi.ac.uk",
+      "api.biorxiv.org",
+      "export.arxiv.org",
+      "api.openalex.org",
+      "api.crossref.org",
+      "api.semanticscholar.org",
+      "api.core.ac.uk",
+      "api.unpaywall.org",
+      "opencitations.net",
+      "www.ncbi.nlm.nih.gov",
+      "zenodo.org",
+      "api.figshare.com",
+      "api.ror.org",
+      "doaj.org"
+    ],
+    "credentials": [
+      "NCBI_API_KEY",
+      "CORE_API_KEY",
+      "S2_API_KEY",
+      "OPENALEX_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/paper-lookup/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "create-viz",
+  "name": "Create Viz",
+  "description": "Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a chart, selecting the right chart type for a trend or comparison, generating a plot for a report or...",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "data/bi",
+      "data/scientist"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "data/skills/create-viz",
+    "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "acceb5aea2515a0f0390701de54ba128d5c03bfc90075a4118f295846a5dd230",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/create-viz/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "bids",
+  "name": "BIDS",
+  "description": "Organizes, queries, validates, and converts Brain Imaging Data Structure (BIDS) datasets. Supports organizing neuroscience and biomedical data (MRI, EEG, MEG, iEEG, PET, microscopy, NIRS, motion capture, EMG, MR spectroscopy, behavioral), querying BIDS layouts, validating compliance, converting DICOM to BIDS, writing metadata sidecars, or creating BIDS derivatives.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "science-eng/lab"
+    ],
+    "audience": [
+      "specialist",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/bids",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "70f83f70938fc9e6dbb9bd2a86744ede78e9e57baac5318373297a92365c4474",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "bids-specification.readthedocs.io",
+      "raw.githubusercontent.com"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "pybids==0.22.0",
+      "bids-validator-deno==3.1.1",
+      "heudiconv==1.7.0",
+      "dcm2bids==3.3.1",
+      "bidscoin==4.6.2",
+      "nibabel==5.5.0",
+      "pydicom==3.0.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/bids/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

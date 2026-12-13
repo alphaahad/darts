@@ -1,0 +1,75 @@
+{
+  "id": "task-management",
+  "name": "Task Management",
+  "description": "Simple task management using a shared TASKS.md file. Reference this when the user asks about their tasks, wants to add/complete tasks, or needs help tracking commitments.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "productivity/skills/task-management",
+    "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "e2c825cc6996fd412b58b89bf115f019aa1c949809e98bc692e823d372a6f9e8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/task-management/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

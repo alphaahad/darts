@@ -1,0 +1,89 @@
+{
+  "id": "datalad",
+  "name": "DataLad",
+  "description": "Retrieves, versions, and publishes scientific datasets with DataLad and git-annex, and captures computational provenance with datalad run, rerun, and containers-run. Use when cloning or fetching data from OpenNeuro, DANDI, datasets.datalad.org, or any DataLad dataset; when a file in a dataset reads as a broken symlink or a small pointer instead of real data; when an analysis needs a machine-readable record of how each output was produced so it can be re-executed; or when publishing a dataset ...",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "education/researchers",
+      "science-eng/lab"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/datalad",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "Dylan Pulver",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "236a8697b62e13c22661be51252f61c15b61e946fd2c25ea03fe130ab6fff876",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "datasets.datalad.org",
+      "registry.datalad.org",
+      "github.com"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "git-annex==10.20260901.post1",
+      "datalad==1.6.5",
+      "datalad-container==1.2.6"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "datalad drop",
+      "datalad push"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first-pass preparation)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/datalad/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

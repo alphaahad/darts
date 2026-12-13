@@ -1,0 +1,18 @@
+# Review record: datamol
+
+Standard: SAFETY.md v1.2. Risk class: B. Date: 2026-12-14.
+
+## Outcome
+AWAITING HUMAN SIGN-OFF (first-pass fixes applied on 2026-12-14; `scan_skill.py` hard_failures: 0).
+
+## Fixes applied
+- Remove unasked citation insertion in SKILL.md lines 217-232 (## Citing Scientific Agent Skills) or make strictly optional on user request (R24).
+
+## Scanner summary
+- Files: 11 (code files: 0, code lines: 0)
+- Hard failures: 0
+- `content_sha256` (post-fix): `ace268a5a2140caf0b5fb144c04ab776a14bba9ae2f9bd0d1046c0477b0972bc`
+
+## Limits of this review
+- Pending named human maintainer sign-off (`review.status: "awaiting-sign-off"`).
+- No live sandbox execution or agent-behaviour tests were run during preparation.

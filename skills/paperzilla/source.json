@@ -1,0 +1,86 @@
+{
+  "id": "paperzilla",
+  "name": "Paperzilla",
+  "description": "Reads projects, searches project feeds, and retrieves recommendations and canonical papers in Paperzilla through the pz CLI. Supports recent recommendations, paper details, markdown-based summaries, recommendation feedback, JSON export, and Atom feed URLs.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "product/research"
+    ],
+    "audience": [
+      "specialist",
+      "professional",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/paperzilla",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "942919fb5418747b003c578bf08dd5c19f7de369d36b03272a19b4022b5ac835",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "paperzilla.ai",
+      "docs.paperzilla.ai",
+      "github.com"
+    ],
+    "credentials": [
+      "PZ_API_URL",
+      "PZ_TOKENS_PATH"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Paperzilla feedback mutations (`pz feedback`) and CLI update (`pz update`) (requires explicit user confirmation)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/paperzilla/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

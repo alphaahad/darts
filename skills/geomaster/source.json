@@ -1,0 +1,92 @@
+{
+  "id": "geomaster",
+  "name": "GeoMaster",
+  "description": "Supports geospatial research workflows for remote sensing, vector and raster GIS, spatial statistics, terrain and network analysis, and machine learning for Earth observation. Use when processing satellite imagery, aligning coordinate systems and raster grids, accessing STAC catalogs, analyzing geospatial time series, or implementing scientific GIS workflows in Python, R, Julia, JavaScript, C++, Java, Go, or Rust.",
+  "categories": {
+    "primary": "science-eng/environment",
+    "also": [
+      "data/analyst",
+      "engineering/data-eng"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/geomaster",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7dc8fbb0a6aadbd242c5788f681be933d73a20824220f00e9adb44e1a6e79a4a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "planetarycomputer.microsoft.com",
+      "earth-search.aws.element84.com",
+      "cds.climate.copernicus.eu",
+      "dataspace.copernicus.eu"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "geopandas==1.2.0",
+      "rasterio==1.5.2",
+      "shapely==2.1.2",
+      "pyproj==3.8.0",
+      "rioxarray==0.23.0",
+      "xarray==2026.9.0",
+      "dask==2026.9.0",
+      "scikit-learn==1.9.1",
+      "pystac-client==0.9.0",
+      "planetary-computer==1.0.0",
+      "odc-stac==0.3.11"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/geomaster/2026-12-14-checklist.md",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ]
+  }
+}

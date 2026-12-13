@@ -1,0 +1,88 @@
+{
+  "id": "dnanexus-integration",
+  "name": "DNAnexus Integration",
+  "description": "Builds and operates reproducible genomics workloads on DNAnexus with the dx CLI, dxpy, apps/applets, native workflows, dxCompiler, and Nextflow. Supports DNAnexus data transfers, dxapp.json development, execution monitoring, workflow import, and project automation.",
+  "categories": {
+    "primary": "health/life-sciences",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/devops",
+      "engineering/data-eng"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/dnanexus-integration",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense Inc.",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d71bd18d61e7d74787b6a0828171cb3ccafd818aacd84dc092114fd095853f3d",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.dnanexus.com",
+      "platform.dnanexus.com"
+    ],
+    "credentials": [
+      "DX_SECURITY_CONTEXT"
+    ],
+    "installs_packages": [
+      "dxpy==0.415.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "dx rm",
+      "dx terminate"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first-pass preparation)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/dnanexus-integration/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "citation-management",
+  "name": "Citation Management",
+  "description": "Comprehensive citation management for academic research. Search OpenAlex, PubMed, and Google Scholar for papers, extract accurate metadata, validate citations, and generate properly formatted BibTeX entries. This skill should be used when you need to find papers, verify citation information, convert DOIs to BibTeX, or ensure reference accuracy in scientific writing.",
+  "categories": {
+    "primary": "education/researchers",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "science-eng/lab"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/citation-management",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense Inc.",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c9830de5f5042f3bd5c412ea0e26e71e0562c514addf9b5234f6c3d9fc7cb705",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.openalex.org",
+      "api.crossref.org",
+      "eutils.ncbi.nlm.nih.gov",
+      "pmc.ncbi.nlm.nih.gov",
+      "doi.org",
+      "export.arxiv.org",
+      "api.datacite.org",
+      "scholar.google.com"
+    ],
+    "credentials": [
+      "NCBI_EMAIL",
+      "NCBI_API_KEY",
+      "OPENALEX_EMAIL",
+      "OPENALEX_API_KEY"
+    ],
+    "installs_packages": [
+      "requests==2.34.2",
+      "scholarly==1.7.11"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first-pass preparation)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/citation-management/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

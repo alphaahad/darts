@@ -1,0 +1,107 @@
+{
+  "id": "database-lookup",
+  "name": "Database Lookup",
+  "description": "Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance. Used when a scientific, regulatory, financial, or other database-backed fact must be retrieved reproducibly from a named source rather than inferred from general knowledge.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "education/researchers",
+      "engineering/data-eng"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/database-lookup",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense Inc.",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7ff60678c7d340f2944a8161506d47e3da8141990b0684a569d864e7963b55db",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "rest.uniprot.org",
+      "eutils.ncbi.nlm.nih.gov",
+      "pubchem.ncbi.nlm.nih.gov",
+      "api.openalex.org",
+      "api.crossref.org",
+      "www.ebi.ac.uk",
+      "api.fda.gov",
+      "data.uspto.gov",
+      "api.stlouisfed.org",
+      "api.census.gov"
+    ],
+    "credentials": [
+      "FRED_API_KEY",
+      "BEA_API_KEY",
+      "BLS_API_KEY",
+      "NCBI_API_KEY",
+      "OPENFDA_API_KEY",
+      "USPTO_ODP_API_KEY",
+      "DATACOMMONS_API_KEY",
+      "MP_API_KEY",
+      "NASA_API_KEY",
+      "NOAA_API_KEY",
+      "OPENWEATHERMAP_API_KEY",
+      "OMIM_API_KEY",
+      "BIOGRID_API_KEY",
+      "ALPHAVANTAGE_API_KEY",
+      "CENSUS_API_KEY",
+      "DISGENET_API_KEY",
+      "ADDGENE_API_KEY",
+      "CLUE_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first-pass preparation)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/database-lookup/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

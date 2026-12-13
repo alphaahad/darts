@@ -1,0 +1,100 @@
+{
+  "id": "neuropixels-analysis",
+  "name": "Neuropixels Data Analysis",
+  "description": "Analyzes Neuropixels extracellular recordings end-to-end with SpikeInterface. Covers loading SpikeGLX/Open Ephys/NWB data, preprocessing, drift/motion correction, Kilosort4 (and CPU) spike sorting, quality metrics, and unit curation (threshold-based, model-based UnitRefine, and AI-assisted visual review). Use when working with Neuropixels 1.0/2.0 recordings, spike sorting, or extracellular electrophysiology analysis.",
+  "categories": {
+    "primary": "health/life-sciences",
+    "also": [
+      "science-eng/lab",
+      "data/scientist"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/neuropixels-analysis",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b2c65d9cd79ae3ecfc37061d114c3761520690d02ec3051c7f91bf59d1ef9516",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "huggingface.co",
+      "api.anthropic.com"
+    ],
+    "credentials": [
+      "ANTHROPIC_API_KEY"
+    ],
+    "installs_packages": [
+      "spikeinterface==0.105.0",
+      "probeinterface==0.4.0",
+      "neo==0.14.5",
+      "numpy==2.5.5",
+      "scipy==1.18.1",
+      "pandas==3.1.2",
+      "matplotlib==3.11.2",
+      "numba==0.68.1",
+      "scikit-learn==1.10.0",
+      "kilosort==4.1.7",
+      "mountainsort5==0.5.10",
+      "huggingface_hub==2.7.0",
+      "skops==0.16.0",
+      "anthropic==2.20.0",
+      "ibl-neuropixel==1.15.1",
+      "ibllib==4.2.0",
+      "bombcell==0.94"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/neuropixels-analysis/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

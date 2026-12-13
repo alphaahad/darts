@@ -1,0 +1,83 @@
+{
+  "id": "cellxgene-census",
+  "name": "CZ CELLxGENE Census",
+  "description": "Queries the CZ CELLxGENE Census programmatically for versioned public single-cell and spatial transcriptomics data. Use when you need population-scale cell metadata, gene expression slices, Census summary counts, source H5AD URIs/downloads, embeddings, spatial Census data, or reference atlas comparisons across organisms, tissues, diseases, assays, and cell types. For analyzing your own local single-cell data use scanpy, anndata, or scvi-tools.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "specialist",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/cellxgene-census",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "6420a1e4915ad5898ec325aa11b24dc48b671ace1c09c819d52f61659db96a28",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "census.cellxgene.cziscience.com",
+      "contrib.cellxgene.cziscience.com",
+      "cellxgene-data-public.s3.us-west-2.amazonaws.com"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "cellxgene-census==1.18.0",
+      "tiledbsoma-ml==0.1.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/cellxgene-census/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "open-notebook",
+  "name": "Open Notebook",
+  "description": "Organizes research with the self-hosted Open Notebook alternative to NotebookLM. Supports source ingestion (PDFs, web pages, audio, video, and Office documents), cited document chat, text and vector search, notes, custom transformations, and multi-speaker podcasts. Use when automating Open Notebook through its REST API or configuring its local or cloud AI providers, including OpenAI, Anthropic, Google, Ollama, Groq, and Mistral.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "everyday/organising",
+      "product/research"
+    ],
+    "audience": [
+      "specialist",
+      "professional",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/open-notebook",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "56cec6030f67049813f5eccaeb9c34fc799a0e68c089f05165f0293508789a36",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [
+      "OPEN_NOTEBOOK_URL",
+      "OPEN_NOTEBOOK_PASSWORD"
+    ],
+    "installs_packages": [
+      "requests==2.34.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Open Notebook deletions and AI provider calls (explicit function calls only)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "Gemini 4 Hydrogen (AI second review, independent)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/open-notebook/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
