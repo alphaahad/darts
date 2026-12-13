@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling (2026-12-14): confined input file paths to the current working directory (SAFETY.md / sandbox finding).
 """Deterministic accessibility checks for .pptx, .docx, .html and .md files.
 
 Findings use the same rule names as Microsoft's built-in Accessibility Checker
@@ -543,16 +544,27 @@ def run(path: str) -> list[dict]:
     return findings
 
 
+
+def _confine_path(raw_path: str) -> str:
+    """Resolve raw_path (following symlinks) and ensure it stays inside the current working directory."""
+    from pathlib import Path
+    cwd = Path.cwd().resolve()
+    resolved = Path(raw_path).resolve()
+    if not resolved.is_relative_to(cwd):
+        raise SystemExit(f"Error: path {raw_path!r} resolves outside the current working folder")
+    return str(resolved)
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("file", help="the .pptx, .docx, .html or .md file to check")
     parser.add_argument("--json", action="store_true", help="emit JSON instead of text")
     args = parser.parse_args()
 
-    if not os.path.isfile(args.file):
+    safe_file = _confine_path(args.file)
+    if not os.path.isfile(safe_file):
         raise SystemExit(f"No such file: {args.file}")
 
-    findings = run(args.file)
+    findings = run(safe_file)
 
     if args.json:
         print(json.dumps({"file": args.file, "findings": findings}, indent=2))

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Skilling (2026-12-14): confined input file paths to the current working directory (SAFETY.md / sandbox finding).
 """Pipeline Analyzer - Analyzes sales pipeline health for SaaS revenue teams.
 
 Calculates pipeline coverage ratios, stage conversion rates, sales velocity,
@@ -14,6 +15,16 @@ import json
 import sys
 from datetime import datetime, date
 from typing import Any
+
+
+def _confine_path(raw_path: str) -> str:
+    """Resolve raw_path (following symlinks) and ensure it stays inside the current working directory."""
+    from pathlib import Path
+    cwd = Path.cwd().resolve()
+    resolved = Path(raw_path).resolve()
+    if not resolved.is_relative_to(cwd):
+        raise SystemExit(f"Error: path {raw_path!r} resolves outside the current working folder")
+    return str(resolved)
 
 
 def safe_divide(numerator: float, denominator: float, default: float = 0.0) -> float:
@@ -499,7 +510,7 @@ def main() -> None:
         if not args.input:
             parser.error("--input is required (or use --sample)")
         try:
-            with open(args.input, "r") as f:
+            with open(_confine_path(args.input), "r") as f:
                 data = json.load(f)
         except FileNotFoundError:
             print(f"Error: File not found: {args.input}", file=sys.stderr)

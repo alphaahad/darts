@@ -41,10 +41,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
-  "labels": [],
-  "content_sha256": "dbb3472bf175215647ce41d234e97258925cc5eeefd9d87b0c48ed555b2cf2a6",
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "modified"
+  ],
+  "content_sha256": "b45a1d1819ccbd90b73e7027b4df341f8d145290e5fbc69a9cc78ca009abee66",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
