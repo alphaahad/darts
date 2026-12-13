@@ -40,9 +40,7 @@
   "inspired_by": null,
   "modified": true,
   "changes_file": "CHANGES.md",
-  "labels": [
-    "modified"
-  ],
+  "labels": [],
   "content_sha256": "2ea3cd6c8d8929d4fb4aeaa6608f4962eaaea4256fe2d36151dd0bda0e1a1d51",
   "risk_class": "B",
   "capabilities": {
@@ -68,7 +66,7 @@
     ],
     "ai_assisted": true,
     "scan_report": null,
-    "sandbox_report": null,
+    "sandbox_report": "reviews/revenue-operations/2026-12-14-sandbox-report.md",
     "checklist": "reviews/revenue-operations/2026-12-13-checklist.md",
     "approved": null,
     "next_review_due": null
