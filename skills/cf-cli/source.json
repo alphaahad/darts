@@ -1,7 +1,7 @@
 {
   "id": "cf-cli",
   "name": "Cloudflare CLI (cf)",
-  "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project.",
+  "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal \u2014 sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 \u2014 and for choosing between cf and Wrangler in a project.",
   "categories": {
     "primary": "engineering/devops",
     "audience": [
@@ -62,15 +62,16 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "reviewers": [
-      "Gemini (AI first pass)"
+      "Gemini (AI first pass)",
+      "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
     "checklist": "reviews/cf-cli/2026-12-14-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-14",
+    "next_review_due": "2027-12-14"
   }
 }
