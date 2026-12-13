@@ -63,10 +63,16 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
-    "checklist": "reviews/histolab/2026-12-14-checklist.md"
+    "checklist": "reviews/histolab/2026-12-14-checklist.md",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "alphaahad (maintainer, named human approver)"
+    ],
+    "approved": "2026-12-14",
+    "next_review_due": "2027-12-14"
   }
 }
