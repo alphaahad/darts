@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "skilling",
   "version": "1.0.0",
-  "description": "Skilling: 186 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
+  "description": "Skilling: 207 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
   "owner": {
     "name": "Ahad Nadeem",
     "url": "https://github.com/alphaahad"
@@ -53,7 +53,7 @@
     },
     {
       "name": "skilling-engineering",
-      "description": "Software Engineering: Building, testing and running software. (29 safety-reviewed skills).",
+      "description": "Software Engineering: Building, testing and running software. (33 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -64,8 +64,10 @@
       "skills": [
         "./skills/accessibility-engineering",
         "./skills/accessibility-fix-sweep-track",
+        "./skills/accessibility-pass",
         "./skills/accessibility-specialist",
         "./skills/api-and-interface-design",
+        "./skills/arbor",
         "./skills/architect",
         "./skills/arena",
         "./skills/babysit",
@@ -76,6 +78,7 @@
         "./skills/ci-cd-and-automation",
         "./skills/code-review-and-quality",
         "./skills/code-simplification",
+        "./skills/constraint-driven-development",
         "./skills/context-engineering",
         "./skills/create-formal-verification-skill",
         "./skills/create-verification-skill",
@@ -89,6 +92,7 @@
         "./skills/mcp-builder",
         "./skills/root-cause-analysis",
         "./skills/security-and-hardening",
+        "./skills/skill-creator",
         "./skills/tech-debt",
         "./skills/webapp-testing"
       ],
@@ -97,7 +101,7 @@
     },
     {
       "name": "skilling-product",
-      "description": "Product: Deciding what to build, for whom, and why. (16 safety-reviewed skills).",
+      "description": "Product: Deciding what to build, for whom, and why. (18 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -117,6 +121,8 @@
         "./skills/discovery-kit",
         "./skills/ecosystem-map",
         "./skills/experience-map",
+        "./skills/govtech-research-plans",
+        "./skills/idea-refine",
         "./skills/journey-map",
         "./skills/page-composition",
         "./skills/planning-and-task-breakdown",
@@ -145,7 +151,7 @@
     },
     {
       "name": "skilling-design",
-      "description": "Design & Creative: Visual, audio and creative work. (4 safety-reviewed skills).",
+      "description": "Design & Creative: Visual, audio and creative work. (5 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -157,14 +163,15 @@
         "./skills/actor",
         "./skills/algorithmic-art",
         "./skills/brand-guidelines",
-        "./skills/canvas-design"
+        "./skills/canvas-design",
+        "./skills/slack-gif-creator"
       ],
       "category": "design",
       "homepage": "https://github.com/alphaahad/skilling"
     },
     {
       "name": "skilling-marketing",
-      "description": "Marketing & Communications: Reaching and persuading people. (16 safety-reviewed skills).",
+      "description": "Marketing & Communications: Reaching and persuading people. (18 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -178,10 +185,12 @@
         "./skills/adapt-trend-format",
         "./skills/ads",
         "./skills/advertising-promotions-manager",
+        "./skills/ai-seo",
         "./skills/analytics",
         "./skills/aso",
         "./skills/attribution",
         "./skills/community-marketing",
+        "./skills/competitor-profiling",
         "./skills/competitors",
         "./skills/content-strategy",
         "./skills/copy-editing",
@@ -195,7 +204,7 @@
     },
     {
       "name": "skilling-sales",
-      "description": "Sales & Customers: Winning and keeping customers. (7 safety-reviewed skills).",
+      "description": "Sales & Customers: Winning and keeping customers. (10 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -208,8 +217,11 @@
         "./skills/co-marketing",
         "./skills/cold-email",
         "./skills/customer-escalation",
+        "./skills/customer-success-manager",
         "./skills/draft-response",
         "./skills/kb-article",
+        "./skills/revenue-operations",
+        "./skills/sales-engineer",
         "./skills/ticket-triage"
       ],
       "category": "sales",
@@ -303,7 +315,7 @@
     },
     {
       "name": "skilling-health",
-      "description": "Healthcare & Life Sciences: Care, health administration and research. Skills here support professionals and inform patients; they never replace a clinician. (10 safety-reviewed skills).",
+      "description": "Healthcare & Life Sciences: Care, health administration and research. Skills here support professionals and inform patients; they never replace a clinician. (17 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -312,16 +324,23 @@
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/13c-metabolic-flux",
         "./skills/acupuncturist",
         "./skills/acute-care-nurse",
+        "./skills/adaptyv",
+        "./skills/alphagenome",
         "./skills/anndata",
+        "./skills/arboreto",
         "./skills/benchling-integration",
         "./skills/clinical-reports",
         "./skills/informed-patient",
         "./skills/medical-bill-decoder",
         "./skills/medication-therapy-review",
+        "./skills/nextflow-development",
         "./skills/prior-authorization-letter",
-        "./skills/sbar-handoff"
+        "./skills/sbar-handoff",
+        "./skills/scvi-tools",
+        "./skills/single-cell-rna-qc"
       ],
       "category": "health",
       "homepage": "https://github.com/alphaahad/skilling"
@@ -355,7 +374,7 @@
     },
     {
       "name": "skilling-science-eng",
-      "description": "Science & Engineering (Non-Software): Physical sciences and traditional engineering. (1 safety-reviewed skills).",
+      "description": "Science & Engineering (Non-Software): Physical sciences and traditional engineering. (3 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Skilling contributors",
@@ -364,7 +383,9 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/experimental-design"
+        "./skills/analytical-method-validation",
+        "./skills/experimental-design",
+        "./skills/instrument-data-to-allotrope"
       ],
       "category": "science-eng",
       "homepage": "https://github.com/alphaahad/skilling"
