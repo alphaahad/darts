@@ -3,7 +3,7 @@
 Standard: SAFETY.md v1.2. Risk class: A. Date: 2026-12-13.
 
 ## Outcome
-AWAITING HUMAN SIGN-OFF (first-pass fixes and independent second review completed on 2026-12-13).
+Approved 2026-12-14 by the maintainer (alphaahad), on the strength of the AI first pass, the independent AI second review, and Batch 3 Class A sign-off (reviews/PROPOSED-CHANGES-BATCH3.md).
 
 ## Second review (independent AI reviewer)
 Verdict: APPROVE WITH CHANGES
