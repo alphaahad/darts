@@ -31,7 +31,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site" / "src"
 DIST = ROOT / "site" / "dist"
-REPO_URL = "https://github.com/alphaahad/skilling"
+REPO_URL = "https://github.com/alphaahad/darts"
 ZIP_TIME = (2026, 1, 1, 0, 0, 0)  # fixed timestamp so zips are reproducible
 SKIP_NAMES = {"source.json", ".DS_Store", "Thumbs.db", "desktop.ini", "__pycache__", ".git"}
 SAMPLE_MIN = 5  # below this many skills, --preview falls back to batch sample data
@@ -332,7 +332,7 @@ class Site:
         if "verified-creator" in labels:
             b.append('<span class="badge badge-verified"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Verified creator</span>')
         if s.get("modified"):
-            b.append('<span class="badge">Changed by Skilling</span>')
+            b.append('<span class="badge">Changed by Darts</span>')
         if "non-commercial" in labels:
             b.append('<span class="badge">Non-commercial use only</span>')
         if "copyleft" in labels:

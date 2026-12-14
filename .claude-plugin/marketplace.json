@@ -1,20 +1,20 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "skilling",
+  "name": "darts",
   "version": "1.0.0",
-  "description": "Skilling: 1018 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
+  "description": "Darts: 1018 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
   "owner": {
     "name": "Ahad Nadeem",
     "url": "https://github.com/alphaahad"
   },
   "plugins": [
     {
-      "name": "skilling-everyday",
+      "name": "darts-everyday",
       "description": "Everyday Life: For anyone, at home and in daily life. No technical knowledge needed. (31 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -52,15 +52,15 @@
         "./skills/whats-for-dinner"
       ],
       "category": "everyday",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-engineering",
+      "name": "darts-engineering",
       "description": "Software Engineering: Building, testing and running software. (600 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -667,15 +667,15 @@
         "./skills/zero-hallucination-coder"
       ],
       "category": "engineering",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-product",
+      "name": "darts-product",
       "description": "Product: Deciding what to build, for whom, and why. (31 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -713,15 +713,15 @@
         "./skills/write-spec"
       ],
       "category": "product",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-data",
+      "name": "darts-data",
       "description": "Data & Analytics: Turning data into answers. (18 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -746,15 +746,15 @@
         "./skills/write-query"
       ],
       "category": "data",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-design",
+      "name": "darts-design",
       "description": "Design & Creative: Visual, audio and creative work. (12 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -773,15 +773,15 @@
         "./skills/slack-gif-creator"
       ],
       "category": "design",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-marketing",
+      "name": "darts-marketing",
       "description": "Marketing & Communications: Reaching and persuading people. (34 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -822,15 +822,15 @@
         "./skills/social-content-engine"
       ],
       "category": "marketing",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-sales",
+      "name": "darts-sales",
       "description": "Sales & Customers: Winning and keeping customers. (58 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -895,15 +895,15 @@
         "./skills/win-loss-review"
       ],
       "category": "sales",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-business",
+      "name": "darts-business",
       "description": "Business & Operations: Running and growing organisations. (32 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -942,15 +942,15 @@
         "./skills/vendor-review"
       ],
       "category": "business",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-finance",
+      "name": "darts-finance",
       "description": "Finance & Accounting: Money in organisations. Skills here inform; they do not give regulated financial advice. (22 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -979,15 +979,15 @@
         "./skills/variance-analysis"
       ],
       "category": "finance",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-people",
+      "name": "darts-people",
       "description": "People & HR: Hiring, growing and supporting people. (14 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1008,15 +1008,15 @@
         "./skills/recruiting-pipeline"
       ],
       "category": "people",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-legal",
+      "name": "darts-legal",
       "description": "Legal & Compliance: Law, regulation and risk. Skills here assist; they are not legal advice. (19 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1042,15 +1042,15 @@
         "./skills/vendor-check"
       ],
       "category": "legal",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-health",
+      "name": "darts-health",
       "description": "Healthcare & Life Sciences: Care, health administration and research. Skills here support professionals and inform patients; they never replace a clinician. (55 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1112,15 +1112,15 @@
         "./skills/start"
       ],
       "category": "health",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-education",
+      "name": "darts-education",
       "description": "Education & Research: Teaching, studying and research. (24 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1151,15 +1151,15 @@
         "./skills/scientific-problem-selection"
       ],
       "category": "education",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-science-eng",
+      "name": "darts-science-eng",
       "description": "Science & Engineering (Non-Software): Physical sciences and traditional engineering. (28 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1194,15 +1194,15 @@
         "./skills/protocolsio-integration"
       ],
       "category": "science-eng",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-built",
+      "name": "darts-built",
       "description": "Built Environment & Trades: Buildings, property and skilled trades. (7 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1216,15 +1216,15 @@
         "./skills/toolbox-talk-generator"
       ],
       "category": "built",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-media",
+      "name": "darts-media",
       "description": "Writing, Media & Publishing: Words, stories and journalism. (10 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1241,15 +1241,15 @@
         "./skills/writing-user-docs"
       ],
       "category": "media",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-public",
+      "name": "darts-public",
       "description": "Public Sector & Nonprofit: Government, policy and social impact. (8 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1264,15 +1264,15 @@
         "./skills/write-grant-application"
       ],
       "category": "public",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-services",
+      "name": "darts-services",
       "description": "Hospitality, Retail & Services: Serving customers in person and online. (8 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1287,15 +1287,15 @@
         "./skills/stock-take-plan"
       ],
       "category": "services",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     },
     {
-      "name": "skilling-industry",
+      "name": "darts-industry",
       "description": "Manufacturing, Logistics & Energy: Making and moving physical things. (7 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
-        "name": "Ahad Nadeem and Skilling contributors",
-        "url": "https://github.com/alphaahad/skilling"
+        "name": "Ahad Nadeem and Darts contributors",
+        "url": "https://github.com/alphaahad/darts"
       },
       "source": "./",
       "strict": false,
@@ -1309,7 +1309,7 @@
         "./skills/qms-documentation-manager"
       ],
       "category": "industry",
-      "homepage": "https://github.com/alphaahad/skilling"
+      "homepage": "https://github.com/alphaahad/darts"
     }
   ]
 }

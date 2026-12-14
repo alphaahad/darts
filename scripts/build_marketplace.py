@@ -3,10 +3,10 @@
 
 Only skills with review.status == "approved" are included. Skills are grouped
 into one plugin bundle per taxonomy market (strict: false) so users can install
-by field or browse the full Skilling marketplace in Claude Code:
+by field or browse the full Darts marketplace in Claude Code:
 
-    /plugin marketplace add alphaahad/skilling
-    /plugin install skilling-everyday@skilling
+    /plugin marketplace add alphaahad/darts
+    /plugin install darts-everyday@darts
 """
 from __future__ import annotations
 
@@ -40,26 +40,26 @@ def main() -> None:
             continue
         total_skills += len(skills)
         plugins.append({
-            "name": f"skilling-{m['id']}",
+            "name": f"darts-{m['id']}",
             "description": f"{m['name']}: {m['description']} ({len(skills)} safety-reviewed skills).",
             "version": "1.0.0",
             "author": {
-                "name": "Ahad Nadeem and Skilling contributors",
-                "url": "https://github.com/alphaahad/skilling",
+                "name": "Ahad Nadeem and Darts contributors",
+                "url": "https://github.com/alphaahad/darts",
             },
             "source": "./",
             "strict": False,
             "skills": [f"./skills/{s['id']}" for s in skills],
             "category": m["id"],
-            "homepage": "https://github.com/alphaahad/skilling",
+            "homepage": "https://github.com/alphaahad/darts",
         })
 
     manifest = {
         "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-        "name": "skilling",
+        "name": "darts",
         "version": "1.0.0",
         "description": (
-            f"Skilling: {total_skills} safety-reviewed, credited AI agent skills "
+            f"Darts: {total_skills} safety-reviewed, credited AI agent skills "
             f"across {len(plugins)} fields (SAFETY.md v1.2, CREDITS.md v1.0)."
         ),
         "owner": {

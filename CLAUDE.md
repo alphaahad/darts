@@ -4,7 +4,7 @@ Darts is a free, non-commercial collection of AI agent skills for every field an
 
 ## Repository rules
 
-- This folder is its own git repo (`alphaahad/skilling`, private for now). The user's home folder is also a git repo: never commit outside this folder.
+- This folder is its own git repo (`alphaahad/darts`). The user's home folder is also a git repo: never commit outside this folder.
 - Sign off every commit (`git commit -s`), per the DCO in CONTRIBUTING.md.
 - Edit `taxonomy/taxonomy.json`, then run `python scripts/build_taxonomy.py`. Never hand-edit TAXONOMY.md.
 - Security problems found in someone else's skill are reported to its author privately before any detail is committed (SECURITY.md). Keep the detail out of the repo until then.

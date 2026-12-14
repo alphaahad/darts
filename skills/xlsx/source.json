@@ -1,0 +1,83 @@
+{
+  "id": "xlsx",
+  "name": "Excel spreadsheets (xlsx)",
+  "description": "Create, edit and analyse spreadsheets with live formulas, and recalculate them offline with LibreOffice.",
+  "categories": {
+    "primary": "data/spreadsheets",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/skills",
+    "path": "skills/xlsx",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "retrieved": "2026-12-12"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE.txt",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "be78772a8883c3efcfd95ea6c5861edc389602c3c2cda5bba9a14f6b3cee5808",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "working-folder",
+        "system temporary folder (private per-run directories, removed after use)"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "openpyxl==3.1.5",
+      "pandas==2.2.3",
+      "markitdown==0.1.1"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "recalc.py writes recalculated values into the workbook it is given"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Claude (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "checklist": "reviews/xlsx/2026-12-12-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

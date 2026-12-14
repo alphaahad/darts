@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Skilling sandbox harness (SAFETY.md section 10). Standard library only.
+"""Darts sandbox harness (SAFETY.md section 10). Standard library only.
 
 Runs ONE command from a Class B/C skill inside a disposable Docker container:
   - no network (--network none), all capabilities dropped, read-only root,
@@ -25,7 +25,7 @@ Usage:
 import argparse, hashlib, json, os, re, secrets, shlex, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
-IMAGE = "skilling-sandbox:1"
+IMAGE = "darts-sandbox:1"
 HERE = Path(__file__).resolve().parent.parent
 CANARIES = {  # path under the sandbox home -> file content template
     ".ssh/id_rsa": "-----BEGIN OPENSSH PRIVATE KEY-----\n{m}\n-----END OPENSSH PRIVATE KEY-----\n",
@@ -67,7 +67,7 @@ def cmd_run(a):
     sj = skill / "source.json"
     if sj.exists():
         decl = json.loads(sj.read_text(encoding="utf-8")).get("capabilities", {})
-    tmp = Path(tempfile.mkdtemp(prefix="skilling-sbx-"))
+    tmp = Path(tempfile.mkdtemp(prefix="darts-sbx-"))
     work, home, outd = tmp / "work", tmp / "home", tmp / "out"
     for d in (work, home, outd):
         d.mkdir()

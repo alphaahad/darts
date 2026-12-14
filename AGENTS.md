@@ -4,8 +4,7 @@ Darts is a free, non-commercial collection of AI agent skills for every field an
 
 ## Repository rules
 
-- This folder is its own git repo (`alphaahad/skilling`, private for now). The user's home folder is also a git repo: never commit outside this folder.
-- Keep `skills/docx/`, `skills/pptx/`, and `skills/xlsx/` untracked and out of git until the maintainer decides on private upstream disclosure per [SECURITY.md](SECURITY.md).
+- This folder is its own git repo (`alphaahad/darts`, public). The user's home folder is also a git repo: never commit outside this folder.
 - Sign off every commit (`git commit -s`), per the DCO in [CONTRIBUTING.md](CONTRIBUTING.md).
 - Edit `taxonomy/taxonomy.json`, then run `python scripts/build_taxonomy.py`. Never hand-edit `TAXONOMY.md`.
 - Security problems found in someone else's skill are reported to its author privately before any detail is committed ([SECURITY.md](SECURITY.md)). Keep the detail out of the repo until then.
@@ -48,7 +47,7 @@ To conserve user credits and quota while keeping safety standards high:
 
 ## Deployment & GitHub sync (standing rule)
 
-- After each completed run, commit all intended changes with `git commit -s` (keeping `skills/docx/`, `skills/pptx/`, and `skills/xlsx/` untracked and out of git), push to `origin` (`alphaahad/skilling`), and deploy `site/dist/` to Vercel (using a `.vercel.app` domain until a custom domain is configured).
+- After each completed run, commit all intended changes with `git commit -s`, push to `origin` (`alphaahad/darts`), and deploy `site/dist/` to Vercel (using a `.vercel.app` domain until a custom domain is configured).
 - Never push or deploy unapproved/unreviewed skills as `approved`.
 
 ## Asking the user

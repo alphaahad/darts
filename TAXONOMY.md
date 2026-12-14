@@ -4,7 +4,7 @@
 
 > Generated from [`taxonomy/taxonomy.json`](taxonomy/taxonomy.json) by `scripts/build_taxonomy.py`. Edit the JSON, not this file.
 
-Skilling is for everyone: every job, every field, and everyday life. Every skill is filed under
+Darts is for everyone: every job, every field, and everyday life. Every skill is filed under
 **one primary role** (written `market/role`, for example `product/pm`) and may list more.
 Facets then say who it is for, how much they need to know, and what it does.
 
