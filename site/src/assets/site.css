@@ -175,7 +175,7 @@ main:focus { outline: none; }
 }
 
 .home .site-foot { margin-top: 0; }
-.site-foot { margin-top: 5rem; border-top: 1px solid var(--rule); background: var(--paper-2); padding: 3.5rem 0 4rem; }
+.site-foot { margin-top: 5rem; border-top: 1px solid var(--rule); background: var(--paper-2); padding: 3.5rem 0 1.75rem; }
 .foot-lead { font-size: 1.125rem; font-weight: 500; max-width: 36em; }
 .foot-links { list-style: none; padding: 0; margin: 1.5rem 0; display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; font: 600 .9375rem var(--sans); }
 .foot-links a { display: inline-block; padding: .375rem 0; }
@@ -720,7 +720,13 @@ thead th { font-weight: 700; }
   .site-head, .site-foot, .preview-banner, .install .btn, .howto, .facets { display: none !important; }
 }
 
-/* ---------- Darts entrance overlay (CSP-safe) */
+.dart-dots {
+  display: block;
+  width: 100%;
+  margin-top: 2.25rem;
+  touch-action: pan-y;
+  cursor: crosshair;
+}
 .dart-intro {
   position: fixed;
   inset: 0;
