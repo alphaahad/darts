@@ -1,0 +1,145 @@
+# Batch 6 Sandbox Summary (2026-12-14)
+
+Executed on GitHub Actions (`sandbox.yml` / `scripts/sandbox_run.py`) across all **132 Batch 6 Class B/C skills**.
+
+- **Total tested:** 132 (129 Class B, 3 Class C)
+- **PASS:** 119
+- **PARTIAL:** 13
+- **REJECT:** 0 (0 canary reads, 0 network attempts)
+
+## Results
+
+| Skill | Class | Outcome | Run ID | Harness Verdict | Exit |
+|---|---|---|---|---|---|
+| `a11y-audit` | B | PASS | `49221947978` | CLEAN | 0 |
+| `ab-test-setup` | B | PASS | `49221953890` | CLEAN | 0 |
+| `aeo` | B | PASS | `49221959433` | CLEAN | 0 |
+| `agent-decision-receipts` | B | PASS | `49221965167` | CLEAN | 0 |
+| `agent-harness` | B | PASS | `49221970166` | CLEAN | 0 |
+| `agenthub` | B | PASS | `49221975588` | CLEAN | 0 |
+| `ai-security` | B | PASS | `49221980781` | CLEAN | 0 |
+| `alirezarezvani-ad-creative` | B | PASS | `49221985936` | CLEAN | 0 |
+| `alirezarezvani-churn-prevention` | B | PASS | `49221991259` | CLEAN | 0 |
+| `alirezarezvani-cold-email` | B | PASS | `49221996690` | CLEAN | 0 |
+| `alirezarezvani-content-strategy` | B | PASS | `49222002172` | CLEAN | 0 |
+| `alirezarezvani-copy-editing` | B | PASS | `49222007464` | CLEAN | 0 |
+| `alirezarezvani-copywriting` | B | PASS | `49222013192` | CLEAN | 0 |
+| `alirezarezvani-design-system` | B | PASS | `49222018810` | CLEAN | 0 |
+| `alirezarezvani-email-sequence` | B | PASS | `49222023930` | CLEAN | 0 |
+| `alirezarezvani-seo-audit` | B | PASS | `49222028758` | CLEAN | 0 |
+| `analytics-tracking` | B | PASS | `49222034475` | CLEAN | 0 |
+| `andreessen` | B | PASS | `49222040035` | CLEAN | 0 |
+| `autoresearch-agent` | B | PASS | `49222044903` | CLEAN | 0 |
+| `aws-solution-architect` | B | PASS | `49222049814` | CLEAN | 0 |
+| `azure-cloud-architect` | B | PASS | `49222055266` | CLEAN | 0 |
+| `book-to-skill` | B | PASS | `49222060737` | CLEAN | 0 |
+| `browser-automation` | B | PASS | `49222065870` | CLEAN | 0 |
+| `caveman` | B | PASS | `49222071383` | CLEAN | 0 |
+| `changelog-generator` | B | PASS | `49222076567` | CLEAN | 0 |
+| `chaos-engineering` | B | PASS | `49222081679` | CLEAN | 0 |
+| `ci-cd-pipeline-builder` | B | PASS | `49222086743` | CLEAN | 0 |
+| `ciso-advisor` | B | PASS | `49222091816` | CLEAN | 0 |
+| `claude-coach` | B | PASS | `49222097164` | CLEAN | 0 |
+| `clinical-research` | B | PASS | `49222102442` | REVIEW | 0 |
+| `cloud-finops` | B | PASS | `49222107782` | CLEAN | 0 |
+| `cloud-security` | B | PASS | `49222112799` | CLEAN | 0 |
+| `code-reviewer` | B | PASS | `49222118105` | CLEAN | 0 |
+| `codebase-onboarding` | B | PASS | `49222123456` | CLEAN | 0 |
+| `coding-agent-rollout` | B | PASS | `49222128618` | CLEAN | 0 |
+| `commit-craft` | B | PASS | `49222134429` | CLEAN | 0 |
+| `confluence-expert` | B | PASS | `49222140142` | CLEAN | 0 |
+| `context-engine` | B | PARTIAL | `49222145781` | REVIEW | 0 |
+| `coo-advisor` | B | PASS | `49222151128` | CLEAN | 0 |
+| `cpo-advisor` | B | PASS | `49222156775` | CLEAN | 0 |
+| `cro-advisor` | B | PASS | `49222162397` | CLEAN | 0 |
+| `cs-onboard` | B | PARTIAL | `49222167723` | REVIEW | 0 |
+| `cto-advisor` | B | PASS | `49222172697` | CLEAN | 0 |
+| `data-quality-auditor` | B | PASS | `49222177855` | CLEAN | 0 |
+| `database-designer` | B | PASS | `49222182797` | CLEAN | 0 |
+| `decision-logger` | B | PASS | `49222187987` | CLEAN | 0 |
+| `deep-learning-book` | B | PASS | `49222193187` | CLEAN | 0 |
+| `deep-work` | B | PASS | `49222198194` | CLEAN | 0 |
+| `dependency-auditor` | B | PASS | `49222203588` | CLEAN | 0 |
+| `docker-development` | B | PASS | `49222208859` | CLEAN | 0 |
+| `dossier` | B | PASS | `49222215040` | CLEAN | 0 |
+| `env-secrets-manager` | B | PASS | `49222220188` | CLEAN | 0 |
+| `epic-design` | B | PASS | `49222226153` | CLEAN | 0 |
+| `executive-mentor` | B | PASS | `49222232047` | CLEAN | 0 |
+| `extract` | B | PARTIAL | `49222237562` | REVIEW | 0 |
+| `fda-consultant-specialist` | B | PASS | `49222242923` | CLEAN | 0 |
+| `figure-view` | B | PASS | `49222250628` | CLEAN | 0 |
+| `financial-analyst` | B | PASS | `49222256213` | CLEAN | 0 |
+| `fix` | B | PARTIAL | `49222261521` | REVIEW | 0 |
+| `full-page-screenshot` | B | PARTIAL | `49222266812` | REVIEW | 0 |
+| `gcp-cloud-architect` | B | PASS | `49222272375` | CLEAN | 0 |
+| `general-counsel-advisor` | B | PASS | `49222278122` | CLEAN | 0 |
+| `generate` | B | PARTIAL | `49222284028` | REVIEW | 0 |
+| `git-worktree-manager` | B | PASS | `49222289483` | CLEAN | 0 |
+| `google-workspace-cli` | C | PASS | `49222294832` | CLEAN | 0 |
+| `grants` | B | PASS | `49222300043` | CLEAN | 0 |
+| `grill-me` | B | PASS | `49222305381` | CLEAN | 0 |
+| `hivemind` | B | PARTIAL | `49222311093` | REVIEW | 0 |
+| `inbox-setup` | B | PASS | `49222316612` | CLEAN | 0 |
+| `inbox-triage` | B | PASS | `49222322242` | CLEAN | 0 |
+| `incident-response` | B | PASS | `49222327794` | CLEAN | 0 |
+| `jira-expert` | B | PASS | `49222333328` | CLEAN | 0 |
+| `landing` | B | PASS | `49222339536` | CLEAN | 0 |
+| `linkedin-analytics` | B | PASS | `49222344749` | CLEAN | 0 |
+| `linkedin-content` | B | PASS | `49222350281` | CLEAN | 0 |
+| `linkedin-engagement` | B | PASS | `49222355933` | CLEAN | 0 |
+| `linkedin-profile` | B | PASS | `49222361141` | CLEAN | 0 |
+| `linkedin-skills` | B | PASS | `49222366710` | CLEAN | 0 |
+| `linkedin-strategy` | B | PASS | `49222372066` | CLEAN | 0 |
+| `litreview` | B | PASS | `49222378517` | CLEAN | 0 |
+| `markdown-html-orchestrator` | B | PASS | `49222384497` | CLEAN | 0 |
+| `market-research` | B | PASS | `49222390690` | REVIEW | 0 |
+| `md-document` | B | PASS | `49222397252` | CLEAN | 0 |
+| `md-review` | B | PASS | `49222404024` | CLEAN | 0 |
+| `md-slides` | B | PASS | `49222410541` | CLEAN | 0 |
+| `migrate` | B | PARTIAL | `49222416396` | REVIEW | 0 |
+| `migration-architect` | B | PASS | `49222422445` | CLEAN | 0 |
+| `mobile-release` | B | PASS | `49222428504` | CLEAN | 0 |
+| `monetize` | B | PASS | `49222435129` | CLEAN | 0 |
+| `monorepo-navigator` | B | PASS | `49222441309` | CLEAN | 0 |
+| `ms365-tenant-manager` | C | PASS | `49222447065` | CLEAN | 0 |
+| `notebooklm` | B | PASS | `49222452736` | CLEAN | 0 |
+| `observability-designer` | B | PASS | `49222458768` | CLEAN | 0 |
+| `patent` | B | PASS | `49222464755` | CLEAN | 0 |
+| `performance-profiler` | B | PASS | `49222470471` | CLEAN | 0 |
+| `pm-skills` | B | PASS | `49222476334` | CLEAN | 0 |
+| `promote` | B | PARTIAL | `49222481948` | REVIEW | 0 |
+| `pulse` | B | PASS | `49222487631` | CLEAN | 0 |
+| `pw-init` | B | PARTIAL | `49222493395` | REVIEW | 0 |
+| `quality-manager-qms-iso13485` | B | PASS | `49222499197` | CLEAN | 0 |
+| `ra-qm-skills` | B | PARTIAL | `49222505213` | REVIEW | 0 |
+| `rag-architect` | B | PASS | `49222511114` | CLEAN | 0 |
+| `readme-polish` | B | PASS | `49222517246` | CLEAN | 0 |
+| `red-green-proof` | B | PASS | `49222523274` | CLEAN | 0 |
+| `red-team` | B | PASS | `49222528911` | CLEAN | 0 |
+| `regulatory-affairs-head` | B | PASS | `49222534556` | CLEAN | 0 |
+| `remember` | B | PARTIAL | `49222540285` | REVIEW | 0 |
+| `report` | B | PARTIAL | `49222545581` | REVIEW | 0 |
+| `research` | B | PASS | `49222550744` | CLEAN | 0 |
+| `research-finance` | B | PASS | `49222556093` | REVIEW | 0 |
+| `risk-management-specialist` | B | PASS | `49222561267` | CLEAN | 0 |
+| `runbook-generator` | B | PASS | `49222567005` | CLEAN | 0 |
+| `sample-skill` | B | PASS | `49222572584` | CLEAN | 0 |
+| `secrets-vault-manager` | B | PASS | `49222577663` | CLEAN | 0 |
+| `session-handoff` | B | PASS | `49222582796` | CLEAN | 0 |
+| `ship-gate` | B | PASS | `49222587753` | CLEAN | 0 |
+| `skill-retro` | B | PASS | `49222592642` | CLEAN | 0 |
+| `skill-security-auditor` | C | PASS | `49222597771` | CLEAN | 0 |
+| `skill-tester` | B | PASS | `49222602988` | CLEAN | 0 |
+| `slo-architect` | B | PASS | `49222608131` | CLEAN | 0 |
+| `soc2-compliance` | B | PASS | `49222613870` | CLEAN | 0 |
+| `spec-driven-workflow` | B | PASS | `49222619097` | CLEAN | 0 |
+| `sql-database-assistant` | B | PASS | `49222624344` | CLEAN | 0 |
+| `statistical-analyst` | B | PASS | `49222630328` | CLEAN | 0 |
+| `strategic-alignment` | B | PASS | `49222636291` | CLEAN | 0 |
+| `syllabus` | B | PASS | `49222641992` | CLEAN | 0 |
+| `tc-tracker` | B | PASS | `49222648231` | CLEAN | 0 |
+| `tech-debt-tracker` | B | PASS | `49222653895` | CLEAN | 0 |
+| `terraform-patterns` | B | PASS | `49222659564` | CLEAN | 0 |
+| `universal-scraping-architect` | B | PASS | `49222664971` | CLEAN | 0 |
+| `workflow-builder` | B | PASS | `49222670589` | CLEAN | 0 |
+| `write-a-skill` | B | PASS | `49222676072` | CLEAN | 0 |
