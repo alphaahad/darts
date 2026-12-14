@@ -238,25 +238,61 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
   gap: 0;
 }
 @media (max-width: 900px) {
-  .ribbon-cascade { width: 120vw; right: -18vw; top: 1rem; opacity: .28; }
+  .ribbon-cascade {
+    width: 128vw; right: -2.5rem; top: 3.75rem;
+    transform: rotate(-14deg) scale(.74);
+    transform-origin: top right;
+    opacity: 1;
+  }
+  .hero {
+    min-height: 100svh;
+    padding: 15.75rem 0 2.75rem;
+    align-items: flex-end;
+  }
+  .search-row { flex-direction: column; }
+  .search-row .btn { width: 100%; min-height: 3rem; }
 }
 .ribbon-row {
   display: flex; align-items: center; justify-content: flex-end;
   margin-top: -.45rem;
-  animation: ribbonDrift 28s linear infinite alternate;
+  animation: ribbonDrift 14s ease-in-out infinite alternate;
 }
-.ribbon-row:nth-child(even) { animation-direction: alternate-reverse; animation-duration: 34s; margin-right: 3.5rem; }
+.ribbon-row:nth-child(even) { animation-direction: alternate-reverse; animation-duration: 18s; margin-right: 3.5rem; }
 .ribbon-row:nth-child(3n) { margin-right: 1.5rem; }
-@keyframes ribbonDrift { from { transform: translateX(0); } to { transform: translateX(-3.5rem); } }
+@keyframes ribbonDrift {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-2.5rem, 4px, 0); }
+}
+@keyframes flagWave {
+  0%, 100% { transform: rotate(0deg) skewX(0deg) scaleY(1) translateY(0); }
+  25% { transform: rotate(1.7deg) skewX(-2.4deg) scaleY(.965) translateY(-2.5px); }
+  50% { transform: rotate(-.9deg) skewX(1.6deg) scaleY(1.02) translateY(2px); }
+  75% { transform: rotate(1.2deg) skewX(-1.3deg) scaleY(.98) translateY(-1.5px); }
+}
+@keyframes clothSheen {
+  0% { background-position: 140% 0; }
+  100% { background-position: -60% 0; }
+}
 .ribbon-tag {
   position: relative;
   display: inline-flex; align-items: center; justify-content: center;
   padding: .85rem 2.6rem .85rem 2rem;
   margin-left: -1.6rem;
   font: 700 1.05rem/1 var(--sans); letter-spacing: -.015em; white-space: nowrap;
-  background-image: repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 2px, rgba(0,0,0,.04) 2px 4px);
+  transform-origin: right center;
+  will-change: transform;
+  animation: flagWave 4.6s ease-in-out infinite;
+  background-image:
+    linear-gradient(108deg, transparent 34%, rgba(255,255,255,.15) 50%, transparent 66%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 2px, rgba(0,0,0,.04) 2px 4px);
+  background-size: 240% 100%, auto;
   box-shadow: -8px 10px 18px -4px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.16);
 }
+.ribbon-tag:nth-child(2n) { animation-duration: 5.3s; animation-delay: -1.4s; }
+.ribbon-tag:nth-child(3n) { animation-duration: 4.1s; animation-delay: -2.6s; }
+.ribbon-tag:nth-child(4n) { animation-duration: 5.9s; animation-delay: -.7s; }
+.ribbon-row:nth-child(2n) .ribbon-tag { animation-delay: -1.9s; }
+.ribbon-row:nth-child(3n) .ribbon-tag { animation-delay: -3.1s; }
 .tail-v { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 16px 50%); padding-left: 2.35rem; }
 .tail-pt { clip-path: polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%); padding-left: 2.35rem; }
 .tail-pill { border-radius: 999px 0 0 999px; padding-left: 2rem; }
@@ -393,7 +429,25 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
   border-top: 1px solid var(--rule); border-left: 1px solid var(--rule);
 }
 @media (max-width: 900px) { .client-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 480px) { .client-grid { grid-template-columns: 1fr; } }
+.mobile-laptop-hint {
+  display: none;
+}
+@media (max-width: 760px) {
+  .mobile-laptop-hint {
+    display: block;
+    margin-top: 1.25rem;
+    padding-top: .875rem;
+    border-top: 1px solid var(--rule);
+    font: 400 .75rem/1.45 var(--mono-ui);
+    color: var(--ink-2);
+  }
+  .ed-section { padding: 3rem 0; }
+  .script-title { font-size: clamp(3.5rem, 16vw, 5.25rem); }
+  .disc-num { font-size: 4.5rem; }
+  .client-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .client-grid li a { min-height: 5.25rem; padding: .875rem; }
+  .client-grid li a span:first-child { font-size: .9375rem; }
+}
 .client-grid li a {
   display: flex; flex-direction: column; justify-content: space-between; min-height: 7.25rem;
   padding: 1.25rem; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
