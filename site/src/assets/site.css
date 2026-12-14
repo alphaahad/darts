@@ -238,16 +238,23 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
   gap: 0;
 }
 @media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 5.25rem 0 2.75rem;
+  }
   .ribbon-cascade {
-    width: 128vw; right: -2.5rem; top: 3.75rem;
-    transform: rotate(-14deg) scale(.74);
+    position: relative;
+    top: auto;
+    right: auto;
+    align-self: flex-end;
+    width: 130vw;
+    margin: 0 -2.5rem 1.75rem 0;
+    transform: rotate(-13deg) scale(.74);
     transform-origin: top right;
     opacity: 1;
-  }
-  .hero {
-    min-height: 100svh;
-    padding: 15.75rem 0 2.75rem;
-    align-items: flex-end;
   }
   .search-row { flex-direction: column; }
   .search-row .btn { width: 100%; min-height: 3rem; }
