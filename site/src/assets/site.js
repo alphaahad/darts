@@ -199,13 +199,14 @@
     return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
   }
   function highlight(text, ts) {
-    var safe = escapeHtml(text);
-    ts.forEach(function (t) {
-      if (t.length < 3) return;
-      var re = new RegExp("(" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
-      safe = safe.replace(re, "<mark>$1</mark>");
+    var pats = ts.filter(function (t) { return t.length >= 3; }).map(function (t) {
+      return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     });
-    return safe;
+    if (!pats.length) return escapeHtml(text);
+    var re = new RegExp("(" + pats.join("|") + ")", "ig");
+    return String(text).split(re).map(function (part, i) {
+      return i % 2 === 1 ? "<mark>" + escapeHtml(part) + "</mark>" : escapeHtml(part);
+    }).join("");
   }
   function resultHtml(it, ts) {
     var flags = [];
