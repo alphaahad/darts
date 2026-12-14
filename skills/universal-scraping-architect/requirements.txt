@@ -1,0 +1,8 @@
+# Universal Scraping Architect — runtime dependencies (BYOK, free-tier compatible).
+# Dependencies are declared here for pre-install review rather than installed ad hoc.
+# Firecrawl is only needed for Mode 1 (API-driven); the local/BS4 path needs the rest.
+# Modified for Skilling: pinned package versions (R11).
+firecrawl==1.12.0
+pandas==2.2.3
+requests==2.32.3
+beautifulsoup4==4.12.3

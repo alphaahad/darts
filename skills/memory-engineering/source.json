@@ -1,0 +1,69 @@
+{
+  "id": "memory-engineering",
+  "name": "Memory Engineering",
+  "description": "Use before adding memory to an agent or when a memory store keeps growing (long context vs RAG vs graph vs agentic memory, what to expire). Prices the design with memory_cost_profiler.py and refuses one without a...",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "engineering/memory-engineering/skills/memory-engineering",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Alireza Rezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d5ad3e6f8b624f6486ce0bcf04b60e27c9c2e9f8defd10b1097cc12ef2f827e2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/memory-engineering/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

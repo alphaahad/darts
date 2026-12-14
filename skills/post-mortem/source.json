@@ -1,0 +1,59 @@
+{
+  "id": "post-mortem",
+  "name": "post-mortem",
+  "description": "Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. Scores it against the original assumptions and dissent.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/post-mortem",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "734fc56cf0e9f47bd1f3d8d3c57570b522b317c4d50cbfa6bbef4653c874416f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.0",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "checklist": "reviews/post-mortem/2026-12-14-checklist.md"
+  }
+}

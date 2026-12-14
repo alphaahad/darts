@@ -1,0 +1,71 @@
+{
+  "id": "figure-view",
+  "name": "Figure View",
+  "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver...",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "engineering/figure-view",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Alireza Rezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c2235218f47a21142c44027f9e44b36b03bd8a131a791d3f9d812afecf6c4d7a",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/figure-view/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

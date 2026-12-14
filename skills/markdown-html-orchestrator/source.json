@@ -1,0 +1,71 @@
+{
+  "id": "markdown-html-orchestrator",
+  "name": "Markdown Html Orchestrator",
+  "description": "Use when the user wants a markdown file turned into a single-file interactive HTML page (document, code review or slide deck). Classifies it with doctype_classifier.py and routes to md-document, md-review or md-slides.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "markdown-html/skills/markdown-html-orchestrator",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Alireza Rezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e789a3d9a2e6ebc8c5a897310463c8d0873c6d8dce2551a3ce7d85533b299682",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/markdown-html-orchestrator/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

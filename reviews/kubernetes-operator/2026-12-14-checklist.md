@@ -1,0 +1,7 @@
+# Review Checklist — `kubernetes-operator`
+
+- **Date:** 2026-12-14
+- **Reviewer (first pass):** Gemini 4 Hydrogen (AI first pass)
+- **Risk class:** A
+- **Verdict:** ready (`awaiting-sign-off`)
+- **Summary:** Clean Kubernetes operator design and implementation skill with no scripts or safety issues.

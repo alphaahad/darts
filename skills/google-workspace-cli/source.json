@@ -1,0 +1,69 @@
+{
+  "id": "google-workspace-cli",
+  "name": "google-workspace-cli",
+  "description": "Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive, Sheets, Calendar, Docs, Chat, Tasks). Sets up auth with auth_setup_guide.py, diagnoses with gws_doctor.py, runs recipes with gws_recipe_runner.py and audits security with workspace_audit.py.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "engineering-team/google-workspace-cli/skills/google-workspace-cli",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) alirezarezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9f22a9d0eda7dd6fdc074621b408518315bc431d02c35ac258bd8fb5b3d4ab86",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "www.googleapis.com"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "@googleworkspace/cli@0.6.1"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.0",
+    "status": "awaiting-sign-off",
+    "reviewers": [],
+    "ai_assisted": true,
+    "checklist": "reviews/google-workspace-cli/2026-12-14-checklist.md"
+  }
+}

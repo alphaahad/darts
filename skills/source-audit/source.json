@@ -1,0 +1,69 @@
+{
+  "id": "source-audit",
+  "name": "Source Audit",
+  "description": "Use before publishing a draft that cites links: verify that each claim is actually supported by the source it points to, link by link. Triggers include \u5ba1\u7a3f\u3001\u6838\u67e5\u4fe1\u6e90\u3001\u53d1\u5e03\u524d\u68c0\u67e5\u3001fact-check\u3001\u8fd9\u7bc7\u80fd\u4e0d\u80fd\u53d1\u3001\u91cc\u9762\u8bf4\u7684\u5bf9\u4e0d\u5bf9, or any review of an...",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "marketing-skill/skills/source-audit",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Alireza Rezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5829ca0ffbde97133ad8f509895cc9ae80d9deff3f2575c296908286a6452ab0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)"
+    ],
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/source-audit/2026-12-14-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

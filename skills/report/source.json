@@ -1,0 +1,67 @@
+{
+  "id": "report",
+  "name": "report",
+  "description": "Summarize Playwright results. Use whenever the user asks how tests went, for a test report or status.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "engineering-team/playwright-pro/skills/report",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "url": "https://github.com/alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) alirezarezvani",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "738d70d1d78ab66e03154cd281f61ab0cf82fa7f5e0657ea1d0a29323b935e98",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [
+      "SLACK_WEBHOOK_URL"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.0",
+    "status": "awaiting-sign-off",
+    "reviewers": [],
+    "ai_assisted": true,
+    "checklist": "reviews/report/2026-12-14-checklist.md"
+  }
+}

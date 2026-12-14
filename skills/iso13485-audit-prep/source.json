@@ -1,0 +1,55 @@
+{
+  "id": "iso13485-audit-prep",
+  "name": "iso13485-audit-prep",
+  "description": "Use for /compliance-os:iso13485-audit-prep, or before an ISO 13485 internal audit or DHF closure.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "path": "compliance-os/skills/iso13485-audit-prep",
+    "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "retrieved": "2026-12-14"
+  },
+  "authors": [
+    {
+      "name": "alirezarezvani",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) alirezarezvani",
+  "basis": "licence",
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "225e5dcb611cdc7f43bc549c532985686ba6cbf1732d6cb20e0831972e38f6fc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.0",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "checklist": "reviews/iso13485-audit-prep/2026-12-14-checklist.md"
+  }
+}
