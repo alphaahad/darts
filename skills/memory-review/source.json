@@ -55,9 +55,13 @@
   },
   "review": {
     "standard_version": "1.0",
-    "status": "awaiting-sign-off",
-    "reviewers": [],
+    "status": "approved",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ],
     "ai_assisted": true,
-    "checklist": "reviews/memory-review/2026-12-14-checklist.md"
+    "checklist": "reviews/memory-review/2026-12-14-checklist.md",
+    "approved": "2026-12-14",
+    "next_review_due": "2027-12-14"
   }
 }
