@@ -719,3 +719,20 @@ thead th { font-weight: 700; }
 @media print {
   .site-head, .site-foot, .preview-banner, .install .btn, .howto, .facets { display: none !important; }
 }
+
+/* ---------- Darts entrance overlay (CSP-safe) */
+.dart-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+.dart-intro > svg {
+  width: min(88vmin, 540px);
+  height: min(88vmin, 540px);
+  overflow: visible;
+}

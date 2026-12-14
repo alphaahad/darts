@@ -307,10 +307,11 @@ class Site:
             banner = ('<div class="preview-banner" role="note"><div class="wrap">'
                       "<strong>Preview build.</strong> This copy includes skills still awaiting human sign-off. "
                       "They are marked on every page and are not part of the public site yet.</div></div>")
+        intro = f'\n<script src="{root}assets/intro.js"></script>' if body_class == "home" else ""
         out = self.tpl["base"].substitute(
             title=esc(title), description=esc(description), root=root, body=body,
             nav="\n".join(nav), preview_banner=banner, body_class=body_class,
-            repo=REPO_URL, year=dt.date.today().year,
+            intro_script=intro, repo=REPO_URL, year=dt.date.today().year,
         )
         dest = DIST / rel_path
         dest.parent.mkdir(parents=True, exist_ok=True)
