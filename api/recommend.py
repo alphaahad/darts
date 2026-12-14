@@ -2,6 +2,7 @@
 
 Uses GEMINI_API_KEY (configured on Vercel) to rerank pre-filtered Darts
 candidates for natural-language use-case queries and explain why each fits.
+Falls back cleanly across multiple Gemini models on quota/rate-limit or 5xx.
 Standard library only.
 """
 from __future__ import annotations
@@ -13,7 +14,12 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler
 
 MAX_BODY = 32768
-MODEL = "gemini-2.5-flash"
+MODELS = (
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-2.0-flash",
+    "gemini-2.0-flash-lite",
+)
 
 
 class handler(BaseHTTPRequestHandler):
@@ -77,7 +83,6 @@ class handler(BaseHTTPRequestHandler):
             f"Candidates:\n{json.dumps(candidates, ensure_ascii=False)}"
         )
 
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={api_key}"
         req_data = json.dumps({
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
@@ -86,19 +91,33 @@ class handler(BaseHTTPRequestHandler):
                 "maxOutputTokens": 400,
             },
         }).encode("utf-8")
-        req = urllib.request.Request(
-            url, data=req_data, headers={"Content-Type": "application/json"}, method="POST"
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=8) as resp:
-                res_json = json.loads(resp.read().decode("utf-8"))
-            text = res_json["candidates"][0]["content"]["parts"][0]["text"]
-            parsed = json.loads(text)
-            recs = [
-                {"id": str(r["id"]), "reason": str(r.get("reason") or "")[:180]}
-                for r in (parsed.get("recommendations") or [])
-                if isinstance(r, dict) and r.get("id") in valid_ids
-            ][:5]
-            self._send(200, {"ok": True, "recommendations": recs})
-        except (urllib.error.URLError, KeyError, IndexError, json.JSONDecodeError):
-            self._send(502, {"ok": False, "reason": "upstream_error"})
+
+        last_err = "upstream_error"
+        for model in MODELS:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+            req = urllib.request.Request(
+                url, data=req_data, headers={"Content-Type": "application/json"}, method="POST"
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=7) as resp:
+                    res_json = json.loads(resp.read().decode("utf-8"))
+                text = res_json["candidates"][0]["content"]["parts"][0]["text"]
+                parsed = json.loads(text)
+                recs = [
+                    {"id": str(r["id"]), "reason": str(r.get("reason") or "")[:180]}
+                    for r in (parsed.get("recommendations") or [])
+                    if isinstance(r, dict) and r.get("id") in valid_ids
+                ][:5]
+                self._send(200, {"ok": True, "model": model, "recommendations": recs})
+                return
+            except urllib.error.HTTPError as e:
+                last_err = f"http_{e.code}"
+                if e.code in (400, 401, 403):
+                    # Bad key or invalid request: don't burn remaining models
+                    break
+                continue
+            except (urllib.error.URLError, KeyError, IndexError, json.JSONDecodeError, TimeoutError):
+                last_err = "model_failed"
+                continue
+
+        self._send(502, {"ok": False, "reason": last_err})
