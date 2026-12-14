@@ -845,10 +845,19 @@ class Site:
         idx = []
         for s in self.skills:
             m, r = self.roles[s["categories"]["primary"]]
+            kw_parts = list((s.get("categories") or {}).get("task") or [])
+            if s.get("_folder"):
+                sp = s["_folder"] / "SKILL.md"
+                if sp.is_file():
+                    raw = sp.read_text(encoding="utf-8", errors="replace")
+                    heads = re.findall(r"^#{1,3}\s+(.+)$", raw, re.M)
+                    kw_parts.extend(h.strip() for h in heads[:8])
+            kw = " ".join(kw_parts)[:180]
             idx.append({
                 "id": s["id"], "n": s["_name"], "d": s["description"][:240],
                 "m": m["name"], "r": r["name"],
                 "x": " ".join(self.roles[x][1]["name"] + " " + " ".join(self.roles[x][1].get("examples", [])) for x in s["_roles"]),
+                "kw": kw,
                 "a": ", ".join(a["name"] for a in s.get("authors", [])),
                 "k": s.get("risk_class", "A"), "rk": RISK.get(s.get("risk_class"), ("",))[0],
                 "p": s["review"]["status"] != "approved",

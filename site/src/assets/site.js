@@ -157,7 +157,7 @@
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (items) {
           items.forEach(function (it) {
-            it._n = norm(it.n); it._d = norm(it.d); it._r = norm(it.m + " " + it.r); it._x = norm(it.x); it._a = norm(it.a);
+            it._n = norm(it.n); it._d = norm(it.d); it._r = norm(it.m + " " + it.r); it._x = norm(it.x); it._kw = norm(it.kw); it._a = norm(it.a);
           });
           return items;
         });
@@ -165,11 +165,29 @@
     return indexPromise;
   }
   function norm(s) { return (s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, ""); }
-  var STOP = { a: 1, an: 1, the: 1, to: 1, for: 1, of: 1, and: 1, my: 1, me: 1, i: 1, with: 1, help: 1, how: 1, do: 1, in: 1, on: 1, something: 1 };
+  var STOP = {
+    a: 1, an: 1, the: 1, to: 1, for: 1, of: 1, and: 1, my: 1, me: 1, i: 1, with: 1, help: 1, how: 1, do: 1,
+    in: 1, on: 1, something: 1, need: 1, skill: 1, skills: 1, dart: 1, darts: 1, make: 1, create: 1, build: 1,
+    want: 1, use: 1, using: 1, pulled: 1, from: 1, that: 1, this: 1, can: 1, would: 1, like: 1, into: 1, get: 1,
+    give: 1, please: 1, best: 1, should: 1, could: 1
+  };
+  var SYNONYMS = {
+    jira: ["sprint", "agile", "backlog", "ticket", "pm", "scrum", "roadmap"],
+    sprint: ["agile", "scrum", "standup", "retrospective", "product", "jira"],
+    table: ["spreadsheet", "xlsx", "excel", "csv", "markdown", "matrix", "report"],
+    report: ["summary", "analysis", "metrics", "dashboard", "status", "memo"],
+    reports: ["summary", "analysis", "metrics", "dashboard", "status", "memo"],
+    cv: ["resume", "job", "career", "interview", "cover"],
+    budget: ["finance", "expense", "money", "ledger", "cash"],
+    lease: ["rent", "tenant", "contract", "legal", "landlord"],
+    accessibility: ["wcag", "aria", "contrast", "a11y", "screenreader"],
+    email: ["outreach", "newsletter", "reply", "cold", "inbox"]
+  };
   function terms(q) {
     return norm(q).split(/[^a-z0-9]+/).filter(function (t) { return t && !STOP[t]; });
   }
   function stemMatch(hay, t) {
+    if (!hay) return false;
     if (hay.indexOf(t) !== -1) return true;
     if (t.length > 4) { var s = t.replace(/(ing|ers|er|es|s|ed)$/, ""); if (s.length > 3 && hay.indexOf(s) !== -1) return true; }
     return false;
@@ -184,9 +202,15 @@
         var s = 0;
         if (stemMatch(it._n, t)) s += 8;
         if (stemMatch(it._r, t)) s += 4;
-        if (stemMatch(it._d, t)) s += 2;
+        if (stemMatch(it._d, t)) s += 2.5;
+        if (stemMatch(it._kw, t)) s += 2;
         if (stemMatch(it._x, t)) s += 1.5;
         if (stemMatch(it._a, t)) s += 1;
+        if (!s && SYNONYMS[t]) {
+          SYNONYMS[t].forEach(function (syn) {
+            if (stemMatch(it._n, syn) || stemMatch(it._d, syn) || stemMatch(it._kw, syn) || stemMatch(it._r, syn)) s = Math.max(s, 1.8);
+          });
+        }
         if (!s) all = false;
         score += s;
       });
@@ -208,12 +232,14 @@
       return i % 2 === 1 ? "<mark>" + escapeHtml(part) + "</mark>" : escapeHtml(part);
     }).join("");
   }
-  function resultHtml(it, ts) {
+  function resultHtml(it, ts, reason) {
     var flags = [];
     if (it.p) flags.push("Awaiting human sign-off");
     if (it.v) flags.push("Verified creator");
+    var ai = reason ? '<span class="result-reason"><span class="result-ai-badge">Recommended</span> ' + escapeHtml(reason) + "</span>" : "";
     return '<li><a href="' + root + "skills/" + encodeURIComponent(it.id) + '/">' +
       '<span class="result-name">' + highlight(it.n, ts) + "</span>" +
+      ai +
       '<span class="result-desc">' + highlight(it.d, ts) + "</span>" +
       '<span class="result-meta">' + escapeHtml(it.m + ", " + it.r) + ". Class " + escapeHtml(it.k) + ": " + escapeHtml(it.rk.toLowerCase()) + "." +
       (flags.length ? " " + escapeHtml(flags.join(". ")) + "." : "") + "</span></a></li>";
@@ -226,8 +252,29 @@
     var results = full ? document.querySelector("[data-search-results]") : form.querySelector("[data-search-results]");
     if (!input || !results) return;
     var limit = full ? 500 : 5;
+    var aiTimer = 0, aiAbort = null;
+
+    function renderList(found, ts, q, recMap) {
+      var list = found.slice();
+      if (recMap) {
+        var top = [], rest = [];
+        list.forEach(function (it) { if (recMap[it.id]) top.push(it); else rest.push(it); });
+        top.sort(function (a, b) { return recMap[a.id].idx - recMap[b.id].idx; });
+        list = top.concat(rest);
+      }
+      var shown = list.slice(0, limit);
+      var html = '<ul class="result-list" role="list">' + shown.map(function (it) {
+        return resultHtml(it, ts, recMap && recMap[it.id] ? recMap[it.id].reason : "");
+      }).join("") + "</ul>";
+      if (list.length > shown.length) {
+        html += '<p class="result-more"><a href="' + root + "search/?q=" + encodeURIComponent(q) + '">See all ' + list.length + " results</a></p>";
+      }
+      results.innerHTML = html;
+    }
 
     function run() {
+      clearTimeout(aiTimer);
+      if (aiAbort) { aiAbort.abort(); aiAbort = null; }
       var q = input.value.trim();
       if (!q) {
         results.innerHTML = ""; if (!full) results.hidden = true;
@@ -243,13 +290,36 @@
           if (status) status.textContent = "No skills found.";
           return;
         }
-        var shown = found.slice(0, limit);
-        var html = '<ul class="result-list" role="list">' + shown.map(function (it) { return resultHtml(it, ts); }).join("") + "</ul>";
-        if (found.length > shown.length) {
-          html += '<p class="result-more"><a href="' + root + "search/?q=" + encodeURIComponent(q) + '">See all ' + found.length + " results</a></p>";
-        }
-        results.innerHTML = html;
+        renderList(found, ts, q, null);
         if (status) status.textContent = found.length === 1 ? "1 skill found." : found.length + " skills found.";
+
+        if (ts.length >= 3 && typeof AbortController !== "undefined") {
+          aiTimer = setTimeout(function () {
+            if (input.value.trim() !== q) return;
+            aiAbort = new AbortController();
+            var payload = {
+              query: q.slice(0, 240),
+              candidates: found.slice(0, 35).map(function (it) {
+                return { id: it.id, n: it.n, d: it.d, m: it.m, r: it.r, kw: it.kw || "" };
+              })
+            };
+            fetch(root + "api/recommend", {
+              method: "POST",
+              credentials: "omit",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+              signal: aiAbort.signal
+            }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+              if (!data || !data.ok || !Array.isArray(data.recommendations) || !data.recommendations.length) return;
+              if (input.value.trim() !== q) return;
+              var recMap = {};
+              data.recommendations.forEach(function (rec, idx) {
+                if (rec && rec.id) recMap[rec.id] = { idx: idx, reason: rec.reason || "" };
+              });
+              renderList(found, ts, q, recMap);
+            }).catch(function () { /* keep local Layer 1 results silently */ });
+          }, 500);
+        }
       }).catch(function () {
         results.hidden = false;
         results.innerHTML = '<p class="result-empty">Search could not load. You can still <a href="' + root + 'markets/">browse by field</a>.</p>';
