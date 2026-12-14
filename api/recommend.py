@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler
@@ -94,6 +95,7 @@ class handler(BaseHTTPRequestHandler):
             },
         }).encode("utf-8")
 
+        t0 = time.monotonic()
         last_err = "upstream_error"
         for model in MODELS:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
@@ -110,6 +112,14 @@ class handler(BaseHTTPRequestHandler):
                     for r in (parsed.get("recommendations") or [])
                     if isinstance(r, dict) and r.get("id") in valid_ids
                 ][:5]
+                print(json.dumps({
+                    "event": "ai_search",
+                    "outcome": "ok",
+                    "model": model,
+                    "results": len(recs),
+                    "query_len": len(query),
+                    "latency_ms": round((time.monotonic() - t0) * 1000),
+                }), flush=True)
                 self._send(200, {"ok": True, "model": model, "recommendations": recs})
                 return
             except urllib.error.HTTPError as e:
@@ -122,4 +132,11 @@ class handler(BaseHTTPRequestHandler):
                 last_err = "model_failed"
                 continue
 
+        print(json.dumps({
+            "event": "ai_search",
+            "outcome": "error",
+            "reason": last_err,
+            "query_len": len(query),
+            "latency_ms": round((time.monotonic() - t0) * 1000),
+        }), flush=True)
         self._send(502, {"ok": False, "reason": last_err})
