@@ -114,8 +114,24 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 .preview-banner { background: var(--ink-strong); color: #fff; font: 500 .8125rem/1.4 var(--mono-ui); padding: .5rem var(--gutter); position: relative; z-index: 1001; }
 .site-head {
   position: fixed; top: 0; left: 0; right: 0; z-index: 990;
-  padding: 1.5rem var(--gutter) 1rem;
+  padding: 1.25rem var(--gutter) 1rem;
   pointer-events: none;
+}
+body:not(.home) .site-head {
+  background: rgba(245, 245, 245, .88);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+  pointer-events: auto;
+}
+@media (max-width: 900px) {
+  .site-head {
+    background: rgba(245, 245, 245, .9);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--rule);
+    pointer-events: auto;
+  }
 }
 .head-inner {
   display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;
@@ -339,10 +355,10 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 .search input:focus { outline: none; border-color: var(--ink-strong); }
 .search input::placeholder { color: var(--ink-3); }
 .btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .4rem .5rem;
   min-height: 2.75rem; padding: .6rem 1.75rem; border: 0; border-radius: 0;
-  font: 500 .875rem/1 var(--sans); letter-spacing: .04em; text-transform: uppercase;
-  text-decoration: none; cursor: pointer;
+  font: 500 .875rem/1.2 var(--sans); letter-spacing: .04em; text-transform: uppercase;
+  text-decoration: none; text-align: center; cursor: pointer;
   transition: transform .12s var(--ease), background-color .18s var(--ease), color .18s var(--ease);
 }
 .btn:active { transform: scale(.96); }
@@ -351,7 +367,7 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 .btn-secondary { background: transparent; color: var(--ink); border: 1px solid var(--rule-strong); }
 .btn-secondary:hover { background: var(--ink); color: #fff; opacity: 1; }
 .btn-text { background: none; border: 0; padding: .5rem 0; font: 500 .875rem var(--sans); text-decoration: underline; cursor: pointer; }
-.btn-sub { font: 400 .75rem var(--mono-ui); opacity: .75; }
+.btn-sub { font: 400 .75rem var(--mono-ui); opacity: .75; white-space: nowrap; }
 
 .search-try {
   display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .875rem 0 0;
@@ -402,12 +418,12 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 /* ---------- Section (01): Ballet Heading + 2-Col Hairline Everyday Rows */
 .ed-section { padding: clamp(4rem, 8vw, 7rem) 0; border-top: 1px solid var(--rule); }
 .script-head {
-  display: flex; align-items: baseline; flex-wrap: wrap; gap: .5rem 1.5rem;
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 1.15rem 1.5rem;
   margin-bottom: clamp(2rem, 4vw, 3.5rem);
 }
 .script-title {
   font-family: var(--ballet); font-weight: 400;
-  font-size: clamp(4.25rem, 11vw, 9.5rem); line-height: .95; color: var(--ink);
+  font-size: clamp(4.25rem, 11vw, 9.5rem); line-height: 1.1; color: var(--ink);
 }
 .script-idx { font: 400 .8125rem var(--mono-ui); color: var(--ink-2); }
 
@@ -460,8 +476,9 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
   .client-grid li a { min-height: 5.25rem; padding: .875rem; }
   .client-grid li a span:first-child { font-size: .9375rem; }
 }
+.client-grid li { display: flex; }
 .client-grid li a {
-  display: flex; flex-direction: column; justify-content: space-between; min-height: 7.25rem;
+  display: flex; flex-direction: column; justify-content: space-between; width: 100%; min-height: 7.25rem;
   padding: 1.25rem; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
   text-decoration: none; background: transparent;
   transition: background-color .2s var(--ease), color .2s var(--ease);
@@ -483,6 +500,7 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 .marquee-band:hover .marquee-track { animation-play-state: paused; }
 @keyframes marqueeRun { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
+.marquee-band + .ed-section { padding-top: clamp(2.5rem, 5vw, 4rem); }
 /* ---------- Section (02): Disciplines Sequential Split (Giant Ballet Numerals 1/2/3) */
 .disc-row {
   display: grid; grid-template-columns: minmax(6rem, .45fr) minmax(0, 1fr);
@@ -544,16 +562,17 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 }
 
 /* ---------- Inner Pages (Markets, Skills, Prose) kept clean & matching */
-.crumbs { margin: 6.5rem 0 1.25rem; font: 400 .8125rem/1.4 var(--mono-ui); }
+body:not(.home) main { padding-top: 5.5rem; }
+.crumbs { margin: 1.5rem 0 1.25rem; font: 400 .8125rem/1.4 var(--mono-ui); }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem; margin: 0; padding: 0; }
 .crumbs li:not(:last-child)::after { content: "/"; margin-left: .375rem; color: var(--ink-3); }
 .crumbs a, .crumbs span { display: inline-block; padding: .25rem 0; }
-.prose-page { max-width: 48rem; padding-top: 5.5rem; }
-.prose-page h1, .search-page h1, .wrap > h1:first-child { font-weight: 450; font-size: clamp(2.125rem, 4vw, 3.25rem); letter-spacing: -.03em; margin: 2rem 0 1rem; }
+.prose-page { max-width: 48rem; padding-top: 1.5rem; }
+.prose-page h1, .search-page h1, .wrap > h1:first-child { font-weight: 450; font-size: clamp(2.125rem, 4vw, 3.25rem); letter-spacing: -.03em; margin: 1.5rem 0 1rem; }
 .prose-page h2 { font-weight: 500; font-size: 1.625rem; margin: 2.5rem 0 .875rem; }
 .prose-page ul, .prose-page ol { padding-left: 1.5rem; }
 .prose-page li { margin-bottom: .5rem; }
-.search-page { padding-top: 5.5rem; }
+.search-page { padding-top: 1.5rem; }
 .lead { font: 400 1.25rem/1.55 var(--sans); color: var(--ink-2); max-width: 44em; }
 .small { font-size: .875rem; color: var(--ink-2); }
 .mt { margin-top: 2rem; }
@@ -567,7 +586,7 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 .market-row > a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; text-decoration: none; margin-bottom: .35rem; }
 .market-row > a::after { content: ""; position: absolute; inset: 0; }
 .market-name { font: 400 1.375rem/1.2 var(--sans); letter-spacing: -.018em; }
-.market-count { font: 400 .75rem var(--mono-ui); color: var(--ink-2); }
+.market-count { font: 400 .75rem var(--mono-ui); color: var(--ink-2); white-space: nowrap; flex-shrink: 0; }
 .market-desc { margin: 0 0 .35rem; color: var(--ink-2); font-size: .9375rem; }
 .market-roles { margin: 0; font: 400 .8125rem var(--mono-ui); color: var(--ink-3); }
 .reg { display: inline-block; font: 400 .7rem var(--mono-ui); border: 1px solid var(--rule-strong); padding: .1rem .35rem; margin-left: .35rem; }
@@ -651,6 +670,14 @@ code { font-family: var(--mono); font-size: .86em; background: var(--paper-2); p
 .dl-row { display: grid; grid-template-columns: minmax(10rem, 14rem) 1fr; gap: .25rem 1.5rem; padding: .75rem 0; border-bottom: 1px solid var(--rule); }
 .dl-row dt { font: 600 .9375rem var(--sans); }
 .dl-row dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .dl-row { grid-template-columns: 1fr; gap: .25rem; }
+  .install .btn-primary { width: 100%; font-size: .8125rem; padding: .75rem 1rem; }
+  .class-table thead { display: none; }
+  .class-table tr { display: block; padding: .85rem 0; border-bottom: 1px solid var(--rule); }
+  .class-table th, .class-table td { display: block; padding: .2rem 0; border: 0; }
+  .class-table th[scope="row"] { display: flex; align-items: center; gap: .5rem; font-weight: 600; margin-bottom: .25rem; }
+}
 .filelist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); }
 .filelist li { display: flex; justify-content: space-between; padding: .5rem 0; border-bottom: 1px solid var(--rule); }
 .table-wrap { overflow-x: auto; border-top: 1px solid var(--rule-strong); margin-bottom: 1.25rem; }
