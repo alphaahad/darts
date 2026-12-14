@@ -327,4 +327,14 @@
       }
     });
   });
+
+  /* ------------------------------------------------------------ blueprint spotlight */
+  var hero = document.querySelector(".hero");
+  if (hero && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    hero.addEventListener("pointermove", function (e) {
+      var r = hero.getBoundingClientRect();
+      hero.style.setProperty("--mx", Math.round(e.clientX - r.left) + "px");
+      hero.style.setProperty("--my", Math.round(e.clientY - r.top) + "px");
+    }, { passive: true });
+  }
 })();
