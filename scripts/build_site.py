@@ -693,7 +693,7 @@ class Site:
     {files_html}
     <section aria-labelledby="record"><h2 id="record">Review record</h2>
       <dl class="dl">{rec_html}</dl>
-      <p class="small">Found a problem with this skill? Please <a href="{REPO_URL}/security/advisories/new" rel="noopener">report it privately</a>, not in a public issue. Wrote this skill? You can <a href="{root}credits/#your-rights">correct your credit or ask us to remove it</a>.</p>
+      <p class="small">Found a problem with this skill? Please <a href="mailto:ahadnadeem16@gmail.com?subject=Darts%20Security%20Report%3A%20{html.escape(s['id'])}&body=Skill%3A%20{html.escape(s['id'])}%0AWhat%20you%20found%3A%20">email ahadnadeem16@gmail.com privately</a>, not in a public issue. Wrote this skill? You can <a href="{root}credits/#your-rights">correct your credit or ask us to remove it</a>.</p>
     </section>
   </div>
   <aside class="skill-side" aria-label="Skill facts">{self.facts_label(s, root)}</aside>
