@@ -251,15 +251,15 @@ body:not(.home) .site-head {
   margin: 0 0 1.75rem;
   pointer-events: none;
   z-index: 0;
-  opacity: .86;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 86%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 86%, transparent 100%);
+  opacity: .94;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 4%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 4%, #000 90%, transparent 100%);
 }
 .hero-mural img {
   width: 100%;
-  height: clamp(14rem, 36vh, 25rem);
+  height: clamp(14.5rem, 38vh, 26rem);
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center 48%;
   mix-blend-mode: multiply;
 }
 @media (max-width: 900px) {
