@@ -251,22 +251,16 @@ body:not(.home) .site-head {
   margin: 0 0 1.75rem;
   pointer-events: none;
   z-index: 0;
-  opacity: .92;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 82%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 82%, transparent 100%);
+  opacity: .86;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 8%, #000 86%, transparent 100%);
 }
 .hero-mural img {
   width: 100%;
-  height: clamp(13rem, 34vh, 25rem);
+  height: clamp(14rem, 36vh, 25rem);
   object-fit: cover;
-  object-position: center 46%;
+  object-position: center 42%;
   mix-blend-mode: multiply;
-  filter: contrast(1.06);
-  animation: muralFloat 18s ease-in-out infinite alternate;
-}
-@keyframes muralFloat {
-  from { transform: scale(1) translate3d(0, 0, 0); }
-  to { transform: scale(1.018) translate3d(0, -4px, 0); }
 }
 @media (max-width: 900px) {
   .hero {
