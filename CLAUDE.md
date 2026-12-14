@@ -1,6 +1,6 @@
-# Skilling: instructions for Claude
+# Darts: instructions for Claude
 
-Skilling is a free, non-commercial collection of AI agent skills for every field and for everyday people, where every skill is safety-reviewed and fully credited. The rules live in [SAFETY.md](SAFETY.md), [CREDITS.md](CREDITS.md) and [TAXONOMY.md](TAXONOMY.md); follow them, and never weaken them to get a skill through.
+Darts is a free, non-commercial collection of AI agent skills for every field and for everyday people, where every skill is safety-reviewed and fully credited. The rules live in [SAFETY.md](SAFETY.md), [CREDITS.md](CREDITS.md) and [TAXONOMY.md](TAXONOMY.md); follow them, and never weaken them to get a skill through.
 
 ## Repository rules
 

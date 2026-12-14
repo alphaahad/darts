@@ -1,4 +1,4 @@
-/* Skilling site script. No dependencies, no tracking, nothing sent anywhere. */
+/* Darts site script. Zero dependencies, zero tracking, nothing sent anywhere. */
 (function () {
   "use strict";
   var root = document.body.getAttribute("data-root") || "";
@@ -328,13 +328,29 @@
     });
   });
 
-  /* ------------------------------------------------------------ blueprint spotlight */
-  var hero = document.querySelector(".hero");
-  if (hero && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    hero.addEventListener("pointermove", function (e) {
-      var r = hero.getBoundingClientRect();
-      hero.style.setProperty("--mx", Math.round(e.clientX - r.left) + "px");
-      hero.style.setProperty("--my", Math.round(e.clientY - r.top) + "px");
+  /* ------------------------------------------------------------ target reticle + '/' search focus */
+  var arena = document.querySelector("[data-target-arena]");
+  if (arena && !reduceMotion.matches) {
+    arena.addEventListener("pointermove", function (e) {
+      var r = arena.getBoundingClientRect();
+      var dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
+      var dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
+      arena.style.setProperty("--reticle-rot", ((dx - dy) * 7).toFixed(2) + "deg");
     }, { passive: true });
+    arena.addEventListener("pointerleave", function () {
+      arena.style.setProperty("--reticle-rot", "0deg");
+    });
   }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      var active = document.activeElement;
+      if (active && /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName)) return;
+      var si = document.querySelector("[data-search-input]");
+      if (si) {
+        e.preventDefault();
+        si.focus();
+      }
+    }
+  });
 })();

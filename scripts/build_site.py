@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Skilling website.
+"""Build the Darts website.
 
 Reads skills/*/source.json, the skill folders and taxonomy/taxonomy.json,
 and writes a static site to site/dist/. Python standard library only.
@@ -464,7 +464,7 @@ class Site:
         stamp_html = f'<span class="fl-stamp" aria-hidden="true">{stamp_txt}</span>' if stamp else ""
         return f"""<section class="facts" aria-labelledby="fl-{esc(s['id'])}-{heading}">
   {stamp_html}
-  <{heading} class="fl-title" id="fl-{esc(s['id'])}-{heading}">Skill facts</{heading}>
+  <{heading} class="fl-title" id="fl-{esc(s['id'])}-{heading}">Dart facts</{heading}>
   <p class="fl-sub">{esc(s['_name'])}</p>
   <div class="fl-risk"><span class="fl-risk-letter">{esc(risk)}</span><span><b>Class {esc(risk)}</b><br>{esc(rname)}{risk_desc}</span></div>
   <dl class="fl-rows">{cap_rows}</dl>
@@ -497,7 +497,7 @@ class Site:
             zi.external_attr = 0o644 << 16
             z.writestr(zi, credits)
             listing.append(("CREDITS.txt", len(credits)))
-        out = DIST / "downloads" / f"{s['id']}.zip"
+        out = DIST / "downloads" / f"dart-{s['id']}.zip"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_bytes(buf.getvalue())
         return out.stat().st_size, sorted(listing)
@@ -517,17 +517,17 @@ class Site:
         if s.get("notice_file"):
             lines.append(f"Notice: see {s['notice_file']}")
         if s.get("modified"):
-            lines.append(f"Changed by Skilling: yes. See {s.get('changes_file') or 'CHANGES.md'}. The original author has not approved these changes unless stated there.")
+            lines.append(f"Changed by Darts: yes. See {s.get('changes_file') or 'CHANGES.md'}. The original author has not approved these changes unless stated there.")
         else:
-            lines.append("Changed by Skilling: no. These are the author's files as reviewed.")
+            lines.append("Changed by Darts: no. These are the author's files as reviewed.")
         rv = s["review"]
         lines += [
             f"Risk class: {s.get('risk_class')} ({RISK.get(s.get('risk_class'), ('',))[0]})",
             f"Review status: {rv.get('status')}" + (f", approved {rv.get('approved')}" if rv.get("approved") else ""),
             f"Content SHA-256: {s.get('content_sha256')}",
             "",
-            f"Listed by Skilling, a free, non-commercial collection: {REPO_URL}",
-            "Being listed does not mean the author endorses Skilling.",
+            f"Listed by Darts, a free, non-commercial collection: {REPO_URL}",
+            "Being listed does not mean the author endorses Darts.",
             "",
         ]
         return "\n".join(lines)
@@ -567,18 +567,18 @@ class Site:
                 caution = ('<p class="note"><strong>Before you add it:</strong> this skill ' + " and ".join(bits) +
                            ". Your assistant should ask before it does; read what it plans to do before you agree.</p>")
             install = f"""<section class="install" aria-labelledby="get">
-  <h2 id="get">Get this skill</h2>
+  <h2 id="get">Get this Dart</h2>
   {pending}
-  <p class="install-lead">Download one zip file, then add it to your assistant. There is no one-click install: it takes about a minute.</p>
-  <p><a class="btn btn-primary" href="{root}downloads/{sid}.zip" download><svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download zip <span class="btn-sub">{human_size(size)}</span></a></p>
+  <p class="install-lead">Download one zip bundle, then drop it into your assistant. No proprietary installer required.</p>
+  <p><a class="btn btn-primary" href="{root}downloads/dart-{sid}.zip" download><svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download dart-{sid}.zip <span class="btn-sub">{human_size(size)}</span></a></p>
   {caution}
   <div class="howto">
     <details>
       <summary>Add to Claude (website or desktop app)</summary>
       <ol>
-        <li>Download the zip above. Keep it as a zip; don't open it.</li>
+        <li>Download <code>dart-{sid}.zip</code> above. Keep it as a zip; don't open it.</li>
         <li>In Claude, open <strong>Customize</strong> → <strong>Skills</strong> (or <strong>Settings</strong> → <strong>Capabilities</strong> → <strong>Skills</strong>).</li>
-        <li>Choose <strong>+</strong> / <strong>Upload a skill</strong> and pick <code>{sid}.zip</code>.</li>
+        <li>Choose <strong>+</strong> / <strong>Upload a skill</strong> and pick <code>dart-{sid}.zip</code>.</li>
         <li>Make sure the skill is switched on. Claude uses it when your request matches what it's for.</li>
       </ol>
       <p class="small">Skills need a Claude plan that includes them, with file creation and code execution turned on in Settings → Capabilities.</p>
@@ -590,7 +590,7 @@ class Site:
         <li>Move that folder into <code>~/.claude/skills/</code> to use it everywhere, or into <code>.claude/skills/</code> inside one project.</li>
         <li>Start a new Claude Code session. Claude uses the skill when your request matches what it's for, or when you ask for it by name.</li>
       </ol>
-      <div class="cmd"><code>unzip {sid}.zip -d ~/.claude/skills/</code><button type="button" class="copy" data-copy="unzip {sid}.zip -d ~/.claude/skills/" aria-label="Copy command"><span class="copy-label">Copy</span></button></div>
+      <div class="cmd"><code>unzip dart-{sid}.zip -d ~/.claude/skills/</code><button type="button" class="copy" data-copy="unzip dart-{sid}.zip -d ~/.claude/skills/" aria-label="Copy command"><span class="copy-label">Copy</span></button></div>
     </details>
     <details>
       <summary>Use with Gemini or another assistant</summary>
@@ -615,7 +615,7 @@ class Site:
             cf = s.get("changes_file") or "CHANGES.md"
             cp = (s["_folder"] / cf) if s.get("_folder") else None
             body = render_md(cp.read_text(encoding="utf-8")) if cp and cp.is_file() else "<p>Details are in CHANGES.md.</p>"
-            changes_html = f"""<section aria-labelledby="changes"><h2 id="changes">Changed by Skilling</h2>
+            changes_html = f"""<section aria-labelledby="changes"><h2 id="changes">Changed by Darts</h2>
 <p>We changed this skill after review. Every change is listed below and in <code>{esc(cf)}</code> in the zip. The author has not approved these changes unless it says so.</p>
 <details class="changes"><summary>Read the list of changes</summary><div class="prose">{body}</div></details></section>"""
 
@@ -698,7 +698,7 @@ class Site:
   <aside class="skill-side" aria-label="Skill facts">{self.facts_label(s, root)}</aside>
 </div>
 </div>"""
-        self.page(f"skills/{s['id']}/index.html", f"{s['_name']} | Skilling", body, s["description"][:160], "browse")
+        self.page(f"skills/{s['id']}/index.html", f"{s['_name']} | Darts", body, s["description"][:160], "browse")
 
     def empty_role(self, r, root):
         return f"""<div class="empty"><p><strong>No skills here yet.</strong> We list a skill only after it passes review, so some kinds of work are still empty.</p>
@@ -711,13 +711,13 @@ class Site:
             n = len({s["id"] for r in m["roles"] for s in self.by_role[f"{m['id']}/{r['id']}"]})
             roles = ", ".join(esc(r["name"]) for r in m["roles"])
             reg = '<span class="reg">Information only, not professional advice</span>' if m.get("regulated") else ""
-            rows.append(f"""<li class="market-row"><a href="{m['id']}/"><span class="market-name">{esc(m['name'])}</span><span class="market-count">{plural(n, 'skill')}</span></a>
+            rows.append(f"""<li class="market-row"><a href="{m['id']}/"><span class="market-name">{esc(m['name'])}</span><span class="market-count">{plural(n, 'dart')}</span></a>
 <p class="market-desc">{esc(m['description'])} {reg}</p><p class="market-roles">{roles}</p></li>""")
         body = f"""<div class="wrap">
 <h1>Browse by field</h1>
 <p class="lead">{len(self.markets)} fields and {len(self.roles)} kinds of work, from running a home to running a hospital ward. Pick the one closest to what you do.</p>
 <ul class="market-index" role="list">{''.join(rows)}</ul></div>"""
-        self.page("markets/index.html", "Browse by field | Skilling", body, "Browse AI agent skills by field and role.", "browse")
+        self.page("markets/index.html", "Browse by field | Darts", body, "Browse verified AI assistant Darts by field and role.", "browse")
 
         for m in self.markets:
             root = "../../"
@@ -729,7 +729,7 @@ class Site:
                     if s["id"] not in seen:
                         seen.add(s["id"]); mskills.append(s)
                 ex = ", ".join(esc(e) for e in r.get("examples", []))
-                role_rows.append(f"""<li><a class="role-link" href="{r['id']}/"><span class="role-name">{esc(r['name'])}</span><span class="role-count{' is-zero' if not lst else ''}">{plural(len(lst), 'skill') if lst else 'None yet'}</span></a><p class="role-ex">{ex}</p></li>""")
+                role_rows.append(f"""<li><a class="role-link" href="{r['id']}/"><span class="role-name">{esc(r['name'])}</span><span class="role-count{' is-zero' if not lst else ''}">{plural(len(lst), 'dart') if lst else 'None yet'}</span></a><p class="role-ex">{ex}</p></li>""")
             reg = ""
             if m.get("regulated"):
                 reg = '<p class="note"><strong>Information, not advice.</strong> Skills in this field help you understand and prepare. They are not a substitute for a qualified professional, and they are written to tell you when to see one.</p>'
@@ -743,7 +743,7 @@ class Site:
 <h2 id="all">All skills in {esc(m['name'])}</h2>
 {self.skill_list(sorted(mskills, key=lambda s: s['_name'].lower()), root, '<p class="empty">No skills in this field yet. <a href="' + root + 'contribute/">Suggest one</a>.</p>')}
 </div>"""
-            self.page(f"markets/{m['id']}/index.html", f"{m['name']} | Skilling", body, m["description"], "browse")
+            self.page(f"markets/{m['id']}/index.html", f"{m['name']} | Darts", body, m["description"], "browse")
 
             for r in m["roles"]:
                 root = "../../../"
@@ -756,7 +756,7 @@ class Site:
 {reg}
 {self.skill_list(lst, root, self.empty_role(r, root), 'h2')}
 </div>"""
-                self.page(f"markets/{m['id']}/{r['id']}/index.html", f"{r['name']} | {m['name']} | Skilling", body, f"AI agent skills for {r['name']}.", "browse")
+                self.page(f"markets/{m['id']}/{r['id']}/index.html", f"{r['name']} | {m['name']} | Darts", body, f"Verified Darts for {r['name']}.", "browse")
 
     def pick_featured(self):
         def score(s):
@@ -777,14 +777,14 @@ class Site:
         for r in everyday["roles"]:
             lst = self.by_role[f"everyday/{r['id']}"]
             ex = ", ".join(esc(e) for e in r.get("examples", [])[:3])
-            cnt = plural(len(lst), "skill") if lst else "None yet"
+            cnt = plural(len(lst), "dart") if lst else "None yet"
             ev_rows.append(f"""<li><a class="role-link" href="markets/everyday/{r['id']}/"><span class="role-name">{esc(r['name'])}</span><span class="role-count{' is-zero' if not lst else ''}">{cnt}</span></a><p class="role-ex">{ex}</p></li>""")
         fields = []
         for m in self.markets:
             if m["id"] == "everyday":
                 continue
             n = len({s["id"] for r in m["roles"] for s in self.by_role[f"{m['id']}/{r['id']}"]})
-            fields.append(f'<li><a href="markets/{m["id"]}/"><span>{esc(m["name"])}</span><span class="field-n">{n or ""}<span class="visually-hidden"> {"skills" if n != 1 else "skill"}</span></span></a></li>')
+            fields.append(f'<li><a href="markets/{m["id"]}/"><span>{esc(m["name"])}</span><span class="field-n">{n or ""}<span class="visually-hidden"> {"darts" if n != 1 else "dart"}</span></span></a></li>')
 
         feat = self.pick_featured()
         card = ""
@@ -800,40 +800,45 @@ class Site:
         <p class="card-field">{esc(fm['name'])}, {esc(fr['name'])}</p>
         <h2 class="card-name">{esc(feat['_name'])}</h2>
         <p class="card-desc">{esc(desc)}</p>
-        <p class="card-by">By {self.authors_text(feat, links=False)}<br>Licence {esc(feat.get('license'))}</p>
-        <div class="card-actions"><button type="button" class="btn btn-secondary flip-btn" data-flip-toggle><svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10a6 6 0 0 1 10.2-4.3M16 4v3.5h-3.5M16 10a6 6 0 0 1-10.2 4.3M4 16v-3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Turn over to read its label</button></div>
+        <dl class="card-specs">
+          <div><dt>Class</dt><dd>Class {esc(feat.get('risk_class', 'A'))}</dd></div>
+          <div><dt>Network</dt><dd>{'None' if not (feat.get('capabilities') or {}).get('network') else 'Scoped'}</dd></div>
+          <div><dt>Version</dt><dd>{esc((feat.get('source') or {}).get('commit', '')[:7] or 'Pinned')}</dd></div>
+        </dl>
+        <p class="card-by">By {self.authors_text(feat, links=False)} &middot; {esc(feat.get('license'))}</p>
+        <div class="card-actions"><button type="button" class="btn btn-secondary flip-btn" data-flip-toggle><svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10a6 6 0 0 1 10.2-4.3M16 4v3.5h-3.5M16 10a6 6 0 0 1-10.2 4.3M4 16v-3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Inspect Dart facts</button></div>
       </article>
       <div class="face face-back" data-face="back">
         {self.facts_label(feat, root, heading="h2", compact=True)}
-        <div class="card-actions"><button type="button" class="btn btn-secondary flip-btn" data-flip-toggle>Turn back</button><a class="btn-text" href="skills/{esc(feat['id'])}/">Open this skill</a></div>
+        <div class="card-actions"><button type="button" class="btn btn-secondary flip-btn" data-flip-toggle>Turn back</button><a class="btn-text" href="skills/{esc(feat['id'])}/">Open this Dart</a></div>
       </div>
     </div>
   </div>
-  <p class="flip-hint" aria-hidden="true">You can also drag the card to turn it.</p>
+  <p class="flip-hint" aria-hidden="true">Drag horizontally to spin the flight card.</p>
 </div>"""
         n = len(self.skills)
-        count_txt = (f"{plural(n, 'skill')} so far" + (" (preview)" if self.preview else "")) if n else "The first skills are being reviewed now"
+        count_txt = (f"{n:,} {'dart' if n == 1 else 'darts'}" + (" (preview)" if self.preview else "")) if n else "In calibration"
         body = self.tpl["home"].substitute(
             root=root, card=card, hero_class="" if card else " no-card", everyday_roles="".join(ev_rows), fields="".join(fields),
             count=esc(count_txt), n_markets=len(self.markets), n_roles=len(self.roles), repo=REPO_URL,
         )
-        self.page("index.html", "Skilling: safe, credited skills for your AI assistant", body,
-                  "Free skills that teach AI assistants like Claude and Gemini to help with everyday life and work. Every skill is safety-reviewed and its author credited.",
+        self.page("index.html", "Darts: precision verified skills for your AI assistant", body,
+                  "Free, safety-reviewed skills (Darts) that teach Claude, Gemini and Codex how to handle everyday life and work cleanly.",
                   body_class="home")
 
     def build_static(self):
         pages = {
-            "safety": ("Safety standard | Skilling", "How every skill is checked before it's listed.", "safety"),
-            "credits": ("Credits policy | Skilling", "How skill authors are credited and how their rights are respected.", "credits"),
-            "contribute": ("Suggest a skill | Skilling", "Suggest a skill, help review, or improve the standards.", "contribute"),
-            "about": ("About | Skilling", "Free, non-commercial, no ads, no tracking.", "about"),
-            "search": ("Search | Skilling", "Search all skills.", ""),
+            "safety": ("Safety standard | Darts", "How every Dart is inspected before it is listed.", "safety"),
+            "credits": ("Credits policy | Darts", "How skill authors are credited and how their rights are respected.", "credits"),
+            "contribute": ("Suggest a skill | Darts", "Suggest a skill, help review, or improve the standards.", "contribute"),
+            "about": ("About | Darts", "Free, non-commercial, zero tracking, self-hosted.", "about"),
+            "search": ("Search | Darts", "Search all verified Darts.", ""),
         }
         for key, (title, desc, cur) in pages.items():
             body = self.tpl[key].substitute(root="../", repo=REPO_URL)
             self.page(f"{key}/index.html", title, body, desc, cur)
         body = self.tpl["notfound"].substitute(root=self.base_path, repo=REPO_URL)
-        self.page("404.html", "Page not found | Skilling", body, "Page not found.", root_override=self.base_path)
+        self.page("404.html", "Page not found | Darts", body, "Page not found.", root_override=self.base_path)
 
     def build_index(self):
         idx = []
@@ -858,10 +863,7 @@ class Site:
                 shutil.rmtree(child)
             else:
                 child.unlink()
-        (DIST / "assets").mkdir(parents=True)
-        for f in (SRC / "assets").iterdir():
-            if f.is_file():
-                shutil.copy2(f, DIST / "assets" / f.name)
+        shutil.copytree(SRC / "assets", DIST / "assets", dirs_exist_ok=True)
         self.build_home()
         self.build_markets()
         for s in self.skills:
@@ -882,7 +884,7 @@ def main(argv=None):
     for w in site.warnings:
         print("warning:", w, file=sys.stderr)
     shown = len(site.skills)
-    print(f"Built {DIST.relative_to(ROOT)}: {shown} skills, {len(site.markets)} markets, {len(site.roles)} roles"
+    print(f"Built {DIST.relative_to(ROOT)}: {shown} darts, {len(site.markets)} markets, {len(site.roles)} roles"
           + (" (preview)" if site.preview else ""))
     if not site.preview and shown == 0:
         print("No approved skills yet. Use --preview to include skills awaiting sign-off.")

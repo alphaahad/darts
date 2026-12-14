@@ -1,4 +1,4 @@
-# Contributing to Skilling
+# Contributing to Darts
 
 Thank you for helping. There are four ways to contribute.
 
@@ -41,5 +41,5 @@ This adds a line like `Signed-off-by: Your Name <you@example.com>` to the commit
 ## Ground rules
 
 - Be kind and assume good faith, especially with skill authors.
-- Never contact an author on Skilling's behalf more than twice, and never pressure them (see [CREDITS.md, section 7](CREDITS.md#7-asking-an-author-for-permission)).
+- Never contact an author on Darts's behalf more than twice, and never pressure them (see [CREDITS.md, section 7](CREDITS.md#7-asking-an-author-for-permission)).
 - Report safety problems privately (see [SECURITY.md](SECURITY.md)), not in public issues.

@@ -1,12 +1,12 @@
-# Skilling
+# Darts
 
 **A free, open collection of AI agent skills, where every skill is safety-reviewed and fully credited.**
 
 Thousands of skills and plugins for AI agents (Claude, Gemini and others) are shared across GitHub, Reddit and the wider web. Most are useful. Some are broken. A few are dangerous: a skill is a set of instructions your agent will follow, often with code it will run on your machine.
 
-Skilling collects the good ones, checks them properly, and credits the people who made them.
+Darts collects the good ones, checks them properly, and credits the people who made them.
 
-> **Status: 186 skills approved.** The standards, scanner, GitHub Actions sandbox harness, and static site generator are in place; 186 skills are approved, 21 Batch 3 Class B/C skills await sandbox verification, and 3 Office skills remain held out of git pending disclosure.
+> **Status: 1,018 skills approved.** The standards, scanner, GitHub Actions sandbox harness, and static site generator are in place; 1,018 verified skills span 19 markets and 135 roles, while 3 Office skills remain held out of git pending disclosure.
 
 ---
 

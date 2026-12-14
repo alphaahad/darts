@@ -1,4 +1,4 @@
-# Skilling website
+# Darts website
 
 A static site built by `scripts/build_site.py` (Python standard library only, no dependencies).
 
@@ -34,8 +34,8 @@ Only skills with `review.status` `approved` are public. Everything read from a s
 
 ## Rules for the site
 
-- No trackers, analytics, cookies, third-party scripts or web fonts. A Content Security Policy in every page allows only the site's own files.
-- System fonts only (a serif for text, the system sans for labels and controls).
+- No trackers, analytics, cookies or third-party network requests. A strict Content Security Policy in every page allows only the site's own files (`'self'`).
+- Self-hosted SIL-OFL WOFF2 fonts only (`Plus Jakarta Sans` + `JetBrains Mono` in `site/src/assets/fonts/`).
 - Accessibility: WCAG 2.2 AA contrast, keyboard use, 44px targets, reduced motion and reduced transparency respected.
 - Never claim a one-click install: the install steps describe what users actually do.
-- The design direction is a public library catalogue and the facts label on a medicine box. The one moment of motion is the home page card that turns over to show its label.
+- The design direction is **Swiss Atelier**: crisp architectural bone white surfaces with deep carbon spec cards, tactile calibrated motion, concentric target reticle + flight card hero, and surgical bullseye vermilion accents.

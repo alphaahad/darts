@@ -1,6 +1,6 @@
-# Skilling: instructions for Antigravity
+# Darts: instructions for Antigravity
 
-Skilling is a free, non-commercial collection of AI agent skills for every field and for everyday people, where every skill is safety-reviewed and fully credited. The rules live in [SAFETY.md](SAFETY.md), [CREDITS.md](CREDITS.md) and [TAXONOMY.md](TAXONOMY.md); follow them, and never weaken them to get a skill through.
+Darts is a free, non-commercial collection of AI agent skills for every field and for everyday people, where every skill is safety-reviewed and fully credited. The rules live in [SAFETY.md](SAFETY.md), [CREDITS.md](CREDITS.md) and [TAXONOMY.md](TAXONOMY.md); follow them, and never weaken them to get a skill through.
 
 ## Repository rules
 
@@ -44,7 +44,7 @@ To conserve user credits and quota while keeping safety standards high:
 ## Website
 
 - Built from `skills/*/source.json` and `taxonomy/taxonomy.json` via `python scripts/build_site.py`.
-- Keep the site strictly zero-tracker, zero-cookie, system-font, WCAG 2.2 AA, and CSP-compliant (`site/README.md`).
+- Keep the site strictly zero-tracker, zero-cookie, self-hosted WOFF2 fonts (`'self'` CSP), WCAG 2.2 AA, and CSP-compliant (`site/README.md`).
 
 ## Deployment & GitHub sync (standing rule)
 

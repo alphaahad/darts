@@ -1,6 +1,6 @@
 # Changelog
 
-Changes to Skilling's standards and policies. Skill additions and removals are recorded in their own review records.
+Changes to Darts's standards and policies. Skill additions and removals are recorded in their own review records.
 
 ## 2026-12-12 (later)
 

@@ -1,6 +1,6 @@
 # Reporting a security problem
 
-If you think a skill listed in Skilling is unsafe (it sends data somewhere, reads credentials, runs unexpected code, contains hidden instructions, or anything else in [SAFETY.md, section 3](SAFETY.md#3-what-we-are-protecting-against)), please tell us privately.
+If you think a skill listed in Darts is unsafe (it sends data somewhere, reads credentials, runs unexpected code, contains hidden instructions, or anything else in [SAFETY.md, section 3](SAFETY.md#3-what-we-are-protecting-against)), please tell us privately.
 
 **How to report:** use GitHub's private vulnerability reporting on this repository (**Security** tab → **Report a vulnerability**).
 
@@ -25,6 +25,6 @@ We aim to respond according to [SAFETY.md, section 12](SAFETY.md#12-reporting-a-
 
 These are targets for a volunteer project. We'll credit you in the advisory unless you'd rather stay anonymous.
 
-## Problems with Skilling itself
+## Problems with Darts itself
 
 Problems with this repository's own code or website follow the same route.

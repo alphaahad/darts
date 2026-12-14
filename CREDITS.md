@@ -125,7 +125,7 @@ Any change to an author's files is a modification. That includes:
 For every modified skill:
 
 1. Record each change in `CHANGES.md`: what changed, which files, why, and the date.
-2. Add a short notice at the top of each changed file, e.g. `Modified by Skilling, 2026-12-11: converted for Gemini. Original: <link>`. (Apache-2.0 requires this.)
+2. Add a short notice at the top of each changed file, e.g. `Modified by Darts, 2026-12-11: converted for Gemini. Original: <link>`. (Apache-2.0 requires this.)
 3. Keep the original licence. Our changes are offered under the same licence.
 4. Never present the modified version as the author's own work, and never imply the author approved the change.
 5. **We MUST NOT modify skills under a no-derivatives licence**, so they get no converted versions.
@@ -137,7 +137,7 @@ When a skill has no licence, an unclear one, or comes from a post, we ask. The r
 
 **Template:**
 
-> Hi [name], I help run Skilling, a free, non-commercial collection of AI agent skills where every skill is safety-reviewed and fully credited ([link]).
+> Hi [name], I help run Darts, a free, non-commercial collection of AI agent skills where every skill is safety-reviewed and fully credited ([link]).
 >
 > We'd love to include your skill **[skill name]** ([link]). It doesn't currently have a licence, so we can't share it without your permission.
 >
