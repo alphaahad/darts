@@ -1,97 +1,141 @@
 <section class="hero">
-  <div class="wrap hero-grid$hero_class">
-    <div class="hero-text">
-      <h1>Precision skills for AI assistants, verified to the line.</h1>
-      <p class="lead">A <strong>Dart</strong> is a sharp, focused instruction pack that teaches Claude, Gemini or Codex to handle one real job well: plan meals, decode a lease, audit accessibility, draft a spec. Every file is inspected, pinned to an exact commit, and credited to its author.</p>
+  <div class="ribbon-cascade" aria-hidden="true">
+    <div class="ribbon-row">
+      <span class="ribbon-tag rb-dark">Everyday Life</span>
+      <span class="ribbon-tag rb-red">Engineering</span>
+      <span class="ribbon-tag rb-light">Product</span>
+      <span class="ribbon-tag rb-green">Healthcare</span>
+    </div>
+    <div class="ribbon-row">
+      <span class="ribbon-tag rb-amber">Personal Finance</span>
+      <span class="ribbon-tag rb-dark">Legal &amp; Leases</span>
+      <span class="ribbon-tag rb-lime">Accessibility</span>
+      <span class="ribbon-tag rb-indigo">Education</span>
+    </div>
+    <div class="ribbon-row">
+      <span class="ribbon-tag rb-light">Writing &amp; Clarity</span>
+      <span class="ribbon-tag rb-red">Security</span>
+      <span class="ribbon-tag rb-dark">Small Business</span>
+      <span class="ribbon-tag rb-green">Science</span>
+    </div>
+    <div class="ribbon-row">
+      <span class="ribbon-tag rb-indigo">Operations</span>
+      <span class="ribbon-tag rb-amber">Hospitality</span>
+      <span class="ribbon-tag rb-light">Career &amp; CVs</span>
+      <span class="ribbon-tag rb-dark">Public Sector</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-content">
+      <span class="caption-mono">+ (Registry &middot; $count across $n_markets fields)</span>
+      <h1 class="hero-lead">A free, safety-reviewed library of AI assistant skills &mdash; <em>inspected to the line</em>, pinned to commit, and credited to their makers.</h1>
       <form class="search" role="search" action="search/" method="get" data-search-form>
-        <label for="q" class="search-label visually-hidden">Search verified Darts</label>
+        <label for="q" class="visually-hidden">Search verified Darts</label>
         <div class="search-row">
-          <div class="search-field">
-            <svg class="search-icon" aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search skills: budget, recipe, contract, interview..." data-search-input aria-describedby="search-status">
-            <kbd class="search-shortcut" aria-hidden="true">/</kbd>
-          </div>
+          <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search $count: budget, lease, accessibility, interview..." data-search-input aria-describedby="search-status">
           <button class="btn btn-primary" type="submit">Aim &rarr;</button>
         </div>
-        <p class="search-try">Quick targets: <a href="search/?q=travel">travel</a> <a href="search/?q=exercise">exercise</a> <a href="search/?q=explain">explain simply</a> <a href="search/?q=interview">interview</a></p>
+        <p class="search-try">Quick: <a href="search/?q=travel">travel</a> <a href="search/?q=exercise">exercise</a> <a href="search/?q=explain">explain simply</a> <a href="search/?q=interview">interview</a></p>
         <p id="search-status" class="visually-hidden" aria-live="polite" data-search-status></p>
         <div class="search-results" data-search-results hidden></div>
       </form>
-      <dl class="telemetry" aria-label="Catalogue metrics">
-        <div><dt>Verified</dt><dd><a href="markets/">$count</a></dd></div>
-        <div><dt>Disciplines</dt><dd>$n_markets fields</dd></div>
-        <div><dt>Specialties</dt><dd>$n_roles roles</dd></div>
-        <div><dt>Tracking</dt><dd>Zero</dd></div>
-      </dl>
-    </div>
-    <div class="hero-card">
-      <div class="target-arena" data-target-arena>
-        <svg class="target-reticle" aria-hidden="true" viewBox="0 0 460 460">
-          <g class="reticle-rings" stroke="currentColor" fill="none">
-            <circle cx="230" cy="230" r="218" stroke-width="1" stroke-dasharray="3 6" opacity=".28"/>
-            <circle cx="230" cy="230" r="170" stroke-width="1" opacity=".22"/>
-            <circle cx="230" cy="230" r="118" stroke-width="1" stroke-dasharray="1 4" opacity=".26"/>
-            <circle cx="230" cy="230" r="64" stroke-width="1" opacity=".18"/>
-          </g>
-          <g class="reticle-axes" stroke="currentColor" stroke-width="1" opacity=".25">
-            <line x1="230" y1="0" x2="230" y2="32"/>
-            <line x1="230" y1="428" x2="230" y2="460"/>
-            <line x1="0" y1="230" x2="32" y2="230"/>
-            <line x1="428" y1="230" x2="460" y2="230"/>
-          </g>
-        </svg>
-        $card
-      </div>
     </div>
   </div>
 </section>
 
-<section class="band" aria-labelledby="everyday">
+<section class="ed-section" aria-labelledby="everyday">
   <div class="wrap">
-    <div class="band-head">
-      <h2 id="everyday">Everyday Darts</h2>
-      <p>No technical background required. Home routines, money, family schedules, health preparation and plain writing.</p>
+    <div class="script-head reveal-blur">
+      <h2 id="everyday" class="script-title">Everyday</h2>
+      <span class="script-idx">(01)</span>
+      <span class="caption-mono">+ (15 practical categories &mdash; zero technical setup)</span>
     </div>
-    <ul class="role-grid" role="list">$everyday_roles</ul>
+    <ul class="work-rows" role="list">$everyday_roles</ul>
   </div>
 </section>
 
-<section class="band" aria-labelledby="fields">
+<section class="ed-section" aria-labelledby="fields">
   <div class="wrap">
-    <div class="band-head">
-      <h2 id="fields">Built for every discipline</h2>
-      <p>$n_roles specialties across $n_markets fields &mdash; audited equally for teachers, nurses, builders, lawyers, analysts and engineers.</p>
-    </div>
-    <ul class="field-grid" role="list">$fields</ul>
+    <span class="caption-mono">+ (Disciplines)</span>
+    <p id="fields" class="statement-lg reveal-blur">Built for $n_roles specialties across $n_markets fields &mdash; audited equally for teachers, nurses, builders, lawyers, analysts and engineers.</p>
+    <ul class="client-grid" role="list">$fields</ul>
   </div>
 </section>
 
-<section class="band band-label" aria-labelledby="how">
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Pinned Commit</span><span>&bull;</span>
+    <span>Static Scan Clean</span><span>&bull;</span>
+    <span>Sandboxed Execution</span><span>&bull;</span>
+    <span>Human Sign-Off</span><span>&bull;</span>
+    <span>Zero Tracking</span><span>&bull;</span>
+    <span>Pinned Commit</span><span>&bull;</span>
+    <span>Static Scan Clean</span><span>&bull;</span>
+    <span>Sandboxed Execution</span><span>&bull;</span>
+    <span>Human Sign-Off</span><span>&bull;</span>
+    <span>Zero Tracking</span><span>&bull;</span>
+  </div>
+</div>
+
+<section class="ed-section" aria-labelledby="safety-sec">
   <div class="wrap">
-    <div class="band-head">
-      <h2 id="how">Calibration &amp; safety protocol</h2>
-      <p>Every Dart is executable software guidance, not a casual blog post. We inspect every byte before it reaches your machine.</p>
+    <div class="script-head reveal-blur">
+      <h2 id="safety-sec" class="script-title">Disciplines</h2>
+      <span class="script-idx">(02)</span>
+      <span class="caption-mono">+ (Three risk classes, verified before listing)</span>
     </div>
-    <ol class="calib-rail" role="list">
-      <li><span class="calib-step">01</span><h3>Commit Pinned</h3><p>Locked to an exact upstream commit hash. Upstream edits never slip in silently.</p></li>
-      <li><span class="calib-step">02</span><h3>Static Scan</h3><p>Screened for hidden Unicode, obfuscation, credential paths and prompt overrides.</p></li>
-      <li><span class="calib-step">03</span><h3>Line Audit</h3><p>Every markdown instruction and bundled script read in full. Class B/C tested in an isolated sandbox.</p></li>
-      <li><span class="calib-step">04</span><h3>Signed Off</h3><p>Named human sign-off recorded with SHA-256 fingerprint and plain-English capabilities label.</p></li>
-    </ol>
-    <div class="how-grid">
+
+    <div class="disc-row reveal-blur">
+      <div class="disc-num">1</div>
       <div>
-        <h3>Full attribution, always</h3>
-        <p>Every Dart shows its author, pinned commit link, licence text and any safety fixes we applied in plain view. Authors can request edits or removal at any time.</p>
-        <p class="link-row"><a href="safety/">Read the safety standard</a> <a href="credits/">How attribution works</a></p>
-      </div>
-      <div>
-        <h3>Risk classification</h3>
-        <dl class="risk-table">
-          <div><dt><span class="risk-letter">A</span>Instructions only</dt><dd>Plain text your assistant reads. Runs nothing locally, never goes online.</dd></div>
-          <div><dt><span class="risk-letter">B</span>Runs local code</dt><dd>Bundled scripts tested in a sealed sandbox. Never connects to the internet.</dd></div>
-          <div><dt><span class="risk-letter">C</span>Goes online</dt><dd>Strictly restricted to the named domains printed on its Dart Facts label.</dd></div>
-        </dl>
+        <div class="disc-head"><span class="disc-dot dot-a"></span><h3 class="disc-title">Class A / Instructions Only</h3></div>
+        <div class="draw-line"></div>
+        <div class="disc-specs">
+          <div class="disc-spec-item"><strong>Scope:</strong> Plain text guidance your assistant reads. Runs zero local programs, never goes online.</div>
+          <div class="draw-line"></div>
+          <div class="disc-spec-item"><strong>Verification:</strong> Automated Unicode &amp; prompt-override scan plus full file-by-file human read.</div>
+          <div class="draw-line"></div>
+        </div>
+        <a class="btn btn-primary" href="safety/">Learn More &rarr;</a>
       </div>
     </div>
+
+    <div class="disc-row reveal-blur">
+      <div class="disc-num">2</div>
+      <div>
+        <div class="disc-head"><span class="disc-dot dot-b"></span><h3 class="disc-title">Class B / Sandboxed Code</h3></div>
+        <div class="draw-line"></div>
+        <div class="disc-specs">
+          <div class="disc-spec-item"><strong>Scope:</strong> Bundled local scripts inside your working folder. Strictly offline, zero network sockets.</div>
+          <div class="draw-line"></div>
+          <div class="disc-spec-item"><strong>Verification:</strong> Two independent reviews plus isolated container run with canary credentials.</div>
+          <div class="draw-line"></div>
+        </div>
+        <a class="btn btn-primary" href="safety/">Learn More &rarr;</a>
+      </div>
+    </div>
+
+    <div class="disc-row reveal-blur">
+      <div class="disc-num">3</div>
+      <div>
+        <div class="disc-head"><span class="disc-dot dot-c"></span><h3 class="disc-title">Class C / Scoped Network</h3></div>
+        <div class="draw-line"></div>
+        <div class="disc-specs">
+          <div class="disc-spec-item"><strong>Scope:</strong> Connects strictly to the named domains printed on its Dart Facts label.</div>
+          <div class="draw-line"></div>
+          <div class="disc-spec-item"><strong>Verification:</strong> Dual review, traffic-monitored sandbox execution, and written justification per domain.</div>
+          <div class="draw-line"></div>
+        </div>
+        <a class="btn btn-primary" href="safety/">Learn More &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto" aria-label="Manifesto">
+  <div class="wrap reveal-blur">
+    <p class="manifesto-quote">A SKILL IS NOT <em>a casual prompt</em> / it is EXECUTABLE GUIDANCE THAT DESERVES AUDIT</p>
+    <a class="btn btn-secondary" href="credits/">How Attribution Works &rarr;</a>
   </div>
 </section>

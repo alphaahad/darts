@@ -328,20 +328,75 @@
     });
   });
 
-  /* ------------------------------------------------------------ target reticle + '/' search focus */
-  var arena = document.querySelector("[data-target-arena]");
-  if (arena && !reduceMotion.matches) {
-    arena.addEventListener("pointermove", function (e) {
-      var r = arena.getBoundingClientRect();
-      var dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
-      var dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
-      arena.style.setProperty("--reticle-rot", ((dx - dy) * 7).toFixed(2) + "deg");
-    }, { passive: true });
-    arena.addEventListener("pointerleave", function () {
-      arena.style.setProperty("--reticle-rot", "0deg");
+  /* ------------------------------------------------------------ navigation drawer */
+  var menuOpenBtn = document.querySelector("[data-menu-open]");
+  var menuCloseBtn = document.querySelector("[data-menu-close]");
+  var navBackdrop = document.getElementById("nav-backdrop");
+  var navOverlay = document.getElementById("nav-overlay");
+  function setDrawer(open) {
+    if (!navOverlay || !navBackdrop) return;
+    if (open) {
+      navBackdrop.hidden = false; navOverlay.hidden = false;
+      requestAnimationFrame(function () {
+        navBackdrop.classList.add("open"); navOverlay.classList.add("open");
+      });
+      if (menuOpenBtn) menuOpenBtn.setAttribute("aria-expanded", "true");
+      if (menuCloseBtn) menuCloseBtn.focus({ preventScroll: true });
+    } else {
+      navBackdrop.classList.remove("open"); navOverlay.classList.remove("open");
+      if (menuOpenBtn) { menuOpenBtn.setAttribute("aria-expanded", "false"); menuOpenBtn.focus({ preventScroll: true }); }
+      setTimeout(function () {
+        if (!navOverlay.classList.contains("open")) { navBackdrop.hidden = true; navOverlay.hidden = true; }
+      }, 300);
+    }
+  }
+  if (menuOpenBtn) menuOpenBtn.addEventListener("click", function () { setDrawer(true); });
+  if (menuCloseBtn) menuCloseBtn.addEventListener("click", function () { setDrawer(false); });
+  if (navBackdrop) navBackdrop.addEventListener("click", function () { setDrawer(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && navOverlay && navOverlay.classList.contains("open")) setDrawer(false);
+  });
+
+  /* ------------------------------------------------------------ scroll rail & back-to-top */
+  var thumb = document.getElementById("scroll-thumb");
+  var scrollTick = 0;
+  function updateRail() {
+    scrollTick = 0;
+    if (!thumb) return;
+    var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    var p = Math.min(1, Math.max(0, window.scrollY / max));
+    thumb.style.setProperty("--scroll-y", (p * 255).toFixed(1) + "%");
+  }
+  window.addEventListener("scroll", function () {
+    if (!scrollTick) scrollTick = requestAnimationFrame(updateRail);
+  }, { passive: true });
+  updateRail();
+
+  document.querySelectorAll("[data-back-top]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion.matches ? "auto" : "smooth" });
     });
+  });
+
+  /* ------------------------------------------------------------ blur-to-sharp & hairline reveals */
+  var animEls = document.querySelectorAll(".reveal-blur, .draw-line");
+  if (animEls.length) {
+    if (reduceMotion.matches || !("IntersectionObserver" in window)) {
+      animEls.forEach(function (el) { el.classList.add("in-view"); });
+    } else {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+      animEls.forEach(function (el) { io.observe(el); });
+    }
   }
 
+  /* ------------------------------------------------------------ '/' search shortcut */
   document.addEventListener("keydown", function (e) {
     if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey) {
       var active = document.activeElement;

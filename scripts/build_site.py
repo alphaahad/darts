@@ -297,11 +297,11 @@ class Site:
         depth = rel_path.count("/")
         root = root_override if root_override is not None else ("../" * depth)
         nav = []
-        for key, href, label in [("browse", "markets/", "Browse"), ("safety", "safety/", "Safety"),
-                                 ("credits", "credits/", "Credits"), ("contribute", "contribute/", "Suggest a skill"),
+        for key, href, label in [("browse", "markets/", "Browse Fields"), ("safety", "safety/", "Safety Standard"),
+                                 ("credits", "credits/", "Credits Policy"), ("contribute", "contribute/", "Suggest a Skill"),
                                  ("about", "about/", "About")]:
             cur = ' aria-current="page"' if key == current else ""
-            nav.append(f'<li><a href="{root}{href}"{cur}>{label}</a></li>')
+            nav.append(f'<li><a href="{root}{href}"{cur}><span>{label}</span><span>&rarr;</span></a></li>')
         banner = ""
         if self.preview:
             banner = ('<div class="preview-banner" role="note"><div class="wrap">'
@@ -779,7 +779,7 @@ class Site:
             lst = self.by_role[f"everyday/{r['id']}"]
             ex = ", ".join(esc(e) for e in r.get("examples", [])[:3])
             cnt = plural(len(lst), "dart") if lst else "None yet"
-            ev_rows.append(f"""<li><a class="role-link" href="markets/everyday/{r['id']}/"><span class="role-name">{esc(r['name'])}</span><span class="role-count{' is-zero' if not lst else ''}">{cnt}</span></a><p class="role-ex">{ex}</p></li>""")
+            ev_rows.append(f"""<li><a class="role-link" href="markets/everyday/{r['id']}/"><span class="role-name">{esc(r['name'])}</span><span class="role-count{' is-zero' if not lst else ''}">{cnt}</span><span class="role-arrow" aria-hidden="true">&rarr;</span></a><p class="role-ex">{ex}</p></li>""")
         fields = []
         for m in self.markets:
             if m["id"] == "everyday":
@@ -820,7 +820,7 @@ class Site:
         n = len(self.skills)
         count_txt = (f"{n:,} {'dart' if n == 1 else 'darts'}" + (" (preview)" if self.preview else "")) if n else "In calibration"
         body = self.tpl["home"].substitute(
-            root=root, card=card, hero_class="" if card else " no-card", everyday_roles="".join(ev_rows), fields="".join(fields),
+            root=root, everyday_roles="".join(ev_rows), fields="".join(fields),
             count=esc(count_txt), n_markets=len(self.markets), n_roles=len(self.roles), repo=REPO_URL,
         )
         self.page("index.html", "Darts: precision verified skills for your AI assistant", body,
