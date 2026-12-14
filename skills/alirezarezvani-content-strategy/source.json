@@ -57,15 +57,16 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "reviewers": [
-      "Gemini 4 Hydrogen (AI first pass)"
+      "Gemini 4 Hydrogen (AI first pass)",
+      "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": "reviews/alirezarezvani-content-strategy/2026-12-14-sandbox-report.md",
     "checklist": "reviews/alirezarezvani-content-strategy/2026-12-14-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-14",
+    "next_review_due": "2027-12-14"
   }
 }

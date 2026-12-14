@@ -59,10 +59,15 @@
   },
   "review": {
     "standard_version": "1.0",
-    "status": "awaiting-sign-off",
-    "reviewers": [],
+    "status": "approved",
+    "reviewers": [
+      "Gemini 4 Hydrogen (AI first pass)",
+      "alphaahad (maintainer, named human approver)"
+    ],
     "ai_assisted": true,
     "checklist": "reviews/pw-init/2026-12-14-checklist.md",
-    "sandbox_report": "reviews/pw-init/2026-12-14-sandbox-report.md"
+    "sandbox_report": "reviews/pw-init/2026-12-14-sandbox-report.md",
+    "approved": "2026-12-14",
+    "next_review_due": "2027-12-14"
   }
 }
