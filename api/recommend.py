@@ -3,14 +3,18 @@
 Uses GEMINI_API_KEY (configured on Vercel) to rerank pre-filtered Darts
 candidates for natural-language use-case queries and explain why each fits.
 Falls back cleanly across multiple Gemini models on quota/rate-limit or 5xx.
+Only the Darts site (and local preview) may call it, with a per-IP token bucket.
 Standard library only.
 """
 from __future__ import annotations
 
 import json
+import math
 import os
+import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from http.server import BaseHTTPRequestHandler
 
@@ -24,18 +28,89 @@ MODELS = (
     "gemini-2.5-flash",
 )
 
+ALLOWED_ORIGINS = (
+    "https://darts.surf",
+    "http://127.0.0.1:8000",
+    "http://localhost:8000",
+)
+RATE_LIMIT = 20
+RATE_WINDOW = 60.0
+
+_RATE_LOCK = threading.Lock()
+_RATE_BUCKETS: dict[str, tuple[float, float]] = {}
+
+
+def _origin_allowed(headers) -> bool:
+    origin = (headers.get("Origin") or "").strip().rstrip("/")
+    if origin and origin in ALLOWED_ORIGINS:
+        return True
+    referer = (headers.get("Referer") or "").strip()
+    if referer:
+        try:
+            parts = urllib.parse.urlsplit(referer)
+        except ValueError:  # malformed URL
+            return False
+        if f"{parts.scheme}://{parts.netloc}" in ALLOWED_ORIGINS:
+            return True
+    return False
+
+
+def _client_ip(headers) -> str:
+    forwarded = (headers.get("x-forwarded-for") or "").strip()
+    if forwarded:
+        return forwarded.split(",")[0].strip()[:64] or "unknown"
+    real = (headers.get("x-real-ip") or "").strip()
+    if real:
+        return real[:64]
+    return "unknown"
+
+
+def _take_token(ip: str, capacity: int | None = None, window: float | None = None) -> int | None:
+    """Consume one token; return Retry-After seconds when the bucket is empty."""
+    capacity = RATE_LIMIT if capacity is None else capacity
+    window = RATE_WINDOW if window is None else window
+    rate = capacity / window
+    now = time.monotonic()
+    with _RATE_LOCK:
+        if len(_RATE_BUCKETS) > 4096:
+            for key, (_tokens, last) in list(_RATE_BUCKETS.items()):
+                if last < now - window * 2:
+                    _RATE_BUCKETS.pop(key, None)
+        tokens, last = _RATE_BUCKETS.get(ip, (float(capacity), now))
+        tokens = min(float(capacity), tokens + max(0.0, now - last) * rate)
+        if tokens < 1.0:
+            _RATE_BUCKETS[ip] = (tokens, now)
+            return max(1, math.ceil((1.0 - tokens) / rate))
+        _RATE_BUCKETS[ip] = (tokens - 1.0, now)
+        return None
+
 
 class handler(BaseHTTPRequestHandler):
-    def _send(self, code: int, payload: dict) -> None:
+    def _send(self, code: int, payload: dict, extra_headers: dict | None = None) -> None:
         raw = json.dumps(payload).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
+        for key, value in (extra_headers or {}).items():
+            self.send_header(key, value)
         self.end_headers()
         self.wfile.write(raw)
 
     def do_POST(self) -> None:
+        if not _origin_allowed(self.headers):
+            self._send(403, {"ok": False, "reason": "origin_not_allowed"})
+            return
+
+        retry_after = _take_token(_client_ip(self.headers))
+        if retry_after is not None:
+            self._send(
+                429,
+                {"ok": False, "reason": "rate_limited"},
+                {"Retry-After": str(retry_after)},
+            )
+            return
+
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
         if not api_key:
             self._send(503, {"ok": False, "reason": "no_api_key"})
@@ -53,6 +128,9 @@ class handler(BaseHTTPRequestHandler):
         try:
             body = json.loads(self.rfile.read(length).decode("utf-8"))
         except Exception:
+            self._send(400, {"ok": False, "reason": "invalid_json"})
+            return
+        if not isinstance(body, dict):
             self._send(400, {"ok": False, "reason": "invalid_json"})
             return
 

@@ -6,7 +6,7 @@ Use this when a skill has no licence, an unclear licence, or comes from a post (
 
 Hi [name],
 
-I help run Skilling, a free, non-commercial collection of AI agent skills where every skill is safety-reviewed and fully credited (https://github.com/alphaahad/skilling).
+I help run Darts, a free, non-commercial collection of AI agent skills where every skill is safety-reviewed and fully credited (https://github.com/alphaahad/darts).
 
 We'd love to include your skill **[skill name]** ([link]). It doesn't currently have a licence, so we can't share it without your permission.
 

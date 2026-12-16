@@ -85,6 +85,9 @@ def entropy(s):
 def scan(root: Path):
     findings, inventory, domains = [], [], {}
     code_lines = 0
+    # Content hash: every file under root except the root source.json (which
+    # stores this hash, so hashing it would be self-referential), in sorted
+    # relative-path order, each fed in as path + NUL + bytes + NUL.
     digest = hashlib.sha256()
 
     def hit(rule, check, file, line, detail, hard=False):
@@ -97,7 +100,8 @@ def scan(root: Path):
             hit("R9", "inventory", rel, 0, "symbolic link", hard=True)
             continue
         data = p.read_bytes()
-        digest.update(rel.encode() + b"\0" + data + b"\0")
+        if rel != "source.json":
+            digest.update(rel.encode() + b"\0" + data + b"\0")
         ext = p.suffix.lower()
         kind = "asset" if ext in ASSET_EXT else "code" if ext in CODE_EXT else "text" if ext in TEXT_EXT else "other"
         inventory.append({"file": rel, "bytes": len(data), "kind": kind})

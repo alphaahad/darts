@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/alphaahad/skilling/schema/source.schema.json",
-  "title": "Skilling source.json",
+  "$id": "https://github.com/alphaahad/darts/schema/source.schema.json",
+  "title": "Darts source.json",
   "description": "Credit, capability and review record for one skill. See SAFETY.md section 13 and CREDITS.md section 12. Records may be 'awaiting-sign-off' without reviewers, sandbox report or (for first-party skills) a source commit; all of these are REQUIRED once review.status is 'approved' (2 reviewers and a sandbox report for Class B/C).",
   "type": "object",
   "additionalProperties": false,

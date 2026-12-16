@@ -52,7 +52,7 @@
   --ink: #282828;
   --ink-strong: #111111;
   --ink-2: #5b5b5b;
-  --ink-3: #7a7a7a;
+  --ink-3: #6e6e6e;
   --btn-dark: #434343;
   --ui-dark: #303030;
   --drawer-bg: #1e1e1e;
@@ -294,7 +294,7 @@ body:not(.home) .site-head {
   color: var(--ink); background: var(--surface);
   border: 1px solid var(--rule-strong); border-radius: 2px;
 }
-.search input:focus { outline: none; border-color: var(--ink-strong); }
+.search input:focus-visible { border-color: var(--ink-strong); outline: 2px solid var(--focus); outline-offset: 2px; }
 .search input::placeholder { color: var(--ink-3); }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .4rem .5rem;
@@ -575,6 +575,7 @@ body:not(.home) main { padding-top: 5.5rem; }
 .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
 .chip > span { display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .65rem; border: 1px solid var(--rule); background: var(--surface); font: 400 .8125rem var(--sans); }
 .chip input:checked + span { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chip input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 /* Skill detail & Facts label */
 .skill-page { padding-top: .5rem; }

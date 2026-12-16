@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site" / "src"
 DIST = ROOT / "site" / "dist"
 REPO_URL = "https://github.com/alphaahad/darts"
+SITE_URL = "https://darts.surf"  # public origin used for canonical links and the sitemap
 ZIP_TIME = (2026, 1, 1, 0, 0, 0)  # fixed timestamp so zips are reproducible
 SKIP_NAMES = {"source.json", ".DS_Store", "Thumbs.db", "desktop.ini", "__pycache__", ".git"}
 SAMPLE_MIN = 5  # below this many skills, --preview falls back to batch sample data
@@ -81,6 +82,12 @@ def fmt_date(value) -> str:
     except (TypeError, ValueError):
         return esc(value or "")
     return f"{d.day} {d.strftime('%B')} {d.year}"
+
+
+def page_url(rel_path: str) -> str:
+    """Public URL for a generated file: index.html maps to its folder."""
+    path = rel_path[: -len("index.html")] if rel_path.endswith("index.html") else rel_path
+    return f"{SITE_URL}/{path}"
 
 
 def nice_name(name: str, sid: str) -> str:
@@ -278,6 +285,7 @@ class Site:
         self.base_path = bp
         self.tpl = {p.stem: string.Template(p.read_text(encoding="utf-8")) for p in (SRC / "templates").glob("*.html")}
         self.taxonomy, self.markets, self.roles = load_taxonomy()
+        self.pages: list[str] = []
         statuses = {"approved"} | ({"awaiting-sign-off"} if self.preview else set())
         self.skills, self.warnings = load_skills(statuses, self.roles)
         if args.sample or (self.preview and len(self.skills) < SAMPLE_MIN):
@@ -308,8 +316,10 @@ class Site:
                       "<strong>Preview build.</strong> This copy includes skills still awaiting human sign-off. "
                       "They are marked on every page and are not part of the public site yet.</div></div>")
         intro = f'\n<script src="{root}assets/intro.js"></script>' if body_class == "home" else ""
+        canonical = page_url(rel_path)
+        self.pages.append(rel_path)
         out = self.tpl["base"].substitute(
-            title=esc(title), description=esc(description), root=root, body=body,
+            title=esc(title), description=esc(description), canonical=esc(canonical), root=root, body=body,
             nav="\n".join(nav), preview_banner=banner, body_class=body_class,
             intro_script=intro, repo=REPO_URL, year=dt.date.today().year,
         )
@@ -759,18 +769,6 @@ class Site:
 </div>"""
                 self.page(f"markets/{m['id']}/{r['id']}/index.html", f"{r['name']} | {m['name']} | Darts", body, f"Verified Darts for {r['name']}.", "browse")
 
-    def pick_featured(self):
-        def score(s):
-            return (
-                s["categories"]["primary"].startswith("everyday/"),
-                s.get("risk_class") == "A",
-                not s.get("_sample"),
-                s.get("basis") != "own-work",
-                "everyone" in s["categories"].get("audience", []),
-                len(s["description"]) < 220,
-            )
-        return max(self.skills, key=score) if self.skills else None
-
     def build_home(self):
         root = ""
         everyday = next((m for m in self.markets if m["id"] == "everyday"), self.markets[0])
@@ -787,36 +785,7 @@ class Site:
             n = len({s["id"] for r in m["roles"] for s in self.by_role[f"{m['id']}/{r['id']}"]})
             fields.append(f'<li><a href="markets/{m["id"]}/"><span>{esc(m["name"])}</span><span class="field-n">{n or ""}<span class="visually-hidden"> {"darts" if n != 1 else "dart"}</span></span></a></li>')
 
-        feat = self.pick_featured()
-        card = ""
-        if feat:
-            fm, fr = self.roles[feat["categories"]["primary"]]
-            desc = feat["description"]
-            if len(desc) > 190:
-                desc = desc[:187].rsplit(" ", 1)[0] + "..."
-            card = f"""<div class="flip" data-flip>
-  <div class="flip-stage">
-    <div class="flip-inner" data-flip-inner>
-      <article class="face face-front" data-face="front" aria-label="Example skill: {esc(feat['_name'])}">
-        <p class="card-field">{esc(fm['name'])}, {esc(fr['name'])}</p>
-        <h2 class="card-name">{esc(feat['_name'])}</h2>
-        <p class="card-desc">{esc(desc)}</p>
-        <dl class="card-specs">
-          <div><dt>Class</dt><dd>Class {esc(feat.get('risk_class', 'A'))}</dd></div>
-          <div><dt>Network</dt><dd>{'None' if not (feat.get('capabilities') or {}).get('network') else 'Scoped'}</dd></div>
-          <div><dt>Version</dt><dd>{esc((feat.get('source') or {}).get('commit', '')[:7] or 'Pinned')}</dd></div>
-        </dl>
-        <p class="card-by">By {self.authors_text(feat, links=False)} &middot; {esc(feat.get('license'))}</p>
-        <div class="card-actions"><button type="button" class="btn btn-secondary flip-btn" data-flip-toggle><svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M4 10a6 6 0 0 1 10.2-4.3M16 4v3.5h-3.5M16 10a6 6 0 0 1-10.2 4.3M4 16v-3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Inspect Dart facts</button></div>
-      </article>
-      <div class="face face-back" data-face="back">
-        {self.facts_label(feat, root, heading="h2", compact=True)}
-        <div class="card-actions"><button type="button" class="btn btn-secondary flip-btn" data-flip-toggle>Turn back</button><a class="btn-text" href="skills/{esc(feat['id'])}/">Open this Dart</a></div>
-      </div>
-    </div>
-  </div>
-  <p class="flip-hint" aria-hidden="true">Drag horizontally to spin the flight card.</p>
-</div>"""
+
         n = len(self.skills)
         count_txt = (f"{n:,} {'dart' if n == 1 else 'darts'}" + (" (preview)" if self.preview else "")) if n else "In calibration"
         body = self.tpl["home"].substitute(
@@ -865,6 +834,19 @@ class Site:
             })
         (DIST / "search-index.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
+    def build_seo(self):
+        # 404.html is an error page, so it stays out of the sitemap.
+        urls = [page_url(p) for p in dict.fromkeys(self.pages) if p != "404.html"]
+        (DIST / "robots.txt").write_text(
+            f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+        entries = "\n".join(f"  <url><loc>{esc(u)}</loc></url>" for u in urls)
+        (DIST / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{entries}\n</urlset>\n",
+            encoding="utf-8",
+        )
+
     def build(self):
         # Empty dist/ but keep the folder itself, so a preview server running inside it survives a rebuild.
         DIST.mkdir(parents=True, exist_ok=True)
@@ -880,6 +862,7 @@ class Site:
             self.build_skill(s)
         self.build_static()
         self.build_index()
+        self.build_seo()
         (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
 

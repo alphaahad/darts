@@ -1,223 +1,17 @@
-/* Darts site script. Zero dependencies, zero tracking, nothing sent anywhere. */
+/* Darts site script. Zero dependencies, zero tracking. Search runs in the browser; the optional AI re-rank sends the query to Darts' own /api/recommend endpoint. */
 (function () {
   "use strict";
   var root = document.body.getAttribute("data-root") || "";
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-  /* ------------------------------------------------------------ flip card */
-  function initFlip(el) {
-    var inner = el.querySelector("[data-flip-inner]");
-    var front = el.querySelector('[data-face="front"]');
-    var back = el.querySelector('[data-face="back"]');
-    if (!inner || !front || !back) return;
-
-    var angle = 0, velocity = 0, target = 0, raf = 0, last = 0, zeta = 1, response = 0.5;
-    var showingBack = false;
-
-    function setFaces(backVisible) {
-      if (backVisible === showingBack) return;
-      showingBack = backVisible;
-      front.inert = backVisible; back.inert = !backVisible;
-      front.setAttribute("aria-hidden", String(backVisible));
-      back.setAttribute("aria-hidden", String(!backVisible));
-      el.classList.toggle("show-back", backVisible);
-      // If focus was on the face that just turned away, move it to the matching button on the new face.
-      var hidden = backVisible ? front : back, shown = backVisible ? back : front;
-      if (hidden.contains(document.activeElement)) {
-        var btn = shown.querySelector("[data-flip-toggle]");
-        if (btn) btn.focus({ preventScroll: true });
-      }
-    }
-    front.inert = false; back.inert = true; back.setAttribute("aria-hidden", "true"); front.setAttribute("aria-hidden", "false");
-
-    function render() {
-      var a = ((angle % 360) + 360) % 360;
-      setFaces(a > 90 && a < 270);
-      var lift = Math.abs(Math.sin(angle * Math.PI / 180));
-      inner.style.transform = "scale(" + (1 - 0.05 * lift).toFixed(4) + ") rotateY(" + angle.toFixed(2) + "deg)";
-    }
-
-    // Spring in Apple's terms: damping ratio (zeta) and response (seconds).
-    function step(now) {
-      // Real elapsed time (capped), split into small sub-steps so the spring stays stable on slow frames.
-      var dt = Math.min(0.1, (now - last) / 1000 || 0.016);
-      last = now;
-      var k = Math.pow(2 * Math.PI / response, 2);
-      var c = 4 * Math.PI * zeta / response;
-      var sub = Math.max(1, Math.ceil(dt / 0.004)), h = dt / sub;
-      for (var i = 0; i < sub; i++) {
-        var acc = -k * (angle - target) - c * velocity;
-        velocity += acc * h;
-        angle += velocity * h;
-      }
-      render();
-      if (Math.abs(angle - target) < 0.05 && Math.abs(velocity) < 0.5) {
-        angle = target; velocity = 0; render(); raf = 0; return;
-      }
-      raf = requestAnimationFrame(step);
-    }
-    function animateTo(t, opts) {
-      target = t; zeta = (opts && opts.zeta) || 1; response = (opts && opts.response) || 0.5;
-      if (opts && typeof opts.velocity === "number") velocity = opts.velocity;
-      if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); }
-    }
-
-    function toggle() {
-      if (reduceMotion.matches) {
-        setFaces(!showingBack);
-      } else {
-        // Continue in the same direction from wherever the card is right now.
-        var next = Math.round(target / 180) * 180 + 180;
-        animateTo(next, { zeta: 1, response: 0.55 });
-      }
-    }
-    el.querySelectorAll("[data-flip-toggle]").forEach(function (b) { b.addEventListener("click", toggle); });
-
-    function applyMode() {
-      if (reduceMotion.matches) {
-        if (raf) cancelAnimationFrame(raf); raf = 0;
-        el.classList.add("rm"); el.classList.remove("is-draggable");
-        inner.style.transform = "";
-        angle = target = showingBack ? 180 : 0;
-      } else {
-        el.classList.remove("rm"); el.classList.add("is-draggable");
-        angle = target = showingBack ? 180 : 0; render();
-      }
-    }
-    applyMode();
-    if (reduceMotion.addEventListener) reduceMotion.addEventListener("change", applyMode);
-
-    // Direct manipulation: drag sideways to turn the card, 1:1, then fling.
-    var drag = null, suppressClick = false;
-    inner.addEventListener("pointerdown", function (e) {
-      if (reduceMotion.matches || e.button !== 0) return;
-      if (e.target.closest("a, input, textarea") ) return;
-      drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, a0: angle, active: false, hist: [], w: inner.offsetWidth || 320 };
-    });
-    inner.addEventListener("pointermove", function (e) {
-      if (!drag || e.pointerId !== drag.id) return;
-      var dx = e.clientX - drag.x0, dy = e.clientY - drag.y0;
-      if (!drag.active) {
-        if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { drag = null; return; } // it's a scroll
-        if (Math.abs(dx) < 10) return; // hysteresis before committing
-        drag.active = true; drag.x0 = e.clientX; dx = 0;
-        if (raf) { cancelAnimationFrame(raf); raf = 0; }
-        drag.a0 = angle; // start from the presentation value
-        inner.setPointerCapture(e.pointerId);
-        el.classList.add("is-dragging");
-      }
-      angle = drag.a0 + dx * (180 / drag.w);
-      var now = performance.now();
-      drag.hist.push({ t: now, a: angle });
-      while (drag.hist.length > 2 && now - drag.hist[0].t > 100) drag.hist.shift();
-      render();
-    });
-    function endDrag(e) {
-      if (!drag || e.pointerId !== drag.id) return;
-      var d = drag; drag = null;
-      if (!d.active) return;
-      el.classList.remove("is-dragging");
-      suppressClick = true; setTimeout(function () { suppressClick = false; }, 0);
-      var v = 0, h = d.hist;
-      if (h.length > 1) {
-        var a = h[0], b = h[h.length - 1];
-        if (b.t - a.t > 0) v = (b.a - a.a) / ((b.t - a.t) / 1000); // deg/s
-      }
-      // Project where the flick is going, then snap to the nearest face.
-      var rate = 0.99;
-      var projected = angle + (v / 1000) * rate / (1 - rate);
-      var snap = Math.round(projected / 180) * 180;
-      snap = Math.max(d.a0 - 180, Math.min(d.a0 + 180, snap));
-      animateTo(snap, { zeta: Math.abs(v) > 200 ? 0.8 : 1, response: 0.45, velocity: v });
-    }
-    inner.addEventListener("pointerup", endDrag);
-    inner.addEventListener("pointercancel", endDrag);
-    inner.addEventListener("click", function (e) { if (suppressClick) { e.preventDefault(); e.stopPropagation(); } }, true);
-
-    // One gentle hint, once, that the card can be turned (skipped for reduced motion).
-    if (!reduceMotion.matches && "IntersectionObserver" in window) {
-      var io = new IntersectionObserver(function (entries) {
-        if (!entries[0].isIntersecting) return;
-        io.disconnect();
-        setTimeout(function () {
-          if (drag || target !== 0 || angle !== 0) return;
-          animateTo(0, { zeta: 0.55, response: 0.7, velocity: -160 });
-        }, 900);
-      }, { threshold: 0.6 });
-      io.observe(el);
-    }
-  }
-  document.querySelectorAll("[data-flip]").forEach(initFlip);
 
   /* ------------------------------------------------------------ search */
   var indexPromise = null;
   function loadIndex() {
     if (!indexPromise) {
       indexPromise = fetch(root + "search-index.json", { credentials: "omit" })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-        .then(function (items) {
-          items.forEach(function (it) {
-            it._n = norm(it.n); it._d = norm(it.d); it._r = norm(it.m + " " + it.r); it._x = norm(it.x); it._kw = norm(it.kw); it._a = norm(it.a);
-          });
-          return items;
-        });
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
     }
     return indexPromise;
-  }
-  function norm(s) { return (s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, ""); }
-  var STOP = {
-    a: 1, an: 1, the: 1, to: 1, for: 1, of: 1, and: 1, my: 1, me: 1, i: 1, with: 1, help: 1, how: 1, do: 1,
-    in: 1, on: 1, something: 1, need: 1, skill: 1, skills: 1, dart: 1, darts: 1, make: 1, create: 1, build: 1,
-    want: 1, use: 1, using: 1, pulled: 1, from: 1, that: 1, this: 1, can: 1, would: 1, like: 1, into: 1, get: 1,
-    give: 1, please: 1, best: 1, should: 1, could: 1
-  };
-  var SYNONYMS = {
-    jira: ["sprint", "agile", "backlog", "ticket", "pm", "scrum", "roadmap"],
-    sprint: ["agile", "scrum", "standup", "retrospective", "product", "jira"],
-    table: ["spreadsheet", "xlsx", "excel", "csv", "markdown", "matrix", "report"],
-    report: ["summary", "analysis", "metrics", "dashboard", "status", "memo"],
-    reports: ["summary", "analysis", "metrics", "dashboard", "status", "memo"],
-    cv: ["resume", "job", "career", "interview", "cover"],
-    budget: ["finance", "expense", "money", "ledger", "cash"],
-    lease: ["rent", "tenant", "contract", "legal", "landlord"],
-    accessibility: ["wcag", "aria", "contrast", "a11y", "screenreader"],
-    email: ["outreach", "newsletter", "reply", "cold", "inbox"]
-  };
-  function terms(q) {
-    return norm(q).split(/[^a-z0-9]+/).filter(function (t) { return t && !STOP[t]; });
-  }
-  function stemMatch(hay, t) {
-    if (!hay) return false;
-    if (hay.indexOf(t) !== -1) return true;
-    if (t.length > 4) { var s = t.replace(/(ing|ers|er|es|s|ed)$/, ""); if (s.length > 3 && hay.indexOf(s) !== -1) return true; }
-    return false;
-  }
-  function search(items, q) {
-    var ts = terms(q);
-    if (!ts.length) return [];
-    var out = [];
-    items.forEach(function (it) {
-      var score = 0, all = true;
-      ts.forEach(function (t) {
-        var s = 0;
-        if (stemMatch(it._n, t)) s += 8;
-        if (stemMatch(it._r, t)) s += 4;
-        if (stemMatch(it._d, t)) s += 2.5;
-        if (stemMatch(it._kw, t)) s += 2;
-        if (stemMatch(it._x, t)) s += 1.5;
-        if (stemMatch(it._a, t)) s += 1;
-        if (!s && SYNONYMS[t]) {
-          SYNONYMS[t].forEach(function (syn) {
-            if (stemMatch(it._n, syn) || stemMatch(it._d, syn) || stemMatch(it._kw, syn) || stemMatch(it._r, syn)) s = Math.max(s, 1.8);
-          });
-        }
-        if (!s) all = false;
-        score += s;
-      });
-      if (score > 0) out.push({ it: it, score: score + (all ? 10 : 0) });
-    });
-    out.sort(function (a, b) { return b.score - a.score || a.it.n.localeCompare(b.it.n); });
-    return out.map(function (o) { return o.it; });
   }
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
@@ -283,7 +77,7 @@
       }
       loadIndex().then(function (items) {
         if (input.value.trim() !== q) return;
-        var found = search(items, q), ts = terms(q);
+        var found = window.DartsSearch.search(items, q), ts = window.DartsSearch.terms(q);
         results.hidden = false;
         if (!found.length) {
           results.innerHTML = '<p class="result-empty">No skills match “' + escapeHtml(q) + '” yet. Try a simpler word, <a href="' + root + 'markets/">browse by field</a>, or <a href="' + root + 'contribute/">suggest a skill</a>.</p>';

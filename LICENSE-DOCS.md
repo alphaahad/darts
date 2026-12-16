@@ -6,7 +6,7 @@ Full legal text: <https://creativecommons.org/licenses/by/4.0/legalcode>
 
 You are free to share and adapt it for any purpose, including commercially, as long as you give appropriate credit, link to the licence, and say if you made changes.
 
-**Suggested credit:** "Based on the Skilling Safety Standard (https://github.com/alphaahad/skilling), CC BY 4.0."
+**Suggested credit:** "Based on the Darts Safety Standard (https://github.com/alphaahad/darts), CC BY 4.0."
 
 SPDX-License-Identifier: CC-BY-4.0
 

@@ -14,5 +14,5 @@ The original author has not reviewed or approved these changes unless stated bel
 Each changed file also starts with a notice like:
 
 ```
-Modified by Skilling, YYYY-MM-DD: <short description>. Original: <url>
+Modified by Darts, YYYY-MM-DD: <short description>. Original: <url>
 ```
