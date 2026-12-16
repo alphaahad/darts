@@ -59,7 +59,11 @@ def _tool_find_dart(args: dict) -> dict:
     query = str(args.get("query") or "").strip().lower()
     if not query:
         return {"isError": True, "content": [{"type": "text", "text": "Missing required 'query' string."}]}
-    limit = max(1, min(int(args.get("limit") or 5), 10))
+    try:
+        limit = int(args.get("limit", 5))
+    except (TypeError, ValueError):
+        return {"isError": True, "content": [{"type": "text", "text": "Invalid 'limit': must be an integer between 1 and 10."}]}
+    limit = max(1, min(limit, 10))
     tokens = [t for t in re.split(r"[^a-z0-9]+", query) if len(t) >= 2]
 
     scored = []
@@ -113,7 +117,12 @@ def _tool_get_dart(args: dict) -> dict:
         return {"isError": True, "content": [{"type": "text", "text": f"Could not load SKILL.md for '{skill_id}'."}]}
 
     src_raw = _read_skill_file(skill_id, "source.json")
-    meta = json.loads(src_raw) if src_raw else {}
+    try:
+        meta = json.loads(src_raw) if src_raw else {}
+    except json.JSONDecodeError:
+        meta = {}
+    if not isinstance(meta, dict):
+        meta = {}
     risk = meta.get("risk_class", "A")
     note = ""
     if risk in ("B", "C"):
@@ -200,10 +209,16 @@ class handler(BaseHTTPRequestHandler):
         except Exception:
             self._send(400, {"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "Invalid JSON"}})
             return
+        if not isinstance(req, dict):
+            self._send(400, {"jsonrpc": "2.0", "id": None, "error": {"code": -32600, "message": "Invalid Request: expected a JSON object"}})
+            return
 
         rid = req.get("id")
         method = req.get("method", "")
         params = req.get("params") or {}
+        if not isinstance(params, dict):
+            self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32602, "message": "Invalid params: expected an object"}})
+            return
 
         if method == "initialize":
             self._send(200, {
@@ -225,14 +240,21 @@ class handler(BaseHTTPRequestHandler):
         elif method == "tools/call":
             name = params.get("name")
             args = params.get("arguments") or {}
-            if name == "find_dart":
-                res = _tool_find_dart(args)
-            elif name == "get_dart":
-                res = _tool_get_dart(args)
-            elif name == "list_fields":
-                res = _tool_list_fields(args)
-            else:
-                self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32601, "message": f"Unknown tool: {name}"}})
+            if not isinstance(args, dict):
+                self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32602, "message": "Invalid params: 'arguments' must be an object"}})
+                return
+            try:
+                if name == "find_dart":
+                    res = _tool_find_dart(args)
+                elif name == "get_dart":
+                    res = _tool_get_dart(args)
+                elif name == "list_fields":
+                    res = _tool_list_fields(args)
+                else:
+                    self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32601, "message": f"Unknown tool: {name}"}})
+                    return
+            except Exception:
+                self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32603, "message": "Internal error while running the tool."}})
                 return
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": res})
         else:

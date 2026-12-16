@@ -7,18 +7,23 @@ by field or browse the full Darts marketplace in Claude Code:
 
     /plugin marketplace add alphaahad/darts
     /plugin install darts-everyday@darts
+
+Use --check to verify the committed manifest is up to date (exit 1 if not);
+CI runs that so a stale marketplace.json cannot be merged.
 """
 from __future__ import annotations
 
+import argparse
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / ".claude-plugin" / "marketplace.json"
 
 
-def main() -> None:
-    tax = json.loads((ROOT / "taxonomy" / "taxonomy.json").read_text(encoding="utf-8"))
+def build(tax: dict) -> tuple[dict, int]:
+    """Return the marketplace manifest for the given taxonomy, and its skill count."""
     by_market: dict[str, list[dict]] = {m["id"]: [] for m in tax["markets"]}
 
     for sj in sorted((ROOT / "skills").glob("*/source.json")):
@@ -68,10 +73,28 @@ def main() -> None:
         },
         "plugins": plugins,
     }
+    return manifest, total_skills
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Generate or check .claude-plugin/marketplace.json")
+    parser.add_argument("--check", action="store_true", help="exit 1 if the committed manifest is out of date")
+    args = parser.parse_args()
+
+    tax = json.loads((ROOT / "taxonomy" / "taxonomy.json").read_text(encoding="utf-8"))
+    manifest, total_skills = build(tax)
+    text = json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
+
+    if args.check:
+        current = OUT.read_text(encoding="utf-8") if OUT.is_file() else ""
+        if current != text:
+            sys.exit(f"{OUT.relative_to(ROOT)} is out of date; run python scripts/build_marketplace.py")
+        print(f"{OUT.relative_to(ROOT)} is up to date ({total_skills} approved skills)")
+        return
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-    print(f"Wrote {OUT.relative_to(ROOT)}: {len(plugins)} market bundles, {total_skills} approved skills")
+    OUT.write_text(text, encoding="utf-8", newline="\n")
+    print(f"Wrote {OUT.relative_to(ROOT)}: {len(manifest['plugins'])} market bundles, {total_skills} approved skills")
 
 
 if __name__ == "__main__":

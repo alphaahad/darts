@@ -121,7 +121,9 @@ def scan(root: Path):
             if len(lines) > 1500:
                 hit("R10", "inventory", rel, 0, f"{len(lines)} lines in one code file (limit 1,500)", hard=True)
         for i, line in enumerate(lines, 1):
-            bad = [f"U+{ord(c):04X}" for c in line if ord(c) in INVISIBLE or (unicodedata.category(c) == "Cf" and ord(c) != 0x200D)]
+            # U+200D (zero-width joiner) is legitimate in emoji sequences and Indic scripts.
+            bad = [f"U+{ord(c):04X}" for c in line
+                   if ord(c) != 0x200D and (ord(c) in INVISIBLE or unicodedata.category(c) == "Cf")]
             if bad:
                 hit("R6", "hidden-unicode", rel, i, "invisible/bidi characters: " + ", ".join(sorted(set(bad))), hard=True)
             low = line.lower()

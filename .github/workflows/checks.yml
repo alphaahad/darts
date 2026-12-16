@@ -1,0 +1,38 @@
+name: Checks
+
+# Deterministic checks for the data contract, the generated artifacts and the
+# tooling. Everything here uses the Python standard library only, so there is
+# nothing to install and nothing from the network is fetched.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Compile tooling
+        run: python3 -m compileall -q scripts api
+      - name: Validate source.json records against the schema
+        run: python3 scripts/validate_skills.py
+      - name: Taxonomy is up to date
+        run: python3 scripts/build_taxonomy.py --check
+      - name: Marketplace manifest is up to date
+        run: python3 scripts/build_marketplace.py --check
+      - name: Scanner smoke test
+        run: |
+          python3 -I scripts/scan_skill.py skills/pdf --json | python3 -c "import json,sys; r=json.load(sys.stdin); print(r['files'], 'files scanned,', len(r['findings']), 'findings')"
+      - name: Site builds
+        run: python3 scripts/build_site.py
