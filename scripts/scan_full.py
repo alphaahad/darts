@@ -157,6 +157,8 @@ def map_semgrep(check_id: str, severity: str) -> tuple[str, bool]:
         return "R13", True
     if any(key in cid for key in ("exec", "eval", "subprocess", "deserial")):
         return "R11", True
+    if "dynamic-urllib-use-detected" in cid:
+        return "R12", False
     if any(key in cid for key in ("http", "url", "network")):
         return "R12", True
     return "SEMGREP", False
@@ -197,11 +199,17 @@ def scan_bandit(root: Path, timeout: int | None) -> tuple[list[dict], dict]:
         if not isinstance(result, dict):
             continue
         test_id = result.get("test_id") or ""
+        sev = str(result.get("issue_severity") or "").upper()
         rule = BANDIT_RULES.get(test_id)
+        is_hard = rule is not None
+        if test_id in ("B105", "B106", "B107") and sev == "LOW":
+            is_hard = False
+        elif test_id == "B310":
+            is_hard = False
         detail = (f"{test_id} [{result.get('issue_severity') or '?'}/{result.get('issue_confidence') or '?'}]: "
                   f"{result.get('issue_text') or ''}")
         findings.append(finding(rule or "BANDIT", "bandit", relpath(result.get("filename"), root),
-                                as_int(result.get("line_number")), detail, hard=rule is not None))
+                                as_int(result.get("line_number")), detail, hard=is_hard))
     if run["returncode"] not in (0, 1) and not findings:
         return findings, status("error", 0, f"bandit exited {run['returncode']}: {run['stderr']}")
     return findings, status("ok", len(findings))

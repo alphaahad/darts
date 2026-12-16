@@ -93,7 +93,10 @@ def scan(root: Path):
     def hit(rule, check, file, line, detail, hard=False):
         findings.append({"rule": rule, "check": check, "file": file, "line": line, "detail": detail[:160], "hard": hard})
 
-    files = sorted(p for p in root.rglob("*") if p.is_file() or p.is_symlink())
+    files = sorted(
+        (p for p in root.rglob("*") if p.is_file() or p.is_symlink()),
+        key=lambda p: p.relative_to(root).as_posix(),
+    )
     for p in files:
         rel = p.relative_to(root).as_posix()
         if p.is_symlink():
