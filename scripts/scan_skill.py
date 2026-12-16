@@ -103,10 +103,12 @@ def scan(root: Path):
             hit("R9", "inventory", rel, 0, "symbolic link", hard=True)
             continue
         data = p.read_bytes()
-        if rel != "source.json":
-            digest.update(rel.encode() + b"\0" + data + b"\0")
         ext = p.suffix.lower()
         kind = "asset" if ext in ASSET_EXT else "code" if ext in CODE_EXT else "text" if ext in TEXT_EXT else "other"
+        if rel != "source.json":
+            # Normalise CRLF -> LF on non-binary text/code files so hashes match across Windows and Linux.
+            hash_bytes = data.replace(b"\r\n", b"\n") if (kind != "asset" and not any(data.startswith(m) for m in BINARY_MAGIC)) else data
+            digest.update(rel.encode() + b"\0" + hash_bytes + b"\0")
         inventory.append({"file": rel, "bytes": len(data), "kind": kind})
         if any(data.startswith(m) for m in BINARY_MAGIC):
             hit("R8", "inventory", rel, 0, "binary, executable or archive", hard=True)
