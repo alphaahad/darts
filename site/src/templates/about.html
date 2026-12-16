@@ -18,6 +18,17 @@
 <p>Darts is created and maintained by <strong>Ahad Nadeem</strong> (<a href="https://github.com/alphaahad" rel="noopener noreferrer">GitHub</a>, <a href="https://linkedin.com/in/ahad-nadeemm" rel="noopener noreferrer">LinkedIn</a>, <a href="mailto:ahadnadeem16@gmail.com">ahadnadeem16@gmail.com</a>), openly on GitHub. If you find Darts helpful, you can support the project on <a href="https://buymeacoffee.com/alphaahad" rel="noopener noreferrer">Buy Me a Coffee</a>.</p>
 <p>AI tools help with the first reading of each skill. Ahad Nadeem signs off every approval.</p>
 
+<h2>Connect via MCP</h2>
+<p>Any MCP-compatible AI client (Claude, Cursor, Antigravity, Codex) can search and load Darts' 1,018 approved skills on the fly without downloading a zip:</p>
+<pre><code>{
+  "mcpServers": {
+    "darts": {
+      "url": "https://darts.surf/api/mcp"
+    }
+  }
+}</code></pre>
+<p class="small">Exposes <code>find_dart</code>, <code>get_dart</code>, and <code>list_fields</code>. Class B and C skills include a safety notice so your client's permission prompt still gates scripts or network calls.</p>
+
 <h2>Licences</h2>
 <p>Each skill keeps its author's own licence. The website and tools are MIT licensed. The safety standard and credits policy are CC BY 4.0, so others can reuse them.</p>
 </div>
