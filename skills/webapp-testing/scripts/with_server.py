@@ -16,6 +16,7 @@ Usage:
 """
 
 import subprocess
+import shlex
 import socket
 import time
 import sys
@@ -90,10 +91,10 @@ def main():
         for i, server in enumerate(servers):
             print(f"Starting server {i+1}/{len(servers)}: {server['cmd']}")
 
-            # Use shell=True to support commands with cd and &&
+            # Split command safely without shell=True
             process = subprocess.Popen(
-                server['cmd'],
-                shell=True,
+                shlex.split(server['cmd']),
+                shell=False,
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
                 # Own process group so the whole tree can be stopped on exit

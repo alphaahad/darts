@@ -1,0 +1,5 @@
+# External scanners used by scripts/scan_full.py (SAFETY.md section 9).
+# Exact pins: update these deliberately, after reading the release notes.
+# Gitleaks is a Go binary, so its release version is pinned in .github/workflows/scan-full.yml.
+semgrep==1.189.0
+bandit==1.9.4

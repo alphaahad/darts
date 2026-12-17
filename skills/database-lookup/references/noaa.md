@@ -7,7 +7,7 @@ https://www.ncdc.noaa.gov/cdo-web/api/v2
 
 ## Authentication
 - **API Token: REQUIRED.** Request a free token at https://www.ncdc.noaa.gov/cdo-web/token
-- Pass as HTTP header: `Token: YOUR_TOKEN`
+- Pass as HTTP header: `Token: $NOAA_TOKEN`
 
 ## Rate Limits
 - **5 requests per second** per token.
@@ -44,7 +44,7 @@ Returns actual observation data. This is the primary data retrieval endpoint.
 
 **Example -- daily max temperature for a station:**
 ```bash
-curl -H "Token: YOUR_TOKEN" \
+curl -H "Token: $NOAA_TOKEN" \
   "https://www.ncdc.noaa.gov/cdo-web/api/v2/data?datasetid=GHCND&datatypeid=TMAX&stationid=GHCND:USW00013874&startdate=2024-01-01&enddate=2024-01-31&units=metric&limit=31"
 ```
 
@@ -87,7 +87,7 @@ Lists available datasets or gets details for one.
 
 **Example:**
 ```bash
-curl -H "Token: YOUR_TOKEN" \
+curl -H "Token: $NOAA_TOKEN" \
   "https://www.ncdc.noaa.gov/cdo-web/api/v2/datasets?limit=10"
 ```
 
@@ -111,7 +111,7 @@ Lists available data types, optionally filtered by dataset.
 
 **Example:**
 ```bash
-curl -H "Token: YOUR_TOKEN" \
+curl -H "Token: $NOAA_TOKEN" \
   "https://www.ncdc.noaa.gov/cdo-web/api/v2/datatypes?datasetid=GHCND&limit=50"
 ```
 
@@ -141,7 +141,7 @@ Find weather stations, optionally filtered by location, dataset, or extent.
 
 **Example -- stations near Asheville, NC with daily data:**
 ```bash
-curl -H "Token: YOUR_TOKEN" \
+curl -H "Token: $NOAA_TOKEN" \
   "https://www.ncdc.noaa.gov/cdo-web/api/v2/stations?datasetid=GHCND&locationid=ZIP:28801&limit=10"
 ```
 
@@ -176,7 +176,7 @@ Browse location hierarchies (countries, states, cities, zip codes, climate regio
 
 **Example:**
 ```bash
-curl -H "Token: YOUR_TOKEN" \
+curl -H "Token: $NOAA_TOKEN" \
   "https://www.ncdc.noaa.gov/cdo-web/api/v2/locations?locationcategoryid=ST&limit=52"
 ```
 

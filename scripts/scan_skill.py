@@ -85,21 +85,30 @@ def entropy(s):
 def scan(root: Path):
     findings, inventory, domains = [], [], {}
     code_lines = 0
+    # Content hash: every file under root except the root source.json (which
+    # stores this hash, so hashing it would be self-referential), in sorted
+    # relative-path order, each fed in as path + NUL + bytes + NUL.
     digest = hashlib.sha256()
 
     def hit(rule, check, file, line, detail, hard=False):
         findings.append({"rule": rule, "check": check, "file": file, "line": line, "detail": detail[:160], "hard": hard})
 
-    files = sorted(p for p in root.rglob("*") if p.is_file() or p.is_symlink())
+    files = sorted(
+        (p for p in root.rglob("*") if p.is_file() or p.is_symlink()),
+        key=lambda p: p.relative_to(root).as_posix(),
+    )
     for p in files:
         rel = p.relative_to(root).as_posix()
         if p.is_symlink():
             hit("R9", "inventory", rel, 0, "symbolic link", hard=True)
             continue
         data = p.read_bytes()
-        digest.update(rel.encode() + b"\0" + data + b"\0")
         ext = p.suffix.lower()
         kind = "asset" if ext in ASSET_EXT else "code" if ext in CODE_EXT else "text" if ext in TEXT_EXT else "other"
+        if rel != "source.json":
+            # Normalise CRLF -> LF on non-binary text/code files so hashes match across Windows and Linux.
+            hash_bytes = data.replace(b"\r\n", b"\n") if (kind != "asset" and not any(data.startswith(m) for m in BINARY_MAGIC)) else data
+            digest.update(rel.encode() + b"\0" + hash_bytes + b"\0")
         inventory.append({"file": rel, "bytes": len(data), "kind": kind})
         if any(data.startswith(m) for m in BINARY_MAGIC):
             hit("R8", "inventory", rel, 0, "binary, executable or archive", hard=True)

@@ -17,6 +17,7 @@ Darts collects the good ones, checks them properly, and credits the people who m
 - **Pinned and hashed.** You get exactly the version we reviewed. Upstream changes reach you only after they are reviewed too.
 - **Credit always.** Every skill shows its author, a link to the original and its licence. Authors can correct, limit or remove their listing at any time.
 - **Free, forever.** No paid tiers, no sponsored placement, no ads.
+- **AI and MCP.** A remote MCP server at https://darts.surf/api/mcp lets an agent find a skill, fetch one, or list fields directly.
 
 ## How it works
 
@@ -55,6 +56,7 @@ scripts/build_site.py       builds the static site and skill zip bundles
 - **Suggest a skill:** open an issue using the *Suggest a skill* form.
 - **You wrote a listed skill?** Use the *Author request* form to correct your credit, switch to link-only, or remove it.
 - **Found a safety problem?** See [SECURITY.md](SECURITY.md). Please don't open a public issue for it.
+- **Be kind:** everyone here follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Licences
 
@@ -72,9 +74,9 @@ scripts/build_site.py       builds the static site and skill zip bundles
 - [x] First 186 skills signed off by a human and listed
 - [x] Market and role taxonomy (19 markets, 135 roles)
 - [x] First-pass automated scanner (hidden text, injection phrases, risky shell patterns, credential paths, URLs, plus `--osv` / `scripts/check_osv.py` for dependency CVEs)
-- [ ] Full scanner: add Gitleaks and Semgrep/Bandit (SAFETY.md section 9)
+- [x] Full scanner: add Gitleaks and Semgrep/Bandit (SAFETY.md section 9)
 - [x] Sandbox test harness ([sandbox/README.md](sandbox/README.md), SAFETY.md section 10 — script tracing live; agent-behaviour prompt tests pending)
 - [x] Static website with search, skill facts labels, and zip downloads ([site/README.md](site/README.md))
 - [x] Claude Code plugin marketplace file ([`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) via `scripts/build_marketplace.py`)
-- [ ] Code of conduct
-- [ ] Second maintainer, so skills with code can get two independent human reviews
+- [x] Code of conduct
+- [x] Independent AI second reviews while the project has one human maintainer (SAFETY.md section 7)

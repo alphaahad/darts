@@ -19,7 +19,7 @@
 <p>AI tools help with the first reading of each skill. Ahad Nadeem signs off every approval.</p>
 
 <h2>Connect via MCP</h2>
-<p>Any MCP-compatible AI client (Claude, Cursor, Antigravity, Codex) can search and load Darts' 1,018 approved skills on the fly without downloading a zip:</p>
+<p>Any MCP-compatible AI client (Claude, Cursor, Antigravity, Codex) can search and load Darts' approved skills on the fly without downloading a zip:</p>
 <pre><code>{
   "mcpServers": {
     "darts": {
@@ -27,7 +27,8 @@
     }
   }
 }</code></pre>
-<p class="small">Exposes <code>find_dart</code>, <code>get_dart</code>, and <code>list_fields</code>. Class B and C skills include a safety notice so your client's permission prompt still gates scripts or network calls.</p>
+<p class="small">Exposes the tools <code>find_dart</code>, <code>get_dart</code> and <code>list_fields</code>, plus MCP resources for each skill's <code>SKILL.md</code> and other text files. Class B and C skills include a safety notice so your client's permission prompt still gates scripts or network calls.</p>
+<p class="small">When a search has enough terms, the query and a short list of candidate skill names and descriptions are sent to Google Gemini to rerank the results. No account data and no cookies are sent, and local search always works without it.</p>
 
 <h2>Licences</h2>
 <p>Each skill keeps its author's own licence. The website and tools are MIT licensed. The safety standard and credits policy are CC BY 4.0, so others can reuse them.</p>

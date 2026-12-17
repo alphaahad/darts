@@ -39,3 +39,12 @@ Only skills with `review.status` `approved` are public. Everything read from a s
 - Accessibility: WCAG 2.2 AA contrast, keyboard use, 44px targets, reduced motion and reduced transparency respected.
 - Never claim a one-click install: the install steps describe what users actually do.
 - The design direction is **Swiss Atelier**: crisp architectural bone white surfaces with deep carbon spec cards, tactile calibrated motion, concentric target reticle + flight card hero, and surgical bullseye vermilion accents.
+
+## Deployment
+
+The site is served from Vercel at https://darts.surf:
+
+- **Static output:** the Vercel project serves `site/dist/` as its static output. The output directory is set in the **Vercel project settings**, not in this repository, so a fresh project must be pointed at `site/dist` by hand.
+- **Serverless functions:** `api/` is deployed as Python serverless functions (`/api/mcp`, `/api/recommend`).
+- **Headers and CSP:** `vercel.json` at the repository root carries the security headers and Content Security Policy, plus cache headers for `/downloads/*.zip` and `/assets/*`.
+- **Deployment:** via the Vercel git integration, on push to `main`. Build `site/dist/` first (`python scripts/build_site.py`); nothing is deployed from a local machine.
