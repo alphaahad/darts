@@ -1,0 +1,68 @@
+{
+  "id": "desktop-zero",
+  "name": "Desktop Zero",
+  "description": "Clear a cluttered desktop by replacing its three functions - reminder board, working set and landing zone - with real systems, using bulk triage and a two-minute weekly habit. Any file changes require a preview list and explicit confirmation.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/desktop-zero",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ab5f71ac05ab4b11edd6668d7145fc82bbbe9ad0ede3c9618b6fcd3711e5e89f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Delete, move or rename files on the user's Desktop and change screenshot or save locations (preview list and explicit confirmation required)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/desktop-zero/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/desktop-zero/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

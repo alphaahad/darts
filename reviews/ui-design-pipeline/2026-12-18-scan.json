@@ -1,0 +1,64 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\ui-design-pipeline",
+ "content_sha256": "dc7e4ef13a78504461ed9866f1c872cfee3813f0eeadcbd8a1d90ceeba589775",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:62",
+   "SKILL.md:186"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:188"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 62,
+   "detail": "npx runs a package from the registry: | 1. Direction | `frontend-design` | `npx skills add https://github.com/anthropics/skills --skill frontend-design` | `fron",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "npx runs a package from the registry: | 3. Motion | `emil-design-eng` | `npx skills@latest add emilkowalski/skills` | `emil-design-eng-pointer` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": "npx runs a package from the registry: | 4. Critique | `impeccable` | `npx impeccable install` then `/impeccable init` | `impeccable-pointer` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "package install (check pinning): | 5. Verification | `playwright-cli` | `npm install -g @playwright/cli@latest` then `playwright-cli install --skills` | `playwr",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11900,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "landing-page-copy",
+  "name": "Landing Page Copy",
+  "description": "Write complete landing-page copy section by section around one conversion goal and one primary call to action, from hero through social proof to the final CTA.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/landing-page-copy",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d3e48b4c2bbd98c5a89994a6b4a3c990c3e139ec5a26c3f3bd3cb0fbf16643b7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/landing-page-copy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/landing-page-copy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

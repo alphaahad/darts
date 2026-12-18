@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\demo-data-generator",
+ "content_sha256": "15da3b8e730d818dbcd2c9f94e6183954ceb6005d62bf7b37ebdcc2b7316ff9e",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 86,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:79"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4842,
+   "kind": "text"
+  },
+  {
+   "file": "references/generator-template.mjs",
+   "bytes": 4632,
+   "kind": "code"
+  }
+ ]
+}

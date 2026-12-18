@@ -1,0 +1,72 @@
+{
+  "id": "sequence-load",
+  "name": "Sequence Load (Apollo)",
+  "description": "Find leads matching targeting criteria in Apollo, preview them, and - only after explicit confirmation - enrich, create contacts and enrol them in an outreach sequence, then summarise credits and enrolments.",
+  "categories": {
+    "primary": "sales/sdr",
+    "also": [
+      "marketing/email-crm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/apollo/skills/sequence-load",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "610034e5930bcaa8cea76d768d4086589a4e78730dab264fd8d951a788ba11d5",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Create Apollo contacts and enrol them in an outreach sequence that sends email (explicit confirmation required)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sequence-load/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sequence-load/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

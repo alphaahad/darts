@@ -1,0 +1,68 @@
+{
+  "id": "changelog-writer",
+  "name": "Changelog Writer",
+  "description": "Turn a list of commits, PRs or changes into a Keep a Changelog-style release entry grouped by type, with breaking changes and migration steps first and a semver note.",
+  "categories": {
+    "primary": "product/ops",
+    "also": [
+      "media/technical-writing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/changelog-writer",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f6366794ffbb8e4495f65be4dab74f7132d4611b62c481c2cbb4fb20d5e4be74",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/changelog-writer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/changelog-writer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

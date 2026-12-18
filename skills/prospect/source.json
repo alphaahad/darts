@@ -1,0 +1,73 @@
+{
+  "id": "prospect",
+  "name": "Prospect (Apollo)",
+  "description": "Go from a plain-English ideal-customer description to a ranked Apollo lead table: search companies, enrich decision-makers and score ICP fit, stating credit use and obtaining explicit confirmation before enrichment reveals personal email or phone data.",
+  "categories": {
+    "primary": "sales/sdr",
+    "also": [
+      "marketing/email-crm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/apollo/skills/prospect",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "368ba27d2a3cf1366d4afbc56086345462a1c36687bd0541e35a9d77d2877c03",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Enrich leads via Apollo, revealing personal emails or phone numbers and consuming credits (explicit confirmation required after the credit estimate)",
+      "Create Apollo contacts or load a sequence only if the user selects that option"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prospect/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prospect/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "cn-housing-fund-withdrawal",
+  "name": "Chinese Housing Fund Withdrawal",
+  "description": "Explains Chinese housing provident fund withdrawal routes, documents and channels, and the trade-off between withdrawing now and keeping the balance for a housing loan, to confirm locally.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-housing-fund-withdrawal",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1e140a64fd4f575399276d193bfd9319b5a7d03795d2fb687c45d86daaacded5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-housing-fund-withdrawal/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-housing-fund-withdrawal/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

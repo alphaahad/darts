@@ -1,0 +1,71 @@
+{
+  "id": "testing-strategy",
+  "name": "Testing Strategy",
+  "description": "Design test strategies and test plans: the testing pyramid, what to test per component type (API, data pipeline, frontend, infrastructure), coverage priorities, example test cases and gaps in existing coverage.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/testing-strategy",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "775223e00fec7435846f814a78e7a809b46cf37c71456efd2e10fdc1fcc1545d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/testing-strategy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/testing-strategy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

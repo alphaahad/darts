@@ -1,0 +1,183 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\simpy",
+ "content_sha256": "b67786ac96fec43dc0612820502fb5a36c5fe08f436c5eb7b79e9f611cd2856f",
+ "files": 18,
+ "code_files": 7,
+ "code_lines": 2141,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "references/simulation-methodology.md:290",
+   "references/simulation-methodology.md:291",
+   "references/simulation-methodology.md:293",
+   "references/simulation-methodology.md:294",
+   "references/sources.md:161"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13"
+  ],
+  "gitlab.com": [
+   "references/sources.md:47",
+   "references/sources.md:50",
+   "references/sources.md:53",
+   "references/sources.md:57",
+   "references/sources.md:60"
+  ],
+  "ideas.repec.org": [
+   "references/simulation-methodology.md:292",
+   "references/sources.md:168",
+   "references/sources.md:170"
+  ],
+  "informs-sim.org": [
+   "references/simulation-methodology.md:287",
+   "references/simulation-methodology.md:288",
+   "references/sources.md:147",
+   "references/sources.md:152"
+  ],
+  "pypi.org": [
+   "references/sources.md:44"
+  ],
+  "simpy.readthedocs.io": [
+   "references/sources.md:81",
+   "references/sources.md:82",
+   "references/sources.md:83",
+   "references/sources.md:84",
+   "references/sources.md:85"
+  ],
+  "www.equator-network.org": [
+   "references/sources.md:182"
+  ],
+  "www.informs-sim.org": [
+   "references/simulation-methodology.md:289",
+   "references/sources.md:157"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "package install (check pinning): uv pip install \"simpy==4.1.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-guide.md",
+   "line": 30,
+   "detail": "package install (check pinning): uv pip install \"simpy==4.1.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sources.md",
+   "line": 75,
+   "detail": "package install (check pinning): not embedded into `uv pip install` syntax.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_common.py",
+   "line": 19,
+   "detail": "package install (check pinning): PINNED_INSTALL = 'uv pip install \"simpy==4.1.2\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 803,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13649,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli-guide.md",
+   "bytes": 9534,
+   "kind": "text"
+  },
+  {
+   "file": "references/events.md",
+   "bytes": 7710,
+   "kind": "text"
+  },
+  {
+   "file": "references/monitoring.md",
+   "bytes": 8960,
+   "kind": "text"
+  },
+  {
+   "file": "references/process-interaction.md",
+   "bytes": 7719,
+   "kind": "text"
+  },
+  {
+   "file": "references/real-time.md",
+   "bytes": 5551,
+   "kind": "text"
+  },
+  {
+   "file": "references/resources.md",
+   "bytes": 8817,
+   "kind": "text"
+  },
+  {
+   "file": "references/simulation-methodology.md",
+   "bytes": 11962,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 13046,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 15389,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/basic_simulation_template.py",
+   "bytes": 14482,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/bounded_queue_scenario.py",
+   "bytes": 3609,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/event_trace_summary.py",
+   "bytes": 11178,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/replication_runner.py",
+   "bytes": 6411,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/resource_monitor.py",
+   "bytes": 16673,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_simulation_config.py",
+   "bytes": 3679,
+   "kind": "code"
+  }
+ ]
+}

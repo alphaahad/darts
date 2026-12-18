@@ -1,0 +1,68 @@
+{
+  "id": "standup",
+  "name": "Standup",
+  "description": "Generates a standup update (yesterday/today/blockers) from recent commits, PRs and ticket activity, or from rough notes the user provides.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/standup",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "289aa7aca6c38551555656044c47960ac3afe138aa76b56646b220886b7e0306",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/standup/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/standup/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

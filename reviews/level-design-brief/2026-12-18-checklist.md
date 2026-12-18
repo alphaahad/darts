@@ -1,0 +1,15 @@
+# Review checklist: `level-design-brief`
+
+- **Verdict:** Prepared - awaiting sign-off
+- **Skill:** Level Design Brief (`level-design-brief`)
+- **Source:** https://github.com/mohitagw15856/pm-claude-skills @ `fde8f72d31074d351e18219c01d1b7ff59ed7878` (path `skills/level-design-brief`, retrieved 2026-12-18)
+- **Licence:** MIT (`LICENSE` copied verbatim); copyright: Copyright (c) 2026 Mohit Aggarwal; NOTICE: none present
+- **Risk class:** A
+- **Files read in full:** 2 (LICENSE, SKILL.md) — SKILL.md and every other file read as untrusted data; nothing was run, imported or installed.
+- **Automated scan:** `reviews/level-design-brief/2026-12-18-scan.json` — no findings (0 hard failures). Suggested minimum class A; domains recorded in the scan were dispositioned as non-contacting references (licence text, author browser link removed where present, or status-page URLs quoted inside a plan template), not as runtime network use by the skill.
+- **Category (final):** engineering/games (proposed: engineering/games); audience ['professional']; level intermediate; task ['write']
+- **Capabilities summary:** executes_code=false; filesystem read="working-folder", write="working-folder"; network=[]; credentials=[]; installs_packages=[]; persistent_changes=false; destructive_actions=[].
+- **Reviewer note:** Instructions only; explicitly works on original games and does not recreate existing games.
+- **Modifications:** None.
+
+Prepared as `awaiting-sign-off` (AI-assisted first pass). Approval requires the named human maintainer's sign-off.

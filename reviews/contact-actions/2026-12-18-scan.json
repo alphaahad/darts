@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\contact-actions",
+ "content_sha256": "a4b5fd16b2a7f291206d45ef49701cec08ea04d981bcbe5236a260a78dbfddda",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8215,
+   "kind": "text"
+  }
+ ]
+}

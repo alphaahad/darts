@@ -1,0 +1,68 @@
+{
+  "id": "embedded-power-budget-plan",
+  "name": "Embedded Power Budget Plan",
+  "description": "Builds a power budget for a battery or adapter-powered embedded device: load inventory, sleep currents, regulator losses, and battery-life estimates.",
+  "categories": {
+    "primary": "engineering/embedded",
+    "also": [],
+    "audience": [
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/embedded-power-budget-plan",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "ce453752fea7b911febb647505f1a288bc7a29e46c0e850af03b96e37053786b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/embedded-power-budget-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

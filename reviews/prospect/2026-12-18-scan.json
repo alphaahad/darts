@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\prospect",
+ "content_sha256": "38bef2f1ad1dcd2b5d26bbf8f4469eb9f40c5797c6032d639b3acc46a7fe79e3",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3606,
+   "kind": "text"
+  }
+ ]
+}

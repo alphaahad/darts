@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\plan-zoom-product",
+ "content_sha256": "ff08195dee73e63aca45c2d6051ebd96eb96ea472cb0b31ee1e2bb85a88d08b0",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1581,
+   "kind": "text"
+  }
+ ]
+}

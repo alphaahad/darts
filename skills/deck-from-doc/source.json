@@ -1,0 +1,72 @@
+{
+  "id": "deck-from-doc",
+  "name": "Deck from Doc",
+  "description": "Turn the user's real document into a slide deck via the Drive/Docs connector and presentation tooling: narrative spine, one-idea-per-slide outline, a built .pptx with speaker notes, and no invented data.",
+  "categories": {
+    "primary": "design/presentations",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/deck-from-doc",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "06cd7e1cd0305c3f3fd7091e08b7f85151d5265dae47d350e74ff9acbb3d31c0",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "drive.google.com",
+      "docs.google.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/deck-from-doc/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/deck-from-doc/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\okr-builder",
+ "content_sha256": "1bff5b9989b25da9bfd682d847b73f4981c76701c0f715e85c28fc32d9106ae5",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:129"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7927,
+   "kind": "text"
+  },
+  {
+   "file": "references/bad-okr-gallery.md",
+   "bytes": 3583,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 7170,
+   "kind": "text"
+  },
+  {
+   "file": "templates/okr-worksheet.md",
+   "bytes": 1593,
+   "kind": "text"
+  }
+ ]
+}

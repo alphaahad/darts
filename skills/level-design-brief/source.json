@@ -1,0 +1,66 @@
+{
+  "id": "level-design-brief",
+  "name": "Level Design Brief",
+  "description": "Writes a level or encounter design brief: purpose, player state on entry, beats with intensity, spaces and sightlines, composition and a blockout checklist.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/level-design-brief",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "723099c707f6a867d29998f9f7a18c67c9f355bfb8b04c95e747cf6146b2e33d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/level-design-brief/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/level-design-brief/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "figma-spacing-system",
+  "name": "Figma Spacing System",
+  "description": "Designs a Figma spacing and layout token system: spacing scale, responsive grids, component spacing conventions and a Figma implementation guide.",
+  "categories": {
+    "primary": "product/design",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/figma-spacing-system",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ce690f47dea46b497f488ebc9a4c01783b677d2e9648838dd567d6785e0bef8a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/figma-spacing-system/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/figma-spacing-system/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

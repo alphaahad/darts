@@ -1,0 +1,71 @@
+{
+  "id": "ai-ethics-review",
+  "name": "AI Ethics Review",
+  "description": "Run a structured ethics review of an AI or ML feature covering fairness, transparency, privacy, safety, accountability and societal impact, with a risk tier, prioritised mitigations and a pre-deployment checklist.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "legal/compliance",
+      "legal/privacy"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ai-ethics-review",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7cc9003ec95934d1c97e03e2bfe43ae8d9b5d0376e7a40d5ca2becc50878c875",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ai-ethics-review/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ai-ethics-review/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "spreadsheet-audit-live",
+  "name": "Spreadsheet Audit Live",
+  "description": "Audit the user's real spreadsheet in the Cowork sandbox by tracing formulas, hunting hardcodes and broken ranges, and producing a ranked findings report with a verified-versus-suspect ledger.",
+  "categories": {
+    "primary": "data/spreadsheets",
+    "also": [
+      "finance/audit"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/spreadsheet-audit-live",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ca251c72aa5f5c67db40d2ca8971eed95e31a185ac8636079500ab1c8f0c8523",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "drive.google.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/spreadsheet-audit-live/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/spreadsheet-audit-live/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

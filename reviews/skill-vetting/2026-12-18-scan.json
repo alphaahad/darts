@@ -1,0 +1,60 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\skill-vetting",
+ "content_sha256": "2469b5aa98128a500bffd76e4151ddc8fa234f2189c216715e5e7e26d0a05ee0",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:74"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "1. **The red-flag sweep \u2014 patterns that demand explanation:** credential/secret access (`~/.ssh`, `~/.aws`, `.env`, keychain, tokens) \u00b7 network exfiltration sha",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "persistence location: 1. **The red-flag sweep \u2014 patterns that demand explanation:** credential/secret access (`~/.ssh`, `~/.aws`, `.env`, keychain, tokens) \u00b7 ne",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "browser or OS credential store: 1. **The red-flag sweep \u2014 patterns that demand explanation:** credential/secret access (`~/.ssh`, `~/.aws`, `.env`, keychain, to",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": ".env file: 1. **The red-flag sweep \u2014 patterns that demand explanation:** credential/secret access (`~/.ssh`, `~/.aws`, `.env`, keychain, tokens) \u00b7 network exfil",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5943,
+   "kind": "text"
+  }
+ ]
+}

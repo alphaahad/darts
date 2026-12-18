@@ -1,0 +1,66 @@
+{
+  "id": "wedding-speech",
+  "name": "Wedding Speech",
+  "description": "Writes a 2-4 minute best-man, maid-of-honour or parent wedding toast built on one story, with delivery notes and a cut list.",
+  "categories": {
+    "primary": "everyday/events",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/wedding-speech",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b71abd2a457bb8534844e1f6f9e7ec2c53311450a4223933925b4288a3b47df7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/wedding-speech/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wedding-speech/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

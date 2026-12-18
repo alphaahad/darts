@@ -1,0 +1,11 @@
+# Changes from the original
+
+**Skill:** `proposal-writer`
+**Original:** https://github.com/mohitagw15856/pm-claude-skills @ `fde8f72d31074d351e18219c01d1b7ff59ed7878`
+**Original licence:** MIT (unchanged; our changes are offered under the same licence)
+
+The original author has not reviewed or approved these changes unless stated below.
+
+| Date | Files | What changed | Why | Offered upstream |
+|---|---|---|---|---|
+| 2026-12-18 | `SKILL.md` | Removed the author's "Run this skill in your browser" promotional line | Keeps the skill free of promotion unrelated to the task (SAFETY.md R24 spirit) | Not yet |

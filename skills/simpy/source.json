@@ -1,0 +1,75 @@
+{
+  "id": "simpy",
+  "name": "SimPy",
+  "description": "Build, test and analyse bounded discrete-event simulations with SimPy: process generators, resources and queues, interrupts, monitoring and tracing, independent replications, warm-up, confidence intervals and reproducible output analysis, with safe bounded command-line helpers.",
+  "categories": {
+    "primary": "data/scientist",
+    "also": [
+      "data/statistics"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/simpy",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b67786ac96fec43dc0612820502fb5a36c5fe08f436c5eb7b79e9f611cd2856f",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "simpy==4.1.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/simpy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/simpy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

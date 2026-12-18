@@ -1,0 +1,66 @@
+{
+  "id": "iep-goal-writer",
+  "name": "IEP Goal Writer",
+  "description": "Writes measurable SMART IEP annual goals with short-term objectives and barrier-matched accommodations for a K-12 student, flagged for IEP-team confirmation.",
+  "categories": {
+    "primary": "education/teachers",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/iep-goal-writer",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "07907be3296160deba15e50f4948da17f762c49b211e5ed327aea6e32095e16a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/iep-goal-writer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/iep-goal-writer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

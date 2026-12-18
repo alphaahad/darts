@@ -1,0 +1,71 @@
+{
+  "id": "livestock-daily-check-log",
+  "name": "Livestock Daily Check Log",
+  "description": "Sets up a daily livestock check routine and log: animals to observe, signs to record, escalation to a vet, and weekly review.",
+  "categories": {
+    "primary": "industry/agriculture",
+    "also": [],
+    "audience": [
+      "everyone",
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/livestock-daily-check-log",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "880d0caf0cfe45ecf635165bbfa036eda785a4613b927b007ed7902652dbafd9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/livestock-daily-check-log/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

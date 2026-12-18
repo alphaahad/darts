@@ -1,0 +1,69 @@
+{
+  "id": "user-story-writer",
+  "name": "User Story Writer",
+  "description": "Write well-structured user stories with Given/When/Then acceptance criteria, edge cases and definition of done, decompose epics into estimable stories, and review them against common anti-patterns. Ready to paste into Jira, Linear or another planning tool.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "business/business-analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/user-story-writer",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ecb6c534ee8b969fa8284870ce0b6abd8b029f7bde0dc8f9bcbdc6fa42fced27",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/user-story-writer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/user-story-writer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

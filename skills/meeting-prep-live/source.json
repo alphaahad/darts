@@ -1,0 +1,70 @@
+{
+  "id": "meeting-prep-live",
+  "name": "Meeting Prep (Live)",
+  "description": "Prepare for a real upcoming meeting from the actual Calendar event, attendees, linked Drive docs and the latest Gmail/Slack thread, producing a one-page briefing with objective, attendee stakes, context with sources, open threads, the decision needed and questions to ask. Reads via connectors; never sends anything unasked.",
+  "categories": {
+    "primary": "business/admin",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/meeting-prep-live",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "fba37139d818f85a1ee55819687b807a300ff0e6ed68d29b7952b46be9d2ce6c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "google.com",
+      "slack.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/meeting-prep-live/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/meeting-prep-live/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

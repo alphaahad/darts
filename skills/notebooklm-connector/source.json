@@ -1,0 +1,72 @@
+{
+  "id": "notebooklm-connector",
+  "name": "NotebookLM Connector",
+  "description": "Automate NotebookLM via the Claude Chrome extension: create notebooks, add URL, file or text sources, and trigger mindmaps, audio overviews or briefing docs, with a confirmed action checklist.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/notebooklm-connector",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "682808301e330138ad791c180ab7d30278318af7704cb7c17e3928ce614bdbed",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "notebooklm.google.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/notebooklm-connector/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/notebooklm-connector/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

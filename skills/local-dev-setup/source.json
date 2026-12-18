@@ -1,0 +1,69 @@
+{
+  "id": "local-dev-setup",
+  "name": "Local Dev Setup",
+  "description": "Write a local development environment setup guide for a service or project, from prerequisites and repository setup through dependencies, database seeding, running services and tests, to troubleshooting and a first-contribution checklist.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/local-dev-setup",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "917507dace81eaf0528cba23722d86c865f62a3b4e2de1c72f745c9a8c9e43cd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/local-dev-setup/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/local-dev-setup/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

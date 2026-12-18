@@ -1,0 +1,66 @@
+{
+  "id": "multi-source-signal-synthesiser",
+  "name": "Multi-Source Signal Synthesiser",
+  "description": "Synthesises user signals from interviews, tickets, NPS, app reviews and sales calls into ranked, weighted insights with confidence ratings and research gaps.",
+  "categories": {
+    "primary": "product/research",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/multi-source-signal-synthesiser",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4f0c5173a8216fe697e8b344eafad5443bdce54b7f8793f95d3aba5514880930",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/multi-source-signal-synthesiser/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/multi-source-signal-synthesiser/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

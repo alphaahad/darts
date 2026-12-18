@@ -1,0 +1,70 @@
+{
+  "id": "cn-financing-bp",
+  "name": "Financing Business Plan (CN)",
+  "description": "Build a financing business plan (BP) for a Chinese start-up raising seed, angel or Series A money: positioning, a slide-by-slide outline with evidence, metrics by business model, the financing ask and use of funds, likely investor questions, term-sheet clauses to understand and due-diligence prep. Written in Simplified Chinese.",
+  "categories": {
+    "primary": "business/founder",
+    "also": [
+      "finance/investment-research"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-financing-bp",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f13cb21e30998801d6885b30451cafb38ddf2746f735cef47659f8b714c567b9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-financing-bp/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-financing-bp/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

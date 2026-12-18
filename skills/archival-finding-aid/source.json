@@ -1,0 +1,67 @@
+{
+  "id": "archival-finding-aid",
+  "name": "Archival Finding Aid",
+  "description": "Draft an archival finding aid from a box list: collection-level description, creator history, scope and content, a proposed series arrangement, and file-level entries with gaps flagged.",
+  "categories": {
+    "primary": "education/librarians",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/archival-finding-aid",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "59331a245adb942e3f1466a96ca1de37eb018b50f4ad00911c84976a3e2bbc54",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/archival-finding-aid/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/archival-finding-aid/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

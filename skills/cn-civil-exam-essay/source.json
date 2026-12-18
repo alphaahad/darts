@@ -1,0 +1,71 @@
+{
+  "id": "cn-civil-exam-essay",
+  "name": "Chinese Civil Service Essay (Shenlun)",
+  "description": "Practise the shenlun essay paper of the Chinese civil service examination: diagnose the question type, extract scoring points from the given materials with source paragraphs, draft a model answer within the word limit, and mark a candidate's answer.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "public/government",
+      "education/tutors"
+    ],
+    "audience": [
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "learn",
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-civil-exam-essay",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1178af3c623849819b55918df5dd15636484e2a88211aaa3db87c35b6266e582",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-civil-exam-essay/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-civil-exam-essay/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

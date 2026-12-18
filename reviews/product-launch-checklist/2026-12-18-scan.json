@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\product-launch-checklist",
+ "content_sha256": "75898cbc683cbde522565f40d7fef5919926af42653279d141002b5f5714f6d5",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:180"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9524,
+   "kind": "text"
+  },
+  {
+   "file": "references/launch-tiering.md",
+   "bytes": 2451,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 8429,
+   "kind": "text"
+  },
+  {
+   "file": "templates/launch-plan.md",
+   "bytes": 1168,
+   "kind": "text"
+  }
+ ]
+}

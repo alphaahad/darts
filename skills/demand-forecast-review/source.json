@@ -1,0 +1,69 @@
+{
+  "id": "demand-forecast-review",
+  "name": "Demand Forecast Review",
+  "description": "Interrogate a demand forecast by decomposing baseline versus uplift, reviewing MAPE and bias history, flagging hockey sticks, and registering assumptions before supply is committed.",
+  "categories": {
+    "primary": "data/statistics",
+    "also": [
+      "sales/revops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/demand-forecast-review",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2e40ac0b285358f4da7f6ccbb9b51ce22f620c796353cc6692167d4b6359132e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/demand-forecast-review/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/demand-forecast-review/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

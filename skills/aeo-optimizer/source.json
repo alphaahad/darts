@@ -1,0 +1,69 @@
+{
+  "id": "aeo-optimizer",
+  "name": "AEO Optimizer",
+  "description": "Optimise an article for answer-engine and AI citation: rewrite headings as questions, add 50-80 word answer capsules, audit paragraph length and trust signals, and produce a before-and-after AEO audit report.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/aeo-optimizer",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4cbc40192f6c93d9a28de2d57223a9dbe142e732f631c239ac595320bd80020d",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/aeo-optimizer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/aeo-optimizer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

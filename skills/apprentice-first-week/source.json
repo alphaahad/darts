@@ -1,0 +1,70 @@
+{
+  "id": "apprentice-first-week",
+  "name": "Apprentice First Week",
+  "description": "Plan an apprentice's or new labourer's first week: the Monday safety brief, one teachable skill block per day from real jobs, standing jobs, a can/can't-touch list that grows on evidence, and the Friday review script that decides week two.",
+  "categories": {
+    "primary": "built/trades",
+    "also": [
+      "people/managers"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/apprentice-first-week",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d22b4a185dfcf71e2f91166792b2ffd33ce5c0afc83a6625b464255c7786b921",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/apprentice-first-week/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/apprentice-first-week/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

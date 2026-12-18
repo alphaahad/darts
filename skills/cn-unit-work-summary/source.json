@@ -1,0 +1,67 @@
+{
+  "id": "cn-unit-work-summary",
+  "name": "Unit Work Summary (CN)",
+  "description": "Write a departmental work summary for a Chinese government body or public institution, grouping supplied material under a few result-led headings with the unit's own figures, problems stated plainly, next steps, and material still needed.",
+  "categories": {
+    "primary": "public/government",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-unit-work-summary",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4e72c57e1ff60aee725e2458565a922cc87af5261085b0ae481e38d9626fa60c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-unit-work-summary/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-unit-work-summary/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

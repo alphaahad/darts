@@ -1,0 +1,75 @@
+{
+  "id": "contact-actions",
+  "name": "Contact Actions",
+  "description": "Build and clean a contact audience from a segment, signal or named contacts, preview it, then - only after explicit approval - enrol contacts in a sales sequence or campaign, add them to a call list, export them to a CRM, and report per-contact results.",
+  "categories": {
+    "primary": "sales/revops",
+    "also": [
+      "sales/sdr",
+      "marketing/email-crm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/common-room/skills/contact-actions",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "a4b5fd16b2a7f291206d45ef49701cec08ea04d981bcbe5236a260a78dbfddda",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Enrol contacts in a sequence or campaign that sends outreach (explicit approval required)",
+      "Export to a CRM, overwriting fields on existing records (explicit approval required)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/contact-actions/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/contact-actions/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

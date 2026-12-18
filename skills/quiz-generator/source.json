@@ -1,0 +1,66 @@
+{
+  "id": "quiz-generator",
+  "name": "Quiz Generator",
+  "description": "Generates a quiz or test on any topic with a balanced mix of question types and difficulty, plus a complete answer key with explanations.",
+  "categories": {
+    "primary": "education/instructional-design",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/quiz-generator",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ce2853718496887854506ac0af2585f819441c8a6249d3d1b56dc7f758b5faf8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/quiz-generator/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/quiz-generator/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

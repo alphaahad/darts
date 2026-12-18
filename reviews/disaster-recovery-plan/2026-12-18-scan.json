@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\disaster-recovery-plan",
+ "content_sha256": "87d3f3c55a23b0e908f7507aac7352c29675ec1043735e7c56f83e18d40b6569",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "health.aws.amazon.com": [
+   "SKILL.md:82"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:578"
+  ],
+  "status.cloud.google.com": [
+   "SKILL.md:83"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23436,
+   "kind": "text"
+  }
+ ]
+}

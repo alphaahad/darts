@@ -1,0 +1,198 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\local-dev-setup",
+ "content_sha256": "3e01171ad6edd954d951592905019969dd10d4de31425af0c55018fe1d0b8287",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "direnv.net": [
+   "SKILL.md:54"
+  ],
+  "docs.docker.com": [
+   "SKILL.md:44"
+  ],
+  "docs.github.com": [
+   "SKILL.md:86"
+  ],
+  "go.dev": [
+   "SKILL.md:43"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:501"
+  ],
+  "nodejs.org": [
+   "SKILL.md:47"
+  ],
+  "sandbox.stripe.com": [
+   "SKILL.md:112"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": "persistence location: # cp scripts/hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 97,
+   "detail": ".env file: cp .env.example .env.local",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": ".env file: Open `.env.local` in your editor. Below is a description of every variable and where to get its value:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 116,
+   "detail": ".env file: **Using direnv (recommended):** Rename `.env.local` to `.envrc`, add `dotenv` at the top, and run `direnv allow`. Variables will load automatically w",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 168,
+   "detail": "package install (check pinning): npm install   # or: yarn install / pnpm install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 173,
+   "detail": "package install (check pinning): pip install -r requirements-dev.txt",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 204,
+   "detail": ".env file: - [N] test user accounts (credentials in [scripts/seed/README.md or .env.example])",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 206,
+   "detail": ".env file: - Admin account: `[admin@example.com]` / password: see `.env.example` for dev password variable",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 402,
+   "detail": ".env file: make test-integration  # should pick up .env.local automatically",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 403,
+   "detail": ".env file: # If not: source .env.local && make test-integration",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 422,
+   "detail": "npx runs a package from the registry: # Or: npx eslint --fix . && npx prettier --write .",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 433,
+   "detail": ".env file: # Verify .env.local exists and has all required variables",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 434,
+   "detail": ".env file: cat .env.local | grep \"^[A-Z]\" | awk -F= '{print $1}'",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 436,
+   "detail": ".env file: # Compare against required variables in .env.example",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 437,
+   "detail": ".env file: diff <(grep \"^[A-Z_]*=\" .env.example | cut -d= -f1 | sort) \\",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 438,
+   "detail": ".env file: <(grep \"^[A-Z_]*=\" .env.local | cut -d= -f1 | sort)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 459,
+   "detail": "persistence location: - [ ] Pre-commit hooks are installed (`ls .git/hooks/pre-commit` should exist)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 480,
+   "detail": ".env file: - [ ] Environment variables table covers every variable in `.env.example` \u2014 no undocumented variables",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 489,
+   "detail": ".env file: - [ ] Do not leave environment variables undocumented \u2014 every variable in .env.example must appear in the Variables table with a description and sour",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18517,
+   "kind": "text"
+  }
+ ]
+}

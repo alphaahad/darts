@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\offer-comparison",
+ "content_sha256": "82d9e18f6e1ef364c08364c7bc9b126cdb401c7cdbd2d6ad25fecdbff826f7cf",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 133,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:87"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4823,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 3636,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/offer_comparison.py",
+   "bytes": 5024,
+   "kind": "code"
+  }
+ ]
+}

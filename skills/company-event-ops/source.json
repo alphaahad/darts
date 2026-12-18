@@ -1,0 +1,68 @@
+{
+  "id": "company-event-ops",
+  "name": "Company Event Ops",
+  "description": "Plans a company event as an operation: goal-shaped format choices, a budget including forgotten lines, vendor coordination, a run-of-show and day-of roles.",
+  "categories": {
+    "primary": "services/events-pro",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/company-event-ops",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "64dc7d4b47a9308a09eddd95743cc919901ad07c4cd3ec2bc0aeb2ba9be232df",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/company-event-ops/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/company-event-ops/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ca-ei-claim-prep",
+  "name": "Canada EI Claim Prep",
+  "description": "Prepare a Canadian Employment Insurance claim: a facts sheet, documents checklist, a truthful reason-for-separation statement in the user's words, questions Service Canada may ask, and a reporting log. Eligibility is for Service Canada to decide.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "finance/insurance",
+      "public/government"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ca-ei-claim-prep",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "960818485a22e713f924206b043f5a72f29297b6c3f5a240ee1ab08de01eb5a3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ca-ei-claim-prep/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ca-ei-claim-prep/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

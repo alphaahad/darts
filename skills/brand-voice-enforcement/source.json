@@ -1,0 +1,71 @@
+{
+  "id": "brand-voice-enforcement",
+  "name": "Brand Voice Enforcement",
+  "description": "Apply existing brand guidelines to content creation: voice constants stay fixed while tone flexes by context, with the output validated and the brand choices explained.",
+  "categories": {
+    "primary": "marketing/brand",
+    "also": [
+      "design/brand"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/brand-voice/skills/brand-voice-enforcement",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "30c009144a0dda467221916b3a9bf128bdcba4709d49b8755842e5bada44b0e7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/brand-voice-enforcement/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/brand-voice-enforcement/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

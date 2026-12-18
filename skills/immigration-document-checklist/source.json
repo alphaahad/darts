@@ -1,0 +1,69 @@
+{
+  "id": "immigration-document-checklist",
+  "name": "Immigration Document Checklist",
+  "description": "Organise the paperwork for a visa, work-permit or residency application into a categorised checklist in gather order, with common rejection triggers and flags for when an immigration lawyer is needed. Not legal advice.",
+  "categories": {
+    "primary": "everyday/travel",
+    "also": [
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/immigration-document-checklist",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4f2cace1d6d13be9068eb4073596accba7e51c1b7bf83d3b7839b62c35a5a7d6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/immigration-document-checklist/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/immigration-document-checklist/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

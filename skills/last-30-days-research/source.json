@@ -1,0 +1,73 @@
+{
+  "id": "last-30-days-research",
+  "name": "Last 30 Days Research",
+  "description": "Research what people are saying in the last 30 days on Reddit, X and the wider web about a product, tool or trend, and produce a structured report of consensus, disagreements, pain points, positive signals, sources and confidence.",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/last-30-days-research",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f2f6b21c76b36533a041354a91633b237bdf5d712f61f57cf1a186d456f192cc",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "reddit.com",
+      "x.com",
+      "twitter.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/last-30-days-research/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/last-30-days-research/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

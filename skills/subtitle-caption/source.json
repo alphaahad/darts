@@ -1,0 +1,68 @@
+{
+  "id": "subtitle-caption",
+  "name": "Subtitle & Caption",
+  "description": "Write or translate subtitles and captions (SRT/WebVTT) that respect reading-speed, line-length and two-line limits, with phrase-aware segmentation and SDH sound cues where requested.",
+  "categories": {
+    "primary": "media/translation",
+    "also": [],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/subtitle-caption",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8bbce79635aaefb38aaded9fcfe88d4ef4fc47eab1b1ae53ed151b7a401dbbe8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/subtitle-caption/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/subtitle-caption/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "cn-elder-care-plan",
+  "name": "Home Elder Care Plan (CN)",
+  "description": "Build a home care plan for an ageing parent in China: needs by daily activity, a weekly care schedule with who helps, community services and items to confirm locally, costs, and triggers for revising the plan. Not medical, legal or financial advice.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [
+      "everyday/family"
+    ],
+    "audience": [
+      "everyone",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-elder-care-plan",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a61ce9025a8d74a4b51f8897c78b6822e43d42e30b9b28d20525e6d38cacd77b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-elder-care-plan/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-elder-care-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "community-appeal-and-thanks",
+  "name": "Community Appeal and Thanks",
+  "description": "Write a fundraising or giving appeal letter for a community or faith group, plus the thank-you letter and progress update that follow; states the need and sum plainly and releases those who cannot give from pressure.",
+  "categories": {
+    "primary": "public/fundraising",
+    "also": [
+      "public/nonprofit",
+      "public/community"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/community-appeal-and-thanks",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b349d5656ec807774c82e3b05a5e1f0afd9eca0d423988c6bcb64c4b7f1a28e2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/community-appeal-and-thanks/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/community-appeal-and-thanks/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

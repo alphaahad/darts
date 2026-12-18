@@ -1,0 +1,69 @@
+{
+  "id": "event-run-of-show",
+  "name": "Event Run of Show",
+  "description": "Build a minute-by-minute event run of show: master timeline with owners and cues, load-in and load-out sequencing, supplier-specific extracts, contingency triggers, a cut list, and a contact sheet.",
+  "categories": {
+    "primary": "services/events-pro",
+    "also": [
+      "business/project-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/event-run-of-show",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a8d1923c6d3082f0ad69ac1d78dd3677e30665e6af21e73f5f6972ebf12a6b2e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/event-run-of-show/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/event-run-of-show/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

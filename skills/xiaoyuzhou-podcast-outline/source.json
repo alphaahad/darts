@@ -1,0 +1,70 @@
+{
+  "id": "xiaoyuzhou-podcast-outline",
+  "name": "Xiaoyuzhou Podcast Outline",
+  "description": "Plan a Chinese-language podcast episode for Xiaoyuzhou and other apps: title options, episode brief, timed segment outline, cold open, guest briefing, show notes with timeline, and sponsor disclosure check.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "media/creators"
+    ],
+    "audience": [
+      "freelancers",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/xiaoyuzhou-podcast-outline",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "aa3fadcc51d043d19020c5ec645c86bd291b1b3bd2dd20ddf05381f92c6de28a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/xiaoyuzhou-podcast-outline/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/xiaoyuzhou-podcast-outline/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

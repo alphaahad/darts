@@ -1,0 +1,66 @@
+{
+  "id": "cn-class-meeting",
+  "name": "CN Class Meeting Plan",
+  "description": "Plans a themed class meeting (主题班会) as a homeroom teacher: goals, preparation, a timed student-led sequence, discussion questions and follow-up.",
+  "categories": {
+    "primary": "education/teachers",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-class-meeting",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "64829b200ab794d373731ab7ec18040cf1392a1d713e221f6ba953faae56d083",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-class-meeting/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-class-meeting/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

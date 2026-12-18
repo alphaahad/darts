@@ -1,0 +1,68 @@
+{
+  "id": "offer-letter",
+  "name": "Offer Letter",
+  "description": "Draft a job offer letter and verbal-offer script with role, compensation, terms and contingencies clearly flagged for HR/legal review.",
+  "categories": {
+    "primary": "people/compensation",
+    "also": [
+      "people/recruiting"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/offer-letter",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "81d50a7ac5c18a1eb4e130e3bfae58e70ec510f65ed5efd799573831b4a0110f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/offer-letter/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/offer-letter/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

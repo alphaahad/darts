@@ -1,0 +1,70 @@
+{
+  "id": "debugging-log-analyser",
+  "name": "Debugging Log Analyser",
+  "description": "Parses error logs, stack traces and crash reports into a structured diagnosis with error classification, likely root cause, confidence, a concrete fix and next steps.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/debugging-log-analyser",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e76a91c5c3083be1dc01da01ea111f4b198f7cd55a76cf6b61309009647230f4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/debugging-log-analyser/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/debugging-log-analyser/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "site-survey-notes-organiser",
+  "name": "Site Survey Notes Organiser",
+  "description": "Organises site survey notes, measurements and photos into a clean record for a civil or building project. Does not certify engineering work.",
+  "categories": {
+    "primary": "science-eng/civil",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/site-survey-notes-organiser",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "abdb70fe5d7b4c90bc522b42470270a1b5db40c7d4c931420b909c051eb29171",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/site-survey-notes-organiser/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

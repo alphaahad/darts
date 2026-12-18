@@ -1,0 +1,71 @@
+{
+  "id": "consulting-proposal",
+  "name": "Consulting Proposal",
+  "description": "Write a consulting or project proposal framed around the client's problem and outcomes over hours, with tiered investment options, scope and out-of-scope, timeline and one clear next step.",
+  "categories": {
+    "primary": "sales/ae",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/consulting-proposal",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "da34f36b82afffa4ef3d3a0b1b7b78da2f81315b71b587c8b63e17f556a77059",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/consulting-proposal/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/consulting-proposal/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

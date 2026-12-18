@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\api-versioning-strategy",
+ "content_sha256": "e5783cd88a23ae3773f2321c1bb7f10268df64d2b0c557f4fe8423bf71e583bf",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:328"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 259,
+   "detail": "package install (check pinning): | Python | `[company]-sdk` | `2.0.0` | `pip install [company]-sdk==2.0.0` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 260,
+   "detail": "package install (check pinning): | Node.js | `@[company]/sdk` | `2.0.0` | `npm install @[company]/sdk@2.0.0` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15591,
+   "kind": "text"
+  }
+ ]
+}

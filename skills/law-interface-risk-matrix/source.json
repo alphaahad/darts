@@ -1,0 +1,70 @@
+{
+  "id": "law-interface-risk-matrix",
+  "name": "Law Interface Risk Matrix",
+  "description": "Map interfaces across a project's contracts (civil works, supply, installation, connection, operation) and show who carries the risk when one party's delay or defect affects another, what each contract says, and where nobody carries it.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "science-eng/civil"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/law-interface-risk-matrix",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "112f216b4316f1f8c6ef337c45833c912d4e1768d855356b48839a70a9422a9e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/law-interface-risk-matrix/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/law-interface-risk-matrix/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

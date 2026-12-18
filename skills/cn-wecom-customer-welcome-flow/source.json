@@ -1,0 +1,68 @@
+{
+  "id": "cn-wecom-customer-welcome-flow",
+  "name": "CN WeCom Customer Welcome Flow",
+  "description": "Designs a 企业微信 (WeCom) new-customer welcome flow: welcome messages by source, a tagging scheme, a seven-day follow-up sequence and human hand-over rules.",
+  "categories": {
+    "primary": "marketing/email-crm",
+    "also": [],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-wecom-customer-welcome-flow",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "534415a439f6aaef332ca2a6fa99cd1cccc4513d5e22e6fff230bab1ddc81e0f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-wecom-customer-welcome-flow/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-wecom-customer-welcome-flow/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

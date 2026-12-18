@@ -1,0 +1,70 @@
+{
+  "id": "ui-design-pipeline",
+  "name": "UI Design Pipeline",
+  "description": "Run a five-stage UI design pipeline (direction, system, motion, critique, verification) using specialist skills where installed, with built-in fallbacks, a persisted design system and browser screenshots.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/motion",
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ui-design-pipeline",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "3e5f80c9ece7250ce7288c86bfbbfa418db2ba36b0f611d664f23319b53c3de4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ui-design-pipeline/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ui-design-pipeline/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

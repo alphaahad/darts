@@ -1,0 +1,67 @@
+{
+  "id": "candidate-scorecard",
+  "name": "Candidate Scorecard",
+  "description": "Turns interview notes into a structured, evidence-based candidate scorecard with per-competency ratings and a hire recommendation with confidence.",
+  "categories": {
+    "primary": "people/recruiting",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/candidate-scorecard",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0e2275162f7e2612c74892e4a57e9e59ccd4da66cfd1843aed84826b0e4e7733",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/candidate-scorecard/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/candidate-scorecard/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

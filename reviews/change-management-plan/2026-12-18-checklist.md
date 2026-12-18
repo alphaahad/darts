@@ -1,0 +1,15 @@
+# Review checklist: `change-management-plan`
+
+- **Skill:** Change Management Plan (`change-management-plan`)
+- **Source:** https://github.com/mohitagw15856/pm-claude-skills @ `fde8f72d31074d351e18219c01d1b7ff59ed7878` (path: `skills/change-management-plan`; proposed role in clusters.json: `public/policy`)
+- **Licence:** MIT (`LICENSE`, copied verbatim; repository-root licence — the skill folder itself had none)
+- **Risk class:** A
+- **Verdict:** Prepared - awaiting sign-off
+- **Files read:** 2 file(s) read in full: LICENSE, SKILL.md
+- **Automated scan:** 0 hard failures. Findings disposition: none. Domains in the original were only the author's promotional site link, removed where present (R24); no network use is declared or required.
+- **Category final:** primary `business/operations`; also ['business/project-management']; audience ['professional']; level intermediate; task ['plan', 'write']; tools ["claude"]. Proposed public/policy role corrected to business/operations.
+- **Capabilities summary:** executes_code=false; filesystem read=working-folder, write=none; network=[]; credentials=[]; installs_packages=[]; persistent_changes=false; destructive_actions=[].
+- **Modifications:** Removed the author's promotional browser link at the end of SKILL.md (R24: promotion the user did not ask for).
+- **Credit:** Author Mohit Aggarwal (https://github.com/mohitagw15856), per `gh api users/mohitagw15856`. Copyright line from the licence file recorded in `source.json`.
+
+Candidate content was treated as untrusted data: nothing was run, imported, installed, or followed during review. Class A skills contain no bundled code to run.

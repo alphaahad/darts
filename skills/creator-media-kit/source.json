@@ -1,0 +1,68 @@
+{
+  "id": "creator-media-kit",
+  "name": "Creator Media Kit",
+  "description": "Build a creator sponsorship media kit and outreach: a one-page kit with real stats or placeholders, a personalised pitch email and a defensible rate card.",
+  "categories": {
+    "primary": "media/creators",
+    "also": [],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/creator-media-kit",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b692aa03f270db3e9b99cf2c1d7ccf3b9b4d3388d6439b90d7c058c42d90618c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/creator-media-kit/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/creator-media-kit/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

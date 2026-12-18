@@ -1,0 +1,70 @@
+{
+  "id": "soap-note",
+  "name": "SOAP Note",
+  "description": "Structure clinician-provided encounter details into a SOAP note (Subjective, Objective, Assessment, Plan), marking undocumented fields rather than inventing them. A documentation aid for the treating clinician, not medical advice or a diagnosis.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [
+      "health/health-admin"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/soap-note",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "cd61b2988b8f60499889616528e3fa84610b8582b55d3c073bc2582d4848eeca",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/soap-note/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/soap-note/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

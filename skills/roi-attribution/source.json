@@ -1,0 +1,69 @@
+{
+  "id": "roi-attribution",
+  "name": "ROI Attribution",
+  "description": "Attributes Salesforce pipeline and closed-won outcomes to Common Room rep activity after agreeing definitions with the customer, and can save the attributed accounts as a segment.",
+  "categories": {
+    "primary": "sales/revops",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/common-room/skills/roi-attribution",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "ad7b422f1b7d0cc3fbb7cebd7a46a7d429cf05342471cf78fe4bdf52bf5690fa",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/roi-attribution/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/roi-attribution/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

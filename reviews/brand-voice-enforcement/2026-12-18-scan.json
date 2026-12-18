@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch007\\downloads\\brand-voice-enforcement",
+ "content_sha256": "30c009144a0dda467221916b3a9bf128bdcba4709d49b8755842e5bada44b0e7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5452,
+   "kind": "text"
+  },
+  {
+   "file": "references/before-after-examples.md",
+   "bytes": 7498,
+   "kind": "text"
+  },
+  {
+   "file": "references/voice-constant-tone-flexes.md",
+   "bytes": 5835,
+   "kind": "text"
+  }
+ ]
+}

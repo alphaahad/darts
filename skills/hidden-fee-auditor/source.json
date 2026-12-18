@@ -1,0 +1,69 @@
+{
+  "id": "hidden-fee-auditor",
+  "name": "Hidden Fee Auditor",
+  "description": "Scan a bill, contract or quote line by line for junk and hidden fees, flag vague or padded charges, distinguish real taxes from invented fees, and provide questions and a dispute script plus a pre-signing check.",
+  "categories": {
+    "primary": "everyday/shopping",
+    "also": [
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/hidden-fee-auditor",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d74a5c7cf6e7a98c2c7430cefd9b9540c97292c70506c8cd9e108f042bda547c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/hidden-fee-auditor/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hidden-fee-auditor/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

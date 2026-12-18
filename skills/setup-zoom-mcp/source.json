@@ -1,0 +1,70 @@
+{
+  "id": "setup-zoom-mcp",
+  "name": "Setup Zoom MCP",
+  "description": "Plan a Zoom MCP workflow: decide when MCP alone is the right fit versus a hybrid REST API + MCP architecture, identify the MCP surface and transport assumptions, note auth, scope and client constraints, and end with a minimal proof-of-concept sequence.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/setup-zoom-mcp",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "ee1058dca4ab53081b8fdef093832abd57940650c4c60bf3cfc542c8972cf532",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/setup-zoom-mcp/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/setup-zoom-mcp/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

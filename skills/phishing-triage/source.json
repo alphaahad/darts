@@ -1,0 +1,68 @@
+{
+  "id": "phishing-triage",
+  "name": "Phishing Triage",
+  "description": "Triage a suspicious email, text or message without clicking: a likely-phishing, likely-legit or unsure verdict with specific red and green flags, a safe verification step, next actions, and recovery steps if the user already acted.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "everyday/shopping"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/phishing-triage",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b028aa30355f0941ca920cd6528040df9d455520c14c8d66370f790475ccb333",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/phishing-triage/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phishing-triage/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

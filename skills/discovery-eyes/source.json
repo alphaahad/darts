@@ -1,0 +1,67 @@
+{
+  "id": "discovery-eyes",
+  "name": "Discovery Eyes",
+  "description": "Read sample team messages as opposing counsel would in litigation discovery, as prevention training: highlighted exhibits, the patterns that create legal risk, and a debrief of write-it-this-way rules.",
+  "categories": {
+    "primary": "legal/litigation",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/discovery-eyes",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9509339169adc56fd2840e756789ecffec99ba9828a106bb318a2c36daefd3ea",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/discovery-eyes/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/discovery-eyes/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

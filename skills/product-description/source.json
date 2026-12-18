@@ -1,0 +1,70 @@
+{
+  "id": "product-description",
+  "name": "Product Description",
+  "description": "Write a product description or listing that sells and ranks: benefit-led hook, feature-to-benefit bullets, specifications, an SEO-aware title and keywords, and trust elements, without inventing specs or claims.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "services/retail"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/product-description",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c9136232a1f0c200c5e91fbfd1ed2fe726118b78f599c2e684fea3bdcd8a2b62",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/product-description/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/product-description/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

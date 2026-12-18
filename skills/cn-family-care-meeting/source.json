@@ -1,0 +1,67 @@
+{
+  "id": "cn-family-care-meeting",
+  "name": "CN Family Care Meeting",
+  "description": "Plans and facilitates a family meeting about an ageing parent's care in China: agenda, shared facts, phrasing for hard topics, a decision record and follow-up.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [],
+    "audience": [
+      "everyone",
+      "parents"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-family-care-meeting",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "52ca50bdc96e4d4a1a8a167291e72f916ad5e18e8c6023601f856e5c122a2040",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-family-care-meeting/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-family-care-meeting/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

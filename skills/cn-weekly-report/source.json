@@ -1,0 +1,68 @@
+{
+  "id": "cn-weekly-report",
+  "name": "Chinese Weekly Report",
+  "description": "Write a Chinese workplace weekly or monthly report for a manager: results with numbers, progress against goals, risks raised early with the decision needed, next week's dated plan, and support requested.",
+  "categories": {
+    "primary": "people/managers",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-weekly-report",
+    "commit": "fde8f72d31074d351e18219c01d1b7ff59ed7878",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a0a54c88fda4bf1bba5907dfc65eb1807b8f5d5ca594ef3f5d7457d05fdedd7f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-weekly-report/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-weekly-report/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

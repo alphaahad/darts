@@ -1,0 +1,70 @@
+{
+  "id": "hospitality-guest-arrival-prep",
+  "name": "Hospitality Guest Arrival Prep",
+  "description": "Prepares guest arrival information for a small hospitality stay: check-in steps, house notes, local essentials, and accessibility details.",
+  "categories": {
+    "primary": "services/hospitality",
+    "also": [],
+    "audience": [
+      "small-business",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/hospitality-guest-arrival-prep",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "87c781da6e155240db98207abd222517ee014e0492412ca4304c450f8821a2aa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/hospitality-guest-arrival-prep/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
