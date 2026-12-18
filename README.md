@@ -28,6 +28,7 @@ Darts collects the good ones, checks them properly, and credits the people who m
 | [TAXONOMY.md](TAXONOMY.md) | How skills are organised: 19 markets (from Everyday Life to Healthcare to Software Engineering), 135 roles, and who each skill is for. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest a skill, review one, or improve the standards. |
 | [SECURITY.md](SECURITY.md) | How to report a problem with a listed skill. |
+| [DECISIONS.md](DECISIONS.md) | The dated log of decisions and updates, so the reasoning stays on record. |
 
 ## Repository layout
 
