@@ -1,0 +1,70 @@
+{
+  "id": "windows-2",
+  "name": "Zoom Meeting SDK for Windows",
+  "description": "Guides Zoom Meeting SDK integration in native Windows C++ apps: SDK setup, JWT authentication, join/start, raw video/audio capture, custom UI rendering, recording and the Windows message loop required for callbacks.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/meeting-sdk/windows",
+    "commit": "92decd0c4cfae68da96a7a8d3713f252750f1ee8",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "2dc47bddb8db7185f3bac433c89943205da538ef1e08f9b4c40649ab1b5e1a56",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/windows-2/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/windows-2/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

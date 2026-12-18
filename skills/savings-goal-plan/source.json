@@ -1,0 +1,68 @@
+{
+  "id": "savings-goal-plan",
+  "name": "Savings Goal Plan",
+  "description": "Turn a savings goal into a month-by-month funding plan: the required monthly contribution, timeline and milestones, trade-offs when the target date is too aggressive, and simple tips to stay on track. Educational, not personalised financial advice.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/savings-goal-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "aa2b79d6f3ee9c48d6967d99cf86e0038e9bf431dfad77f08b287c8e30771021",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/savings-goal-plan/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/savings-goal-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

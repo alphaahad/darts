@@ -1,0 +1,70 @@
+{
+  "id": "pricing-page-copy",
+  "name": "Pricing Page Copy",
+  "description": "Writes pricing page copy that helps buyers self-select a plan: header, tier cards with names, prices, audiences, outcome-framed features, CTAs, add-ons and an objection-handling FAQ.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "also": [
+      "media/copywriting",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/pricing-page-copy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "63c6078273ce3bcca515458ca00dd344146e55ea03b2a585f72cb64490c97b9e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pricing-page-copy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pricing-page-copy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

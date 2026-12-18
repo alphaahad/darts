@@ -1,0 +1,88 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\macos",
+ "content_sha256": "da11e4d6852ea8213debc80083cbc5520b3c30227837e2c76e709609f504837e",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:35",
+   "references/macos-reference-map.md:5"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:36",
+   "references/macos-reference-map.md:6"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2364,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1454,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture.md",
+   "bytes": 719,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-workflow.md",
+   "bytes": 489,
+   "kind": "text"
+  },
+  {
+   "file": "examples/join-start-pattern.md",
+   "bytes": 584,
+   "kind": "text"
+  },
+  {
+   "file": "macos.md",
+   "bytes": 708,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 827,
+   "kind": "text"
+  },
+  {
+   "file": "references/macos-reference-map.md",
+   "bytes": 790,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-compatibility.md",
+   "bytes": 710,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 624,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 726,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "price-match-request",
+  "name": "Price-Match Request",
+  "description": "Works out whether a price match or post-purchase price adjustment likely qualifies, writes the request, lists the exact screenshots to attach, flags common exclusions and gives a fallback if the retailer says no.",
+  "categories": {
+    "primary": "everyday/shopping",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/price-match-request",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "cb53d129e266cb32af7b4aab169e483fc101b0c7dc651c5c5b6dd3b06511301c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/price-match-request/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/price-match-request/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

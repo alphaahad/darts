@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\word-document",
+ "content_sha256": "a284e26e750f20d3d04d4657229e655a2c24c1781632314906245730574be2b3",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 160,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:86"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/docx_tool.py:23",
+   "scripts/docx_tool.py:82",
+   "scripts/docx_tool.py:91",
+   "scripts/docx_tool.py:92",
+   "scripts/docx_tool.py:96"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4730,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/docx_tool.py",
+   "bytes": 9085,
+   "kind": "code"
+  }
+ ]
+}

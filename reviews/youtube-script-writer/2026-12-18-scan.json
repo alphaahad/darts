@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\youtube-script-writer",
+ "content_sha256": "a17b9fcf424e01f65049b4f390175245a3a73f5313b14e579d70606305fe7889",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:123"
+  ],
+  "www.youtube.com": [
+   "SKILL.md:119"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 121,
+   "detail": "npx runs a package from the registry: Install only this skill: `npx pm-claude-skills add --skills youtube-script-writer`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10271,
+   "kind": "text"
+  }
+ ]
+}

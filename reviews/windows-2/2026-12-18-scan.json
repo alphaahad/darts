@@ -1,0 +1,207 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\windows-2",
+ "content_sha256": "7ca00a265624306be42e47f164dac94c52d94fc6c0ee71edd9bc37d69e616caf",
+ "files": 25,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "aka.ms": [
+   "references/windows-reference.md:760"
+  ],
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:821",
+   "references/windows-reference.md:787"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:823",
+   "references/windows-reference.md:790",
+   "troubleshooting/common-issues.md:552",
+   "troubleshooting/common-issues.md:562"
+  ],
+  "docs.microsoft.com": [
+   "references/deployment.md:246"
+  ],
+  "example.com": [
+   "examples/raw-video-capture.md:141"
+  ],
+  "github.com": [
+   "SKILL.md:151",
+   "SKILL.md:718",
+   "SKILL.md:719",
+   "references/windows-reference.md:18",
+   "references/windows-reference.md:789"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:119",
+   "SKILL.md:824",
+   "examples/authentication-pattern.md:309"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:822",
+   "references/windows-reference.md:788"
+  ],
+  "us01web.zoom.us": [
+   "troubleshooting/common-issues.md:316"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "zoom.us": [
+   "SKILL.md:262",
+   "SKILL.md:263",
+   "concepts/custom-ui-architecture.md:19",
+   "examples/authentication-pattern.md:127",
+   "examples/authentication-pattern.md:128"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "examples/local-recording.md",
+   "line": 184,
+   "detail": "// Auto-approve (or implement your logic)",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "examples/video-advanced.md",
+   "line": 318,
+   "detail": "// Auto-approve camera control requests",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2376,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 45436,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/custom-ui-architecture.md",
+   "bytes": 8966,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/custom-ui-vs-raw-data.md",
+   "bytes": 6256,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/sdk-architecture-pattern.md",
+   "bytes": 20605,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/singleton-hierarchy.md",
+   "bytes": 20647,
+   "kind": "text"
+  },
+  {
+   "file": "examples/ai-companion.md",
+   "bytes": 16847,
+   "kind": "text"
+  },
+  {
+   "file": "examples/authentication-pattern.md",
+   "bytes": 21161,
+   "kind": "text"
+  },
+  {
+   "file": "examples/breakout-rooms.md",
+   "bytes": 17267,
+   "kind": "text"
+  },
+  {
+   "file": "examples/captions-transcription.md",
+   "bytes": 18617,
+   "kind": "text"
+  },
+  {
+   "file": "examples/chat.md",
+   "bytes": 13108,
+   "kind": "text"
+  },
+  {
+   "file": "examples/custom-ui-video-rendering.md",
+   "bytes": 8083,
+   "kind": "text"
+  },
+  {
+   "file": "examples/local-recording.md",
+   "bytes": 17967,
+   "kind": "text"
+  },
+  {
+   "file": "examples/raw-video-capture.md",
+   "bytes": 24139,
+   "kind": "text"
+  },
+  {
+   "file": "examples/send-raw-data.md",
+   "bytes": 13525,
+   "kind": "text"
+  },
+  {
+   "file": "examples/service-quality.md",
+   "bytes": 8300,
+   "kind": "text"
+  },
+  {
+   "file": "examples/share-raw-data-capture.md",
+   "bytes": 16395,
+   "kind": "text"
+  },
+  {
+   "file": "examples/video-advanced.md",
+   "bytes": 10511,
+   "kind": "text"
+  },
+  {
+   "file": "references/deployment.md",
+   "bytes": 7357,
+   "kind": "text"
+  },
+  {
+   "file": "references/interface-methods.md",
+   "bytes": 16047,
+   "kind": "text"
+  },
+  {
+   "file": "references/windows-reference.md",
+   "bytes": 23157,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/build-errors.md",
+   "bytes": 11110,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 22630,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/windows-message-loop.md",
+   "bytes": 9926,
+   "kind": "text"
+  }
+ ]
+}

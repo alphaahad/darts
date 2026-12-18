@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\github-repo-vitals",
+ "content_sha256": "d511bb67ae970642699afa13320bbb3250e5ae60c573533eb4aa19767e629baa",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.github.com": [
+   "SKILL.md:26"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5292,
+   "kind": "text"
+  }
+ ]
+}

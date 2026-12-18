@@ -1,0 +1,69 @@
+{
+  "id": "partner-qbr-pack",
+  "name": "Partner QBR Pack",
+  "description": "Turns partner notes, numbers and open issues into a quarterly business review pack for partnerships and channel teams: agenda, scorecard, wins, risks, asks and a next-quarter plan.",
+  "categories": {
+    "primary": "sales/partnerships",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/partner-qbr-pack",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "62f9dab25d3286eaf61a74a2122128ebf349c6a5fbd36b979b46722332c481de",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/partner-qbr-pack/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "dashboard-qa-checklist",
+  "name": "Dashboard QA Checklist",
+  "description": "Runs a structured quality check on a business dashboard before it is shared: reconciliation to source, filters, edge cases, labels, access, performance and accessibility, with findings by severity and a verdict.",
+  "categories": {
+    "primary": "data/bi",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/dashboard-qa-checklist",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "00bdda7f8637e5a6b73ecd575038abad230d35a6c63a02ae9207edb17ac1f071",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/dashboard-qa-checklist/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

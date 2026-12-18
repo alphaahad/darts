@@ -1,0 +1,72 @@
+{
+  "id": "offers",
+  "name": "Offers",
+  "description": "Improves the offer itself rather than the copy: value equation diagnosis, bonus stacks, guarantees, honest scarcity, payment plans and upsells, with playbooks by business type and worked examples.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "media/copywriting",
+      "sales/revops"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/offers",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "78496070e9794a8c2d8f9b8cdc7f0dcb4fdf182c1256e0f2d040c8662f28d895",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/offers/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/offers/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

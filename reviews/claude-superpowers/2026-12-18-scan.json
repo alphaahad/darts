@@ -1,0 +1,60 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\claude-superpowers",
+ "content_sha256": "7bc503205dbcfeb7e9a48eba549eab9ce85f80719f0117bb2fd9a57206e4a228",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:292"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 225,
+   "detail": "agent configuration: ## CLAUDE.md Installation Text",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 227,
+   "detail": "agent configuration: After activating Superpowers for the session, provide the user with the exact text to add to their `CLAUDE.md` to make it permanent:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 252,
+   "detail": "agent configuration: Tell the user: \"Add this to your CLAUDE.md and Superpowers will be active permanently for this project.\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 268,
+   "detail": "agent configuration: - [ ] CLAUDE.md installation text was offered after activation",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11248,
+   "kind": "text"
+  }
+ ]
+}

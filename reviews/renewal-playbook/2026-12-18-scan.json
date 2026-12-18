@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\renewal-playbook",
+ "content_sha256": "7e7ed04fbd90934fd46a08df11fabcccb90b3a38e96ced184ac43a53d0620211",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:218"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12563,
+   "kind": "text"
+  },
+  {
+   "file": "references/risk-timeline.md",
+   "bytes": 2354,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 13859,
+   "kind": "text"
+  },
+  {
+   "file": "templates/renewal-plan.md",
+   "bytes": 1127,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "vendor-rfp-questions",
+  "name": "Vendor RFP Questions",
+  "description": "Builds a tailored RFP question set for evaluating a vendor, grouped by topic, with must-answer items, evidence requests, disqualifiers and a weighted scoring sheet for comparing bids fairly.",
+  "categories": {
+    "primary": "business/procurement",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/vendor-rfp-questions",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "a1d07fd5f6afc1ff7debec28b64aaed312551248512bafa9f6a9aae89b8df068",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/vendor-rfp-questions/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

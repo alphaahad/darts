@@ -1,0 +1,70 @@
+{
+  "id": "cn-official-account-content-calendar",
+  "name": "Official Account Content Calendar",
+  "description": "Plans a month of WeChat official-account content: column structure, dated topics, a brief per article, cross-channel reuse and a monthly review sheet. Outputs in Simplified Chinese.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "marketing/social"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-official-account-content-calendar",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "99da51210033725822167150e4ee69a2fc8d5b0be4364a61d82323bae957d194",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-official-account-content-calendar/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-official-account-content-calendar/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "copyright-takedown-prep",
+  "name": "Copyright Takedown Prep",
+  "description": "Prepares a copyright takedown notice or counter-notice: work and ownership details, infringing locations, evidence, the platform's required elements and a draft for the rightsholder or lawyer to review. Not legal advice.",
+  "categories": {
+    "primary": "legal/ip",
+    "also": [],
+    "audience": [
+      "professional",
+      "freelancers",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/copyright-takedown-prep",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "96d8260565cf8fb2cb3fcdf1cd2528cdb9bbd1469fe91f50cfb4d840b4f78ab7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/copyright-takedown-prep/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

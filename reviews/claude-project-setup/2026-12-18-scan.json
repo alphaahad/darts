@@ -1,0 +1,68 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\claude-project-setup",
+ "content_sha256": "d30a5f1dd50d6f5eaf6cb141aaf301b585788c6e6b78ba834db8c69953a1b4eb",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:69"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: \"Set up a repo or project so an AI coding agent works well in it \u2014 the CLAUDE.md, the context, the guardrails, and the convent",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": "agent configuration: An AI coding agent is only as good as the context it starts with \u2014 drop it into a repo with no orientation and it guesses at your architect",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 12,
+   "detail": "agent configuration: - **A structured CLAUDE.md** \u2014 the sections an agent actually needs: what the project is, architecture/layout, key conventions, the command",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "agent configuration: ### CLAUDE.md for [project]",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 63,
+   "detail": "agent configuration: - \"How do I set up a CLAUDE.md for my repo?\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4837,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "docs-quickstart",
+  "name": "Docs Quickstart",
+  "description": "Writes a 'get started in five minutes' quickstart for a tool, library or API: prerequisites, install, minimal working example, expected output, next steps and troubleshooting.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/docs-quickstart",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "57f2821883df0dc3fed0b28fb8fbc7b65f398f169eb07b33de82c96a48dda695",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/docs-quickstart/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/docs-quickstart/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

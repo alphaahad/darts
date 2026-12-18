@@ -1,0 +1,66 @@
+{
+  "id": "the-2-minute-launch",
+  "name": "The 2-Minute Launch",
+  "description": "Break paralysis on something you keep not starting with a 2-minute launch: the flavour of resistance, a matched launch move, a countdown into action and a bare-minimum win - motion now, not a plan for later.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/the-2-minute-launch",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d7b6ad49a6f4d7dcea19cd09aab798c3e02ae16be8aa328a81b3362dfdae6183",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/the-2-minute-launch/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/the-2-minute-launch/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

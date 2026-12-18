@@ -1,0 +1,69 @@
+{
+  "id": "logo-usage-guide",
+  "name": "Logo Usage Guide",
+  "description": "Writes a practical logo usage guide: which version to use where, clear space, minimum sizes, backgrounds, colour rules, co-branding, misuse, file naming, accessibility and approval.",
+  "categories": {
+    "primary": "design/graphic",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/logo-usage-guide",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "45554025d85ebe5ccf706bac1b2b39f433cd9a280adcfa42896bf4b5f7769b94",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/logo-usage-guide/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

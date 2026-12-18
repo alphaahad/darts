@@ -1,0 +1,69 @@
+{
+  "id": "illustration-brief",
+  "name": "Illustration Brief",
+  "description": "Writes a clear illustration brief: purpose, audience, message, composition, style direction, colour, technical specifications, deliverables, rights and feedback rounds, so an illustrator knows exactly what is needed.",
+  "categories": {
+    "primary": "design/illustration",
+    "also": [],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/illustration-brief",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "f0e78ce65c1ff43281764cbe0b596a9c61e800f60280c5d30fc867d2d9098ea4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/illustration-brief/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

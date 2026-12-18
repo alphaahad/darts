@@ -1,0 +1,70 @@
+{
+  "id": "policy-drafter",
+  "name": "Policy Drafter",
+  "description": "Drafts an internal policy people can follow: each rule stated plainly with its reason, bright lines separated from judgment zones, real edge cases worked in the text, an honest enforcement section and a one-page rules card.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "people/hr-ops"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/policy-drafter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a0f1bfef2212338ebcc0e45ae181266a90f66cc0a11874fe715e1f70c3f453b1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/policy-drafter/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/policy-drafter/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

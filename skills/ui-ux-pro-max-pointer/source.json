@@ -1,0 +1,69 @@
+{
+  "id": "ui-ux-pro-max-pointer",
+  "name": "UI UX Pro Max (Pointer)",
+  "description": "Point to the ui-ux-pro-max skill by nextlevelbuilder: when to use it, the install commands, the Python 3 prerequisite check, its place in a design pipeline, and credit with a link. Contains no upstream skill content.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/graphic"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ui-ux-pro-max-pointer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b46bdbfb80c769e2874d530cd4a1746e8e7c7f3a9e5f170d14c5dc4a05bd9f5b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ui-ux-pro-max-pointer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ui-ux-pro-max-pointer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

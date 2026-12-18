@@ -1,0 +1,69 @@
+{
+  "id": "chart",
+  "name": "Chart",
+  "description": "Turn numbers into a chart (bar, line, area, pie or doughnut) as a ready-to-render JSON chart spec, with a one-line read of what it shows.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "data/bi"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/chart",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9a78d5b5c4b061652f0af7b1bc0643c0866c143372a76f2bba36fdbe26a4faf8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/chart/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/chart/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

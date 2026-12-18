@@ -1,0 +1,71 @@
+{
+  "id": "content-pillar-audit",
+  "name": "Content Pillar Audit",
+  "description": "Audits content pillars against what was posted and what performed: share of posts versus share of results, orphan posts, what each pillar is for, and a revised set of three to five pillars with a weekly posting split.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "marketing/social",
+      "media/creators"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/content-pillar-audit",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "30cf57d5e35720c3dbe8ca6d67fe3e9e09be1622abb2c25a121efcb844b4bb94",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/content-pillar-audit/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/content-pillar-audit/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

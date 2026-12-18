@@ -1,0 +1,69 @@
+{
+  "id": "changelog-from-commits",
+  "name": "Changelog from Commits",
+  "description": "Turns a real commit range into a user-facing changelog: groups changes into Added/Changed/Fixed/Breaking, translates commit-speak into user benefit and emits a Keep-a-Changelog style block.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/changelog-from-commits",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "59d25f5993e1b9029547d1e8ce69f5ac0645230f6e5c3321da8def2c43a03f81",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/changelog-from-commits/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/changelog-from-commits/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

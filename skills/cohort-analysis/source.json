@@ -1,0 +1,70 @@
+{
+  "id": "cohort-analysis",
+  "name": "Cohort Analysis",
+  "description": "Structure a cohort analysis for retention, LTV or behavioural patterns: cohort definitions, retention curves, LTV projection from observed data only, behavioural segments, leading churn indicators, prioritised interventions and a SQL reference.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "product/analyst",
+      "data/bi"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cohort-analysis",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e41a44aa21a406b2203046e39f279ae5fafba764c1f994b1149fa805912ceba2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cohort-analysis/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cohort-analysis/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

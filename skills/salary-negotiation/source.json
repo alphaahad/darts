@@ -1,0 +1,72 @@
+{
+  "id": "salary-negotiation",
+  "name": "Salary Negotiation",
+  "description": "Plans a compensation negotiation: total-comp comparison across offers, target/walk-away/BATNA, value-based justification, counter scripts and non-base levers, with a small stdlib-only comparison script.",
+  "categories": {
+    "primary": "people/compensation",
+    "also": [
+      "everyday/career"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/salary-negotiation",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8cddbf9f30b6020bea067ed1b11af7bd824f7e44856da84220e2cfdfc2702076",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/salary-negotiation/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/salary-negotiation/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\slide-deck",
+ "content_sha256": "b0dcb3fdea1a860aa13bec066bdeec8ef2a813ab988ffc020b2df941431aa3fa",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 182,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:78"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/pptx_tool.py:59",
+   "scripts/pptx_tool.py:60",
+   "scripts/pptx_tool.py:61",
+   "scripts/pptx_tool.py:66",
+   "scripts/pptx_tool.py:66"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4630,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/pptx_tool.py",
+   "bytes": 13575,
+   "kind": "code"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "support-macro",
+  "name": "Support Macro",
+  "description": "Writes reusable support macros that sound human: an empathetic opener, clear steps, marked personalisation slots and a warm close, with resolved, need-more-info and escalating variants.",
+  "categories": {
+    "primary": "sales/support",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/support-macro",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "255258649f35a59f4ee221a58bf50d029c4fd80e5ebbce987b6804e4a31f8e9d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/support-macro/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/support-macro/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

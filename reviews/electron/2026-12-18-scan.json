@@ -1,0 +1,96 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\electron",
+ "content_sha256": "2110db56ae68e6ca3a42fe6eb1ff7926b327dcc50acb74d9171f994877a21b7b",
+ "files": 15,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2311,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3000,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/high-level-scenarios.md",
+   "bytes": 818,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-workflow.md",
+   "bytes": 937,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/sdk-architecture-pattern.md",
+   "bytes": 726,
+   "kind": "text"
+  },
+  {
+   "file": "examples/authentication-pattern.md",
+   "bytes": 485,
+   "kind": "text"
+  },
+  {
+   "file": "examples/join-meeting-pattern.md",
+   "bytes": 509,
+   "kind": "text"
+  },
+  {
+   "file": "examples/raw-data-pattern.md",
+   "bytes": 561,
+   "kind": "text"
+  },
+  {
+   "file": "examples/setup-guide.md",
+   "bytes": 771,
+   "kind": "text"
+  },
+  {
+   "file": "references/electron-reference.md",
+   "bytes": 541,
+   "kind": "text"
+  },
+  {
+   "file": "references/module-map.md",
+   "bytes": 765,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 823,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/deprecated-and-contradictions.md",
+   "bytes": 1184,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/version-drift.md",
+   "bytes": 467,
+   "kind": "text"
+  }
+ ]
+}

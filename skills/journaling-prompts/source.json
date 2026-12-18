@@ -1,0 +1,70 @@
+{
+  "id": "journaling-prompts",
+  "name": "Journaling Prompts",
+  "description": "Gives a small set of journaling prompts matched to what the person is working through, with a light format and cadence, a beginner on-ramp, optional depth follow-ups and a gentle note on when to seek professional support.",
+  "categories": {
+    "primary": "everyday/health-fitness",
+    "also": [
+      "everyday/hobbies",
+      "health/mental-health"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/journaling-prompts",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ebbdd15ab1e6cd177b7d4c662bfd94bb2346988eba0244ca94c9ed796b6daab0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/journaling-prompts/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/journaling-prompts/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

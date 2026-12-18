@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\press-release",
+ "content_sha256": "e6767663205373f2a05a5683f9b521e4f780752b24892843dcbcc175be1685d1",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:107"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5417,
+   "kind": "text"
+  },
+  {
+   "file": "references/newsworthiness.md",
+   "bytes": 2248,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6289,
+   "kind": "text"
+  },
+  {
+   "file": "templates/release-skeleton.md",
+   "bytes": 1039,
+   "kind": "text"
+  }
+ ]
+}

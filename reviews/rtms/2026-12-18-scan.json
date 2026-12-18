@@ -1,0 +1,198 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\rtms",
+ "content_sha256": "685b0fe8ad36e30eba51f1dcb8fec494151138a2995774eeaf82500b10367576",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.openai.com": [
+   "examples/ai-integration.md:233"
+  ],
+  "api.zoom.us": [
+   "examples/rtms-bot.md:183"
+  ],
+  "developers.zoom.us": [
+   "SKILL.md:47",
+   "SKILL.md:342",
+   "SKILL.md:343",
+   "SKILL.md:344",
+   "examples/rtms-bot.md:691"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:126",
+   "SKILL.md:345",
+   "troubleshooting/common-issues.md:396"
+  ],
+  "github.com": [
+   "SKILL.md:50",
+   "SKILL.md:305",
+   "SKILL.md:306",
+   "SKILL.md:307",
+   "SKILL.md:308"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:272",
+   "SKILL.md:292",
+   "references/quickstart.md:134",
+   "references/quickstart.md:155"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "zoom.github.io": [
+   "SKILL.md:48",
+   "SKILL.md:49"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "examples/sdk-quickstart.md",
+   "line": 9,
+   "detail": "package install (check pinning): npm install @zoom/rtms express",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "examples/sdk-quickstart.md",
+   "line": 15,
+   "detail": ".env file: # .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/quickstart.md",
+   "line": 15,
+   "detail": ".env file: # .env file",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quickstart.md",
+   "line": 28,
+   "detail": "package install (check pinning): npm install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quickstart.md",
+   "line": 96,
+   "detail": "package install (check pinning): npm install @zoom/rtms express",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "troubleshooting/common-issues.md",
+   "line": 266,
+   "detail": "recursive delete: rm -rf node_modules package-lock.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "troubleshooting/common-issues.md",
+   "line": 267,
+   "detail": "package install (check pinning): npm install",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2677,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23952,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/connection-architecture.md",
+   "bytes": 9285,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-flow.md",
+   "bytes": 13789,
+   "kind": "text"
+  },
+  {
+   "file": "examples/ai-integration.md",
+   "bytes": 11681,
+   "kind": "text"
+  },
+  {
+   "file": "examples/manual-websocket.md",
+   "bytes": 17335,
+   "kind": "text"
+  },
+  {
+   "file": "examples/rtms-bot.md",
+   "bytes": 26904,
+   "kind": "text"
+  },
+  {
+   "file": "examples/sdk-quickstart.md",
+   "bytes": 9538,
+   "kind": "text"
+  },
+  {
+   "file": "references/connection.md",
+   "bytes": 8226,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-types.md",
+   "bytes": 13981,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 1303,
+   "kind": "text"
+  },
+  {
+   "file": "references/media-types.md",
+   "bytes": 6103,
+   "kind": "text"
+  },
+  {
+   "file": "references/quickstart.md",
+   "bytes": 6734,
+   "kind": "text"
+  },
+  {
+   "file": "references/webhooks.md",
+   "bytes": 7624,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 10655,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "wiki-summary",
+  "name": "Wiki Summary",
+  "description": "Fetch Wikipedia's current summary of a topic with curl and no API key: the live extract, canonical link and metadata, disambiguation handling, and a clean separation between Wikipedia's voice and the model's additions.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "media/journalism"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/wiki-summary",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d242fe856b4bf6e45e2bab02d42f87e4acaeaae8c97314f83eac934ed14215c1",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "curl"
+    ],
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "en.wikipedia.org",
+      "de.wikipedia.org",
+      "ja.wikipedia.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/wiki-summary/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wiki-summary/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

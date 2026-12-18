@@ -1,0 +1,34 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\crypto-prices",
+ "content_sha256": "89a5b8ba03f050fa0bfe03d0a5ba400ba47d2172f9ded06f528677e216fd727d",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.coinbase.com": [
+   "SKILL.md:27"
+  ],
+  "api.coingecko.com": [
+   "SKILL.md:20",
+   "SKILL.md:26"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:65"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4350,
+   "kind": "text"
+  }
+ ]
+}

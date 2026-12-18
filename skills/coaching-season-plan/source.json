@@ -1,0 +1,69 @@
+{
+  "id": "coaching-season-plan",
+  "name": "Coaching Season Plan",
+  "description": "Plans a club, school or youth-team season: aims, phase table from pre-season to run-in, weekly load around fixtures, development priorities, playing-time approach and review points.",
+  "categories": {
+    "primary": "education/tutors",
+    "also": [
+      "everyday/health-fitness"
+    ],
+    "audience": [
+      "professional",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/coaching-season-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c2455bb973c352cdc6cdad125aab47c9292b494a84faf57788866388adfe56d0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/coaching-season-plan/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/coaching-season-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

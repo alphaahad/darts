@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\wiki-summary",
+ "content_sha256": "1160b46ae7be7c410d61135ef092771b1d040b03e24eee89e26302925c045369",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "en.wikipedia.org": [
+   "SKILL.md:26",
+   "SKILL.md:27"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:67"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4671,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "crypto-prices",
+  "name": "Crypto Prices",
+  "description": "Fetch live cryptocurrency prices with no API keys (CoinGecko primary, Coinbase spot fallback) via curl, with 24h context, source, timestamp and a volatility caveat.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/crypto-prices",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c4150379440ba58cf844e6cf348c2ee9f2bc8f184e2086b9e2005b0ac6f020dd",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "curl"
+    ],
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "api.coingecko.com",
+      "api.coinbase.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/crypto-prices/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/crypto-prices/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

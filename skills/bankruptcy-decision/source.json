@@ -1,0 +1,70 @@
+{
+  "id": "bankruptcy-decision",
+  "name": "Bankruptcy Decision",
+  "description": "Thinks through whether bankruptcy fits - without shame or a sales pitch: which debts it can and cannot discharge, the main types, what you keep, credit impact and recovery, alternatives to weigh first, predatory debt-relief red flags, and a push to a bankruptcy attorney. Not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "finance/accounting",
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/bankruptcy-decision",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "fd40ce218f21b0a24019c6da6b776eaed08686828fedd60eddb79753c1a6fa94",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/bankruptcy-decision/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bankruptcy-decision/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

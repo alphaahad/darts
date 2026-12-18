@@ -1,0 +1,171 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\windows",
+ "content_sha256": "ec5f9dfa33c3496bd98362944363b2f6fb3ceb07ba3318ac52b6a99b8c4321d7",
+ "files": 24,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:17",
+   "SKILL.md:750",
+   "references/samples.md:276",
+   "references/windows-reference.md:1217"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:752",
+   "references/samples.md:278",
+   "references/windows-reference.md:1220"
+  ],
+  "github.com": [
+   "SKILL.md:19",
+   "SKILL.md:169",
+   "SKILL.md:753",
+   "examples/cloud-recording.md:5",
+   "examples/command-channel.md:5"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:18",
+   "SKILL.md:751",
+   "references/samples.md:277",
+   "references/windows-reference.md:3"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "zoom.us": [
+   "SKILL.md:104",
+   "concepts/sdk-architecture-pattern.md:120",
+   "examples/session-join-pattern.md:237",
+   "references/samples.md:54",
+   "references/samples.md:193"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2294,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 41125,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/canvas-vs-raw-data.md",
+   "bytes": 10350,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/sdk-architecture-pattern.md",
+   "bytes": 8797,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/singleton-hierarchy.md",
+   "bytes": 22703,
+   "kind": "text"
+  },
+  {
+   "file": "examples/cloud-recording.md",
+   "bytes": 9140,
+   "kind": "text"
+  },
+  {
+   "file": "examples/command-channel.md",
+   "bytes": 9161,
+   "kind": "text"
+  },
+  {
+   "file": "examples/dotnet-winforms/README.md",
+   "bytes": 38936,
+   "kind": "text"
+  },
+  {
+   "file": "examples/raw-audio-capture.md",
+   "bytes": 7390,
+   "kind": "text"
+  },
+  {
+   "file": "examples/raw-video-capture.md",
+   "bytes": 13357,
+   "kind": "text"
+  },
+  {
+   "file": "examples/screen-share-subscription.md",
+   "bytes": 18837,
+   "kind": "text"
+  },
+  {
+   "file": "examples/send-raw-audio.md",
+   "bytes": 9312,
+   "kind": "text"
+  },
+  {
+   "file": "examples/send-raw-video.md",
+   "bytes": 10923,
+   "kind": "text"
+  },
+  {
+   "file": "examples/session-join-pattern.md",
+   "bytes": 18188,
+   "kind": "text"
+  },
+  {
+   "file": "examples/transcription.md",
+   "bytes": 11941,
+   "kind": "text"
+  },
+  {
+   "file": "examples/video-rendering.md",
+   "bytes": 13665,
+   "kind": "text"
+  },
+  {
+   "file": "references/delegate-methods.md",
+   "bytes": 32875,
+   "kind": "text"
+  },
+  {
+   "file": "references/samples.md",
+   "bytes": 7867,
+   "kind": "text"
+  },
+  {
+   "file": "references/windows-reference.md",
+   "bytes": 43706,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/build-errors.md",
+   "bytes": 6112,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 7382,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/windows-message-loop.md",
+   "bytes": 7100,
+   "kind": "text"
+  },
+  {
+   "file": "windows.md",
+   "bytes": 1964,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\rate-card",
+ "content_sha256": "38283fec0038deb3eb04bac0f5eae7103fc3c7a0ad34cfbd5613ad5e89d5b5b9",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:68"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 51,
+   "detail": "- [ ] Do not pick a rate by gut \u2014 compute the floor from income/costs/capacity, or you'll quietly run at a loss",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3927,
+   "kind": "text"
+  }
+ ]
+}

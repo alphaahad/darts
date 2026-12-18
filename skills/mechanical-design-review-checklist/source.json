@@ -1,0 +1,70 @@
+{
+  "id": "mechanical-design-review-checklist",
+  "name": "Mechanical Design Review Checklist",
+  "description": "Prepares and runs a mechanical design review: review pack, requirements traceability, loads and fatigue, materials, tolerances, manufacturability, safety factors, risk analysis, findings log with owners and a sign-off record for a qualified engineer.",
+  "categories": {
+    "primary": "science-eng/mechanical",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/mechanical-design-review-checklist",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "41f571fa6e7ca6cd852e4ec2be4cd5a89dada8aeb43c49f5cf782c0e4a5a47a9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/mechanical-design-review-checklist/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

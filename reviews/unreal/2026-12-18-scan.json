@@ -1,0 +1,88 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\unreal",
+ "content_sha256": "fb5fbb456a026aa6e9334478a195f8db5607b1a360c0c262a4097c79c92b7c75",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:33",
+   "references/unreal-reference-map.md:5"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:34",
+   "references/unreal-reference-map.md:6"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2387,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1459,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture.md",
+   "bytes": 673,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-workflow.md",
+   "bytes": 468,
+   "kind": "text"
+  },
+  {
+   "file": "examples/join-start-pattern.md",
+   "bytes": 525,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 839,
+   "kind": "text"
+  },
+  {
+   "file": "references/unreal-reference-map.md",
+   "bytes": 812,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-compatibility.md",
+   "bytes": 882,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 652,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 666,
+   "kind": "text"
+  },
+  {
+   "file": "unreal.md",
+   "bytes": 702,
+   "kind": "text"
+  }
+ ]
+}

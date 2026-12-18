@@ -1,0 +1,47 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\service-catalog-entry",
+ "content_sha256": "0737307992d36ed3bb9553eeb29d1e506ee83c0ca400979bfab4bb5219004d22",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:37"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:309"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 277,
+   "detail": "package install (check pinning): | [Python] | [`[package-name]`] | `pip install [package-name]` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 279,
+   "detail": "package install (check pinning): | [TypeScript/JS] | [`@[org]/[package]`] | `npm install @[org]/[package]` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15257,
+   "kind": "text"
+  }
+ ]
+}

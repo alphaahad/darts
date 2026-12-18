@@ -1,0 +1,70 @@
+{
+  "id": "service-complaint-recovery",
+  "name": "Service Complaint Recovery",
+  "description": "Handles a customer complaint for a local service business: a facts table setting both accounts side by side, responsibility per point, costed remedy options, the reply, a follow-up message and a prevention note.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "sales/support",
+      "services/personal-services"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/service-complaint-recovery",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9f7a4cf3cb6219cd48055b6d9f9b4371819376e8fb931b0b80a7eee1178b6bb2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/service-complaint-recovery/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/service-complaint-recovery/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

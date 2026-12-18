@@ -1,0 +1,71 @@
+{
+  "id": "sales-enablement",
+  "name": "Sales Enablement",
+  "description": "Creates B2B sales collateral reps actually use: sales decks, one-pagers, objection-handling docs, demo scripts, battle cards, proposals, win-loss analysis and playbooks.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "also": [
+      "sales/ae",
+      "sales/revops",
+      "media/copywriting"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/sales-enablement",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "f58508be37a008c6b76e8c6882d26296da2237da24820bb27718ef2cb3d21800",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sales-enablement/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sales-enablement/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

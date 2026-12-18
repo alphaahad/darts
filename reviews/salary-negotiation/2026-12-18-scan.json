@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\salary-negotiation",
+ "content_sha256": "a9a39d64b7c68e6fcf8759f28178356f4d3d5a03130e7a67ca87336b052f2cba",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 90,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:75"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4288,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/comp_compare.py",
+   "bytes": 3584,
+   "kind": "code"
+  }
+ ]
+}

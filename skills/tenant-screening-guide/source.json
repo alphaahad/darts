@@ -1,0 +1,70 @@
+{
+  "id": "tenant-screening-guide",
+  "name": "Tenant Screening Guide",
+  "description": "Designs a fair, consistent tenant screening process for a rental: written objective criteria, the application and checks, a consistent evaluation method and applicant communication, built around Fair Housing and FCRA safeguards. Not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "built/real-estate"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/tenant-screening-guide",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "707d32905d6b15f9a7ba5a82434ca0b847d5bfd86b4c9b8cf928efa6a68682f8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tenant-screening-guide/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tenant-screening-guide/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

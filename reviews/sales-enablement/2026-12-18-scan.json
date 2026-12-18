@@ -1,0 +1,67 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\sales-enablement",
+ "content_sha256": "f58508be37a008c6b76e8c6882d26296da2237da24820bb27718ef2cb3d21800",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:413",
+   "SKILL.md:417",
+   "SKILL.md:432"
+  ],
+  "www.ftc.gov": [
+   "SKILL.md:56"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 21320,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 11688,
+   "kind": "text"
+  },
+  {
+   "file": "references/cold-call-scripts.md",
+   "bytes": 4133,
+   "kind": "text"
+  },
+  {
+   "file": "references/deck-frameworks.md",
+   "bytes": 7730,
+   "kind": "text"
+  },
+  {
+   "file": "references/demo-scripts.md",
+   "bytes": 11769,
+   "kind": "text"
+  },
+  {
+   "file": "references/objection-library.md",
+   "bytes": 13393,
+   "kind": "text"
+  },
+  {
+   "file": "references/one-pager-templates.md",
+   "bytes": 5823,
+   "kind": "text"
+  },
+  {
+   "file": "references/win-loss-analysis.md",
+   "bytes": 4299,
+   "kind": "text"
+  }
+ ]
+}

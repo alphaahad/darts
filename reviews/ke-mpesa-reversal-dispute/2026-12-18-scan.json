@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\ke-mpesa-reversal-dispute",
+ "content_sha256": "4e68f9f60cf079e61cb94723ec35d0cac2f9c93c645d9ba80fdab586ae623c84",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:102"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 90,
+   "detail": "- **Do not tell the user to share a PIN or one-time code with anyone**, including someone claiming to be the provider.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6200,
+   "kind": "text"
+  }
+ ]
+}

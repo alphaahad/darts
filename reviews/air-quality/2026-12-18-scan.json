@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\air-quality",
+ "content_sha256": "3b1fd98fb0b7ab92f228e2fe92efb8b8838530547c771a6f77c2a62dc9721e60",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "air-quality-api.open-meteo.com": [
+   "SKILL.md:26"
+  ],
+  "geocoding-api.open-meteo.com": [
+   "SKILL.md:20"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4480,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\executive-summary",
+ "content_sha256": "24253aeea90a86d578c53fe655b2fd2f23158cca361970f83b847b9d34992097",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:127"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6131,
+   "kind": "text"
+  },
+  {
+   "file": "references/compression-craft.md",
+   "bytes": 2109,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 7338,
+   "kind": "text"
+  },
+  {
+   "file": "templates/summary-frame.md",
+   "bytes": 867,
+   "kind": "text"
+  }
+ ]
+}

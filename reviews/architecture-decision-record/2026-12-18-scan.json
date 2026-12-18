@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\architecture-decision-record",
+ "content_sha256": "79dbf359d28d94c9d23bd778c505c8a480c7ed32a2b36d31faab02f265fe5628",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:154"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7593,
+   "kind": "text"
+  },
+  {
+   "file": "references/decision-scoping.md",
+   "bytes": 2273,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 11525,
+   "kind": "text"
+  },
+  {
+   "file": "templates/adr.md",
+   "bytes": 924,
+   "kind": "text"
+  }
+ ]
+}

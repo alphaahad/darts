@@ -1,0 +1,155 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\torchdrug",
+ "content_sha256": "1b66c4e76f14973f65729692e393f452b72cf8e594e48804b8fb97c4eef55e67",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:276",
+   "SKILL.md:278"
+  ],
+  "data.pyg.org": [
+   "SKILL.md:64",
+   "references/review.md:122"
+  ],
+  "deepchemdata.s3-us-west-1.amazonaws.com": [
+   "references/datasets.md:28"
+  ],
+  "docs.astral.sh": [
+   "references/review.md:123"
+  ],
+  "doi.org": [
+   "SKILL.md:274"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:279"
+  ],
+  "github.com": [
+   "SKILL.md:264",
+   "references/datasets.md:247",
+   "references/datasets.md:248",
+   "references/molecular_property_prediction.md:260",
+   "references/protein_modeling.md:252"
+  ],
+  "pypi.org": [
+   "references/review.md:113"
+  ],
+  "torchdrug.ai": [
+   "SKILL.md:59",
+   "SKILL.md:260",
+   "SKILL.md:261",
+   "SKILL.md:262",
+   "SKILL.md:263"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": "package install (check pinning): uv pip install \"torch==2.0.0\" \"numpy==1.26.4\" \"setuptools<81\" wheel",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 63,
+   "detail": "package install (check pinning): uv pip install --only-binary :all: \"torch-scatter==2.1.2\" \"torch-cluster==1.6.3\" \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": "package install (check pinning): uv pip install \"torchdrug==0.2.1\" \"numpy==1.26.4\" \"scipy==1.13.1\" \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/review.md",
+   "line": 21,
+   "detail": "package install (check pinning): uv pip install \"torch==2.0.0\" \"numpy==1.26.4\" \"setuptools==80.10.2\" wheel",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/review.md",
+   "line": 22,
+   "detail": "package install (check pinning): uv pip install --no-build-isolation \"torch-scatter==2.1.2\" \"torch-cluster==1.6.3\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/review.md",
+   "line": 23,
+   "detail": "package install (check pinning): uv pip install \"torchdrug==0.2.1\" \"numpy==1.26.4\" \"scipy==1.13.1\" \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12210,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_concepts.md",
+   "bytes": 7524,
+   "kind": "text"
+  },
+  {
+   "file": "references/datasets.md",
+   "bytes": 9144,
+   "kind": "text"
+  },
+  {
+   "file": "references/knowledge_graphs.md",
+   "bytes": 5921,
+   "kind": "text"
+  },
+  {
+   "file": "references/models_architectures.md",
+   "bytes": 5714,
+   "kind": "text"
+  },
+  {
+   "file": "references/molecular_generation.md",
+   "bytes": 6340,
+   "kind": "text"
+  },
+  {
+   "file": "references/molecular_property_prediction.md",
+   "bytes": 7497,
+   "kind": "text"
+  },
+  {
+   "file": "references/protein_modeling.md",
+   "bytes": 8369,
+   "kind": "text"
+  },
+  {
+   "file": "references/retrosynthesis.md",
+   "bytes": 7590,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 7261,
+   "kind": "text"
+  }
+ ]
+}

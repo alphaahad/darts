@@ -98,6 +98,19 @@ entries short; link to the detailed record instead of copying it.
   run; production was deployed with `vercel --prod --yes --archive=tgz` and the
   live site was verified (1,580 darts, new skill pages 200, `/api/mcp` GET 405).
 
+## 2026-12-19 - Batch 010
+
+- **Batch 010 delivered**: 200 prepared (180 upstream + 20 original MIT skills);
+  classes A 191, B 3, C 6 - the first batch within the B/C cap.
+- **Two candidates dropped**: `discover-brand` (needs nine enterprise connectors
+  and broad credentials: exceeds Class C) and `template` (no licence file,
+  placeholder content). Backfilled with `first-90-days-out` and
+  `side-business-setup` from the reserve pool.
+- **Cleanup sweep** on 140 skills (promotional lines, dangling external links),
+  every change recorded in that skill's CHANGES.md.
+- **Repository state**: 1,821 skill folders; 1,580 approved; 241 awaiting sign-off
+  (B/C queue from batches 007-010 plus the 3 Office skills).
+
 ## Open items
 
 - **Class B/C sandbox queue** (38 skills) and independent second reviews before

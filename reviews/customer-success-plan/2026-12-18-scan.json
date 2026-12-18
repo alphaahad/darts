@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\customer-success-plan",
+ "content_sha256": "db1a9957948e0af6d094b36c84c1dfd91080ea722a52149afecc44636b9d5fa1",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:220"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10719,
+   "kind": "text"
+  },
+  {
+   "file": "references/outcome-contracting.md",
+   "bytes": 2216,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 13746,
+   "kind": "text"
+  },
+  {
+   "file": "templates/success-plan.md",
+   "bytes": 1003,
+   "kind": "text"
+  }
+ ]
+}

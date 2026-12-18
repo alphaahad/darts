@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch010\\downloads\\one-pager",
+ "content_sha256": "0d0f057a957c0acddee9719dd081fc3de0ff9a614f2e1264bfc1eeaa798fd8fd",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:73"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3773,
+   "kind": "text"
+  },
+  {
+   "file": "templates/one-pager.md",
+   "bytes": 1674,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "player-patch-notes",
+  "name": "Player Patch Notes",
+  "description": "Write player-facing patch notes and an event brief from the internal change list: changes in terms players feel, grouped by what matters, with known issues, honest balance reasons, a social post, and event dates and rewards.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [
+      "media/copywriting",
+      "marketing/social"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/player-patch-notes",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d1a53d5ffdbf7ee74f28a03e8865851431c883b83a4c583c472bee147fd231e3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/player-patch-notes/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/player-patch-notes/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

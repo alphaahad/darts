@@ -1,0 +1,70 @@
+{
+  "id": "infra-as-code-review",
+  "name": "Infrastructure-as-Code Review",
+  "description": "Review Terraform, CloudFormation, Pulumi or Ansible code against a 12-category checklist (IAM, secrets, encryption, network, logging, tagging, state, modules, parity, cost, drift) and produce severity-ranked findings with remediation code plus a reusable review checklist.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/security",
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/infra-as-code-review",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b11f5f8eed4090f04253fce1e16abc58034181c0c35ed3d9f341ba62dc5003dd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/infra-as-code-review/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/infra-as-code-review/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

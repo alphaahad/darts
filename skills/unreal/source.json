@@ -1,0 +1,70 @@
+{
+  "id": "unreal",
+  "name": "Zoom Meeting SDK for Unreal Engine",
+  "description": "Guides Zoom Meeting SDK integration in Unreal Engine projects: wrapper initialisation, C++ versus Blueprint method availability, join/start sequence, event callbacks and version drift.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/meeting-sdk/unreal",
+    "commit": "92decd0c4cfae68da96a7a8d3713f252750f1ee8",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "11b4c79b1f7f717b749419252dadbb7bfcc99f2d84770db380e135b9d95bc6b2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/unreal/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/unreal/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "runway-planner",
+  "name": "Runway Planner",
+  "description": "Turn cash and burn into a runway picture and a raise decision: months left, default-alive vs default-dead, scenarios for planned hires or cuts, dated trigger points and the one highest-impact lever. Not financial advice.",
+  "categories": {
+    "primary": "business/founder",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/runway-planner",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2dbd4742658b983f9c5cf134ef0130bfe7a344daa5714d590ac7352a87debe8d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/runway-planner/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/runway-planner/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

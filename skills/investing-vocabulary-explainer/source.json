@@ -1,0 +1,68 @@
+{
+  "id": "investing-vocabulary-explainer",
+  "name": "Investing Vocabulary Explainer",
+  "description": "Explain investing and accounting terms in plain English, anchored to an uploaded annual report: a one-sentence definition, where the term appears with its page, why a beginner misreads it, and one thing to check next. Refuses buy/sell/valuation opinions.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "education/tutors"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/investing-vocabulary-explainer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5354e414d92fd854a7b6594810882f2e1f0f657f20ad969c6cf95e580e3f0f9b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/investing-vocabulary-explainer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/investing-vocabulary-explainer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

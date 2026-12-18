@@ -1,0 +1,70 @@
+{
+  "id": "annual-report-tutor",
+  "name": "Annual Report Tutor",
+  "description": "Teach a beginner to read one real annual report, rung by rung: the statement map, the balance sheet line by line, operating profit to free cash flow, five sector ratios with healthy ranges, the sceptical read, and a reusable checklist with a quiz. Every figure cites its page.",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "education/tutors"
+    ],
+    "audience": [
+      "everyone",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/annual-report-tutor",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0e614f44dd06d80a6ad93a08bdfcd7c3c4caeb9d98c699e6dbc1e497a0282c66",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/annual-report-tutor/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/annual-report-tutor/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

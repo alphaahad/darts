@@ -1,0 +1,66 @@
+{
+  "id": "pharmacy-counselling-script",
+  "name": "Pharmacy Counselling Script",
+  "description": "Writes the counselling a patient can actually follow for a new or changed medicine: purpose in plain words, how to take it, what to expect, one clear stop-signal, teach-back questions, adherence anticipation and the documentation line. A communication framework for a licensed pharmacist, not a clinical determination.",
+  "categories": {
+    "primary": "health/pharmacy",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/pharmacy-counselling-script",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "33b2627cd071d187f4fa19df9840d091c569b10e8c3ac0f3d81f5ae79eb155c4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pharmacy-counselling-script/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pharmacy-counselling-script/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
