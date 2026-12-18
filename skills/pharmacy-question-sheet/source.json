@@ -21,7 +21,8 @@
   "source": {
     "url": "https://github.com/alphaahad/darts",
     "path": "skills/pharmacy-question-sheet",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-18",
+    "commit": "251b572a77b4ac758579e9b5d3df8080ab318f29"
   },
   "authors": [
     {
@@ -58,12 +59,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
     "checklist": "reviews/pharmacy-question-sheet/2026-12-18-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-18",
+    "next_review_due": "2027-12-18",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }
