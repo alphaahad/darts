@@ -1,0 +1,132 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\probe-sdk",
+ "content_sha256": "86f0d732fb0f840fbbc250d1957ce707d86d9e6571141452914f3641752aad1a",
+ "files": 14,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:61",
+   "SKILL.md:22",
+   "references/probe-reference-map.md:5",
+   "references/probe-reference-map.md:6",
+   "references/probe-reference-map.md:41"
+  ],
+  "github.com": [
+   "SKILL.md:26",
+   "references/probe-reference-map.md:43"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:62",
+   "SKILL.md:23",
+   "references/probe-reference-map.md:7"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.npmjs.com": [
+   "references/probe-reference-map.md:42"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 77,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for optional `.env` keys and how to source values.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 5,
+   "detail": ".env file: ## Required `.env` keys",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 9,
+   "detail": ".env file: ## Optional `.env` keys (app-level conventions)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2430,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3595,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture-and-lifecycle.md",
+   "bytes": 1909,
+   "kind": "text"
+  },
+  {
+   "file": "examples/comprehensive-network-pattern.md",
+   "bytes": 904,
+   "kind": "text"
+  },
+  {
+   "file": "examples/diagnostic-page-pattern.md",
+   "bytes": 1397,
+   "kind": "text"
+  },
+  {
+   "file": "probe-sdk.md",
+   "bytes": 698,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 1317,
+   "kind": "text"
+  },
+  {
+   "file": "references/probe-reference-map.md",
+   "bytes": 967,
+   "kind": "text"
+  },
+  {
+   "file": "references/samples-validation.md",
+   "bytes": 1005,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-map.md",
+   "bytes": 502,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-compatibility.md",
+   "bytes": 1107,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 1207,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 1925,
+   "kind": "text"
+  }
+ ]
+}

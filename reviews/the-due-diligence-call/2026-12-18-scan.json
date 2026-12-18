@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\the-due-diligence-call",
+ "content_sha256": "dfd2053d229ec6a189784664c3edcb5ec6bb8cc20f0e20fe70285b58b3aa2df1",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5595,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 5316,
+   "kind": "text"
+  }
+ ]
+}

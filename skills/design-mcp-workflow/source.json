@@ -1,0 +1,71 @@
+{
+  "id": "design-mcp-workflow",
+  "name": "Design MCP Workflow",
+  "description": "Decide when a Zoom MCP workflow fits an MCP-capable client like Claude and separate MCP responsibilities from REST API ones: MCP fit assessment, REST vs MCP boundaries, hybrid architectures, connector expectations, and Whiteboard routing, with transport, auth and client capability assumptions called out.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/design-mcp-workflow",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "46896c5c99be2f7fbe32bedf0a0b4fd53048bd2913573e5da35ee05987cc7998",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-mcp-workflow/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-mcp-workflow/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,102 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\statsmodels",
+ "content_sha256": "dc7de6811869a3b0cd4f55f2945cb6f2e725317699057885cde7a4b184e2873b",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:251",
+   "SKILL.md:253"
+  ],
+  "docs.scipy.org": [
+   "references/review.md:58"
+  ],
+  "doi.org": [
+   "SKILL.md:249"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:254"
+  ],
+  "github.com": [
+   "references/review.md:10",
+   "references/review.md:63"
+  ],
+  "www.statsmodels.org": [
+   "SKILL.md:236",
+   "SKILL.md:237",
+   "SKILL.md:238",
+   "SKILL.md:239",
+   "references/review.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "package install (check pinning): uv pip install statsmodels==0.15.0 numpy==2.5.3 scipy==1.18.1 pandas==3.0.6 matplotlib==3.11.2 scikit-learn==1.9.1",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12681,
+   "kind": "text"
+  },
+  {
+   "file": "references/discrete_choice.md",
+   "bytes": 18733,
+   "kind": "text"
+  },
+  {
+   "file": "references/glm.md",
+   "bytes": 18448,
+   "kind": "text"
+  },
+  {
+   "file": "references/linear_models.md",
+   "bytes": 14048,
+   "kind": "text"
+  },
+  {
+   "file": "references/model_selection.md",
+   "bytes": 3500,
+   "kind": "text"
+  },
+  {
+   "file": "references/modeling_capabilities.md",
+   "bytes": 6244,
+   "kind": "text"
+  },
+  {
+   "file": "references/quick_start_guide.md",
+   "bytes": 4850,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 7035,
+   "kind": "text"
+  },
+  {
+   "file": "references/stats_diagnostics.md",
+   "bytes": 24066,
+   "kind": "text"
+  },
+  {
+   "file": "references/time_series.md",
+   "bytes": 21839,
+   "kind": "text"
+  }
+ ]
+}

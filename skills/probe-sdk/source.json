@@ -1,0 +1,73 @@
+{
+  "id": "probe-sdk",
+  "name": "Zoom Probe SDK",
+  "description": "Reference for the Zoom Probe SDK web diagnostics: browser and device compatibility checks, media permissions, audio and video diagnostics and network readiness probing before a meeting or session.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/probe-sdk",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "d6402fb12bfa11634222836192d6564663c5d22ba02a3691a2ec01edf10491a4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "zoom.us"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/probe-sdk/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/probe-sdk/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

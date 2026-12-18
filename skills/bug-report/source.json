@@ -1,0 +1,69 @@
+{
+  "id": "bug-report",
+  "name": "Bug Report",
+  "description": "Turns a vague complaint into a reproducible bug report: precise title, environment, numbered steps, expected vs actual result, severity separated from priority, and the evidence to attach.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/bug-report",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "406c767489779e5516a9c507641f9820f7e6147d4bc3804a119bb1905a8453a7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/bug-report/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bug-report/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "transformers",
+  "name": "Transformers",
+  "description": "Uses Hugging Face Transformers to load Hub models, run pipeline inference, generate text and fine-tune with Trainer on NLP, vision, audio and multimodal tasks, including tokenizers and generation settings.",
+  "categories": {
+    "primary": "data/scientist",
+    "also": [
+      "engineering/ml-ai",
+      "education/researchers"
+    ],
+    "audience": [
+      "professional",
+      "specialist",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/transformers",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "6a3fde8fe8dfd056187462dadedcf44631a5139e3b60ad7b3f68ea6f970e0dd9",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "huggingface.co"
+    ],
+    "credentials": [
+      "HF_TOKEN"
+    ],
+    "installs_packages": [
+      "transformers==5.18.0",
+      "torch==2.14.1",
+      "huggingface-hub==1.33.0",
+      "datasets==5.0.1",
+      "accelerate==1.15.0",
+      "peft==0.21.2",
+      "bitsandbytes==0.50.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/transformers/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/transformers/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

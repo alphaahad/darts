@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\metric-gaslighting-detector",
+ "content_sha256": "9a6f150670b0baae173076a5cee7212ae848828886a83f3d30c4df86fda3a044",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:59"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "- [ ] Do not skip auditing metrics that support conclusions you like \u2014 run the eleven on the favourable ones first",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4600,
+   "kind": "text"
+  }
+ ]
+}

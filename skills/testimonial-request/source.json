@@ -1,0 +1,70 @@
+{
+  "id": "testimonial-request",
+  "name": "Testimonial Request",
+  "description": "Ask happy clients for testimonials or reviews at the right moment and channel: an effortless request message, guiding questions that yield specific results-based quotes instead of generic praise, written-vs-video guidance, and permission and attribution basics.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "sales/success"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/testimonial-request",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c6a2ad760bc5aab09b9447b3ac7b4a416c60389e85be4ca6cb0eba1922aad815",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/testimonial-request/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/testimonial-request/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

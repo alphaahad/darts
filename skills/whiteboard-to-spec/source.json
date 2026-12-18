@@ -1,0 +1,69 @@
+{
+  "id": "whiteboard-to-spec",
+  "name": "Whiteboard to Spec",
+  "description": "Turn photos of a whiteboard, sticky-note wall, or napkin sketch into a structured spec the team can execute. Use when given whiteboard photos after a workshop, sketch images of a flow or architecture, or asked to 'write up what we drew'. Produces a structured write-up — decisions, flows, open questions, owners — that preserves everything on the board and flags what was ambiguous. Requires image input.",
+  "categories": {
+    "primary": "product/program",
+    "also": [
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/whiteboard-to-spec",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7184a4b022d91beed51701511b19e713b19c39ed923e0e515d77dce8f84b10c8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/whiteboard-to-spec/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/whiteboard-to-spec/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

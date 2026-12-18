@@ -1,0 +1,72 @@
+{
+  "id": "douyin-script",
+  "name": "Douyin Script",
+  "description": "Writes a short-video script for 抖音 or similar vertical platforms: three hook options, a timed shot list with visuals, voice-over and on-screen text, caption and tags, cover frame and a compliance check, in Simplified Chinese.",
+  "categories": {
+    "primary": "media/creators",
+    "also": [
+      "marketing/content",
+      "design/photo-video"
+    ],
+    "audience": [
+      "everyone",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/douyin-script",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4b9fe04f3b652b7d3390908004d9b044577533d40ce8221cde2b6c86d70d61c2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/douyin-script/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/douyin-script/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

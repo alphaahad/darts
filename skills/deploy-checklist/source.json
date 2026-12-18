@@ -1,0 +1,69 @@
+{
+  "id": "deploy-checklist",
+  "name": "Deploy Checklist",
+  "description": "Generate a pre-deployment checklist for a release: pre-deploy verification (CI, review, migrations, feature flags, rollback plan, on-call), deploy steps (staging, smoke tests, canary, monitoring), post-deploy tasks, and rollback triggers. Customises for feature flags, migrations, breaking changes, or connected source control, CI and monitoring.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/deploy-checklist",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "229c45832b31fa4e264538520da02ef9549f312aa10f3c80cd51e21d3a392e7d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/deploy-checklist/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/deploy-checklist/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

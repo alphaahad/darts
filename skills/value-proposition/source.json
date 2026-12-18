@@ -1,0 +1,70 @@
+{
+  "id": "value-proposition",
+  "name": "Value Proposition",
+  "description": "Crafts a sharp value proposition: a primary statement naming audience, outcome and differentiator, a plain one-liner, three benefit-led variations and the before-to-after transformation - ready for a landing-page headline.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "also": [
+      "marketing/brand",
+      "media/copywriting"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/value-proposition",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "fbed188fee34005e0b607193183399691c2ae3886a61707bfcc5a7c0aac4393b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/value-proposition/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/value-proposition/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

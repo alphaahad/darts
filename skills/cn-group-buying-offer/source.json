@@ -1,0 +1,70 @@
+{
+  "id": "cn-group-buying-offer",
+  "name": "Group-Buying Offer (团购套餐)",
+  "description": "Designs a Chinese group-buying set for a shop or restaurant (团购套餐): set contents, margin table from the owner's own costs, usage rules, listing copy, and the effect on regular-price customers. Written in Simplified Chinese.",
+  "categories": {
+    "primary": "services/food-service",
+    "also": [
+      "business/small-business",
+      "services/retail"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-group-buying-offer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d7b73ebcbb83c46d2353c0938763818d6e38edafb0446333054133677043e862",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-group-buying-offer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-group-buying-offer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\ev-vs-gas",
+ "content_sha256": "a3eb86f007717d45ecc37b37d216a3220a5472120a9a6e74e36f1f566588470b",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 66,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:86"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5512,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ev_vs_gas.py",
+   "bytes": 4057,
+   "kind": "code"
+  }
+ ]
+}

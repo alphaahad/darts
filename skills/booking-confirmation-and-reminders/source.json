@@ -1,0 +1,71 @@
+{
+  "id": "booking-confirmation-and-reminders",
+  "name": "Booking Confirmation & Reminders",
+  "description": "Write a booking confirmation and reminder sequence for appointments: the confirmation asking for a reply, reminders at chosen intervals, on-the-way and running-late messages, a no-show follow-up and plain cancellation wording the business sets.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "sales/support",
+      "services/personal-services"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/booking-confirmation-and-reminders",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1f1a8fc1c614038f07f36feaecc37079ec3e75a46861e42c2c6125dab8f46769",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/booking-confirmation-and-reminders/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/booking-confirmation-and-reminders/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

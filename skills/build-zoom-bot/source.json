@@ -1,0 +1,71 @@
+{
+  "id": "build-zoom-bot",
+  "name": "Build Zoom Bot",
+  "description": "Architecture guidance for a Zoom meeting bot, recorder or real-time media workflow: clarify whether it must join, observe, transcribe, summarise or act, route to Meeting SDK and RTMS, add REST API and webhooks for events, and call out environment, lifecycle, join-authority and storage constraints early.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fde"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/build-zoom-bot",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "1a1abeaeac29b3d0d9a0f39b8a483ee5f4cfc9998cefeb954b0aa535c7e37ef2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/build-zoom-bot/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/build-zoom-bot/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

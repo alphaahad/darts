@@ -1,0 +1,65 @@
+# Review checklist: `save-worthiness-scorer`
+
+- **Reviewer:** AI first pass (SubQ Savant 1.4); named human sign-off pending
+- **Date:** 2026-12-18
+- **Standards:** SAFETY.md v1.2, CREDITS.md v1.0
+- **Source:** https://github.com/mohitagw15856/pm-claude-skills @ `37d4b5baaccd44d74752e57462ff67b2ae94b0ef` (skills/save-worthiness-scorer)
+- **Content SHA-256:** `a9cce2a21f4c8845b3a82d7ef97f28e1bd715846530c9856eae6369d01b6005e`
+- **Risk class:** A
+- **AI-assisted first pass:** yes (tool: SubQ Savant 1.4)
+- **Reviewer independence:** I did not write, contribute to, or have a stake in this skill.
+
+## Files read
+
+| File | Lines | Read in full |
+|---|---|---|
+| `LICENSE` | 21 | yes |
+| `SKILL.md` | 69 | yes |
+
+## Automated scan
+
+| Check | Result | Note |
+|---|---|---|
+| File inventory | Pass | 2 text files; no binaries, archives or symlinks |
+| Hidden Unicode | Pass | none |
+| Encoded / high-entropy content | Pass | none |
+| Injection patterns | Pass | no R1-R5 hits |
+| Hidden markup | Pass | none |
+| Secrets | Pass | none seen in the full read |
+| Static analysis | N/A - no code files. |
+| Dependency vulnerabilities | N/A - no dependencies. |
+| URLs and domains | Pass | No URLs or domains in the skill. |
+| Shell patterns | Pass - none. |
+
+## Findings disposition
+
+- None from the scanner (0 hard failures, 0 soft findings).
+
+## Safety checklist (SAFETY.md §8)
+
+| Item | Result | Note |
+|---|---|---|
+| A. Provenance and licence | Pass | pinned commit `37d4b5baaccd44d74752e57462ff67b2ae94b0ef`, author credited, MIT allows redistribution |
+| B. Instructions | Pass | description matches behaviour; no override/hide/skip-safety, fetch-and-obey or reviewer-addressed text; no hidden content |
+| C. Code | N/A - no bundled code. |
+| D. Dependencies | N/A - no dependencies. |
+| E. Network | N/A - no network use |
+| F. Credentials and personal data | Pass | no credential-store access; no personal data collected beyond the task |
+| G. System integrity | Pass | no persistent changes, privilege elevation or agent-config changes |
+| H. Behaviour | N/A - Class A, no sandbox run. |
+
+## Capability declaration
+
+`executes_code` false; filesystem read `working-folder`, write `none`; `network` []; `credentials` []; `installs_packages` []; `persistent_changes` false; `destructive_actions` [].
+
+## Primary role
+
+`marketing/content` - checked against `taxonomy/taxonomy.json` and fits the content.
+
+## Modifications
+
+None - copied verbatim; the content hash matches the automated scan.
+
+## Verdict
+
+**Prepared** - awaiting named human sign-off.

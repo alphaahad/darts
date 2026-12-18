@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\cohort-curve-model",
+ "content_sha256": "3c3dc7bd28130f0a295e89d7127090ab7ffed2fe94d494d06c9ea831c4f8c5a6",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 177,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:59"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/cohort_model.py:51",
+   "scripts/cohort_model.py:54",
+   "scripts/cohort_model.py:55",
+   "scripts/cohort_model.py:59",
+   "scripts/cohort_model.py:60"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4517,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cohort_model.py",
+   "bytes": 9761,
+   "kind": "code"
+  }
+ ]
+}

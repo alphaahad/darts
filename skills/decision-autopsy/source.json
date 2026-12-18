@@ -1,0 +1,68 @@
+{
+  "id": "decision-autopsy",
+  "name": "Decision Autopsy",
+  "description": "Reviews a past decision by its process rather than its outcome: a knowability ledger that separates what was knowable then from hindsight, a decision grade assigned before discussing the result, luck accounting, and the one executable process change worth keeping.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "people/managers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/decision-autopsy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7cf5c03ee6a113496b35a0c524e75559cf3dd53730edc22d92a2cf47c66c05f8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/decision-autopsy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/decision-autopsy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

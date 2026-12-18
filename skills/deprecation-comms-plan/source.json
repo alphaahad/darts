@@ -1,0 +1,70 @@
+{
+  "id": "deprecation-comms-plan",
+  "name": "Deprecation Comms Plan",
+  "description": "Plan the customer communications for deprecating a product, API, endpoint or feature: a staged timeline with grace periods, tiered messaging by dependence, a migration-guide outline, channel cadence and an internal escalation playbook for at-risk accounts.",
+  "categories": {
+    "primary": "product/program",
+    "also": [
+      "marketing/pr-comms",
+      "sales/success"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/deprecation-comms-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c5dde0a6ce3ad7aba22b0283b20799b40cad75ad6baa9ff450a07ca94b3492b6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/deprecation-comms-plan/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/deprecation-comms-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,191 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\linux",
+ "content_sha256": "91b2a01d74e3e1183cd49ceff5f9028c96b5936561188f9a4f5d47301c7db8de",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.zoom.us": [
+   "meeting-sdk-bot.md:191",
+   "meeting-sdk-bot.md:214",
+   "meeting-sdk-bot.md:520"
+  ],
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:69",
+   "SKILL.md:150",
+   "SKILL.md:301",
+   "SKILL.md:416"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:418",
+   "linux.md:362"
+  ],
+  "github.com": [
+   "SKILL.md:71",
+   "SKILL.md:72",
+   "SKILL.md:376",
+   "SKILL.md:377",
+   "SKILL.md:420"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:147",
+   "SKILL.md:157",
+   "linux.md:25",
+   "linux.md:363"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:70",
+   "SKILL.md:417",
+   "linux.md:361",
+   "references/linux-reference.md:709"
+  ],
+  "security.ubuntu.com": [
+   "references/linux-reference.md:450"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "your-auth-endpoint.com": [
+   "references/linux-reference.md:201"
+  ],
+  "zoom.us": [
+   "SKILL.md:180",
+   "concepts/high-level-scenarios.md:29",
+   "linux.md:107",
+   "linux.md:108",
+   "meeting-sdk-bot.md:697"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 69,
+   "detail": "privilege elevation: sudo yum install cmake gcc gcc-c++",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 72,
+   "detail": "privilege elevation: sudo dnf config-manager --set-enabled crb",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 73,
+   "detail": "privilege elevation: sudo dnf install epel-release epel-next-release",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 76,
+   "detail": "privilege elevation: sudo yum install \\",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 83,
+   "detail": "privilege elevation: sudo yum install \\",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 89,
+   "detail": "privilege elevation: sudo yum install -y openssl-devel libcurl-devel",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 92,
+   "detail": "privilege elevation: sudo yum install -y pulseaudio pulseaudio-utils",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 95,
+   "detail": "privilege elevation: sudo yum install -y libavformat-dev libavfilter-dev libavdevice-dev ffmpeg",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 98,
+   "detail": "privilege elevation: sudo yum install -y SDL2-devel",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 225,
+   "detail": "recursive delete: && rm -rf /var/lib/apt/lists/*",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/linux-reference.md",
+   "line": 451,
+   "detail": "privilege elevation: sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2350,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15605,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/high-level-scenarios.md",
+   "bytes": 15179,
+   "kind": "text"
+  },
+  {
+   "file": "linux.md",
+   "bytes": 11275,
+   "kind": "text"
+  },
+  {
+   "file": "meeting-sdk-bot.md",
+   "bytes": 30524,
+   "kind": "text"
+  },
+  {
+   "file": "references/linux-reference.md",
+   "bytes": 21151,
+   "kind": "text"
+  }
+ ]
+}

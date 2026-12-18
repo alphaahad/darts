@@ -1,0 +1,69 @@
+{
+  "id": "ng-payslip-decoder",
+  "name": "Nigerian Payslip Decoder",
+  "description": "Decodes a Nigerian payslip line by line: gross components, PAYE, pension, housing fund and health insurance, with a recalculation, discrepancies to raise with payroll and records to keep. Not tax advice.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ng-payslip-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "418e16ac40396f4fd5af9b04e6011bcdf1330d16b077a0dffd528e24f3af2d41",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ng-payslip-decoder/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ng-payslip-decoder/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

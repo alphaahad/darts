@@ -1,0 +1,77 @@
+{
+  "id": "vaex",
+  "name": "Vaex",
+  "description": "Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations and file conversion for larger-than-RAM HDF5, Arrow, CSV and Parquet analysis.",
+  "categories": {
+    "primary": "data/scientist",
+    "also": [
+      "data/analyst",
+      "data/statistics"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/vaex",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b8f2720f0764b3d2e97fbfa33898ef46805467e46f04bd8b9c16ee29993e155a",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "vaex-core==4.19.0",
+      "vaex-hdf5==0.15.0",
+      "vaex-viz==0.6.0",
+      "vaex-ml==0.19.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/vaex/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/vaex/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

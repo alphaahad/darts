@@ -1,0 +1,79 @@
+{
+    "id":  "production-shift-handover",
+    "name":  "Production Shift Handover",
+    "description":  "Turns a supervisor\u0027s shift notes into a one-page handover: safety first, output against plan by line, quality holds with product location and decision owner, downtime with causes, staffing and material status, at most three first-hour actions and carried-over issues with their age.",
+    "categories":  {
+                       "primary":  "industry/manufacturing",
+                       "also":  [
+                                    "industry/quality"
+                                ],
+                       "audience":  [
+                                        "professional"
+                                    ],
+                       "level":  "intermediate",
+                       "task":  [
+                                    "write",
+                                    "organise"
+                                ],
+                       "tools":  [
+                                     "claude"
+                                 ]
+                   },
+    "source":  {
+                   "url":  "https://github.com/mohitagw15856/pm-claude-skills",
+                   "path":  "skills/production-shift-handover",
+                   "commit":  "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+                   "retrieved":  "2026-12-18"
+               },
+    "authors":  [
+                    {
+                        "name":  "Mohit Aggarwal",
+                        "url":  "https://github.com/mohitagw15856",
+                        "role":  "author"
+                    }
+                ],
+    "license":  "MIT",
+    "license_file":  "LICENSE",
+    "copyright":  "Copyright (c) 2026 Mohit Aggarwal",
+    "notice_file":  null,
+    "basis":  "licence",
+    "permission":  null,
+    "inspired_by":  null,
+    "modified":  false,
+    "changes_file":  null,
+    "labels":  [
+
+               ],
+    "content_sha256":  "3cf6566ab0fdbd3cac629c0e9845ad0c30885d7226774abf08e4d1f8f905df71",
+    "risk_class":  "A",
+    "capabilities":  {
+                         "executes_code":  false,
+                         "filesystem":  {
+                                            "read":  "working-folder",
+                                            "write":  "none"
+                                        },
+                         "network":  [
+
+                                     ],
+                         "credentials":  [
+
+                                         ],
+                         "installs_packages":  [
+
+                                               ],
+                         "persistent_changes":  false,
+                         "destructive_actions":  [
+
+                                                 ]
+                     },
+    "review":  {
+                   "standard_version":  "1.2",
+                   "status":  "awaiting-sign-off",
+                   "ai_assisted":  true,
+                   "scan_report":  "reviews/production-shift-handover/2026-12-18-scan.json",
+                   "sandbox_report":  null,
+                   "checklist":  "reviews/production-shift-handover/2026-12-18-checklist.md",
+                   "approved":  null,
+                   "next_review_due":  null
+               }
+}

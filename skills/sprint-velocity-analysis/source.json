@@ -1,0 +1,68 @@
+{
+  "id": "sprint-velocity-analysis",
+  "name": "Sprint Velocity Analysis",
+  "description": "Analyse sprint history into an engineering team health report: velocity trend with an ASCII chart, trend diagnosis, story-point calibration, carry-over root causes, capacity utilisation, a Red/Yellow/Green health table, blocker frequency, three owned recommendations with measurable targets, and a next-sprint capacity forecast.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "also": [
+      "product/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/sprint-velocity-analysis",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e187a8a638bd96f65c0a0af625e260eecca311f4d1c55b473760dcbb9201895f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sprint-velocity-analysis/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sprint-velocity-analysis/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

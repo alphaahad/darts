@@ -1,0 +1,59 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\influencer-marketing",
+ "content_sha256": "a30b455da9553455e71f0d9eec5db55c9c86450f23abaf4f61c4a7c1d572625b",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:190",
+   "SKILL.md:194"
+  ],
+  "tgscope.io": [
+   "references/telegram-channels.md:105",
+   "references/telegram-channels.md:109",
+   "references/telegram-channels.md:110",
+   "references/telegram-channels.md:111"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19786,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 10840,
+   "kind": "text"
+  },
+  {
+   "file": "references/newsletter-sponsorships.md",
+   "bytes": 6166,
+   "kind": "text"
+  },
+  {
+   "file": "references/paid-ads-creator-program.md",
+   "bytes": 7150,
+   "kind": "text"
+  },
+  {
+   "file": "references/telegram-channels.md",
+   "bytes": 8229,
+   "kind": "text"
+  },
+  {
+   "file": "references/ugc-creator-program.md",
+   "bytes": 8908,
+   "kind": "text"
+  }
+ ]
+}

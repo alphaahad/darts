@@ -1,0 +1,69 @@
+{
+  "id": "role-redesign-for-ai",
+  "name": "Role Redesign for AI",
+  "description": "Redesign a role that AI now performs much of: a before/after task inventory with hours, deliberate allocation of freed capacity, a new charter (owns, supervises, no longer does), honest metrics, ladder implications and a rollout plan.",
+  "categories": {
+    "primary": "people/managers",
+    "also": [
+      "people/recruiting",
+      "people/hr-ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/role-redesign-for-ai",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9b25644c1394913e736c1acc99270d6eed90c1e28ca2842a07244c7cab5c1b70",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/role-redesign-for-ai/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/role-redesign-for-ai/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

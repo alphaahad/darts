@@ -1,0 +1,70 @@
+{
+  "id": "press-kit-epk",
+  "name": "Press Kit (EPK)",
+  "description": "Build an electronic press kit (EPK) for a musician or band: a sounds-like-first bio in three lengths, a one-page layout spec, honest streaming and local-draw numbers, the photo and live-video asset list, and four pitch emails (venue, blog, radio, festival) with subject lines.",
+  "categories": {
+    "primary": "media/creators",
+    "also": [
+      "marketing/pr-comms"
+    ],
+    "audience": [
+      "everyone",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/press-kit-epk",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "6303b1e82ea92414dad92e12934bcbbda766e7511b16cbdf9838e31ea948d5a2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/press-kit-epk/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/press-kit-epk/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

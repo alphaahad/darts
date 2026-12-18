@@ -1,0 +1,106 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\referrals",
+ "content_sha256": "7aaa2dc051060d8b97179a2059a1813eacd64729b87a6be3d24e02ce8a4307ab",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "documentation.g2.com": [
+   "references/review-platform-rules.md:20"
+  ],
+  "github.com": [
+   "SKILL.md:264",
+   "SKILL.md:268",
+   "SKILL.md:269",
+   "SKILL.md:270",
+   "SKILL.md:271"
+  ],
+  "help.rewardful.com": [
+   "references/affiliate-operations.md:52"
+  ],
+  "legal.g2.com": [
+   "references/review-platform-rules.md:11",
+   "references/review-platform-rules.md:28"
+  ],
+  "legal.trustpilot.com": [
+   "references/review-platform-rules.md:10",
+   "references/review-platform-rules.md:30"
+  ],
+  "stripe.com": [
+   "references/program-examples.md:97"
+  ],
+  "support.google.com": [
+   "references/program-examples.md:151",
+   "references/review-platform-rules.md:9"
+  ],
+  "support.partnerstack.com": [
+   "references/affiliate-programs.md:109"
+  ],
+  "www.capterra.com": [
+   "references/review-platform-rules.md:12",
+   "references/review-platform-rules.md:29"
+  ],
+  "www.ftc.gov": [
+   "references/affiliate-operations.md:44",
+   "references/review-platform-rules.md:36"
+  ],
+  "www.rewardful.com": [
+   "references/affiliate-operations.md:52"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10136,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 14925,
+   "kind": "text"
+  },
+  {
+   "file": "references/affiliate-operations.md",
+   "bytes": 7098,
+   "kind": "text"
+  },
+  {
+   "file": "references/affiliate-programs.md",
+   "bytes": 6463,
+   "kind": "text"
+  },
+  {
+   "file": "references/program-examples.md",
+   "bytes": 5935,
+   "kind": "text"
+  },
+  {
+   "file": "references/review-platform-rules.md",
+   "bytes": 4533,
+   "kind": "text"
+  },
+  {
+   "file": "references/review-program-operations.md",
+   "bytes": 4383,
+   "kind": "text"
+  },
+  {
+   "file": "references/review-programs.md",
+   "bytes": 9618,
+   "kind": "text"
+  },
+  {
+   "file": "references/viral-mechanisms.md",
+   "bytes": 6057,
+   "kind": "text"
+  }
+ ]
+}

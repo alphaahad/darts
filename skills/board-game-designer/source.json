@@ -1,0 +1,69 @@
+{
+  "id": "board-game-designer",
+  "name": "Board Game Designer",
+  "description": "Take a board game idea to a playtestable prototype: the one-sentence core loop, the recurring tension, an honest prior-art comparison, an index-card and cubes prototype spec, first-pass numbers marked TUNE, and a three-session playtest protocol with kill criteria.",
+  "categories": {
+    "primary": "everyday/hobbies",
+    "also": [
+      "engineering/games"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/board-game-designer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e2d92f200b52074b2bd28d5a4cf0e6a0941ac3610112616749bd83bb5bbfcb7b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/board-game-designer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/board-game-designer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

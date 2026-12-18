@@ -1,0 +1,70 @@
+{
+  "id": "law-enforcement-question-list",
+  "name": "Award Enforcement Question List",
+  "description": "Prepares questions for local counsel on recognising and enforcing an arbitral award or judgment: regime and court, documents and translations, time limits, resistance grounds, asset measures, costs and asset evidence - with an asset table and draft instruction.",
+  "categories": {
+    "primary": "legal/litigation",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/law-enforcement-question-list",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e78b662b8ceec14eccec6d35b38ffa2d7fb5b593c0a78a26b4d97d9a86496cfe",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/law-enforcement-question-list/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/law-enforcement-question-list/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

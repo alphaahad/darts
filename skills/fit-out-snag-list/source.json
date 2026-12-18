@@ -1,0 +1,69 @@
+{
+  "id": "fit-out-snag-list",
+  "name": "Fit-Out Snag List",
+  "description": "Turn a site walk into a snag list for an interior fit-out: each defect located precisely, described, assigned to a trade, prioritised, with what acceptable looks like and a re-inspection date. Use when asked to write up my snag list, turn site visit notes into a snagging schedule, prepare a defects list for the decorator and joiner or check what is left before handover. Produces a snag list by room and trade, a summary for the contractor and a client-facing status note.",
+  "categories": {
+    "primary": "built/interior",
+    "also": [
+      "built/construction"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/fit-out-snag-list",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3445d7e842488932e5cb1f7e34015dfe3b95ba81444af9dca62c1e9e1b786204",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fit-out-snag-list/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fit-out-snag-list/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

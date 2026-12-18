@@ -1,0 +1,70 @@
+{
+  "id": "return-refund-policy",
+  "name": "Return & Refund Policy",
+  "description": "Writes a plain-language returns, refunds and exchanges policy for an online store: window, condition, process, refund method and timing, exceptions and return shipping, with business-specific values flagged to set. Not legal advice.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "business/small-business",
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/return-refund-policy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1a16c26f7d0f4b461ab6d1dbfd6c39233d0ea8f30e9c5565dad3f76cbd3db7d6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/return-refund-policy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/return-refund-policy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

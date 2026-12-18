@@ -1,0 +1,68 @@
+{
+  "id": "condolence-message-helper",
+  "name": "Condolence Message Helper",
+  "description": "Writes a sincere condolence message matched to your relationship with the grieving person: honest acknowledgment without platitudes, a specific memory where possible, a concrete offer of support, and guidance on what to avoid saying.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [
+      "everyday/family"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/condolence-message-helper",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "738db193a67d8e97766c99fd829fe276574fc0fcfeec38ad2ea1f41c5f3f21af",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/condolence-message-helper/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/condolence-message-helper/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

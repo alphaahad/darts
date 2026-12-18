@@ -1,0 +1,74 @@
+{
+  "id": "manager-report",
+  "name": "Manager Report",
+  "description": "Builds weekly or monthly Common Room team reports for sales managers: team snapshot, per-rep activity, coaching flags, 1:1 prep, play adoption and trends, and can save a drill-down list as a segment after approval.",
+  "categories": {
+    "primary": "sales/revops",
+    "also": [
+      "sales/ae",
+      "people/managers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/common-room/skills/manager-report",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "2d7a039f894af4b53b7374b1ccbeecd1e2f155cf1c38732b93915f396a31ba60",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Create a Common Room segment and add contact or organisation records to it (only after showing the name, record type and count and getting the user's approval)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/manager-report/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/manager-report/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

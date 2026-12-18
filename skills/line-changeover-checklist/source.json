@@ -1,0 +1,69 @@
+{
+  "id": "line-changeover-checklist",
+  "name": "Line Changeover Checklist",
+  "description": "Builds a safe, practical changeover checklist for a production line switching product, pack size or format: energy isolation and safety, purge and cleaning with verification, settings, line clearance, first-off approval and sign-off records.",
+  "categories": {
+    "primary": "industry/manufacturing",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/line-changeover-checklist",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "d56798b7bd437989510fafc8079437cdbcc1972a477b0aee1486f9fc96a2ac1d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/line-changeover-checklist/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

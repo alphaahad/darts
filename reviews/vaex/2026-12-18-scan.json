@@ -1,0 +1,108 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\vaex",
+ "content_sha256": "b4f12b2407afb241cc55d7f2ab30e7eab2c138157b939c7702ec80418b0b4629",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:136",
+   "SKILL.md:138"
+  ],
+  "doi.org": [
+   "SKILL.md:134"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:139"
+  ],
+  "github.com": [
+   "references/machine_learning.md:4",
+   "references/review.md:61"
+  ],
+  "matplotlib.org": [
+   "references/review.md:71",
+   "references/visualization.md:6"
+  ],
+  "pypi.org": [
+   "references/review.md:56",
+   "references/review.md:57",
+   "references/review.md:58",
+   "references/review.md:59",
+   "references/review.md:60"
+  ],
+  "vaex.io": [
+   "references/core_dataframes.md:3",
+   "references/core_dataframes.md:4",
+   "references/data_processing.md:3",
+   "references/data_processing.md:4",
+   "references/io_operations.md:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": "package install (check pinning): uv pip install --python .venv-vaex/bin/python \"vaex-core==4.19.0\" \"vaex-hdf5==0.15.0\" \"vaex-viz==0.6.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "package install (check pinning): uv pip install --python .venv-vaex/bin/python \"vaex-ml==0.19.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7722,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_dataframes.md",
+   "bytes": 4707,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_processing.md",
+   "bytes": 7287,
+   "kind": "text"
+  },
+  {
+   "file": "references/io_operations.md",
+   "bytes": 7742,
+   "kind": "text"
+  },
+  {
+   "file": "references/machine_learning.md",
+   "bytes": 10023,
+   "kind": "text"
+  },
+  {
+   "file": "references/performance.md",
+   "bytes": 5191,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 4620,
+   "kind": "text"
+  },
+  {
+   "file": "references/visualization.md",
+   "bytes": 5087,
+   "kind": "text"
+  }
+ ]
+}

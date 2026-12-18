@@ -1,0 +1,80 @@
+{
+  "id": "statsmodels",
+  "name": "Statsmodels",
+  "description": "Fits and diagnoses Python statistical models with statsmodels: OLS, GLM, discrete-choice and mixed models, ARIMA and SARIMAX, coefficient inference, marginal effects, model comparison and time-series forecasting.",
+  "categories": {
+    "primary": "data/statistics",
+    "also": [
+      "data/scientist",
+      "education/researchers"
+    ],
+    "audience": [
+      "professional",
+      "specialist",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/statsmodels",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d3b8d28daaf45d094cbe0cd7b0bec0232d3940eefe4378c26c51940bd978dc43",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "statsmodels==0.15.0",
+      "numpy==2.5.3",
+      "scipy==1.18.1",
+      "pandas==3.0.6",
+      "matplotlib==3.11.2",
+      "scikit-learn==1.9.1"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/statsmodels/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/statsmodels/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

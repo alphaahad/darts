@@ -1,0 +1,99 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\seaborn",
+ "content_sha256": "9ce907274dfbf47c5bf320a0b6e6be2e56dde60e38c5ba7860078ea82dbed064",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:276",
+   "SKILL.md:278"
+  ],
+  "docs.scipy.org": [
+   "references/examples.md:865"
+  ],
+  "doi.org": [
+   "SKILL.md:274"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:279"
+  ],
+  "pandas.pydata.org": [
+   "references/examples.md:866"
+  ],
+  "seaborn.pydata.org": [
+   "SKILL.md:22",
+   "SKILL.md:193",
+   "references/examples.md:862",
+   "references/examples.md:863",
+   "references/examples.md:864"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "package install (check pinning): uv pip install \"seaborn==0.13.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": "package install (check pinning): uv pip install \"seaborn[stats]==0.13.2\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13464,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 22634,
+   "kind": "text"
+  },
+  {
+   "file": "references/function_reference.md",
+   "bytes": 28833,
+   "kind": "text"
+  },
+  {
+   "file": "references/grids_and_levels.md",
+   "bytes": 2995,
+   "kind": "text"
+  },
+  {
+   "file": "references/objects_interface.md",
+   "bytes": 11394,
+   "kind": "text"
+  },
+  {
+   "file": "references/palettes_and_theming.md",
+   "bytes": 3004,
+   "kind": "text"
+  },
+  {
+   "file": "references/patterns_and_troubleshooting.md",
+   "bytes": 5050,
+   "kind": "text"
+  },
+  {
+   "file": "references/plotting_functions.md",
+   "bytes": 6650,
+   "kind": "text"
+  }
+ ]
+}

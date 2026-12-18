@@ -1,0 +1,70 @@
+{
+  "id": "stock-snapshot",
+  "name": "Stock Snapshot",
+  "description": "Fetches a stock quote snapshot from Yahoo Finance's public chart endpoint with curl, timestamped and delay-flagged, with day range, volume and a firm no-advice line.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/stock-snapshot",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d3f5e2218a9795b2e0fac67cd586d150ff64d00cf562d9456ca61004d6866ae2",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "query1.finance.yahoo.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/stock-snapshot/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/stock-snapshot/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

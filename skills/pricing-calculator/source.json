@@ -1,0 +1,72 @@
+{
+  "id": "pricing-calculator",
+  "name": "Pricing Calculator",
+  "description": "Models pricing scenarios with a bundled stdlib Python helper: per-tier margin, break-even volume, and price-change revenue impact with an explicit elasticity assumption, plus the break-even volume drop a change can absorb.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/pricing-calculator",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "84e91ac0949871d406c7aca92ea298c8562b17685346914d0b224e40eb32afb5",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pricing-calculator/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pricing-calculator/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

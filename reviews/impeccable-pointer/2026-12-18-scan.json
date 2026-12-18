@@ -1,0 +1,51 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\impeccable-pointer",
+ "content_sha256": "d489dfa994c35812f50ec9653db5dd866498d523961aceb59b83c48617ed8e64",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:71",
+   "SKILL.md:95"
+  ],
+  "impeccable.style": [
+   "SKILL.md:72"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:97"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: npx impeccable install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 91,
+   "detail": "npx runs a package from the registry: - \"Do I need to run anything after npx impeccable install?\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3995,
+   "kind": "text"
+  }
+ ]
+}

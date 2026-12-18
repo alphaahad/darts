@@ -1,0 +1,70 @@
+{
+  "id": "pt-pricing-and-packages",
+  "name": "PT Pricing & Packages",
+  "description": "Build a pricing structure for a personal trainer or small studio from the owner's own costs and capacity: the hourly figure needed, packages, what each includes, terms for cancellation and expiry, and how to present a price rise. Use when asked to set my PT prices, design session packages, work out what I need to charge or write a price increase message to clients. Produces a cost and capacity calculation, a package table, plain terms and a price-change message.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "services/personal-services"
+    ],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/pt-pricing-and-packages",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "171447a37501629179b25c54f0fcb5df704b755410ab13527b66001b3e51798e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pt-pricing-and-packages/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pt-pricing-and-packages/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\dns-lookup",
+ "content_sha256": "a1ee078dc7e2c6543e66a0b0c4c6593ceb7928c1fcd0ea9d62cd371073644f50",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cloudflare-dns.com": [
+   "SKILL.md:25"
+  ],
+  "dns.google": [
+   "SKILL.md:25"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:67"
+  ],
+  "rdap.org": [
+   "SKILL.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4848,
+   "kind": "text"
+  }
+ ]
+}

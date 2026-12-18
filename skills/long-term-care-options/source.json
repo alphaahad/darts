@@ -1,0 +1,70 @@
+{
+  "id": "long-term-care-options",
+  "name": "Long-Term Care Options",
+  "description": "Maps long-term care options for an older or ill loved one: in-home care, day programmes, assisted living, memory care and nursing care explained in plain language, matched to real needs, budget and wishes, with provider evaluation questions and red flags, cost and funding pointers, and how to involve the person with dignity. Not medical or financial advice.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [
+      "everyday/family"
+    ],
+    "audience": [
+      "everyone",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/long-term-care-options",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "662dbd015b78bbbf68aa1ac1593e886c6fdcb25b8afd5ca5b86a7e76b8fd8b74",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/long-term-care-options/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/long-term-care-options/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

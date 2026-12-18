@@ -1,0 +1,68 @@
+{
+  "id": "cn-leader-speech-draft",
+  "name": "Leader Speech Draft (领导讲话稿)",
+  "description": "Draft a speech for a leader in a Chinese government body, public institution or enterprise (领导讲话稿): an outline for approval, a full spoken-register draft in Simplified Chinese with claim-reason-requirement points, a short version and a fact-check list.",
+  "categories": {
+    "primary": "public/government",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-leader-speech-draft",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "abeb63724829c8d25d926dda442e5a3446a383a59c27c4a82a2c8586aeb6f6d6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-leader-speech-draft/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-leader-speech-draft/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

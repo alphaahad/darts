@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\ai-product-canvas",
+ "content_sha256": "ad9bd722b6475ad7a581bfe11957c0ae1e696abcafd292f8e8693c4aabc521ee",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:178"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 89,
+   "detail": "| Adversarial | [Red-team, edge cases] | Pre-launch | Safety reviewer |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7501,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\pricing-calculator",
+ "content_sha256": "48a53dd2b8d878d3fb1e53a02ee1947931ee67c38e90d367a01287cdb4ebf1d6",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 102,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:80"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3914,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/pricing.py",
+   "bytes": 4074,
+   "kind": "code"
+  }
+ ]
+}

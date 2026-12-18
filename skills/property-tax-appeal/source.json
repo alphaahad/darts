@@ -1,0 +1,69 @@
+{
+  "id": "property-tax-appeal",
+  "name": "Property Tax Appeal",
+  "description": "Challenge an over-assessed property tax bill: check whether the assessment is too high, build the evidence and file before the deadline. Use when a property assessment looks wrong or the tax bill is too high. Produces an over-assessment check against comparables, the evidence pack, appeal steps and the strict deadline, a savings estimate and hearing expectations, flagging that process and rules are local. Not legal or tax advice.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/property-tax-appeal",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a6697f051730964a702167f1b303c9fd29c7443d3d7fc5e59254bc0ea3d10bc2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/property-tax-appeal/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/property-tax-appeal/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

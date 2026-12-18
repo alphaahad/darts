@@ -1,0 +1,69 @@
+{
+  "id": "phd-supervisor-update",
+  "name": "PhD Supervisor Update",
+  "description": "Prepare a doctoral student's update and agenda for a supervisor meeting: progress against last meeting's agreed actions, results and what they mean, blocks with what was tried, decidable questions, a plan to the next meeting, and a post-meeting action record template.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "education/higher-ed"
+    ],
+    "audience": [
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/phd-supervisor-update",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "255d1eb2a89f71ce595d6e8f7b5705a0f32e6bc5c5f0c5ed01a806bd77111703",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/phd-supervisor-update/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phd-supervisor-update/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

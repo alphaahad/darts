@@ -1,0 +1,79 @@
+{
+  "id": "linux",
+  "name": "Meeting SDK Linux",
+  "description": "Guidance for building headless Zoom Meeting SDK bots on Linux in C++: join and authentication flows, raw audio/video capture, transcription and recording architectures, Docker and PulseAudio setup, and troubleshooting.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/devops",
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/meeting-sdk/linux",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "70d2b4cb09aa965094b8240be6007a2106fa8c3c63b974ef3137a44493648153",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.zoom.us",
+      "marketplace.zoom.us",
+      "zoom.us"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/linux/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/linux/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

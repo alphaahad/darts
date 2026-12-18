@@ -1,0 +1,70 @@
+{
+  "id": "expense-discipline",
+  "name": "Expense Discipline",
+  "description": "Submit expenses that sail through approval: a five-rule policy crib, a 15-second capture habit with context notes, a monthly submission routine and an approver's fair-and-fast rubric.",
+  "categories": {
+    "primary": "finance/accounting",
+    "also": [
+      "business/operations",
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/expense-discipline",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ef30082b2f39b66009cb7915c3b4b4cbab7da20a9c57b12a21cbc37ae206978e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/expense-discipline/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/expense-discipline/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

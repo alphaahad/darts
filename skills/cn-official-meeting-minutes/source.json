@@ -1,0 +1,69 @@
+{
+  "id": "cn-official-meeting-minutes",
+  "name": "Official Meeting Minutes (会议纪要)",
+  "description": "Write official meeting minutes (会议纪要) for a Chinese government body, public institution or state-owned enterprise: a header block, decisions numbered as 会议议定, a follow-up task table and points to confirm with the chair, in Simplified Chinese.",
+  "categories": {
+    "primary": "public/government",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-official-meeting-minutes",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9a6ea03de7d5b71cacdf1a9f240229d49b769e2745e4b1267794db4f15a5b369",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-official-meeting-minutes/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-official-meeting-minutes/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

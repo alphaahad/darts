@@ -1,0 +1,71 @@
+{
+  "id": "influencer-marketing",
+  "name": "Influencer Marketing",
+  "description": "Expert guidance for creator, influencer and ambassador partnerships: vetting, deal structure and usage rights, briefs, FTC disclosure, UGC and paid-ads creator programs, newsletter and Telegram sponsorships, and ROI measurement.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "media/creators",
+      "marketing/performance"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/influencer-marketing",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a30b455da9553455e71f0d9eec5db55c9c86450f23abaf4f61c4a7c1d572625b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/influencer-marketing/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/influencer-marketing/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

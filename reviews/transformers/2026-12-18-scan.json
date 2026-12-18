@@ -1,0 +1,137 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\transformers",
+ "content_sha256": "977b6bd05a89a4ca36d7a2e93f383a601b2388307e94efb26feb0547a4b5e814",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:209",
+   "SKILL.md:211"
+  ],
+  "doi.org": [
+   "SKILL.md:207"
+  ],
+  "example.com": [
+   "references/pipelines.md:300"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:212"
+  ],
+  "github.com": [
+   "SKILL.md:72",
+   "references/review.md:18",
+   "references/review.md:18",
+   "references/review.md:19",
+   "references/review.md:20"
+  ],
+  "huggingface.co": [
+   "SKILL.md:64",
+   "references/generation.md:82",
+   "references/models.md:158",
+   "references/models.md:315",
+   "references/review.md:12"
+  ],
+  "pypi.org": [
+   "references/review.md:12",
+   "references/review.md:12",
+   "references/review.md:12",
+   "references/review.md:12",
+   "references/review.md:12"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 25,
+   "detail": "package install (check pinning): uv pip install --python .venv-transformers/bin/python \"transformers[torch]==5.18.0\" \"torch==2.14.1\" \"huggingface-hub==1.33.0\" \"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "persistence location: **Security:** Never paste tokens into notebooks, repos, or shared configs. Prefer `hf auth login` over exporting tokens in `.bashrc` or `.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/models.md",
+   "line": 145,
+   "detail": "package install (check pinning): **BitsAndBytesConfig**: 8-bit and 4-bit quantization (requires optional `bitsandbytes`; `uv pip install bitsandbytes==0.50.2`)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/models.md",
+   "line": 318,
+   "detail": "package install (check pinning): uv pip install \"optimum-onnx[onnxruntime]\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/training.md",
+   "line": 430,
+   "detail": "package install (check pinning): Illustrative local Optuna search (`uv pip install optuna`); do not tune against the held-out test dataset:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/training.md",
+   "line": 464,
+   "detail": "package install (check pinning): Optional Weights & Biases integration (`uv pip install wandb`); this sends run metadata to the configured service unless explic",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11232,
+   "kind": "text"
+  },
+  {
+   "file": "references/generation.md",
+   "bytes": 11339,
+   "kind": "text"
+  },
+  {
+   "file": "references/models.md",
+   "bytes": 11279,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines.md",
+   "bytes": 12074,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 8332,
+   "kind": "text"
+  },
+  {
+   "file": "references/tokenizers.md",
+   "bytes": 11273,
+   "kind": "text"
+  },
+  {
+   "file": "references/training.md",
+   "bytes": 15120,
+   "kind": "text"
+  }
+ ]
+}

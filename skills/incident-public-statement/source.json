@@ -1,0 +1,69 @@
+{
+  "id": "incident-public-statement",
+  "name": "Incident Public Statement",
+  "description": "Drafts a clear, honest public statement about an incident - breach, outage, recall or controversy - with acknowledgement, confirmed facts, impact, response, what affected people should do and an update commitment, in full and short versions.",
+  "categories": {
+    "primary": "marketing/pr-comms",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/incident-public-statement",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "3b40d81d5262c21b679fe6320d0895a132e67c7365c4be3172fafb99710398cf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/incident-public-statement/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/incident-public-statement/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

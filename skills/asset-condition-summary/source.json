@@ -1,0 +1,70 @@
+{
+  "id": "asset-condition-summary",
+  "name": "Asset Condition Summary",
+  "description": "Turn inspection findings and test data into an asset condition report: condition by criterion with evidence and confidence, a defects register with severity and trend, what could not be assessed, history, intervention options without choosing one, and an overall data-confidence statement.",
+  "categories": {
+    "primary": "industry/quality",
+    "also": [
+      "industry/energy"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/asset-condition-summary",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4e8c3835e0f0da5e11c22a5b891c85ab3de8a8c0f9249567062954f20dfd04d1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/asset-condition-summary/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/asset-condition-summary/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

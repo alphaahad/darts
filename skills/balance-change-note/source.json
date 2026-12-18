@@ -1,0 +1,70 @@
+{
+  "id": "balance-change-note",
+  "name": "Balance Change Note",
+  "description": "Writes a game balance change note from data and observation: problem and evidence with sample size, before/after values, expected effect as a testable hypothesis, side-effect checks, alternatives, a verification and revert plan, and patch-note wording.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/balance-change-note",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d5cae7f4d206857deb6a892b2d72f0b26b8e7983dd2a70cbcaf1a0b27cbe977c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/balance-change-note/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/balance-change-note/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

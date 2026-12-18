@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\stock-snapshot",
+ "content_sha256": "df5ad0988fae74022a38430a7487b233843ac5cd7ad2b786d5f0e73bfe36029e",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:65"
+  ],
+  "query1.finance.yahoo.com": [
+   "SKILL.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5090,
+   "kind": "text"
+  }
+ ]
+}

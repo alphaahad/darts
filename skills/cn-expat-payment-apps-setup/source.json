@@ -1,0 +1,70 @@
+{
+  "id": "cn-expat-payment-apps-setup",
+  "name": "Payments and Apps in China for Expats",
+  "description": "Guides a foreign national through payments and essential apps in mainland China - mobile pay with foreign cards, real-name verification, transport, maps, food delivery and translation - with a setup order, fallbacks and troubleshooting.",
+  "categories": {
+    "primary": "everyday/travel",
+    "also": [
+      "everyday/money",
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-expat-payment-apps-setup",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ee629c47721c47f37f547690e8d1de2095248b8e82cc76991cd10ef5621b3f14",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-expat-payment-apps-setup/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-expat-payment-apps-setup/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

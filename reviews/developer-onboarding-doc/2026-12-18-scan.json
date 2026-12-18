@@ -1,0 +1,68 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch009\\downloads\\developer-onboarding-doc",
+ "content_sha256": "b3e0ff26637ef60c14d7b5103dbdb550f7947fc783aff4ad047afa1a6fa5da85",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:349"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 109,
+   "detail": ".env file: cp .env.example .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 110,
+   "detail": ".env file: # Edit .env \u2014 see \"Environment Variables\" section below",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 116,
+   "detail": "package install (check pinning): [npm install / go mod download / pip install -r requirements.txt]",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 197,
+   "detail": ".env file: - [ ] Any new environment variables are added to `.env.example` and documented",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 293,
+   "detail": ".env file: 2. Check `.env` is populated \u2014 missing values cause silent failures",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12171,
+   "kind": "text"
+  }
+ ]
+}

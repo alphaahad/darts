@@ -1,0 +1,68 @@
+{
+  "id": "rejection-sensitivity-reframe",
+  "name": "Rejection Sensitivity Reframe",
+  "description": "Rereads a harsh message, criticism or perceived slight without the emotional spike: literal words versus the added story, the likely neutral intent, whether action is warranted and a grounded response option.",
+  "categories": {
+    "primary": "health/mental-health",
+    "also": [
+      "everyday/health-fitness"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/rejection-sensitivity-reframe",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "87ec8c6209b0d8ff11202acb9265184630bb611cca6233dfa81a5769c57fae37",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/rejection-sensitivity-reframe/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/rejection-sensitivity-reframe/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

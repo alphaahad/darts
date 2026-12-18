@@ -1,0 +1,70 @@
+{
+  "id": "community-management-playbook",
+  "name": "Community Management Playbook",
+  "description": "Builds a community management playbook for a brand's social channels: response frameworks and templates, moderation rules, escalation and crisis paths, tone guidance and community health metrics.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "sales/support"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/community-management-playbook",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "667322495de4cc33830185ac46afd63c7f8a81d62a6fee6c747fc7846c221ff0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/community-management-playbook/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/community-management-playbook/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
