@@ -58,12 +58,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": "reviews/money-mindset-reset/2026-12-18-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/money-mindset-reset/2026-12-18-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-18",
+    "next_review_due": "2027-12-18",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }

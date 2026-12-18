@@ -21,7 +21,8 @@
   "source": {
     "url": "https://github.com/alphaahad/darts",
     "path": "skills/medication-schedule-builder",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-18",
+    "commit": "4d03965f111f89dcee4c1c3d6e074914965ead06"
   },
   "authors": [
     {
@@ -58,12 +59,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
     "checklist": "reviews/medication-schedule-builder/2026-12-18-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-18",
+    "next_review_due": "2027-12-18",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }
