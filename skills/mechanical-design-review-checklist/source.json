@@ -22,7 +22,8 @@
   "source": {
     "url": "https://github.com/alphaahad/darts",
     "path": "skills/mechanical-design-review-checklist",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-18",
+    "commit": "fecbdc6819daccec6f177cf366bf7b1710b62480"
   },
   "authors": [
     {
@@ -59,12 +60,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
     "checklist": "reviews/mechanical-design-review-checklist/2026-12-18-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }
