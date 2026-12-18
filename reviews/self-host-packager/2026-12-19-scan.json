@@ -1,0 +1,68 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\self-host-packager",
+ "content_sha256": "87d12f2411763e504370cdb8558e4296931fefd9f394340009324637e21916bc",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": ".env file: description: \"Use when asked to make a project self-hostable, package an app for Docker, write a docker-compose setup, document self-hosting, or let ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": ".env file: ### 2. .env.example and the variables table",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": ".env file: 2. **Start in one command**: copy `.env.example` to `.env`, fill the required values, `docker compose up -d`, and what to open in the browser",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": ".env file: 4. **Back up this folder and you have everything**: states that `./data/` plus `.env` is the complete state; gives a backup command that stops writes",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": ".env file: - [ ] `docker compose up -d` with a filled `.env` is the only start command needed",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4589,
+   "kind": "text"
+  }
+ ]
+}

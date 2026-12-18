@@ -1,0 +1,70 @@
+{
+  "id": "writing-plans",
+  "name": "Writing Plans",
+  "description": "Writes an executable work plan before a complex task: a goal stated as an outcome test, independently verifiable steps with per-step verification, risks with early-signal tripwires, explicit stop conditions and checkpoints - sized to the work so another agent or future you can execute it without re-deriving the thinking.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "also": [
+      "product/program",
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/writing-plans",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ef14429de43304fa75fbc1addce501c69b838bda82d0a0f9c84e0f6ba38ff765",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/writing-plans/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/writing-plans/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

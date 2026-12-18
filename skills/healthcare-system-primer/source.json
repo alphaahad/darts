@@ -1,0 +1,72 @@
+{
+  "id": "healthcare-system-primer",
+  "name": "Healthcare System Primer",
+  "description": "Explains how a new country's healthcare system works for your status: the funding model, what you are entitled to, how to register with a doctor, mandatory insurance, what to do before you are covered and how to actually get an appointment. Orients and routes to official sources; not medical advice.",
+  "categories": {
+    "primary": "health/health-admin",
+    "also": [
+      "everyday/paperwork",
+      "everyday/travel"
+    ],
+    "audience": [
+      "everyone",
+      "non-native",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/healthcare-system-primer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5889e4855d8d900c40fdc216759a37ff2061463e52eff5076f0b1736a6b5045c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/healthcare-system-primer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/healthcare-system-primer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

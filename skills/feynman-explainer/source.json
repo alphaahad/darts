@@ -1,0 +1,69 @@
+{
+  "id": "feynman-explainer",
+  "name": "Feynman Explainer",
+  "description": "Runs the Feynman technique with you: you explain a concept simply and it flags where the explanation goes vague, circular or hides behind jargon, names the specific gaps, and guides you to fill and re-explain each one.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "students",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/feynman-explainer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "78dc0d08cde12278c09bd63f1a88ce9eeca9a4b63b9b2d9eb687e29dfe4227ca",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/feynman-explainer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/feynman-explainer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

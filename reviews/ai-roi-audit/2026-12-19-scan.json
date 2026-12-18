@@ -1,0 +1,27 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\ai-roi-audit",
+ "content_sha256": "6451a51d6568f40f9126de0947a171f9fc793ed585a115cb342fa8e61ba09e2e",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:79"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5905,
+   "kind": "text"
+  }
+ ]
+}

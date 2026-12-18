@@ -1,0 +1,69 @@
+{
+  "id": "deep-link-map",
+  "name": "Deep Link Map",
+  "description": "Map an app's deep links and universal links: every route and its parameters, the screen it opens, behaviour when the user is signed out, on an old version or has not installed the app, plus campaign checks and a test plan.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/deep-link-map",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e40de4dc7cee6a551a5585fad299e43805ec9a79a82d103005da71dfe82e1342",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/deep-link-map/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/deep-link-map/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

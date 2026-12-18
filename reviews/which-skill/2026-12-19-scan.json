@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\which-skill",
+ "content_sha256": "7d8b6241e978e79fa9fe0abadfbb9cb68e6a52dd28b409f4caeab20770f015c0",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:68",
+   "SKILL.md:95"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "npx runs a package from the registry: 2. **Search the catalog \u2014 never route from memory.** Read `SKILLS.md` (the auto-generated listing grouped by domain), or s",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6267,
+   "kind": "text"
+  }
+ ]
+}

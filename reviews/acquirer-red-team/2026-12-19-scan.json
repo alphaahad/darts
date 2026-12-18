@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\acquirer-red-team",
+ "content_sha256": "3ab6e1abecf846e157297215006de5a63397a6171b1dacc71da2cc3f44caf240",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:87"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4952,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 4655,
+   "kind": "text"
+  }
+ ]
+}

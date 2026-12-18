@@ -1,0 +1,68 @@
+{
+  "id": "two-worlds-translator",
+  "name": "Two Worlds Translator",
+  "description": "Bridges the gap between home culture and adopted culture: translates a specific collision both ways (what each side really means and fears), gives scripts for partner and family, finds a boundary that honours both worlds, and names the code-switch labour so it stops being invisible.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/two-worlds-translator",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ab9615d8eb2b3d9ecc47354058baa7933771eca6f122e07c9e6f39f2e99c05c9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/two-worlds-translator/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/two-worlds-translator/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

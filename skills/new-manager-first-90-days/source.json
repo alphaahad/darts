@@ -1,0 +1,68 @@
+{
+  "id": "new-manager-first-90-days",
+  "name": "New Manager: First 90 Days",
+  "description": "Plans a new manager's first 90 days: a phased learn-then-direct-then-adjust approach, how to run trust-building first 1:1s, the doer-to-enabler mindset shift, the classic traps, and early wins that build credibility.",
+  "categories": {
+    "primary": "people/managers",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/new-manager-first-90-days",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "cbb099f2d97d856afeaeeaec0ab89cd107616854300a94727c5db1a37c62df1f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/new-manager-first-90-days/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/new-manager-first-90-days/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

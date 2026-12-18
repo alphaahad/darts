@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\technical-spec-template",
+ "content_sha256": "2811278bf1378f6e223bfbae0abcd5bff811f7f2fbba46ea58238dc9f12bd3f5",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8649,
+   "kind": "text"
+  },
+  {
+   "file": "references/spec-decisions.md",
+   "bytes": 2280,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 11533,
+   "kind": "text"
+  },
+  {
+   "file": "templates/spec-skeleton.md",
+   "bytes": 1109,
+   "kind": "text"
+  }
+ ]
+}

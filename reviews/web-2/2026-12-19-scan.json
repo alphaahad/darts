@@ -1,0 +1,298 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\web-2",
+ "content_sha256": "e6e0b170921047be58ad4f3bf572477fe2d438cbc0c0b272f50b5a30ff33cb34",
+ "files": 22,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.chrome.com": [
+   "concepts/sharedarraybuffer.md:90"
+  ],
+  "developer.mozilla.org": [
+   "concepts/browser-support.md:52"
+  ],
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:1017",
+   "SKILL.md:1120",
+   "client-view/RUNBOOK.md:58",
+   "component-view/RUNBOOK.md:58"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:1020",
+   "troubleshooting/common-issues.md:470"
+  ],
+  "en.wikipedia.org": [
+   "concepts/browser-support.md:90"
+  ],
+  "example.com": [
+   "concepts/sharedarraybuffer.md:273"
+  ],
+  "github.com": [
+   "SKILL.md:290",
+   "SKILL.md:1010",
+   "SKILL.md:1011",
+   "SKILL.md:1012",
+   "SKILL.md:1013"
+  ],
+  "jssdk.zoomus.cn": [
+   "SKILL.md:787",
+   "references/web.md:269"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:123",
+   "references/web.md:19"
+  ],
+  "marketplace.zoomgov.com": [
+   "references/web.md:274"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "RUNBOOK.md:60",
+   "SKILL.md:1018",
+   "SKILL.md:1019",
+   "SKILL.md:1121"
+  ],
+  "source.zoom.us": [
+   "SKILL.md:182",
+   "SKILL.md:183",
+   "SKILL.md:184",
+   "SKILL.md:185",
+   "SKILL.md:186"
+  ],
+  "source.zoomgov.com": [
+   "SKILL.md:767",
+   "SKILL.md:778",
+   "references/web.md:290",
+   "references/web.md:300"
+  ],
+  "support.zoom.com": [
+   "concepts/browser-support.md:222",
+   "concepts/browser-support.md:223"
+  ],
+  "web.dev": [
+   "concepts/sharedarraybuffer.md:307",
+   "concepts/sharedarraybuffer.md:308"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.npmjs.com": [
+   "SKILL.md:195"
+  ],
+  "yoursite.com": [
+   "SKILL.md:215"
+  ],
+  "zoom.us": [
+   "concepts/browser-support.md:127",
+   "concepts/browser-support.md:128",
+   "troubleshooting/common-issues.md:335",
+   "troubleshooting/common-issues.md:336"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 175,
+   "detail": "package install (check pinning): npm install @zoom/meetingsdk --save",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 292,
+   "detail": ".env file: cp .env.example .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 293,
+   "detail": ".env file: # Edit .env with your SDK Key and Secret",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 294,
+   "detail": "package install (check pinning): npm install && npm run start",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 932,
+   "detail": ".env file: # .env.local",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "client-view/SKILL.md",
+   "line": 38,
+   "detail": "package install (check pinning): npm install @zoom/meetingsdk --save",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "component-view/SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): npm install @zoom/meetingsdk --save",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/web.md",
+   "line": 43,
+   "detail": "package install (check pinning): npm install @zoom/meetingsdk",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/web.md",
+   "line": 67,
+   "detail": ".env file: cp .env.example .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/web.md",
+   "line": 68,
+   "detail": ".env file: # Edit .env with your SDK credentials",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/web.md",
+   "line": 69,
+   "detail": "package install (check pinning): npm install && npm run start",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2507,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 34906,
+   "kind": "text"
+  },
+  {
+   "file": "client-view/RUNBOOK.md",
+   "bytes": 2396,
+   "kind": "text"
+  },
+  {
+   "file": "client-view/SKILL.md",
+   "bytes": 16778,
+   "kind": "text"
+  },
+  {
+   "file": "client-view/references/README.md",
+   "bytes": 457,
+   "kind": "text"
+  },
+  {
+   "file": "component-view/RUNBOOK.md",
+   "bytes": 2419,
+   "kind": "text"
+  },
+  {
+   "file": "component-view/SKILL.md",
+   "bytes": 14428,
+   "kind": "text"
+  },
+  {
+   "file": "component-view/references/README.md",
+   "bytes": 477,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/browser-support.md",
+   "bytes": 7792,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/sharedarraybuffer.md",
+   "bytes": 8436,
+   "kind": "text"
+  },
+  {
+   "file": "examples/client-view-basic.md",
+   "bytes": 389,
+   "kind": "text"
+  },
+  {
+   "file": "examples/component-view-react.md",
+   "bytes": 404,
+   "kind": "text"
+  },
+  {
+   "file": "references/component-view-breakout-rooms.md",
+   "bytes": 1298,
+   "kind": "text"
+  },
+  {
+   "file": "references/component-view-ui-customization.md",
+   "bytes": 2026,
+   "kind": "text"
+  },
+  {
+   "file": "references/sharedarraybuffer-gallery-view.md",
+   "bytes": 1119,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-performance-cpu.md",
+   "bytes": 966,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-timeout-browser-restriction.md",
+   "bytes": 1118,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-tracking-id.md",
+   "bytes": 1130,
+   "kind": "text"
+  },
+  {
+   "file": "references/web.md",
+   "bytes": 8070,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 10173,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/error-codes.md",
+   "bytes": 9799,
+   "kind": "text"
+  }
+ ]
+}

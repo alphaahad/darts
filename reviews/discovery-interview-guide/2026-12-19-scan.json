@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\discovery-interview-guide",
+ "content_sha256": "399a0b5b4d9f4d79aed7b14cd3d00fd595d3ae1c6dd02a820ee7e28121ea34e6",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:144"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8742,
+   "kind": "text"
+  },
+  {
+   "file": "references/question-craft.md",
+   "bytes": 2252,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 8110,
+   "kind": "text"
+  },
+  {
+   "file": "templates/guide-skeleton.md",
+   "bytes": 1213,
+   "kind": "text"
+  }
+ ]
+}

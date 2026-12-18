@@ -1,0 +1,68 @@
+{
+  "id": "screenshot-teardown",
+  "name": "Screenshot Teardown",
+  "description": "Tears down a competitor's product from screenshots of its UI (onboarding, pricing, core flows): a screen-by-screen read, an observed-versus-inferred split, strategic signals tied to pixel evidence, and learn/steal/avoid recommendations. Requires image input.",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/screenshot-teardown",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d63278b6490b169938ebe8c1da29863e45dc97f9047c55f545da3c4f35560830",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/screenshot-teardown/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/screenshot-teardown/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

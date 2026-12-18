@@ -1,0 +1,70 @@
+{
+  "id": "vertical-slice-definition",
+  "name": "Vertical Slice Definition",
+  "description": "Define a vertical slice or milestone for a game team or publisher: exactly what will be playable, to what quality, what is deliberately absent, acceptance criteria and risks to the date. Use when asked to define our vertical slice, write milestone deliverables or agree what done means. Produces a milestone definition, a deliverables and acceptance table, an exclusions list and a risk register.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [
+      "product/program",
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/vertical-slice-definition",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "60169b889ef0cd398c67f77384a6ac16540f6b44e5068730f9921f8aafdc5149",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/vertical-slice-definition/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/vertical-slice-definition/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

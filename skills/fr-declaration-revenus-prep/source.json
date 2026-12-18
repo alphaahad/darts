@@ -1,0 +1,69 @@
+{
+  "id": "fr-declaration-revenus-prep",
+  "name": "French Tax Declaration Prep",
+  "description": "Organise a household's records ahead of the French annual income declaration (déclaration de revenus): income by type, the pre-filled figures to verify, deductible charges and credits to ask about, documents and what is missing. Use to prepare a déclaration, check a pre-filled return, organise papers for impots.gouv.fr or know what to declare as a new resident. Produces an income and documents table, a pre-filled figures check, charges and credits list and questions to confirm on impots.gouv.fr.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/fr-declaration-revenus-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b5cacca9c9aca3158548bacf90b2b4902f7aed41799c3b68b1833bd09842a629",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fr-declaration-revenus-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fr-declaration-revenus-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "folder-structure-designer",
+  "name": "Folder Structure Designer",
+  "description": "Designs a shallow, purpose-first folder structure for a shared drive or project: placement rules per top-level folder, naming and depth constraints, an _inbox convention with a drain cadence, a one-page guide and a freeze-and-drain migration plan for the existing mess.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/folder-structure-designer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "808e87cd236b69a226aa1ef37c1fa9ae05d20f23b785178f3ca07aa1af7f245d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/folder-structure-designer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/folder-structure-designer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

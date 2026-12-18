@@ -1,0 +1,68 @@
+{
+  "id": "clinical-case-summary",
+  "name": "Clinical Case Summary",
+  "description": "Writes a structured clinical case summary or presentation in SBAR, SOAP, standard or narrative form for handover, case report or MDT use, with anonymisation rules and a professional-review warning. Documentation support only.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [
+      "health/nursing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/clinical-case-summary",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8e6a591ccd2d1ae8b2c913701dadab765b0333c58ec6a9ec858482d94f6e9073",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/clinical-case-summary/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/clinical-case-summary/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

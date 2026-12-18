@@ -1,0 +1,69 @@
+{
+  "id": "kr-year-end-tax-settlement",
+  "name": "Korea Year-End Tax Settlement",
+  "description": "Walks a Korean employee through 연말정산: the settlement timeline, which 공제 apply to the situation and what proves each one, the 홈택스 간소화 steps, what the employer cannot settle and must go to 5월 종합소득세 신고 or 경정청구, and a document checklist.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/kr-year-end-tax-settlement",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "6c4b5fa52eb53cd0dfcf77b71c67699bea08e6026824938f4d699936b89c9c36",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/kr-year-end-tax-settlement/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/kr-year-end-tax-settlement/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\solar-breakeven",
+ "content_sha256": "3ef68ef39bf2f6a509275cb40c60221e53be5f12524aa2a88542abacf01f8137",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 62,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:87"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6127,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/solar_breakeven.py",
+   "bytes": 3767,
+   "kind": "code"
+  }
+ ]
+}

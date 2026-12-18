@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\go-to-market",
+ "content_sha256": "d9e4d60987a4fa87f88e05fc31281e881e76abccb8cde542c2b135a4aafe0e37",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:136"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7293,
+   "kind": "text"
+  },
+  {
+   "file": "references/messaging-hierarchy.md",
+   "bytes": 2063,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 11652,
+   "kind": "text"
+  },
+  {
+   "file": "templates/gtm-pack.md",
+   "bytes": 973,
+   "kind": "text"
+  }
+ ]
+}

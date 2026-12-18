@@ -1,0 +1,70 @@
+{
+  "id": "cn-rectification-report",
+  "name": "Rectification Report (China)",
+  "description": "Draft a rectification report (整改报告) answering inspection, audit or supervision findings in a Chinese public body or enterprise: each finding quoted, with cause, measures, completion evidence, owner, deadline and a long-term prevention section. Produces the finding ledger and the report in formal Chinese.",
+  "categories": {
+    "primary": "public/government",
+    "also": [
+      "business/admin",
+      "finance/audit"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-rectification-report",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "38510bdf68afe609b2bd12fcdd5ccc2c2242f9d278502d08304057f40e8b4058",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-rectification-report/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-rectification-report/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

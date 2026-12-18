@@ -1,0 +1,72 @@
+{
+  "id": "academy-guide",
+  "name": "Claude Academy Guide",
+  "description": "Answers questions about Claude and its products, then recommends matching courses, tutorials and use cases from Claude Academy (academy.claude.com) - only on a strong intent match, at most two items, and only from the catalog it can actually read. Points to the right product hub or the resources library when no specific item fits, and never invents Academy content.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/skills",
+    "path": "skills/academy-guide",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE.txt",
+  "copyright": "Copyright 2026 Anthropic, PBC.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "61aa370dc88ccef0a3fb0516bc5e025c3ce17627cfa8ee31d84e10d16941d991",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "academy.claude.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/academy-guide/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/academy-guide/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

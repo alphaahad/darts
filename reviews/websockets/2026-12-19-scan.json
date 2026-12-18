@@ -1,0 +1,100 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\websockets",
+ "content_sha256": "ce1ef1cbab3f095a6c1afe12168c8bde0d40e31419f249738204148474fc92f9",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.zoom.us": [
+   "RUNBOOK.md:67"
+  ],
+  "developers.zoom.us": [
+   "SKILL.md:243",
+   "references/connection.md:434",
+   "references/connection.md:435",
+   "references/events.md:521",
+   "references/events.md:522"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:245"
+  ],
+  "github.com": [
+   "SKILL.md:226"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:40",
+   "SKILL.md:52"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.zoom.com": [
+   "SKILL.md:244"
+  ],
+  "zoom.us": [
+   "RUNBOOK.md:14",
+   "RUNBOOK.md:61",
+   "SKILL.md:75",
+   "references/connection.md:32",
+   "references/connection.md:316"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 249,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for standardized `.env` keys and where to find each value.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2950,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7553,
+   "kind": "text"
+  },
+  {
+   "file": "references/connection.md",
+   "bytes": 10632,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 827,
+   "kind": "text"
+  },
+  {
+   "file": "references/events.md",
+   "bytes": 10793,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 1102,
+   "kind": "text"
+  }
+ ]
+}

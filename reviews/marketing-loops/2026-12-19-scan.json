@@ -1,0 +1,68 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\marketing-loops",
+ "content_sha256": "9f3629d7fd3c15a1a34772eb7fc914381c0212c313787699053a10cbac872b04",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/loop-catalog.md:61",
+   "references/seo-operator.md:88"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9589,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 13639,
+   "kind": "text"
+  },
+  {
+   "file": "references/loop-catalog.md",
+   "bytes": 71158,
+   "kind": "text"
+  },
+  {
+   "file": "references/loop-guardrails.md",
+   "bytes": 4998,
+   "kind": "text"
+  },
+  {
+   "file": "references/loop-orchestration.md",
+   "bytes": 5333,
+   "kind": "text"
+  },
+  {
+   "file": "references/loop-state.md",
+   "bytes": 5868,
+   "kind": "text"
+  },
+  {
+   "file": "references/loop-template.md",
+   "bytes": 5122,
+   "kind": "text"
+  },
+  {
+   "file": "references/outbound-operator.md",
+   "bytes": 5180,
+   "kind": "text"
+  },
+  {
+   "file": "references/seo-operator.md",
+   "bytes": 8377,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "events",
+  "name": "Event Marketing",
+  "description": "Plans, runs, sponsors, speaks at or attends events as a marketing channel: decides which events are worth it, works the before/during/after arc, negotiates sponsorships, designs talks and webinars, and measures cost per qualified meeting instead of badge scans. Ships portfolio, sponsorship-ROI, speaking and webinar-funnel references plus evaluation cases.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "services/events-pro"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/events",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "57d8bc0dd27dc033ec949ef54c14c9c0d0ad3aee958d7d5c871b43c9ec961d14",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/events/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/events/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

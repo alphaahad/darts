@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\ca-tax-return-records-prep",
+ "content_sha256": "df1dce09b31572086b52e44ffb684f1216e8b92888f8babdd337b1b6561891e8",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 83,
+   "detail": "- [ ] Do not tell the user they need not file",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3962,
+   "kind": "text"
+  }
+ ]
+}

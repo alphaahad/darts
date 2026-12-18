@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\the-year-of-firsts",
+ "content_sha256": "1a626daf8bea82334f86193e7342cc058eb1f77536ced4a5ac2b204e61c05968",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 51,
+   "detail": "- [ ] Gives keep/change/skip permission for each, guilt-free",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5007,
+   "kind": "text"
+  }
+ ]
+}

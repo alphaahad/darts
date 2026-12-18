@@ -1,0 +1,46 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\content-repurposer",
+ "content_sha256": "b9684d5aac2cd7010945d61f4c2c8dffc23fd6b9e25475fbb30c5785f91f3691",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:42",
+   "references/worked-example.md:79"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:83"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5633,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-native-translation.md",
+   "bytes": 2339,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 9028,
+   "kind": "text"
+  },
+  {
+   "file": "templates/repurpose-plan.md",
+   "bytes": 970,
+   "kind": "text"
+  }
+ ]
+}

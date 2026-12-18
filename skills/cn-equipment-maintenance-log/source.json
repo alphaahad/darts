@@ -1,0 +1,69 @@
+{
+  "id": "cn-equipment-maintenance-log",
+  "name": "Equipment Maintenance Log (China)",
+  "description": "Set up a daily equipment check sheet and maintenance log for a Chinese workshop (设备点检表与保养记录): what the operator checks each shift, what counts as abnormal, who to call, and a record of faults and repairs. Use when asked 帮我做设备点检表, 设备保养记录怎么写, 日常点检内容, or set up operator maintenance. Produces a check sheet for one machine, an abnormality response table, a maintenance plan outline to confirm against the maker's manual and a fault record.",
+  "categories": {
+    "primary": "industry/manufacturing",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-equipment-maintenance-log",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9f64dabbba57ced44d7b79771ea69078c3ebf1f13882da44202cac0271acae82",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-equipment-maintenance-log/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-equipment-maintenance-log/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

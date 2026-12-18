@@ -1,0 +1,69 @@
+{
+  "id": "caregiver-coordination",
+  "name": "Caregiver Coordination",
+  "description": "Organises care for an aging or ill family member across helpers: the care map of needs and coverage, a rotation with named backups and escalation rules, the information binder outline and a family-meeting agenda that prevents the one-sibling-does-everything spiral.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "health/health-admin"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/caregiver-coordination",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4ba4c5f18169796237a2b12071c6ad325375d7883b4d19c1963faf7443b227b3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/caregiver-coordination/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/caregiver-coordination/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "bookkeeping-categorization",
+  "name": "Bookkeeping Categorization",
+  "description": "Sets up a practical chart of accounts and categorisation rules for a business: a category table with examples, if-this-then-that rules covering the edge cases that cause messy books (transfers, owner's draws, refunds, mixed personal use), a monthly clean-books routine and watch-outs. Not tax or accounting advice.",
+  "categories": {
+    "primary": "finance/accounting",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/bookkeeping-categorization",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b8fbbceac1bc26fe17b27ab4921e98604afcd20960e2cea1fb8ff2fbf58b1ca5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/bookkeeping-categorization/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bookkeeping-categorization/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

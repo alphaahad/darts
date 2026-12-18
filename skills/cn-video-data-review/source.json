@@ -1,0 +1,69 @@
+{
+  "id": "cn-video-data-review",
+  "name": "Short-Video Data Review (Chinese)",
+  "description": "Reviews a Chinese short-video account's recent posts from supplied figures: per-video completion, engagement and follower conversion with the working shown, what the best and worst have in common, hypotheses each with a test, and a two-week experiment plan.",
+  "categories": {
+    "primary": "media/creators",
+    "also": [
+      "marketing/social"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-video-data-review",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1549ea179c327ec951ad27c5ed9090731e72de2babff078f3ba3985bf23a4264",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-video-data-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-video-data-review/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\tos-decoder",
+ "content_sha256": "e46d1f486a932985d14376d666f4a1715b9850f781e9819d7d0001a1cc695843",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:83"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5221,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 3698,
+   "kind": "text"
+  }
+ ]
+}

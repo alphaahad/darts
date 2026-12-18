@@ -1,0 +1,51 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\assumption-mapper",
+ "content_sha256": "9e00946e52c2e52ff3756e1e54d052b58cb7f1a07f097f2293cb54277083e56c",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:119"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/worked-example.md",
+   "line": 25,
+   "detail": "- **Rate-data coverage (Feasibility, C2/I5).** The PRD's only evidence is GridFlow's marketing claim. A vendor's \"80%+ coverage\" is measured against *all* US ut",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8420,
+   "kind": "text"
+  },
+  {
+   "file": "references/cheap-tests.md",
+   "bytes": 2177,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6925,
+   "kind": "text"
+  },
+  {
+   "file": "templates/assumption-board.md",
+   "bytes": 927,
+   "kind": "text"
+  }
+ ]
+}

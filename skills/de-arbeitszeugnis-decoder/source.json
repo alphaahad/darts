@@ -1,0 +1,70 @@
+{
+  "id": "de-arbeitszeugnis-decoder",
+  "name": "Arbeitszeugnis Decoder (Germany)",
+  "description": "Decodes a German Arbeitszeugnis sentence by sentence into implied grades, checks the expected structure and closing formula, flags omissions and warning phrases, suggests truthful replacement wording and drafts a courteous German correction request. Explains customary conventions; not legal advice.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/de-arbeitszeugnis-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c2a20b2bfea1929dcf3222d587b9f9ae9b64c31f0bc50d23fe986f65950f77e1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/de-arbeitszeugnis-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/de-arbeitszeugnis-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

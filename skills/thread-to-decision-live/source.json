@@ -1,0 +1,72 @@
+{
+  "id": "thread-to-decision-live",
+  "name": "Thread to Decision (Live)",
+  "description": "Reads a real Slack thread through the connector and logs the decision to a Notion decision-log database: the decision as a choice, its rationale, who decided, owners and dated next steps, open questions, and a permalink to the source thread. Flags ambiguity back to the user instead of inventing a decision.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/thread-to-decision-live",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ff7fd63d52f49ba9999832c062345e9da116e53fdb068a1a77dd4feed333653c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "slack.com",
+      "notion.so"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/thread-to-decision-live/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/thread-to-decision-live/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

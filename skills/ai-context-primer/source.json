@@ -1,0 +1,69 @@
+{
+  "id": "ai-context-primer",
+  "name": "AI Context Primer",
+  "description": "Build the context an AI needs to do a task well - background, constraints, examples and format - as a reusable primer block, so the first answer is close instead of generic.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ai-context-primer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "74cb63f73b53f6a8f31c8c79613f30933a63afa2af682fdaf8a1df02723580a6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ai-context-primer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ai-context-primer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

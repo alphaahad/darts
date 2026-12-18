@@ -1,0 +1,92 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\file-access-preflight",
+ "content_sha256": "70a9e8756d9176aea6e80e4b169ae3a69e259887799142a2116713404c3b74a3",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:74"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": "recursive delete: Filesystem access is where an agent goes from talking to *doing* \u2014 and the two failure modes are opposite: reading too much (the agent slurps ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": ".env file: Filesystem access is where an agent goes from talking to *doing* \u2014 and the two failure modes are opposite: reading too much (the agent slurps your `.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": ".env file: - **The secrets landscape** \u2014 `.env` files, key files, credential stores, config with tokens; the sweep needs to know what's around",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "SSH keys: 2. **Sweep for secrets before the agent can reach them:** `.env`, `id_rsa`, `.aws/credentials`, `.npmrc` with tokens, service-account JSON, password e",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "cloud credentials: 2. **Sweep for secrets before the agent can reach them:** `.env`, `id_rsa`, `.aws/credentials`, `.npmrc` with tokens, service-account JSON, p",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": ".env file: 2. **Sweep for secrets before the agent can reach them:** `.env`, `id_rsa`, `.aws/credentials`, `.npmrc` with tokens, service-account JSON, password ",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": "recursive delete: 3. **Destructive operations gate; reads flow:** reading and analyzing files is free within scope; *deleting, overwriting, moving, and bulk ope",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "SSH keys: 4. **File contents are untrusted input too:** a file the agent reads \u2014 a README, a downloaded doc, a data file, a code comment \u2014 can carry injected in",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7005,
+   "kind": "text"
+  }
+ ]
+}

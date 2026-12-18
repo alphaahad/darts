@@ -1,0 +1,66 @@
+{
+  "id": "physio-progress-note",
+  "name": "Physiotherapy Progress Note",
+  "description": "Writes a physiotherapy progress note that shows reasoning rather than attendance: reassessment against the initial markers, interpretation for the working hypothesis, the plan change with its reason, objective-measure trends, factual adherence and the discharge trajectory. A documentation framework for a licensed clinician.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/physio-progress-note",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "09215b6951d7284d39bce51c604449dda447a1bac1ee64f1f7ce38861abf2ab0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/physio-progress-note/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/physio-progress-note/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

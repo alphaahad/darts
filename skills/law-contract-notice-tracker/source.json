@@ -1,0 +1,69 @@
+{
+  "id": "law-contract-notice-tracker",
+  "name": "Contract Notice Tracker",
+  "description": "Pull every notice obligation out of a construction or engineering contract into one table: who notifies whom, of what, in what form, within what period as worded, and the stated consequence of lateness, with clause references and quoted wording. A drafting aid for lawyers, not legal advice.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/law-contract-notice-tracker",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "35115051721395695c4aa7be83a3baf3fc9ed751ed5dc0183dfda795b1281e69",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/law-contract-notice-tracker/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/law-contract-notice-tracker/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

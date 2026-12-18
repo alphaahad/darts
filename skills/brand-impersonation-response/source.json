@@ -1,0 +1,70 @@
+{
+  "id": "brand-impersonation-response",
+  "name": "Brand Impersonation Response",
+  "description": "Runs the response to brand or executive impersonation - deepfaked leaders, cloned support lines, fake apps, spoofed domains - with a verification-and-evidence protocol, takedowns sequenced by harm-per-hour through IP and trademark channels, proportional communications per audience, and a hardening plan including the internal voice-deepfake callback rule. Use when a deepfake circulates, customers report a fake product or channel, or a playbook is wanted before it happens.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "marketing/pr-comms",
+      "marketing/brand"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/brand-impersonation-response",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "16ef3ff5f137d99fe1abd8924ac127cde1f3ac2cca37d2859e692d2b196740ef",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/brand-impersonation-response/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/brand-impersonation-response/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

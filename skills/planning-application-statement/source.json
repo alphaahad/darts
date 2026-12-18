@@ -1,0 +1,70 @@
+{
+  "id": "planning-application-statement",
+  "name": "Planning Application Statement",
+  "description": "Writes the design and access statement supporting a planning application: site and context analysis, design evolution with rejected options, a policy-by-policy compliance table, access and amenity assessment, pre-empted objections, and the consultation record. Supporting-document drafting only, not planning or legal advice.",
+  "categories": {
+    "primary": "built/architecture",
+    "also": [
+      "public/government"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/planning-application-statement",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b0be5a77680a16fe8c0b0b144d005c75025d385af8e1f1c76d251ae86f569ebf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/planning-application-statement/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/planning-application-statement/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

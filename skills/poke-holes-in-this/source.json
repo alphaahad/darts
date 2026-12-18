@@ -1,0 +1,71 @@
+{
+  "id": "poke-holes-in-this",
+  "name": "Poke Holes In This",
+  "description": "Gives only the weaknesses in something you made - no praise padding - ranked by severity, each with the consequence and a concrete fix. Works on a draft, plan, argument, design or code when you want the honest second read. Ends with the single highest-leverage fix.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [
+      "media/editing"
+    ],
+    "audience": [
+      "everyone",
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/poke-holes-in-this",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2f458047bf83cca811c52e67a3f731019a7ecac6291d2fe3c3434eba840a06b0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/poke-holes-in-this/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/poke-holes-in-this/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

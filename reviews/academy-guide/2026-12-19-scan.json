@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\academy-guide",
+ "content_sha256": "61aa370dc88ccef0a3fb0516bc5e025c3ce17627cfa8ee31d84e10d16941d991",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "academy.claude.com": [
+   "SKILL.md:30",
+   "SKILL.md:40",
+   "SKILL.md:41",
+   "SKILL.md:42",
+   "SKILL.md:43"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7755,
+   "kind": "text"
+  }
+ ]
+}

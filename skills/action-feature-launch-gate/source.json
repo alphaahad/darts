@@ -1,0 +1,70 @@
+{
+  "id": "action-feature-launch-gate",
+  "name": "Action Feature Launch Gate",
+  "description": "The pre-ship gate for features where software takes real-world actions for a user (sends, pays, books, deletes, posts): an evidence-based gate table covering approvals, limits, undo, logging, abuse and a tested kill switch, plus blockers, a staged rollout with stop conditions and rollback steps.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "product/pm",
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/action-feature-launch-gate",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "966ec8150a66bcdc31c95075a13ced415ed43e7efacae08dc51a907d65e02535",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/action-feature-launch-gate/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/action-feature-launch-gate/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

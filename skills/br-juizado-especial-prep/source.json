@@ -1,0 +1,72 @@
+{
+  "id": "br-juizado-especial-prep",
+  "name": "BR Juizado Especial Prep",
+  "description": "Prepares a claim for Brazil's Juizado Especial Cível (small claims): the facts in order, numbered requests with amounts, an evidence index, a plain-Portuguese statement of claim with an English version, and conciliation-hearing preparation. Points to the court to confirm limits and procedure. General information, not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "legal/litigation",
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/br-juizado-especial-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5c27b103a61c93f0f8160db3e7d26c8ad3fd41f10dfa33bbcc3e583b6461abab",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/br-juizado-especial-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/br-juizado-especial-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

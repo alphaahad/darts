@@ -1,0 +1,69 @@
+{
+  "id": "product-marketing",
+  "name": "Product Marketing Context",
+  "description": "Create or update the product marketing context document (.agents/product-marketing.md): product overview, audience, personas, pain points, competitive landscape, differentiation, objections, switching dynamics, customer language, brand values and voice, proof points and goals.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "also": [
+      "marketing/brand"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/product-marketing",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "293df0eade4ba89eab10060be75b2ad8ff823f9c80bdc4f345d7ccba562b3c42",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/product-marketing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/product-marketing/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "hire-or-pass",
+  "name": "Hire or Pass",
+  "description": "Turns a hiring debrief into a typed decision - hire, hire at a different level, get more signal, or pass - from per-competency evidence only, with probabilities, confidence and, when holding, the exact next test. Decision support: a person owns the hire.",
+  "categories": {
+    "primary": "people/recruiting",
+    "also": [
+      "people/managers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/hire-or-pass",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a7cd88856d7a3a02659e0a98786a0810bc86fb6b2fe6179597b15acbfce25a3d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/hire-or-pass/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hire-or-pass/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

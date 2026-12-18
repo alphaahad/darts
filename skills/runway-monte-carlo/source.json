@@ -1,0 +1,72 @@
+{
+  "id": "runway-monte-carlo",
+  "name": "Runway Monte Carlo",
+  "description": "Reports cash runway as a distribution rather than one number: a bundled zero-dependency Python simulator draws thousands of burn/revenue paths and returns P10/P50/P90 runway, survival probability, month-by-month death probabilities and an .xlsx with editable assumptions and a live naive-runway formula. Leads with P10 for raise timing and states the model's limits (no fat tails, no seasonality, no fundraise events).",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "business/founder",
+      "data/spreadsheets"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/runway-monte-carlo",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "faec1219cf69597135a657cba4c0acd35759a85fd38b7003ab8a84d20624fbe1",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/runway-monte-carlo/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/runway-monte-carlo/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

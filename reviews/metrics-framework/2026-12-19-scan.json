@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\metrics-framework",
+ "content_sha256": "c4a7814969b58c69219b8e472d973a88a9564e452e0eabaeab04272fe5ab4393",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:138"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8016,
+   "kind": "text"
+  },
+  {
+   "file": "references/metric-tree-craft.md",
+   "bytes": 2256,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 10077,
+   "kind": "text"
+  },
+  {
+   "file": "templates/metric-tree.md",
+   "bytes": 963,
+   "kind": "text"
+  }
+ ]
+}

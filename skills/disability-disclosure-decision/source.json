@@ -1,0 +1,70 @@
+{
+  "id": "disability-disclosure-decision",
+  "name": "Disability Disclosure Decision",
+  "description": "Maps whether, when, how and to whom to disclose a disability or health condition at work: the real benefits and risks weighted to this workplace, the spectrum of partial options (HR only, functional limitation without diagnosis, point of need), timing trade-offs and a tuned script if you choose to. Never pushes disclosure.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "people/managers"
+    ],
+    "audience": [
+      "everyone",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/disability-disclosure-decision",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2de246e6f6d1c03ccfa2d023234396e579612c7a4fedcdca1366da6391ce6576",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/disability-disclosure-decision/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/disability-disclosure-decision/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

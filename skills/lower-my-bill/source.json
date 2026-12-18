@@ -1,0 +1,69 @@
+{
+  "id": "lower-my-bill",
+  "name": "Lower My Bill",
+  "description": "Turns a recurring bill into a negotiation: a ready-to-read call or chat script, the competitor or loyalty leverage that fits your case, a fallback ladder from discount to downgrade to the retention desk, and what to write down so the promised deal sticks.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "everyday/shopping"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/lower-my-bill",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b81858fc09e94c31cac3b1a5c386410dd94337ef9972cb7cc40b44d8f42ba57d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/lower-my-bill/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/lower-my-bill/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

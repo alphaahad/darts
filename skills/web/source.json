@@ -1,0 +1,70 @@
+{
+  "id": "web",
+  "name": "Zoom Virtual Agent Web SDK",
+  "description": "Zoom Virtual Agent SDK for web embeds: campaign or entry-ID chat launch, event-driven controls, user-context updates and CSP-safe deployment. Use when integrating the Zoom campaign SDK into a web page.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/virtual-agent/web",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "b9a439d0e2d864986e46412bcb278af3d41b584eef3beb6849c3a1fb5ad00060",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/web/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/web/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

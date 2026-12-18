@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\tool-permission-review",
+ "content_sha256": "e294f311f162cff8ba7d97b4aa1f231aa1ef3e2b1a7a2ca3c6ec0062dff7a1c6",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:77"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": ".env file: 3. **The dangerous combinations \u2014 the non-obvious risk:** capabilities safe alone become exploits together. *Read-secrets + any-network* = exfiltrati",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6579,
+   "kind": "text"
+  }
+ ]
+}

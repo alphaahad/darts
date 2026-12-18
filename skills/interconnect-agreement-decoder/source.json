@@ -1,0 +1,69 @@
+{
+  "id": "interconnect-agreement-decoder",
+  "name": "Interconnect Agreement Decoder",
+  "description": "Decode a roaming, interconnect or wholesale access agreement into plain language for commercial and operations teams: services, rates and changes, volume commitments, quality and fault obligations, billing and disputes, and termination. Produces a term-by-term decode with clause references, an obligations calendar and questions for legal.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/interconnect-agreement-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "af4d783a272b92e744765ee0ef33cfc555d6d684ea60d26a604cb475abe32e52",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/interconnect-agreement-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/interconnect-agreement-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\qbr-deck",
+ "content_sha256": "d1abf9c6ddfb1022ec7e2e52cbc27804020afd6b1f07060ac77261cb1aa52915",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:253"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11194,
+   "kind": "text"
+  },
+  {
+   "file": "references/value-narrative.md",
+   "bytes": 2176,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 11811,
+   "kind": "text"
+  },
+  {
+   "file": "templates/qbr-outline.md",
+   "bytes": 976,
+   "kind": "text"
+  }
+ ]
+}

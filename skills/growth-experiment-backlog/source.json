@@ -1,0 +1,69 @@
+{
+  "id": "growth-experiment-backlog",
+  "name": "Growth Experiment Backlog",
+  "description": "Builds and prioritises a growth experiment backlog: each experiment as a hypothesis with the metric it moves, an ICE/PXL score, the minimum test design and a definition of done, plus the cadence to run it. Use when asked to plan growth experiments, prioritise growth ideas or set up a test backlog.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "product/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/growth-experiment-backlog",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "dc9d1ddebbc206dbc8ffdcd5b5537976681add8641b9c340a7abcb722f001363",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/growth-experiment-backlog/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/growth-experiment-backlog/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

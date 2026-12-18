@@ -1,0 +1,69 @@
+{
+  "id": "boundary-setting-scripts",
+  "name": "Boundary-Setting Scripts",
+  "description": "Turns a vague frustration into a specific boundary, with the words to state it warmly and firmly (no over-explaining or apologising it away), responses to pushback and guilt-tripping, a consequence to follow through on, and a tone calibrated to the relationship.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [
+      "everyday/family"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/boundary-setting-scripts",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d5cbf05a876cd1e842138edc8e83c11b186f148bd7071d51da21b68feb9af380",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/boundary-setting-scripts/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/boundary-setting-scripts/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

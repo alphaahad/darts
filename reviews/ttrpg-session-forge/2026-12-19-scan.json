@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\ttrpg-session-forge",
+ "content_sha256": "360466bb52f7bd9c02313b5a920b0e114aebb3681145fc75a2e4fdac8ce026ce",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:122"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 106,
+   "detail": "- [ ] Do not skip safety tools for new tables because \"it's just friends\" \u2014",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5977,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "milestone-party-brief",
+  "name": "Milestone Party Brief",
+  "description": "Turns a milestone - birthday, anniversary, graduation, retirement - into a one-page party brief with guest list, feel, venue, budget split, run of show and an owner for each job.",
+  "categories": {
+    "primary": "everyday/events",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/milestone-party-brief",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "f866ade68203bbf2b1dbf5436dd4ed626d5e4365317633650686bec98ba3fb97",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/milestone-party-brief/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

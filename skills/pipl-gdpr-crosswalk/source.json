@@ -1,0 +1,69 @@
+{
+  "id": "pipl-gdpr-crosswalk",
+  "name": "PIPL and GDPR Crosswalk",
+  "description": "Compares China's PIPL with the EU GDPR for a specific data flow: a requirement crosswalk, the cross-border transfer path in each direction, a prioritised gap list and questions for counsel. Not legal advice.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/pipl-gdpr-crosswalk",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b843273fe6fe4956e46e91f233ee6ea4568624c001d9545d9fdeb6dfe256650f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pipl-gdpr-crosswalk/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pipl-gdpr-crosswalk/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

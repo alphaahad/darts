@@ -1,0 +1,69 @@
+{
+  "id": "uk-school-admission-appeal",
+  "name": "UK School Admission Appeal",
+  "description": "Prepare a UK school admission appeal around the two things panels weigh: whether the admission arrangements were applied correctly, and why this school meets this child's needs. Produces a written statement, evidence table, hearing script with likely questions, and process points to confirm.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/uk-school-admission-appeal",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4069de885a3b2d39130675417cd8d27ab641bcecca2b8862868c0c5320697272",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/uk-school-admission-appeal/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/uk-school-admission-appeal/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

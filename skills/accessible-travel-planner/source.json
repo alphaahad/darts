@@ -1,0 +1,70 @@
+{
+  "id": "accessible-travel-planner",
+  "name": "Accessible Travel Planner",
+  "description": "Plans a trip that works with a disability or access need: the specific questions to verify each leg and stay against the traveller's needs in writing, assistance bookings with deadlines and references, equipment and medication protection, pacing for the real energy budget, and scripts for the predictable failures. Use when planning an accessible trip, travelling with a wheelchair or booking assistance. It cannot certify a provider's access and says so.",
+  "categories": {
+    "primary": "everyday/travel",
+    "also": [
+      "everyday/health-fitness"
+    ],
+    "audience": [
+      "everyone",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/accessible-travel-planner",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "43b54fe16b4a86b106eac96f6c067f605765f23dd14b76a04e31f946c7404270",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/accessible-travel-planner/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/accessible-travel-planner/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

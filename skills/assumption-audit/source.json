@@ -1,0 +1,70 @@
+{
+  "id": "assumption-audit",
+  "name": "Assumption Audit",
+  "description": "Surface the hidden assumptions a plan or belief rests on, rank them by how load-bearing each is, flip the critical ones to show what happens if they are wrong, and name the cheapest way to test the riskiest one.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "product/pm",
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/assumption-audit",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5c6c40d20f3e4e915388148a03ca8e96bd1e56ef922ffb1fd73359a1445c99aa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/assumption-audit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/assumption-audit/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "law-particular-conditions-comparison",
+  "name": "Particular Conditions Comparison",
+  "description": "Compare a contract's particular conditions against the standard-form general conditions you supply, clause by clause: what was deleted, added or reworded, which party each change favours and which changes touch time, money, risk or notices. Use when asked what did they change from the standard form or 专用条款改了什么. Produces a comparison table quoting old and new wording, a ranked list of the changes that matter and a one-page summary in English and Chinese.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/law-particular-conditions-comparison",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "70b0372913aa371d459c2a8e38645e737c22d362b97dbcf695a9569683903032",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/law-particular-conditions-comparison/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/law-particular-conditions-comparison/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

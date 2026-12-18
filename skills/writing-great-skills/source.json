@@ -1,0 +1,72 @@
+{
+  "id": "writing-great-skills",
+  "name": "Writing Great Skills",
+  "description": "Author or improve an Agent Skill (SKILL.md) that an AI reliably triggers and executes: a sharp description with real trigger phrases, a concrete output contract, quality checks and anti-patterns. Use when asked to write a skill, create or review a SKILL.md, or contribute to a skills library. Produces a complete SKILL.md plus a short rationale for the key choices.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "media/technical-writing",
+      "education/instructional-design"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "create",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/writing-great-skills",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1f628ae0ebf146ec499d4ba544f7bd395240af7f3636df65691c57eb56e54e9d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/writing-great-skills/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/writing-great-skills/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\insurance-policy-decoder",
+ "content_sha256": "717860ae915ddbb09bc81c821ef60b547395e3f350eba8c726587de9463dcbf5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:81"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5989,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 4879,
+   "kind": "text"
+  }
+ ]
+}

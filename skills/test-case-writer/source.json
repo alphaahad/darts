@@ -1,0 +1,69 @@
+{
+  "id": "test-case-writer",
+  "name": "Test Case Writer",
+  "description": "Turns a requirement or user story into executable test cases: preconditions, numbered steps, test data and one verifiable expected result per case, covering happy path, boundary/edge and negative cases, prioritised, with a coverage note mapping cases back to acceptance criteria.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/test-case-writer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7c3d9be742e0c39e626a38fc52fc82e0d74b568d081c07e4012064c124dc312c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/test-case-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/test-case-writer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

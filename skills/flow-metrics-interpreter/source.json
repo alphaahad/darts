@@ -1,0 +1,69 @@
+{
+  "id": "flow-metrics-interpreter",
+  "name": "Flow Metrics Interpreter",
+  "description": "Read a team's flow metrics - cycle time, throughput, WIP, aging work - and say what they mean: the health read per metric, the likely bottleneck, 2-3 concrete process experiments to try, and the gaming trap to avoid.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/flow-metrics-interpreter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4f9c510ed23ea0fa8eed7410404a29630c6138a79faa4b99229f76bf9a84accd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/flow-metrics-interpreter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/flow-metrics-interpreter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

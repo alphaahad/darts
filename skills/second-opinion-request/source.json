@@ -1,0 +1,67 @@
+{
+  "id": "second-opinion-request",
+  "name": "Second Opinion Request",
+  "description": "Plans a medical second opinion without damaging the first relationship: an honest warranted-or-not check, scripts for raising it with the current doctor, the records package a consultant needs (images and slides, not just reports), and a framework for weighing two opinions that disagree. Organises the process; the medicine stays with the physicians.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/second-opinion-request",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "aae0058a928a459ec9ed4e79f7dc5a6a76b8d157796c2ec3c8315b399d834e06",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/second-opinion-request/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/second-opinion-request/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

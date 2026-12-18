@@ -1,0 +1,71 @@
+{
+  "id": "code-explainer",
+  "name": "Code Explainer",
+  "description": "Explains what a piece of code does in plain English at the depth the reader needs: a one-line summary, a step-by-step walkthrough that explains why, the non-obvious parts (side effects, complexity, assumptions) and any bugs or smells spotted, with fixes.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "education/students"
+    ],
+    "audience": [
+      "everyone",
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/code-explainer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8540df94b419e44f8b8d4f2f82d6da423b764edad6d8c85c9bac03cd09a8db7b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/code-explainer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/code-explainer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

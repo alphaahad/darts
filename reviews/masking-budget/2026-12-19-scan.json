@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\masking-budget",
+ "content_sha256": "f1e2ec48bd1dbff5bd0fcd18d199f94da0aa9f412934601b9bb974a543fb3701",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:120"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 96,
+   "detail": "- [ ] Do not tell the user to \"just be authentic\" \u2014 unmasking is a safety-and-cost",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6256,
+   "kind": "text"
+  }
+ ]
+}

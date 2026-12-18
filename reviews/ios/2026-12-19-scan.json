@@ -1,0 +1,55 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\ios",
+ "content_sha256": "90804a352ef8f6c05b73898e0a80124b7d8b67cd14eca6368e5f0b113f30766c",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "SKILL.md:16",
+   "references/ios-reference-map.md:5",
+   "references/ios-reference-map.md:6",
+   "references/ios-reference-map.md:7",
+   "references/ios-reference-map.md:8"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1404,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/webview-lifecycle.md",
+   "bytes": 451,
+   "kind": "text"
+  },
+  {
+   "file": "examples/js-bridge-patterns.md",
+   "bytes": 936,
+   "kind": "text"
+  },
+  {
+   "file": "references/ios-reference-map.md",
+   "bytes": 641,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 583,
+   "kind": "text"
+  }
+ ]
+}

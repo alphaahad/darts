@@ -1,0 +1,69 @@
+{
+  "id": "home-contractor-quote-decoder",
+  "name": "Home Contractor Quote Decoder",
+  "description": "Decode a home renovation or repair quote — allowances that aren't prices, exclusions that become change orders, payment schedules that shift risk, and what a comparable-bids check should cover. Use when someone asks 'is this contractor quote fair', 'decode this renovation bid', 'what should be in a contractor contract', or 'why do these bids differ'. Produces a section-by-section decode, the allowance and exclusion audit, payment-schedule risk, and the questions that make bids comparable.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [
+      "built/construction"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/home-contractor-quote-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "424ffaadcb4ec5cb94c9966326e469ad6c64feb06d92ed0df0a7b7f6cc3bdc68",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/home-contractor-quote-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/home-contractor-quote-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

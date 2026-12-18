@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\runway-monte-carlo",
+ "content_sha256": "38e6ad1727d80bd4e8603bc14bab8c7632adbe3a2ff082d69834303b453e48c5",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 159,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:58"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/runway_sim.py:53",
+   "scripts/runway_sim.py:56",
+   "scripts/runway_sim.py:57",
+   "scripts/runway_sim.py:61",
+   "scripts/runway_sim.py:62"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4046,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/runway_sim.py",
+   "bytes": 8971,
+   "kind": "code"
+  }
+ ]
+}

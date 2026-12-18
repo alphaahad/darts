@@ -1,0 +1,69 @@
+{
+  "id": "offline-sync-behaviour-spec",
+  "name": "Offline Sync Behaviour Spec",
+  "description": "Specify offline behaviour and sync for an app: what works without a connection, how local changes queue, conflict resolution per data type, the UI state for each state, and the failure cases to test. Produces a capability table, conflict rules, queue behaviour, UI states and a test matrix.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/offline-sync-behaviour-spec",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "217e8dd377c79f49594ea450fc617de4b09715f6e2514699088d211695f37e87",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/offline-sync-behaviour-spec/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/offline-sync-behaviour-spec/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

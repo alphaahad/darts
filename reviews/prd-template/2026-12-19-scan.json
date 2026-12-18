@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\prd-template",
+ "content_sha256": "5bd18463ac7ac7ac5c0613107caaf29fe2038407131ffae03d6d2a3fb77f4928",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11949,
+   "kind": "text"
+  },
+  {
+   "file": "references/success-metrics-guide.md",
+   "bytes": 2868,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 13107,
+   "kind": "text"
+  },
+  {
+   "file": "templates/prd-skeleton.md",
+   "bytes": 2220,
+   "kind": "text"
+  }
+ ]
+}

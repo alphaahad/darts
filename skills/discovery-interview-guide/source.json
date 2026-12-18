@@ -1,0 +1,69 @@
+{
+  "id": "discovery-interview-guide",
+  "name": "Discovery Interview Guide",
+  "description": "Builds a user discovery interview guide that surfaces real problems instead of validating the idea: a behavioural screener with a disqualifier, a 60-minute guide anchored to past events, a per-session synthesis template with intensity and surprise fields, and pattern detection gated at five or more interviews. Ships question-craft references, a guide skeleton and a self-scoring rubric.",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/discovery-interview-guide",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ec08274e5f92e8ef4f610def946387d2b6e5e1c95cb2a3cdf29dc1048ade39d9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/discovery-interview-guide/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/discovery-interview-guide/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,172 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\pyzotero",
+ "content_sha256": "7d57809294359ff122c0cc641a3fb42425e432b24a330f13d7c2f9d18bf0cd30",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.semanticscholar.org": [
+   "references/mcp.md:105",
+   "references/mcp.md:124",
+   "references/mcp.md:124"
+  ],
+  "api.zotero.org": [
+   "references/read-api.md:144",
+   "references/saved-searches.md:55"
+  ],
+  "arxiv.org": [
+   "SKILL.md:153",
+   "SKILL.md:155"
+  ],
+  "doi.org": [
+   "SKILL.md:151"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:156"
+  ],
+  "github.com": [
+   "references/cli.md:121",
+   "references/error-handling.md:79",
+   "references/exports.md:78",
+   "references/write-api.md:145"
+  ],
+  "modelcontextprotocol.io": [
+   "references/mcp.md:3"
+  ],
+  "pypi.org": [
+   "SKILL.md:31"
+  ],
+  "pyzotero.readthedocs.io": [
+   "SKILL.md:31",
+   "SKILL.md:86",
+   "references/authentication.md:131",
+   "references/cli.md:121",
+   "references/mcp.md:124"
+  ],
+  "www.zotero.org": [
+   "SKILL.md:29",
+   "SKILL.md:31",
+   "SKILL.md:35",
+   "SKILL.md:37",
+   "references/authentication.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 40,
+   "detail": ".env file: Store credentials in environment variables or a `.env` file:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication.md",
+   "line": 3,
+   "detail": ".env file: > **Security:** Never hardcode API keys in source code or commit them to version control. Use environment variables or a `.env` file scoped to `ZOTER",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication.md",
+   "line": 17,
+   "detail": ".env file: Store in `.env` or export in shell:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication.md",
+   "line": 25,
+   "detail": ".env file: For `.env` loading, install `python-dotenv` (`uv add python-dotenv`). It does not come with Pyzotero. Load in Python:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8023,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication.md",
+   "bytes": 5247,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli.md",
+   "bytes": 3833,
+   "kind": "text"
+  },
+  {
+   "file": "references/collections.md",
+   "bytes": 3938,
+   "kind": "text"
+  },
+  {
+   "file": "references/error-handling.md",
+   "bytes": 3995,
+   "kind": "text"
+  },
+  {
+   "file": "references/exports.md",
+   "bytes": 4004,
+   "kind": "text"
+  },
+  {
+   "file": "references/files-attachments.md",
+   "bytes": 4453,
+   "kind": "text"
+  },
+  {
+   "file": "references/full-text.md",
+   "bytes": 2472,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp.md",
+   "bytes": 6294,
+   "kind": "text"
+  },
+  {
+   "file": "references/pagination.md",
+   "bytes": 2481,
+   "kind": "text"
+  },
+  {
+   "file": "references/read-api.md",
+   "bytes": 4399,
+   "kind": "text"
+  },
+  {
+   "file": "references/saved-searches.md",
+   "bytes": 3713,
+   "kind": "text"
+  },
+  {
+   "file": "references/search-params.md",
+   "bytes": 3772,
+   "kind": "text"
+  },
+  {
+   "file": "references/tags.md",
+   "bytes": 2674,
+   "kind": "text"
+  },
+  {
+   "file": "references/write-api.md",
+   "bytes": 5699,
+   "kind": "text"
+  }
+ ]
+}

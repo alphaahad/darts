@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\sports-scores",
+ "content_sha256": "ff02460b05f82ce0485b0d5043e3433943253d2455097b63bbfdf06e7bdd23ed",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:67"
+  ],
+  "site.api.espn.com": [
+   "SKILL.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4530,
+   "kind": "text"
+  }
+ ]
+}

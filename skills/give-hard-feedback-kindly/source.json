@@ -1,0 +1,68 @@
+{
+  "id": "give-hard-feedback-kindly",
+  "name": "Give Hard Feedback Kindly",
+  "description": "Prepare difficult feedback that lands and helps: pin the specific behaviour and its concrete impact, structure it direct and kind without a burying compliment sandwich, draft the opening and exact words, invite the other person's side, and agree a path forward.",
+  "categories": {
+    "primary": "people/managers",
+    "also": [
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/give-hard-feedback-kindly",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a56f8bef7a20cb6e3b8416db0f6d39484bc2c4242d4206be20249e76d8ccc8b9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/give-hard-feedback-kindly/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/give-hard-feedback-kindly/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

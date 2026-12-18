@@ -1,0 +1,69 @@
+{
+  "id": "hk-salaries-tax-return-prep",
+  "name": "Hong Kong Salaries Tax Return Prep",
+  "description": "Organises records for the Hong Kong salaries tax return (BIR60): income by employer checked against IR56B, deductions and allowances as questions with evidence, joint assessment comparison, missing documents and questions for the 稅務局. Not legal, tax or immigration advice.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/hk-salaries-tax-return-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "73c11835f74c728ada0f452083ac16d5a087f854984d805656da4c3cb01d73da",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/hk-salaries-tax-return-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hk-salaries-tax-return-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

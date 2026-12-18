@@ -1,0 +1,71 @@
+{
+  "id": "br-holerite-decoder",
+  "name": "Brazilian Payslip (Holerite) Decoder",
+  "description": "Explain a Brazilian payslip (holerite or contracheque) line by line: salary, additions, INSS and IRRF deductions, FGTS deposited, benefits and net pay, checked against the contract and last month, with Portuguese terms translated. Use when asked to explain my holerite or why my salário líquido changed. Produces a line-by-line table, an arithmetic check, queries to raise and a message to RH in Portuguese with English version.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/money",
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/br-holerite-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e5232dbbff7573bbafc495fbebd645278ba51d3c28bb1e905576251ff3034f3e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/br-holerite-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/br-holerite-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

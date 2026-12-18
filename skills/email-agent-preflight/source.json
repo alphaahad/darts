@@ -1,0 +1,71 @@
+{
+  "id": "email-agent-preflight",
+  "name": "Email Agent Preflight",
+  "description": "Runs the pre-flight checklist before an agent touches an inbox: the read/draft/send permission tier, injection defences for untrusted email bodies, the no-bypass send gate, autonomous-send limits (allowlist, rate cap, content constraints) and the kill-switch with an audit trail.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/ml-ai",
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/email-agent-preflight",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ea7318bdb2afb8b882e58b50b781618a4e9889479127d66c636b9013131f4fc5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/email-agent-preflight/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/email-agent-preflight/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

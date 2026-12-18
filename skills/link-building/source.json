@@ -1,0 +1,69 @@
+{
+  "id": "link-building",
+  "name": "Link Building",
+  "description": "Earns backlinks and third-party mentions that lift rankings and AI citations: first checks links are actually the bottleneck, then picks tactics by effort and quality (unlinked mentions, partner pages, best-X lists, resource pages, broken links, guest posts), qualifies prospects, drafts outreach for approval, and states Google's link-spam rules and risks plainly on paid placements. Ships outreach and risk-policy references.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/link-building",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "3509d14fa68a883f6a7a4519236c0f685d238cfcedc26b27abdf8f7716798190",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/link-building/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/link-building/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

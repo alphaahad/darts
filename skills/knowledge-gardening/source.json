@@ -1,0 +1,68 @@
+{
+  "id": "knowledge-gardening",
+  "name": "Knowledge Gardening",
+  "description": "Keeps a team knowledge base alive instead of letting it rot: a rotating gardener role with a weekly half-hour routine, rot signals (stale pages, orphans, duplicates, contradictions) and their standard fixes, capture funnels from repeated answers and decisions, and pruning that keeps search useful.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/knowledge-gardening",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f04f7d3d6bda010db0e0b899b4001a7780f55832042b067f60c72a74a1784d96",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/knowledge-gardening/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/knowledge-gardening/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "cn-chuhai-compliance-questions",
+  "name": "Going-Global Compliance Questions (China)",
+  "description": "Assemble the compliance question list a Chinese company should take to advisers before entering an overseas market (出海合规问题清单): product, data, tax, employment, advertising and outbound-investment matters, each framed as a question with who should answer it. Use when asked 出海要注意哪些合规问题 or 海外合规清单. Produces a question list by area, the adviser for each, documents to gather and a risk-ranked order of work.",
+  "categories": {
+    "primary": "legal/compliance",
+    "also": [
+      "business/strategy",
+      "business/small-business"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-chuhai-compliance-questions",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "087237b9c1d69dcfb2b9ac79244e6dd56aad06484822c06e324be14b6c1a5236",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-chuhai-compliance-questions/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-chuhai-compliance-questions/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

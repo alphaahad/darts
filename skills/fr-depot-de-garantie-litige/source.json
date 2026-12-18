@@ -1,0 +1,70 @@
+{
+  "id": "fr-depot-de-garantie-litige",
+  "name": "Dépôt de Garantie Dispute (France)",
+  "description": "Builds a tenant's or landlord's position in a French deposit dispute: a room-by-room comparison of entry and exit inventories, each deduction checked against its justification, a French letter with an English version, and the escalation route (mise en demeure, conciliation, court). Not legal advice; rules flagged for verification.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "everyday/home"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/fr-depot-de-garantie-litige",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0526edd6b064d433bec82e651d8856d7b356850552fd90aaf05b7c1da1a3a524",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fr-depot-de-garantie-litige/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fr-depot-de-garantie-litige/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "cn-hospital-escort-brief",
+  "name": "Hospital Escort Brief",
+  "description": "Writes a one-page handover brief for whoever accompanies an older person to hospital in China (陪诊交接单): patient summary, visit plan, questions for the doctor, what to record and send back, payment and document handling, and the escort's decision limits.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [
+      "health/nursing"
+    ],
+    "audience": [
+      "everyone",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-hospital-escort-brief",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "92ebd40db419a3dac14c275930e35b063dfb8250d3e66a139bdfe604b9026e90",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-hospital-escort-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-hospital-escort-brief/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

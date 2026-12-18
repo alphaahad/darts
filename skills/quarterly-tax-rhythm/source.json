@@ -1,0 +1,70 @@
+{
+  "id": "quarterly-tax-rhythm",
+  "name": "Quarterly Tax Rhythm",
+  "description": "Sets up the tax rhythm self-employment requires: a set-aside percentage from day one with its safety-margin logic, a quarterly check-in calendar, a five-minute-a-week records system, deduction capture, and a handoff to a local tax professional.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/quarterly-tax-rhythm",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0cd0bde2f8079732cd33bc9a9fe6160126e70ba40fcc06a85bfc2ae9121a4d89",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/quarterly-tax-rhythm/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/quarterly-tax-rhythm/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

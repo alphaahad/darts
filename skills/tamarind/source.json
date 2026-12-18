@@ -1,0 +1,79 @@
+{
+  "id": "tamarind",
+  "name": "Tamarind Bio",
+  "description": "Runs open-source molecular design and structural biology tools on the Tamarind Bio platform via its REST API or MCP server: AlphaFold/Boltz/Chai/ESMFold prediction, RFdiffusion/ProteinMPNN design, docking, affinity, MSA and MD. Requires TAMARIND_API_KEY.",
+  "categories": {
+    "primary": "health/life-sciences",
+    "also": [
+      "science-eng/lab",
+      "science-eng/chemical"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/tamarind",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "13dd77ed8c9c93571d4cea99019e2512a23e1b1b94c1d0f8d9e026f7ea99e246",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "app.tamarind.bio",
+      "mcp.tamarind.bio"
+    ],
+    "credentials": [
+      "TAMARIND_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tamarind/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tamarind/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

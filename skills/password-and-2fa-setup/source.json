@@ -1,0 +1,68 @@
+{
+  "id": "password-and-2fa-setup",
+  "name": "Password & 2FA Setup",
+  "description": "Set up a sustainable password and two-factor baseline: secure email first, adopt a password manager with a strong master password, add the strongest available 2FA to the accounts that matter, store backup codes, and roll out in a realistic order instead of an abandoned overhaul.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/password-and-2fa-setup",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "81b0ceacfa3d91dbf190d79bf81b54a83906d555a25afe1817efedbe11824eed",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/password-and-2fa-setup/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/password-and-2fa-setup/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

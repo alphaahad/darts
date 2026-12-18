@@ -1,0 +1,70 @@
+{
+  "id": "client-offboarding",
+  "name": "Client Offboarding",
+  "description": "Wraps up a client project properly: a closeout checklist (deliverables, access and file transfer, final invoice, documentation), a warm handoff message, the testimonial, referral and repeat-work asks made at peak goodwill, a graceful exit for an ongoing relationship, a stay-in-touch plan and support boundaries that stop unpaid drag.",
+  "categories": {
+    "primary": "sales/success",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/client-offboarding",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2948660e84f6962c28d42a3b836cbd69336a519334be5e74aadaa768423cc4b6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/client-offboarding/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/client-offboarding/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

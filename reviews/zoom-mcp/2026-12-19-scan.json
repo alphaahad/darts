@@ -1,0 +1,142 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\zoom-mcp",
+ "content_sha256": "9b2355de0fa2dbd03a7ff1e10e44b113c738cbf9358034125acd32f31cd89ca5",
+ "files": 15,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "devforum.zoom.us": [
+   "RUNBOOK.md:64"
+  ],
+  "marketplace.zoom.us": [
+   "concepts/oauth-setup.md:11"
+  ],
+  "mcp-us.zoom.us": [
+   "SKILL.md:123",
+   "SKILL.md:124",
+   "concepts/mcp-architecture.md:14",
+   "concepts/mcp-architecture.md:15",
+   "concepts/mcp-architecture.md:21"
+  ],
+  "mcp.zoom.us": [
+   "SKILL.md:130",
+   "SKILL.md:131",
+   "references/tools.md:9",
+   "troubleshooting/common-errors.md:96"
+  ],
+  "modelcontextprotocol.io": [
+   "RUNBOOK.md:66"
+  ],
+  "support.zoom.com": [
+   "RUNBOOK.md:65"
+  ],
+  "us05whiteboard.zoom.us": [
+   "whiteboard/SKILL.md:59",
+   "whiteboard/references/authentication-and-identifiers.md:46"
+  ],
+  "webhook.site": [
+   "concepts/oauth-setup.md:67"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "your-subdomain.ngrok.app": [
+   "concepts/oauth-setup.md:49"
+  ],
+  "zoom.us": [
+   "concepts/oauth-setup.md:116",
+   "concepts/oauth-setup.md:122",
+   "concepts/oauth-setup.md:181"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "concepts/oauth-setup.md",
+   "line": 7,
+   "detail": "agent configuration: the bundled connector in [`.mcp.json`](../../../.mcp.json).",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 3784,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9331,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/mcp-architecture.md",
+   "bytes": 2986,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/oauth-setup.md",
+   "bytes": 7848,
+   "kind": "text"
+  },
+  {
+   "file": "examples/create-zoom-doc.md",
+   "bytes": 1236,
+   "kind": "text"
+  },
+  {
+   "file": "examples/meeting-lifecycle.md",
+   "bytes": 1412,
+   "kind": "text"
+  },
+  {
+   "file": "examples/search-and-act.md",
+   "bytes": 1935,
+   "kind": "text"
+  },
+  {
+   "file": "examples/transcript-retrieval.md",
+   "bytes": 2803,
+   "kind": "text"
+  },
+  {
+   "file": "references/error-codes.md",
+   "bytes": 3209,
+   "kind": "text"
+  },
+  {
+   "file": "references/tools.md",
+   "bytes": 5436,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-errors.md",
+   "bytes": 3973,
+   "kind": "text"
+  },
+  {
+   "file": "whiteboard/SKILL.md",
+   "bytes": 3270,
+   "kind": "text"
+  },
+  {
+   "file": "whiteboard/references/authentication-and-identifiers.md",
+   "bytes": 1785,
+   "kind": "text"
+  },
+  {
+   "file": "whiteboard/references/tools.md",
+   "bytes": 1683,
+   "kind": "text"
+  }
+ ]
+}

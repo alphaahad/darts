@@ -1,0 +1,98 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\scribe",
+ "content_sha256": "aa2a644bf339d4d8415978168eeedeeaed780442eb9146485371f29363aa83d5",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.zoom.us": [
+   "examples/batch-webhook-pipeline.md:18",
+   "examples/fast-mode-node.md:38",
+   "examples/fast-mode-node.md:44",
+   "references/api-reference.md:6"
+  ],
+  "developers.zoom.us": [
+   "RUNBOOK.md:82",
+   "RUNBOOK.md:83",
+   "RUNBOOK.md:84",
+   "SKILL.md:26",
+   "SKILL.md:27"
+  ],
+  "example.com": [
+   "examples/batch-webhook-pipeline.md:49"
+  ],
+  "github.com": [
+   "SKILL.md:30",
+   "references/samples-validation.md:4"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 4312,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5940,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/auth-and-processing-modes.md",
+   "bytes": 3235,
+   "kind": "text"
+  },
+  {
+   "file": "examples/batch-webhook-pipeline.md",
+   "bytes": 1593,
+   "kind": "text"
+  },
+  {
+   "file": "examples/fast-mode-node.md",
+   "bytes": 1844,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-reference.md",
+   "bytes": 2688,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 1577,
+   "kind": "text"
+  },
+  {
+   "file": "references/samples-validation.md",
+   "bytes": 2073,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-drift.md",
+   "bytes": 2084,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 3130,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-drift-and-breaks.md",
+   "bytes": 4743,
+   "kind": "text"
+  }
+ ]
+}

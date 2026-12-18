@@ -1,0 +1,70 @@
+{
+  "id": "readonly-mcp-wrapper",
+  "name": "Read-Only MCP Wrapper",
+  "description": "Generate a read-only MCP server over a folder of Markdown or JSON files: stdio JSON-RPC server code from a tested template with path-escape protection, three read-only tools, a client config snippet and a test script.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/readonly-mcp-wrapper",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c4ef1571f20da3fe65ea15e877c6b9592e0921131a0fc048565ac87b08196ec2",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "node"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/readonly-mcp-wrapper/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/readonly-mcp-wrapper/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

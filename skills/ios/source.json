@@ -1,0 +1,71 @@
+{
+  "id": "ios",
+  "name": "Zoom Virtual Agent for iOS",
+  "description": "Integrate the Zoom Virtual Agent campaign SDK in a WKWebView on iOS: inject runtime context with user scripts, register message handlers for exit, common and support-handoff events, and route URLs through the navigation delegate.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/virtual-agent/ios",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "fd598ec69b2761919dc0489738844f60f87f1069f9996f8671101e2a4eb41750",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ios/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ios/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

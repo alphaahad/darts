@@ -1,0 +1,68 @@
+{
+  "id": "api-docs-writer",
+  "name": "API Docs Writer",
+  "description": "Turns a raw API spec, endpoint description or Postman collection into developer-facing reference docs: parameters, request/response examples, error codes with fixes and runnable code samples.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/api-docs-writer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4a61aa2cbd07c22e68cd8ab675117471bcf33db878343fd483f26666aa5bad16",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/api-docs-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/api-docs-writer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

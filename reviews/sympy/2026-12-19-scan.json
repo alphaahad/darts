@@ -1,0 +1,99 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\sympy",
+ "content_sha256": "f1440aedbffe4aed432b6bb35f84ecf670059f63a3289f8d0551fb1330fbc1ea",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:403",
+   "SKILL.md:405"
+  ],
+  "docs.sympy.org": [
+   "SKILL.md:388",
+   "SKILL.md:389",
+   "SKILL.md:390",
+   "references/code-generation-printing.md:630",
+   "references/review.md:52"
+  ],
+  "doi.org": [
+   "SKILL.md:401"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:406"
+  ],
+  "github.com": [
+   "SKILL.md:4",
+   "SKILL.md:391",
+   "references/review.md:53",
+   "references/review.md:71"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "package install (check pinning): uv pip install \"sympy==1.14.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "package install (check pinning): uv pip install numpy scipy matplotlib",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13293,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced-topics.md",
+   "bytes": 14192,
+   "kind": "text"
+  },
+  {
+   "file": "references/code-generation-printing.md",
+   "bytes": 15244,
+   "kind": "text"
+  },
+  {
+   "file": "references/core-capabilities.md",
+   "bytes": 9601,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_capabilities.md",
+   "bytes": 5239,
+   "kind": "text"
+  },
+  {
+   "file": "references/matrices-linear-algebra.md",
+   "bytes": 10493,
+   "kind": "text"
+  },
+  {
+   "file": "references/physics-mechanics.md",
+   "bytes": 15004,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6041,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "late-invoice-escalation",
+  "name": "Late Invoice Escalation",
+  "description": "Runs a graduated collection ladder for overdue invoices: a read of the situation (disorganised, cash-crunched, disputing or ghosting), dated rungs with send-ready wording, the work-stop decision point, final-demand options and prevention terms (deposits, milestones, late fees, stop-work clause) for the next agreement.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "finance/accounting"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/late-invoice-escalation",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "10cee77823c5716980716afdd6739afe81bb333ed71b83b596d27b54d8c7b387",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/late-invoice-escalation/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/late-invoice-escalation/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

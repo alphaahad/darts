@@ -1,0 +1,327 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\zoom-apps-sdk",
+ "content_sha256": "6bfb8ea7c6c4f9f7c5aec50a0b202138ef4222838b6afd21d77b31928faec738",
+ "files": 25,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "abc123.ngrok.io": [
+   "examples/quick-start.md:233",
+   "examples/quick-start.md:236",
+   "examples/quick-start.md:248",
+   "examples/quick-start.md:249"
+  ],
+  "api.zoom.us": [
+   "concepts/architecture.md:130",
+   "examples/breakout-rooms.md:86",
+   "examples/quick-start.md:119",
+   "references/oauth.md:86",
+   "references/oauth.md:171"
+  ],
+  "appssdk.zoom.us": [
+   "SKILL.md:34",
+   "SKILL.md:131",
+   "SKILL.md:442",
+   "examples/quick-start.md:150",
+   "references/apis.md:273"
+  ],
+  "developers.zoom.us": [
+   "SKILL.md:33",
+   "SKILL.md:441",
+   "concepts/architecture.md:220",
+   "concepts/architecture.md:221",
+   "concepts/architecture.md:222"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:444"
+  ],
+  "example.com": [
+   "references/apis.md:141"
+  ],
+  "github.com": [
+   "SKILL.md:383",
+   "SKILL.md:384",
+   "SKILL.md:385",
+   "SKILL.md:386",
+   "SKILL.md:387"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:86",
+   "SKILL.md:192",
+   "examples/quick-start.md:244",
+   "troubleshooting/debugging.md:30"
+  ],
+  "myapp.ngrok.io": [
+   "troubleshooting/debugging.md:26"
+  ],
+  "ngrok.com": [
+   "troubleshooting/debugging.md:10",
+   "troubleshooting/debugging.md:150"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.npmjs.com": [
+   "SKILL.md:35",
+   "SKILL.md:443",
+   "references/zmail-sdk.md:213",
+   "troubleshooting/migration.md:105"
+  ],
+  "xxxxx.ngrok.io": [
+   "examples/quick-start.md:37",
+   "troubleshooting/debugging.md:15",
+   "troubleshooting/debugging.md:21",
+   "troubleshooting/debugging.md:22",
+   "troubleshooting/debugging.md:23"
+  ],
+  "your-server.com": [
+   "examples/collaborate-mode.md:42"
+  ],
+  "zoom.us": [
+   "SKILL.md:327",
+   "concepts/architecture.md:67",
+   "examples/in-client-oauth.md:116",
+   "examples/in-client-oauth.md:159",
+   "examples/quick-start.md:81"
+  ],
+  "zoomgov.com": [
+   "SKILL.md:327"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 98,
+   "detail": "package install (check pinning): npm install @zoom/appssdk",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "examples/quick-start.md",
+   "line": 32,
+   "detail": ".env file: ### .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "examples/quick-start.md",
+   "line": 228,
+   "detail": "package install (check pinning): npm install",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "examples/quick-start.md",
+   "line": 235,
+   "detail": ".env file: # 4. Update .env with ngrok URL",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "examples/quick-start.md",
+   "line": 246,
+   "detail": ".env file: 1. **App Credentials**: Copy Client ID and Secret to `.env`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/zmail-sdk.md",
+   "line": 118,
+   "detail": "package install (check pinning): npm install @zoom/appssdk",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "troubleshooting/debugging.md",
+   "line": 98,
+   "detail": ".env file: Use `.env` file with `dotenv`:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "troubleshooting/debugging.md",
+   "line": 101,
+   "detail": ".env file: # .env (never commit this file)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "troubleshooting/debugging.md",
+   "line": 115,
+   "detail": ".env file: Add `.env` to `.gitignore`:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "troubleshooting/debugging.md",
+   "line": 117,
+   "detail": ".env file: .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "troubleshooting/debugging.md",
+   "line": 118,
+   "detail": ".env file: .env.local",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "troubleshooting/migration.md",
+   "line": 95,
+   "detail": "package install (check pinning): - [ ] Run `npm install`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 3412,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 25876,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture.md",
+   "bytes": 7864,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/meeting-sdk-vs-zoom-apps.md",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/running-contexts.md",
+   "bytes": 5745,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/security.md",
+   "bytes": 5486,
+   "kind": "text"
+  },
+  {
+   "file": "examples/app-communication.md",
+   "bytes": 3724,
+   "kind": "text"
+  },
+  {
+   "file": "examples/breakout-rooms.md",
+   "bytes": 3313,
+   "kind": "text"
+  },
+  {
+   "file": "examples/collaborate-mode.md",
+   "bytes": 4185,
+   "kind": "text"
+  },
+  {
+   "file": "examples/guest-mode.md",
+   "bytes": 3585,
+   "kind": "text"
+  },
+  {
+   "file": "examples/in-client-oauth.md",
+   "bytes": 6272,
+   "kind": "text"
+  },
+  {
+   "file": "examples/layers-camera.md",
+   "bytes": 5818,
+   "kind": "text"
+  },
+  {
+   "file": "examples/layers-immersive.md",
+   "bytes": 8041,
+   "kind": "text"
+  },
+  {
+   "file": "examples/quick-start.md",
+   "bytes": 7445,
+   "kind": "text"
+  },
+  {
+   "file": "references/apis.md",
+   "bytes": 5417,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 1108,
+   "kind": "text"
+  },
+  {
+   "file": "references/events.md",
+   "bytes": 3904,
+   "kind": "text"
+  },
+  {
+   "file": "references/layers-api.md",
+   "bytes": 16129,
+   "kind": "text"
+  },
+  {
+   "file": "references/oauth.md",
+   "bytes": 5418,
+   "kind": "text"
+  },
+  {
+   "file": "references/zmail-sdk.md",
+   "bytes": 5616,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 4376,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/debugging.md",
+   "bytes": 3626,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/forum-top-questions.md",
+   "bytes": 1086,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/migration.md",
+   "bytes": 3030,
+   "kind": "text"
+  }
+ ]
+}

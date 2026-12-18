@@ -1,0 +1,66 @@
+{
+  "id": "returner-cv",
+  "name": "Returner CV",
+  "description": "Writes a CV for someone returning to work after a career break: the gap stated honestly in one plain line, recent evidence brought forward, a short spoken interview answer with no apology in it, and returnship routes worth checking.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/returner-cv",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ddce96ae2af61b4fea4af4f7281203deafd62bcf3ec788026cdfa496ba52dfb9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/returner-cv/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/returner-cv/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

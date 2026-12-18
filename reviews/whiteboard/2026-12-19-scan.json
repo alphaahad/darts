@@ -1,0 +1,49 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\whiteboard",
+ "content_sha256": "143ccad65c69e016362b5a026793cb44e47cecd3175e566ce12fde6c1987a80d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mcp-us.zoom.us": [
+   "SKILL.md:27",
+   "SKILL.md:28",
+   "references/authentication-and-identifiers.md:3",
+   "references/authentication-and-identifiers.md:4",
+   "references/tools.md:3"
+  ],
+  "us05whiteboard.zoom.us": [
+   "SKILL.md:59",
+   "references/authentication-and-identifiers.md:46"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3270,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication-and-identifiers.md",
+   "bytes": 1785,
+   "kind": "text"
+  },
+  {
+   "file": "references/tools.md",
+   "bytes": 1683,
+   "kind": "text"
+  }
+ ]
+}

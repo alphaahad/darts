@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\disability-insurance-decoder",
+ "content_sha256": "24b58652c64a27e808ea66754e58c26e90d8f606c4b5e211207539c2d7c1b373",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:81"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5999,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 5338,
+   "kind": "text"
+  }
+ ]
+}

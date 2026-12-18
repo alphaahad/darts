@@ -1,0 +1,67 @@
+{
+  "id": "birdwatching-log",
+  "name": "Birdwatching Log",
+  "description": "Gets a beginner birding from where they are: likely species for the region and season, the field marks and calls that separate look-alikes, realistic gear and timing, a simple life-list format, and a live ID app to confirm any specific sighting.",
+  "categories": {
+    "primary": "everyday/hobbies",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/birdwatching-log",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "dbb524bd98aaf4ae784fc27b55604afbb00afb6a3724047ed119aff69260ee27",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/birdwatching-log/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/birdwatching-log/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

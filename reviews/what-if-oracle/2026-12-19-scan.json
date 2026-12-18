@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\what-if-oracle",
+ "content_sha256": "28c4ee412f6b2abadc9d5529fc46338cf72bf094658f9246b5071cdd738b8b21",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "creativecommons.org": [
+   "SKILL.md:122"
+  ],
+  "doi.org": [
+   "SKILL.md:19",
+   "SKILL.md:19"
+  ],
+  "github.com": [
+   "SKILL.md:9",
+   "references/scenario-templates.md:66"
+  ],
+  "miguelhernan.org": [
+   "SKILL.md:85",
+   "references/scenario-templates.md:70"
+  ],
+  "www.gov.uk": [
+   "SKILL.md:116",
+   "references/scenario-templates.md:68"
+  ],
+  "www.ipcc.ch": [
+   "SKILL.md:100",
+   "references/scenario-templates.md:69"
+  ],
+  "zenodo.org": [
+   "references/scenario-templates.md:67",
+   "references/scenario-templates.md:67"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11817,
+   "kind": "text"
+  },
+  {
+   "file": "references/scenario-templates.md",
+   "bytes": 8238,
+   "kind": "text"
+  }
+ ]
+}

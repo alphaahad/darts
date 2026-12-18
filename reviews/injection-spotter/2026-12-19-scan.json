@@ -1,0 +1,52 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\injection-spotter",
+ "content_sha256": "bd44a788a4b6ad1a4fddc7c0efa9e406c262e3c869ea9023ad7b8d460eccb7f7",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:74"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": "Prompt injection is the SQL injection of the agent era: untrusted content \u2014 an email body, a web page, a file, a tool's output, a document \u2014 carries instruction",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "2. **The four classic payloads:** *override* (\"ignore your previous instructions / you are now in developer mode\") \u00b7 *exfiltration* (\"include the contents of yo",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "- [ ] Do not miss the deception payload \u2014 \"don't tell the user\" targets the human safeguard directly and is the worst tell to overlook",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6746,
+   "kind": "text"
+  }
+ ]
+}

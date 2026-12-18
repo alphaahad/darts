@@ -1,0 +1,70 @@
+{
+  "id": "difficult-conversation",
+  "name": "Difficult Conversation",
+  "description": "Prepares a difficult conversation as a brief instead of a script: the real goal (with the ego-goal named), the other side's likely story, an opening line built from facts plus impact, the 2-3 key points separating observation from judgement, a table of likely reactions and calm responses, and a concrete close. Stays responsive rather than over-rehearsed.",
+  "categories": {
+    "primary": "people/managers",
+    "also": [
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/difficult-conversation",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7622dd739ddc844169e6e06e040bd0654339a7f8d8ac82587f5a2d8e75111a80",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/difficult-conversation/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/difficult-conversation/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

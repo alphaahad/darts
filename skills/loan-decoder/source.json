@@ -1,0 +1,69 @@
+{
+  "id": "loan-decoder",
+  "name": "Loan Decoder",
+  "description": "Decodes a personal, auto or mortgage loan offer into what it really costs: total cost of the loan, APR versus advertised rate, ranked red flags such as prepayment penalties and junk fees, variable-rate reset exposure, and the three questions that most change the deal.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/loan-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c72f581303fb0aee101417c9b534f3d0cec75419ee1a9bd3ba6b00e259c32eeb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/loan-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/loan-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

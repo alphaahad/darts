@@ -1,0 +1,69 @@
+{
+  "id": "local-listing-profile-copy",
+  "name": "Local Listing Profile Copy",
+  "description": "Writes a local business's listing or profile copy from its real services and credentials: short and long descriptions, a services table, service area, six customer Q&As, a photo shot list, and what must be left out because it cannot be proven.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/local-listing-profile-copy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "f0a7a16635bbebdeb2db98c575616145ec723e2227b845996d95d271a86e9112",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/local-listing-profile-copy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/local-listing-profile-copy/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

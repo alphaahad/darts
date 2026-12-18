@@ -1,0 +1,69 @@
+{
+  "id": "decision-premortem",
+  "name": "Decision Premortem",
+  "description": "Runs a structured premortem on a decision before it is made - imagine it has failed, find why - and turns the causes into mitigations, early-warning signals and kill criteria.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/decision-premortem",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "8f04f321111b3f667ab24da9336b0b9d3ef91fe4a107d561d34963b6d675c07c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/decision-premortem/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

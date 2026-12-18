@@ -1,0 +1,68 @@
+{
+  "id": "lab-deviation-record",
+  "name": "Lab Deviation Record",
+  "description": "Document a lab deviation, out-of-specification result or unexpected event: what happened against what was required, immediate containment, an impact assessment on samples and data, a cause and action proposal for the quality lead.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "health/life-sciences"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/lab-deviation-record",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4c7c770f3f95e5dba4b7c42095d0ebd9fe72db8e55eef677f06171931705649c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/lab-deviation-record/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/lab-deviation-record/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

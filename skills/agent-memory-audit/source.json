@@ -1,0 +1,67 @@
+{
+  "id": "agent-memory-audit",
+  "name": "Agent Memory Audit",
+  "description": "Audits what a hosted AI agent has stored about you and the people you mention: a sorted inventory with keep/correct/delete/never-store decisions, entries about other people listed by person, the exact requests to send, and a five-line standing rule for what must not be stored.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/agent-memory-audit",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "85ccf0daea9a590338ba6927d4b5d953185bb484124ac71accfd5cfadfd1cf71",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/agent-memory-audit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/agent-memory-audit/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

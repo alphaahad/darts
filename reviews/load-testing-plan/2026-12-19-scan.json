@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\load-testing-plan",
+ "content_sha256": "6fd198d4f5f2813c8fffabf61d426f089c7cc238b13ddbd9141d5de776ae7310",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dl.k6.io": [
+   "SKILL.md:383",
+   "SKILL.md:384"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:449"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 383,
+   "detail": "privilege elevation: curl -s https://dl.k6.io/key.gpg | sudo apt-key add -",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 384,
+   "detail": "privilege elevation: echo \"deb https://dl.k6.io/deb stable main\" | sudo tee /etc/apt/sources.list.d/k6.list",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 385,
+   "detail": "privilege elevation: sudo apt-get update && sudo apt-get install k6",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16570,
+   "kind": "text"
+  }
+ ]
+}

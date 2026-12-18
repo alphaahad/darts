@@ -1,0 +1,69 @@
+{
+  "id": "prd-template",
+  "name": "PRD Template",
+  "description": "Creates a Product Requirements Document from a proven PM template: a problem statement locked before solutions, a baselined success metric, user stories with acceptance criteria, prioritised functional and non-functional requirements, technical considerations, phases, open questions and a skeleton template.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "product/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skill-releases/prd-template/1.0.0",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "423bd519a1ae13ccc455bfbc242558a167bc19bac9e105b5d61c0f136ef5f0dc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prd-template/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prd-template/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

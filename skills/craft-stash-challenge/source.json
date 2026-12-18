@@ -1,0 +1,69 @@
+{
+  "id": "craft-stash-challenge",
+  "name": "Craft Stash Challenge",
+  "description": "Turns a pile of craft supplies into a short ladder of projects - warm-up, main make and stretch piece - chosen to use what the person already owns, with time estimates and only the genuine gaps on a shopping list.",
+  "categories": {
+    "primary": "everyday/hobbies",
+    "also": [],
+    "audience": [
+      "everyone",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/craft-stash-challenge",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "f92af6d5168dd7811951976bf2f459ec2e444b6b61584bf3ebacad9cff2dad6c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/craft-stash-challenge/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

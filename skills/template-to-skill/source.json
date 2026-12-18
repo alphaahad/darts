@@ -1,0 +1,70 @@
+{
+  "id": "template-to-skill",
+  "name": "Template to Skill",
+  "description": "Turns a company's document template plus one or two good filled-in examples into a skill that writes documents in the house style: a complete SKILL.md with the company's sections and rules, the unwritten rules found in the examples, test inputs and open questions.",
+  "categories": {
+    "primary": "product/ops",
+    "also": [
+      "product/pm",
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/template-to-skill",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "08ab6880d5f54df5233ded713eba8fdb78b3f30aaa56b3ce1c62574a35e7777c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/template-to-skill/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/template-to-skill/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

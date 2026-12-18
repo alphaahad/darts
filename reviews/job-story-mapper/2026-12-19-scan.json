@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\job-story-mapper",
+ "content_sha256": "ec3df9ac1f4c2c6f50ae5134f99fb3d5fc6b90c5c5ba89966cff26b3eccc907c",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:165"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8255,
+   "kind": "text"
+  },
+  {
+   "file": "references/situation-mining.md",
+   "bytes": 2236,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 9833,
+   "kind": "text"
+  },
+  {
+   "file": "templates/job-story-canvas.md",
+   "bytes": 926,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "long-distance-relationship-plan",
+  "name": "Long-Distance Relationship Plan",
+  "description": "Build a plan for a long-distance relationship: a sustainable communication rhythm across schedules and time zones, shared experiences, a realistic visit and cost plan, ways to handle jealousy and loneliness, and the end-goal conversation.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "everyday/health-fitness"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/long-distance-relationship-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ad27cff1c92408986f7275f015bcd54beffa56fa73440c7732be75103f9f6a9c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/long-distance-relationship-plan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/long-distance-relationship-plan/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

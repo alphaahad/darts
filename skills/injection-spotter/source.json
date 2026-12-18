@@ -1,0 +1,70 @@
+{
+  "id": "injection-spotter",
+  "name": "Injection Spotter",
+  "description": "Checks untrusted content for prompt injection before an agent acts on it: a verdict (present, suspicious or clean) with quoted tells, the payload type, the channel pattern, goal-drift against the agent's real task, and a safe-handling protocol that treats the content as data and refuses injected commands wholesale.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/injection-spotter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "30704d531802273cbb1cce042074946b3446057d40857e7b837f87727797edaa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/injection-spotter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/injection-spotter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

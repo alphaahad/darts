@@ -1,0 +1,71 @@
+{
+  "id": "expense-policy",
+  "name": "Expense Policy",
+  "description": "Writes a clear company expense and reimbursement policy: principles, a category table with limits and approvers, exclusions, approval thresholds, the step-by-step submission process with deadlines, reimbursement timing, travel specifics and misuse consequences. Use when asked for an expense, reimbursement or travel-and-expense policy. All amounts are labelled placeholders to set, and tax treatment is flagged for finance to confirm - not tax or legal advice.",
+  "categories": {
+    "primary": "finance/accounting",
+    "also": [
+      "business/admin",
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/expense-policy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4d96c033598ce36607cadb7458561749adbd272bbd817f0d8a7209be937b080d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/expense-policy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/expense-policy/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

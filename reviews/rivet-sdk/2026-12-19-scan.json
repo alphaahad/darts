@@ -1,0 +1,132 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\rivet-sdk",
+ "content_sha256": "8c2e36361df7c28e35b7ceac58e201e3d62fa75dab7169c1d05b18c5c1f5f840",
+ "files": 14,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:63",
+   "RUNBOOK.md:64",
+   "SKILL.md:29",
+   "SKILL.md:30",
+   "references/rivet-reference-map.md:5"
+  ],
+  "github.com": [
+   "SKILL.md:34",
+   "SKILL.md:35",
+   "SKILL.md:36",
+   "SKILL.md:37",
+   "references/rivet-reference-map.md:38"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "zoom.github.io": [
+   "RUNBOOK.md:65",
+   "SKILL.md:31",
+   "references/rivet-reference-map.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 95,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for standardized `.env` keys and where to find each value.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: Standardized `.env` keys for Rivet-based integrations.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 33,
+   "detail": ".env file: ## Example `.env`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2739,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4604,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture-and-lifecycle.md",
+   "bytes": 3416,
+   "kind": "text"
+  },
+  {
+   "file": "examples/getting-started-pattern.md",
+   "bytes": 1291,
+   "kind": "text"
+  },
+  {
+   "file": "examples/multi-client-pattern.md",
+   "bytes": 1779,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 2217,
+   "kind": "text"
+  },
+  {
+   "file": "references/rivet-reference-map.md",
+   "bytes": 1136,
+   "kind": "text"
+  },
+  {
+   "file": "references/samples-validation.md",
+   "bytes": 1712,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-map.md",
+   "bytes": 893,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-compatibility.md",
+   "bytes": 1178,
+   "kind": "text"
+  },
+  {
+   "file": "rivet-sdk.md",
+   "bytes": 614,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 2026,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 1471,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\oauth",
+ "content_sha256": "cb92edd70df3520e810397eb03ecd7c6a3794f85d5d0ce9bbd040ac87787f843",
+ "files": 23,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.zoom.us": [
+   "RUNBOOK.md:80",
+   "SKILL.md:133",
+   "SKILL.md:191",
+   "SKILL.md:276",
+   "SKILL.md:341"
+  ],
+  "datatracker.ietf.org": [
+   "concepts/oauth-flows.md:513",
+   "concepts/oauth-flows.md:516",
+   "concepts/oauth-flows.md:519",
+   "concepts/pkce.md:407"
+  ],
+  "developers.zoom.us": [
+   "SKILL.md:529",
+   "SKILL.md:544",
+   "SKILL.md:618",
+   "SKILL.md:619",
+   "SKILL.md:620"
+  ],
+  "devforum.zoom.us": [
+   "references/classic-scopes.md:6264"
+  ],
+  "example.com": [
+   "SKILL.md:168"
+  ],
+  "explore.zoom.us": [
+   "references/classic-scopes.md:6268",
+   "references/classic-scopes.md:6269"
+  ],
+  "github.com": [
+   "examples/device-flow.md:6",
+   "examples/device-flow.md:7",
+   "examples/device-flow.md:8",
+   "examples/device-flow.md:9",
+   "examples/pkce-implementation.md:6"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:44",
+   "concepts/scopes-architecture.md:127"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.youtube.com": [
+   "references/classic-scopes.md:6263"
+  ],
+  "zoom.us": [
+   "RUNBOOK.md:22",
+   "RUNBOOK.md:23",
+   "RUNBOOK.md:68",
+   "RUNBOOK.md:74",
+   "SKILL.md:119"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 614,
+   "detail": ".env file: README or `.env.example`, not in this shared skill.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 901,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for standardized `.env` keys and where to find each value.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "concepts/pkce.md",
+   "line": 128,
+   "detail": "browser or OS credential store: // - iOS: Keychain",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "concepts/pkce.md",
+   "line": 325,
+   "detail": "browser or OS credential store: // Store verifier in Keychain",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "concepts/pkce.md",
+   "line": 326,
+   "detail": "browser or OS credential store: KeychainWrapper.standard.set(verifier, forKey: \"pkce_verifier\")",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "concepts/token-lifecycle.md",
+   "line": 451,
+   "detail": "privilege elevation: sudo ntpdate -s time.nist.gov",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "examples/s2s-oauth-redis.md",
+   "line": 22,
+   "detail": "package install (check pinning): npm install express redis axios query-string dotenv",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "examples/s2s-oauth-redis.md",
+   "line": 217,
+   "detail": ".env file: # .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "examples/s2s-oauth-redis.md",
+   "line": 265,
+   "detail": "package install (check pinning): RUN npm install",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 3381,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 32976,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/oauth-flows.md",
+   "bytes": 22724,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/pkce.md",
+   "bytes": 14170,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/scopes-architecture.md",
+   "bytes": 6906,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/state-parameter.md",
+   "bytes": 8313,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/token-lifecycle.md",
+   "bytes": 15507,
+   "kind": "text"
+  },
+  {
+   "file": "examples/device-flow.md",
+   "bytes": 371,
+   "kind": "text"
+  },
+  {
+   "file": "examples/pkce-implementation.md",
+   "bytes": 379,
+   "kind": "text"
+  },
+  {
+   "file": "examples/s2s-oauth-basic.md",
+   "bytes": 375,
+   "kind": "text"
+  },
+  {
+   "file": "examples/s2s-oauth-redis.md",
+   "bytes": 6778,
+   "kind": "text"
+  },
+  {
+   "file": "examples/token-refresh.md",
+   "bytes": 373,
+   "kind": "text"
+  },
+  {
+   "file": "examples/user-oauth-basic.md",
+   "bytes": 376,
+   "kind": "text"
+  },
+  {
+   "file": "examples/user-oauth-mysql.md",
+   "bytes": 376,
+   "kind": "text"
+  },
+  {
+   "file": "references/classic-scopes.md",
+   "bytes": 371007,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 863,
+   "kind": "text"
+  },
+  {
+   "file": "references/granular-scopes.md",
+   "bytes": 377288,
+   "kind": "text"
+  },
+  {
+   "file": "references/oauth-errors.md",
+   "bytes": 4915,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-errors.md",
+   "bytes": 458,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/redirect-uri-issues.md",
+   "bytes": 229,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/scope-issues.md",
+   "bytes": 222,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/token-issues.md",
+   "bytes": 222,
+   "kind": "text"
+  }
+ ]
+}

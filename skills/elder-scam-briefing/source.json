@@ -1,0 +1,70 @@
+{
+  "id": "elder-scam-briefing",
+  "name": "Elder Scam Briefing",
+  "description": "Protects ageing parents from scams with a dignity-first briefing: the conversation script and family code word, a printable one-pager of the current senior-targeted scam patterns, opt-in household guardrails, and a no-blame response protocol if something already got through.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/elder-scam-briefing",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8952fedc17a8e93c4160adc2765cef947114a0a93725c972e439d42f88c88898",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/elder-scam-briefing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/elder-scam-briefing/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

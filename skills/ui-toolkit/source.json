@@ -1,0 +1,71 @@
+{
+  "id": "ui-toolkit",
+  "name": "Zoom Video SDK UI Toolkit",
+  "description": "Reference for the prebuilt Zoom Video SDK UI Toolkit on web: React integration, server-side JWT generation, component and event API, CDN usage, framework notes, peer-dependency and CSS troubleshooting, and a preflight runbook.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/ui-toolkit",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "3cd00941ed17ac41ef5ef77e3e2df4c406c3655be17a8c9f13e499db36672fe6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ui-toolkit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ui-toolkit/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

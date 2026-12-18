@@ -1,0 +1,70 @@
+{
+  "id": "cn-5s-audit",
+  "name": "5S / 6S Audit",
+  "description": "Design a 5S or 6S audit for a Chinese factory, warehouse or office area: an area-specific scored checklist for 整理/整顿/清扫/清洁/素养/安全, photo evidence rules, results summary and red-tag list, corrective-action tracker, and audit rota, in Chinese.",
+  "categories": {
+    "primary": "industry/quality",
+    "also": [
+      "industry/manufacturing"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-5s-audit",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1c50efc28a0cb8c260be84f3e9f742fc655e79b8358e307b6968b7be199108f6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-5s-audit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-5s-audit/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

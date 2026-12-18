@@ -1,0 +1,67 @@
+{
+  "id": "cn-second-opinion-brief",
+  "name": "Second Opinion Brief",
+  "description": "Assembles a brief for a second medical opinion in China: a one-page case summary, the first opinion as given, the documents and imaging originals to send, specific questions for the second doctor, and a comparison table to fill in after both opinions.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-second-opinion-brief",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a1f579a68d2953346f9be5d4aa158d25e9febfd64eb739cb6fdbeba145892488",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-second-opinion-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-second-opinion-brief/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

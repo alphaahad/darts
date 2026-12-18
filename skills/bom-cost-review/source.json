@@ -1,0 +1,70 @@
+{
+  "id": "bom-cost-review",
+  "name": "BOM Cost Review",
+  "description": "Reviews a bill of materials like a sourcing veteran: cost rollup by commodity, top-10 cost drivers, per-line risk flags (single-source, EOL, NRND, MOQ mismatch, long lead), prioritised cost-down candidates with levers and cut-in points, and tariff or logistics sensitivity. Labels missing data instead of guessing.",
+  "categories": {
+    "primary": "industry/manufacturing",
+    "also": [
+      "business/procurement",
+      "engineering/embedded"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/bom-cost-review",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9fbc8bd38813558575fb1e6a1a30ab662f7659ab8a9c1c90f7a5e4a01027b44c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/bom-cost-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bom-cost-review/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

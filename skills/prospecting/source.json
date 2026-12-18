@@ -1,0 +1,72 @@
+{
+  "id": "prospecting",
+  "name": "Prospecting",
+  "description": "Builds qualified prospect lists for outbound across four motions (SaaS, B2B, local SMB, early-stage demand-signal discovery): ICP definition, multi-source discovery, enrichment waterfalls, email verification, scoring and tiers, compliance guardrails, and a lead sheet with sourced, dated evidence.",
+  "categories": {
+    "primary": "sales/sdr",
+    "also": [
+      "marketing/growth",
+      "sales/revops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/prospecting",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5f695edc22f24c7f2f0ee8032e41917848001aa4df9d167b3846479e22d24c29",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Enrich or validate contacts through third-party data providers, spending credits and revealing business contact data (confirm the cost estimate first)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prospecting/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prospecting/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

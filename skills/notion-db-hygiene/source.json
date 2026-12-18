@@ -1,0 +1,75 @@
+{
+  "id": "notion-db-hygiene",
+  "name": "Notion DB Hygiene",
+  "description": "Clean a real Notion database through the connector: read the schema and rows, find stale entries, missing required fields, duplicates and status drift, show the exact fix plan, and apply it only after confirmation. Archives instead of deleting, keeps the richer duplicate and logs every change. Uses the user's Notion connector.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "product/ops",
+      "business/operations"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/notion-db-hygiene",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a7c3ac3b460cf01cebf4bf4730b3e5cd70ca172324e9322c04e02a353e91de8a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "notion.so"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Archive or merge rows in the user's Notion database (preview shown and explicit confirmation required before any write)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/notion-db-hygiene/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/notion-db-hygiene/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

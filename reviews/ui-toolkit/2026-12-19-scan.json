@@ -1,0 +1,126 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\ui-toolkit",
+ "content_sha256": "3cd00941ed17ac41ef5ef77e3e2df4c406c3655be17a8c9f13e499db36672fe6",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "SKILL.md:19",
+   "SKILL.md:328",
+   "SKILL.md:479",
+   "SKILL.md:485",
+   "SKILL.md:546"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:483",
+   "SKILL.md:545"
+  ],
+  "explore.zoom.us": [
+   "SKILL.md:547"
+  ],
+  "github.com": [
+   "SKILL.md:327",
+   "SKILL.md:329",
+   "SKILL.md:471",
+   "SKILL.md:472",
+   "SKILL.md:473"
+  ],
+  "marketplace.zoom.us": [
+   "SKILL.md:302",
+   "SKILL.md:330",
+   "SKILL.md:482"
+  ],
+  "marketplacefront.zoom.us": [
+   "SKILL.md:20",
+   "SKILL.md:480"
+  ],
+  "sdk.zoom.com": [
+   "SKILL.md:22",
+   "SKILL.md:484"
+  ],
+  "source.zoom.us": [
+   "SKILL.md:266",
+   "SKILL.md:267"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.npmjs.com": [
+   "SKILL.md:21",
+   "SKILL.md:481"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "package install (check pinning): npm install @zoom/videosdk-zoom-ui-toolkit jsrsasign",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 67,
+   "detail": "package install (check pinning): npm install -D @types/jsrsasign",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 362,
+   "detail": "package install (check pinning): - **Installation** - NPM install and React 18 setup (see skill.md)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 555,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for standardized `.env` keys and where to find each value.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 1973,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17750,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 738,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 1224,
+   "kind": "text"
+  }
+ ]
+}

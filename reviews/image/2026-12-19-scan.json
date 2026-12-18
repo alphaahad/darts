@@ -1,0 +1,69 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\image",
+ "content_sha256": "aa122a2566c925406c0a1fd9ce9ee7146d44e3ab25fdd1a7f9c8c2a051e585b4",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "ai.google.dev": [
+   "SKILL.md:64",
+   "SKILL.md:64"
+  ],
+  "developer.ideogram.ai": [
+   "SKILL.md:66"
+  ],
+  "docs.bfl.ai": [
+   "SKILL.md:65",
+   "SKILL.md:65",
+   "references/ai-image-prompting.md:145"
+  ],
+  "docs.midjourney.com": [
+   "SKILL.md:68"
+  ],
+  "github.com": [
+   "SKILL.md:216",
+   "SKILL.md:363"
+  ],
+  "ideogram.ai": [
+   "SKILL.md:66"
+  ],
+  "platform.openai.com": [
+   "SKILL.md:67",
+   "SKILL.md:67",
+   "SKILL.md:72"
+  ],
+  "www.recraft.ai": [
+   "SKILL.md:69"
+  ],
+  "yoursite.com": [
+   "SKILL.md:298",
+   "SKILL.md:310",
+   "SKILL.md:314"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18928,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 7348,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-image-prompting.md",
+   "bytes": 8442,
+   "kind": "text"
+  }
+ ]
+}

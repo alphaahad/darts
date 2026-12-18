@@ -1,0 +1,69 @@
+{
+  "id": "subcontractor-scorecard",
+  "name": "Subcontractor Scorecard",
+  "description": "Scores a subcontractor's performance on a weighted 1-5 anchored scale across schedule, quality, safety, paperwork and change-order behaviour, with evidence per rating and a preferred/approved/conditional/do-not-rebid recommendation. Use when asked to evaluate a sub, build a scorecard, decide whether to rebid or review performance for prequalification. Produces a 0-100 composite, a safety cap rule and usable feedback points.",
+  "categories": {
+    "primary": "built/construction",
+    "also": [
+      "business/procurement"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/subcontractor-scorecard",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a4ab7765a522392c45ea34ded61dde24a49be0394e99c4ec556cd9297ff58a25",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/subcontractor-scorecard/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/subcontractor-scorecard/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

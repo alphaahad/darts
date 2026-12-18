@@ -1,0 +1,69 @@
+{
+  "id": "stitch-design-handoff",
+  "name": "Stitch Design Handoff",
+  "description": "Turns a PRD or feature brief into prompts and a screen plan for AI design generators such as Google Stitch: a screen inventory with states, one prompt per screen with exact content and constraints, a reusable style brief and a review checklist for generated output.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/graphic"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/stitch-design-handoff",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "180015706b85b9d29d9b6bb6ae58d55b3e452ff2f324e81fe28587202e89edbe",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/stitch-design-handoff/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/stitch-design-handoff/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

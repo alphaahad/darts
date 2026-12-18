@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\claim-denial-decoder",
+ "content_sha256": "0848c4f0739ee2d1b249b5cc92a9aa42e4007845e3d57f7a4208ba766fab8b71",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:85"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6493,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 5418,
+   "kind": "text"
+  }
+ ]
+}

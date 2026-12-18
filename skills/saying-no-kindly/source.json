@@ -1,0 +1,68 @@
+{
+  "id": "saying-no-kindly",
+  "name": "Saying No Kindly",
+  "description": "Declines requests without damaging relationships: fast-clear-warm scripts by relationship, honest alternatives to attach, the tradeoff-board version for your boss, and a yes-audit for commitments you should exit.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "people/managers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/saying-no-kindly",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0faab6594ce32aeae123e0f536cc082a33fdd258918f8edfe56110a90f52f0f7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/saying-no-kindly/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/saying-no-kindly/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

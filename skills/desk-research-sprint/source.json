@@ -1,0 +1,70 @@
+{
+  "id": "desk-research-sprint",
+  "name": "Desk Research Sprint",
+  "description": "Runs a timeboxed desk-research sprint that ends with an answer instead of forty tabs: question decomposition, a source plan by question type, capture discipline and a stop rule. Produces the decomposed questions, source plan, capture format and a timeboxed synthesis with confidence labels. Use when asked to research a market, tool or topic by a deadline.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "product/research",
+      "education/researchers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/desk-research-sprint",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8df8f11bc7cbfed758c8e77f75914578ce69394e5a92c58502cc7acd1b3f6753",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/desk-research-sprint/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/desk-research-sprint/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

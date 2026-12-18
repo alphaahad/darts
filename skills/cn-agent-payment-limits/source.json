@@ -1,0 +1,72 @@
+{
+  "id": "cn-agent-payment-limits",
+  "name": "AI Assistant Payment Limits (China)",
+  "description": "Sets payment limits before an AI assistant in mainland China may pay through 微信支付, 支付宝 or a bank card: pick a low-balance source, set 单笔/单日/免密/自动扣款 limits in the app itself, list what always needs a yes, enable alerts and plan the steps if money moves wrongly. General information, not financial advice.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "engineering/ml-ai",
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-agent-payment-limits",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d3a40926dce50841606674fe84e586e3f1ecc78312e7a9ce58b91914acfc8cf8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-agent-payment-limits/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-agent-payment-limits/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "farm-buyer-contract-check",
+  "name": "Farm Buyer Contract Check",
+  "description": "Check a farmer-buyer, processor or contract-farming agreement before signing: price and how it is set, quality grades and who decides, volume commitments, rejection and deductions, input credit, payment timing, exclusivity and what happens after a bad harvest. Use when asked is this offtake deal fair or should I sign this contract farming agreement. Produces a plain-language summary, clause risk table, questions, requested changes and a good/poor season worked example. Not legal advice.",
+  "categories": {
+    "primary": "industry/agriculture",
+    "also": [
+      "legal/everyday-legal",
+      "business/small-business"
+    ],
+    "audience": [
+      "everyone",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/farm-buyer-contract-check",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c234c883c435bddfc53a1a7db0e50d6bf1b5c0fde9c89a95a30a18c85baeaa74",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/farm-buyer-contract-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/farm-buyer-contract-check/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

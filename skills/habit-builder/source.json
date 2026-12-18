@@ -1,0 +1,66 @@
+{
+  "id": "habit-builder",
+  "name": "Habit Builder",
+  "description": "Design one habit so it sticks: shrink it until it is almost too easy, anchor it to an existing routine with a time and place, engineer friction around the competing habit, pick a visible tracking method, and set a never-miss-twice recovery rule.",
+  "categories": {
+    "primary": "everyday/health-fitness",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/habit-builder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "89b4359369b4f56aa6773ad478dabf3fd24ad355e221d771da7527cbb0e8e049",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/habit-builder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/habit-builder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

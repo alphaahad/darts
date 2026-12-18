@@ -1,0 +1,70 @@
+{
+  "id": "agent-traffic-metrics",
+  "name": "Agent Traffic Metrics",
+  "description": "Write the measurement plan for AI agents that visit a product on a customer's behalf: how to tell them from people and crawlers, the agent funnel, success and harm metrics, events to log and a first 30-day report. States detection error honestly and never invents a baseline.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "marketing/growth",
+      "product/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/agent-traffic-metrics",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "26c9b554b7e42d18fbd3452eabdd575e95081116b0d2e65d5797448f8b16faa4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/agent-traffic-metrics/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/agent-traffic-metrics/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "secure-a-lost-phone",
+  "name": "Secure a Lost Phone",
+  "description": "Ordered response to a lost or stolen phone: locate and lock it first, suspend the SIM and protect cards and mobile wallet, change keystone passwords (email first), decide locate versus remote wipe, report with the IMEI, and set up prevention that does not rely on that one device.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/secure-a-lost-phone",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "19787a8a438194bef8ad61668cdd70926d05d4b0fd57c2e99f0cf7456ab165d8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/secure-a-lost-phone/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/secure-a-lost-phone/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "metric-definition-sheet",
+  "name": "Metric Definition Sheet",
+  "description": "Writes a precise definition for one business metric - plain meaning, formula, grain, filters, sources, edge cases, owner and version - so two teams computing it get the same number.",
+  "categories": {
+    "primary": "data/bi",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/metric-definition-sheet",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "bea7834bfbabef6e612b07b406749f56691b3dd229a387871ba2ddd19f0462ba",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/metric-definition-sheet/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

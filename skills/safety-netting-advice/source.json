@@ -1,0 +1,66 @@
+{
+  "id": "safety-netting-advice",
+  "name": "Safety-Netting Advice",
+  "description": "Writes safety-netting advice for a patient going home with an uncertain problem, from the clinician's own warning list: what to expect, a table pairing each specific change with an action and timescale, what to do if not improving, a matching record entry and a check that every sign has an action. Adds no warning signs of its own.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/safety-netting-advice",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d07f3f10e5253b75556a61a580913c96bbd1f4abf91937bba5f2232e9b9f5441",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/safety-netting-advice/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/safety-netting-advice/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

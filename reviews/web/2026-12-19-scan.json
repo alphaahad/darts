@@ -1,0 +1,58 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\web",
+ "content_sha256": "3001480e530657ad418c0ad1657ba05a48cb34f2b3da443f2501e022b826a6ec",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "SKILL.md:18",
+   "SKILL.md:19",
+   "references/web-reference-map.md:5",
+   "references/web-reference-map.md:6",
+   "references/web-reference-map.md:7"
+  ],
+  "us01ccistatic.zoom.us": [
+   "examples/campaign-and-entry-patterns.md:6"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1498,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-and-events.md",
+   "bytes": 608,
+   "kind": "text"
+  },
+  {
+   "file": "examples/campaign-and-entry-patterns.md",
+   "bytes": 944,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-reference-map.md",
+   "bytes": 590,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 669,
+   "kind": "text"
+  }
+ ]
+}

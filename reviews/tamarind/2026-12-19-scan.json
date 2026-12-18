@@ -1,0 +1,60 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\tamarind",
+ "content_sha256": "7ed971a7f3e316700c474a23b4cb7fe9f3a2b5b028ee0d1a23513efef85c8c3a",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "app.tamarind.bio": [
+   "SKILL.md:33",
+   "SKILL.md:34",
+   "SKILL.md:35",
+   "SKILL.md:37",
+   "SKILL.md:40"
+  ],
+  "docs.tamarind.bio": [
+   "SKILL.md:43",
+   "SKILL.md:44",
+   "references/api_reference.md:166",
+   "references/tool_catalog.md:57"
+  ],
+  "mcp.tamarind.bio": [
+   "SKILL.md:176"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13759,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 12434,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 5438,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool_catalog.md",
+   "bytes": 3983,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 11662,
+   "kind": "text"
+  }
+ ]
+}

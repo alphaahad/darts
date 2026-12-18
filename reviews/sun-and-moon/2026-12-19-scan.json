@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\sun-and-moon",
+ "content_sha256": "87aebe75e227ae86a08de85cbfaa63ef67951e60da97fe27696f310683692129",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.open-meteo.com": [
+   "SKILL.md:27"
+  ],
+  "api.sunrise-sunset.org": [
+   "SKILL.md:26"
+  ],
+  "geocoding-api.open-meteo.com": [
+   "SKILL.md:20"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4822,
+   "kind": "text"
+  }
+ ]
+}

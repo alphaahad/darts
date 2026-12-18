@@ -1,0 +1,68 @@
+{
+  "id": "make-me-a-skill",
+  "name": "Make Me a Skill",
+  "description": "Captures a task you repeat into a reusable skill or prompt: its inputs, steps and what good output looks like, a named invocable artifact with an output template, where to save it, and how to refine it over time.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/make-me-a-skill",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1afb6360134d652d23f87bd893c34fbd4cf7a71c74622430a1f133281c34875e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/make-me-a-skill/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/make-me-a-skill/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

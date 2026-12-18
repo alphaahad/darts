@@ -1,0 +1,55 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\android",
+ "content_sha256": "d8af904faac674cf694dd324a5fa92e71a1aaf91eac2b40bae7b5d9b4907683c",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "SKILL.md:16",
+   "references/android-reference-map.md:5",
+   "references/android-reference-map.md:6",
+   "references/android-reference-map.md:7",
+   "references/android-reference-map.md:8"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1488,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/webview-lifecycle.md",
+   "bytes": 389,
+   "kind": "text"
+  },
+  {
+   "file": "examples/js-bridge-patterns.md",
+   "bytes": 1023,
+   "kind": "text"
+  },
+  {
+   "file": "references/android-reference-map.md",
+   "bytes": 640,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 650,
+   "kind": "text"
+  }
+ ]
+}

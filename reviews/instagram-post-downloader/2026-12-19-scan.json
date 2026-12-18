@@ -1,0 +1,90 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\instagram-post-downloader",
+ "content_sha256": "7d3359eec723eae8b1289a6cb91eae08cb2f00483ac37d6f8ad9a2c754d3b54a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.instagram.com": [
+   "SKILL.md:155",
+   "SKILL.md:525"
+  ],
+  "instagram.fxxx1-1.fbcdn.net": [
+   "SKILL.md:173"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:675"
+  ],
+  "scontent-lax3-1.cdninstagram.com": [
+   "SKILL.md:172"
+  ],
+  "scontent.cdninstagram.com": [
+   "SKILL.md:99",
+   "SKILL.md:100",
+   "SKILL.md:171"
+  ],
+  "www.instagram.com": [
+   "SKILL.md:31",
+   "SKILL.md:31",
+   "SKILL.md:38",
+   "SKILL.md:39",
+   "SKILL.md:40"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 280,
+   "detail": "package install (check pinning): Save as `carousel.pdf` in the post folder. If Pillow is not installed, run `pip install Pillow` first \u2014 or instruct the user to",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 287,
+   "detail": "package install (check pinning): print(\"Pillow not installed. Run: pip install Pillow\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 352,
+   "detail": "package install (check pinning): pip install yt-dlp",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 378,
+   "detail": "package install (check pinning): Requires: pip install requests Pillow",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 395,
+   "detail": "package install (check pinning): print(\"Warning: Pillow not installed. PDF stitching disabled. Run: pip install Pillow\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 24690,
+   "kind": "text"
+  }
+ ]
+}

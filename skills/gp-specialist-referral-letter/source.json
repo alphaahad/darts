@@ -1,0 +1,66 @@
+{
+  "id": "gp-specialist-referral-letter",
+  "name": "GP Specialist Referral Letter",
+  "description": "Drafts a referral letter from a GP or ward doctor to a specialty that can be triaged in one read: a one-line ask with the requested urgency, a triage summary of findings, dated results, treatments tried and background, the letter itself, and the missing information to settle before sending.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/gp-specialist-referral-letter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "03a70bb9874ecadaa933cb12309ec415b2816a72d4c7b7f6e59af19fe727cc2d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/gp-specialist-referral-letter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/gp-specialist-referral-letter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

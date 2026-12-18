@@ -1,0 +1,62 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\component-view",
+ "content_sha256": "e9ee590b08f6f3c6207f7e49d5ed0ba9508b87f598acb81c13a110ea0bc8df8a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:616",
+   "references/README.md:9"
+  ],
+  "source.zoom.us": [
+   "SKILL.md:55",
+   "SKILL.md:56",
+   "SKILL.md:57",
+   "SKILL.md:58",
+   "SKILL.md:59"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): npm install @zoom/meetingsdk --save",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2419,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14428,
+   "kind": "text"
+  },
+  {
+   "file": "references/README.md",
+   "bytes": 477,
+   "kind": "text"
+  }
+ ]
+}

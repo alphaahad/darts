@@ -1,0 +1,70 @@
+{
+  "id": "cn-cross-border-ad-brief",
+  "name": "Cross-Border Ad Brief (跨境广告投放)",
+  "description": "Writes an advertising test brief for a Chinese cross-border seller: hypotheses with pass marks, break-even arithmetic from the seller's own margins, audience, three creative angles with a Chinese gloss, a capped budget and stop rules.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-cross-border-ad-brief",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0f81355df6f03414930c3c6b73358a49d9352ba60a3df0899b082b40e430f110",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-cross-border-ad-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-cross-border-ad-brief/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

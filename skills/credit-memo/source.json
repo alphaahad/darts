@@ -1,0 +1,69 @@
+{
+  "id": "credit-memo",
+  "name": "Credit Memo",
+  "description": "Writes a credit memo for a lending decision: borrower story, facility structure, tested repayment sources, financial-ratio spread with covenant headroom, risks with mitigants, rating rationale and a recommendation. Use for credit committee papers.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/credit-memo",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "83529b0f540b472321c96f715148face1310bd868b97282f527664c20cb697a1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/credit-memo/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/credit-memo/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

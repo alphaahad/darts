@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\pr-description-writer",
+ "content_sha256": "c348a8cc9f3316f0f50719187bd6fd920c51466e436ed0b95da2007b2b76de71",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:122"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6399,
+   "kind": "text"
+  },
+  {
+   "file": "references/reviewer-empathy.md",
+   "bytes": 2135,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 7648,
+   "kind": "text"
+  },
+  {
+   "file": "templates/pr-template.md",
+   "bytes": 642,
+   "kind": "text"
+  }
+ ]
+}

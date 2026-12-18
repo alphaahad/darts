@@ -1,0 +1,70 @@
+{
+  "id": "cn-family-medication-list",
+  "name": "Family Medication List (China)",
+  "description": "Builds a single family medication list in Chinese for an older person taking medicines from several hospitals or departments: a master list with prescriber, purpose, dose and timing, a large-print by-time-of-day card, possible duplicates to raise with a pharmacist, and a card to carry to appointments.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "health/patients"
+    ],
+    "audience": [
+      "everyone",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-family-medication-list",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0f15bef6ceed9b25bcef60be13e87ef9b16b669e54293a8f3b8e8c9650929557",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-family-medication-list/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-family-medication-list/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

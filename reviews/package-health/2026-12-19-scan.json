@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\package-health",
+ "content_sha256": "84c50a01cae12c25c322a69c6642b884fc282e6c6a96da363325f32d9213cc33",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.npmjs.org": [
+   "SKILL.md:26"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:71"
+  ],
+  "pypi.org": [
+   "SKILL.md:27"
+  ],
+  "pypistats.org": [
+   "SKILL.md:27"
+  ],
+  "registry.npmjs.org": [
+   "SKILL.md:26",
+   "SKILL.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5486,
+   "kind": "text"
+  }
+ ]
+}

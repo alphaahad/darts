@@ -1,0 +1,68 @@
+{
+  "id": "the-year-of-firsts",
+  "name": "The Year of Firsts",
+  "description": "Map the first year after a loss: the birthdays, holidays, anniversaries and ordinary triggers ahead, keep/change/skip options for each hard day, grounding for ambush grief waves, ways to include the person's memory, a support plan, and gentle markers for seeking counselling. Not therapy.",
+  "categories": {
+    "primary": "health/mental-health",
+    "also": [
+      "everyday/family"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/the-year-of-firsts",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f465db1a8d61710fb19d46cb250da35cdca3ef46083193f19de8eeec1633cc13",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/the-year-of-firsts/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/the-year-of-firsts/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

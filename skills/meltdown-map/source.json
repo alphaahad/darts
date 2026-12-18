@@ -1,0 +1,71 @@
+{
+  "id": "meltdown-map",
+  "name": "Meltdown Map",
+  "description": "Builds a personal early-warning system for meltdowns and shutdowns: staged signs from green to red in the user's own words, the triggers that stack, what helps (and stops helping) at each stage, and a shareable one-pager for the people around them. A self-management tool, not a clinical or crisis service.",
+  "categories": {
+    "primary": "everyday/health-fitness",
+    "also": [
+      "health/mental-health"
+    ],
+    "audience": [
+      "everyone",
+      "accessibility",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/meltdown-map",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "06e01d9ca1049b49aa2691bfc29d86ee73d15efd50deb28fab77828971a49f78",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/meltdown-map/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/meltdown-map/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

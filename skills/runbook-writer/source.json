@@ -1,0 +1,69 @@
+{
+  "id": "runbook-writer",
+  "name": "Runbook Writer",
+  "description": "Writes an operational runbook for a service, incident type or deployment: prerequisites, exact steps with expected output and failure paths, rollback with verification, troubleshooting table and escalation contacts.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/runbook-writer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0d332c8137d4786fbe0eb8a396b3b99d010d1d968d6d82cce26746e66b4819ee",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/runbook-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/runbook-writer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

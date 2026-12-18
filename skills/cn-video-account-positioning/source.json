@@ -1,0 +1,69 @@
+{
+  "id": "cn-video-account-positioning",
+  "name": "Short-Video Account Positioning",
+  "description": "Define the positioning of a Chinese short-video account (账号定位): one-sentence positioning, audience portrait, on-screen persona, three content pillars with examples, profile page draft, and a not-doing list, in Simplified Chinese.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "media/creators"
+    ],
+    "audience": [
+      "everyone",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-video-account-positioning",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "695a696cb790db6d87817ce48b22908a9283e49710670380426c403e9e437439",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-video-account-positioning/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-video-account-positioning/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

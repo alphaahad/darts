@@ -1,0 +1,69 @@
+{
+  "id": "the-understudy",
+  "name": "The Understudy",
+  "description": "Studies samples of your real writing and decisions, builds a falsifiable 'how you think' profile, drafts new work as your understudy with inferred calls marked, and lists what it could not infer so the gaps stay visible.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [
+      "media/creative-writing"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/the-understudy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4fe640d1ad0bb62a5ee205a09da31a1408c095d67c262343df339bde9ec0604e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/the-understudy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/the-understudy/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

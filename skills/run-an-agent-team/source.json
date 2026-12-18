@@ -1,0 +1,69 @@
+{
+  "id": "run-an-agent-team",
+  "name": "Run an Agent Team",
+  "description": "Design a small team of AI agents for a complex task: role decomposition, isolated vs shared context, the coordination pattern and hand-offs, a review pass and guardrails, plus when a single agent is genuinely better.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/run-an-agent-team",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e2be410eecafc832f87da76af9742520c82ff02eb454ac3fabccbbd6b8d0a57b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/run-an-agent-team/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/run-an-agent-team/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

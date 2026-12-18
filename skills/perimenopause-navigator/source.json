@@ -1,0 +1,69 @@
+{
+  "id": "perimenopause-navigator",
+  "name": "Perimenopause Navigator",
+  "description": "Maps perimenopause symptoms (flagging look-alike conditions that need their own check), then builds an impact-first GP visit brief, informed questions about HRT and non-hormonal options, a respectful pushback plan for dismissal and a short tracking log. Organises the experience; does not diagnose or prescribe.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [
+      "everyday/health-fitness"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/perimenopause-navigator",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "42dd4a2e2fa66650f1e9e1ffe297bde00da417bdf69284bf542e2853cc6bf90b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/perimenopause-navigator/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/perimenopause-navigator/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

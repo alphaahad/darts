@@ -1,0 +1,66 @@
+{
+  "id": "overwhelm-triage",
+  "name": "Overwhelm Triage",
+  "description": "Sort an overwhelming pile fast into do-now, schedule, drop and delegate; make the honest drop calls you cannot make while panicking; surface the one thing to do right now; and release the false belief that everything must happen today.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/overwhelm-triage",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b075c2d62a900c2467e6f69c655d0f4d20965f4ef718cbd02d413072da7a0fcc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/overwhelm-triage/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/overwhelm-triage/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

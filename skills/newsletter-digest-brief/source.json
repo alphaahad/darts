@@ -1,0 +1,69 @@
+{
+  "id": "newsletter-digest-brief",
+  "name": "Newsletter Digest Brief",
+  "description": "Turns a pile of newsletters into one skimmable brief filtered by the reader's stated interests: items with what happened, a reader-specific so-what and the best source, repeats collapsed, and a counted dropped ledger so the filter can be trusted. Use when asked to digest newsletters, summarise a week of subscriptions or make a reading pile useful. Produces the brief, the dropped-with-reasons ledger and a cadence setting.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/newsletter-digest-brief",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9c306fac29c9e4289d6ae1520bb792ad07e8a17f1cd63e1f73dca7993f6edc3d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/newsletter-digest-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/newsletter-digest-brief/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

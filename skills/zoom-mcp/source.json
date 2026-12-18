@@ -1,0 +1,82 @@
+{
+  "id": "zoom-mcp",
+  "name": "Zoom MCP",
+  "description": "Guidance for the Zoom MCP and Zoom Docs MCP connectors: hosted endpoints, user OAuth and MCP-specific scopes, the current tool catalog (meeting search, meeting assets, recordings, Docs) and error handling, with a preflight runbook.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/architecture",
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/zoom-mcp",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "d55883ef0e0dc2f33d226cc07d073d30bddb0eeaea75fc725b6c93d1a16de99a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "mcp-us.zoom.us",
+      "mcp.zoom.us",
+      "zoom.us"
+    ],
+    "credentials": [
+      "ZOOM_MCP_ACCESS_TOKEN",
+      "ZOOM_DOCS_MCP_ACCESS_TOKEN",
+      "ZOOM_CLIENT_ID",
+      "ZOOM_CLIENT_SECRET",
+      "ZOOM_REFRESH_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/zoom-mcp/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/zoom-mcp/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

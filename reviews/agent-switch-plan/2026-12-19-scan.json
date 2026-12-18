@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\agent-switch-plan",
+ "content_sha256": "15900c05987df5e736433255df1aa8c5d6a35bdd73da0a39ebf8bbe8a42b5f44",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "destructive operation: description: \"Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the schedul",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4249,
+   "kind": "text"
+  }
+ ]
+}

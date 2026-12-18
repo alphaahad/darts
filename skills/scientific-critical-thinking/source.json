@@ -1,0 +1,73 @@
+{
+  "id": "scientific-critical-thinking",
+  "name": "Scientific Critical Thinking",
+  "description": "Appraise scientific claims and evidence quality: study design and validity, bias and confounding, statistical interpretation, and GRADE or Cochrane risk-of-bias frameworks. Use when evaluating a paper, planning or reviewing a study, or teaching critical analysis. Produces a traceable critique with concern-by-concern severity, what the evidence supports and concrete remedies.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "data/statistics",
+      "health/life-sciences"
+    ],
+    "audience": [
+      "professional",
+      "specialist",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/scientific-critical-thinking",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5aca2d217e105531a190e0b27532761ecd29a267b6dc11335ecbebbd578be0cf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/scientific-critical-thinking/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/scientific-critical-thinking/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

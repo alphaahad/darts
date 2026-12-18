@@ -1,0 +1,69 @@
+{
+  "id": "cn-chronic-followup-notes",
+  "name": "Chronic Illness Follow-up Notes",
+  "description": "Keeps structured follow-up notes for a chronic condition in China (慢病复诊记录): home readings, medicine adherence, a one-page pre-visit summary and questions about 门诊慢特病 arrangements to confirm locally. Not medical advice.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [
+      "health/clinicians"
+    ],
+    "audience": [
+      "everyone",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-chronic-followup-notes",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "535e7b7f15e8fd5659d54dbba778999fa0409cf6261ad8c3ce4512696179ec3c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-chronic-followup-notes/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-chronic-followup-notes/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

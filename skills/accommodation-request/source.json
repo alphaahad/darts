@@ -1,0 +1,71 @@
+{
+  "id": "accommodation-request",
+  "name": "Accommodation Request",
+  "description": "Frames a workplace or education accommodation request around the barrier and the adjustment rather than a diagnosis: the barriers-to-adjustments map, a letter to the right process owner, calibrated disclosure guidance and a plan for the interactive dialogue and escalation. Not legal advice.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "legal/everyday-legal",
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/accommodation-request",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "02141ddaceb159194c58afa73e6c5fbc1e8b2993707751e729534d01fcb1d35b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/accommodation-request/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/accommodation-request/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

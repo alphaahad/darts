@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\retro-analysis",
+ "content_sha256": "d813d7d2e6a582a73ba933d90b352c5cde7212a53733fc717b5a51c4a18101cc",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:88"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5778,
+   "kind": "text"
+  },
+  {
+   "file": "references/root-cause-vs-symptom.md",
+   "bytes": 1995,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6110,
+   "kind": "text"
+  },
+  {
+   "file": "templates/retro-board.md",
+   "bytes": 899,
+   "kind": "text"
+  }
+ ]
+}

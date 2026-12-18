@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\retention-analysis",
+ "content_sha256": "d6755f212270aa0f6b23085326094f41f3b167535190afe2d4d6a3a20e7ff620",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:168"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7855,
+   "kind": "text"
+  },
+  {
+   "file": "references/curve-reading.md",
+   "bytes": 2328,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 7310,
+   "kind": "text"
+  },
+  {
+   "file": "templates/retention-readout.md",
+   "bytes": 1091,
+   "kind": "text"
+  }
+ ]
+}

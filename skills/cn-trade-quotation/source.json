@@ -1,0 +1,72 @@
+{
+  "id": "cn-trade-quotation",
+  "name": "Export Quotation (China)",
+  "description": "Builds an export quotation from China: a cost sheet from factory price through export rebate, inland logistics, port charges, freight and insurance to each Incoterms 2020 term, plus an English quotation sheet, quantity tiers, validity, exchange-rate assumptions, payment terms and the risk each term puts on the seller.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "finance/accounting",
+      "industry/logistics"
+    ],
+    "audience": [
+      "small-business",
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-trade-quotation",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "946166fa6d66b11605de0593ddd10583df34eab1067eb1e30366526dc13eb060",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-trade-quotation/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-trade-quotation/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

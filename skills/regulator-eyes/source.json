@@ -1,0 +1,70 @@
+{
+  "id": "regulator-eyes",
+  "name": "Regulator Eyes",
+  "description": "Reads marketing claims, a landing page or ad copy the way a consumer-protection investigator would (FTC/ASA framing): every express, implied and omitted claim inventoried, the substantiation each needs, a simulated civil investigative demand letter quoting the actual claims verbatim, and a fix-or-drop verdict with replacement wording. Use when asked to check claims, audit a landing page for claim risk or read copy like a regulator. A simulation, not legal advice.",
+  "categories": {
+    "primary": "marketing/brand",
+    "also": [
+      "legal/compliance",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/regulator-eyes",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "35278a169fa528f3f56501aad49273695e768fc20497e77f2729d0c8116bc88e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/regulator-eyes/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/regulator-eyes/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

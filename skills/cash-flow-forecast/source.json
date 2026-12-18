@@ -1,0 +1,72 @@
+{
+  "id": "cash-flow-forecast",
+  "name": "Cash Flow Forecast",
+  "description": "Builds a 13-week cash flow forecast week by week: opening cash, expected inflows on collection timing, scheduled outflows, net movement and closing cash, plus the lowest point and the levers if cash goes tight. Not financial advice; placeholder figures are labelled.",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "business/small-business",
+      "finance/accounting"
+    ],
+    "audience": [
+      "small-business",
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cash-flow-forecast",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "58cb78b39f2bbd3add804ae1c5a621ef45edf9bdb339731bc99c7fa4e519e5a5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cash-flow-forecast/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cash-flow-forecast/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

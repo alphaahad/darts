@@ -1,0 +1,88 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\ios-2",
+ "content_sha256": "c06b084f51031ee32c7aebce654dfdbaed8cbcaf5aee5dbbacdf6af33e8748c2",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "SKILL.md:35",
+   "references/ios-reference-map.md:5"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "SKILL.md:36",
+   "references/ios-reference-map.md:6"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2352,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1414,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture.md",
+   "bytes": 660,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-workflow.md",
+   "bytes": 591,
+   "kind": "text"
+  },
+  {
+   "file": "examples/join-start-pattern.md",
+   "bytes": 610,
+   "kind": "text"
+  },
+  {
+   "file": "ios.md",
+   "bytes": 737,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 813,
+   "kind": "text"
+  },
+  {
+   "file": "references/ios-reference-map.md",
+   "bytes": 712,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-compatibility.md",
+   "bytes": 597,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 655,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 661,
+   "kind": "text"
+  }
+ ]
+}

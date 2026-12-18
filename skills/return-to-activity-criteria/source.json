@@ -1,0 +1,67 @@
+{
+  "id": "return-to-activity-criteria",
+  "name": "Return to Activity Criteria",
+  "description": "Sets criteria-based return-to-activity milestones instead of time-based clearance: criteria by stage, a test battery with thresholds set in advance, a graded reintroduction plan, the residual-risk conversation and a decision record. The clearance decision stays with the treating clinician and the medical team.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/return-to-activity-criteria",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d2c04b9fba3309e759eafc4862f6d4540a4d9e236390bb522aab0ab264ee9007",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/return-to-activity-criteria/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/return-to-activity-criteria/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

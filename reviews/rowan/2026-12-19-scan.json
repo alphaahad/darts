@@ -1,0 +1,88 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\rowan",
+ "content_sha256": "86d1114b8ac13d12b09709e92eaa1cb10548b7a107366849ac273f2616196e4b",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.rowansci.com": [
+   "references/batch_and_webhooks.md:160"
+  ],
+  "docs.rowansci.com": [
+   "SKILL.md:66",
+   "references/batch_and_webhooks.md:5",
+   "references/batch_and_webhooks.md:6",
+   "references/workflow_catalog.md:6"
+  ],
+  "example.org": [
+   "references/batch_and_webhooks.md:94"
+  ],
+  "pypi.org": [
+   "SKILL.md:65",
+   "references/workflow_catalog.md:5"
+  ],
+  "rowansci.com": [
+   "references/access_and_pricing.md:3"
+  ],
+  "www.rcsb.org": [
+   "SKILL.md:349"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "package install (check pinning): uv pip install \"rowan-python==3.2.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 74,
+   "detail": "package install (check pinning): uv pip install \"rowan-python==3.2.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17335,
+   "kind": "text"
+  },
+  {
+   "file": "references/access_and_pricing.md",
+   "bytes": 1595,
+   "kind": "text"
+  },
+  {
+   "file": "references/batch_and_webhooks.md",
+   "bytes": 8804,
+   "kind": "text"
+  },
+  {
+   "file": "references/end_to_end_example.md",
+   "bytes": 4886,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 5516,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow_catalog.md",
+   "bytes": 14541,
+   "kind": "text"
+  }
+ ]
+}

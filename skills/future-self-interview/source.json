@@ -1,0 +1,69 @@
+{
+  "id": "future-self-interview",
+  "name": "Future Self Interview",
+  "description": "Interview your future self about a decision or stuck moment: a structured perspective shift built from your own values and patterns, the themes it surfaces, a reality check separating insight from wishful projection, and one concrete step for this week.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/future-self-interview",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f66848871d22087225d053a32218c56351e8d20510fc20356de095af8c3e1a7d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/future-self-interview/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/future-self-interview/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

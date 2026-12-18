@@ -1,0 +1,68 @@
+{
+  "id": "law-claim-notice-drafter",
+  "name": "Claim Notice Drafter",
+  "description": "Draft a first notice of claim under a construction or engineering contract from site facts: event, awareness date, clause relied on, time and money claimed so far as known, records kept, and reservation of rights, plus a Chinese version for the project team. A drafting aid for lawyers, not legal advice.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "legal/litigation"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/law-claim-notice-drafter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c7bdf087a8d9cc13108cb275fa9c59fe506e2b4cc81b0c9ba79c3e4794e2bf44",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/law-claim-notice-drafter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/law-claim-notice-drafter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

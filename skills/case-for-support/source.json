@@ -1,0 +1,68 @@
+{
+  "id": "case-for-support",
+  "name": "Case for Support",
+  "description": "Writes the fundraising case for support that sits under every appeal and proposal: the need made vivid and urgent, the solution with proof, why this organisation, concrete gift-level impact, the vision and cost of inaction, and a clear ask - donor-centred, not org-centred. Invented figures are marked as placeholders to replace with real data.",
+  "categories": {
+    "primary": "public/fundraising",
+    "also": [
+      "media/copywriting"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/case-for-support",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "26afef37dc93794ab4daf4e831a49014caec4419f5a9212de82d8318ce3ab3eb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/case-for-support/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/case-for-support/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

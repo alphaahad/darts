@@ -1,0 +1,77 @@
+{
+  "id": "usfiscaldata",
+  "name": "US Treasury Fiscal Data",
+  "description": "Queries the U.S. Treasury Fiscal Data REST API for federal financial data with no API key: national debt, Daily and Monthly Treasury Statements, securities auctions, interest and exchange rates, savings bonds, and revenue or spending statistics. Covers endpoints, filters, pagination, response formats and interpretation caveats with Python examples.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "public/government"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/usfiscaldata",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "K-Dense Inc.",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1db6b9ec42f2e3fb5e585bbae5ba3575287c8c7beb0b868db17d8aec58386186",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.fiscaldata.treasury.gov"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "pandas==3.1.2",
+      "requests==2.34.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/usfiscaldata/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/usfiscaldata/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

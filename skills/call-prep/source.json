@@ -1,0 +1,74 @@
+{
+  "id": "call-prep",
+  "name": "Call Prep",
+  "description": "Prepares for a customer or prospect call using Common Room signals and logs the outcome afterwards: account and attendee research, signal highlights, grounded talking points, likely objections, a recommended outcome, then approval-gated activity, note and tag updates after the call.",
+  "categories": {
+    "primary": "sales/ae",
+    "also": [
+      "sales/sdr",
+      "sales/success"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/common-room/skills/call-prep",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "da856436a038d8f1dfd4a707afad896fe6b028db956a0eae6f26999a039dd236",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Create or update activities, notes and tags on Common Room records after explicit approval of each group"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/call-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/call-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

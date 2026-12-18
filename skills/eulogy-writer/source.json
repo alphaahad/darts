@@ -1,0 +1,68 @@
+{
+  "id": "eulogy-writer",
+  "name": "Eulogy Writer",
+  "description": "Helps write and deliver a 3-5 minute eulogy from the speaker's own memories: a gentle way to gather two or three true stories, a shape that works read aloud, the full eulogy in the speaker's voice, a podium-ready delivery copy with pause marks and two alternate closings. Nothing is invented.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [
+      "everyday/events"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/eulogy-writer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d43ac25c7d43e0e371104752e8739ec7072694b72d71942a63fcb7d6ad48a503",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/eulogy-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/eulogy-writer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "websockets",
+  "name": "Zoom WebSockets",
+  "description": "Reference for Zoom WebSockets event subscriptions: connecting with a Server-to-Server OAuth token, connection lifecycle, keep-alive, reconnection and event handling, with event payload examples and troubleshooting.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fde"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/websockets",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "16e9c0806aa47d7f11aa222b0bd2d03fd8bf39ac1bdf36b6d8dfde5b5ee123ce",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/websockets/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/websockets/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

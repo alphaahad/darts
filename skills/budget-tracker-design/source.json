@@ -1,0 +1,69 @@
+{
+  "id": "budget-tracker-design",
+  "name": "Budget Tracker Design",
+  "description": "Designs a budget-versus-actuals tracker that survives past February: statement-grain categories, a month-and-YTD variance view with honest thresholds, an irregulars accrual ledger, and a fifteen-minute monthly ritual.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/budget-tracker-design",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a2414ff2f4e8051b0911a76a1d1a9f856346c51cc6c69acf488dae3973be8d1e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/budget-tracker-design/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/budget-tracker-design/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

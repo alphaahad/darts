@@ -1,0 +1,69 @@
+{
+  "id": "insurance-policy-decoder",
+  "name": "Insurance Policy Decoder",
+  "description": "Decodes a home, renters or auto policy into what is actually covered: a payout scenario for each coverage line, ranked exclusion red flags, the actual-cash-value versus replacement-cost math on your property, and the questions to ask your agent before renewal.",
+  "categories": {
+    "primary": "finance/insurance",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/insurance-policy-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "6511526a39ce8cde2299060fa91353a496fa6e8951f0752cba2a5ab2f3f07e36",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/insurance-policy-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/insurance-policy-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

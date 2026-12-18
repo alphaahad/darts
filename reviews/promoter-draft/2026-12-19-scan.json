@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\promoter-draft",
+ "content_sha256": "3152cdcb90698c56c7694a4d15222da12016e25ec40cff2537af8ef26f4888b0",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5366,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-template.md",
+   "bytes": 1111,
+   "kind": "text"
+  }
+ ]
+}

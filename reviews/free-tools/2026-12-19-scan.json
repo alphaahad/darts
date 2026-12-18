@@ -1,0 +1,61 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\free-tools",
+ "content_sha256": "05fb21e8d1e4b181574b98d07775d218eb5609d6f1f132a4b8ccbed4c6ae5aac",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "blog.hubspot.com": [
+   "references/tool-benchmarks.md:14"
+  ],
+  "buffer.com": [
+   "references/tool-benchmarks.md:17"
+  ],
+  "changelog.baremetrics.com": [
+   "references/tool-benchmarks.md:15"
+  ],
+  "coschedule.com": [
+   "references/tool-benchmarks.md:16"
+  ],
+  "moz.com": [
+   "references/tool-benchmarks.md:28"
+  ],
+  "unsplash.com": [
+   "references/tool-benchmarks.md:7",
+   "references/tool-benchmarks.md:7"
+  ],
+  "www.shopify.com": [
+   "references/tool-benchmarks.md:18"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7044,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 7602,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool-benchmarks.md",
+   "bytes": 4814,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool-types.md",
+   "bytes": 4012,
+   "kind": "text"
+  }
+ ]
+}

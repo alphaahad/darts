@@ -1,0 +1,71 @@
+{
+  "id": "component-view",
+  "name": "Zoom Meeting SDK Web - Component View",
+  "description": "Zoom Meeting SDK for Web - Component View: embeddable Zoom meeting components with a Promise-based API (ZoomMtgEmbedded) for flexible integration in React, Vue or Angular apps and custom layouts. Covers client init and join options, events, methods, React patterns and resizing.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/meeting-sdk/web/component-view",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "11092f4386ed0000421077dfc0011132a58c92a870f9a3fc519d2a8da58b3bdd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/component-view/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/component-view/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

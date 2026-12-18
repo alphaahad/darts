@@ -1,0 +1,69 @@
+{
+  "id": "dependency-check",
+  "name": "Dependency Check",
+  "description": "Honestly measure how reliant you have become on a tool, app or habit, design a low-stakes test to feel the true degree, name the capability that has atrophied, and build a deliberate plan to reclaim it while keeping what still serves you.",
+  "categories": {
+    "primary": "everyday/health-fitness",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/dependency-check",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b8488bbc0bad06967a7ed745771bb6b20ac78f925c0e9dab78a2f65fab518fec",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dependency-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dependency-check/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

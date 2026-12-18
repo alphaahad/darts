@@ -1,0 +1,70 @@
+{
+  "id": "load-testing-plan",
+  "name": "Load Testing Plan",
+  "description": "Writes a complete load and performance testing plan for a service: objectives and scope, per-scenario pass/fail thresholds derived from SLOs, a traffic model, baseline/stress/spike/soak scenarios, environment and data-seeding requirements, k6 and Locust script skeletons, the metrics to capture, a result-analysis and regression-classification guide, and CI gates that block promotion on threshold failure.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/devops",
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/load-testing-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "cd711f66e61d49bd7d008fdf11f1e4b788f17f751491f8fe9ff66621a6186b43",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/load-testing-plan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/load-testing-plan/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

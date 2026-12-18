@@ -1,0 +1,70 @@
+{
+  "id": "chart-choice",
+  "name": "Chart Choice",
+  "description": "Picks the chart the data and the point actually need from the point's grammar - comparison, trend, composition, distribution, relationship - then runs the honesty pass: bar axes at zero, labelled line zoom, the dual-axis veto, sorting and the 3D veto. Use when asked what chart to use, why a chart feels misleading or to fix a graph for a deck. Produces the verdict with reasoning, the honesty checklist and a labelling spec.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "data/bi",
+      "design/graphic"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/chart-choice",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "3d32f8c02d51aa0138b33cf00839bd7d457d2d76fb2857e3d4844416572ac315",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/chart-choice/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/chart-choice/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,114 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\webhooks",
+ "content_sha256": "7813c9166e942c6a4d9c4bfaac7ae479f81aabdc2a4610b7e2babe3eeb6ac92e",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.zoom.us": [
+   "references/subscriptions.md:197"
+  ],
+  "developers.zoom.us": [
+   "SKILL.md:111",
+   "SKILL.md:112",
+   "references/events.md:75",
+   "references/subscriptions.md:270",
+   "references/subscriptions.md:271"
+  ],
+  "devforum.zoom.us": [
+   "SKILL.md:113"
+  ],
+  "github.com": [
+   "SKILL.md:83",
+   "SKILL.md:84",
+   "SKILL.md:85",
+   "SKILL.md:86",
+   "SKILL.md:92"
+  ],
+  "marketplace.zoom.us": [
+   "references/subscriptions.md:17"
+  ],
+  "ngrok.com": [
+   "references/subscriptions.md:253"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "your-domain.example": [
+   "RUNBOOK.md:61",
+   "RUNBOOK.md:68"
+  ],
+  "your-server.com": [
+   "references/subscriptions.md:35",
+   "references/subscriptions.md:54"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 117,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for standardized `.env` keys and where to find each value.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2622,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5122,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 642,
+   "kind": "text"
+  },
+  {
+   "file": "references/events.md",
+   "bytes": 1974,
+   "kind": "text"
+  },
+  {
+   "file": "references/signature-verification.md",
+   "bytes": 161,
+   "kind": "text"
+  },
+  {
+   "file": "references/subscriptions.md",
+   "bytes": 7409,
+   "kind": "text"
+  },
+  {
+   "file": "references/verification.md",
+   "bytes": 2202,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 1185,
+   "kind": "text"
+  }
+ ]
+}

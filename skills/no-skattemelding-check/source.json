@@ -1,0 +1,68 @@
+{
+  "id": "no-skattemelding-check",
+  "name": "Norwegian Skattemelding Check",
+  "description": "Checks a pre-filled Norwegian skattemelding against your own documents: a section-by-section comparison table, additions and corrections to make, deduction topics to ask Skatteetaten about, a wealth and debt review, and questions for Skatteetaten.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/no-skattemelding-check",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8f2ccb33a88183811add2e1aa2264666a0426b99b7b622072582d6b77335c1bd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/no-skattemelding-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/no-skattemelding-check/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

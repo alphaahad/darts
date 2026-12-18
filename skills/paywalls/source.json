@@ -1,0 +1,69 @@
+{
+  "id": "paywalls",
+  "name": "Paywall and Upgrade CRO",
+  "description": "Design or improve in-app paywalls and upgrade moments: upgrade screens, feature gates, limit-reached and trial-expired screens, and mobile subscription paywalls. Produces trigger-point guidance, screen components, copy direction, timing and frequency rules, A/B test ideas and anti-patterns to avoid.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/paywalls",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c13b8f0b580b4055104bd26a7aa04e85ff5fb0a6d4ffa97cc177a81fb529592f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/paywalls/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/paywalls/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

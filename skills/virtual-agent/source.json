@@ -1,0 +1,74 @@
+{
+  "id": "virtual-agent",
+  "name": "Zoom Virtual Agent",
+  "description": "Reference for building Zoom Virtual Agent experiences across web embeds, Android and iOS WebView wrappers, and knowledge-base sync: lifecycle and readiness, event handling, native bridge handoff, URL policy and version drift.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/mobile",
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/virtual-agent",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "0ec807490e49d55d72fd12ba94517dbcb4c6c8fb5b0bc3127dd014bb8659ae13",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "us01ccistatic.zoom.us"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/virtual-agent/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/virtual-agent/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

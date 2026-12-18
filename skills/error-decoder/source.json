@@ -1,0 +1,71 @@
+{
+  "id": "error-decoder",
+  "name": "Error Decoder",
+  "description": "Decodes an error message or stack trace into a plain-English cause, the exact fix and how to prevent it: what it means, the most likely cause with the frame that matters, copy-pasteable fixes ranked by probability, and a guardrail. Labels assumptions when surrounding code is missing.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone",
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/error-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c602be96e1d19c9dfae047529352784e80e9679621583b2ec5454ee6c8a75e02",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/error-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/error-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

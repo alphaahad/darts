@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\incident-postmortem",
+ "content_sha256": "c1fd06da74702b8c4213deddaf9df8026f42fd61c9edb1a208e53f741dbe85c4",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:246"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12823,
+   "kind": "text"
+  },
+  {
+   "file": "references/root-cause-digging.md",
+   "bytes": 3540,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 15808,
+   "kind": "text"
+  },
+  {
+   "file": "templates/review-meeting-agenda.md",
+   "bytes": 2136,
+   "kind": "text"
+  }
+ ]
+}

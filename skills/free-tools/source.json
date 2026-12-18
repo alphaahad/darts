@@ -1,0 +1,70 @@
+{
+  "id": "free-tools",
+  "name": "Free Tools Strategy",
+  "description": "Plan a free tool as marketing (engineering as marketing): ideation from audience pain points, validation, gating and lead capture, SEO and link-building considerations, build-vs-buy, MVP scope, and an evaluation scorecard.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "marketing/seo"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/free-tools",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "05fb21e8d1e4b181574b98d07775d218eb5609d6f1f132a4b8ccbed4c6ae5aac",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/free-tools/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/free-tools/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

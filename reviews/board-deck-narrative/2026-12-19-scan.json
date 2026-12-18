@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\board-deck-narrative",
+ "content_sha256": "360e7b92d2b61556120bea84d4ec76df3658b2b6ed641e9f2ae413990d089aeb",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:171"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7860,
+   "kind": "text"
+  },
+  {
+   "file": "references/what-boards-actually-read.md",
+   "bytes": 2115,
+   "kind": "text"
+  }
+ ]
+}

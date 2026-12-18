@@ -1,0 +1,71 @@
+{
+  "id": "event-safety-plan",
+  "name": "Event Safety Plan",
+  "description": "Produce event safety documentation that satisfies a venue or licensing authority and works on the day: a risk assessment specific to the event, crowd and capacity position, emergency and evacuation procedures, medical and welfare provision, roles and competence, and communications. Not a substitute for competent safety advice.",
+  "categories": {
+    "primary": "services/events-pro",
+    "also": [
+      "business/operations",
+      "public/community"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/event-safety-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5036801dfd624d119724c7f4bfe0984a684b3ef201b9e1f1eeb5717dc595810d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/event-safety-plan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/event-safety-plan/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

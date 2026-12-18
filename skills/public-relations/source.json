@@ -1,0 +1,76 @@
+{
+  "id": "public-relations",
+  "name": "Public Relations",
+  "description": "Earned-media playbook for press and media coverage: journalist pitches, press releases, media lists, press-request platforms, op-eds, podcast prep, newsjacking and crisis statements.",
+  "categories": {
+    "primary": "marketing/pr-comms",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/public-relations",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "447c883bbdb4e2de77f871c498148a700832652f022cb109fb5a163297adc10b",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "news.google.com",
+      "hn.algolia.com",
+      "www.reddit.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/public-relations/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/public-relations/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

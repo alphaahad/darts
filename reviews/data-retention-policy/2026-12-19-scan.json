@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\data-retention-policy",
+ "content_sha256": "84bb4d7ffc0c0904a2a6d07eb1867c5dad5741feb9229a86b9c567d210b60307",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 102,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4284,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/retention_schedule.py",
+   "bytes": 3669,
+   "kind": "code"
+  }
+ ]
+}

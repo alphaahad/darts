@@ -1,0 +1,70 @@
+{
+  "id": "contract-clause-explainer",
+  "name": "Contract Clause Explainer",
+  "description": "Explains a contract clause in plain English - what it says, what it means in practice, who it favours and what to ask before signing - for NDAs, service agreements, leases and supplier contracts.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [],
+    "audience": [
+      "everyone",
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/contract-clause-explainer",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "ef39105cbf00a35d6deba5ce2f670d157dbae69fed647af59d5abffd6e77ef0f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/contract-clause-explainer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

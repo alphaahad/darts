@@ -1,0 +1,70 @@
+{
+  "id": "cn-mlps-checklist",
+  "name": "MLPS 2.0 Checklist",
+  "description": "Prepares a system for China's Multi-Level Protection Scheme (MLPS 2.0 / 等保): grading (定级) reasoning for expert review, filing (备案) and assessment steps, a gap checklist across the ten GB/T 22239-2019 control areas, and a remediation plan. Preparation only - a licensed assessor certifies.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-mlps-checklist",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "47bee6d12f190b48fe6a4859606dc7093eb81fa08fcc18dde379f79f118f6731",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-mlps-checklist/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-mlps-checklist/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

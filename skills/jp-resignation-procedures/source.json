@@ -1,0 +1,71 @@
+{
+  "id": "jp-resignation-procedures",
+  "name": "Japan Resignation Procedures",
+  "description": "Builds a dated plan for leaving a job in Japan: the notice and resignation letter, using paid leave, health insurance and pension choices with costs, unemployment benefit steps, resident tax and the documents to collect. Information, not legal advice; every figure is marked to confirm with the relevant office.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "legal/everyday-legal",
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/jp-resignation-procedures",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0e53baced0e90ccfe2407ba705b4073ce32245ef2f849baeb0346e86f1a614be",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/jp-resignation-procedures/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/jp-resignation-procedures/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

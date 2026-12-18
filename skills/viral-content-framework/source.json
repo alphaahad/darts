@@ -1,0 +1,70 @@
+{
+  "id": "viral-content-framework",
+  "name": "Viral Content Framework",
+  "description": "Builds a platform-specific framework for shareable, high-reach content: sharing psychology, hook formulas, performing content structures, per-platform playbooks and a testing system.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/viral-content-framework",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5afd27dcc7f43d30c35aef27f5f0191aa592315d1cb4f75e9fc2214f7e59dc6c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/viral-content-framework/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/viral-content-framework/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

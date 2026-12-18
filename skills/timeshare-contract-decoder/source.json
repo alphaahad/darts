@@ -1,0 +1,70 @@
+{
+  "id": "timeshare-contract-decoder",
+  "name": "Timeshare Contract Decoder",
+  "description": "Decodes a timeshare contract before signing: lifetime cost at 10/20/30 years against renting the same weeks, perpetuity and fee-escalation clauses quoted and flagged, the rescission window computed with the cancellation steps, and honest resale reality. For existing owners, legitimate exit paths versus the exit-scam checklist. Use when asked to review a timeshare or whether vacation ownership is worth it. Not legal or financial advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "everyday/money",
+      "everyday/shopping"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/timeshare-contract-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "35ffc3183b9152ae1a10658a0576a5ee6eff4c60e38ba62377b1ec7a45f6652e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/timeshare-contract-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/timeshare-contract-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

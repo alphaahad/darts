@@ -1,0 +1,68 @@
+{
+  "id": "dental-clinical-note",
+  "name": "Dental Clinical Note",
+  "description": "Writes a defensible dental chart note: structured S/O/A/P, the medical-necessity justification, documented consent, materials and lot numbers, the next-visit plan, and an audit-exposure flag. Documentation support only.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [
+      "health/health-admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/dental-clinical-note",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8868648c4ea1b899acc7336f3d33a409c603680637d4b2fa7f447ba051f4d97c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dental-clinical-note/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dental-clinical-note/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

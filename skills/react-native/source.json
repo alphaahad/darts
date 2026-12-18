@@ -1,0 +1,71 @@
+{
+  "id": "react-native",
+  "name": "Zoom Meeting SDK for React Native",
+  "description": "Embed Zoom meetings in React Native iOS/Android apps with the @zoom/meetingsdk-react-native wrapper: JWT auth, join and host-start flows, platform setup, native-bridge notes and troubleshooting.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/meeting-sdk/react-native",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "b254bd2d6ef3506f1f07a6e4cacc7b037468677f7a1af536e79d2613068df2a9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/react-native/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/react-native/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

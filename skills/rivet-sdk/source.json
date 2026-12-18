@@ -1,0 +1,70 @@
+{
+  "id": "rivet-sdk",
+  "name": "Rivet SDK",
+  "description": "Background reference for building Zoom integrations with the Zoom Rivet SDK for JavaScript and TypeScript: OAuth and token handling, webhook event consumers, typed REST endpoint wrappers, multi-module server composition, Lambda receivers, environment variables and troubleshooting. Use when implementing a Rivet-based server workflow. It is documentation only - no code is bundled or run.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/rivet-sdk",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "87a36630efcb0a8785b5234798efc012caa58a239dfc0817858eb9df339a7ef8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/rivet-sdk/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/rivet-sdk/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

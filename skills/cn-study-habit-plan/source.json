@@ -1,0 +1,69 @@
+{
+  "id": "cn-study-habit-plan",
+  "name": "Study Habit Plan",
+  "description": "Builds one study habit with a primary or junior-high child in China (学习习惯养成) in Simplified Chinese: one habit defined concretely, a three-week plan with the parent's exact lines, a visible tracker and a plan for after a missed day. Use when asked 孩子写作业拖拉怎么办, 怎么培养学习习惯 or how to help a child keep a mistake notebook. Calm tone; not educational, psychological or medical advice.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "education/tutors"
+    ],
+    "audience": [
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-study-habit-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "779fffc673770d1a9fa941506516fe76bc5951df2637b646ebd7d8dc2fbe1f73",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-study-habit-plan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-study-habit-plan/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

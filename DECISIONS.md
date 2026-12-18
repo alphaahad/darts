@@ -111,6 +111,20 @@ entries short; link to the detailed record instead of copying it.
 - **Repository state**: 1,821 skill folders; 1,580 approved; 241 awaiting sign-off
   (B/C queue from batches 007-010 plus the 3 Office skills).
 
+## 2026-12-19 - Batch 011 (the 2,500 run)
+
+- **Target**: take the collection to 2,500 total skill folders, B/C queue included.
+- **Delivered**: 679 prepared (659 upstream at pinned commits + 20 original MIT
+  skills); classes A 655, B 5, C 19. Two candidates dropped and backfilled
+  (`discover-brand` exceeds Class C; `template` has no licence).
+- **Repository state**: exactly 2,500 skill folders; 1,771 approved; 729 awaiting
+  sign-off. The maintainer handles the Class B/C queue personally.
+- **Cleanup sweep** on 340 skills (promotional lines, dangling external links),
+  each change recorded in that skill's CHANGES.md.
+- **Supply note**: the known-collection pool is now largely consumed; the next
+  batch of this size will need paced GitHub code-search discovery or more
+  authored originals.
+
 ## Open items
 
 - **Class B/C sandbox queue** (38 skills) and independent second reviews before

@@ -1,0 +1,134 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\react-native",
+ "content_sha256": "fe4565a3b5a22832bfc260110bd5e28392715bad63d95d902ecea2dfbaefbb53",
+ "files": 19,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "RUNBOOK.md:58",
+   "references/official-sources.md:5",
+   "references/official-sources.md:13"
+  ],
+  "github.com": [
+   "references/official-sources.md:14"
+  ],
+  "marketplacefront.zoom.us": [
+   "RUNBOOK.md:59",
+   "references/official-sources.md:6"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "examples/setup-guide.md",
+   "line": 6,
+   "detail": "package install (check pinning): npm install @zoom/meetingsdk-react-native",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 2402,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3883,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture.md",
+   "bytes": 581,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/auth-and-token-model.md",
+   "bytes": 514,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/high-level-scenarios.md",
+   "bytes": 932,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/lifecycle-workflow.md",
+   "bytes": 615,
+   "kind": "text"
+  },
+  {
+   "file": "examples/join-meeting-pattern.md",
+   "bytes": 415,
+   "kind": "text"
+  },
+  {
+   "file": "examples/provider-hook-pattern.md",
+   "bytes": 332,
+   "kind": "text"
+  },
+  {
+   "file": "examples/setup-guide.md",
+   "bytes": 1150,
+   "kind": "text"
+  },
+  {
+   "file": "examples/start-meeting-pattern.md",
+   "bytes": 368,
+   "kind": "text"
+  },
+  {
+   "file": "references/android-setup.md",
+   "bytes": 434,
+   "kind": "text"
+  },
+  {
+   "file": "references/ios-setup.md",
+   "bytes": 394,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-bridge-notes.md",
+   "bytes": 621,
+   "kind": "text"
+  },
+  {
+   "file": "references/official-sources.md",
+   "bytes": 703,
+   "kind": "text"
+  },
+  {
+   "file": "references/wrapper-api.md",
+   "bytes": 802,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-issues.md",
+   "bytes": 691,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/deprecated-and-contradictions.md",
+   "bytes": 1439,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/version-drift.md",
+   "bytes": 758,
+   "kind": "text"
+  }
+ ]
+}

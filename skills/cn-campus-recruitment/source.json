@@ -1,0 +1,69 @@
+{
+  "id": "cn-campus-recruitment",
+  "name": "Campus Recruitment (China)",
+  "description": "Plan a Chinese campus recruitment season (校招: 秋招, 春招 and 实习转正): a timeline to confirm per company, a tiered company list, a one-page campus CV, 网申 answer drafts, test and interview preparation, and an offer comparison before signing the 三方协议. In Simplified Chinese.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "education/students"
+    ],
+    "audience": [
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-campus-recruitment",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f7734ef1a42fb21b7a8d5148204eb074fa1f35c3878dd403246129b4e49a6315",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-campus-recruitment/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-campus-recruitment/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "cn-supplier-delivery-chaser",
+  "name": "Supplier Delivery Chaser (China)",
+  "description": "Writes graded messages chasing a supplier for late or at-risk deliveries in China (催交货): a polite first reminder, a firm follow-up asking for a staged delivery plan, and an escalation to their manager, for WeChat or email. Also produces a call script, a recovery-plan request and a follow-up record table.",
+  "categories": {
+    "primary": "business/procurement",
+    "also": [
+      "business/small-business",
+      "industry/manufacturing"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-supplier-delivery-chaser",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "30e59e4187293bfe2ae1a686db0e6d91ed44e0d0acbad047bac97fd90a62892b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-supplier-delivery-chaser/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-supplier-delivery-chaser/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

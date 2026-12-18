@@ -1,0 +1,70 @@
+{
+  "id": "verified-security-audit",
+  "name": "Verified Security Audit",
+  "description": "Runs a security audit in phases where every candidate finding is independently re-checked before it is reported. Produces a scoped audit plan, confirmed findings with evidence and reproduction steps, rejected candidates with reasons, a coverage note and a machine-readable findings.json for a tracker or CI gate.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/verified-security-audit",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d96df11ccb8fe272dda0c9ebe82028fda98f7c17e82dca75565b7aeeab3ffed6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/verified-security-audit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/verified-security-audit/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,194 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\contact-center",
+ "content_sha256": "0525b9da0553385ae8f9120fbdc6d7b86180f5c35858e2e7731d1ac568527ce7",
+ "files": 28,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "SKILL.md:27",
+   "SKILL.md:28",
+   "android/RUNBOOK.md:58",
+   "android/SKILL.md:18",
+   "ios/RUNBOOK.md:58"
+  ],
+  "github.com": [
+   "references/samples-validation.md:6",
+   "references/samples-validation.md:7",
+   "references/samples-validation.md:8"
+  ],
+  "marketplacefront.zoom.us": [
+   "SKILL.md:29",
+   "SKILL.md:30",
+   "android/RUNBOOK.md:59",
+   "android/SKILL.md:19",
+   "android/references/android-reference-map.md:4"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 121,
+   "detail": ".env file: - See [references/environment-variables.md](references/environment-variables.md) for standardized `.env` keys and where to find each value.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/environment-variables.md",
+   "line": 3,
+   "detail": ".env file: ## Standard `.env` keys",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 3043,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5070,
+   "kind": "text"
+  },
+  {
+   "file": "android/RUNBOOK.md",
+   "bytes": 2324,
+   "kind": "text"
+  },
+  {
+   "file": "android/SKILL.md",
+   "bytes": 1693,
+   "kind": "text"
+  },
+  {
+   "file": "android/concepts/sdk-lifecycle.md",
+   "bytes": 1019,
+   "kind": "text"
+  },
+  {
+   "file": "android/examples/service-patterns.md",
+   "bytes": 1766,
+   "kind": "text"
+  },
+  {
+   "file": "android/references/android-reference-map.md",
+   "bytes": 1035,
+   "kind": "text"
+  },
+  {
+   "file": "android/troubleshooting/common-issues.md",
+   "bytes": 834,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture-and-lifecycle.md",
+   "bytes": 1962,
+   "kind": "text"
+  },
+  {
+   "file": "ios/RUNBOOK.md",
+   "bytes": 2300,
+   "kind": "text"
+  },
+  {
+   "file": "ios/SKILL.md",
+   "bytes": 1623,
+   "kind": "text"
+  },
+  {
+   "file": "ios/concepts/sdk-lifecycle.md",
+   "bytes": 1240,
+   "kind": "text"
+  },
+  {
+   "file": "ios/examples/service-patterns.md",
+   "bytes": 1680,
+   "kind": "text"
+  },
+  {
+   "file": "ios/references/ios-reference-map.md",
+   "bytes": 884,
+   "kind": "text"
+  },
+  {
+   "file": "ios/troubleshooting/common-issues.md",
+   "bytes": 980,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 1721,
+   "kind": "text"
+  },
+  {
+   "file": "references/forum-top-questions.md",
+   "bytes": 3300,
+   "kind": "text"
+  },
+  {
+   "file": "references/samples-validation.md",
+   "bytes": 1721,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-compatibility.md",
+   "bytes": 1236,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 1770,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-drift-and-breaks.md",
+   "bytes": 1626,
+   "kind": "text"
+  },
+  {
+   "file": "web/RUNBOOK.md",
+   "bytes": 2251,
+   "kind": "text"
+  },
+  {
+   "file": "web/SKILL.md",
+   "bytes": 1770,
+   "kind": "text"
+  },
+  {
+   "file": "web/concepts/lifecycle-and-events.md",
+   "bytes": 1036,
+   "kind": "text"
+  },
+  {
+   "file": "web/examples/app-context-and-state.md",
+   "bytes": 1557,
+   "kind": "text"
+  },
+  {
+   "file": "web/references/web-reference-map.md",
+   "bytes": 1214,
+   "kind": "text"
+  },
+  {
+   "file": "web/troubleshooting/common-issues.md",
+   "bytes": 862,
+   "kind": "text"
+  }
+ ]
+}

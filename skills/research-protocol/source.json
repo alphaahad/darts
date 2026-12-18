@@ -1,0 +1,70 @@
+{
+  "id": "research-protocol",
+  "name": "Research Protocol",
+  "description": "Writes a structured research protocol for academic, social-science, clinical or market studies: background and gap, primary and secondary objectives, design with rationale, participants with eligibility and sample-size basis, methods, outcomes, data management, a pre-specified analysis plan, ethics, dissemination and a timeline. For non-clinical/UX research there is a sibling clinical trial protocol skill.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "health/life-sciences",
+      "product/research"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/research-protocol",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4591198e86a3caa2c501401423201e4a266cb2cabf8504c3bf6ae1f5f3ccee04",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/research-protocol/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/research-protocol/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "clinical-trial-protocol",
+  "name": "Clinical Trial Protocol",
+  "description": "Drafts a clinical trial protocol synopsis in the structure regulators and IRBs expect: background, objectives, design, population with inclusion/exclusion, interventions, one primary endpoint aligned to the objective, statistics with sample-size assumptions flagged, safety monitoring and stopping rules, and ethics/GCP conduct. Explicitly a drafting aid for expert review, with no invented efficacy or safety data.",
+  "categories": {
+    "primary": "health/life-sciences",
+    "also": [
+      "health/clinicians",
+      "science-eng/lab"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/clinical-trial-protocol",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b21b75b3a70be85f2a96cde264393cb06c9c8d07a5e2eb06a19e7f7437100191",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/clinical-trial-protocol/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/clinical-trial-protocol/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

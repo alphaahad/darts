@@ -1,0 +1,83 @@
+{
+  "id": "scribe",
+  "name": "Scribe",
+  "description": "Reference for Zoom AI Services Scribe: fast-mode and batch transcription endpoints, Build-platform JWT auth, S3 batch inputs and webhook verification, browser microphone pseudo-streaming, and a preflight runbook. Use when integrating file or archive transcription through api.zoom.us.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/scribe",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "53d0e481fe94b5a13f1c4d812d13bd0a08eac885b698a11ee88c1f3d0a4ab37f",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "node",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.zoom.us"
+    ],
+    "credentials": [
+      "ZOOM_API_KEY",
+      "ZOOM_API_SECRET",
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_SESSION_TOKEN",
+      "WEBHOOK_SECRET"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/scribe/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/scribe/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

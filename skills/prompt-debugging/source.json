@@ -1,0 +1,69 @@
+{
+  "id": "prompt-debugging",
+  "name": "Prompt Debugging",
+  "description": "Diagnose why a prompt fails - ambiguity, missing context, unspecified format, conflicting or buried instructions - and apply the targeted fix, a corrected prompt, a generalization check and the principle behind it.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/prompt-debugging",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e7ec4decf0561a2fc02709b6a10d22b8b53095f058e1b5876eb8f7ff10194245",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prompt-debugging/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prompt-debugging/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

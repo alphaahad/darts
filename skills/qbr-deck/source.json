@@ -1,0 +1,69 @@
+{
+  "id": "qbr-deck",
+  "name": "QBR Deck",
+  "description": "Builds a Quarterly Business Review deck structure and narrative for a customer account: slide-by-slide outline with talking points, metrics and adoption review, a value narrative in the customer's own numbers, an honest section on what underdelivered, roadmap filtered to their goals, and mutual next steps with owners.",
+  "categories": {
+    "primary": "sales/success",
+    "also": [
+      "sales/ae"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/qbr-deck",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1e426bf6e79a83c6fb9ebcfbe66119c2e24ab2fffce162af488dd4d6eec82e9c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/qbr-deck/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/qbr-deck/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

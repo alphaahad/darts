@@ -1,0 +1,69 @@
+{
+  "id": "tw-income-tax-filing-prep",
+  "name": "Income Tax Filing Prep (Taiwan)",
+  "description": "Organise a household's records for Taiwan's annual individual income tax filing (綜合所得稅結算申報): income by category, exemptions and deductions to check, the choice between 標準扣除額 and 列舉扣除額, and the documents behind each. Use when asked 五月報稅要準備什麼, 幫我整理繜所稅資料, 列舉扣除還是標準扣除, 第一次報稅怎麼報, or prepare my Taiwan income tax filing. Produces an income table, a dependants list, a deductions worksheet with evidence, a comparison approach for the two deduction methods and questions for the 國稅局.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/tw-income-tax-filing-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "65dd655dcd5a8d93eb97a6b00f825ebd59e24fbc06d39ce5659e4f31268b6c6b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tw-income-tax-filing-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tw-income-tax-filing-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

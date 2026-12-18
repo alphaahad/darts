@@ -1,0 +1,69 @@
+{
+  "id": "digital-legacy-planner",
+  "name": "Digital Legacy Planner",
+  "description": "Plans what happens to your digital life: a tiered account inventory, an access plan built on platform legacy settings and password-manager emergency access rather than shared passwords, a wishes document, and an executor's digital checklist. Not legal advice.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/digital-legacy-planner",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1d5b05f3e4a64bf56e5c9110fd2ed2b00512d8ca74ac5944f7941bb7e271fde5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/digital-legacy-planner/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/digital-legacy-planner/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

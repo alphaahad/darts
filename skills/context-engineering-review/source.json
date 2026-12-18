@@ -1,0 +1,69 @@
+{
+  "id": "context-engineering-review",
+  "name": "Context Engineering Review",
+  "description": "Review what an LLM feature or agent actually puts in its context window and find what is bloating, missing or conflicting: a component inventory with keep/cut/restructure verdicts, ordering and caching fixes, and a token budget.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/fde"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/context-engineering-review",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a7d65fc7561672cab2b2cb15271f000a3c6773991c786dddd25609b1198af7e6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/context-engineering-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/context-engineering-review/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

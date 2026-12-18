@@ -1,0 +1,66 @@
+{
+  "id": "fit-for-work-statement",
+  "name": "Fit for Work Statement",
+  "description": "Words a fit note or sick note comment from the clinician's assessment: what the person can and cannot do, for how long, and the adjustments that would let them work - in functional terms an employer can act on, disclosing only what the patient agreed. Lists the open questions the clinician must settle before signing.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/fit-for-work-statement",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "baaab9bcf44b81011dd79020fdd96f0c0f238354dfffbf9f0bb4b796e26fbf36",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fit-for-work-statement/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fit-for-work-statement/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

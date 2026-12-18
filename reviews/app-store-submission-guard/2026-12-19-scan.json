@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\app-store-submission-guard",
+ "content_sha256": "409ca9f20534a5a972105f3c117602bce6efaa136dafdb829f283b768e31e50c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.apple.com": [
+   "references/rejection-patterns.md:7"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:89"
+  ],
+  "play.google.com": [
+   "references/rejection-patterns.md:8"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6185,
+   "kind": "text"
+  },
+  {
+   "file": "references/rejection-patterns.md",
+   "bytes": 6749,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "retro-analysis",
+  "name": "Retro Analysis",
+  "description": "Analyses sprint delivery data and produces a structured retrospective brief: completion stats, pattern analysis, Start/Stop/Continue prompts and one concrete experiment for the next sprint. Use when asked to run a retrospective, analyse sprint data or prepare a retro brief.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/retro-analysis",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5940a88da0dbe435a92b87bbbe90f447afd7c78137f52aac8d44a61b87e2ee81",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/retro-analysis/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/retro-analysis/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

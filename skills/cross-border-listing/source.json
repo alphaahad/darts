@@ -1,0 +1,71 @@
+{
+  "id": "cross-border-listing",
+  "name": "Cross-Border Listing",
+  "description": "Write a product listing for an overseas marketplace or store, localised for the buyer rather than translated: title, bullets, description, search terms and the claims that must or must not appear. Use when asked 帮我写亚马逊 listing or to localise a listing for Amazon, TikTok Shop, Shopee, Lazada, Etsy or Shopify. Produces the listing within field limits, a keyword map, a claim check and an image list.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "marketing/content",
+      "marketing/seo"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cross-border-listing",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ad52af0c2d9d873b4d9a22e8d15f102977f6ef8317e0093b580e9c0402e6fe44",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cross-border-listing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cross-border-listing/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

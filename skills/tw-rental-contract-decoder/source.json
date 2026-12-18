@@ -1,0 +1,69 @@
+{
+  "id": "tw-rental-contract-decoder",
+  "name": "Taiwan Rental Contract Decoder",
+  "description": "Reads a Taiwan residential lease clause by clause in plain Traditional Chinese: rent and deposit, repairs, early termination, what the landlord may not restrict, and whether the form follows the government's standard contract terms. Produces a clause table with risk, a comparison checklist, missing terms, wording to request, and questions for the local land office or consumer hotline.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/tw-rental-contract-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d8398dbb5111a518231620ecac4db653548ae7e823c2a533c2ca70f2ff1cd353",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tw-rental-contract-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tw-rental-contract-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

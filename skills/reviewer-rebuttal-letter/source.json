@@ -1,0 +1,70 @@
+{
+  "id": "reviewer-rebuttal-letter",
+  "name": "Reviewer Rebuttal Letter",
+  "description": "Writes the response-to-reviewers letter for a revised journal article or conference paper: every comment quoted and numbered, a direct answer first, the change made with its manuscript location, and an evidenced, courteous reply where the authors disagree. Use when asked to draft a rebuttal, reply to reviewer 2 or handle major revisions. Produces a triage table, the editor cover note, the point-by-point response, a to-do list and a letter-to-manuscript consistency check.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "education/higher-ed",
+      "media/editing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/reviewer-rebuttal-letter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "48a9e81b901b1fbe8047ce4deb9f11c19c5b1c05e9d71d6601035160fbef90e1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/reviewer-rebuttal-letter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/reviewer-rebuttal-letter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

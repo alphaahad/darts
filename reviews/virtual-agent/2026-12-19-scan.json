@@ -1,0 +1,152 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\virtual-agent",
+ "content_sha256": "c4ebe5d9a95b1ed7489a23ab577c026250994892f87d5b6b7e67c16425ba0ff5",
+ "files": 24,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.zoom.us": [
+   "SKILL.md:20",
+   "SKILL.md:21",
+   "SKILL.md:22",
+   "SKILL.md:23",
+   "android/SKILL.md:16"
+  ],
+  "github.com": [
+   "references/samples-validation.md:4",
+   "references/samples-validation.md:5"
+  ],
+  "us01ccistatic.zoom.us": [
+   "web/examples/campaign-and-entry-patterns.md:6"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "RUNBOOK.md",
+   "bytes": 1060,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3321,
+   "kind": "text"
+  },
+  {
+   "file": "android/SKILL.md",
+   "bytes": 1488,
+   "kind": "text"
+  },
+  {
+   "file": "android/concepts/webview-lifecycle.md",
+   "bytes": 389,
+   "kind": "text"
+  },
+  {
+   "file": "android/examples/js-bridge-patterns.md",
+   "bytes": 1023,
+   "kind": "text"
+  },
+  {
+   "file": "android/references/android-reference-map.md",
+   "bytes": 640,
+   "kind": "text"
+  },
+  {
+   "file": "android/troubleshooting/common-issues.md",
+   "bytes": 650,
+   "kind": "text"
+  },
+  {
+   "file": "concepts/architecture-and-lifecycle.md",
+   "bytes": 949,
+   "kind": "text"
+  },
+  {
+   "file": "ios/SKILL.md",
+   "bytes": 1404,
+   "kind": "text"
+  },
+  {
+   "file": "ios/concepts/webview-lifecycle.md",
+   "bytes": 451,
+   "kind": "text"
+  },
+  {
+   "file": "ios/examples/js-bridge-patterns.md",
+   "bytes": 936,
+   "kind": "text"
+  },
+  {
+   "file": "ios/references/ios-reference-map.md",
+   "bytes": 641,
+   "kind": "text"
+  },
+  {
+   "file": "ios/troubleshooting/common-issues.md",
+   "bytes": 583,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 844,
+   "kind": "text"
+  },
+  {
+   "file": "references/samples-validation.md",
+   "bytes": 1026,
+   "kind": "text"
+  },
+  {
+   "file": "references/versioning-and-drift.md",
+   "bytes": 823,
+   "kind": "text"
+  },
+  {
+   "file": "scenarios/high-level-scenarios.md",
+   "bytes": 961,
+   "kind": "text"
+  },
+  {
+   "file": "troubleshooting/common-drift-and-breaks.md",
+   "bytes": 942,
+   "kind": "text"
+  },
+  {
+   "file": "web/SKILL.md",
+   "bytes": 1498,
+   "kind": "text"
+  },
+  {
+   "file": "web/concepts/lifecycle-and-events.md",
+   "bytes": 608,
+   "kind": "text"
+  },
+  {
+   "file": "web/examples/campaign-and-entry-patterns.md",
+   "bytes": 944,
+   "kind": "text"
+  },
+  {
+   "file": "web/references/web-reference-map.md",
+   "bytes": 590,
+   "kind": "text"
+  },
+  {
+   "file": "web/troubleshooting/common-issues.md",
+   "bytes": 669,
+   "kind": "text"
+  }
+ ]
+}

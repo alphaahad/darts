@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\code-review-checklist",
+ "content_sha256": "3408aa8d7bf99993a98ba6a357c12e3c63997ff1fe7cd4d0c41fe4b61f6b6a31",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:151"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7632,
+   "kind": "text"
+  },
+  {
+   "file": "references/review-depth-calibration.md",
+   "bytes": 2232,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 9884,
+   "kind": "text"
+  },
+  {
+   "file": "templates/review-record.md",
+   "bytes": 900,
+   "kind": "text"
+  }
+ ]
+}

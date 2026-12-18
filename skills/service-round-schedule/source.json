@@ -1,0 +1,71 @@
+{
+  "id": "service-round-schedule",
+  "name": "Service Round Schedule",
+  "description": "Plans a small service team's week of jobs: fixed-time jobs first, then grouping by area, fitting durations and arrival windows into working days with travel, breaks and buffer, assigning people and kit. Produces a week-at-a-glance schedule, per-person day sheets, kit lists by day and the conflicts to resolve.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "services/personal-services",
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/service-round-schedule",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "110022874d1a26f7e637776d747aab2ce5545395d678a65359b6e336f492598e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/service-round-schedule/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/service-round-schedule/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

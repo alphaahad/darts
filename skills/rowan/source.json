@@ -1,0 +1,80 @@
+{
+  "id": "rowan",
+  "name": "Rowan",
+  "description": "Cloud molecular-modelling and medicinal-chemistry workflows through the Rowan Python API: pKa and macropKa, conformers, tautomers, docking, cofolding, MSA, MD, ADMET and descriptors. Covers authentication, projects, batch submission and webhooks; requires ROWAN_API_KEY.",
+  "categories": {
+    "primary": "science-eng/chemical",
+    "also": [
+      "education/researchers",
+      "science-eng/lab"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/rowan",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "86d1114b8ac13d12b09709e92eaa1cb10548b7a107366849ac273f2616196e4b",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.rowansci.com",
+      "pypi.org"
+    ],
+    "credentials": [
+      "ROWAN_API_KEY"
+    ],
+    "installs_packages": [
+      "rowan-python==3.2.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/rowan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/rowan/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

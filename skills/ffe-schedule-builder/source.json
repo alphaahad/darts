@@ -1,0 +1,70 @@
+{
+  "id": "ffe-schedule-builder",
+  "name": "FF&E Schedule Builder",
+  "description": "Turns interior selections into a room-by-room FF&E schedule with unique reference codes, supplier, dimensions, finish, quantity, cost, lead times and status, plus budget totals and a missing-information report.",
+  "categories": {
+    "primary": "built/interior",
+    "also": [
+      "business/project-management"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ffe-schedule-builder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cd3af3d9f2301fc342fff7dbe769f1b1a921571c0f125c16e13cc0bfb9279129",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ffe-schedule-builder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ffe-schedule-builder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

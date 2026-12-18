@@ -1,0 +1,69 @@
+{
+  "id": "cn-study-visa-prep",
+  "name": "Study Visa Preparation",
+  "description": "Prepares a student visa application for a Chinese student going abroad, in Simplified Chinese: the country-specific document checklist (US F-1, UK Student, Australia 500, Canada study permit), a funds plan, a timeline working back from course start, honest interview or statement outlines, a refusal-risk check and next steps after a refusal. Use when asked 留学签证怎么办, F-1 签证材料 or 被拒签了怎么办. Not immigration advice; confirm every figure on the official site.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "everyday/travel"
+    ],
+    "audience": [
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-study-visa-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9ceca1ce96749e632941f28e1e297e5e26fddccacbd906bc8c0bc6ca7739e3ee",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-study-visa-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-study-visa-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "law-multi-jurisdiction-matrix",
+  "name": "Multi-Jurisdiction Question Matrix",
+  "description": "Set one set of legal questions across several jurisdictions in one comparable table: questions framed to be answered briefly, a column per jurisdiction filled only from local counsel's supplied answers, sources and confidence recorded, and differences that affect the deal drawn out. Produces the matrix, a missing-or-not-comparable list and a client summary. A drafting aid for lawyers, not legal advice.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "business/strategy"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/law-multi-jurisdiction-matrix",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0c3794f409ef3672ae8d631c78181354e7a943cdaa7942aca796a4461e5c1b80",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/law-multi-jurisdiction-matrix/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/law-multi-jurisdiction-matrix/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

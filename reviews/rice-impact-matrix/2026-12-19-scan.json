@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\rice-impact-matrix",
+ "content_sha256": "078ce9bcab05980d3a3c779fd3dfe626a9056bc4b365f2eddb67fbc78985fc9e",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:96"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5871,
+   "kind": "text"
+  },
+  {
+   "file": "references/strategic-weighting.md",
+   "bytes": 2190,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 7277,
+   "kind": "text"
+  },
+  {
+   "file": "templates/matrix-worksheet.md",
+   "bytes": 903,
+   "kind": "text"
+  }
+ ]
+}

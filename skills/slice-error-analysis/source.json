@@ -1,0 +1,69 @@
+{
+  "id": "slice-error-analysis",
+  "name": "Slice Error Analysis",
+  "description": "Plan and write up an error analysis by slice: which segments to cut by, the metric and count per slice, where a model underperforms beyond noise, hypotheses with tests, and the slices too small to judge.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "data/scientist"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/slice-error-analysis",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "582e780f4eeace033a40e40df740c22ba72e747c0e49c16904af5c3083909b20",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/slice-error-analysis/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/slice-error-analysis/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

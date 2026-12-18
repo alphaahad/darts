@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\inspection-report-decoder",
+ "content_sha256": "266f70220dde6939e9f258e21c1e44876a736a23c4f3b74c088ddc1830e46f73",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4721,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6415,
+   "kind": "text"
+  }
+ ]
+}

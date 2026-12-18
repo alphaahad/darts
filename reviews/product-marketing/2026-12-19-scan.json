@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\product-marketing",
+ "content_sha256": "293df0eade4ba89eab10060be75b2ad8ff823f9c80bdc4f345d7ccba562b3c42",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/brand-voice.md:103"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15928,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 8129,
+   "kind": "text"
+  },
+  {
+   "file": "references/brand-voice.md",
+   "bytes": 8361,
+   "kind": "text"
+  }
+ ]
+}

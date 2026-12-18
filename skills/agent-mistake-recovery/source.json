@@ -1,0 +1,69 @@
+{
+  "id": "agent-mistake-recovery",
+  "name": "Agent Mistake Recovery",
+  "description": "First-hour recovery when an AI agent booked, bought, sent or cancelled the wrong thing: pause the agent, capture the record, reverse deadline-bound items in order, tell the affected person or business, and add one rule tied to the cause so it does not repeat.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/agent-mistake-recovery",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e78cb8c5bc4ee3d22ef299e7a14ca40aece50ec1c70488bef272c512b17bbecc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/agent-mistake-recovery/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/agent-mistake-recovery/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

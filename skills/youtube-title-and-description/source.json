@@ -1,0 +1,69 @@
+{
+  "id": "youtube-title-and-description",
+  "name": "YouTube Title and Description",
+  "description": "Writes a finished video's YouTube metadata: three to five title options with character counts and angles, a full description whose first two lines carry the promise, chapter timestamps from the supplied transcript or marked placeholders, tags and a pinned comment.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "media/creators"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/youtube-title-and-description",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c39468b3475213bb40dd9fec130c0b515f515169c2999e7b1b421b67ba1219b2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/youtube-title-and-description/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/youtube-title-and-description/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

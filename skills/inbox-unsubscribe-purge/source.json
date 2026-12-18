@@ -1,0 +1,69 @@
+{
+  "id": "inbox-unsubscribe-purge",
+  "name": "Inbox Unsubscribe Purge",
+  "description": "Cuts inbox volume at the source: a sender census by measured volume, kill/digest/keep sorting, safe-unsubscribe rules that separate legitimate senders from spam-report-never-click, and paste-ready filters plus source-settings fixes so the purge becomes a habit.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/inbox-unsubscribe-purge",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "3b13f432e16bd4588744a67c493e63f2136e764d8097a9b3eb57bad73841806a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/inbox-unsubscribe-purge/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/inbox-unsubscribe-purge/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

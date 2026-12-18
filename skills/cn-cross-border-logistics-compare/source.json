@@ -1,0 +1,70 @@
+{
+  "id": "cn-cross-border-logistics-compare",
+  "name": "跨境物流方案对比 (Cross-Border Logistics Comparison)",
+  "description": "Compares cross-border shipping options for a Chinese seller - direct parcel, dedicated line, air or sea freight to an overseas warehouse, marketplace fulfilment - on landed cost, lead time, risk and cash tied up. Produces a comparison table to fill with forwarder quotes, a per-unit landed-cost template, a stock and cash-flow view and questions for forwarders and brokers.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-cross-border-logistics-compare",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "768706f53269998a758c19827e9124c70dbe01aae6ca7cd1588121b73b6e2729",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-cross-border-logistics-compare/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-cross-border-logistics-compare/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

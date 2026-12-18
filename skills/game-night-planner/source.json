@@ -1,0 +1,69 @@
+{
+  "id": "game-night-planner",
+  "name": "Game Night Planner",
+  "description": "Plan a game night for the specific people coming: a sequenced lineup matched to player count, weight tolerance and time, with teach-time estimates, plan-B branches when the guest list changes, and shelf-first recommendations.",
+  "categories": {
+    "primary": "everyday/hobbies",
+    "also": [
+      "everyday/events"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/game-night-planner",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "bbaecd2d6eb9b6171878ea30e7e8f35a396767d1c6ad842d28b4faba2aa79d85",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/game-night-planner/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/game-night-planner/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

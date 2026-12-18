@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\cs-escalation-brief",
+ "content_sha256": "b5b04fff5b74db45aad0ab9f9d62ddde336636e9986ffd1aa3ac320529b1e6b2",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:211"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8938,
+   "kind": "text"
+  },
+  {
+   "file": "references/deescalation-sequencing.md",
+   "bytes": 2601,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 12386,
+   "kind": "text"
+  },
+  {
+   "file": "templates/escalation-brief.md",
+   "bytes": 1056,
+   "kind": "text"
+  }
+ ]
+}

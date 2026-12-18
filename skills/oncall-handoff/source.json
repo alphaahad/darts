@@ -1,0 +1,69 @@
+{
+  "id": "oncall-handoff",
+  "name": "On-Call Handoff",
+  "description": "Writes a compact end-of-shift on-call handoff for the incoming engineer: open incidents with next steps and owners, silenced or flapping alerts with expiry, in-flight investigations, recent risky changes with rollback paths, upcoming events and one-line asks. Transfers state and attention, not a shift journal.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/eng-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/oncall-handoff",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ad6e75d5d903b85bab7e9c417791aef5cceb81fe9e08ed77a2c2d4c81e39fb25",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/oncall-handoff/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/oncall-handoff/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

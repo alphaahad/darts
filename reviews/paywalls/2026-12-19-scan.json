@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\paywalls",
+ "content_sha256": "c13b8f0b580b4055104bd26a7aa04e85ff5fb0a6d4ffa97cc177a81fb529592f",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5855,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 8160,
+   "kind": "text"
+  },
+  {
+   "file": "references/experiments.md",
+   "bytes": 5801,
+   "kind": "text"
+  },
+  {
+   "file": "references/mobile-subscription-paywalls.md",
+   "bytes": 5387,
+   "kind": "text"
+  }
+ ]
+}

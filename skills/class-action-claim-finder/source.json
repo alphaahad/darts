@@ -1,0 +1,69 @@
+{
+  "id": "class-action-claim-finder",
+  "name": "Class-Action Claim Finder",
+  "description": "Work out whether you are eligible for a class-action settlement or refund program and file before the deadline: how to find the real settlement, an eligibility read against the class definition, proof needed, filing steps, deadline tracking, honest payout expectations and scam avoidance. Not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "everyday/shopping"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/class-action-claim-finder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0551179d007e0a35487198d703ed5f109eda3ea1b303f684dbe2350259356be4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/class-action-claim-finder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/class-action-claim-finder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

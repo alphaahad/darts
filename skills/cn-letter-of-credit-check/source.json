@@ -1,0 +1,70 @@
+{
+  "id": "cn-letter-of-credit-check",
+  "name": "Letter of Credit Check",
+  "description": "Reviews a letter of credit and export documents for a Chinese exporter (信用证审证与审单) in Simplified Chinese: L/C fields against the contract, soft clauses with amendment wording, and a document-by-document discrepancy checklist citing UCP 600 articles marked 需核实. Use when asked 信用证审证, 单证不符点 or to check documents before presentation. Not legal or banking advice; the bank's documentary credit team has the final view.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "finance/accounting"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-letter-of-credit-check",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0ce8f71226c2481a50d1ba7d602423713a490e63946a6c1fe36dbe3b56751bdd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-letter-of-credit-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-letter-of-credit-check/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "outpatient-clinic-letter",
+  "name": "Outpatient Clinic Letter",
+  "description": "Drafts an outpatient clinic letter addressed to the patient and copied to the GP from dictation or bullet notes: a summary box with diagnoses, medicines changed and actions for the GP, the plain-language letter to the patient, a medicines table and the gaps to query. Use when asked to write up a clinic appointment or turn dictation into a clinic letter. Produces a structured letter with an actions-for-GP box.",
+  "categories": {
+    "primary": "health/clinicians",
+    "also": [
+      "health/health-admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/outpatient-clinic-letter",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "482f867f5742ddcf7aba5fae29053a0d9bf42d36cc766f80eb564066dd5817bb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/outpatient-clinic-letter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/outpatient-clinic-letter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

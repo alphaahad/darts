@@ -1,0 +1,83 @@
+{
+  "id": "pyzotero",
+  "name": "Pyzotero",
+  "description": "Manages Zotero reference libraries with the pyzotero Python client (1.15.2): reading and writing items, collections, tags and attachments through the Zotero Web API or local API, exporting BibTeX/CSL-JSON bibliographies, full-text access, pagination, the CLI and MCP server, and error handling.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "science-eng/lab",
+      "education/librarians"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pyzotero",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "dcbc26f0959c946ec33921be88bf387e8384c165bdd4d815e6afd2156b8a083c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.zotero.org",
+      "api.semanticscholar.org"
+    ],
+    "credentials": [
+      "ZOTERO_API_KEY",
+      "PYZOTERO_LOCAL_API_KEY"
+    ],
+    "installs_packages": [
+      "pyzotero==1.15.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "permanent deletion of Zotero items, collections or attachments"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pyzotero/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pyzotero/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

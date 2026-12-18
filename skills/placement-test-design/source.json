@@ -1,0 +1,69 @@
+{
+  "id": "placement-test-design",
+  "name": "Placement Test Design",
+  "description": "Design a short placement test that puts a new learner at the right starting level: the decision the test makes, an item plan by level, branching and stopping rules, the placement rule, accuracy checks and the first-minute experience.",
+  "categories": {
+    "primary": "education/instructional-design",
+    "also": [
+      "education/teachers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/placement-test-design",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4536ed4300f28078eb1f8fe7c24826f7c42870c234c880855687f11eb28b7b23",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/placement-test-design/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/placement-test-design/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

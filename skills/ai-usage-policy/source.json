@@ -1,0 +1,71 @@
+{
+  "id": "ai-usage-policy",
+  "name": "AI Usage Policy",
+  "description": "Writes a one-page AI usage policy people can follow: approved tools, data traffic-lights, disclosure duties and review obligations, plus the decision log for counsel. Not a substitute for legal advice.",
+  "categories": {
+    "primary": "legal/compliance",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ai-usage-policy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "eecbc6066cf316aac38a43ea990cdbe697c9173f6234ed9d7788e79d48d4a26e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ai-usage-policy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ai-usage-policy/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

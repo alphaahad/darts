@@ -1,0 +1,71 @@
+{
+  "id": "zoom-apps-sdk",
+  "name": "Zoom Apps SDK",
+  "description": "Reference for the Zoom Apps SDK: building web apps that run inside Zoom meetings, webinars, the main client and Zoom Phone, covering running contexts, the Layers API, in-client OAuth, security headers, environment variables and troubleshooting.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "learn",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/zoom-apps-sdk",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "09c1644326ba1319b51713b7bd8fac13cb9870a24850903708c757d6be127064",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/zoom-apps-sdk/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/zoom-apps-sdk/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

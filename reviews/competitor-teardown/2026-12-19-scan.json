@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\competitor-teardown",
+ "content_sha256": "b7914a34f7765ac79ca4e025c80f75dad11a07bda6c84d1b3b4fd4360b948d55",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:103"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6165,
+   "kind": "text"
+  },
+  {
+   "file": "references/intel-sourcing-guide.md",
+   "bytes": 3290,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 13694,
+   "kind": "text"
+  },
+  {
+   "file": "templates/teardown-skeleton.md",
+   "bytes": 2013,
+   "kind": "text"
+  }
+ ]
+}

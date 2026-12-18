@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\churn-analysis",
+ "content_sha256": "fe536e9564c33a982138f1f7007d564e7917ed3e64bb761b42fbb9129000d28f",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:220"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10224,
+   "kind": "text"
+  },
+  {
+   "file": "references/avoidability-calls.md",
+   "bytes": 2345,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 7029,
+   "kind": "text"
+  },
+  {
+   "file": "templates/churn-report.md",
+   "bytes": 1120,
+   "kind": "text"
+  }
+ ]
+}

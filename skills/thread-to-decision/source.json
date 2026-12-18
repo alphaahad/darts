@@ -1,0 +1,70 @@
+{
+  "id": "thread-to-decision",
+  "name": "Thread to Decision",
+  "description": "Lands a sprawling chat thread on an actual decision: a fair summary of positions with names, the one question isolated with side-quests parked, a decider/deadline/silence-meaning proposal, the closure message with dissent acknowledged, and a durable record linked both ways. Use when a thread is going in circles, a decision must be extracted or threads never conclude. Produces the summary, structure injection, closure and record.",
+  "categories": {
+    "primary": "business/project-management",
+    "also": [
+      "business/operations",
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/thread-to-decision",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e5a894c4023e7f8f663e39838a59b8a020d0988714283ee771eac71b4372a6ab",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/thread-to-decision/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/thread-to-decision/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

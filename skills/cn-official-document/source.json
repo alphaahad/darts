@@ -1,0 +1,69 @@
+{
+  "id": "cn-official-document",
+  "name": "Chinese Official Document (公文)",
+  "description": "Drafts a Chinese official document (公文) in the right type of the 15, with every required element in GB/T 9704-2012 order: 版头, 主体, 版记, the 一、（一）1.（1） heading levels, a Word/WPS layout specification, and type-specific checks such as one matter per 请示. Leaves 发文字号 and missing facts as placeholders instead of inventing them.",
+  "categories": {
+    "primary": "public/government",
+    "also": [
+      "business/admin",
+      "media/technical-writing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-official-document",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "07b957211a5192da184fe5e12b3bd45670ea60c0a99d6dcdfdca801d854f589e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-official-document/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-official-document/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

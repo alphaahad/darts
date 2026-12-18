@@ -1,0 +1,71 @@
+{
+  "id": "meeting-notes",
+  "name": "Meeting Notes",
+  "description": "Turns raw notes or a transcript into structured meeting notes: decisions with context and owners, action items with one owner and a date each, open questions with who answers and by when, and next steps. Adapts the template to 1:1s, sprint planning, product reviews and stakeholder syncs.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "business/admin",
+      "product/pm"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/meeting-notes",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ff1f7f03d7664619b5711ab80b43210ee3cf7ea542a93d283b07008c5167470c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/meeting-notes/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/meeting-notes/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

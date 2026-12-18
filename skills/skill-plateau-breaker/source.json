@@ -1,0 +1,67 @@
+{
+  "id": "skill-plateau-breaker",
+  "name": "Skill Plateau Breaker",
+  "description": "Diagnoses why improvement at a skill has stalled - comfort-zone practice, a missing feedback loop, one capping sub-skill or a need for recovery - and returns the specific unlock, a targeted practice plan for the bottleneck, a feedback fix and honest expectations.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/skill-plateau-breaker",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "67385a79f5d6bc54c888669e132da2d235676c48ead73848ee55849f39800a71",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/skill-plateau-breaker/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/skill-plateau-breaker/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

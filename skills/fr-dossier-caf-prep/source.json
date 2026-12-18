@@ -1,0 +1,69 @@
+{
+  "id": "fr-dossier-caf-prep",
+  "name": "CAF File Prep (France)",
+  "description": "Prepare a household's file for the French family benefits office (CAF): the situation to declare, the supporting documents, the changes to report, and a tracker for requests and replies. Use when asked to prepare my CAF application, apply for housing benefit in France, report a change of situation to the CAF or respond to a CAF request for documents. Produces a situation summary, a documents checklist, a changes-to-declare list, a message for the CAF space in French and a tracker.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "everyday/family"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/fr-dossier-caf-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2f631ab378b54fa847d05b7eacc740f8f326695e317593c41e63a5811d4d6ec4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fr-dossier-caf-prep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fr-dossier-caf-prep/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

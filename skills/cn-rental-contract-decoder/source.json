@@ -1,0 +1,69 @@
+{
+  "id": "cn-rental-contract-decoder",
+  "name": "Rental Contract Decoder (China)",
+  "description": "Read a Chinese residential tenancy contract (房屋租赁合同) clause by clause in plain language: rent and deposit terms, who pays what, repairs, early termination, subletting and the clauses that favour the landlord or agency. Use when asked 帮我看租房合同, 租房合同有哪些坑, 中介合同能签吗, 押一付三什么意思, or decode my rental contract before signing. Produces a clause table with plain meaning and risk level, missing clauses, wording to request and a pre-signing checklist of documents to see.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-rental-contract-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "25dfa16fec63c90c6502debf6a17eb984045ca40bde8073bbd48d5f6f483c740",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-rental-contract-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-rental-contract-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

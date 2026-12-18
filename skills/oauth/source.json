@@ -1,0 +1,72 @@
+{
+  "id": "oauth",
+  "name": "Zoom OAuth",
+  "description": "Reference for Zoom authentication: app credentials, grant types (S2S, user authorization code, device flow, chatbot client credentials), scopes, PKCE, state, token refresh and error codes 4700-4741. Use when implementing or debugging Zoom OAuth.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/backend",
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/oauth",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "cb92edd70df3520e810397eb03ecd7c6a3794f85d5d0ce9bbd040ac87787f843",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/oauth/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/oauth/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

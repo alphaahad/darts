@@ -1,0 +1,69 @@
+{
+  "id": "cn-cross-border-unit-economics",
+  "name": "Cross-Border Unit Economics",
+  "description": "Works out the profit on one cross-border order for a Chinese seller: selling price down to net profit through product cost, freight, marketplace fees, payment and currency costs, advertising, returns and tax, with a break-even price, advertising ceiling and sensitivity table. Not legal, tax or customs advice.",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-cross-border-unit-economics",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "16c8c82b998217e9d9b2b3d59c3b645eceddbddf89990f4fe4db5e77160b707a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-cross-border-unit-economics/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-cross-border-unit-economics/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

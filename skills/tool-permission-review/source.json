@@ -1,0 +1,70 @@
+{
+  "id": "tool-permission-review",
+  "name": "Tool Permission Review",
+  "description": "Audits what an agent is actually allowed to do: inventories every tool, MCP server and native capability by blast radius, cuts what the task does not need, flags dangerous combinations, and tiers each survivor allow/ask/deny. Produces the permission inventory, least-privilege cuts and a kill-switch plan for autonomous setups.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/tool-permission-review",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "988b7cc8f9223c2f5f26ccc4f39526404f47b45c99a4ff365f4060c28576d69d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tool-permission-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tool-permission-review/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

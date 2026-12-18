@@ -1,0 +1,90 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\revops",
+ "content_sha256": "d406af7de520a8e14657f9992708db71d9514ede87ae02d434abb6d91b3e36c5",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "community.hubspot.com": [
+   "references/pipeline-math.md:121"
+  ],
+  "developer.salesforce.com": [
+   "references/pipeline-math.md:121",
+   "references/pipeline-math.md:121",
+   "references/pipeline-math.md:121"
+  ],
+  "github.com": [
+   "SKILL.md:336",
+   "SKILL.md:340",
+   "SKILL.md:341",
+   "SKILL.md:342",
+   "SKILL.md:343"
+  ],
+  "knowledge.hubspot.com": [
+   "references/scoring-models.md:224"
+  ],
+  "scikit-learn.org": [
+   "references/scoring-models.md:218",
+   "references/scoring-models.md:218"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 242,
+   "detail": "| Standard pricing | Auto-approved |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17252,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 8543,
+   "kind": "text"
+  },
+  {
+   "file": "references/automation-playbooks.md",
+   "bytes": 11165,
+   "kind": "text"
+  },
+  {
+   "file": "references/inbound-routing.md",
+   "bytes": 4642,
+   "kind": "text"
+  },
+  {
+   "file": "references/lifecycle-definitions.md",
+   "bytes": 9445,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipeline-math.md",
+   "bytes": 10141,
+   "kind": "text"
+  },
+  {
+   "file": "references/routing-rules.md",
+   "bytes": 6792,
+   "kind": "text"
+  },
+  {
+   "file": "references/scoring-models.md",
+   "bytes": 10678,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "eulogy-and-obituary-writer",
+  "name": "Eulogy & Obituary Writer",
+  "description": "Helps write a eulogy or obituary from your own memories: a warm draft in your voice, the right shape and length for the setting, the specific details that make it theirs, and delivery help for the day.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [
+      "everyday/events"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/eulogy-and-obituary-writer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "dd42c31fffca0412bc0055c3f1fbc645c48d534e2fdbe5431766500127a54345",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/eulogy-and-obituary-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/eulogy-and-obituary-writer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

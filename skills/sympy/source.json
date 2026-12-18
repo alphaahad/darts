@@ -1,0 +1,79 @@
+{
+  "id": "sympy",
+  "name": "SymPy Symbolic Mathematics",
+  "description": "Performs exact symbolic mathematics with SymPy: algebra, calculus, equation solving, symbolic linear algebra, physics, and lambdify or LaTeX code generation. Use when a task needs symbolic results, explicit assumptions or exact arithmetic; use NumPy or SciPy for purely numerical workloads.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "education/researchers",
+      "data/scientist"
+    ],
+    "audience": [
+      "professional",
+      "specialist",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/sympy",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "51c9f223ec2f68c8a9d46ebf8f1372cb7f4a1babd330fed1b337c57fde9d15af",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "sympy==1.14.0",
+      "numpy==2.5.3",
+      "scipy==1.18.1",
+      "matplotlib==3.11.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sympy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sympy/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

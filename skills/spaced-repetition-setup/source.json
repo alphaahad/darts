@@ -1,0 +1,68 @@
+{
+  "id": "spaced-repetition-setup",
+  "name": "Spaced-Repetition Setup",
+  "description": "Sets up spaced repetition that sticks: atomic, testable card-writing rules, the expanding-interval review cadence, what is worth carding versus learning by doing, the failure modes that make people quit, and a starter batch.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/spaced-repetition-setup",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "67852ba766f46b742ec2df0afa42f2cd0adf4b8c1bc4a6d3eedddae21cf1f344",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/spaced-repetition-setup/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/spaced-repetition-setup/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

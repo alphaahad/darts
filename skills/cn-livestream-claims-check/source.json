@@ -1,0 +1,71 @@
+{
+  "id": "cn-livestream-claims-check",
+  "name": "Livestream Claims Check (China)",
+  "description": "Check a live-commerce script or product page in Chinese for risky claims before it goes on air (直播话术合规自查): absolute wording, efficacy or medical-sounding claims, price comparisons and guarantees that need evidence. Use when asked 帮我检查直播话术有没有违规 or 直播间哪些词不能用. Produces a line-by-line risk table with safer wording, the evidence needed and questions for the platform's rules. A first pass, not clearance.",
+  "categories": {
+    "primary": "legal/compliance",
+    "also": [
+      "marketing/social",
+      "services/retail"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-livestream-claims-check",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a6814db620c0310b1b64219a79771a25ea140e9a5276b5784e1a566ce4f8ab85",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-livestream-claims-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-livestream-claims-check/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

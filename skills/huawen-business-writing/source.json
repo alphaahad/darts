@@ -1,0 +1,70 @@
+{
+  "id": "huawen-business-writing",
+  "name": "Huawen Business Writing (新马华文商务写作)",
+  "description": "Writes finished Chinese business emails, notices, proposals and WhatsApp messages for Singapore and Malaysian readers in the register they expect: local terms, S$ or RM amounts, local date formats and names, with an English or Malay version when the reader needs one, plus notes on the usage choices made.",
+  "categories": {
+    "primary": "business/admin",
+    "also": [
+      "media/translation",
+      "marketing/email-crm"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/huawen-business-writing",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2ddec10839edcaa24a580d7013a54dfb90467ff2860c3c023add00bef0a1c92a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/huawen-business-writing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/huawen-business-writing/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

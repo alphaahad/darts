@@ -1,0 +1,70 @@
+{
+  "id": "ca-benefits-and-credits-checklist",
+  "name": "Canada Benefits & Credits Checklist",
+  "description": "Build a checklist of Canadian federal and provincial benefits and credits to look into for a household, from the facts the user gives: what each is called, who administers it, what triggers eligibility in general terms and what to do to apply or keep it. Use after a life change or to make sure no credits are missed. Produces a benefits-to-check table, an updates-to-make list and questions for the CRA or the province.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/ca-benefits-and-credits-checklist",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4511e8d6478639c765e8301f54b44c585edf98f0ff76f01cfce1e85f5f34ff63",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ca-benefits-and-credits-checklist/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ca-benefits-and-credits-checklist/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "what-if-oracle",
+  "name": "What-If Oracle",
+  "description": "Stress-tests a research plan under uncertainty with structured what-if scenarios: favourable, reference, adverse, wild-card, contrarian and second-order branches, each with explicit assumptions, an evidence ledger, mechanism and consequences, and a decision trigger. Keeps probabilities labelled 'not estimated' when evidence cannot support them, and refuses to dress causal claims up as scenario prose.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "science-eng/lab"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/what-if-oracle",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ashraf Hussein Kahoush",
+      "url": "https://github.com/ashrafkahoush-ux",
+      "role": "original-author"
+    },
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "maintainer"
+    }
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "license_file": "LICENSE.md",
+  "copyright": "© 2026 Ashraf Hussein Kahoush / AHK Strategies",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "non-commercial",
+    "copyleft"
+  ],
+  "content_sha256": "28c4ee412f6b2abadc9d5529fc46338cf72bf094658f9246b5071cdd738b8b21",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/what-if-oracle/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/what-if-oracle/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

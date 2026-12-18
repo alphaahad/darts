@@ -1,0 +1,70 @@
+{
+  "id": "directory-submissions",
+  "name": "Directory Submissions",
+  "description": "Plan directory-driven distribution for a software product: readiness assessment, tiered directory catalog (startup, SaaS, AI, MCP/agent, review sites), per-tier positioning variants, a submission tracker, and a method for verifying the actual backlink.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/directory-submissions",
+    "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "de4e58471609ecb97da80a97083752257e8e0dee8bf6c4c7116f3f0693f6b902",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/directory-submissions/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/directory-submissions/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

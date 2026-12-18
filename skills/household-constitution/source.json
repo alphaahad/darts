@@ -1,0 +1,70 @@
+{
+  "id": "household-constitution",
+  "name": "Household Constitution",
+  "description": "Turns a household's unwritten rules into a short charter everyone actually agreed to - screens, chores, money, guests, quiet - with a drafting session plan, a consequence menu agreed in advance, an amendment and review process, and a signing ritual. Works for families and shared houses.",
+  "categories": {
+    "primary": "everyday/family",
+    "also": [
+      "everyday/home"
+    ],
+    "audience": [
+      "everyone",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/household-constitution",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a198679b17d404da7700637e93702a4fcdb9ef75a2d65d3bc81596e4389cdf5c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/household-constitution/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/household-constitution/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

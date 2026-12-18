@@ -1,0 +1,72 @@
+{
+  "id": "data-retention-policy",
+  "name": "Data Retention Policy",
+  "description": "Builds a data retention and deletion schedule grounded in legal basis: each data category with its retention period, legal or business basis, deletion trigger and method, plus flags for data kept with no basis or no defined period. Bundles a stdlib Python validator that checks schedule completeness and computes earliest deletion dates.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/data-retention-policy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7cb32e4b9e53d4787853c8290c95ad702c5b46f028a353e17f31ee1ffb0ae106",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/data-retention-policy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/data-retention-policy/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

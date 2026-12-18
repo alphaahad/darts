@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\design-system-generate",
+ "content_sha256": "da688920c10cc776054a889dc44eff66f8034569c1e0991b09a1e7fe1fba1edf",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:164"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": "npx runs a package from the registry: 5. **Say what was decided and why.** Record the seed and the flags. `npx notugly",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 90,
+   "detail": "npx runs a package from the registry: **Reproduce:** `npx notugly [seed] --vibe [vibe] [--brand #hex]`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6883,
+   "kind": "text"
+  }
+ ]
+}

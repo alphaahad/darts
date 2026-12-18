@@ -1,0 +1,72 @@
+{
+  "id": "global-talent-evidence-map",
+  "name": "Global Talent Evidence Map",
+  "description": "Maps your achievements against talent-visa endorsement criteria (for example UK Global Talent, digital technology) and rates each evidence item strong, weak or missing. Produces a criteria-by-evidence table, the gaps and time to close them, a document set within the limit, letter briefs and questions for a qualified adviser. General information, not immigration advice.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "everyday/career",
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/global-talent-evidence-map",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c6f34a3bf662c668458c4c83f7c78668f785f68e4dd2d88f6667b5ebe11f7f31",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/global-talent-evidence-map/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/global-talent-evidence-map/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

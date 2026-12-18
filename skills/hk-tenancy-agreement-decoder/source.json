@@ -1,0 +1,69 @@
+{
+  "id": "hk-tenancy-agreement-decoder",
+  "name": "Tenancy Agreement Decoder (Hong Kong)",
+  "description": "Read a Hong Kong residential tenancy agreement (租約) clause by clause in plain Traditional Chinese: rent and deposit, the fixed and break periods (死約 and 生約), repairs, stamping and what the agent's form leaves out. Use when asked 幫我睇租約, 香港租樓要注意咋, 死約生約係咋意思, 租約要打釐印嗎, or decode my Hong Kong tenancy agreement. Produces a clause table with plain meaning and risk, missing terms, wording to request, a pre-signing checklist and questions on stamp duty and the landlord's title to confirm.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [
+      "legal/everyday-legal"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/hk-tenancy-agreement-decoder",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "643e1474d1fc8701b0f48201bb487f234b30bda025a8af90e57e32d3e186b1f0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/hk-tenancy-agreement-decoder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hk-tenancy-agreement-decoder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

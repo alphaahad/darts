@@ -1,0 +1,68 @@
+{
+  "id": "figma-prototype-plan",
+  "name": "Figma Prototype Plan",
+  "description": "Plans what to prototype in Figma and how: prototype scope with static screens explicitly out, an interaction specification (trigger, layer, destination frame, animation, timing, reset), a flow diagram, scenario-based test task scripts with success criteria, a Figma setup guide, and a build-versus-fake table. Scoped to the research question rather than to everything that could be clickable.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "product/research"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/figma-prototype-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2b3f9e3089d1c35804aa9a984713c4f7fcd0f3ae0c4631564d5e8ffdf9acc2cc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/figma-prototype-plan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/figma-prototype-plan/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

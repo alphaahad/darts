@@ -1,0 +1,69 @@
+{
+  "id": "model-selection-advisor",
+  "name": "Model Selection Advisor",
+  "description": "Choose the right LLM for a task by trading off quality, cost, latency and constraints: ranked decision criteria, a per-tier comparison, a routing strategy with escalation, and how to validate the choice with an eval.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/model-selection-advisor",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "19f4c00dde8afeee9b55ce9a68b2be32ffdfc4fab9df35bd6781c5c898bab654",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/model-selection-advisor/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/model-selection-advisor/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

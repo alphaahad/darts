@@ -1,0 +1,69 @@
+{
+  "id": "passive-income-reality-check",
+  "name": "Passive Income Reality Check",
+  "description": "Cuts through passive-income hype with an honest teardown of the popular options - what each really needs in capital, effort and risk, how passive it actually is, typical rather than hyped returns - matched to the reader's resources, with get-rich-quick traps flagged and one grounded, small way to test a path. Use when asked how to make passive income or whether it is real. Not financial advice.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "finance/investment-research"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/passive-income-reality-check",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "697c031d3ffd9bdb551ecc9ebcafa41d405d3f629c12f130ef6c03ac3aa4dd58",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/passive-income-reality-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/passive-income-reality-check/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

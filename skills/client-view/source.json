@@ -1,0 +1,71 @@
+{
+  "id": "client-view",
+  "name": "Zoom Meeting SDK Web - Client View",
+  "description": "Zoom Meeting SDK for Web - Client View: a full-page Zoom meeting experience with the familiar Zoom interface, using the ZoomMtg global singleton and a callback-based API. Use for quick integration with minimal customization. Covers init and join options, in-meeting listeners, common methods and gotchas.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/meeting-sdk/web/client-view",
+    "commit": "fb4cd93669dab82a1ad8528e5abf5337f8db5918",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "44f30b606f9c8b09e41429780992c2a8aaabd6b39abdcd47221ad8dbbb9f38e8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/client-view/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/client-view/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

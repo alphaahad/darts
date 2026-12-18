@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\email-agent-preflight",
+ "content_sha256": "d36a408d9eb6cd2746f6d8e5b256a3f82f6b5aa223748261db3e0bb76f85ef55",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:75"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "4. **Autonomous send earns hard limits or it doesn't ship:** if send must be automated, it runs behind (a) a recipient allowlist \u2014 it can only mail addresses on",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6617,
+   "kind": "text"
+  }
+ ]
+}

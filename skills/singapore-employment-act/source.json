@@ -1,0 +1,73 @@
+{
+  "id": "singapore-employment-act",
+  "name": "Singapore Employment Act",
+  "description": "Works out whether and how Singapore's Employment Act applies to you, then sets out leave, hours and overtime entitlements, notice and termination rules, the retrenchment position under tripartite guidelines and the claim route via TADM and the ECT. Every threshold is marked to confirm with MOM. General information, not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "people/hr-ops",
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "professional",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/singapore-employment-act",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "dd69e219e795eb9dcb0e6edb8d0b24a403958f5b8e37d183c9d4e83a404f0a51",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/singapore-employment-act/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/singapore-employment-act/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

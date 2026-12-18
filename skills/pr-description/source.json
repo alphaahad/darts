@@ -1,0 +1,68 @@
+{
+  "id": "pr-description",
+  "name": "PR Description",
+  "description": "Writes a pull-request description from a diff, branch summary or commit list: what and why, key changes, how it was tested, risk and rollout, and a reviewer guide. Keeps the description proportional to the change.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/pr-description",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ccc67c1a2651d5491af494bf73c729892acc31a34b42d8186edd53be400daf57",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pr-description/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pr-description/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

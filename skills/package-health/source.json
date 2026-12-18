@@ -1,0 +1,76 @@
+{
+  "id": "package-health",
+  "name": "Package Health",
+  "description": "Checks an npm or PyPI package's health before you depend on it: keyless registry calls for release recency, cadence, downloads, maintainers and deprecation flags, with the signals interpreted and an adopt/monitor/vendor/avoid framing.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/package-health",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9740e22d7e2e57939c8ddc044cfbc39eb8f4abca572a14823a7b17c829a4a52f",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "curl"
+    ],
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "api.npmjs.org",
+      "pypi.org",
+      "pypistats.org",
+      "registry.npmjs.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/package-health/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/package-health/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

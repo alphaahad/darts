@@ -1,0 +1,69 @@
+{
+  "id": "image-delivery-notes",
+  "name": "Image Delivery Notes",
+  "description": "Writes the delivery note for a set of final images: the client email, a file guide (what each format and size is for and not for), naming, the selection rationale, a plain licence restatement, change rounds and file-retention advice.",
+  "categories": {
+    "primary": "design/photo-video",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/image-delivery-notes",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "008f6b7882f197c67f511eec894388bac05b5a3f20f8374eaa39b083b5cd2955",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/image-delivery-notes/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/image-delivery-notes/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

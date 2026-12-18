@@ -1,0 +1,69 @@
+{
+  "id": "bilingual-glossary-builder",
+  "name": "Bilingual Glossary Builder",
+  "description": "Builds a bilingual glossary from a source text or term list - source term, proposed translation, part of speech, context, regional variants, forbidden renderings and status - so translations stay consistent.",
+  "categories": {
+    "primary": "media/translation",
+    "also": [],
+    "audience": [
+      "professional",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/bilingual-glossary-builder",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "dc55b53f8998e8c7adaee9a8e9f50e680da45ec34ee7d6dbd1a8c7a48f2edae4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/bilingual-glossary-builder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "cn-tripartite-agreement-questions",
+  "name": "Tripartite Agreement Questions",
+  "description": "Prepares the questions to settle before signing or breaking a 三方协议 (Chinese graduate employment agreement): what it binds, the 违约 process, how it relates to the labour contract, and 档案/户口 consequences. Use when asked 三方协议要注意什么, 签了三方想毁约怎么办 or 三方和劳动合同有什么区别. Produces a plain explanation, questions split by who can answer, a clause table and steps for the candidate's situation. Not legal advice.",
+  "categories": {
+    "primary": "everyday/career",
+    "also": [
+      "legal/everyday-legal",
+      "education/students"
+    ],
+    "audience": [
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-tripartite-agreement-questions",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "de19eb1b41fdfb7c8a143ce4fdb905f9ad81d813f8da653ccee1c3b9b63e1ff6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-tripartite-agreement-questions/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-tripartite-agreement-questions/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

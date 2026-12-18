@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\data-analysis-standard",
+ "content_sha256": "452c3d87b8594eeb264cc412eb8004d33f77fec9657974a409134c0290d43b63",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:161"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7040,
+   "kind": "text"
+  },
+  {
+   "file": "references/analysis-integrity.md",
+   "bytes": 2471,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6853,
+   "kind": "text"
+  },
+  {
+   "file": "templates/analysis-writeup.md",
+   "bytes": 1043,
+   "kind": "text"
+  }
+ ]
+}

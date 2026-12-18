@@ -1,0 +1,71 @@
+{
+  "id": "client-red-flags",
+  "name": "Client Red Flags",
+  "description": "Spot a bad client before you sign: the warning signs of projects that become unpaid, scope-creeping nightmares, what each predicts, screening questions, protective terms if you proceed, a proceed/protect/decline call, and how to decline gracefully.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "sales/success",
+      "everyday/career"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/client-red-flags",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9255d71b563a9768ac124233b181ca6e49169bda604f2ef1cdbb723717a0f70d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/client-red-flags/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/client-red-flags/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

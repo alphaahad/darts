@@ -1,0 +1,52 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\api-docs-writer",
+ "content_sha256": "05632f73c75e2f01cee8fb80181af5b90fc8d3edfcf867ab58ceb56cc6b3d789",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:113",
+   "SKILL.md:124",
+   "templates/endpoint-entry.md:7"
+  ],
+  "api.fareloom.example.com": [
+   "references/worked-example.md:5",
+   "references/worked-example.md:138",
+   "references/worked-example.md:158"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:183"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8113,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-first-docs.md",
+   "bytes": 2169,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 12337,
+   "kind": "text"
+  },
+  {
+   "file": "templates/endpoint-entry.md",
+   "bytes": 712,
+   "kind": "text"
+  }
+ ]
+}

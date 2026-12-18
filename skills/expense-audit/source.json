@@ -1,0 +1,70 @@
+{
+  "id": "expense-audit",
+  "name": "Expense Audit",
+  "description": "Audit someone's spending to find leaks: recurring subscriptions, creep and cuttable costs, ranked by annual impact with a dollar amount and a how-to for each cut. Produces a categorised spend breakdown, keep/downgrade/cancel verdicts and the total annual opportunity. Educational, not personalised financial advice.",
+  "categories": {
+    "primary": "everyday/money",
+    "also": [
+      "finance/accounting"
+    ],
+    "audience": [
+      "everyone",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/expense-audit",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "96cf04db83d70f74d15181ab4fb8227245a65329fc3137ed53dd2cd31ca0ff5f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/expense-audit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/expense-audit/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

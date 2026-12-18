@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch011\\downloads\\readonly-mcp-wrapper",
+ "content_sha256": "5c865da7812b5112c13174ee7087fe73975285533111dad59059a151e44d9d02",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 110,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:85"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": ".env file: - **Serving everything in the folder.** Allow-list file types; keys and `.env` files live in the same trees as docs.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5175,
+   "kind": "text"
+  },
+  {
+   "file": "references/server-template.mjs",
+   "bytes": 5625,
+   "kind": "code"
+  }
+ ]
+}
