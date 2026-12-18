@@ -1,0 +1,69 @@
+{
+  "id": "bug-triage-pack",
+  "name": "Bug Triage Pack",
+  "description": "Turns a raw bug report into a triaged backlog item: normalized repro, defensible severity and priority (impact x frequency x workaround), environment, suspected area and owner, duplicate check and missing-info flags.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/bug-triage-pack",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "90f5346af9c1a911d3923a71c344754198485de4389aa4da2723482a1854fd35",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/bug-triage-pack/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bug-triage-pack/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

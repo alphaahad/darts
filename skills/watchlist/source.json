@@ -1,0 +1,74 @@
+{
+  "id": "watchlist",
+  "name": "Watchlist",
+  "description": "Monitors a seller's accounts and champions in Common Room for what changed since the last check - intent and web visits, score jumps, new contacts, hiring and news, buyers who left, champions who moved - ranks what needs action and hands off the follow-up.",
+  "categories": {
+    "primary": "sales/ae",
+    "also": [
+      "sales/revops",
+      "sales/sdr"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/common-room/skills/watchlist",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "f685c588dae336fb036ed0ff3aaa76f386a2dfe9c939e90457d84171f06cb041",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Update or create contacts, companies and segments in Common Room (explicit approval required)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/watchlist/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/watchlist/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

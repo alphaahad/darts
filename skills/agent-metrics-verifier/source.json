@@ -1,0 +1,69 @@
+{
+  "id": "agent-metrics-verifier",
+  "name": "Agent Metrics Verifier",
+  "description": "Checks the numbers an AI agent reports from a dashboard against the source before anyone acts: same date range, metric definition, filters, currency and time zone, with a reconciliation table, one likely cause per mismatch, what is safe to act on, and the exact re-pull request.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "marketing/performance"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/agent-metrics-verifier",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b40da6a7455b3686a35b6afacb650ce16a83bc5556293834052b228691227895",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/agent-metrics-verifier/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/agent-metrics-verifier/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

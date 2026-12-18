@@ -1,0 +1,68 @@
+{
+  "id": "error-message-writer",
+  "name": "Error Message Writer",
+  "description": "Writes clear, blame-free error messages that say what happened and what to do next, with variants per surface (inline, toast, full page), tone matched to severity, and a log-versus-show note for developers.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/error-message-writer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a876daaebfd4a8777a2e7b38795ca715b1b57d1a98c2b0d02364eb5ffdc2cf4f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/error-message-writer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/error-message-writer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

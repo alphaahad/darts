@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\cn-quality-traceability",
+ "content_sha256": "dd9e3f7368752e4e298b3fb930db22843030614d2fa82ef0e217d1c06c2e8256",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 629,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5531,
+   "kind": "text"
+  }
+ ]
+}

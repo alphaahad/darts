@@ -1,0 +1,71 @@
+{
+  "id": "llm-guardrails-spec",
+  "name": "LLM Guardrails Spec",
+  "description": "Specifies safety and reliability guardrails for an LLM feature before launch: threat model, input, prompt, output and human controls by layer, refusal and escalation policy, logging and a red-team test set.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/pm",
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/llm-guardrails-spec",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "bd10b77e7c3800e328fa5c49bed2292b32d769926322b852af8c0f2c3ccfd5ea",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/llm-guardrails-spec/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/llm-guardrails-spec/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

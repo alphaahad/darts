@@ -1,0 +1,27 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\privacy-policy-drafter",
+ "content_sha256": "34b2e190851df6c7aabcc267f3285bf35a79616eeb697a24be9bd841f67bf7df",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:60"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3644,
+   "kind": "text"
+  }
+ ]
+}

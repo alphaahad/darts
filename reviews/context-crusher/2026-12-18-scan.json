@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\context-crusher",
+ "content_sha256": "6cf11604e21fec082a8100ff26141ffc317c210dad08ae5fe765fd9db036d0ce",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 134,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:69"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:78"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5747,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/context_crush.py",
+   "bytes": 5349,
+   "kind": "code"
+  }
+ ]
+}

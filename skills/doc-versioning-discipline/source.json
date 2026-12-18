@@ -1,0 +1,69 @@
+{
+  "id": "doc-versioning-discipline",
+  "name": "Doc Versioning Discipline",
+  "description": "Keep living documents trustworthy over time - the status header (draft/active/superseded), the in-doc change log for decisions, the supersession chain that kills zombie versions, and the review-date heartbeat. Produces the status-header standard, the change log, the supersession protocol and the staleness heartbeat.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "engineering/eng-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/doc-versioning-discipline",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2ef0810aa172304c12a40c0d4851990d12174bdc3d27264716987e21de74dbb7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/doc-versioning-discipline/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/doc-versioning-discipline/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "requirements-interview-guide",
+  "name": "Requirements Interview Guide",
+  "description": "Prepares a stakeholder interview and turns the notes into a prioritised requirements register with acceptance criteria, assumptions and open questions, for discovery, a BRD or user stories.",
+  "categories": {
+    "primary": "business/business-analyst",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/requirements-interview-guide",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "0e4fa6298823f2b1eae85a649143137aefe3bb242a116a25371d9b295ab7f2bd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/requirements-interview-guide/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

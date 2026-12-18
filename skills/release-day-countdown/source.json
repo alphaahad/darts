@@ -1,0 +1,70 @@
+{
+  "id": "release-day-countdown",
+  "name": "Release Day Countdown",
+  "description": "Plan an independent music release backwards from release day: the 8-week countdown with distributor upload deadlines flagged, playlist pitch windows, an honest pre-save decision, content batched before the chaos, and a release-week runbook. Produces the week-by-week countdown, asset checklist and release-week runbook.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/release-day-countdown",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "6b196adb2a526d64b987d6aff2cea408e1fdfd742c28c7c254a932310883eefc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/release-day-countdown/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/release-day-countdown/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

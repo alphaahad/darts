@@ -1,0 +1,97 @@
+{
+  "id": "tiledbvcf",
+  "name": "TileDB-VCF",
+  "description": "Store and retrieve genomic variant calls with TileDB-VCF: indexed single-sample VCF/BCF ingestion, incremental cohorts, region and sample queries, streaming results, allele statistics, QC, and VCF/BCF export locally or through TileDB Cloud.",
+  "categories": {
+    "primary": "health/life-sciences",
+    "also": [
+      "data/data-eng",
+      "science-eng/lab"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/tiledbvcf",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    },
+    {
+      "name": "Jeremy Leipzig",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "174c2d4e49e6d7d3d335682825b83159305d757661b2fdedeefcf5d2697090b8",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.anaconda.org",
+      "api.tiledb.com",
+      "conda.anaconda.org",
+      "github.com",
+      "pypi.org",
+      "samtools.github.io",
+      "tiledb-inc.github.io"
+    ],
+    "credentials": [
+      "TILEDB_REST_TOKEN"
+    ],
+    "installs_packages": [
+      "tiledbvcf-py==0.40.3",
+      "tiledb-cloud==0.14.4",
+      "azure-core-cpp==1.16.2",
+      "azure-storage-blobs-cpp==12.16.0",
+      "azure-storage-files-datalake-cpp==12.14.0",
+      "capnproto==1.4.0",
+      "c-blosc2==2.23.1"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tiledbvcf/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tiledbvcf/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

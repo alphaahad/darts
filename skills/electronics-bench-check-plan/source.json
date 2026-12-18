@@ -1,0 +1,69 @@
+{
+  "id": "electronics-bench-check-plan",
+  "name": "Electronics Bench Check Plan",
+  "description": "Plans a safe low-voltage bench check: unpowered inspection, measurement points and expected values, a current-limited power-up sequence, stop conditions and a record sheet.",
+  "categories": {
+    "primary": "science-eng/electrical",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/electronics-bench-check-plan",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "e22f5771c9fa2ec076c845c9d931f9babe6d88e1bd761708589a460eb78319c5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/electronics-bench-check-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

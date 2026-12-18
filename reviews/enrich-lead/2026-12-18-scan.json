@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\enrich-lead",
+ "content_sha256": "0ed252bc41b336c5d22248482b3f5093224cf7d21d60904ba35a33c1e8b8fcf5",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.linkedin.com": [
+   "SKILL.md:15"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2924,
+   "kind": "text"
+  }
+ ]
+}

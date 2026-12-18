@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\earthquake-watch",
+ "content_sha256": "f8957814c2bdca0658fba13b6b23c6a947dcce5de18efc8a6872efc6f2e2c4b0",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "earthquake.usgs.gov": [
+   "SKILL.md:26",
+   "SKILL.md:27"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:69"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4982,
+   "kind": "text"
+  }
+ ]
+}

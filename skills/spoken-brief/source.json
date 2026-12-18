@@ -1,0 +1,68 @@
+{
+  "id": "spoken-brief",
+  "name": "Spoken Brief",
+  "description": "Rewrite a written brief, report or update so it works when heard: a 30-second spoken version for a voice assistant or wearable, and an optional two-voice audio script. Produces the spoken version with word count and running time, numbers rewritten for the ear, and what was left out with where to find it.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [
+      "media/creators"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/spoken-brief",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d8e8900517cb767051e2f099bdd14eecc0c183a0570afa966ac4a30cd85679ef",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/spoken-brief/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/spoken-brief/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

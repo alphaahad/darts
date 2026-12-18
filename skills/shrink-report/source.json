@@ -1,0 +1,69 @@
+{
+  "id": "shrink-report",
+  "name": "Shrink Report",
+  "description": "Writes a retail shrink report: loss at cost and as a share of sales, split by department and cause with evidence and confidence per cause, the top loss lines, and owned actions with dates and measures.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/shrink-report",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e484e621d61437256d7419567f52d44e992aec83a616dab5a53a2f02a3dcc5e0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shrink-report/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shrink-report/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "pytdc",
+  "name": "PyTDC (Therapeutics Data Commons)",
+  "description": "Therapeutics Data Commons workflows through PyTDC: registry discovery, dataset access, task-aware splits, evaluator metrics, benchmark groups and bounded oracle scoring - with explicit approval gates before any download, pinned installation and bounded output. For therapeutic ML datasets and benchmarks.",
+  "categories": {
+    "primary": "health/life-sciences",
+    "also": [
+      "data/scientist",
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pytdc",
+    "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "K-Dense",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ab5a7110d26c0a5531e6d63926edfef980c53a256852ce6c6479092f041576d4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "dataverse.harvard.edu",
+      "pypi.org"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "setuptools==80.9.0",
+      "PyTDC==1.1.15"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pytdc/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pytdc/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

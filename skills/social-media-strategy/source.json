@@ -1,0 +1,70 @@
+{
+  "id": "social-media-strategy",
+  "name": "Social Media Strategy",
+  "description": "Build a social media strategy for a brand, product or creator: audience definition, justified platform selection, content pillars, tone of voice, posting cadence, growth tactics, KPIs and a 4-week starter calendar.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "marketing/content",
+      "marketing/brand"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/social-media-strategy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "524ae9f011ad3f773106542504084d27bff53d1228812e138a42b5113dd06cad",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/social-media-strategy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/social-media-strategy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

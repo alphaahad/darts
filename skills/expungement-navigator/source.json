@@ -1,0 +1,68 @@
+{
+  "id": "expungement-navigator",
+  "name": "Expungement Navigator",
+  "description": "Map sealing or expunging a criminal record: a plain-language eligibility read (offence type, disposition, waiting periods), the ordered petition steps, documents and costs with fee-waiver options, a realistic timeline and where to get free or low-cost legal help. Not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/expungement-navigator",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7d11c4be101dc68de0541bee64951da93dc468564f9ee32e0ed079625fe7c6b4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/expungement-navigator/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/expungement-navigator/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

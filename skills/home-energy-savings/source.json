@@ -1,0 +1,69 @@
+{
+  "id": "home-energy-savings",
+  "name": "Home Energy Savings",
+  "description": "Cut home energy bills with a prioritised plan - free and cheap fixes first, then the upgrades that actually pay back. Produces a read on where energy likely goes, a ranked list from behaviour changes to bigger investments with payback estimates, quick wins, what to measure, and a note that savings and rebates depend on the home and region.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [
+      "industry/energy"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/home-energy-savings",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "941ef240011827e1886068958fa95dba552f3f88902051df3c6225e91fbf7306",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/home-energy-savings/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/home-energy-savings/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

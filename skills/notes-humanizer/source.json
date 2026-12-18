@@ -1,0 +1,74 @@
+{
+  "id": "notes-humanizer",
+  "name": "Notes Humanizer",
+  "description": "Strips AI writing patterns from text and rewrites it to sound genuinely human - removing statistical defaults, then adding voice calibrated to genre without ever faking humanity. Use when a draft reads as AI-generated or over-polished. Produces a pattern audit, side-by-side comparison, itemised change log and clean rewritten output.",
+  "categories": {
+    "primary": "media/editing",
+    "also": [
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/notes-humanizer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    },
+    {
+      "name": "Orel (TheIndiepreneur)",
+      "role": "original-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0c5a4dba9fc8d508d90aba1956d69be7dc780610ab5e5e4810ae5e73981431fe",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/notes-humanizer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/notes-humanizer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "cn-payment-chase-script",
+  "name": "Payment Chase Script",
+  "description": "Write a sequence of payment reminders in Chinese for an overdue freelance fee (催款话术): a friendly nudge, a firm reminder, a formal written demand and the record to keep. Use when asked 客户拖欠尾款怎么催, 帮我写催款消息, 甲方不给钱怎么办, or chase an unpaid invoice politely. Produces three escalating messages for WeChat or email, a formal 催款函, an evidence checklist and a ladder of further routes to confirm.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "finance/accounting"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-payment-chase-script",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "56d844698a63830be5cb84e29ae0e5447f0afb2414f252f6d01bbce0e68eccb7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-payment-chase-script/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-payment-chase-script/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

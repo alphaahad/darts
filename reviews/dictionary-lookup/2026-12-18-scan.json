@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\dictionary-lookup",
+ "content_sha256": "7f0721e17acbbf7167ff943dffff7e02c15fa404ba6ecf35ea60a10751bdf363",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.dictionaryapi.dev": [
+   "SKILL.md:26"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:67"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4673,
+   "kind": "text"
+  }
+ ]
+}

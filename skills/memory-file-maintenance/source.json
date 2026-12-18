@@ -1,0 +1,69 @@
+{
+  "id": "memory-file-maintenance",
+  "name": "Memory File Maintenance",
+  "description": "Keep an AI memory or context file (MEMORY.md, CLAUDE.md, custom instructions) healthy: review what is stale, contradictory, bloated or missing, prune and sharpen, resolve conflicts, add recent patterns, re-check that no sensitive data crept in, and set a light maintenance habit.",
+  "categories": {
+    "primary": "everyday/digital-help",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/memory-file-maintenance",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4cfa03211ceed04e98399168f000ee1faa28875975bd77e4f709d7acc5b6428b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/memory-file-maintenance/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/memory-file-maintenance/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

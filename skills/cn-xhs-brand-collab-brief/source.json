@@ -1,0 +1,72 @@
+{
+  "id": "cn-xhs-brand-collab-brief",
+  "name": "XHS Brand Collaboration Brief (小红书达人合作 Brief)",
+  "description": "Write a brand collaboration brief for Xiaohongshu creators (小红书达人合作brief), or review one received as a creator: product truth, what the note must and must not say, deliverables, disclosure, timeline and fee terms. Produces the brief, a claims-and-evidence list, a deliverables table, review rules and a terms checklist.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "marketing/brand",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-xhs-brand-collab-brief",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ce002e4cf22a006a3e847e33ce7f67b5240ac7ce5dc0b6a6d285233e435570f5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-xhs-brand-collab-brief/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-xhs-brand-collab-brief/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

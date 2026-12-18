@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\doc-versioning-discipline",
+ "content_sha256": "e76e98b2cc33263c224fc106e0a13884af900cfb508dfb0af682d8a675b0a77c",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:71"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": "3. **Supersession is an act, not an event:** the new doc names what it replaces; the old doc gets its content replaced by (or headed with) \"Superseded by [link]",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5776,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\ab-test-planner",
+ "content_sha256": "b3ff5e286ffadc8d1c1794cafbb349b137e5972360a05bf53533a06caa475b71",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:150"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8615,
+   "kind": "text"
+  },
+  {
+   "file": "references/test-validity-traps.md",
+   "bytes": 2458,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6713,
+   "kind": "text"
+  },
+  {
+   "file": "templates/test-plan.md",
+   "bytes": 1227,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "cn-shop-daily-takings",
+  "name": "Shop Daily Takings (每日流水)",
+  "description": "Keeps a daily takings sheet for a Chinese shop or restaurant (每日流水): income by channel, spending, the day's real result and a weekly view with ratios from your own numbers, plus questions for the bookkeeper. Not tax advice.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "services/food-service",
+      "finance/accounting"
+    ],
+    "audience": [
+      "small-business",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-shop-daily-takings",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5f3ba2c7030f682c09d94e9f821c90f7b8b23e694ee30a1595afe2e26fb17b8d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-shop-daily-takings/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-shop-daily-takings/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

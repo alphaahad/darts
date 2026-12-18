@@ -1,0 +1,71 @@
+{
+  "id": "driver-retention-plan",
+  "name": "Driver Retention Plan",
+  "description": "Reduce driver turnover by fixing what actually makes drivers leave: turnover segmented by tenure and cause, the true cost per departure, exit and stay findings, the recruiting-promise gap, interventions ranked by drivers retained per pound and a first-90-days plan.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "people/hr-ops",
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/driver-retention-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7dd016ce32a2aacfe9f13ab1f072d0e5162ab8c69061c6d846c69db66aa2beff",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/driver-retention-plan/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/driver-retention-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "marketplace-listing-optimizer",
+  "name": "Marketplace Listing Optimizer",
+  "description": "Audit and optimize a marketplace listing (Amazon, Etsy, eBay, Walmart) to rank and convert: title, bullets, backend keywords, A+/description, images plan, and conversion fixes, mapped to how that marketplace ranks and how shoppers decide.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "marketing/seo"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/marketplace-listing-optimizer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "149e74e69376d5a32d4b07125b5e80118c9c956b761eef05ad19fcba8ab4be28",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/marketplace-listing-optimizer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/marketplace-listing-optimizer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

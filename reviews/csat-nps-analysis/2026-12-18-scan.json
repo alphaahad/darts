@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\csat-nps-analysis",
+ "content_sha256": "4b58aee76325ee2c5af6ffaa982b6a5b338c744939a69eac0b9f7d03b867d345",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 81,
+ "suggested_min_class": "C",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3828,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/nps.py",
+   "bytes": 2924,
+   "kind": "code"
+  }
+ ]
+}

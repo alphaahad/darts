@@ -1,0 +1,70 @@
+{
+  "id": "plan-zoom-integration",
+  "name": "Plan Zoom Integration",
+  "description": "Turns a Zoom integration idea into a practical build plan: architecture, required Zoom products and APIs, auth and scope checklist, delivery phases, risks and the smallest proof-of-architecture deliverable.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "product/program"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/zoom-plugin/skills/plan-zoom-integration",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "2b17f9173278208760fb888c3bd26ad815c7d9984cbf9a50e15b5cd0b12ed518",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/plan-zoom-integration/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/plan-zoom-integration/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

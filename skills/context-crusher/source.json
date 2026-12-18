@@ -1,0 +1,71 @@
+{
+  "id": "context-crusher",
+  "name": "Context Crusher",
+  "description": "Compresses tool outputs, logs and JSON before they enter the context window with a deterministic stdlib script: schema and samples instead of raw rows, error-preserving log dedupe and text windowing.",
+  "categories": {
+    "primary": "data/scientist",
+    "also": [
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/context-crusher",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "a3cc0e7b1cbe2034c4dd42c84c4ae3f4140f3e2ed2b5dbb3de51cfd21a4d7d87",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/context-crusher/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/context-crusher/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

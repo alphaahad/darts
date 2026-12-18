@@ -1,0 +1,148 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\pytdc",
+ "content_sha256": "ab5a7110d26c0a5531e6d63926edfef980c53a256852ce6c6479092f041576d4",
+ "files": 12,
+ "code_files": 6,
+ "code_lines": 1739,
+ "suggested_min_class": "C",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:320",
+   "SKILL.md:322"
+  ],
+  "datasets-benchmarks-proceedings.neurips.cc": [
+   "references/sources.md:118"
+  ],
+  "dataverse.harvard.edu": [
+   "references/datasets.md:114"
+  ],
+  "doi.org": [
+   "SKILL.md:318",
+   "references/datasets.md:110",
+   "references/sources.md:102",
+   "references/sources.md:123"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:323"
+  ],
+  "github.com": [
+   "references/sources.md:24",
+   "references/sources.md:27",
+   "references/sources.md:50",
+   "references/sources.md:53",
+   "references/sources.md:55"
+  ],
+  "guides.dataverse.org": [
+   "references/sources.md:105"
+  ],
+  "pypi.org": [
+   "SKILL.md:69",
+   "references/sources.md:13",
+   "references/sources.md:21",
+   "references/sources.md:31",
+   "references/sources.md:33"
+  ],
+  "setuptools.pypa.io": [
+   "references/sources.md:36"
+  ],
+  "tdc.readthedocs.io": [
+   "references/sources.md:99"
+  ],
+  "tdcommons.ai": [
+   "SKILL.md:255",
+   "references/datasets.md:240",
+   "references/sources.md:76",
+   "references/sources.md:78",
+   "references/sources.md:81"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "package install (check pinning): uv pip install --dry-run --python .venv-pytdc/bin/python \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 49,
+   "detail": "package install (check pinning): uv pip install --python .venv-pytdc/bin/python \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_common.py",
+   "line": 125,
+   "detail": "package install (check pinning): \"`uv pip install \\\"setuptools==80.9.0\\\" \\\"PyTDC==1.1.15\\\"`\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14674,
+   "kind": "text"
+  },
+  {
+   "file": "references/datasets.md",
+   "bytes": 10263,
+   "kind": "text"
+  },
+  {
+   "file": "references/oracles.md",
+   "bytes": 10103,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 14244,
+   "kind": "text"
+  },
+  {
+   "file": "references/utilities.md",
+   "bytes": 14239,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 7346,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/benchmark_evaluation.py",
+   "bytes": 13327,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cache_audit.py",
+   "bytes": 4596,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/discover_metadata.py",
+   "bytes": 5066,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/load_and_split_data.py",
+   "bytes": 13849,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/molecular_generation.py",
+   "bytes": 14254,
+   "kind": "code"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\emil-design-eng-pointer",
+ "content_sha256": "6c7b2a8689e4abfc345ea524da8aa1e855ae225f196fdef0f3879ab0ac4e70e5",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:67",
+   "SKILL.md:89"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:91"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 40,
+   "detail": "npx runs a package from the registry: npx skills@latest add emilkowalski/skills",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4038,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\substack-notes-scraper",
+ "content_sha256": "108ce22a01607a7fcdc097e3bad3b05dc135d1b95280b379855c4ed5463c7597",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:186"
+  ],
+  "substack.com": [
+   "SKILL.md:18",
+   "SKILL.md:181"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7559,
+   "kind": "text"
+  }
+ ]
+}

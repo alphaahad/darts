@@ -1,0 +1,71 @@
+{
+  "id": "dictionary-lookup",
+  "name": "Dictionary Lookup",
+  "description": "Look up word definitions, pronunciation, etymology and synonyms with no API keys via the Free Dictionary API, handling words it does not know honestly. Produces definitions grouped by part of speech, IPA with an audio link, the rerunnable command, and a clear line between fetched source and model knowledge.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "media/translation"
+    ],
+    "audience": [
+      "everyone",
+      "non-native"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/dictionary-lookup",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8ef235751560f08c6efd69e7b5e145ab08d08cd02082eded9d0e910f2a97d3ca",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "api.dictionaryapi.dev"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dictionary-lookup/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dictionary-lookup/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

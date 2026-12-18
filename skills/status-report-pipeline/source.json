@@ -1,0 +1,69 @@
+{
+  "id": "status-report-pipeline",
+  "name": "Status Report Pipeline",
+  "description": "Builds the pipeline that turns team updates into a leadership rollup: one collection format and harvest location, the altitude translation rules, a standing skeleton assembled in minutes, and the mechanics that end chasing.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "product/program"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/status-report-pipeline",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "29727345091d13b4d729bb617d30dce953b0a879571ed0179274d35605e371ab",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/status-report-pipeline/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/status-report-pipeline/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

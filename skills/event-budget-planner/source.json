@@ -1,0 +1,68 @@
+{
+  "id": "event-budget-planner",
+  "name": "Event Budget Planner",
+  "description": "Builds a realistic event budget with category estimates as ranges, a cut list to fit the ceiling, a payments calendar and a weekly tracker, for birthdays, weddings, community meals and work dos.",
+  "categories": {
+    "primary": "everyday/events",
+    "also": [],
+    "audience": [
+      "everyone",
+      "parents"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/event-budget-planner",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "35ffa9d4431071f54df216308cdcc35e5e7e431e644a441af8f7ff37d71ee960",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/event-budget-planner/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

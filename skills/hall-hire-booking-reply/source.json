@@ -1,0 +1,69 @@
+{
+  "id": "hall-hire-booking-reply",
+  "name": "Hall Hire Booking Reply",
+  "description": "Handles a hall or room hire enquiry for a community venue: an availability and cost reply from the venue's own price list, hire terms in plain words, a booking confirmation and questions to ask the hirer.",
+  "categories": {
+    "primary": "public/community",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/hall-hire-booking-reply",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "385f176e327e8c0591a8cb99063aa904047628a4cf66bd50d872296a8a827ad6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/hall-hire-booking-reply/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hall-hire-booking-reply/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

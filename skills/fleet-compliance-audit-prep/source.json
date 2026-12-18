@@ -1,0 +1,71 @@
+{
+  "id": "fleet-compliance-audit-prep",
+  "name": "Fleet Compliance Audit Prep",
+  "description": "Prepare a transport operation for a regulatory audit: the records inventory an auditor asks for, self-audit findings graded by severity, a gap-closure plan, disclosure position, audit-day logistics and an indexed evidence pack, with jurisdiction-specific requirements flagged for verification.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/fleet-compliance-audit-prep",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "85c0b56f954a41cb8caebbc272bfa95d336b9a87e7468d43c694b9d56558a9b3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fleet-compliance-audit-prep/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fleet-compliance-audit-prep/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

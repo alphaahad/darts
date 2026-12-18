@@ -1,0 +1,70 @@
+{
+  "id": "documentation",
+  "name": "Technical Documentation",
+  "description": "Writes and maintains technical documentation: READMEs, API references, runbooks, architecture docs and onboarding guides, each shaped for its reader and kept current.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/documentation",
+    "commit": "8c4d3998a134409430a7596fff7167de6260ed16",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "c2943b6e98e06935a30461fd69a85585ede85330c3ec97ec7dbe5cebc2c12789",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/documentation/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/documentation/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

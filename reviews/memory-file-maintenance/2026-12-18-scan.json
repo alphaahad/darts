@@ -1,0 +1,60 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\memory-file-maintenance",
+ "content_sha256": "a42f10457d4903f397753a455f1221c517af6f0a074e839244b5966a59b7207a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:72"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: \"Keep your AI memory/context file (MEMORY.md, CLAUDE.md, custom instructions) healthy over time \u2014 pruning the stale, adding th",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": "agent configuration: A personal AI memory file (MEMORY.md, CLAUDE.md, custom instructions) is only as good as it is current \u2014 over time it bloats with stale rul",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "agent configuration: - **The current file** \u2014 your MEMORY.md / CLAUDE.md / custom instructions (paste it)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "agent configuration: - \"Review my CLAUDE.md \u2014 it feels outdated.\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5055,
+   "kind": "text"
+  }
+ ]
+}

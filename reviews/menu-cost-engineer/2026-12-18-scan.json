@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\menu-cost-engineer",
+ "content_sha256": "b41971bdc4481a13a98f0e3d153e7158ad12f6d9dc7963ce9122ed77fc466a21",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:65"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": "Restaurants don't fail on bad food \u2014 they fail on math they never did. A dish that \"feels\" priced right can quietly run a 45% food cost. This skill costs the pl",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3254,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\tiledbvcf",
+ "content_sha256": "e48d025cb5bd8da9d703b2d83e26a0cbfb53df54d766c4f3c6c20ad9311c8524",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.anaconda.org": [
+   "references/verification.md:7"
+  ],
+  "api.tiledb.com": [
+   "references/verification.md:62"
+  ],
+  "github.com": [
+   "SKILL.md:276",
+   "references/verification.md:34",
+   "references/verification.md:39",
+   "references/verification.md:92",
+   "references/verification.md:93"
+  ],
+  "pypi.org": [
+   "SKILL.md:281",
+   "references/verification.md:9",
+   "references/verification.md:56"
+  ],
+  "samtools.github.io": [
+   "references/verification.md:95"
+  ],
+  "tiledb-inc.github.io": [
+   "SKILL.md:277",
+   "SKILL.md:278",
+   "SKILL.md:279",
+   "SKILL.md:280",
+   "references/verification.md:91"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13900,
+   "kind": "text"
+  },
+  {
+   "file": "references/verification.md",
+   "bytes": 6119,
+   "kind": "text"
+  }
+ ]
+}

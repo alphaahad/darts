@@ -1,0 +1,68 @@
+{
+  "id": "onboarding-buddy-plan",
+  "name": "Onboarding Buddy Plan",
+  "description": "Designs a new-hire buddy system that works: the buddy's real job (context and safety, not training), a 30-day touchpoint arc, the ask-me-anything contract, the first-week curriculum and the escalation line.",
+  "categories": {
+    "primary": "people/learning-dev",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/onboarding-buddy-plan",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "83199ca38cdc6bd0970e36884d8547905c54007355f9d53e2f592c0a828c56a5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/onboarding-buddy-plan/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/onboarding-buddy-plan/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

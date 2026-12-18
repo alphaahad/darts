@@ -1,0 +1,70 @@
+{
+  "id": "spreadsheet-or-database",
+  "name": "Spreadsheet Or Database",
+  "description": "Decide honestly when a spreadsheet should become a database or app: the five outgrowth signals (concurrent editing, relational strain, permission needs, scale, process-in-comments), what staying costs versus what migrating costs, and the incremental escape paths. Produces the signal assessment, the stay-or-move verdict with costs both ways, and a migration path sized to the team.",
+  "categories": {
+    "primary": "data/spreadsheets",
+    "also": [
+      "business/operations",
+      "data/data-eng"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/spreadsheet-or-database",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0a17b2b2147778265ce4a4865fb0afb7fbd77c5fc7051f6e93ff3ebe11444edb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/spreadsheet-or-database/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/spreadsheet-or-database/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

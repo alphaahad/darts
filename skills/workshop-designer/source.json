@@ -1,0 +1,70 @@
+{
+  "id": "workshop-designer",
+  "name": "Workshop Designer",
+  "description": "Design working sessions that produce artifacts: the artifact goal, an outcome-backwards agenda, activity formats that beat open discussion (silent writing, dot voting, structured rounds), facilitation notes and a capture plan.",
+  "categories": {
+    "primary": "business/project-management",
+    "also": [
+      "people/managers",
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/workshop-designer",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c4ff8f06e0d995d7b190f04524b17f64f19b93d0b9c8ec92b995cb6f77f7c64c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/workshop-designer/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/workshop-designer/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

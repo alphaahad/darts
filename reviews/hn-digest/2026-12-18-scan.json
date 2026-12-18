@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\hn-digest",
+ "content_sha256": "5a3835c1b7758139d3de0cd3f2165545b28b51531d147c3444606e8c48d09751",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "hacker-news.firebaseio.com": [
+   "SKILL.md:26",
+   "SKILL.md:26"
+  ],
+  "hn.algolia.com": [
+   "SKILL.md:27",
+   "SKILL.md:27"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:69"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4648,
+   "kind": "text"
+  }
+ ]
+}

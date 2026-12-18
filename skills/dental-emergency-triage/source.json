@@ -1,0 +1,69 @@
+{
+  "id": "dental-emergency-triage",
+  "name": "Dental Emergency Triage",
+  "description": "Triage a dental emergency call so the right patient is seen today and the rest are safely scheduled - the red flags that are medical rather than dental, the questions that sort urgency, and the interim advice a receptionist can safely give. Produces urgency banding, a question script, a red-flag escalation list, documentation and the escalation routes.",
+  "categories": {
+    "primary": "health/health-admin",
+    "also": [
+      "health/patients"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/dental-emergency-triage",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e581a54e5df9bfa7a53e91b1df1abee407cc7af5bb4887bd2a7bdd6bfdff02ed",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dental-emergency-triage/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dental-emergency-triage/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

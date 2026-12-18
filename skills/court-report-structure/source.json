@@ -1,0 +1,70 @@
+{
+  "id": "court-report-structure",
+  "name": "Court Report Structure",
+  "description": "Structure a social worker's court or panel report from the assessment and chronology: the decision sought, an evidence map to each template section, an options analysis at equal depth, the person's views, a numbered reasoning chain and points for the legal team. Not legal advice.",
+  "categories": {
+    "primary": "legal/everyday-legal",
+    "also": [
+      "public/community"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/court-report-structure",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1dd994f961fd149d32e584bc65638d1397a3a390394a05ea4350c71f9ef1f0ac",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/court-report-structure/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/court-report-structure/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

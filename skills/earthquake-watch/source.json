@@ -1,0 +1,70 @@
+{
+  "id": "earthquake-watch",
+  "name": "Earthquake Watch",
+  "description": "Checks recent earthquakes worldwide from the keyless USGS real-time feeds, filtered by magnitude, region and time window, with magnitude and depth framed as context bands and safety questions routed to official guidance.",
+  "categories": {
+    "primary": "science-eng/environment",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/earthquake-watch",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "56ace1740f75fc10b7ba55da73f2b9137efc5d27bd9bcfcc12e3b85023bad370",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "earthquake.usgs.gov"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/earthquake-watch/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/earthquake-watch/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

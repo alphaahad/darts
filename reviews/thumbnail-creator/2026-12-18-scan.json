@@ -1,0 +1,112 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\thumbnail-creator",
+ "content_sha256": "80a66272990787dcd43d9c9d6a68bf095c10fd9900c3e1513ec690b2ae97842e",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "aistudio.google.com": [
+   "SKILL.md:22",
+   "SKILL.md:371"
+  ],
+  "mohitagw15856.github.io": [
+   "SKILL.md:639"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "persistence location: To persist it across sessions, add to your shell profile (`~/.zshrc` or `~/.bashrc`):",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "persistence location: echo 'export GEMINI_API_KEY=<your-key>' >> ~/.zshrc",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "persistence location: source ~/.zshrc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "package install (check pinning): pip install google-generativeai Pillow requests",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 56,
+   "detail": "package install (check pinning): uv pip install google-generativeai Pillow requests",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 342,
+   "detail": "package install (check pinning): pip install google-generativeai Pillow",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 356,
+   "detail": "package install (check pinning): print(\"ERROR: google-generativeai not installed. Run: pip install google-generativeai\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 363,
+   "detail": "package install (check pinning): print(\"ERROR: Pillow not installed. Run: pip install Pillow\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 558,
+   "detail": "package install (check pinning): | `ModuleNotFoundError: google.generativeai` | Dependency missing | Run `pip install google-generativeai` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 637,
+   "detail": "npx runs a package from the registry: Install only this skill: `npx pm-claude-skills add --skills thumbnail-creator`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 25505,
+   "kind": "text"
+  }
+ ]
+}

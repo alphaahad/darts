@@ -1,0 +1,70 @@
+{
+  "id": "cell-capacity-planning-note",
+  "name": "Cell Capacity Planning Note",
+  "description": "Write a capacity planning note for a cell site, sector or exchange area from utilisation data: current load against the operator's thresholds, growth trend, when thresholds are forecast to be crossed and under what assumptions, and the options. Produces a utilisation summary, a forecast with stated assumptions, an options table and data caveats.",
+  "categories": {
+    "primary": "industry/energy",
+    "also": [
+      "science-eng/electrical"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cell-capacity-planning-note",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "04b554a99e7b73db0f3854a094b7656b6299b43f5cc38cdc3fca11f38bac6589",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cell-capacity-planning-note/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cell-capacity-planning-note/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

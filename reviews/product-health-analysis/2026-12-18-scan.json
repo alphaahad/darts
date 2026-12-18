@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch008\\downloads\\product-health-analysis",
+ "content_sha256": "fdb237b8e59fd1e5648c078317fa87f48eb649b91b9d90af04117ab2583e15db",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "mohitagw15856.github.io": [
+   "SKILL.md:95"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6257,
+   "kind": "text"
+  },
+  {
+   "file": "references/signal-vs-noise.md",
+   "bytes": 2377,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 6378,
+   "kind": "text"
+  },
+  {
+   "file": "templates/health-review.md",
+   "bytes": 1138,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "substack-notes-scraper",
+  "name": "Substack Notes Scraper",
+  "description": "Scrape a Substack Notes page and export engagement data (likes, comments, restacks) to a formatted .xlsx workbook with conditional formatting and summary stats. Use for public Notes content only, within a stated date range, with rate limiting.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "data/spreadsheets"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/substack-notes-scraper",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7594ebc42359a3507b465b3b53cd6c85f69efbd4b26b9a660a8d62128e865ac9",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "substack.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/substack-notes-scraper/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/substack-notes-scraper/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

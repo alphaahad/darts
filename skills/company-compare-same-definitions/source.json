@@ -1,0 +1,70 @@
+{
+  "id": "company-compare-same-definitions",
+  "name": "Company Compare, Same Definitions",
+  "description": "Compares two annual reports from the same sector on five ratios recomputed with identical definitions from audited figures, flags where the companies define a metric differently, and gives three questions to ask before believing either company's highlights. Educational, not financial advice.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "education/tutors"
+    ],
+    "audience": [
+      "everyone",
+      "students",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/company-compare-same-definitions",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "184be5b7108c2ad45b3a2255972ac2f62b4d9a8a248acf0cf4d815de7bc3a404",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/company-compare-same-definitions/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/company-compare-same-definitions/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

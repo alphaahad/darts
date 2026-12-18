@@ -1,0 +1,71 @@
+{
+  "id": "cn-cross-border-returns-policy",
+  "name": "CN Cross-Border Returns Policy",
+  "description": "Drafts a returns and after-sales policy for a Chinese cross-border seller: customer-facing policy in the destination language plus Chinese, an internal decision table by order value and reason, a cost comparison of return paths and points to confirm.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "business/operations",
+      "legal/compliance"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mohitagw15856/pm-claude-skills",
+    "path": "skills/cn-cross-border-returns-policy",
+    "commit": "37d4b5baaccd44d74752e57462ff67b2ae94b0ef",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Mohit Aggarwal",
+      "url": "https://github.com/mohitagw15856",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mohit Aggarwal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1a09be11629dc299af86574c252be2c261af16d9c82f85e83a16d3cc3a5fed22",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cn-cross-border-returns-policy/2026-12-18-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cn-cross-border-returns-policy/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

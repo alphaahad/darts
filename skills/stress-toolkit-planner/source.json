@@ -1,0 +1,70 @@
+{
+  "id": "stress-toolkit-planner",
+  "name": "Stress Toolkit Planner",
+  "description": "Helps build a small, realistic stress toolkit - daily anchors, quick in-the-moment tools, recovery plan, support map and when to seek help. Supportive planning only, not therapy or diagnosis.",
+  "categories": {
+    "primary": "health/mental-health",
+    "also": [],
+    "audience": [
+      "everyone",
+      "students",
+      "parents",
+      "seniors"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alphaahad/darts",
+    "path": "skills/stress-toolkit-planner",
+    "retrieved": "2026-12-18"
+  },
+  "authors": [
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Darts contributors",
+  "notice_file": null,
+  "basis": "own-work",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "ai-assisted"
+  ],
+  "content_sha256": "6dfd0bfb14c8a66975e5d115821f7392e760b6dbd4dd9c19f6b61cff9b017459",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": null,
+    "sandbox_report": null,
+    "checklist": "reviews/stress-toolkit-planner/2026-12-18-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
