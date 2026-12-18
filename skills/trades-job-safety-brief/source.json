@@ -5,18 +5,32 @@
   "categories": {
     "primary": "built/trades",
     "also": [],
-    "audience": ["professional", "small-business"],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
     "level": "beginner",
-    "task": ["plan", "check", "write"],
-    "tools": ["claude"]
+    "task": [
+      "plan",
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
   },
   "source": {
     "url": "https://github.com/alphaahad/darts",
     "path": "skills/trades-job-safety-brief",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-18",
+    "commit": "7d16dbc8d565f6ff4483bc8bcea420985a728aa4"
   },
   "authors": [
-    { "name": "Darts contributors", "url": "https://github.com/alphaahad/darts", "role": "author" }
+    {
+      "name": "Darts contributors",
+      "url": "https://github.com/alphaahad/darts",
+      "role": "author"
+    }
   ],
   "license": "MIT",
   "license_file": "LICENSE",
@@ -27,12 +41,17 @@
   "inspired_by": null,
   "modified": false,
   "changes_file": null,
-  "labels": ["ai-assisted"],
+  "labels": [
+    "ai-assisted"
+  ],
   "content_sha256": "d630273a8696aac009a434374eadc556ed0ed686c1e845ffacf1f248a4134781",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
-    "filesystem": { "read": "working-folder", "write": "none" },
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
     "network": [],
     "credentials": [],
     "installs_packages": [],
@@ -41,12 +60,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
     "checklist": "reviews/trades-job-safety-brief/2026-12-18-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-18",
+    "next_review_due": "2027-12-18",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }
