@@ -1,0 +1,73 @@
+{
+  "id": "schedule-quantity-reconcile",
+  "name": "Schedule Quantity Reconciliation",
+  "description": "Compares two scoped quantity snapshots and explains matches, missing rows, conflicts and unknowns without choosing an authoritative value or changing records; keeps locators and source hashes and reports whether the sources agree and meet the brief.",
+  "categories": {
+    "primary": "built/construction",
+    "also": [
+      "business/project-management",
+      "data/spreadsheets"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alpacalabsllc/skills-for-architects",
+    "path": "skills/schedule-quantity-reconcile",
+    "commit": "e5a99cb0ed3b8e8e9720698b923be6c08a78f7e3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "alpacalabsllc",
+      "url": "https://github.com/alpacalabsllc",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alpaca Labs, LLC",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1c07ab9f94efd5b4968073c56e548b2bb3faabc37320b9395860b917486bc834",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/schedule-quantity-reconcile/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/schedule-quantity-reconcile/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

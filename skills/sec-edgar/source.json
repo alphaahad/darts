@@ -1,0 +1,74 @@
+{
+  "id": "sec-edgar",
+  "name": "SEC EDGAR",
+  "description": "Pulls SEC EDGAR filings, XBRL financials and Form 3/4/5 insider trades for accounting and finance research through the SEC EDGAR MCP (or WRDS for panel Compustat/CRSP merges), enforcing CIK discipline, User-Agent rules and sample inspection before any claim.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "education/researchers",
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/barrios88/barrios-skills",
+    "path": "skills/research-tools/sec-edgar",
+    "commit": "680c98370381593141bf1d39da4353354958e2f0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "John Barrios",
+      "url": "https://github.com/barrios88",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 John Barrios",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "03a2362f23209dcfa9b15e52537194f9e092e6fdd26b0541b9de66681b34e6fc",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "sec.gov"
+    ],
+    "credentials": [
+      "SEC_EDGAR_USER_AGENT"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sec-edgar/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sec-edgar/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

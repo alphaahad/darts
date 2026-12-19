@@ -1,0 +1,72 @@
+{
+  "id": "gstack-plan",
+  "name": "gstack Plan",
+  "description": "Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and end with a plan to build.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "product/program"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/garrytan/gstack",
+    "path": "qm/sandbox/skills/gstack-plan",
+    "commit": "919b0d549f12725ac7c5fcc0931e1345308a1f46",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Garry Tan",
+      "url": "https://github.com/garrytan",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Garry Tan",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "565b5352a86efaa28372d3a0fda01115a09f241c1a235c324e10dd26d1a407f9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/gstack-plan/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/gstack-plan/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

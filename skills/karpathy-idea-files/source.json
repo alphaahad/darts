@@ -1,0 +1,73 @@
+{
+  "id": "karpathy-idea-files",
+  "name": "Karpathy Idea Files",
+  "description": "Create and share ideas as abstract Gist-style specs instead of code, letting agents or others implement them. Use when capturing a new idea quickly, writing a project spec for an agent, or sharing a concept without building it first.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/pm",
+      "media/creative-writing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/learnprompt/andrej-karpathy-skills",
+    "path": "karpathy-idea-files",
+    "commit": "9e46dec18990f53edae7cbd6ddae1981fd477255",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "卡尔的AI沃茨",
+      "url": "https://github.com/learnprompt",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 LearnPrompt",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "501a6c64824e3029280a9193248390c0d98d8be5e1368ad90f839921df5f75dd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/karpathy-idea-files/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/karpathy-idea-files/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

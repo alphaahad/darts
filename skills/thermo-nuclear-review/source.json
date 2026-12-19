@@ -1,0 +1,72 @@
+{
+  "id": "thermo-nuclear-review",
+  "name": "Thermo Nuclear Review",
+  "description": "Comprehensive security and correctness audit of a branch's changes. Use for thermo nuclear, thermonuclear, or deep review requests, or branch/PR diff audits focused on bugs, breaking changes, security issues, devex regressions, and feature-gate leaks.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "path": "plugins/pstack/skills/thermo-nuclear-review",
+    "commit": "e7a33843782be4657b28b1207c24a51cb722d96e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Michael Denyer",
+      "url": "https://github.com/michael-denyer",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lauren Tan\nCopyright (c) 2026 Michael Denyer",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2e10f65ce0f345d0f1aa66ba6fb0d8b581cbf7dc1f3e5bfa21970d8523d5c990",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/thermo-nuclear-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/thermo-nuclear-review/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

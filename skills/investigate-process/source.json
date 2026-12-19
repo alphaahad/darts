@@ -1,0 +1,71 @@
+{
+  "id": "investigate-process",
+  "name": "Investigate Process",
+  "description": "Investigates a broad process-mining question, observed pattern or competing explanation across analytical perspectives: establishes the business question and definitions, states a testable claim, routes to the right specialist (analytics, performance, variants, drivers, cohorts, metrics, objects), and records an audit trail with explicit uncertainty.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/process-intelligence/skills/investigate-process",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d4e83cc9f40a05bcd8192abbe718b4c687c3c7b9e563274b8ea38d6535be79fb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/investigate-process/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/investigate-process/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

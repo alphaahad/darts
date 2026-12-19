@@ -1,0 +1,74 @@
+{
+  "id": "ideal-customer-profile",
+  "name": "Ideal Customer Profile",
+  "description": "Define an Ideal Customer Profile from research and survey data: demographics, behaviours, jobs to be done, needs and pain points, plus a full ICP document with go-to-market implications and disqualification criteria.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "also": [
+      "product/pm",
+      "sales/revops"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/ideal-customer-profile",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c0d0beb09a6c1e2e61f55c7011c2739956f7c75e225d0457467b090433195b54",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ideal-customer-profile/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ideal-customer-profile/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "deepseek-usage",
+  "name": "DeepSeek Usage",
+  "description": "Checks DeepSeek API usage in the DeepSeek Open Platform through a browser session: balance, monthly spend, token breakdown by model, daily breakdown and cache hit rate, exported from the usage dashboard and summarised as a table.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/openminis/minisskills",
+    "path": "deepseek-usage",
+    "commit": "a582ae4d07f719e93ccf21e7258645b72642415b",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "openminis",
+      "url": "https://github.com/openminis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 OpenMinis",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "28adce1943180559b80125db02737d99060ea89f642ab4aea491575a8c7dd503",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "javascript"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "platform.deepseek.com",
+      "cdnjs.cloudflare.com"
+    ],
+    "credentials": [
+      "DEEPSEEK_EMAIL",
+      "DEEPSEEK_PASSWORD"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/deepseek-usage/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/deepseek-usage/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

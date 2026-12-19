@@ -1,0 +1,75 @@
+{
+  "id": "import-audio",
+  "name": "Import Audio",
+  "description": "Files audio and stem archives into a bitwize-music album's audio folder, and can pull an approved take's WAV and 12 stems straight from Suno through its MCP server, spending credits only after the user agrees.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/import-audio",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cd0b33541f1233c9b65a158f093b36e6681314ba3192dc23bb3e55012345045f",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "{audio_root}/artists/{artist}/albums/{genre}/{album}/"
+      ]
+    },
+    "network": [
+      "suno.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "overwrite an existing file at the destination (asks first)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/import-audio/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/import-audio/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

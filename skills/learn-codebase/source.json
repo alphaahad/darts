@@ -1,0 +1,71 @@
+{
+  "id": "learn-codebase",
+  "name": "Learn Codebase",
+  "description": "Primes a codebase by reading every source file in full, paging through large files, to build a deep understanding before starting work on a new or unfamiliar project.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/thedotmack/claude-mem",
+    "path": "plugin/skills/learn-codebase",
+    "commit": "485dbf63eb77f73b29a8ba2e43a87ca2f6624bb8",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Alex Newman",
+      "url": "https://github.com/thedotmack",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "902c506907aadf983e23badaa12298576fa2e26e4f3e8a63a66cff95a10341e4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/learn-codebase/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/learn-codebase/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

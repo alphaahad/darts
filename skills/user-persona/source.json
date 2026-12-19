@@ -1,0 +1,72 @@
+{
+  "id": "user-persona",
+  "name": "User Persona",
+  "description": "Build research-grounded user personas for product and UX decisions: behavioural patterns, goals, frustrations, behaviours, scenarios and design implications, prioritised around a primary persona, with research gaps noted.",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-research/skills/user-persona",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "308e97bac8dfac4b2362462988945b1bbde517845af3c08fd4fe4a0df356df8f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/user-persona/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/user-persona/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

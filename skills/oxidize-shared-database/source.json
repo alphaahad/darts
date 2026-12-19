@@ -1,0 +1,72 @@
+{
+  "id": "oxidize-shared-database",
+  "name": "Oxidize Shared Database",
+  "description": "Works with the database the Laravel PHP app and the Laravel for Rust app share under Oxidize, generating Rust models from PHP tables with laravel oxidize:import and keeping them in sync with PHP migrations. Use when adding or changing a table or column, creating Rust models for existing tables, writing queries in Rust against PHP data, or when Rust models drift from the schema.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/data-eng"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jakub-lipinski/oxidize-for-laravel",
+    "path": "examples/shop-php/.agents/skills/oxidize-shared-database",
+    "commit": "c066c6fce19a327af75a355279cec03ce5a5e94f",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jakub Lipiński",
+      "url": "https://github.com/jakub-lipinski",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Jakub Lipiński",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9ac090db6dfa33fb195e1ec2bb7d8107976505a20ac5c8cb3dcc255b730858eb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/oxidize-shared-database/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/oxidize-shared-database/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "find-docs",
+  "name": "Find Docs",
+  "description": "Looks up current library, framework and SDK documentation with the Context7 CLI: resolves a library name to an ID, then queries version-specific docs and code examples for API syntax, configuration and migration questions.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/backend",
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mxyhi/ok-skills",
+    "path": "find-docs",
+    "commit": "17e633f4ef452d8a0adc716074ab48a0245f09d1",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "mxyhi",
+      "url": "https://github.com/mxyhi",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "643ba2b89b612fd132d62f4c06fb10b7512e1f342d3b51cc6e3901b342acc770",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "ctx7@0.13.6"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/find-docs/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/find-docs/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

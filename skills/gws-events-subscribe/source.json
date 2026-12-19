@@ -1,0 +1,71 @@
+{
+  "id": "gws-events-subscribe",
+  "name": "Google Workspace Events Subscribe",
+  "description": "Subscribes to Google Workspace events with the gws CLI and streams them as NDJSON, covering target and event types, Pub/Sub project setup, polling flags and cleanup.",
+  "categories": {
+    "primary": "business/admin",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/googleworkspace/cli",
+    "path": "skills/gws-events-subscribe",
+    "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Google Workspace",
+      "url": "https://github.com/googleworkspace",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5879427c9e3e470ce9183bbcf93317bf4ff21c95ff7a54b9079b753bf27d5b1e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "www.googleapis.com",
+      "pubsub.googleapis.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/gws-events-subscribe/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/gws-events-subscribe/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "claude-for-legal",
+  "name": "Claude for Legal",
+  "description": "Legal practice suite covering commercial contract review, privacy/DPA analysis and AI-governance vendor reviews, with renewal tracking, DSAR responses and EU AI Act triage.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [
+      "legal/contracts",
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/eigent-ai/agent-skills",
+    "path": "skills/pdf-and-documents/claude-for-legal",
+    "commit": "d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eigent AI",
+      "url": "https://github.com/eigent-ai",
+      "role": "author"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://github.com/anthropics",
+      "role": "original-author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 @ Eigent.AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5951887d9e963a1d70d9c05029098dc65e330e934cac5fccef39ba97e8b38e65",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/claude-for-legal/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/claude-for-legal/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

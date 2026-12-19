@@ -1,0 +1,74 @@
+{
+  "id": "privacy-policy",
+  "name": "Privacy Policy Generator",
+  "description": "Drafts a detailed, plain-language privacy policy covering data types, jurisdiction, GDPR/CCPA considerations and clauses needing legal review, with compliance notes and a pre-publish checklist.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-toolkit/skills/privacy-policy",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "bf126d607ecabb0c5ef16e5e51e6d3bc2171a434c97dd63fb9fea429b130c3ac",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/privacy-policy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/privacy-policy/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

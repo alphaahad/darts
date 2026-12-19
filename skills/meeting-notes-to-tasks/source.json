@@ -1,0 +1,75 @@
+{
+  "id": "meeting-notes-to-tasks",
+  "name": "Meeting Notes to Tasks",
+  "description": "Converts unstructured meeting notes into structured, assigned, time-bounded action items, separating decisions from discussion, flagging unowned or undated items, and drafting a ready-to-send follow-up summary.",
+  "categories": {
+    "primary": "business/project-management",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/developersglobal/ai-agent-skills",
+    "path": "skills/meeting-notes-to-tasks",
+    "commit": "c16b398d3c68a903556333c6614783a619e30976",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Developers Global",
+      "url": "https://github.com/developersglobal",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 DevelopersGlobal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2941f5c3151a9521e960b3d4608f7afe06c000b6e1212741774a483a21918aaf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/meeting-notes-to-tasks/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/meeting-notes-to-tasks/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

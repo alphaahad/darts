@@ -1,0 +1,73 @@
+{
+  "id": "composing-videos",
+  "name": "Composing Videos",
+  "description": "Combine multiple videos, images and background audio into one video through the aideo task tools: collect media, submit the composition task, poll with bounded waits and timeout handling, then return the output video URL.",
+  "categories": {
+    "primary": "design/photo-video",
+    "also": [
+      "design/motion",
+      "media/creators"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/yikart/aitoearn",
+    "path": "project/aitoearn-backend/apps/aitoearn-ai/src/core/agent/skills/composing-videos",
+    "commit": "13c893d103f98d1698ab12749072ff88c48c3995",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "yikart",
+      "url": "https://github.com/yikart",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 AiToEarn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ec4ebcb2eea02aff37a16be61dfe5d4b4952ba2469e2010ae482befd76c103b7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/composing-videos/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/composing-videos/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

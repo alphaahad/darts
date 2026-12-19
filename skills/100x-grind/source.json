@@ -1,0 +1,72 @@
+{
+  "id": "100x-grind",
+  "name": "100x Grind",
+  "description": "Keeps judge rounds going past the usual count until a fresh judge says the work is ready to ship with no blocker or major finding. Use for /100x-grind or when the owner says 'grind it' or 'do not stop until the judge is happy'.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/deadinternetstudios/100x-engineer-skill",
+    "path": "plugins/100x/skills/100x-grind",
+    "commit": "da712c6837d124af7c20973864f88b0b5ded832a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Dead Internet Studios",
+      "url": "https://github.com/deadinternetstudios",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Dead Internet Studios",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c139bd3b1734d0bb2656e14f94e1d5f2fa9344289fcf127ede8aaf2ccc939e70",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/100x-grind/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/100x-grind/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

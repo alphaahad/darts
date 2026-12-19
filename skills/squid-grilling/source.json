@@ -1,0 +1,77 @@
+{
+  "id": "squid-grilling",
+  "name": "Squid Grilling",
+  "description": "Interviews the user relentlessly about a plan or design as a decision tree, in rounds of at most five load-bearing questions, each with a recommended answer, until shared understanding.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/squid",
+    "path": "skills/squid-grilling",
+    "commit": "fbca711f706159072aa287866b02773fa4ffb886",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    },
+    {
+      "name": "Matt Pocock",
+      "url": "https://github.com/mattpocock",
+      "role": "original-author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Paul-Emil Iusztin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "530d244f480cb0abd183fb63a477079ef76b6a4b600b471ad43d18f58fb143dc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/squid-grilling/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/squid-grilling/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

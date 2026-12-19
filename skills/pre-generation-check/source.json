@@ -1,0 +1,71 @@
+{
+  "id": "pre-generation-check",
+  "name": "Pre-Generation Check",
+  "description": "Validate every pre-generation gate before sending tracks to Suno: sources verified, lyrics reviewed, pronunciation resolved, explicit flag set, style prompt complete and artist names cleared, with a pass/fail report and a READY or NOT READY verdict.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "media/creators"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/pre-generation-check",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "801a5b60fb43a1448758c8da87261821234274563c11a1d5a1fd56287d9566df",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/pre-generation-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pre-generation-check/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

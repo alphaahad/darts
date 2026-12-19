@@ -1,0 +1,77 @@
+{
+  "id": "product-marketing-context",
+  "name": "Product Marketing Context",
+  "description": "Creates or updates the product marketing context document at .agents/product-marketing-context.md: product overview, ICP, positioning, value proposition, pricing, competitors, voice and customer language.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "also": [
+      "marketing/brand"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidpc007/openclaw-marketing-skills",
+    "path": "skills/product-marketing-context",
+    "commit": "fc642b4d4f248c72b62453fb7f1035a7f4b10f12",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jose David Pinzon Coy",
+      "url": "https://github.com/davidpc007",
+      "role": "author"
+    },
+    {
+      "name": "Corey Haines",
+      "url": "https://corey.co",
+      "role": "original-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MyClaw.ai",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "679882b72e011ba1e9e2be9e6e6eca307fc2960fa7e12fef160fc2ff75d3e477",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/product-marketing-context/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/product-marketing-context/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

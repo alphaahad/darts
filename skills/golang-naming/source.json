@@ -1,0 +1,73 @@
+{
+  "id": "golang-naming",
+  "name": "Go Naming Conventions",
+  "description": "A Go naming style guide covering packages, files, constructors, structs, interfaces, constants, enums, errors, booleans, receivers, getters, functional options, acronyms, import aliases and test names, with reference files and evals.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "learn",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/samber/cc-skills-golang",
+    "path": "skills/golang-naming",
+    "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Samuel Berthe",
+      "url": "https://github.com/samber",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Samuel Berthe",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c57b635959a4cf288a04b4cb7175ac4d761c79c96c29f0b81546689b380aea0c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/golang-naming/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/golang-naming/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

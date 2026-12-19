@@ -1,0 +1,76 @@
+{
+  "id": "customer-journey-mapping-workshop",
+  "name": "Customer Journey Mapping Workshop",
+  "description": "Run a customer journey mapping workshop with adaptive one-question-at-a-time facilitation: identify the actor and scenario, define journey phases, map actions, thoughts, emotions and pain points, and prioritise opportunities, ending with a full journey map.",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "product/design",
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/deanpeters/product-manager-skills",
+    "path": "plugins/pm-discover/skills/customer-journey-mapping-workshop",
+    "commit": "222e27f4101d38146583874a92720593679dd809",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Dean Peters",
+      "url": "https://github.com/deanpeters",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "non-commercial",
+    "copyleft"
+  ],
+  "content_sha256": "13da22b4d8b5adef3a35ba4c7cac846b2672f1fe109491cd6b1d40179557d77d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/customer-journey-mapping-workshop/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/customer-journey-mapping-workshop/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

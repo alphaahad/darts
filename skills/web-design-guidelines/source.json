@@ -1,0 +1,71 @@
+{
+  "id": "web-design-guidelines",
+  "name": "Web Design Guidelines",
+  "description": "Self-contained Web Interface Guidelines checklist for reviewing UI code: accessibility, performance, responsive layout, component patterns, CSS, security and internationalisation, reported as file:line findings.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cloudai-x/claude-workflow-v2",
+    "path": "skills/web-design-guidelines",
+    "commit": "3b5a89ec1c106dd387e372aec073f9401336382a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "CloudAI-X",
+      "url": "https://github.com/cloudai-x",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-2026 CloudAI-X",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d2a4b1da0f121a2661e83023efdf133e899fa0891fe38e754085db7ef757404f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/web-design-guidelines/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/web-design-guidelines/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

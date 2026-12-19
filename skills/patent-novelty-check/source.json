@@ -1,0 +1,71 @@
+{
+  "id": "patent-novelty-check",
+  "name": "Patent Novelty Check",
+  "description": "Assesses patent novelty and non-obviousness against prior art: claim-element definition, anticipation and obviousness matrices, a cross-model examiner review pass, and per-jurisdiction (US/CN/EP) patentability verdicts.",
+  "categories": {
+    "primary": "legal/ip",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+    "path": "skills/patent-novelty-check",
+    "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Yang Ruofeng",
+      "url": "https://github.com/wanshuiyin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 wanshuiyin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1139c9528d6c3c276040eb40c3e2bff45ddb5902b4078b9aa29891ee2f41a51f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/patent-novelty-check/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/patent-novelty-check/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "docx-manipulation",
+  "name": "DOCX Manipulation",
+  "description": "Creates, edits and manipulates Word .docx documents with python-docx: paragraphs, headings, tables, images, styles, headers and footers, page setup, mail merge and report patterns, with runnable code examples.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "business/admin"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/claude-office-skills/skills",
+    "path": "docx-manipulation",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "AGI Lab",
+      "url": "https://github.com/claude-office-skills",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Claude Office Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9ef3eb00757788d52f4c11718451a145e2965741191a80abefb70e49f21150e6",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/docx-manipulation/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/docx-manipulation/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

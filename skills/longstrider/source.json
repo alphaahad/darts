@@ -1,0 +1,73 @@
+{
+  "id": "longstrider",
+  "name": "Longstrider",
+  "description": "Optimization guidance for systems that already work: profile the real bottleneck first, pick the smallest effective change, then deliver a prioritized speed plan with before/after measurement and a regression watchlist.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hmbown/wizards-of-the-ghosts",
+    "path": "generated/hermes/actions-access-and-automation/longstrider",
+    "commit": "1f2e6a08f510d977ab86b6f145f2e9458b823e55",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Hunter Bown",
+      "url": "https://github.com/hmbown",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c706eb247bfeeef0db4e0631718a032f740ab3bda5400c32c32d29a3a4a3b44a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/longstrider/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/longstrider/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

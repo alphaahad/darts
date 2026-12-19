@@ -1,0 +1,73 @@
+{
+  "id": "concept-board-analyzer",
+  "name": "Concept Board Analyzer",
+  "description": "Analyzes Chinese A-share concept boards (Tonghuashun/Eastmoney): real-time and historical performance, constituents, capital flows and heat, to identify theme hotspots and rotation.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/yuping322/finskills",
+    "path": "China-market/concept-board-analyzer",
+    "commit": "dcce68f4bfae8f8f41af61383b7ea0fb2d63a2a5",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "yuping322",
+      "url": "https://github.com/yuping322",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 FinoGeeks Technology Ltd",
+  "notice_file": "LICENSE.txt",
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e6efbebd1746e3b0cb82d15acd51b1fc46b277eed4fb49c81f1a5ef480a856b7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/concept-board-analyzer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/concept-board-analyzer/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

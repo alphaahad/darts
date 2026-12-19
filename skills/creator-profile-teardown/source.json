@@ -1,0 +1,75 @@
+{
+  "id": "creator-profile-teardown",
+  "name": "Creator Profile Teardown",
+  "description": "Tear down a creator, influencer, founder or brand social account: positioning, content pillars, outlier posts, hooks, formats, audience reaction and what to copy, adapt or avoid. Requires a ScrapeCreators API key for platform data.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "marketing/content",
+      "media/creators"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/scrapecreators/social-media-research-skills",
+    "path": "skills/creator-profile-teardown",
+    "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ScrapeCreators",
+      "url": "https://github.com/scrapecreators",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ScrapeCreators",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "efcd2397cda925c366495ce7da182b5b377a0efca17e2ee5fa3811d166a5e2f9",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "scrapecreators.com"
+    ],
+    "credentials": [
+      "SCRAPECREATORS_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/creator-profile-teardown/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/creator-profile-teardown/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

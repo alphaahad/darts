@@ -1,0 +1,72 @@
+{
+  "id": "compliance-checker",
+  "name": "Compliance Checker",
+  "description": "Advisory review of compliance with frameworks such as ISO 27001, SOC 2, PCI-DSS, HIPAA and NIST: what to check and how to report gaps. Not certification, an audit or legal advice.",
+  "categories": {
+    "primary": "legal/compliance",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/inbharatai/claude-skills",
+    "path": "skills/compliance-checker",
+    "commit": "02077f8b2c05946a71fa087dee6d614c0b4e4e0d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "InBharat.ai™",
+      "url": "https://github.com/inbharatai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 InBharat AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "bfb0a879d8cbd0f8153a1185bd6bb1e5a891460a41655c4dbc1a69ffe8a42cca",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/compliance-checker/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/compliance-checker/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

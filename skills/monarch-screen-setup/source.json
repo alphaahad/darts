@@ -1,0 +1,69 @@
+{
+  "id": "monarch-screen-setup",
+  "name": "Monarch Screen Setup",
+  "description": "Organises Defold screens and popups with the Monarch screen manager: naming rules, directory layout, collectionproxy screens, collectionfactory popups, registration and navigation patterns.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/indiesoftby/defold-agent-config",
+    "path": ".agents/skills/monarch-screen-setup",
+    "commit": "da5bd18f7f7114af0e0f09fa3bb3a26f091845fd",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Indiesoft LLC",
+      "url": "https://github.com/indiesoftby",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE.md",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "6e87f7602b417b350e750c20222821b6e10d55922aae84faa35b6a6114b0e7cc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/monarch-screen-setup/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/monarch-screen-setup/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

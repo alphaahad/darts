@@ -1,0 +1,71 @@
+{
+  "id": "openspec-ff-change",
+  "name": "OpenSpec Fast-Forward Change",
+  "description": "Fast-forwards OpenSpec artifact creation: derives a change name, scaffolds the change, reads the artifact build order, generates every artifact needed for implementation in dependency order, and reports the final status.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/rpamis/comet",
+    "path": "eval/local/skills/benchmarks/dependency/openspec/openspec-ff-change",
+    "commit": "65756a0a0a6342585e879cc0eff5da4e9bcc803a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "rpamis",
+      "url": "https://github.com/rpamis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 rpamis",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "47df00abbd5365f0a545b91d65270b04c7f46e40e2eae9a5b203184800b5e43e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/openspec-ff-change/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/openspec-ff-change/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

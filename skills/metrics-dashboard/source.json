@@ -1,0 +1,73 @@
+{
+  "id": "metrics-dashboard",
+  "name": "Metrics Dashboard",
+  "description": "Picks the five metrics that matter at a startup's current stage with exact definitions, 30/60/90-day targets, actions when below target, a minimal tracking setup and a weekly review template for founders or investor updates.",
+  "categories": {
+    "primary": "data/bi",
+    "also": [
+      "business/founder"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/emotixco/claude-skills-founder",
+    "path": "plugin/skills/metrics-dashboard",
+    "commit": "638a68f6e8b1c5900e76ee76181e048e36384aea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Emotix",
+      "url": "https://github.com/emotixco",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Emotix",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "fbf87a4ce4a0155059b5292f06eb472ffce235bedeeebf6fd859f65af28e03cd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/metrics-dashboard/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/metrics-dashboard/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

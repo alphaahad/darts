@@ -1,0 +1,69 @@
+{
+  "id": "ai-seo-report",
+  "name": "AI SEO Report",
+  "description": "Writes the AI SEO Tracker report brief from live MCP data: a TL;DR of AI search visibility and a weekly-recap style, built from project, scan, prompt, source and competitor tools.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/illyism/seo-skills",
+    "path": "seo/ai-seo-report",
+    "commit": "2a9cbc690e88c286841500484602b854fc593de1",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ilias Ism",
+      "url": "https://github.com/illyism",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Ilias Ism",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "901f346df90016c415d00ca01c0c3a114532eb816c83d8bca2b24656d6a3d69b",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "aiseotracker.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ai-seo-report/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ai-seo-report/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

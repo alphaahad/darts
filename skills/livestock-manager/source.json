@@ -1,0 +1,70 @@
+{
+  "id": "livestock-manager",
+  "name": "Livestock Manager",
+  "description": "Arabic herd-management assistant for sheep and goat breeders: breeds and terminology, feeding rations and costs, vaccinations and common symptoms, birth timing, sales and profit calculations, and zakat on livestock.",
+  "categories": {
+    "primary": "industry/agriculture",
+    "also": [],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moshe-ship/hurmoz",
+    "path": "livestock-manager",
+    "commit": "e053ba8a324984b326710769151d4ae155e40041",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mousa Abu Mazin",
+      "url": "https://github.com/moshe-ship",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Musa the Carpenter",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2bd6d26bfe580d5e85c174b78d7777fa738c0fa6f899d93807e86cbfae042ec0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/livestock-manager/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/livestock-manager/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

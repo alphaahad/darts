@@ -1,0 +1,76 @@
+{
+  "id": "paper-slides",
+  "name": "Paper Slides",
+  "description": "Turns a compiled research paper into a conference talk: beamer LaTeX slides plus an editable PPTX, speaker notes, a word-for-word talk script and anticipated Q&A, with venue styling and a reviewer pass.",
+  "categories": {
+    "primary": "design/presentations",
+    "also": [
+      "education/researchers",
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+    "path": "skills/paper-slides",
+    "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Yang Ruofeng",
+      "url": "https://github.com/wanshuiyin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 wanshuiyin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e44027319be72c06807a0f0481040333beb065bc456d93650874e690d75a5730",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "replace existing slides after a timestamped backup"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/paper-slides/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/paper-slides/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

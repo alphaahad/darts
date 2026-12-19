@@ -1,0 +1,76 @@
+{
+  "id": "shopify-admin-fulfillment-location-routing",
+  "name": "Shopify Fulfillment Location Routing",
+  "description": "Reassigns open Shopify fulfillment orders from one location to another for warehouse overflow, closures or regional routing, using the Shopify CLI and GraphQL fulfillmentOrders query plus fulfillmentOrderMove mutation, with a dry-run default and a CSV routing log.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "business/operations",
+      "industry/logistics"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "organise"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/fulfillment-ops/shopify-admin-fulfillment-location-routing",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cf0d241baf8b4ad21ea90baedcf8c96344c17ccf5faf46d6425f6c603882f3eb",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "shopify.com",
+      "myshopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-fulfillment-location-routing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-fulfillment-location-routing/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "inbound-lead-qualifier",
+  "name": "Inbound Lead Qualifier",
+  "description": "Scores inbound leads on ICP fit, intent and urgency, sets a hot/warm/cool/nurture priority, drafts qualification questions and a first touch, and routes the lead to the right rep with a briefing.",
+  "categories": {
+    "primary": "sales/sdr",
+    "also": [
+      "sales/revops"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "inbound-lead-qualifier",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ce8a54d244bc4defcf0779ec4b9f959355039b3f2e3286c2f7ce49a9c27e5f5c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/inbound-lead-qualifier/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/inbound-lead-qualifier/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

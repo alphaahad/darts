@@ -1,0 +1,76 @@
+{
+  "id": "wiki-cli",
+  "name": "Obsidian Wiki CLI Transport",
+  "description": "Detects and uses the official Obsidian CLI as a read-only vault transport: safe transport probing, reading notes, searching, backlinks and tags, with strict path containment and a filesystem fallback.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/agricidaniel/claude-obsidian",
+    "path": "skills/wiki-cli",
+    "commit": "fa71569952a20445cf2b46a35812e593fe7da8f8",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Agrici Daniel",
+      "url": "https://github.com/agricidaniel",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 AgriciDaniel (AI Marketing Hub)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7107379eb4da7a1aaaf9cb34efc020fd7255e481450b6a25baedc6cdfb8fc7f9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "selected Obsidian vault"
+      ],
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/wiki-cli/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wiki-cli/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

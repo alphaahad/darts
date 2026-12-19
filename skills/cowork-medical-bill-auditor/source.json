@@ -1,0 +1,72 @@
+{
+  "id": "cowork-medical-bill-auditor",
+  "name": "Cowork Medical Bill Auditor",
+  "description": "Audits a folder of medical bills against insurance EOBs: pairs every bill, catches duplicate charges, balance billing and bills that ignore insurance, flags unmatched claims, and drafts dispute letters and phone scripts.",
+  "categories": {
+    "primary": "health/patients",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "cowork-medical-bill-auditor",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d1053c66c0879c1c523d519dc29ed5af15f50d81f22c1b78b699d1eae96e577e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/cowork-medical-bill-auditor/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cowork-medical-bill-auditor/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

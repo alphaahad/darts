@@ -1,0 +1,74 @@
+{
+  "id": "review-a-skill",
+  "name": "Review a Skill",
+  "description": "Reviews a skill before it enters or stays in a library: previews the content, checks frontmatter and structure, validates it and decides keep, curate or remove, with guardrails for dry runs and dependency checks via the ai-agent-skills CLI.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moizibnyousaf/ai-agent-skills",
+    "path": "skills/review-a-skill",
+    "commit": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Abdul Moiz Shahzad",
+      "url": "https://github.com/moizibnyousaf",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Moiz Ibn Yousaf",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "68572c7142c8dc7398fd8e29f21ab7c33f55cbc312b37790d4c20fe0098d7555",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "registry.npmjs.org"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "ai-agent-skills@4.3.2"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Removes a skill from the library (only after a --dry-run and an explicit --yes)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/review-a-skill/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/review-a-skill/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "caption-writer-sms",
+  "name": "Caption Writer (Social)",
+  "description": "Writes platform-native captions for visual-first social posts on Facebook, Instagram, TikTok, Pinterest and YouTube, covering hooks, calls to action, hashtag rules, length limits and searchable Pinterest and YouTube copy.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "media/copywriting"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/blacktwist/social-media-skills",
+    "path": "skills/caption-writer-sms",
+    "commit": "4f85b07069983b3b0b9bbe6519fed7017edcce81",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "BlackTwist",
+      "url": "https://github.com/blacktwist",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Social Media Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "41cad4b93ba7fbe38d50a13df234e5785c1f4766f956f4e3eccae6b609574457",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/caption-writer-sms/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/caption-writer-sms/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ask-sonner",
+  "name": "Ask Sonner",
+  "description": "Guide to Sonner, the React toast library: wiring up the Toaster, choosing the right toast call, promise and loading toasts, updating and dismissing, styling and theming ladders, positions, multiple toasters and troubleshooting common toast bugs.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/emilkowalski/skills",
+    "path": "skills/ask-sonner",
+    "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Emil Kowalski",
+      "url": "https://github.com/emilkowalski",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Emil Kowalski",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0cd04ab6d48b07ce31121b6fa5a51808110dba5d9f69d19d2b32d24f91bea40f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ask-sonner/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ask-sonner/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

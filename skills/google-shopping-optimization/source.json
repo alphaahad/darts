@@ -1,0 +1,73 @@
+{
+  "id": "google-shopping-optimization",
+  "name": "Google Shopping Optimization",
+  "description": "Optimize Google Shopping campaigns and product feeds for maximum visibility and ROAS. Feed optimization, bidding strategy, campaign structure, and Performance Max integration.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "services/retail"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "google-shopping-optimization",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "98222721454584a641a65e63554cb26883d5d54cc93788a081df89de695a1948",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/google-shopping-optimization/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/google-shopping-optimization/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

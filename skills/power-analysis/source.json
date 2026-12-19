@@ -1,0 +1,74 @@
+{
+  "id": "power-analysis",
+  "name": "Power Analysis",
+  "description": "Compute statistical power, required sample size and minimum detectable effect for a study design, including clustered and multi-arm RCTs and simulation-based power for DiD, IV or panel designs, then write a registry-ready power section with a methods paragraph.",
+  "categories": {
+    "primary": "data/statistics",
+    "also": [
+      "education/researchers",
+      "data/scientist"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
+    "path": ".claude/skills/power-analysis",
+    "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pedro H. C. Sant'Anna",
+      "url": "https://github.com/pedrohcgs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pedro H. C. Sant'Anna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "232aa22827c407bb7f3fd4e443fce0c09e6c25a7a9f65b526be2645d77387b1f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/power-analysis/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/power-analysis/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "firebase-cloud-functions",
+  "name": "Firebase Cloud Functions",
+  "description": "How to call Firebase Cloud Functions from Flutter: httpsCallable, passing data, reading results, error and timeout handling, region configuration, performance tips and testing with the Emulator Suite.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/evanca/flutter-ai-rules",
+    "path": "skills/firebase-cloud-functions",
+    "commit": "cd3a416156c446aa56fb086748afe1414fca4080",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ivanna",
+      "url": "https://github.com/evanca",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Ivanna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "689e35b0d1c8a8bf7134679a98c53e2f4544ef9e587b051e3a83b38236332309",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/firebase-cloud-functions/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/firebase-cloud-functions/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

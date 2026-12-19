@@ -1,0 +1,73 @@
+{
+  "id": "paper-figure",
+  "name": "Paper Figure",
+  "description": "Generates publication-quality figures and tables from experiment results for a paper: shared matplotlib style, figure-type selection, per-figure scripts, LaTeX include snippets, table LaTeX and a figure-quality review checklist.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "data/scientist",
+      "design/graphic"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+    "path": "skills/paper-figure",
+    "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Yang Ruofeng",
+      "url": "https://github.com/wanshuiyin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 wanshuiyin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b9f357e89ff14aaf2e8514aedbf803efc0c530382f11d398974fc2784196c418",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/paper-figure/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/paper-figure/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

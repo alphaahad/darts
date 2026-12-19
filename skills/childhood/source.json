@@ -1,0 +1,72 @@
+{
+  "id": "childhood",
+  "name": "Childhood",
+  "description": "Babysits a shipped release after merge, publication or deployment: verifies published packages, production behavior, installed plugins and late CI or user reports until the observation window is clean, then repairs verified regressions.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/thedotmack/claude-mem",
+    "path": "plugin/skills/childhood",
+    "commit": "485dbf63eb77f73b29a8ba2e43a87ca2f6624bb8",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Alex Newman",
+      "url": "https://github.com/thedotmack",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "1a80edc9cde7dab074a99c056f48d0bc220cf449c83e830fc6cb829f527d3dd4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/childhood/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/childhood/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

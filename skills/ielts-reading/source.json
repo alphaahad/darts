@@ -1,0 +1,73 @@
+{
+  "id": "ielts-reading",
+  "name": "IELTS Reading Coach",
+  "description": "IELTS reading coach: classifies question types, breaks down wrong answers (T/F/NG logic, matching, completion), extracts synonym-replacement pairs and reports error patterns. Coaching text is in Chinese.",
+  "categories": {
+    "primary": "education/students",
+    "also": [
+      "education/tutors"
+    ],
+    "audience": [
+      "students",
+      "non-native"
+    ],
+    "level": "intermediate",
+    "task": [
+      "learn",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/yanzhanlin/ielts-claude-skills",
+    "path": "ielts-reading",
+    "commit": "6de35d3ea8c42a281a087a44118530d65b94b490",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "YAN",
+      "url": "https://github.com/yanzhanlin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 YANZHANLIN",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9e135f408aa14c0e92a5766839169c7fe306f04b1cb5e0fa6ca77d37dc9693af",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ielts-reading/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ielts-reading/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

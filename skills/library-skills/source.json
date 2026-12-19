@@ -1,0 +1,72 @@
+{
+  "id": "library-skills",
+  "name": "Library Skills",
+  "description": "Discovers, installs, refreshes, repairs and checks agent skills bundled by a project's installed packages, using the library-skills CLI to keep managed symlinks in sync.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/tiangolo/library-skills",
+    "path": "ts/src/tool_skill",
+    "commit": "a7214585f0cf3e933d2d15181d6c4bf35f25d51f",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Sebastián Ramírez",
+      "url": "https://github.com/tiangolo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Sebastián Ramírez",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d8c2e88aab62a3489d310334c9a2617d1a521e5abd0445ddff0f4c3d6a9bcd7b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/library-skills/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/library-skills/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

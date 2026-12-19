@@ -1,0 +1,73 @@
+{
+  "id": "scaffold-exercises",
+  "name": "Scaffold Exercises",
+  "description": "Scaffolds a graded problem set with sections, analytical/empirical/coding problems, worked solutions and 'why this matters' explainers, emitting a clean student set plus a separate solution key.",
+  "categories": {
+    "primary": "education/teachers",
+    "also": [
+      "education/instructional-design",
+      "education/higher-ed"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
+    "path": ".agents/skills/scaffold-exercises",
+    "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pedro H. C. Sant'Anna",
+      "url": "https://github.com/pedrohcgs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pedro H. C. Sant'Anna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c0a08fbe30181d0fd0144d6d5f97271c0b7283ccf95658ca57c2510a3eb364e4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/scaffold-exercises/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/scaffold-exercises/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

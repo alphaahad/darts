@@ -1,0 +1,75 @@
+{
+  "id": "prepare-regression",
+  "name": "Prepare Regression Investigation",
+  "description": "Pins the before/after sources (S0/S1) for a regression investigation and freezes the PR or commit context - titles, discussion, reviews and comments - into a sealed preparation record with explicit boundaries and limitations.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/trailofbits/skills",
+    "path": "plugins/regression-hunt/skills/prepare-regression",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Trail of Bits",
+      "url": "https://github.com/trailofbits",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "72f15b2a1092c93c8800c73f6b329f35bd5e361f5f080eec99e6ec4495a53f42",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/prepare-regression/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prepare-regression/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

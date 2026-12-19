@@ -1,0 +1,73 @@
+{
+  "id": "manage-desktop-flows",
+  "name": "Manage Desktop Flows",
+  "description": "Manages Power Automate Desktop (RPA) flows and machine groups through the FlowAgent MCP tools: browse flows and machine infrastructure, run a flow with input data and a timeout, and report the run session status and outputs.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/power-automate/skills/manage-desktop-flows",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e26cb729de4accfae4589526476997f617eef4633ff21120284b4fd4c59b3b52",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "running a desktop flow on a machine with real side effects (the MCP tool's confirmation form is the user's confirmation)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/manage-desktop-flows/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/manage-desktop-flows/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

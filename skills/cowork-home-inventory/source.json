@@ -1,0 +1,71 @@
+{
+  "id": "cowork-home-inventory",
+  "name": "Cowork Home Inventory",
+  "description": "Builds an insurance-grade home inventory from a folder of photos and receipts: identifies items, reads serials and receipt values, estimates replacement costs, organises by room and outputs an inventory plus a gap list of what insurance will still ask for.",
+  "categories": {
+    "primary": "everyday/home",
+    "also": [
+      "finance/insurance"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "cowork-home-inventory",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "169325af08058d2995e2674b8322c1101f8f3376cc218140d2ad685765eba7d7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/cowork-home-inventory/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cowork-home-inventory/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

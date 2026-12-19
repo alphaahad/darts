@@ -1,0 +1,73 @@
+{
+  "id": "summarize-meeting",
+  "name": "Summarize Meeting",
+  "description": "Turns a meeting transcript into structured minutes: date and participants, topic, key discussion points, decisions, action items with owners and due dates, and open questions, saved as a markdown summary.",
+  "categories": {
+    "primary": "business/project-management",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-execution/skills/summarize-meeting",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "39a6b08b399729e80d5a129d8fb93a19cea16f56c83862159b066c7d282741b2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/summarize-meeting/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/summarize-meeting/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

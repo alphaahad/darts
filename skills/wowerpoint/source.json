@@ -1,0 +1,70 @@
+{
+  "id": "wowerpoint",
+  "name": "Wowerpoint",
+  "description": "Turns one document into a kawaii NotebookLM slide deck with the notebooklm CLI: creates the notebook, adds the source, generates a detailed slide deck and returns the notebook URL.",
+  "categories": {
+    "primary": "design/presentations",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/thedotmack/claude-mem",
+    "path": "plugin/skills/wowerpoint",
+    "commit": "485dbf63eb77f73b29a8ba2e43a87ca2f6624bb8",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Alex Newman",
+      "url": "https://github.com/thedotmack",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ed937a3c645fed2fa226293bdad510957293a2be61e6c6f4ec06c2730e8e9108",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "notebooklm.google.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/wowerpoint/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wowerpoint/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

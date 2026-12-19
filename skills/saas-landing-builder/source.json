@@ -1,0 +1,78 @@
+{
+  "id": "saas-landing-builder",
+  "name": "SaaS Landing Builder",
+  "description": "Builds and reviews SaaS landing pages section by section: 12-section blueprints, copy frameworks (PAS, AIDA, BAB, 4Ps, StoryBrand), wireframes and completeness reviews, plus a Python analyzer that checks a live or saved page against the anatomy.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "marketing/content",
+      "product/design"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ekinciio/saas-growth-marketing-skills",
+    "path": "skills/saas-landing-builder",
+    "commit": "c6eb6b21ef58e0888d35060c5e54e8b2aaf9b43c",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mustafa Ekinci",
+      "url": "https://github.com/ekinciio",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mustafa Ekinci",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c493b56819d46d9f1266aaead97cdcd4b88f1d6f0b655aac54d8bb7220549c93",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [
+      "requests==2.34.2",
+      "beautifulsoup4==4.15.0"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/saas-landing-builder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/saas-landing-builder/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

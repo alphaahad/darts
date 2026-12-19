@@ -1,0 +1,72 @@
+{
+  "id": "nw-agent-creation-workflow",
+  "name": "Agent Creation Workflow",
+  "description": "A five-phase workflow for creating AI agents - ANALYZE, DESIGN, CREATE, VALIDATE, REFINE - with quality gates, skill-addressing rules for always-needed versus conditional skills, frontmatter templates, reviewer-agent special cases and naming conventions, following 'start minimal, add based on failure'.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nwave-ai/nwave",
+    "path": "nWave/skills/nw-agent-creation-workflow",
+    "commit": "1b94bacdc998051679bfb1b26d44f5298be0b7cf",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "nWave.ai",
+      "url": "https://github.com/nwave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alessandro Di Gioia & Michele Brissoni",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d51a33fd25aa0b6336f984aa5d48e6122831f9e4d66e4eb30256e3b87e7ddbdf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/nw-agent-creation-workflow/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/nw-agent-creation-workflow/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

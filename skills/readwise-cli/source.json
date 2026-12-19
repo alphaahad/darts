@@ -1,0 +1,76 @@
+{
+  "id": "readwise-cli",
+  "name": "Readwise CLI",
+  "description": "Drives the Readwise CLI: search and browse highlights and Reader documents, save URLs, highlight and tag, run the daily spaced-repetition review and export the library.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/ai-research-os-workshop",
+    "path": "plugins/ai-research-os/skills/readwise-cli",
+    "commit": "dc6660555266239cd36483cf51b5ab39febacf02",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Paul Iusztin, Towards AI Inc",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "198f58f316ac8e68f183dbb899f0042939f3b4827e96dfd587a0a9e8e865e3e0",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "readwise.io",
+      "api.readwise.io"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "@readwise/cli@0.5.11"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "delete a highlight (readwise-delete-highlight) after explicit user confirmation"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/readwise-cli/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/readwise-cli/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

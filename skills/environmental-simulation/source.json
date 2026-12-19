@@ -1,0 +1,74 @@
+{
+  "id": "environmental-simulation",
+  "name": "Environmental Simulation for AEC",
+  "description": "AEC performance-simulation reference: daylight metrics and standards, solar radiation, EnergyPlus energy modelling, CFD wind comfort, thermal comfort, acoustics, and the Ladybug/Honeybee/Butterfly ecosystem, with QA and reporting guidance.",
+  "categories": {
+    "primary": "built/architecture",
+    "also": [
+      "science-eng/environment",
+      "industry/energy"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/abhinavbwj/claude-skills-for-computational-designers",
+    "path": "skills/environmental-simulation",
+    "commit": "7a090c9ddc92e441b1419910673edbcfa7a962ed",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Abhinav Bhardwaj",
+      "url": "https://github.com/abhinavbwj",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Abhinav Bhardwaj",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "aa595c10914f5aab78c4e9cf0a12187358292734fef214fb48c138387ddd9d48",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/environmental-simulation/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/environmental-simulation/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

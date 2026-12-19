@@ -1,0 +1,74 @@
+{
+  "id": "research-deep",
+  "name": "Research Deep",
+  "description": "Reads a research outline and launches one independent web-research agent per item, batching with user approval, resuming from completed JSON, validating each output against fields.yaml and reporting progress and failures.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/weizhena/deep-research-skills",
+    "path": "skills/research-codex-en/research-deep",
+    "commit": "6ce38f60e3f8b22502c29873f96503a4e0c5addb",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jilin Chen",
+      "url": "https://github.com/weizhena",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lan Zheng",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "50655e8581e0e7dc7bcad698266302b052b304b34415c2a84906df4f52c81a13",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.codex/skills/research/validate_json.py (validation script, when present)"
+      ],
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/research-deep/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/research-deep/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

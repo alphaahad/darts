@@ -1,0 +1,72 @@
+{
+  "id": "woocommerce-dev-cycle",
+  "name": "WooCommerce Dev Cycle",
+  "description": "Guides the WooCommerce development workflow: running PHP and JavaScript tests with pnpm, linting and code-style fixes, common PHP linting patterns and markdown formatting.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/woocommerce-dev-cycle/skills/woocommerce-dev-cycle",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c008051fdc61dcb5d8e4db062f2455f62906b8bdc41437461642e8311e89637f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/woocommerce-dev-cycle/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/woocommerce-dev-cycle/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

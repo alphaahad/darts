@@ -1,0 +1,72 @@
+{
+  "id": "socratic-tutor",
+  "name": "Socratic Tutor",
+  "description": "Runs a Socratic tutoring session: breaks a topic into subskills, diagnoses the user's level, teaches by asking one question at a time, tracks a 0-5 skill map with spaced review, and ends with a mastery assessment.",
+  "categories": {
+    "primary": "education/tutors",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "students",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/janestreet/agent_skills",
+    "path": "socratic-tutor",
+    "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jane Street",
+      "url": "https://github.com/janestreet",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Jane Street Group, LLC <opensource-contacts@janestreet.com>",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "16c3c355ae003ed45296cd8899d47313ffc93e9b122246a7c3a6f1a7d1f9705f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/socratic-tutor/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/socratic-tutor/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

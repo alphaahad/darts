@@ -1,0 +1,75 @@
+{
+  "id": "wiki-dashboard",
+  "name": "Wiki Dashboard",
+  "description": "Creates dynamic, queryable Obsidian dashboard views with native Bases (.base YAML) or Dataview queries: auto-updating tables, card galleries, grouped views and indexes over vault content.",
+  "categories": {
+    "primary": "data/bi",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ar9av/obsidian-wiki",
+    "path": "skills/wiki-dashboard",
+    "commit": "9882997bc454841955b5bd7eb20153e6fd60b4cc",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Arnav",
+      "url": "https://github.com/ar9av",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Ar9av",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4112c1fa65c946eaebc71e6cbe73d7ddc898ca03741b612817477aa7bd95deaa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "$OBSIDIAN_VAULT_PATH"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/wiki-dashboard/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wiki-dashboard/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

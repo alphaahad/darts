@@ -1,0 +1,74 @@
+{
+  "id": "ffind",
+  "name": "Ffind",
+  "description": "Advanced file finder for firmware and IoT analysis: identifies file types across paths and extracts embedded ext2/3/4 or F2FS filesystems, with text, JSON or quiet output.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/embedded"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brownfinesecurity/iothackbot",
+    "path": "skills/ffind",
+    "commit": "2a26d17c94a1846fe29e24aeb182bafde3cb229d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Brown Fine Security",
+      "url": "https://github.com/brownfinesecurity",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 iothackbot contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "85621066b33a6a9bb33d81a0986f0b2ed67c5c37fd7b4e9af07ef9e153f1151b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "working-folder",
+        "/tmp/ffind_<timestamp>"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ffind/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ffind/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "offensive-dependency-confusion",
+  "name": "Offensive Dependency Confusion",
+  "description": "Offensive methodology for authorized dependency-confusion and namespace attacks across npm, PyPI, NuGet, Maven/Gradle, Go, RubyGems and Docker: registry-resolution mechanics, recon for internal package names, safe DNS/HTTP-canary PoC packages, detection signals and per-ecosystem hardening. For authorized security engagements only.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/snailsploit/claude-red",
+    "path": "Skills/supply-chain/offensive-dependency-confusion",
+    "commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "SnailSploit | Kai Aizen",
+      "url": "https://github.com/snailsploit",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2024-2025 SnailSploit / Kai Aizen",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "da4016e801014fd5276f58793421073d95ab0996cc1da03062d62b39c4fb8d12",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/offensive-dependency-confusion/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/offensive-dependency-confusion/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

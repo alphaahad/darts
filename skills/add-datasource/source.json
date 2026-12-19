@@ -1,0 +1,72 @@
+{
+  "id": "add-datasource",
+  "name": "Add Data Source",
+  "description": "Routes a Power Apps code-app request to the right data-source skill: asks what the app should do, recommends the best connector (Dataverse, SharePoint, Excel, Teams, Outlook and more) and explains the choice in plain language.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "data/spreadsheets"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/code-apps/skills/add-datasource",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2e67beaa42985447f557e3a2f4c7d12a11776f9b65ba7455e72f9d9668a462c1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/add-datasource/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/add-datasource/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

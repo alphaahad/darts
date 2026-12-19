@@ -1,0 +1,72 @@
+{
+  "id": "cross-host-rig-commands",
+  "name": "Cross-Host Rig Commands",
+  "description": "Operating guide for registered remote OpenRig hosts: choosing SSH or HTTP transport, reading the host registry and bearer configuration, addressing queue operations, and reading failures at the layer that failed.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "automate",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mvschwarz/openrig",
+    "path": "packages/daemon/specs/agents/shared/skills/core/cross-host-rig-commands",
+    "commit": "08516bc754890bf2eb87d6ea7f3de7384303d5ed",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mike Schwarz",
+      "url": "https://github.com/mvschwarz",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Mike Schwarz",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "283693c75ef1c960c1c08ef4534de4652405f8e9776519fce58f2591d320b0aa",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [
+      "REMOTE_RIG_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/cross-host-rig-commands/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cross-host-rig-commands/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

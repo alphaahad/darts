@@ -1,0 +1,73 @@
+{
+  "id": "true-strike",
+  "name": "True Strike",
+  "description": "Preflight certainty for risky one-shot actions: restates the target and success condition, identifies the decisive action and its miss conditions, runs the smallest useful set of dry runs, validations or rehearsals, and returns a go/no-go judgement with the evidence and residual risk.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hmbown/wizards-of-the-ghosts",
+    "path": "generated/hermes/investigation-and-preparation/true-strike",
+    "commit": "1f2e6a08f510d977ab86b6f145f2e9458b823e55",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Hunter Bown",
+      "url": "https://github.com/hmbown",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1807611debf15b682d4d59978a97a973583055d7e1662ec66d1e577369570f9c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/true-strike/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/true-strike/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

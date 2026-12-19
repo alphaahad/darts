@@ -1,0 +1,72 @@
+{
+  "id": "cli-e2e-testcase-writer",
+  "name": "CLI E2E Testcase Writer",
+  "description": "Writes Go CLI end-to-end testcases for one lark-cli domain: live help exploration, scenario-based clie2e.RunCmd workflows, read-after-write assertions and per-domain coverage.md.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/larksuite/cli",
+    "path": "tests/cli_e2e/cli-e2e-testcase-writer",
+    "commit": "ed1250820a5838b150a94488a8ecde50a0bdf009",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Lark Technologies Pte. Ltd.",
+      "url": "https://github.com/larksuite",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lark Technologies Pte. Ltd.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "850702e92f8fdf2218cc0316d01c8c83a9b2ad303ca1bcb468f8e9ba57a5ab1e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "open.larksuite.com",
+      "open.feishu.cn"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cli-e2e-testcase-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cli-e2e-testcase-writer/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

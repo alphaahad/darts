@@ -1,0 +1,77 @@
+{
+  "id": "r-package-development",
+  "name": "R Package Development",
+  "description": "R package development with devtools, testthat, and roxygen2. Use when working on an R package, running tests, writing documentation, or building package infrastructure.",
+  "categories": {
+    "primary": "data/scientist",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/posit-dev/skills",
+    "path": "r-lib/r-package-development",
+    "commit": "2cacc6651c71834cdfa2055be63642c743669c2a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Simon P. Couch",
+      "url": "https://github.com/simonpcouch",
+      "role": "author"
+    },
+    {
+      "name": "Posit, PBC",
+      "url": "https://github.com/posit-dev",
+      "role": "maintainer"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Posit PBC",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cc2e4143238e41cc8f9f299d1fbf8f57b6d7e952475079519e7bfd62245ea123",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/r-package-development/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/r-package-development/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

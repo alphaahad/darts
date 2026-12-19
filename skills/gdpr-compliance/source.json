@@ -1,0 +1,75 @@
+{
+  "id": "gdpr-compliance",
+  "name": "GDPR Compliance for Marketing",
+  "description": "Keeps marketing activities GDPR-compliant: lawful-basis assessment, consent requirements, privacy notices, data-subject rights and required documentation.",
+  "categories": {
+    "primary": "legal/privacy",
+    "also": [
+      "legal/compliance",
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/guia-matthieu/clawfu-skills",
+    "path": "skills/legal/gdpr-compliance",
+    "commit": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Matthieu",
+      "url": "https://github.com/guia-matthieu",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Guia",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3517afabb55ebbcac0461edf1f1d28526f3062ce08cfead24aae0e1caec90da6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/gdpr-compliance/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/gdpr-compliance/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "social-listening-brief",
+  "name": "Social Listening Brief",
+  "description": "Research what people say publicly about a brand, person, product or topic across social platforms and produce a brief with cited themes, sentiment caveats, notable posts and recommended actions. Requires a ScrapeCreators API key.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "marketing/content",
+      "product/research"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/scrapecreators/social-media-research-skills",
+    "path": "skills/social-listening-brief",
+    "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ScrapeCreators",
+      "url": "https://github.com/scrapecreators",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ScrapeCreators",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "72f774a928ac6cb8d5113340b1664fdb4f6eed322722ddf5c8e67408991eca0b",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "scrapecreators.com"
+    ],
+    "credentials": [
+      "SCRAPECREATORS_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/social-listening-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/social-listening-brief/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

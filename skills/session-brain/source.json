@@ -1,0 +1,77 @@
+{
+  "id": "session-brain",
+  "name": "Session Brain",
+  "description": "Builds or refreshes a browser-viewable topic graph over Claude session history with the obsidian-wiki CLI: cluster sessions locally, name clusters in one pass, and read momentum, dormant topics and bridges without writing to the vault.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ar9av/obsidian-wiki",
+    "path": "skills/session-brain",
+    "commit": "9882997bc454841955b5bd7eb20153e6fd60b4cc",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Arnav",
+      "url": "https://github.com/ar9av",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Ar9av",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8f290b845b06841093387419179374fda77313d41746fff3f9a2f3d653be63fc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.claude"
+      ],
+      "write": [
+        "~/.claude/session-brain"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/session-brain/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/session-brain/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

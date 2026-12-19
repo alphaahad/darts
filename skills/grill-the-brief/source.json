@@ -1,0 +1,72 @@
+{
+  "id": "grill-the-brief",
+  "name": "Grill the Brief",
+  "description": "Use before building anything from a vague request (a feature, an app, an agent, an automation, a page). Triggers when the user says \"build me X\" without specifics, when a brief could be read two ways, or when the user asks to be challenged or pushed on requirements before code gets written.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "grill-the-brief",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "91309fa740e62ce3f6183a14bce6a106ce9913cb88854d15bfe336920079285b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/grill-the-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/grill-the-brief/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

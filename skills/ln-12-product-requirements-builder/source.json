@@ -1,0 +1,72 @@
+{
+  "id": "ln-12-product-requirements-builder",
+  "name": "Product Requirements Builder",
+  "description": "Defines product requirements, business rules and acceptance criteria for a committed intent: resolves intent and authority, specifies observable behaviour and edge cases, writes the approved requirements artifact with stable IDs, and returns READY, INCOMPLETE or BLOCKED. Edits product docs only - no architecture or implementation.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/levnikolaevich/claude-code-skills",
+    "path": "plugins/product-discovery-suite/skills/ln-12-product-requirements-builder",
+    "commit": "5f3cf525f393579c6e4b06de8779b2cda2bfa7d0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Lev Nikolaevich",
+      "url": "https://github.com/levnikolaevich",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lev Nikolaevich",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2b0c20b78c7d00597f5f1d6a83bf953c8666762f575c45bdf01483dac5e3cb6c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ln-12-product-requirements-builder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ln-12-product-requirements-builder/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

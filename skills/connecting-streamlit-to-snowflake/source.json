@@ -1,0 +1,71 @@
+{
+  "id": "connecting-streamlit-to-snowflake",
+  "name": "Connecting Streamlit to Snowflake",
+  "description": "Connects Streamlit apps to Snowflake: st.connection, caller's rights, cached queries, st.secrets configuration, parameterised queries, writes, multiple connections and Cortex chat.",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "data/bi"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",
+    "path": ".agents/skills/developing-with-streamlit/skills/connecting-streamlit-to-snowflake",
+    "commit": "ea4f6e949f66a3535e54ed02f345e2ec64b2176e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Paul Iusztin, Towards AI Inc",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "18511d02d15291f5941b911283e1e9d0087755886f2fc8aa8bcd25d015107eea",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "snowflakecomputing.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/connecting-streamlit-to-snowflake/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/connecting-streamlit-to-snowflake/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

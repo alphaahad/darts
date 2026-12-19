@@ -1,0 +1,72 @@
+{
+  "id": "mockito",
+  "name": "Mockito",
+  "description": "Use when generating mocks, stubbing methods, verifying interactions, capturing arguments, or choosing between mocks, fakes and real objects in Dart and Flutter tests with the mockito package.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/mobile"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/evanca/flutter-ai-rules",
+    "path": "skills/mockito",
+    "commit": "cd3a416156c446aa56fb086748afe1414fca4080",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ivanna",
+      "url": "https://github.com/evanca",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Ivanna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "baa74eff29f215aa59b42818b90d77d367e6171d2380325f885363179ca67e72",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/mockito/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/mockito/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

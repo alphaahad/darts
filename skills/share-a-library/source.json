@@ -1,0 +1,71 @@
+{
+  "id": "share-a-library",
+  "name": "Share a Library",
+  "description": "Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. Run the GitHub publishing steps, then return the exact shareable install command.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moizibnyousaf/ai-agent-skills",
+    "path": "skills/share-a-library",
+    "commit": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Abdul Moiz Shahzad",
+      "url": "https://github.com/moizibnyousaf",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Moiz Ibn Yousaf",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "66f3d7c0b0a64e526593b665e1783973ce7840388227bbb7b1a0fe62cf48ebb8",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "github.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/share-a-library/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/share-a-library/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

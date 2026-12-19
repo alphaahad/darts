@@ -1,0 +1,72 @@
+{
+  "id": "oversight-team",
+  "name": "Oversight Team",
+  "description": "Operating manual for an oversight pod that keeps other agent rigs healthy: the pull-not-poll posture, v0 drift detectors (premature park, process drift, off-task, token burn) and the least-disruptive intervention ladder from orchestrator ping to human escalation.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mvschwarz/openrig",
+    "path": "packages/daemon/specs/agents/shared/skills/pods/oversight-team",
+    "commit": "08516bc754890bf2eb87d6ea7f3de7384303d5ed",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mike Schwarz",
+      "url": "https://github.com/mvschwarz",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Mike Schwarz",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b01fc569be47989752885bbfc6a33962c8a108c8d5263a01c48d6de86cf6578a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/oversight-team/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/oversight-team/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "small-cap-growth-identifier",
+  "name": "Small-Cap Growth Identifier",
+  "description": "Identifies overlooked small-cap, high-growth A-share companies with a screening framework, quality score and structured report, including 'little giant' specialisation tags and small-cap risk checks.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/yuping322/finskills",
+    "path": "China-market/small-cap-growth-identifier",
+    "commit": "dcce68f4bfae8f8f41af61383b7ea0fb2d63a2a5",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "yuping322",
+      "url": "https://github.com/yuping322",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 FinoGeeks Technology Ltd",
+  "notice_file": "LICENSE.txt",
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "bbd29078f9eaaa04c01a70024b91c3514c9741b5d63cc9c0f915cc82aa5ff792",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/small-cap-growth-identifier/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/small-cap-growth-identifier/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

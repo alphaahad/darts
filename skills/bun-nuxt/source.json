@@ -1,0 +1,71 @@
+{
+  "id": "bun-nuxt",
+  "name": "Bun Nuxt",
+  "description": "Run Nuxt 3 applications with the Bun runtime: project setup, Nitro configuration, Bun APIs in server routes, composables, deployment, and common errors.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/bun/skills/bun-nuxt",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8bc7011572542bb0da1244197ae544379a9406f78feba233b824837a14efacee",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/bun-nuxt/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bun-nuxt/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

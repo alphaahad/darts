@@ -1,0 +1,72 @@
+{
+  "id": "animation-vocabulary",
+  "name": "Animation Vocabulary",
+  "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term, with close alternates disambiguated, so the user knows what to ask an AI or designer for.",
+  "categories": {
+    "primary": "design/motion",
+    "also": [
+      "design/graphic"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/emilkowalski/skills",
+    "path": "skills/animation-vocabulary",
+    "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Emil Kowalski",
+      "url": "https://github.com/emilkowalski",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Emil Kowalski",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d0f0d99e0a6681b8c89d1e95b40398d5247682531364f135150824341ba6c2cb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/animation-vocabulary/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/animation-vocabulary/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

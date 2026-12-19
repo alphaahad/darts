@@ -1,0 +1,72 @@
+{
+  "id": "skill-feedback-writer",
+  "name": "Skill Feedback Writer",
+  "description": "Evaluates whether another skill's output was good enough for the task and returns structured JSON feedback with a risk summary, comment evaluation, the skill to improve, a score and the missing instruction.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/topoteretes/cognee",
+    "path": "examples/demos/feedback/skill_feedback_loop/skills/skill-feedback-writer",
+    "commit": "b5036bdf3873f182bfbb19baadd50cc7b30c78c8",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Topoteretes",
+      "url": "https://github.com/topoteretes",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9adceb8ed3f9dae658b2c919a1916274115f2130d403146cb4437e36a6e79e7a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/skill-feedback-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/skill-feedback-writer/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

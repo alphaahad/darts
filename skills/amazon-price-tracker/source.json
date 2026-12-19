@@ -1,0 +1,74 @@
+{
+  "id": "amazon-price-tracker",
+  "name": "Amazon Price Tracker",
+  "description": "Amazon price monitoring and competitive-pricing intelligence framework: price tracking, Buy Box analysis, promotion detection and dynamic-pricing strategy, with a detailed report template and an alert and rule framework.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "business/small-business",
+      "marketing/performance"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/amazon-skills",
+    "path": "amazon-price-tracker",
+    "commit": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "01cf842b28e8bbe21c274cf0c5f9453899fee2c12a7d5970cac780c399781bf1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/amazon-price-tracker/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/amazon-price-tracker/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

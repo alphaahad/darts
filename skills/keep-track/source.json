@@ -1,0 +1,69 @@
+{
+  "id": "keep-track",
+  "name": "Keep Track",
+  "description": "Keeps a running list of open topics and decisions while working: addresses one topic at a time and appends a separator plus the remaining unreviewed items to every response.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/keep-track",
+    "commit": "4594166297b4042a691047b15c196759c2553f0a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "09f2aa538c1055baa624359a5cc44584286d245adab68f75ecd0235c33f4f1d9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/keep-track/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/keep-track/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

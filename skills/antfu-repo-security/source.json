@@ -1,0 +1,73 @@
+{
+  "id": "antfu-repo-security",
+  "name": "Repository & Organization Security",
+  "description": "Audit, harden, and triage GitHub repository and organization security - Actions workflows, secrets and environments, repo and org rulesets, member/collaborator permissions, 2FA/PAT/OAuth policies, npm Trusted Publishing (OIDC) branch binding, supply-chain defaults, and stolen-token workflow exfiltration incidents. Use when asked to audit or harden a repo or GitHub org, review GitHub Actions security, configure trusted publishing safely, or investigate suspicious CI runs.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/antfu/skills",
+    "path": "skills/antfu-repo-security",
+    "commit": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Anthony Fu",
+      "url": "https://github.com/antfu",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025-PRESENT Anthony Fu <https://github.com/antfu>",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "86b6b5d334935bc616180e530eb37db4d82fdf1a175d0d163fb8035fa7dec539",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "api.github.com",
+      "github.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/antfu-repo-security/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/antfu-repo-security/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

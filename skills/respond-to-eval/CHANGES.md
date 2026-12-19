@@ -1,0 +1,3 @@
+# Changes
+
+- **2026-12-19** — `SKILL.md`: the upstream `.agents/skills/respond-to-eval/SKILL.md` contained only a pointer to `.claude/skills/respond-to-eval/SKILL.md`, a file outside the skill folder, so it was not usable as a standalone skill. The body was replaced with those instructions, fetched from the same repository at the same pinned commit. Claude Code tool settings were dropped, the Phase 3.5 verifier protocol (which referenced a rules file outside the skill) was restated inline, and relative cross-reference links to sibling skills were trimmed to plain mentions. Why: make the hosted copy self-contained without changing what the skill does.

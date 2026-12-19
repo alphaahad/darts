@@ -1,0 +1,73 @@
+{
+  "id": "choosing-streamlit-selection-widgets",
+  "name": "Choosing Streamlit Selection Widgets",
+  "description": "Picks the right Streamlit selection widget (segmented control, pills, selectbox, multiselect, toggle, checkbox) for the number of options and selection type, with good and bad examples.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",
+    "path": ".agents/skills/developing-with-streamlit/skills/choosing-streamlit-selection-widgets",
+    "commit": "ea4f6e949f66a3535e54ed02f345e2ec64b2176e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Paul Iusztin, Towards AI Inc",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "640ba562f6973f4ea648f3d7779bfaf63964057cb5732f7883ff3d16b81dbbd6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/choosing-streamlit-selection-widgets/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/choosing-streamlit-selection-widgets/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "in-your-own-words",
+  "name": "In Your Own Words",
+  "description": "Restates in the assistant's own words what the user's goals are and what problem they are trying to solve, so both sides agree on the intent before work starts.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "path": "plugins/pstack/skills/in-your-own-words",
+    "commit": "e7a33843782be4657b28b1207c24a51cb722d96e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Michael Denyer",
+      "url": "https://github.com/michael-denyer",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lauren Tan\nCopyright (c) 2026 Michael Denyer",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d29bcbfda4128bcc6c714932fb013467f699cf7d6bd319d35a04187ba77bc318",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/in-your-own-words/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/in-your-own-words/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

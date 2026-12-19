@@ -1,0 +1,82 @@
+{
+  "id": "link-to-note",
+  "name": "Link to Note",
+  "description": "Turns a YouTube, Bilibili, Apple Podcasts, Xiaoyuzhou or other yt-dlp-compatible link into a rich Obsidian note with summary, takeaways, mindmap, chapters, highlights and transcript, using captions first and DashScope ASR as fallback.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "media/creators",
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ljyyano/skill-pack",
+    "path": "skills/link-to-note",
+    "commit": "36476990b3232d8ad3aa713b81a80bc265ba0c15",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Yano",
+      "url": "https://github.com/ljyyano",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "012a6926e3db83fe70b5bdc765edf27bcce0fd1ed19fae56f06fcbd6edece1f3",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python",
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.bilibili.com",
+      "www.bilibili.com",
+      "dashscope.aliyuncs.com",
+      "www.youtube.com",
+      "podcasts.apple.com",
+      "xiaoyuzhoufm.com"
+    ],
+    "credentials": [
+      "ALIYUN_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/link-to-note/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/link-to-note/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

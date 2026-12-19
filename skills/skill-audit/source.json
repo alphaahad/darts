@@ -1,0 +1,72 @@
+{
+  "id": "skill-audit",
+  "name": "Skill Security Audit",
+  "description": "Scans skills/agents for security risks: dangerous patterns, secrets, excessive perms. Triggers: skill audit, security scan, agent audit, dangerous pattern.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/softspark/ai-toolkit",
+    "path": "app/skills/skill-audit",
+    "commit": "19be3110d382748e28eed7234f8886addb6f7213",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "SoftSpark",
+      "url": "https://github.com/softspark",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a784cc5888f7b67399a25e08612d62dfe01c5df58f5dc7a1747bd15c045de10a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/skill-audit/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/skill-audit/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

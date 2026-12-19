@@ -1,0 +1,69 @@
+{
+  "id": "root-cause-tracing",
+  "name": "Root Cause Tracing",
+  "description": "Traces a bug backward through the call stack to its original trigger instead of fixing the symptom: the tracing process, stack-trace instrumentation, finding which test pollutes state, and defense-in-depth fixes.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/root-cause-tracing/skills/root-cause-tracing",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7bb63a23c1e137b31e6d193890b6ebe9df829b4901b3ae1895402b08ec3d09f2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/root-cause-tracing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/root-cause-tracing/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

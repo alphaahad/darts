@@ -1,0 +1,78 @@
+{
+  "id": "backend-development",
+  "name": "Backend Development",
+  "description": "Backend API design, database architecture, microservices patterns, and test-driven development. Use for designing APIs, database schemas, or backend system architecture.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/architecture",
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moizibnyousaf/ai-agent-skills",
+    "path": "skills/backend-development",
+    "commit": "6d95c788aa22ce39a4807b9a4c31c758a2036dc6",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Abdul Moiz Shahzad",
+      "url": "https://github.com/moizibnyousaf",
+      "role": "author"
+    },
+    {
+      "name": "Seth Hobson",
+      "url": "https://github.com/wshobson",
+      "role": "original-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Moiz Ibn Yousaf",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "fb4357f6a1bd18765e4a5e342e0aee14c8e5f952b521e00033f19af2d8dfc90a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/backend-development/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/backend-development/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

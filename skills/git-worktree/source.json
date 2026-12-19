@@ -1,0 +1,72 @@
+{
+  "id": "git-worktree",
+  "name": "Git Worktree",
+  "description": "Uses git worktrees to isolate parallel agent tasks: detecting primary checkout versus worktree, creating and removing worktrees, bootstrapping env files, dependencies, services and ports, and merging or cleaning up afterwards.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/git-worktree",
+    "commit": "4594166297b4042a691047b15c196759c2553f0a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "00636fa4160e6819d70606fe4a7b001fec6c2f185515fb61098c56864bedc79f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "the repository's primary checkout (git metadata, and .env files copied into a worktree on request)"
+      ],
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/git-worktree/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/git-worktree/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

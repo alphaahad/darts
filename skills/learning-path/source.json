@@ -1,0 +1,73 @@
+{
+  "id": "learning-path",
+  "name": "Learning Path",
+  "description": "Designs personalised learning paths: skill assessment, resource curation, milestones and progress tracking.",
+  "categories": {
+    "primary": "education/instructional-design",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/inbharatai/claude-skills",
+    "path": "skills/learning-path",
+    "commit": "02077f8b2c05946a71fa087dee6d614c0b4e4e0d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "InBharat.ai",
+      "url": "https://github.com/inbharatai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 InBharat AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "741d0dc3b191d1e9beb6e80c44505818b796ec8adc780f868ee443e6a3e1bf68",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/learning-path/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/learning-path/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

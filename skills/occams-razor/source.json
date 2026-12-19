@@ -1,0 +1,71 @@
+{
+  "id": "occams-razor",
+  "name": "Occam's Razor",
+  "description": "Cuts through overthinking: answers with what is actually known for sure, how it is known, and a confidence percentage, in short plain English.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/occams-razor",
+    "commit": "4594166297b4042a691047b15c196759c2553f0a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3e7c80f141bb09726702a9de883cc5e61eb12e1e227cb587e06e9143309412b6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/occams-razor/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/occams-razor/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

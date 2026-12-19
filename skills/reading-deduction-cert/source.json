@@ -1,0 +1,72 @@
+{
+  "id": "reading-deduction-cert",
+  "name": "Deduction Certificate Reader",
+  "description": "Reads Japanese deduction certificates (life, earthquake, social insurance, small-business mutual aid) from images or PDFs and returns structured JSON for tax filing.",
+  "categories": {
+    "primary": "finance/tax",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/kazukinagata/shinkoku",
+    "path": "skills/reading-deduction-cert",
+    "commit": "607574d5e5ce63898b2560e083a555d074ef258d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Kazu",
+      "url": "https://github.com/kazukinagata",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Kazuki Nagata",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "61cde961f96f12d9f8eb7c810506784b1d10824b2372d0e51dd400d2e2a05dbc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/reading-deduction-cert/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/reading-deduction-cert/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

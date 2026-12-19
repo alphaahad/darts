@@ -1,0 +1,71 @@
+{
+  "id": "api-changelog-versioning",
+  "name": "API Changelog & Versioning",
+  "description": "Writes API changelogs and versioning documentation: breaking changes, deprecations, migration steps, support policy and before/after examples for API consumers.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "media/technical-writing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/api-changelog-versioning/skills/api-changelog-versioning",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e6de1e24bbec3d2c5a047a1302bb8213445d17510ce0b6ef6a7bfc6a3961aa32",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/api-changelog-versioning/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/api-changelog-versioning/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

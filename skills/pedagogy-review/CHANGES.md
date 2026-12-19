@@ -1,0 +1,3 @@
+# Changes
+
+- **2026-12-19** — `SKILL.md`: the upstream `.agents/skills/pedagogy-review/SKILL.md` contained only a pointer to `.claude/skills/pedagogy-review/SKILL.md`, a file outside the skill folder, so it was not usable as a standalone skill. The body was replaced with those instructions plus the 13-pattern checklist from `.claude/agents/pedagogy-reviewer.md`, both fetched from the same repository at the same pinned commit. The agent-launch step became a self-review (the agent exists only in that repository), Claude Code tool settings were dropped, and the repo-specific finding-schema output contract was dropped. Why: make the hosted copy self-contained without changing what the skill does.

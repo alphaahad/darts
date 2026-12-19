@@ -1,0 +1,72 @@
+{
+  "id": "web-best-practices",
+  "name": "Web Best Practices",
+  "description": "Modern web development best practices from Lighthouse-style audits: HTTPS and security headers, CSP, input sanitization, secure cookies, browser compatibility, deprecated APIs, error handling, source maps, performance, semantic HTML, permissions and an audit checklist.",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/security",
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/tech-leads-club/agent-skills",
+    "path": "packages/skills-catalog/skills/(quality)/web-best-practices",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "TechLeads.club",
+      "url": "https://github.com/tech-leads-club",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Tech Leads Club",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4580c49097c1b69867d18467acc21a4d55ba528f4dd2bef5198be69ebfc910ce",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/web-best-practices/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/web-best-practices/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

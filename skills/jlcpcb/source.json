@@ -1,0 +1,71 @@
+{
+  "id": "jlcpcb",
+  "name": "JLCPCB PCB Fabrication and Assembly",
+  "description": "Guides JLCPCB PCB fabrication and assembly with KiCad: BOM/CPL generation, basic vs extended parts, assembly constraints, rotation offsets, design rules and the ordering workflow. Use when ordering bare or assembled boards or stencils, or checking JLCPCB capabilities and costs.",
+  "categories": {
+    "primary": "science-eng/electrical",
+    "also": [
+      "industry/manufacturing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/aklofas/kicad-happy",
+    "path": "skills/jlcpcb",
+    "commit": "6b9767e19979cdef91631573753b1547efdbeab9",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Andrew Klofas",
+      "url": "https://github.com/aklofas",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Andrew Klofas",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c14709aaf39384062adbf439f072121aeeac77691d02871a66cc9da89f04c11f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/jlcpcb/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/jlcpcb/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

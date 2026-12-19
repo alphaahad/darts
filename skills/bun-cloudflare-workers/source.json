@@ -1,0 +1,72 @@
+{
+  "id": "bun-cloudflare-workers",
+  "name": "Bun Cloudflare Workers",
+  "description": "Builds and deploys Cloudflare Workers with Bun for development: project setup, Hono, KV, D1, Durable Objects, R2, testing with Miniflare, and production builds.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/devops",
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/bun/skills/bun-cloudflare-workers",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "debfbd525cbe02a5764c0d2fcf00c8e863d9a84ab80fa97a1f0693982105decb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/bun-cloudflare-workers/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bun-cloudflare-workers/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

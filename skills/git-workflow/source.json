@@ -1,0 +1,73 @@
+{
+  "id": "git-workflow",
+  "name": "Git Workflow",
+  "description": "Guided git workflows: preparing pull requests, cleaning up merged branches, resolving merge conflicts, scoping monorepo release tags and squash-and-merge patterns.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jezweb/claude-skills",
+    "path": "plugins/dev-tools/skills/git-workflow",
+    "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jeremy Dawes",
+      "url": "https://github.com/jezweb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jeremy Dawes (Jezweb)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c2a73aee8e70260093c366a3b7f351a7350970f98ad560d918bb829f0be76278",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/git-workflow/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/git-workflow/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "remotion",
+  "name": "Remotion",
+  "description": "Create videos programmatically with React (Remotion) or mathematical animations with Manim: scaffold compositions, write scenes with timing and transitions, and render MP4, with a branded production pipeline option. Uses the project's existing tooling; installs nothing.",
+  "categories": {
+    "primary": "design/motion",
+    "also": [
+      "design/photo-video",
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/eigent-ai/agent-skills",
+    "path": "skills/image-and-video-generation/remotion",
+    "commit": "d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eigent AI",
+      "url": "https://github.com/eigent-ai",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 @ Eigent.AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "afacf69340afdb25c52e164d5a579f7450a687f11d1fa8b4758f6e879b461133",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "node",
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/remotion/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/remotion/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

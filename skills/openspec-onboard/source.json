@@ -1,0 +1,72 @@
+{
+  "id": "openspec-onboard",
+  "name": "OpenSpec Onboarding",
+  "description": "Guided OpenSpec onboarding: walks a user through a full change cycle on a real codebase task - explore, create the change, proposal, specs, design, tasks, implementation and archive - with narration and graceful exits.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/rpamis/comet",
+    "path": "eval/local/skills/benchmarks/dependency/openspec/openspec-onboard",
+    "commit": "65756a0a0a6342585e879cc0eff5da4e9bcc803a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "rpamis",
+      "url": "https://github.com/rpamis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 rpamis",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "caa5b500d27e3770401de1af135bc9231a77749517b1cc2ea2ee4139497ba5f5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/openspec-onboard/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/openspec-onboard/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

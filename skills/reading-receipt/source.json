@@ -1,0 +1,72 @@
+{
+  "id": "reading-receipt",
+  "name": "Receipt Reader",
+  "description": "Reads Japanese receipts, invoices and furusato-tax donation certificates from images or PDFs and returns structured data for bookkeeping.",
+  "categories": {
+    "primary": "finance/accounting",
+    "also": [
+      "everyday/paperwork"
+    ],
+    "audience": [
+      "everyone",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/kazukinagata/shinkoku",
+    "path": "skills/reading-receipt",
+    "commit": "607574d5e5ce63898b2560e083a555d074ef258d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Kazu",
+      "url": "https://github.com/kazukinagata",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Kazuki Nagata",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9b4f73e7e63ac933b844bd15efc2e7e072183195a26a299c4a457a55061f34d7",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/reading-receipt/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/reading-receipt/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "investment-memo",
+  "name": "Investment Memo",
+  "description": "Writes investment memorandums (IC memos) for VC, PE, hedge-fund or public-market decisions: thesis, market, team, traction, terms, returns and risk sections with a clear recommendation, in a standard memo structure.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/claude-office-skills/skills",
+    "path": "investment-memo",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "AGI Lab",
+      "url": "https://github.com/claude-office-skills",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Claude Office Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c5c89904f6c3517afe795c02abe0bad437c3b359b734fa499dec944d1e4e2220",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/investment-memo/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/investment-memo/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

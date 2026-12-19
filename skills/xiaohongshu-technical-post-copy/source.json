@@ -1,0 +1,75 @@
+{
+  "id": "xiaohongshu-technical-post-copy",
+  "name": "Xiaohongshu Technical Post Copy",
+  "description": "Write Xiaohongshu technical post copy to accompany a technical infographic: 3 title candidates and a calm, practical post body for engineering, AI, chip or CUDA readers, adding interpretation, applicability boundaries and reading guidance instead of restating the image.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "media/copywriting",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ricky-theseus/daisywriter",
+    "path": "skills/xiaohongshu-technical-post-copy",
+    "commit": "afbc34234ee3a6794a6de6886fb85e54f3a97b5a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ricky-theseus",
+      "url": "https://github.com/ricky-theseus",
+      "role": "author"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (C) 2026 ricky-theseus",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "7ce66ce4f29eead48f4f6c3bfac9e3f91d7d7c6c19947e635f4c8334700c6eee",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/xiaohongshu-technical-post-copy/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/xiaohongshu-technical-post-copy/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

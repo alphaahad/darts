@@ -1,0 +1,75 @@
+{
+  "id": "nse-options",
+  "name": "NSE Options Chain",
+  "description": "Analyzes the NSE options chain for Nifty and BankNifty - open-interest buildup, put-call ratio, max pain and implied volatility - using NSE's public JSON API.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/taracodlabs/aiden",
+    "path": "skills/nse-options",
+    "commit": "bfb5c6a205acfb84180975d89e9cb4405e39046e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "taracodlabs",
+      "url": "https://github.com/taracodlabs",
+      "role": "author"
+    }
+  ],
+  "license": "AGPL-3.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "de224e745fb28578222e5058d65a0726689b3f28a3be5db63699f37d468bcaca",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "powershell"
+    ],
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "nseindia.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/nse-options/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/nse-options/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

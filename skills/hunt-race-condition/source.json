@@ -1,0 +1,73 @@
+{
+  "id": "hunt-race-condition",
+  "name": "Hunt Race Conditions",
+  "description": "Hunting methodology for race-condition vulnerabilities (TOCTOU, coupon double-redemption, gift-card double-spend, MFA-OTP races, faucet double-mint, rate-limit bypass), built from cited public bug-bounty reports and modern HTTP/2 single-packet attack research.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/elementalsouls/claude-bughunter",
+    "path": "skills/hunt-race-condition",
+    "commit": "54a615a88344aca269882156db9fc83ad829f056",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Sachin Sharma",
+      "url": "https://github.com/elementalsouls",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Sachin Sharma",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2a56622eedffb84f4d7d3863905569055347e5ce908dc1fb913720b733b6e42d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/hunt-race-condition/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hunt-race-condition/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

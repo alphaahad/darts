@@ -1,0 +1,72 @@
+{
+  "id": "skill-forge-review",
+  "name": "Skill Forge Review",
+  "description": "Audits and validates existing Claude Code skills: structure, frontmatter, triggering, instruction quality, architecture, scripts and a 0-100 health score with prioritised fixes.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/agricidaniel/skill-forge",
+    "path": "skills/skill-forge-review",
+    "commit": "2872ee9e1be8b81d48d8e6f2fe6c96225885e87b",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Agrici Daniel",
+      "url": "https://github.com/agricidaniel",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Daniel Agrici",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "85d812a16d53f8c919dd0ea6c435c4ff5b563dfbbf2fe94278eb3d994a9f3653",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.claude/skills"
+      ],
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/skill-forge-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/skill-forge-review/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

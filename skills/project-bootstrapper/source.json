@@ -1,0 +1,73 @@
+{
+  "id": "project-bootstrapper",
+  "name": "Project Bootstrapper",
+  "description": "Sets up a new project or upgrades an existing one: standard structure, git configuration and hooks, documentation, testing, linters and formatters, dependency management, development workflow and CI/CD, adapted to language and team size.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mhattingpete/claude-skills-marketplace",
+    "path": "productivity-skills-plugin/skills/project-bootstrapper",
+    "commit": "c4dccf248cb69231b654574feadd5ecc883b8d7d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "mhattingpete",
+      "url": "https://github.com/mhattingpete",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "717c064bd87bc84cbad68b6374bdbda2b1ad21761b23845db69f2a2ad99bf15c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/project-bootstrapper/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/project-bootstrapper/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

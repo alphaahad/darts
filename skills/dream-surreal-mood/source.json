@@ -1,0 +1,71 @@
+{
+  "id": "dream-surreal-mood",
+  "name": "Dream Surreal Mood",
+  "description": "Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes.",
+  "categories": {
+    "primary": "design/graphic",
+    "also": [
+      "built/interior"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/arjun988/blender-skills",
+    "path": ".claude/skills/dream-surreal-mood",
+    "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "arjun shukla",
+      "url": "https://github.com/arjun988",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 blender-skills contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "86cbf84ce7c851828d930d8bbec5e7cf4441bf314355aaec603be7620c0dbc29",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/dream-surreal-mood/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dream-surreal-mood/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

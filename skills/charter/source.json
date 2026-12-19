@@ -1,0 +1,73 @@
+{
+  "id": "charter",
+  "name": "Charter",
+  "description": "Writes, revises or reviews a charter: the one document that tells an executor what to deliver, what is out of bounds, what the owner already decided and how each success check will be proven.",
+  "categories": {
+    "primary": "business/project-management",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/sno-ai/agent-skills",
+    "path": "plugins/sno-agent-skills-standalone/skills/charter",
+    "commit": "43ce7d65d244d1ba9f269dbb9a72ded046ca9727",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Sno AI",
+      "url": "https://github.com/sno-ai",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8b92022ef9601b1df97203b27c77e5a5b089b25b6c4fc77a03a6f1e15f176b15",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "python3"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/charter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/charter/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

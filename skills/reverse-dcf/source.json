@@ -1,0 +1,71 @@
+{
+  "id": "reverse-dcf",
+  "name": "Reverse DCF",
+  "description": "Reverse DCF valuation: back-solves the market-implied growth rate from a company's price instead of fitting a forward DCF to a conclusion, with FCFF and WACC construction, sensitivity tables, plain-English translations and honest limitations.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/openminis/minisskills",
+    "path": "reverse-dcf",
+    "commit": "a582ae4d07f719e93ccf21e7258645b72642415b",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OpenMinis",
+      "url": "https://github.com/openminis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 OpenMinis",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "abe3710bd05216dd91c4566a5d2c8577812b89cc70757f5ebb867fb22ef9715a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/reverse-dcf/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/reverse-dcf/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

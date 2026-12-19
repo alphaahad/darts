@@ -1,0 +1,72 @@
+{
+  "id": "perf-astro",
+  "name": "Astro Performance Playbook",
+  "description": "'Astro-specific performance optimizations for 95+ Lighthouse scores. Covers critical CSS inlining, compression, font loading, and LCP optimization. Use when optimizing Astro site performance, improving Astro Lighthouse scores, or configuring astro-critters. Do NOT use for non-Astro sites (use perf-web-optimization or core-web-vitals) or running Lighthouse audits (use perf-lighthouse).'",
+  "categories": {
+    "primary": "engineering/frontend",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/tech-leads-club/agent-skills",
+    "path": "packages/skills-catalog/skills/(performance)/perf-astro",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "TechLeads.club",
+      "url": "https://github.com/tech-leads-club",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Tech Leads Club",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ddfbdb20effdf98ec24cee8fc95b6236de7d67b2ef0e0391954664b0730a9ec2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/perf-astro/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/perf-astro/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

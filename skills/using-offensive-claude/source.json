@@ -1,0 +1,71 @@
+{
+  "id": "using-offensive-claude",
+  "name": "Using Offensive Claude",
+  "description": "Entry point for authorized offensive-security work: sets instruction priority and routes to the right discipline or technique skill (scope, findings, OPSEC, recon, web, AD, exploit development) before any action.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hypnguyen1209/offensive-claude",
+    "path": "skills/using-offensive-claude",
+    "commit": "7baa2fdea777f638a63b8a7071ef973881bdbfcc",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Nguyen Van Hiep",
+      "url": "https://github.com/hypnguyen1209",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nguyen Van Hiep",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "58cdf9b4a3bf2a31784d0ffa785905e390506c822a60ee42d4baa11c21865920",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/using-offensive-claude/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/using-offensive-claude/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

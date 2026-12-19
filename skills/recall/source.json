@@ -1,0 +1,81 @@
+{
+  "id": "recall",
+  "name": "Recall",
+  "description": "Reconstructs recent working context from chat history, live state and the shared record (issues, fixes, incidents), then hands back a tight current-state brief: capsule, tagged thread statuses, recurring problems and the single next move.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude",
+      "codex",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "path": "plugins/pstack/skills/recall",
+    "commit": "e7a33843782be4657b28b1207c24a51cb722d96e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Michael Denyer",
+      "url": "https://github.com/michael-denyer",
+      "role": "author"
+    },
+    {
+      "name": "Lauren Tan",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lauren Tan",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4444116bfab2a63579d324fd13d549e9a373eb2d0152a2ebc99ec7824df097da",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "$HOME/.claude/projects"
+      ],
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/recall/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/recall/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

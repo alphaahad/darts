@@ -1,0 +1,71 @@
+{
+  "id": "dark-gritty-mood",
+  "name": "Dark Gritty Mood",
+  "description": "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender.",
+  "categories": {
+    "primary": "design/graphic",
+    "also": [
+      "built/interior"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/arjun988/blender-skills",
+    "path": ".claude/skills/dark-gritty-mood",
+    "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "arjun shukla",
+      "url": "https://github.com/arjun988",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 blender-skills contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e8da07345747e5f6ae97c3819ea74dd0f961283779ffb1cc009031eacc8366b8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/dark-gritty-mood/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dark-gritty-mood/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

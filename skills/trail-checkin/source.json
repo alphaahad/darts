@@ -1,0 +1,75 @@
+{
+  "id": "trail-checkin",
+  "name": "Trail Check-in",
+  "description": "Interactive check-in for Obsidian trails: lists the trails in a vault, asks structured review questions (progress, milestones, metrics, tasks, open questions, status, next review) and updates each trail file. A bundled read-only Python helper extracts the trail metadata.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "product/program"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/glebis/claude-skills",
+    "path": "trail-checkin",
+    "commit": "6445d5845e6e15394cf9e37a9568555b0ebe9f74",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Gleb Kalinin",
+      "url": "https://github.com/glebis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-2026 Gleb Kalinin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3b85d24ccf7fba613f6c15a0d4370a00a8c5f2226172dc0451083bfb006f8b74",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": [
+        "~/Brains/brain/Trails"
+      ],
+      "write": [
+        "~/Brains/brain/Trails"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/trail-checkin/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/trail-checkin/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

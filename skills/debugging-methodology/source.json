@@ -1,0 +1,75 @@
+{
+  "id": "debugging-methodology",
+  "name": "Debugging Methodology",
+  "description": "Systematic, hypothesis-driven debugging for production and development bugs: reproduce reliably, understand the error, form a falsifiable hypothesis, test it, fix the root cause and add a regression test instead of guessing and checking.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/developersglobal/ai-agent-skills",
+    "path": "skills/debugging-methodology",
+    "commit": "c16b398d3c68a903556333c6614783a619e30976",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Developers Global",
+      "url": "https://github.com/developersglobal",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 DevelopersGlobal",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0a618d913e1d64f768ef6ed3e772264d9fc6695b0d7df6ffa69a082908f4c0fb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/debugging-methodology/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/debugging-methodology/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

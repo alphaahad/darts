@@ -1,0 +1,71 @@
+{
+  "id": "jtagprobe",
+  "name": "Jtagprobe",
+  "description": "Probes IoT/embedded targets for exposed SWD/JTAG debug interfaces with a SEGGER J-Link, classifying debug access as OPEN, LOCKED or DEAD, decoding the silicon vendor from DPIDR/IDCODE, and capturing evidence for pentest writeups.",
+  "categories": {
+    "primary": "engineering/embedded",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brownfinesecurity/iothackbot",
+    "path": "skills/jtagprobe",
+    "commit": "2a26d17c94a1846fe29e24aeb182bafde3cb229d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Brown Fine Security",
+      "url": "https://github.com/brownfinesecurity",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 iothackbot contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4ddadf1baaf92cc085bd5223e7392a80441c8055d8613a03265ce0e54af355ff",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/jtagprobe/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/jtagprobe/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "mpp-stripe-client",
+  "name": "MPP Stripe Client",
+  "description": "Machine Payment Protocol (MPP) client using Stripe. Prompts for a target MPP-protected URL, then handles the 402 challenge flow automatically — creating a Stripe Shared Payment Token (SPT) and retrying to retrieve the paid resource.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "automate",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/openlinksoftware/ai-agent-skills",
+    "path": "mpp-stripe-client",
+    "commit": "8e94fc63666585265b9a5558f08049fbcabe7387",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OpenLink Software",
+      "url": "https://github.com/openlinksoftware",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 OpenLink Software",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "308de9da70223d1839906dfa4aae1442f820a9ff1f77e369bfe2c5352ec8a09c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "~/Documents/Management/Development/mpp-stripe-client"
+      ],
+      "write": "none"
+    },
+    "network": [
+      "stripe.com"
+    ],
+    "credentials": [
+      "STRIPE_SECRET_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/mpp-stripe-client/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/mpp-stripe-client/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

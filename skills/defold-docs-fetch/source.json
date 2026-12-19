@@ -1,0 +1,69 @@
+{
+  "id": "defold-docs-fetch",
+  "name": "Defold Docs Fetch",
+  "description": "Defold documentation reference: a topic-indexed directory of official Defold manual URLs (plain Markdown) for looking up engine concepts, components, workflows and platform setup beyond the API reference.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "build"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/indiesoftby/defold-agent-config",
+    "path": ".agents/skills/defold-docs-fetch",
+    "commit": "da5bd18f7f7114af0e0f09fa3bb3a26f091845fd",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Indiesoft LLC",
+      "url": "https://github.com/indiesoftby",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE.md",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "dbd67a3664c4cb0bfa7522a1a63c91bf117d37d683f585966a0a05bfd7ab6cb3",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "defold.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/defold-docs-fetch/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/defold-docs-fetch/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

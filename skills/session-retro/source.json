@@ -1,0 +1,74 @@
+{
+  "id": "session-retro",
+  "name": "Session Retro",
+  "description": "Runs a quick retrospective on the current session - what worked, what failed, lessons learned - appends a short Retrospective section to session-notes.md, and suggests universal lessons for the project's CLAUDE.md.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/arman-kudaibergenov/1c-ai-development-kit",
+    "path": ".claude/skills/session-retro",
+    "commit": "92d389edfb7a13c0799065e3865b9488ce019f2d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Arman Kudaibergenov",
+      "url": "https://github.com/arman-kudaibergenov",
+      "role": "author"
+    }
+  ],
+  "license": "AGPL-3.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "ab3a88d3d71031eabb521d7fe236b663a6783f67558655afaf3e40ffe56aa1ec",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/session-retro/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/session-retro/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

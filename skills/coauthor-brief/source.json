@@ -1,0 +1,74 @@
+{
+  "id": "coauthor-brief",
+  "name": "Co-Author Brief",
+  "description": "Generates a collaborator handoff brief for a multi-author, multi-machine project: git delta since the last brief, state of each artifact, delegated work, open questions, reproduce-locally steps and restricted-data access process, with measured vs inferred labels.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "business/project-management",
+      "data/scientist"
+    ],
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "organise",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
+    "path": ".claude/skills/coauthor-brief",
+    "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pedro H. C. Sant'Anna",
+      "url": "https://github.com/pedrohcgs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pedro H. C. Sant'Anna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7a8f32a69ccdc1e81963381ae08ad54b40c3c0f70c6d2f798341e73abd5cf950",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/coauthor-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/coauthor-brief/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "slack-notifications-setup",
+  "name": "Slack Notifications Setup",
+  "description": "Set up Slack notifications (Sentinel) for a Hive colony by driving the browser: create or reuse the Hive Sentinel Slack app from a JSON manifest, install it, store the bot and app-level tokens, create or select the channel through the Slack API, then enable and test Sentinel so the colony can ping the user on Slack and accept replies.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "build"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/aden-hive/hive",
+    "path": "core/framework/skills/_default_skills/slack-notifications-setup",
+    "commit": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Aden",
+      "url": "https://github.com/aden-hive",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2024 Aden",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5b6c0835aadd3834471b19d59d129173695a1525e50bd8ba6d945af30d3c6ebc",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "slack.com",
+      "api.slack.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/slack-notifications-setup/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/slack-notifications-setup/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

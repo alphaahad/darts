@@ -1,0 +1,3 @@
+# Changes
+
+- **2026-12-19** — `scripts/page_structure_analyzer.py`: pinned the dependency install hint from `pip install requests beautifulsoup4` to `pip install requests==2.34.2 beautifulsoup4==4.15.0` (the current releases on PyPI at review time). Why: SAFETY.md R11 rejects instructions to install anything that is not pinned to an exact version.

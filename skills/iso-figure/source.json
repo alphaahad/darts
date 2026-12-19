@@ -1,0 +1,73 @@
+{
+  "id": "iso-figure",
+  "name": "Iso Figure",
+  "description": "Build an interactive isometric line-art figure as a single self-contained HTML/SVG file: monochrome technical-illustration look, pressable parts that produce real output (text, numbers, sound) and a live state readout. No libraries, canvas or 3D engine.",
+  "categories": {
+    "primary": "design/illustration",
+    "also": [
+      "engineering/frontend",
+      "design/graphic"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mrbongoc/ai-iso-skill",
+    "path": "skills/iso-figure",
+    "commit": "44b4da7714148eef547cc1b102e433472dfe3531",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Turk",
+      "url": "https://github.com/mrbongoc",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Tolga Cohce",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "fd69015d0e485fa63d53ce8085eb513bd224d8821d8f49f0302bbec4b45f4f3a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/iso-figure/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/iso-figure/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

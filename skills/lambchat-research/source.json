@@ -1,0 +1,73 @@
+{
+  "id": "lambchat-research",
+  "name": "LambChat Research",
+  "description": "Research assistant that finds sources, verifies claims and writes a cited report: compares dates and contradictory claims, separates sourced facts from estimates and inference, never invents citations, and replies in the user's language.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/yanyutin753/lambchat",
+    "path": "src/infra/onboarding/skills/lambchat-research",
+    "commit": "fa746e53369e3fef9369c6de75a1464fa7fbbb1e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Clivia",
+      "url": "https://github.com/yanyutin753",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Clivia",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3d058ec006f1f85c31cbdee6a9cdea3d8bccad25c7736741bcc3c62ecaf7a845",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/lambchat-research/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/lambchat-research/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

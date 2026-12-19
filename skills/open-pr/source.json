@@ -1,0 +1,71 @@
+{
+  "id": "open-pr",
+  "name": "Open PR",
+  "description": "Opens or updates a pull request on pascalorg/editor from the current branch, describing only what the branch actually did and filling the repository's PR template from the real commits and diff.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pascalorg/editor",
+    "path": ".agents/skills/open-pr",
+    "commit": "85b2edcb6433e8c87f36fac8799a7336854aae6a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pascal",
+      "url": "https://github.com/pascalorg",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pascal Group Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "12024f55b4cff0c0e8b4cbde3b2b68ec9f303d5e9f864012667c45ab7dcd42c3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/open-pr/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/open-pr/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

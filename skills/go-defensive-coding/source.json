@@ -1,0 +1,72 @@
+{
+  "id": "go-defensive-coding",
+  "name": "Go Defensive Coding",
+  "description": "Defensive Go coding rules that prevent panics and silent corruption: typed-nil interfaces, nil maps and slices, slice aliasing, defensive copying at boundaries, numeric overflow and float comparison, defer in loops, zero-value design, and the tooling to enforce it.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/eduardo-sl/go-agent-skills",
+    "path": "skills/(safety)/go-defensive-coding",
+    "commit": "e25b517bbd0c11db35f75a83a14f18848c1abdb0",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eduardo Spinelli de Lima",
+      "url": "https://github.com/eduardo-sl",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Eduardo Spinelli de Lima",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4e9d6feacb30e3c93b56aefa6ac73e9bae52fc9a042832ab89d95c3ba33ad2e2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/go-defensive-coding/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/go-defensive-coding/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "growth-skills",
+  "name": "Growth Skills Index",
+  "description": "Index of the installed SaaS growth marketing skills with categorized one-line descriptions, input requirements and example commands; use it to see what the toolkit can do.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "marketing/performance",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ekinciio/saas-growth-marketing-skills",
+    "path": "skills/growth-skills",
+    "commit": "c6eb6b21ef58e0888d35060c5e54e8b2aaf9b43c",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Mustafa Ekinci",
+      "url": "https://github.com/ekinciio",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Mustafa Ekinci",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1082ded8e4653372eeeb2ba85186f87d27cc375bf5939aa12cd377668d2e181d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/growth-skills/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/growth-skills/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

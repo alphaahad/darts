@@ -1,0 +1,75 @@
+{
+  "id": "shopify-admin-delivery-time-analysis",
+  "name": "Shopify Delivery Time Analysis",
+  "description": "Read-only analysis of average fulfilment-to-delivery time by carrier from Shopify order data, surfacing slow carriers and missing delivery confirmations, with an optional location breakdown and a CSV report.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "data/analyst",
+      "services/retail"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/fulfillment-ops/shopify-admin-delivery-time-analysis",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "68b6b65a665506a5f05075e80f68136d889d0f62994cfef22ac7ea40c5ea871a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-delivery-time-analysis/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-delivery-time-analysis/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

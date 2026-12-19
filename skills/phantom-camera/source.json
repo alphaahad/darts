@@ -1,0 +1,70 @@
+{
+  "id": "phantom-camera",
+  "name": "Phantom Camera (Godot)",
+  "description": "Godot 4 guide to the Phantom Camera addon: PhantomCamera2D/3D nodes, priority-based switching, follow and look-at modes, tween transitions, host setup and the C# wrapper, with an implementation checklist.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jame581/godotprompter",
+    "path": "skills/phantom-camera",
+    "commit": "27fb5b28aadc795f4bc5a1aac2c20ee5406c24ee",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jan Mesarč",
+      "url": "https://github.com/jame581",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 GodotPrompter Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a68f266b9f1930400db5811f943c4ce2579508e2f8c30355929296148d0c43b4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/phantom-camera/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phantom-camera/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

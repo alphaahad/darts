@@ -1,0 +1,73 @@
+{
+  "id": "market-gap-analysis",
+  "name": "Market Gap Analysis",
+  "description": "Identifies underserved market gaps and unmet customer needs in e-commerce: competitor blind spots, review pain points, search demand without adequate supply, emerging segments, and price and feature gaps across Amazon, Shopify, WooCommerce, Walmart, TikTok Shop, Etsy, eBay and BigCommerce.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "marketing/product-marketing",
+      "product/research"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "market-gap-analysis",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1ff1acf6fd5b865310f375bf3c31293184c631c5b55fe2144d7a213552fcbf6c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/market-gap-analysis/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/market-gap-analysis/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

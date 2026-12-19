@@ -1,0 +1,72 @@
+{
+  "id": "using-streamlit-cli",
+  "name": "Using the Streamlit CLI",
+  "description": "Reference for the Streamlit CLI: running apps, setting configuration with flags or config.toml, passing script arguments, managing the cache, diagnostics and project scaffolding.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "data/bi"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",
+    "path": ".agents/skills/developing-with-streamlit/skills/using-streamlit-cli",
+    "commit": "ea4f6e949f66a3535e54ed02f345e2ec64b2176e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Paul Iusztin, Towards AI Inc",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "952756d51a4a3a4e5e0ce4e2b065a454a6ebdde13bc9d68acc0a335fd2c48aa5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/using-streamlit-cli/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/using-streamlit-cli/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "shopify-admin-inventory-transfer-between-locations",
+  "name": "Shopify Inventory Transfer Between Locations",
+  "description": "Moves inventory units between Shopify locations with paired inventory adjustments (decrement source, increment destination) after validating locations and available stock; dry-run by default, with a CSV outcome report.",
+  "categories": {
+    "primary": "business/procurement",
+    "also": [
+      "services/retail",
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "organise"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/merchandising/shopify-admin-inventory-transfer-between-locations",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "40b8b34766e45e3e12c5f66be4c00220c06ee7427d5b135a1857f760bb4827fb",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "inventory adjustments via inventoryAdjustQuantities (dry-run by default; explicit user confirmation required before mutations)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-inventory-transfer-between-locations/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-inventory-transfer-between-locations/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "devils-advocate",
+  "name": "Devil's Advocate",
+  "description": "Runs an adversarial 5-7 question challenge on a lecture deck's pedagogical choices (ordering, prerequisites, gaps, notation, cognitive load) and ends with a prioritised verdict.",
+  "categories": {
+    "primary": "education/teachers",
+    "also": [
+      "design/presentations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
+    "path": ".agents/skills/devils-advocate",
+    "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pedro H. C. Sant'Anna",
+      "url": "https://github.com/pedrohcgs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pedro H. C. Sant'Anna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e5fd51d9265a2b8746f664ccb78c4d316d6918301e182241e8b300cda8e6afbe",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/devils-advocate/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/devils-advocate/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

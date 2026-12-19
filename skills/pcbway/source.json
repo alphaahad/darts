@@ -1,0 +1,71 @@
+{
+  "id": "pcbway",
+  "name": "PCBWay PCB Fabrication and Assembly",
+  "description": "Guides PCBWay PCB fabrication and assembly with KiCad: turnkey/consigned assembly, MPN-based BOMs, design rules, partner API and the ordering workflow. Use when comparing PCBWay with JLCPCB or sourcing parts globally instead of from LCSC.",
+  "categories": {
+    "primary": "science-eng/electrical",
+    "also": [
+      "industry/manufacturing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/aklofas/kicad-happy",
+    "path": "skills/pcbway",
+    "commit": "6b9767e19979cdef91631573753b1547efdbeab9",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Andrew Klofas",
+      "url": "https://github.com/aklofas",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Andrew Klofas",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "12168b25ae71051f2ebb04a0376038c3e29f80957ed6869f5aca5ded9613cb64",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/pcbway/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pcbway/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

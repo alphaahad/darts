@@ -1,0 +1,75 @@
+{
+  "id": "wechat-article-writer",
+  "name": "WeChat Article Writer",
+  "description": "Writes WeChat official-account articles: chooses the article type, applies a layout template, drafts the body, generates matching illustrations, converts the draft to WeChat-ready HTML, adds the footer credits and reviews the result before publishing.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "marketing/social"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ricky-theseus/daisywriter",
+    "path": "skills/wechat-article-writer",
+    "commit": "afbc34234ee3a6794a6de6886fb85e54f3a97b5a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ricky-theseus",
+      "url": "https://github.com/ricky-theseus",
+      "role": "author"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (C) 2026 ricky-theseus",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "5098f0526af9f5eaa96c9e2d07298ae94f70c1b04d06b639acf37b4dc5fa1d46",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/wechat-article-writer/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wechat-article-writer/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

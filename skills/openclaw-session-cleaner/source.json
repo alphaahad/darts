@@ -1,0 +1,80 @@
+{
+  "id": "openclaw-session-cleaner",
+  "name": "OpenClaw Session Cleaner",
+  "description": "OpenClaw session maintenance: inspects the session folder count and sessions.json size, then - after explicit user confirmation and a backup - removes old cron session files, keeps the main session, and rebuilds the index to reference only files still on disk.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/chujianyun/skills",
+    "path": "skills/openclaw-session-cleaner",
+    "commit": "f4bebed29908693badfd6a5cd95e223eb06bfb90",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "悟鸣",
+      "url": "https://github.com/chujianyun",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "license_file": "LICENSE-CC-BY-NC-SA",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "non-commercial",
+    "copyleft"
+  ],
+  "content_sha256": "9b92c4be709da1f1493b98ca8e057be974844952e123e970b01fd342b60d77ce",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "~/.openclaw/agents/main/sessions"
+      ],
+      "write": [
+        "~/.openclaw/agents/main/sessions"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "delete old cron session .jsonl files (only after explicit user confirmation)",
+      "rebuild sessions.json (only after explicit user confirmation)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/openclaw-session-cleaner/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/openclaw-session-cleaner/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

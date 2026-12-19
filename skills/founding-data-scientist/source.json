@@ -1,0 +1,73 @@
+{
+  "id": "founding-data-scientist",
+  "name": "Founding Data Scientist",
+  "description": "Senior data-scientist review mode that pressure-tests ML systems, experiments, metrics, datasets and analyses before they ship, covering problem framing, leakage, baselines, evaluation, serving, monitoring, fairness and reproducibility.",
+  "categories": {
+    "primary": "data/scientist",
+    "also": [
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/with-logic/crew-skills",
+    "path": "founding-data-scientist",
+    "commit": "ea68cc4761530777ceb13e0c5e0ea028b068f22a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "LOGIC, Inc.",
+      "url": "https://github.com/with-logic",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 LOGIC, Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b15c7892d5d8ff55b23b8902646a5b924612b04992a1f6b86f1eb33a12fa8c74",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/founding-data-scientist/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/founding-data-scientist/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

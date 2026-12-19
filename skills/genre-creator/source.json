@@ -1,0 +1,76 @@
+{
+  "id": "genre-creator",
+  "name": "Genre Creator",
+  "description": "Create documentation for a new music genre in the bitwize-music genre library: researched overview, characteristics, lyric conventions, subgenres, artists, Suno prompt keywords and reference tracks, and update the index and mastering presets.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "media/creative-writing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/genre-creator",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "83091e8c9e5c2bc6a8fbd8a2c7080453ab0923215c68fb8a2e58a95f02d97cbd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "genres/",
+        "tools/mastering/genre-presets.yaml",
+        "skills/mastering-engineer/genre-presets.md"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/genre-creator/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/genre-creator/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

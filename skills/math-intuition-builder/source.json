@@ -1,0 +1,73 @@
+{
+  "id": "math-intuition-builder",
+  "name": "Math Intuition Builder",
+  "description": "Builds mathematical intuition through a guided Socratic cycle: restating the problem, concrete examples, visualisation, simplification and analogies, ending with an intuition checkpoint.",
+  "categories": {
+    "primary": "education/tutors",
+    "also": [
+      "everyday/learning",
+      "education/students"
+    ],
+    "audience": [
+      "students",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/parcadei/continuous-claude-v3",
+    "path": ".claude/skills/math/math-intuition-builder",
+    "commit": "d07ff4b06b62f43771bc0c927d0211b734d6149e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "parcadei",
+      "url": "https://github.com/parcadei",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Cosimo Streppone",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a58d0875543e95753ca613a8861e697eb45b0b734819896b31d105fbb03b7f41",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/math-intuition-builder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/math-intuition-builder/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

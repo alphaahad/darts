@@ -1,0 +1,72 @@
+{
+  "id": "bug-fix-brief",
+  "name": "Bug Fix Brief (BFB)",
+  "description": "Generates a structured Bug Fix Brief (BFB) to document issue corrections. Includes root cause analysis, repro steps, fix options, and fix checklist. Use when user asks to create a BFB, document a bug fix, or generate a bug correction document.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/giuseppe-trisciuoglio/developer-kit",
+    "path": "plugins/developer-kit-core/skills/bug-fix-brief",
+    "commit": "fe73fb33a09ee6562eeec7415a3f9a3bcf795177",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Giuseppe Trisciuoglio",
+      "url": "https://github.com/giuseppe-trisciuoglio",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Giuseppe Trisciuoglio",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d5ef6afdc5626d6482792130d51d62ddbdb547ec7111e68dcaab3bcfa60d4164",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/bug-fix-brief/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bug-fix-brief/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

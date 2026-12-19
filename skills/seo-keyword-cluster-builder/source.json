@@ -1,0 +1,73 @@
+{
+  "id": "seo-keyword-cluster-builder",
+  "name": "SEO Keyword Cluster Builder",
+  "description": "SEO keyword clustering with topic organization, content hub architecture, and internal linking strategies. Use for content strategy, keyword research, pillar page structures, or cluster organization and internal linking errors.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/seo-keyword-cluster-builder/skills/seo-keyword-cluster-builder",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7d6c205e1a10591ac711cfa329158d6cb42522e4a18111e4b248be0d2e6008a5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/seo-keyword-cluster-builder/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/seo-keyword-cluster-builder/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

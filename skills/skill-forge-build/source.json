@@ -1,0 +1,70 @@
+{
+  "id": "skill-forge-build",
+  "name": "Skill Forge Build",
+  "description": "Scaffolds and builds Claude Code skills from a plan or description: frontmatter, SKILL.md, sub-skills, scripts, references, agents, templates, an install script and validation.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/agricidaniel/skill-forge",
+    "path": "skills/skill-forge-build",
+    "commit": "2872ee9e1be8b81d48d8e6f2fe6c96225885e87b",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Agrici Daniel",
+      "url": "https://github.com/agricidaniel",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Daniel Agrici",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e9541ac57f55914ee326692faa85ccc09a66575b2a1dff47031e9b6db7d99378",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/skill-forge-build/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/skill-forge-build/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

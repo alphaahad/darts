@@ -1,0 +1,73 @@
+{
+  "id": "hyperframes-local-promo",
+  "name": "HyperFrames Local Promo",
+  "description": "Builds 15-30 second promo videos for local businesses in HyperFrames - new-menu drops, seasonal offers, event announcements, hiring posts and Google Business Profile clips - with brand-clean captions and cuts sized for Instagram, Facebook and the profile.",
+  "categories": {
+    "primary": "design/motion",
+    "also": [
+      "marketing/content",
+      "services/personal-services"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "hyperframes-local-promo",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2f8767eca42583d40360384aa1760eab33c48b1369cbc4f44351d0e65a189aa0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/hyperframes-local-promo/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/hyperframes-local-promo/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

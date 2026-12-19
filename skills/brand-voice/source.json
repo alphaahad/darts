@@ -1,0 +1,74 @@
+{
+  "id": "brand-voice",
+  "name": "Brand Voice",
+  "description": "Preserve an authentic brand voice in AI-assisted writing: the Draft-First Principle, a reader-question framework, voice audit markers, recovery techniques and quality tests that keep copy from sounding generic.",
+  "categories": {
+    "primary": "marketing/brand",
+    "also": [
+      "media/copywriting",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/guia-matthieu/clawfu-skills",
+    "path": "skills/branding/brand-voice",
+    "commit": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Matthieu",
+      "url": "https://github.com/guia-matthieu",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Guia",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1172a958d8ccebf7aeb0f5a62ef6db2101aaa5212e46879fc9a615b8a668d217",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/brand-voice/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/brand-voice/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "financial-modeling",
+  "name": "Financial Modeling",
+  "description": "Builds integrated three-statement financial models - income statement, balance sheet and cash flow with proper linkages - including revenue and expense drivers, working-capital projections, debt schedules and scenario analysis.",
+  "categories": {
+    "primary": "finance/fpa",
+    "also": [
+      "finance/accounting"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/claude-office-skills/skills",
+    "path": "financial-modeling",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "AGI Lab",
+      "url": "https://github.com/claude-office-skills",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Claude Office Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "cb3ba61ee174c5fa71b6cc8ee4c42532290716315907221539f8e5581dc432f4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/financial-modeling/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/financial-modeling/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "amazon-competitor-analysis",
+  "name": "Amazon Competitor Analysis",
+  "description": "Full-spectrum Amazon competitor analysis: compares listings, pricing, reviews, advertising visibility and market positioning against direct competitors, then turns the gaps into strategic recommendations.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "marketing/seo",
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/amazon-skills",
+    "path": "amazon-competitor-analysis",
+    "commit": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "42b058cca57ab58e5b15b5f98d9ced31b1dbd53fa95161b007b2d29832165053",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/amazon-competitor-analysis/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/amazon-competitor-analysis/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

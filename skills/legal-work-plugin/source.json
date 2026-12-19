@@ -1,0 +1,73 @@
+{
+  "id": "legal-work-plugin",
+  "name": "Legal Work Plugin",
+  "description": "In-house legal workflows: contract review against a negotiation playbook, NDA triage with GREEN/YELLOW/RED ratings, compliance briefings and vendor checks, for /review-contract, /triage-nda, /legal-risk-assessment and /vendor-check.",
+  "categories": {
+    "primary": "legal/contracts",
+    "also": [
+      "legal/compliance"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/eigent-ai/agent-skills",
+    "path": "skills/pdf-and-documents/legal-work-plugin",
+    "commit": "d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eigent AI",
+      "url": "https://github.com/eigent-ai",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 @ Eigent.AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "f51bc7c3b71decf67e945663ffdef03f60bae2850e2f85afb2970cde9e0a2db4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/legal-work-plugin/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/legal-work-plugin/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

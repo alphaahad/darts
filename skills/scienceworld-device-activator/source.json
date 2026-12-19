@@ -1,0 +1,73 @@
+{
+  "id": "scienceworld-device-activator",
+  "name": "ScienceWorld Device Activator",
+  "description": "ScienceWorld device protocol: verifies contents and state, activates a furnace, stove or oven, monitors processing, and deactivates when done, with per-device specifications and safety notes for the simulated environment.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "education/students"
+    ],
+    "audience": [
+      "students",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "automate",
+      "plan"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/zjunlp/skillnet",
+    "path": "experiments/src/skills/scienceworld/scienceworld-device-activator",
+    "commit": "edfbda23ac2108b59579300d050218558d20f6a6",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ZJUNLP",
+      "url": "https://github.com/zjunlp",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ZJUNLP",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "eeab555d9cec9c6b8fe6fac936cbfd15a0bd798eca129ec50b8b632845afa89b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/scienceworld-device-activator/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/scienceworld-device-activator/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

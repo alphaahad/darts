@@ -1,0 +1,74 @@
+{
+  "id": "ads-copywriter",
+  "name": "Ads Copywriter",
+  "description": "Generates multi-platform ad copy for Google Ads, Meta/Facebook, TikTok and LinkedIn with platform character limits, copy frameworks (AIDA, PAS, BAB), reusable templates and A/B testing variants.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/claude-office-skills/skills",
+    "path": "ads-copywriter",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "AGI Lab",
+      "url": "https://github.com/claude-office-skills",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Claude Office Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a43f3215bd0d04cb95639edfd5217cc8724f5fa640ffbd6be8076e1da5fffe72",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ads-copywriter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ads-copywriter/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

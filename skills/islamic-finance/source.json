@@ -1,0 +1,71 @@
+{
+  "id": "islamic-finance",
+  "name": "Islamic Finance",
+  "description": "Islamic finance calculations including zakat, halal screening, and banking terms (Arabic-language guidance with a note to consult a sharia adviser).",
+  "categories": {
+    "primary": "finance/accounting",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moshe-ship/hurmoz",
+    "path": "islamic-finance",
+    "commit": "e053ba8a324984b326710769151d4ae155e40041",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Musa",
+      "url": "https://github.com/moshe-ship",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Musa the Carpenter",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c7b0d77795eb27e79ac002fd93bad8564b780b9c9036e6da412a8eddf0abd284",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "api.gold-api.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/islamic-finance/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/islamic-finance/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

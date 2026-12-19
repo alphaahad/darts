@@ -1,0 +1,79 @@
+{
+  "id": "100x-setup",
+  "name": "100x Setup",
+  "description": "Configures which models do which job in the 100x coding suite: asks one question about the owner's plan or preferences, sorts the answer into builder, judge, backup, quick and overnight roles, validates and saves the config.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "product/ops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/deadinternetstudios/100x-engineer-skill",
+    "path": "plugins/100x/skills/100x-setup",
+    "commit": "da712c6837d124af7c20973864f88b0b5ded832a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Dead Internet Studios",
+      "url": "https://github.com/deadinternetstudios",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Dead Internet Studios",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "feea1add17c52b9c81bd96db18a275b6c8eb13b986911aec21dbba70ade44f98",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.100x/config.json"
+      ],
+      "write": [
+        "working-folder",
+        "~/.100x/config.json (global 100x settings, only when the owner chooses a global setup)"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Overwrites 100x model settings in the config file (each key is shown to the owner before saving)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/100x-setup/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/100x-setup/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

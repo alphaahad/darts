@@ -1,0 +1,72 @@
+{
+  "id": "error-recovery",
+  "name": "Error Recovery",
+  "description": "Error-recovery decision tree for failed tool calls: classify transient versus structural failures, retry once or fix the input, stop using a repeatedly failing tool, escalate when blocked, and record failures durably instead of silently dropping them.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/aden-hive/hive",
+    "path": "core/framework/skills/_default_skills/error-recovery",
+    "commit": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Aden",
+      "url": "https://github.com/aden-hive",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2024 Aden",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b691bf5d93ea4fa50ca1b9852b02f0357e65219c0516802569735a9493948ec4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "working-folder",
+        "the task database named by $DB_PATH"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/error-recovery/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/error-recovery/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

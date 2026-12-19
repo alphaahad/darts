@@ -1,0 +1,72 @@
+{
+  "id": "shopify-admin-payout-reconciliation",
+  "name": "Shopify Payout Reconciliation",
+  "description": "Read-only reconciliation of Shopify Payments payouts against the order transactions that funded them: sums gross sales, refunds, adjustments and fees per payout, compares the computed net with the reported amount, and flags discrepancies with a delta and suspected cause.",
+  "categories": {
+    "primary": "finance/accounting",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/finance/shopify-admin-payout-reconciliation",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2875e1d8712136ed6b2e388a72e2f9763ae4bf50187a98aad47848f5e30c38e3",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "shopify.com",
+      "myshopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-payout-reconciliation/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-payout-reconciliation/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "nw-document",
+  "name": "NW Document",
+  "description": "DIVIO/Diataxis documentation pipeline: researches a topic with trusted sources, reviews the research, writes the doc (tutorial, how-to, reference or explanation) and reviews it, with quality gates and iteration limits at each phase.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nwave-ai/nwave",
+    "path": "nWave/skills/nw-document",
+    "commit": "1b94bacdc998051679bfb1b26d44f5298be0b7cf",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "nWave.ai",
+      "url": "https://github.com/nwave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alessandro Di Gioia & Michele Brissoni",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7cf97598ed90b7d71cf232f76c66eb10bea172e62cf9c5d45b821daba9e90854",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.claude/agents/nw (role definitions)"
+      ],
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/nw-document/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/nw-document/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "office-to-md",
+  "name": "Office to Markdown",
+  "description": "Converts Word, Excel, PowerPoint, PDF, HTML, images and audio into clean Markdown with markitdown: Python API and CLI usage, per-format examples, batch conversion, an AI-ready corpus builder and archive patterns.",
+  "categories": {
+    "primary": "everyday/paperwork",
+    "also": [
+      "business/admin",
+      "data/spreadsheets"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "build",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/claude-office-skills/skills",
+    "path": "office-to-md",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "AGI Lab",
+      "url": "https://github.com/claude-office-skills",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Claude Office Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9a5c17b813b2186e7bfcb7de0a07ef2670b468698f44188184826f2d1fd19640",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/office-to-md/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/office-to-md/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

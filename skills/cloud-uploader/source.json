@@ -1,0 +1,74 @@
+{
+  "id": "cloud-uploader",
+  "name": "Cloud Uploader",
+  "description": "Uploads an album's promo videos and sampler to Cloudflare R2 or AWS S3 with a dry-run preview, public or private access and per-type selection, using the bitwize-music upload script.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/cloud-uploader",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ce623a23ad9d492aaad52baea2b0bea9437d83d30b994a8efbd2245a08209e55",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "r2.cloudflarestorage.com",
+      "s3.amazonaws.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cloud-uploader/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cloud-uploader/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

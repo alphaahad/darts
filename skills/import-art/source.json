@@ -1,0 +1,74 @@
+{
+  "id": "import-art",
+  "name": "Import Art",
+  "description": "Places album artwork in both the audio and content folders of a bitwize-music album, resolving paths through the bitwize-music MCP and asking before replacing an existing cover.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/import-art",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5d215aec3eeb2e93a465150569f365b23a02adfda1954ed8717cd8198cb45b41",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "{audio_root}/artists/{artist}/albums/{genre}/{album}/",
+        "{content_root}/artists/{artist}/albums/{genre}/{album}/"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "replace an existing album cover (asks first)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/import-art/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/import-art/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

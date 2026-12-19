@@ -1,0 +1,72 @@
+{
+  "id": "planar-binding",
+  "name": "Planar Binding",
+  "description": "Binds an external service, API or agent to a contract with defined scope, duration, rate and cost limits, failure modes and termination conditions, with explicit user consent.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "business/strategy"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hmbown/wizards-of-the-ghosts",
+    "path": "generated/hermes/actions-access-and-automation/planar-binding",
+    "commit": "1f2e6a08f510d977ab86b6f145f2e9458b823e55",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Hunter Bown",
+      "url": "https://github.com/hmbown",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "278796e62eb979a0ecb2a7d40e59489879294ac58fd984e16449b34958ced865",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/planar-binding/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/planar-binding/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

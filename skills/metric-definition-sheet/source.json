@@ -21,7 +21,8 @@
   "source": {
     "url": "https://github.com/alphaahad/darts",
     "path": "skills/metric-definition-sheet",
-    "retrieved": "2026-12-19"
+    "retrieved": "2026-12-19",
+    "commit": "b3341b11982dd6e5829aaba24ac8e571f664d765"
   },
   "authors": [
     {
@@ -58,12 +59,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": null,
     "sandbox_report": null,
     "checklist": "reviews/metric-definition-sheet/2026-12-19-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }

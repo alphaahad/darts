@@ -1,0 +1,69 @@
+{
+  "id": "output-mode",
+  "name": "Output Mode",
+  "description": "Concise response style for a workspace: leads with the result, skips preamble, prefers tables and lists, caps closed answers at three sentences, cites file:line and avoids trailing restatements, with rules for when to escalate to verbose.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/softspark/ai-toolkit",
+    "path": "app/skills/output-mode",
+    "commit": "19be3110d382748e28eed7234f8886addb6f7213",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "SoftSpark",
+      "url": "https://github.com/softspark",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2a9795795b88d2514902b888e6a855cfd6c86dda89bff9b698a36d3919894bcd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/output-mode/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/output-mode/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "gcp-architect",
+  "name": "GCP Architect",
+  "description": "Design Google Cloud architectures: GKE, Cloud Run, BigQuery, Pub/Sub, and Cloud Spanner solutions.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/inbharatai/claude-skills",
+    "path": "skills/gcp-architect",
+    "commit": "02077f8b2c05946a71fa087dee6d614c0b4e4e0d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "InBharat.ai",
+      "url": "https://github.com/inbharatai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 InBharat AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "edb7838fb08d914c8fd61b15311bd59d670ab4172c3deba9887162165b7ca955",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/gcp-architect/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/gcp-architect/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

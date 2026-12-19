@@ -1,0 +1,75 @@
+{
+  "id": "dashboard",
+  "name": "Webnovel Dashboard",
+  "description": "Starts the read-only webnovel management dashboard: project status, setting dictionary, entity graph, chapter content and story-runtime health, watching .webnovel/ changes without modifying project files.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [
+      "data/bi"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ricky-theseus/daisywriter",
+    "path": "skills/webnovel/dashboard",
+    "commit": "afbc34234ee3a6794a6de6886fb85e54f3a97b5a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ricky-theseus",
+      "url": "https://github.com/ricky-theseus",
+      "role": "author"
+    }
+  ],
+  "license": "GPL-3.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "5e59aa45900e359aa87d995371c089d7ccdbf5d8d3760fe0536da1d90d4c2af8",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dashboard/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dashboard/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

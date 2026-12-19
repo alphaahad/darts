@@ -1,0 +1,69 @@
+{
+  "id": "alfworld-receptacle-operator",
+  "name": "ALFWorld Receptacle Operator",
+  "description": "Opens or closes a receptacle (fridge, cabinet, microwave) to access its interior or secure it in the ALFWorld text environment. Decides the appropriate open or close action from the receptacle's current state and the task context.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/zjunlp/skillnet",
+    "path": "experiments/src/skills/alfworld/alfworld-receptacle-operator",
+    "commit": "edfbda23ac2108b59579300d050218558d20f6a6",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ZJUNLP",
+      "url": "https://github.com/zjunlp",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ZJUNLP",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3bfdc2c5468befff4965ca685249cc6fd5dc5e9f66d40ee7d8a87083a5f9eb36",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/alfworld-receptacle-operator/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/alfworld-receptacle-operator/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

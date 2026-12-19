@@ -1,0 +1,73 @@
+{
+  "id": "sw-dialogue",
+  "name": "Dialogue Craft for Screen and Stage",
+  "description": "Dialogue craft for screen and stage: McKee's beat analysis and flaws of credibility, language, content and design, with Walter, Hicks, Lu Jun, Egri and Snyder - scene-by-scene examples, comedy conventions, a diagnostic checklist and exercises.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [
+      "media/editing"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jtydhr88/screenwriting-skills",
+    "path": "plugins/screenwriting/skills/sw-dialogue",
+    "commit": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Terry Jia",
+      "url": "https://github.com/jtydhr88",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Terry Jia",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "6819f50667e6bd385921c4c8a7f7abdf9c82096c60355f040ee41cd3c68a7ea6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/sw-dialogue/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sw-dialogue/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

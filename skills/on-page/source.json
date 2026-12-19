@@ -1,0 +1,71 @@
+{
+  "id": "on-page",
+  "name": "On-Page & Technical SEO Check",
+  "description": "Run a fast technical + on-page SEO check and ship structural fixes (SSR HTML, indexability, title, H1, direct lead, Q&A H2s, HTML table, site focus, AI citation readiness). Use when the user asks for /on-page, an on-page check, on-page SEO, or a combined technical and on-page page audit.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/illyism/seo-skills",
+    "path": "seo/on-page",
+    "commit": "2a9cbc690e88c286841500484602b854fc593de1",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ilias Ism",
+      "url": "https://github.com/illyism",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Ilias Ism",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ddb2d23c1cbed5289bc305739c57ed8d686f5469bdf61ec19896670d136b5f4e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "linkdr.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/on-page/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/on-page/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "get-started",
+  "name": "OpenShorts: Long Video to Shorts",
+  "description": "Turns a long video or YouTube link into vertical 9:16 clips with word-by-word captions and AI titles using OpenShorts, then restyles, re-cuts and publishes them to TikTok, Instagram Reels and YouTube Shorts.",
+  "categories": {
+    "primary": "design/photo-video",
+    "also": [
+      "marketing/social"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mutonby/openshorts",
+    "path": "integrations/chatgpt-app/plugin/skills/get-started",
+    "commit": "3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Juan Carlos Cavero Gracia",
+      "url": "https://github.com/mutonby",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2024 OpenShorts",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ec02176d81c3da6963feece778e383fb23b1f1bb57f1498a6b80ced16ffcbae4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "publish a clip to a social platform (only when explicitly asked)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/get-started/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/get-started/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

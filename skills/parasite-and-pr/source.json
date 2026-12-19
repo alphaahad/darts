@@ -1,0 +1,76 @@
+{
+  "id": "parasite-and-pr",
+  "name": "Parasite SEO and PR Distribution",
+  "description": "Builds a ready-to-publish third-party syndication bundle: a privacy-audited wire press release, a canonicalized Dev.to/Hashnode teardown and an AI-crawler-optimized LinkedIn/parasite article for launches, data benchmarks and category listicles.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/pr-comms",
+      "marketing/content"
+    ],
+    "audience": [
+      "professional",
+      "freelancers",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/illyism/seo-skills",
+    "path": "marketing/parasite-and-pr",
+    "commit": "2a9cbc690e88c286841500484602b854fc593de1",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ilias Ism",
+      "url": "https://github.com/illyism",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Ilias Ism",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ee712633d90c564505dd111c91c95f1a3a759b72575c44b17f6988b3ca1c6b28",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/parasite-and-pr/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/parasite-and-pr/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

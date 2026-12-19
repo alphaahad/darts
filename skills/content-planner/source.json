@@ -1,0 +1,72 @@
+{
+  "id": "content-planner",
+  "name": "Content Planner",
+  "description": "GSC-driven content calendar. Pulls real Search Console data, finds the highest click-potential opportunities (striking-distance queries, unanswered query intent, related-keyword expansions) and produces a dated, prioritized content calendar ready to hand to /content-writer.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jeremybrasher/grokbot-skills",
+    "path": "collections/notfair/skills/content-planner",
+    "commit": "b66dd9a8f252338a432f767c69aab9c3cc987715",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "jeremybrasher",
+      "url": "https://github.com/jeremybrasher",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Toprank Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7cb057cd5dce88bfd4131f5b1ce63ba3733ec162b2630f5dab8669f96148e1ec",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/content-planner/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/content-planner/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

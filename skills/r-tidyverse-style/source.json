@@ -1,0 +1,73 @@
+{
+  "id": "r-tidyverse-style",
+  "name": "R Tidyverse Style",
+  "description": "Review or clean up R package code for tidyverse style: formatting, naming, functions, pipes, package files, roxygen docs and diagnostics, while protecting public behaviour and separating style from possible bugs.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "data/scientist"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/posit-dev/skills",
+    "path": "r-lib/r-tidyverse-style",
+    "commit": "2cacc6651c71834cdfa2055be63642c743669c2a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Posit, PBC",
+      "url": "https://github.com/posit-dev",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Posit PBC",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4f16f9b1f5aa1abf3e0a685ee97f5ff382e46f9edd6496d73ec89e6c634edfe9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/r-tidyverse-style/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/r-tidyverse-style/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

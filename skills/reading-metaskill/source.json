@@ -1,0 +1,72 @@
+{
+  "id": "reading-metaskill",
+  "name": "Reading Metaskill",
+  "description": "Reading-habit coaching: how to choose what to read, prefer original works, drop the obligation to finish, read 1-2 hours a day and learn by teaching, distilled from 《纳瓦尔宝典》.",
+  "categories": {
+    "primary": "everyday/learning",
+    "also": [
+      "education/students"
+    ],
+    "audience": [
+      "everyone",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "path": "dist/naval-almanack-pack/reading-metaskill",
+    "commit": "a28de55ba881b9928956a55048f743f7a9e3b23e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "kangarooking",
+      "url": "https://github.com/kangarooking",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a35d20fad4018f946789ee83c927d30422ae8aebdfa4cfe5d23c7f19a20b085c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/reading-metaskill/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/reading-metaskill/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

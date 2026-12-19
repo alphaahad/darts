@@ -1,0 +1,79 @@
+{
+  "id": "wjs-trading-diary",
+  "name": "WJS Trading Diary",
+  "description": "Trading diary workflow for before/after/learning moments: reads lessons and portfolio rules before a trade, reconciles fills against the broker API when available, appends facts to a LOG and rules to a LESSONS file, and never rewrites history.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "everyday/money"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jianshuo/claude-skills",
+    "path": "wjs-trading-diary",
+    "commit": "bcc009747d2d2ef01b642d03b7d0f0c4f69a032d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jian Shuo Wang",
+      "url": "https://github.com/jianshuo",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Jianshuo Wang (王建硕)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0b77af7bfc78f530faead3a1e3a1058d91977a698dd8055af0e5b20198d2b16b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "/Users/jianshuo/code/jianshuo-memory/10-investing (the user's own memory folder)",
+        "~/code/lab/futu-tools (local broker helper scripts)"
+      ],
+      "write": [
+        "working-folder",
+        "/Users/jianshuo/code/jianshuo-memory/10-investing (append-only)"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/wjs-trading-diary/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/wjs-trading-diary/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

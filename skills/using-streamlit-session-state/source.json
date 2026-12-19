@@ -1,0 +1,71 @@
+{
+  "id": "using-streamlit-session-state",
+  "name": "Using Streamlit Session State",
+  "description": "How to use st.session_state in Streamlit: initialization patterns, widget-state association, callbacks, multipage state sharing, common mistakes and session characteristics.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",
+    "path": ".agents/skills/developing-with-streamlit/skills/using-streamlit-session-state",
+    "commit": "ea4f6e949f66a3535e54ed02f345e2ec64b2176e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Paul Iusztin, Towards AI Inc",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ce691f44f2c504b6548140571935e5086541421c827e1d166d5f71323ca77227",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/using-streamlit-session-state/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/using-streamlit-session-state/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "observability-design",
+  "name": "Observability Design",
+  "description": "Designs observability for multi-agent workflows: what to make observable (execution, decisions, handoffs, timing, failures, quality), audience-specific views, interface artefacts and how to avoid observability overload.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/ai-design-skills",
+    "path": "claude-plugin/design-agent-orchestration/skills/observability-design",
+    "commit": "f41b650435b62dec6d5b1dc3598ac4679f8b7ae7",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9d4059f896dc9fcb5fa9eb9c63c8a878add2786e4dde2aa97e932164d86c8068",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/observability-design/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/observability-design/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

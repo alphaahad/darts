@@ -1,0 +1,75 @@
+{
+  "id": "brainstorming-research-ideas",
+  "name": "Brainstorming Research Ideas",
+  "description": "Guides researchers through ten structured ideation frameworks to discover high-impact research directions, from problem-first thinking and the abstraction ladder to tension hunting, cross-pollination, and a converge/refine workflow.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "education/higher-ed"
+    ],
+    "audience": [
+      "students",
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "learn",
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/orchestra-research/ai-research-skills",
+    "path": "21-research-ideation/brainstorming-research-ideas",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Orchestra Research",
+      "url": "https://github.com/orchestra-research",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude AI Research Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1bfbf35ce1b86213033da30314a53a1bf06f03374013dc05d7f02cae5dcb933f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/brainstorming-research-ideas/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/brainstorming-research-ideas/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

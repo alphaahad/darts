@@ -1,0 +1,73 @@
+{
+  "id": "utility-pm-skill-iterate",
+  "name": "PM Skill Iterate",
+  "description": "Iterates on an existing PM skill from feedback, a validation report or a convention change: normalises the request into intended changes, previews before/after edits per file, writes only on confirmation and suggests a semantic version bump with a HISTORY.md update.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/product-on-purpose/pm-skills",
+    "path": "skills/utility-pm-skill-iterate",
+    "commit": "3c3f17a1ca290f05b6aca5c7be0012711756be14",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Product on Purpose",
+      "url": "https://github.com/product-on-purpose",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Jonathan Prisant",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "acf520d624478de4464ca18f61328c4e6dde2c9887c852b819a2f9d749cb8fb2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/utility-pm-skill-iterate/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/utility-pm-skill-iterate/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

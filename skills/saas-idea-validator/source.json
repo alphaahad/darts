@@ -1,0 +1,72 @@
+{
+  "id": "saas-idea-validator",
+  "name": "SaaS Idea Validator",
+  "description": "Pressure-tests a software or startup idea against problem, market, competition, monetization, defensibility and execution, then gives a verdict (pursue, pursue if, reframe, do not pursue) with the cheapest next test instead of encouragement.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "business/founder"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cbrock84/headcount",
+    "path": "plugins/executive/skills/saas-idea-validator",
+    "commit": "c2566d47fdf7392ca24cc7fb4aee4a7197a0d0e8",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Chris Brock",
+      "url": "https://github.com/cbrock84",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Chris Brock",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "11016789f23691aae03361386090ab66415d370713b29e2034da9a25186c7797",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/saas-idea-validator/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/saas-idea-validator/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

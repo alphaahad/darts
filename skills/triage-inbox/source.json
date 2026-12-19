@@ -1,0 +1,74 @@
+{
+  "id": "triage-inbox",
+  "name": "Triage Inbox",
+  "description": "Triages academic email and calendar (Gmail/Google Calendar through the session's MCP) into a prioritised digest plus a referee-obligations tracker, classifying referee requests, R&R and editor mail, co-author threads, seminar and conference invites and grant deadlines, with one human-gated action proposed per thread. Never auto-sends or auto-accepts.",
+  "categories": {
+    "primary": "education/higher-ed",
+    "also": [
+      "everyday/organising",
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
+    "path": ".claude/skills/triage-inbox",
+    "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Pedro H. C. Sant'Anna",
+      "url": "https://github.com/pedrohcgs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pedro H. C. Sant'Anna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "de420f7ca8453c6e66d2c8daaf520094d70ce2cc3bc6b4699814cea57d7b6ab1",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "googleapis.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/triage-inbox/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/triage-inbox/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

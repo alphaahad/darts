@@ -1,0 +1,71 @@
+{
+  "id": "file-pr",
+  "name": "File PR",
+  "description": "Files a concise pull request: checks for an existing PR, reviews the diff, writes a human-readable title and description with problem, solution and verification, scans for secrets, and opens the PR with gh.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/t3dotgg/tstack",
+    "path": "skills/file-pr",
+    "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Theo Browne",
+      "url": "https://github.com/t3dotgg",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Theo Browne",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a6c82202685e286bf583b83d2120cfe3b65f4aa99c44bd51b690bc1e2d55c657",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/file-pr/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/file-pr/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

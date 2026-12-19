@@ -1,0 +1,71 @@
+{
+  "id": "roblox-security",
+  "name": "Roblox Security",
+  "description": "Audits and hardens a Roblox game against exploits: duplication and economy abuse, admin paths, place access, content leaks, device trust, detection, bans and a pre-release checklist.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/tabooharmony/roblox-brain",
+    "path": "skills/core/roblox-security",
+    "commit": "df19f2545ec5eae64022cf22754b0ee29d6b6aa9",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "TabooHarmony",
+      "url": "https://github.com/tabooharmony",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 TabooHarmony",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "94b4ce2b9a700c6eef7f7a7f0ec6de7f6921e9050ffa27e96be8f4b7f8f82ee6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/roblox-security/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/roblox-security/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

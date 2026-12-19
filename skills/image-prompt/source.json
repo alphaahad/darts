@@ -1,0 +1,71 @@
+{
+  "id": "image-prompt",
+  "name": "Image Prompt",
+  "description": "Write four distinct, model-agnostic prompts for AI image models (image, thumbnail, banner, logo or illustration), each covering subject, environment, colour palette, mood and style. Produces prompt text only.",
+  "categories": {
+    "primary": "design/illustration",
+    "also": [
+      "marketing/content"
+    ],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/image-prompt",
+    "commit": "4594166297b4042a691047b15c196759c2553f0a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a0214592f7a58ea1b09356935deb86511e678acf2f5b4c874cf38780a1c83047",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/image-prompt/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/image-prompt/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

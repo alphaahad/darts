@@ -1,0 +1,71 @@
+{
+  "id": "not-your-babysitter",
+  "name": "Not Your Babysitter",
+  "description": "Autonomous senior-operator mode for agents: verify claims against real evidence, never fake confidence, interrupt only for destructive actions, dead-ends or genuine ambiguity, and keep output short and literal.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/tech-leads-club/agent-skills",
+    "path": "packages/skills-catalog/skills/(development)/not-your-babysitter",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Tech Leads Club",
+      "url": "https://github.com/tech-leads-club",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Tech Leads Club",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "51527f3e6d8f4a134e587603c9e0e86a5869c0256ba69c96f0ff85a3e261ceb4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/not-your-babysitter/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/not-your-babysitter/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

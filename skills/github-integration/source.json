@@ -1,0 +1,71 @@
+{
+  "id": "github-integration",
+  "name": "GitHub Integration",
+  "description": "Integration guidance for GitHub: Actions, Apps, webhooks, Octokit and repository automation workflows, with conventions and examples for production-ready setups.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/inbharatai/claude-skills",
+    "path": "skills/github-integration",
+    "commit": "02077f8b2c05946a71fa087dee6d614c0b4e4e0d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "InBharat.ai",
+      "url": "https://github.com/inbharatai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 InBharat AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "40e1468abb1e629a1fed1a5eae7e5c5564fa760ed9e5ec883ad606cd69d08688",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/github-integration/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/github-integration/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

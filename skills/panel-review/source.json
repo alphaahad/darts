@@ -1,0 +1,72 @@
+{
+  "id": "panel-review",
+  "name": "Panel Review",
+  "description": "Reviews a code target by launching a panel of specialist auditor agents and merging their reports. Use when asked to run a panel review.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/trailofbits/skills",
+    "path": "plugins/code-improver/tests/fixtures/review-panel/skills/panel-review",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Trail of Bits",
+      "url": "https://github.com/trailofbits",
+      "role": "author"
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "c52e6afa296891d69955467eede26eedb6a66fd58cca8eea33e8eb19fc5a94fb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/panel-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/panel-review/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

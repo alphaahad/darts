@@ -1,0 +1,73 @@
+{
+  "id": "sentence-transformers",
+  "name": "Sentence Transformers",
+  "description": "Reference for generating sentence, text and image embeddings with Sentence Transformers: model selection, semantic search, similarity, batch encoding, fine-tuning, and LangChain/LlamaIndex integration.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "data/scientist"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/orchestra-research/ai-research-skills",
+    "path": "15-rag/sentence-transformers",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Orchestra Research",
+      "url": "https://github.com/orchestra-research",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude AI Research Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "86d6a171fca236f39bd9d1a1db395d2332400e830748ec7c7e4e5cddbc943713",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/sentence-transformers/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sentence-transformers/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

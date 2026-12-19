@@ -1,0 +1,71 @@
+{
+  "id": "asking-user-questions",
+  "name": "Asking User Questions",
+  "description": "Shared norms for composing ask_user_question rounds inside a workflow: interviewing in rounds across the open decision frontier, shaping decidable options with recommendations, and degrading safely when answers do not come.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jetbrains/thinkrail",
+    "path": "packages/pi-thinkrail-workflow/skills/asking-user-questions",
+    "commit": "5ed88fe8687b43fa210f1b8a57dd4f2e34e9451d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "JetBrains",
+      "url": "https://github.com/jetbrains",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 JetBrains s.r.o.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "74013e8113b534b4d9528828f02bf67e2d696791ee6abf3c084276e4c1e48279",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/asking-user-questions/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/asking-user-questions/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

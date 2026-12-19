@@ -1,0 +1,74 @@
+{
+  "id": "paperclip-board",
+  "name": "Paperclip Board",
+  "description": "Manage a Paperclip company as a user via chat: onboarding, company and agent management, approvals, task monitoring, cost oversight, work product review, and help finding things in the Paperclip web UI.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "product/program",
+      "business/admin"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/paperclipai/paperclip",
+    "path": "skills/paperclip-board",
+    "commit": "11236f82575473f334401d12f379bc9d37ac0d26",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paperclip",
+      "url": "https://github.com/paperclipai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Paperclip AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "435e7b3443d686a9e0f684e99c0954cdb5bb04146a20455bfca93de4d63ea00c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [
+      "PAPERCLIP_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/paperclip-board/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/paperclip-board/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

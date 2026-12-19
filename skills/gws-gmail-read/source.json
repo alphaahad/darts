@@ -1,0 +1,70 @@
+{
+  "id": "gws-gmail-read",
+  "name": "Gmail Read (gws)",
+  "description": "Reads a Gmail message with the Google Workspace CLI (gws gmail +read) and extracts its body or headers, with flags for JSON output, HTML bodies and dry runs. Requires the gws CLI and its auth.",
+  "categories": {
+    "primary": "business/admin",
+    "also": [
+      "everyday/digital-help"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/googleworkspace/cli",
+    "path": "skills/gws-gmail-read",
+    "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Google Workspace",
+      "url": "https://github.com/googleworkspace",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "38cc5f684b67a3f18325df062278ce66f986eafcf6bc5aa52a47b68f5df0dd97",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "gmail.googleapis.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/gws-gmail-read/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/gws-gmail-read/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

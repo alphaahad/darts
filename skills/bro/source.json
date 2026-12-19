@@ -1,0 +1,73 @@
+{
+  "id": "bro",
+  "name": "Bro",
+  "description": "Restates the last message in plain human language with no jargon - shorter, simpler and more coherent. Use for /bro or when asked to say it plainly.",
+  "categories": {
+    "primary": "everyday/writing-help",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "path": "plugins/pstack/skills/bro",
+    "commit": "e7a33843782be4657b28b1207c24a51cb722d96e",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Michael Denyer",
+      "url": "https://github.com/michael-denyer",
+      "role": "author"
+    },
+    {
+      "name": "Lauren Tan",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lauren Tan\nCopyright (c) 2026 Michael Denyer",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "93bb64c7c6eeef155c4040968414edf7b3707700e3a0c04f66232029f7609e35",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/bro/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/bro/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "open-design",
+  "name": "Open Design",
+  "description": "Generate web, mobile and desktop prototypes, slides, dashboards and editorial layouts from a prompt using brand-grade design systems: interactive sandboxed HTML previews exportable to HTML, PDF, PPTX or MP4, without Figma.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/graphic",
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "build"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/eigent-ai/agent-skills",
+    "path": "skills/web-and-frontend-development/open-design",
+    "commit": "d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Eigent AI",
+      "url": "https://github.com/eigent-ai",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 @ Eigent.AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5931e84776251214b0fb0d4086094b2ad71b7dee645a6309b91e46a13c546ecd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/open-design/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/open-design/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

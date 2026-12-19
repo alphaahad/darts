@@ -1,0 +1,76 @@
+{
+  "id": "requesthunt",
+  "name": "RequestHunt",
+  "description": "Runs user-demand research with RequestHunt: collects real feature requests, complaints and questions from Reddit, X, GitHub, YouTube, LinkedIn and Amazon, compares platform signal and writes a structured demand report.",
+  "categories": {
+    "primary": "product/research",
+    "also": [
+      "product/analyst",
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/resciencelab/opc-skills",
+    "path": "skills/requesthunt",
+    "commit": "c40d8b448e8c4737755413c2f80e6f19673f0ab3",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ReScience Lab",
+      "url": "https://github.com/resciencelab",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "182f65f7a09d3031bf827cd6039c99de0d39f7af97bfe30310c9347afb645c9a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "requesthunt.com"
+    ],
+    "credentials": [
+      "REQUESTHUNT_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/requesthunt/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/requesthunt/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

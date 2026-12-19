@@ -1,0 +1,72 @@
+{
+  "id": "review-my-team",
+  "name": "Review My Team",
+  "description": "Reviews a connected Paperclip team: summarizes agents, projects, tasks, blockers and pending approvals, and links each decision that needs the person to Paperclip's approval interface.",
+  "categories": {
+    "primary": "people/managers",
+    "also": [
+      "business/project-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/paperclipai/paperclip",
+    "path": "integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
+    "commit": "11236f82575473f334401d12f379bc9d37ac0d26",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Paperclip",
+      "url": "https://github.com/paperclipai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Paperclip AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e685545764e1145a51c08554fbd72d1fd09789b11d92c45a6ff112687ba66c75",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/review-my-team/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/review-my-team/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

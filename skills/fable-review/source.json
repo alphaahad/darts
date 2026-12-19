@@ -1,0 +1,68 @@
+{
+  "id": "fable-review",
+  "name": "Fable Review",
+  "description": "Launches an independent Fable code review through Cloudroom (claude-code provider, claude-fable-5-2 at high effort) and returns the reviewer's full response verbatim.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/fable-review",
+    "commit": "4594166297b4042a691047b15c196759c2553f0a",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "48d3a92ca4b03a01e64a8d50636db9ab96dad20c93ee5773336016843877025f",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "www.cloudroom.dev"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fable-review/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fable-review/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

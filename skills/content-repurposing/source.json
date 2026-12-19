@@ -1,0 +1,74 @@
+{
+  "id": "content-repurposing",
+  "name": "Content Repurposing",
+  "description": "Turns public social videos, transcripts, posts or creator research into reusable content assets (LinkedIn posts, X threads, short-form scripts, newsletters, blog outlines, carousels, content calendars), rewritten in the user's voice with attribution kept.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "marketing/social"
+    ],
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+    "path": "skills/content-repurposing",
+    "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "ScrapeCreators",
+      "url": "https://github.com/ScrapeCreators",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ScrapeCreators",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4a770a2a8942ea15ae54b8c3b72f90323c0669ae9a01c820f08365c59a74e350",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "scrapecreators.com"
+    ],
+    "credentials": [
+      "SCRAPECREATORS_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/content-repurposing/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/content-repurposing/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "project-docs",
+  "name": "Project Docs",
+  "description": "Generate project documentation from codebase analysis: ARCHITECTURE.md, API_ENDPOINTS.md, DATABASE_SCHEMA.md. Reads source code, schema files, routes, and config to produce accurate, structured docs. Use when starting a project, onboarding contributors, or when docs are missing or stale.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jezweb/claude-skills",
+    "path": "plugins/dev-tools/skills/project-docs",
+    "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Jeremy Dawes",
+      "url": "https://github.com/jezweb",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jeremy Dawes (Jezweb)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b571478d7007397e769fa2e7f8f74232eb49d3fd1352d598705f3a791fca1af9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/project-docs/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/project-docs/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

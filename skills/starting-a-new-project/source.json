@@ -1,0 +1,70 @@
+{
+  "id": "starting-a-new-project",
+  "name": "Starting a New Project",
+  "description": "Turns a raw project idea into a living goal-and-requirements document in an empty workspace, routing between a personal spec and a full PRD, then saving it incrementally.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jetbrains/thinkrail",
+    "path": "packages/pi-thinkrail-workflow/skills/starting-a-new-project",
+    "commit": "5ed88fe8687b43fa210f1b8a57dd4f2e34e9451d",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "JetBrains",
+      "url": "https://github.com/jetbrains",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 JetBrains s.r.o.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4059e0c0efb0c0ab94d651d9c8232afb5d3c6881dc4cde9d3f5320f7fd688205",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/starting-a-new-project/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/starting-a-new-project/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "flutter-change-notifier",
+  "name": "Flutter ChangeNotifier",
+  "description": "Guides correct ChangeNotifier state management with the provider package in Flutter: private models with unmodifiable views, providing above consumers, Consumer and Provider.of usage, rebuild optimisation and unit testing.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/evanca/flutter-ai-rules",
+    "path": "skills/flutter-change-notifier",
+    "commit": "cd3a416156c446aa56fb086748afe1414fca4080",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ivanna",
+      "url": "https://github.com/evanca",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Ivanna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "50e683753d1267ff1f801ec3630ec1049bba2f9fb2d7794b92bc3d85fdb9cb4b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/flutter-change-notifier/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/flutter-change-notifier/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

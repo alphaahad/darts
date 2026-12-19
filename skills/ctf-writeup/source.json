@@ -1,0 +1,72 @@
+{
+  "id": "ctf-writeup",
+  "name": "CTF Writeup",
+  "description": "Generates a single standardised submission-style CTF writeup after a challenge is solved: challenge metadata, one complete solve script, reproducible steps, flag handling and a best-practices checklist.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "media/technical-writing"
+    ],
+    "audience": [
+      "students",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ljagiello/ctf-skills",
+    "path": "ctf-writeup",
+    "commit": "2454bf231ce42316a78aa31d6f677519ffc8aad1",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Lukasz Jagiello",
+      "url": "https://github.com/ljagiello",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lukasz Jagiello",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "89597df52ebbe71cb2e12d6bdce596e2c18d68e7b49ef7ef7dd2bbc10f1d0909",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/ctf-writeup/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ctf-writeup/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

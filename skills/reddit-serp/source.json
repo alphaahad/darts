@@ -1,0 +1,78 @@
+{
+  "id": "reddit-serp",
+  "name": "Reddit SERP",
+  "description": "Find Reddit threads that already rank on Google page 1 or are cited by AI assistants for buyer keywords, then write a ranked queue of thread URLs, subreddit rule notes and moderation-safe practitioner replies. Use for Reddit marketing, Reddit SEO or 'best X reddit' visibility work.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/social",
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude",
+      "codex",
+      "gemini",
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/illyism/seo-skills",
+    "path": "seo/reddit-serp",
+    "commit": "2a9cbc690e88c286841500484602b854fc593de1",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Ilias Ism",
+      "url": "https://github.com/illyism",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Ilias Ism",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ad07d37d160beff1ca0cac5b91368e2d8f02998e328fe1680c05a58062886e46",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "reddit.com",
+      "aiseotracker.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/reddit-serp/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/reddit-serp/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

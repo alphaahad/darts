@@ -1,0 +1,79 @@
+{
+  "id": "rag-eval",
+  "name": "RAG Eval",
+  "description": "Iterates on a RAG system with structured, cost-aware evals: audits the stack, proposes a small sweep of retrieval, prompt and model variants, ranks them by quality and cost, and keeps a history so rejected experiments are not repeated.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "data/scientist"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/glebis/claude-skills",
+    "path": "rag-eval",
+    "commit": "6445d5845e6e15394cf9e37a9568555b0ebe9f74",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Gleb Kalinin",
+      "url": "https://github.com/glebis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-2026 Gleb Kalinin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "11b4a82008ed8a7ea0f8ce58a38864bc6b6227e2680a8f47bec7957e9a5d55aa",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.claude/projects/<session>.jsonl",
+        "~/.skill-studio/sessions/<session>/transcript.md"
+      ],
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [
+      "OPENROUTER_API_KEY",
+      "OPENAI_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/rag-eval/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/rag-eval/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

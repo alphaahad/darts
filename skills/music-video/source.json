@@ -1,0 +1,77 @@
+{
+  "id": "music-video",
+  "name": "Music Video",
+  "description": "Makes a music video for a track through Suno Sequences: lays shots over the song's sections, prices and generates keyframes, exports a free animatic, then generates clips for the shots the user picks, with each paid step approved first.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "design/motion",
+      "design/photo-video"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/music-video",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "da6d9170d3a08318519339e26147b31177beec2562aea0f30464bdcd587e5933",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "{audio_root}/artists/{artist}/albums/{genre}/{album}/"
+      ]
+    },
+    "network": [
+      "suno.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "replace an existing music video (asks first)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/music-video/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/music-video/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

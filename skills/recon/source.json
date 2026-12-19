@@ -1,0 +1,77 @@
+{
+  "id": "recon",
+  "name": "Recon",
+  "description": "Standalone codebase investigation that produces a layered Investigation Brief: parallel structure and pattern scouts, synthesis with contradiction and causal-claim checks, and optional depth modules for impact, consumers, friction, manifests, diagnostics and execution readiness.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/raddue/crucible",
+    "path": "skills/recon",
+    "commit": "5a947fbaf4edd26142dcb5664a299337b91fc782",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "raddue",
+      "url": "https://github.com/raddue",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 raddue",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5909c4bf37bc218f4f9f848b7649129ddfd2ebec6df5fb82afd185c810a9ebea",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "~/.claude/projects"
+      ],
+      "write": [
+        "~/.claude/projects"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/recon/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/recon/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

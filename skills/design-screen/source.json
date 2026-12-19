@@ -1,0 +1,80 @@
+{
+  "id": "design-screen",
+  "name": "Design Screen",
+  "description": "Design or build a page, screen, landing page, app or UI end to end: write a Brief Inference, commit to a visual direction, produce tokens and markup, run the objective design gates when the UX/UI kit is installed, then critique the result. Hands off to data-dashboard, redesign or image-to-code when those fit better.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/graphic",
+      "engineering/frontend"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/plugin87/ux-ui-agent-skills",
+    "path": ".claude/skills/design-screen",
+    "commit": "d0ee2fa38edea5eba0b3d3a4a43f6b7e9ab923a6",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Thientan Soparat",
+      "url": "https://github.com/plugin87",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Thientan Soparat",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "06c34da11c55e1444e6b6648e95a382c80a47a026b89f7d24ce312538586fee3",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "node"
+    ],
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "UX/UI kit install (external, when present)"
+      ],
+      "write": "working-folder"
+    },
+    "network": [
+      "registry.npmjs.org"
+    ],
+    "credentials": [],
+    "installs_packages": [
+      "ux-ui-agent-skills@3.1.1",
+      "skills@1.7.6"
+    ],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-screen/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-screen/2026-12-19-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

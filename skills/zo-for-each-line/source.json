@@ -1,0 +1,71 @@
+{
+  "id": "zo-for-each-line",
+  "name": "Zo: For Each Line",
+  "description": "Processes every line of a file with the zo CLI: clarifies the transform, writes a fail-fast Python script with flat structured-output schemas and incremental writes, tests the first line for approval, then runs the batch.",
+  "categories": {
+    "primary": "engineering/data-eng",
+    "also": [
+      "everyday/organising"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/zocomputer/skills",
+    "path": "Official/zo-for-each-line",
+    "commit": "f8fc02bb76fa59813b9b5de6fd0c2719cb48da17",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "Zo Computer",
+      "url": "https://github.com/zocomputer",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Zo Computer",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a2f644e20019170dc0a3019a40428cf20a0487458f54707403df51c8e558ce98",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/zo-for-each-line/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/zo-for-each-line/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "create-skill",
+  "name": "Create Skill",
+  "description": "Create a new skill in the current repository. Use when the user wants to create/add a new skill, or mentions creating a skill from scratch. This skill follows the workflow defined in .agents/skills/README.md and helps scaffold, validate, and sync new skills.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/architecture"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cherryhq/cherry-studio",
+    "path": ".agents/skills/create-skill",
+    "commit": "099aa6c3b0b4a16dad7f76d7f1c2c4a771ad3fb2",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "CherryHQ",
+      "url": "https://github.com/cherryhq",
+      "role": "author"
+    }
+  ],
+  "license": "AGPL-3.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "copyleft"
+  ],
+  "content_sha256": "3d95c9f1b2772191ce937a3411103acb06884fbd4854e305987358d2ca518708",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/create-skill/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/create-skill/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}

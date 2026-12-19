@@ -1,0 +1,74 @@
+{
+  "id": "github-actions-gen",
+  "name": "GitHub Actions CI/CD Generator",
+  "description": "Analyzes a real project and generates or revises secure, verifiable GitHub Actions workflows for CI, test matrices, builds, releases, deployments, caching, secrets, OIDC and PR automation.",
+  "categories": {
+    "primary": "engineering/devops",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "automate",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/laolaoshiren/claude-code-skills-zh",
+    "path": "skills/github-actions-gen",
+    "commit": "2ba4f7b43451ce50b59a49b588b7a3f3fa665868",
+    "retrieved": "2026-12-19"
+  },
+  "authors": [
+    {
+      "name": "老实人",
+      "url": "https://github.com/laolaoshiren",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 laolaoshiren",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "52afec240896b7f5129b46ab9f6959ec8b3b3cb0214a3802fd380217f03d2b5d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "approved",
+    "ai_assisted": true,
+    "scan_report": "reviews/github-actions-gen/2026-12-19-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/github-actions-gen/2026-12-19-checklist.md",
+    "approved": "2026-12-19",
+    "next_review_due": "2027-12-19",
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
+  }
+}
