@@ -1,10 +1,33 @@
 <div class="wrap prose-page">
 <h1>Darts for security-conscious teams</h1>
-<p class="lead">Reviewed, instructions-only skills that help a small engineering team review changes the same way every time: threat model, code and access review, and CI workflow hardening. Every skill is pinned to a source commit, scanned, and signed.</p>
+<p class="lead">Skills are a supply chain: instructions an agent obeys, often with code it runs. Darts treats them that way, and this page is the short version for a team that wants to audit one before it goes anywhere near a workstation.</p>
+
+<h2>Audit a skill in 15 minutes</h2>
+<ol>
+  <li><strong>Read the record first (3 min).</strong> Open the skill's <code>source.json</code>: author, licence, pinned commit, <code>capabilities</code> (network, credentials, filesystem, destructive actions) and <code>risk_class</code> (A instructions only, B local code, C goes online). If the record is vague, stop there.</li>
+  <li><strong>Match declaration to instructions (4 min).</strong> Read <code>SKILL.md</code> and list every command, URL or tool the agent is told to use. Anything not declared (a domain, a CLI, a credential) is a finding, not a detail.</li>
+  <li><strong>Check for outside pulls (2 min).</strong> Search for fetch-and-obey patterns: links told to be read and followed, "download and run", unpinned <code>npx</code>/<code>pip install</code>, or text addressed to the reviewer instead of the agent.</li>
+  <li><strong>Check the sharp edges (2 min).</strong> Destructive or outward-facing steps (push, publish, delete, send, pay) must ask the user first. Credentials must be named, not inferred.</li>
+  <li><strong>Verify the bytes (2 min).</strong> <code>python darts verify &lt;folder&gt;</code> checks the content hash and RSA signature against <a href="${root}keys/darts-public-key.json">the published registry</a>. A mismatch means the files are not what was reviewed.</li>
+  <li><strong>Decide and record (2 min).</strong> Install, request changes, or report a problem privately via <a href="$repo/blob/main/SECURITY.md" rel="noopener">SECURITY.md</a>.</li>
+</ol>
+<p>Our full standard is <a href="${root}safety/">SAFETY.md</a>, and the <a href="${root}proof/">proof sheet</a> shows the review and rejection numbers behind it.</p>
+
+<h2>How the checks map to common frameworks</h2>
+<p>This is an honest mapping of what the Darts process covers, not a certification claim. Darts is not SLSA-certified and has no OWASP conformance badge.</p>
+<dl class="dl">
+  <div class="dl-row"><dt>OWASP LLM01 &middot; Prompt injection</dt><dd>Covered by review rules R4/R5 (no fetch-and-obey, no reviewer-directed text), the scanner's injection and hidden-text checks, and the ban on references to files outside the skill.</dd></div>
+  <div class="dl-row"><dt>OWASP LLM02 &middot; Sensitive information disclosure</dt><dd>Covered by the secrets scan, the credential-path checks and the declared-capabilities record; sandbox runs use bait credentials and canaries.</dd></div>
+  <div class="dl-row"><dt>OWASP LLM03 &middot; Supply chain</dt><dd>Covered strongly: every skill is pinned to an exact commit, hashed, reviewed by record, and signed (see <a href="${root}keys/darts-public-key.json">/keys/</a>).</dd></div>
+  <div class="dl-row"><dt>OWASP LLM06 &middot; Excessive agency</dt><dd>Covered by capability declarations, the confirmation requirement for destructive or outward steps, and sandbox testing for Class B/C.</dd></div>
+  <div class="dl-row"><dt>OWASP LLM09 &middot; Misinformation</dt><dd>Partly covered: descriptions are checked against behaviour and regulated skills must carry professional-advice boundaries (R23). Output quality is the user's judgement.</dd></div>
+  <div class="dl-row"><dt>OWASP LLM05, LLM07, LLM08, LLM10</dt><dd>Partial or not applicable at skill level: output handling and rate limits live in the host agent (Darts's own API has per-IP limits), and there is no model training or vector store here.</dd></div>
+  <div class="dl-row"><dt>SLSA &middot; source track</dt><dd>Aligned in spirit: pinned source, recorded provenance, content hashes and signatures. No SLSA level is claimed or implied.</dd></div>
+</dl>
 
 <h2>Start with a kit</h2>
 <p><a class="btn btn-primary" href="${root}kits/security-review-starter/">Open the Security Review Starter kit</a></p>
-<p>The kit bundles four Class A (instructions only, no network) skills under MIT and Apache-2.0 licences, with a single verified zip download and a credit sheet for every author.</p>
+<p>Four Class A (instructions only, no network) skills under MIT and Apache-2.0 licences, in one verified zip with a credit sheet for every author.</p>
 
 <h2>Use a policy pack</h2>
 <ul>
@@ -14,9 +37,8 @@
 </ul>
 
 <h2>Verify before you deploy</h2>
-<p>Every approved dart has a content hash signed with the Darts signing key. Check a skill folder on a build agent before it is used:</p>
 <pre><code>python darts verify &lt;skill-folder&gt;</code></pre>
-<p class="small">Public key: <a href="${root}keys/darts-public-key.json"><code>/keys/darts-public-key.json</code></a>. Trust model: <a href="$repo/blob/main/keys/README.md" rel="noopener">keys/README.md</a>. The <a href="${root}proof/">proof sheet</a> shows review, rejection and sandbox numbers.</p>
+<p class="small">Public key: <a href="${root}keys/darts-public-key.json"><code>/keys/darts-public-key.json</code></a>. Trust model and rotation: <a href="$repo/blob/main/keys/README.md" rel="noopener">keys/README.md</a>.</p>
 
 <h2>Connect your AI client</h2>
 <p>Add the remote MCP server <code>https://darts.surf/api/mcp</code> to OpenCode, Claude Code, Cursor, Codex, Gemini CLI or another client. <a href="${root}clients/">Client setup snippets</a> list the exact configuration for each.</p>
