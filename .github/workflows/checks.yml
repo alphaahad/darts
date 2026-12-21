@@ -29,6 +29,12 @@ jobs:
         run: python3 scripts/validate_skills.py
       - name: Approved skills have their review records on disk
         run: python3 scripts/check_review_records.py
+      - name: Batch records are consistent
+        run: python3 scripts/check_batch_records.py
+      - name: Clustered batches have finished every cluster
+        run: python3 scripts/batch_progress.py check
+      - name: Source concentration cap
+        run: python3 scripts/source_concentration.py --check
       - name: Taxonomy is up to date
         run: python3 scripts/build_taxonomy.py --check
       - name: Marketplace manifest is up to date

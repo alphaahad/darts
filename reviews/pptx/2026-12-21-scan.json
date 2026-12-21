@@ -1,0 +1,373 @@
+{
+ "folder": "skills/pptx",
+ "content_sha256": "a9cf5d0aaea4bb330ee46a0947ea0b654bc0c06913ceb719b732fa8e048d4551",
+ "files": 60,
+ "code_files": 17,
+ "code_lines": 4905,
+ "suggested_min_class": "C",
+ "domains": {
+  "dublincore.org": [
+   "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd:8",
+   "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd:10"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "scripts/office/schemas/mce/mc.xsd:9",
+   "scripts/office/soffice.py:1",
+   "source.json:25"
+  ],
+  "purl.org": [
+   "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd:4",
+   "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd:5",
+   "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd:7",
+   "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd:9"
+  ],
+  "schemas.microsoft.com": [
+   "scripts/office/schemas/microsoft/wml-2010.xsd:1",
+   "scripts/office/schemas/microsoft/wml-2010.xsd:1",
+   "scripts/office/schemas/microsoft/wml-2012.xsd:1",
+   "scripts/office/schemas/microsoft/wml-2012.xsd:1",
+   "scripts/office/schemas/microsoft/wml-2018.xsd:1"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/add_slide.py:45",
+   "scripts/add_slide.py:45",
+   "scripts/add_slide.py:45",
+   "scripts/add_slide.py:114",
+   "scripts/add_slide.py:115"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ],
+  "www.w3.org": [
+   "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd:2",
+   "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd:2",
+   "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd:2",
+   "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd:2",
+   "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd:2"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "package install (check pinning): `pptxgenjs` is preinstalled — do not run `npm install` first; write the script and `require('pptxgenjs')` directly. Only if tha",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "package install (check pinning): - **Icons:** render `react-icons` to SVG (`ReactDOMServer.renderToStaticMarkup`), rasterize with `sharp` at ≥256px, and insert ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1528,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 28821,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 0,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/add_slide.py",
+   "bytes": 18831,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/apply_theme.js",
+   "bytes": 7291,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/clean.py",
+   "bytes": 10415,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/helpers/__init__.py",
+   "bytes": 4042,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/helpers/pptx_chart.py",
+   "bytes": 9938,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/helpers/pptx_slide.py",
+   "bytes": 3352,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/helpers/pptx_theme.py",
+   "bytes": 3510,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+   "bytes": 74984,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+   "bytes": 6956,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+   "bytes": 51302,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+   "bytes": 624,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+   "bytes": 152039,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+   "bytes": 1231,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+   "bytes": 8862,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+   "bytes": 14795,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+   "bytes": 83612,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+   "bytes": 1269,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+   "bytes": 7328,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+   "bytes": 6382,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+   "bytes": 1248,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+   "bytes": 880,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+   "bytes": 2608,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+   "bytes": 3507,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+   "bytes": 7507,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+   "bytes": 23313,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+   "bytes": 1367,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+   "bytes": 242277,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+   "bytes": 26148,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+   "bytes": 25279,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+   "bytes": 535,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+   "bytes": 5712,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+   "bytes": 4010,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+   "bytes": 171367,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+   "bytes": 4646,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+   "bytes": 1963,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+   "bytes": 2515,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+   "bytes": 2856,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+   "bytes": 1344,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/mce/mc.xsd",
+   "bytes": 3127,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-2010.xsd",
+   "bytes": 26549,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-2012.xsd",
+   "bytes": 3745,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-2018.xsd",
+   "bytes": 901,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+   "bytes": 1778,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+   "bytes": 1002,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+   "bytes": 600,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+   "bytes": 745,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/soffice.py",
+   "bytes": 9951,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/validate.py",
+   "bytes": 7808,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/validators/__init__.py",
+   "bytes": 336,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/validators/base.py",
+   "bytes": 34369,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/validators/docx.py",
+   "bytes": 19745,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/validators/pptx.py",
+   "bytes": 21058,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/office/validators/redlining.py",
+   "bytes": 18983,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/slide_text.py",
+   "bytes": 4446,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/thumbnail.py",
+   "bytes": 9802,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2151,
+   "kind": "text"
+  }
+ ]
+}

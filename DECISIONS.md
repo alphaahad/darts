@@ -158,6 +158,26 @@ entries short; link to the detailed record instead of copying it.
   pulled back to await a maintainer exception or split.
 - **Repository state**: 2,888 skill folders; 2,569 approved (A 2,290, B 196, C 83);
   319 awaiting sign-off (A 122, B 36, C 161).
+- **Phase 2.1 process hardening**: CI now also runs `check_batch_records.py`
+  (batch.json count matches README rows; every candidate accounted for),
+  `batch_progress.py check` (a clustered batch must record every cluster in
+  `clusters-done.json`; Batch 012 has all 22 clusters recorded), and
+  `source_concentration.py --check`.
+- **Phase 2.2 queue triage**: `reviews/BC-QUEUE-2026-12-21.md` lists the 197
+  awaiting Class B/C skills (36 B, 161 C); all have checklists and scan reports,
+  none has a sandbox report yet.
+- **Phase 2.3 source concentration**: `source_concentration.py` sets the going-
+  forward cap at 15% of approved skills per upstream repo. Current stock above
+  the cap is grandfathered at its 2026-12-21 count and may not grow:
+  mohitagw15856/pm-claude-skills 1,282 (49.9%), alirezarezvani/claude-skills 370
+  (14.4%), anthropics/knowledge-work-plugins 209, K-Dense-AI/scientific-agent-skills
+  118, alphaahad/darts 98. The next batch directs role-gap slots to underweight
+  markets (science-eng, built, services, public).
+- **Phase 2.4 licence audit**: 5% random sample (123 of 2,461 approved
+  licence-based skills) passed after fixing `soc2-audit-prep` (added author URL,
+  rewrote CHANGES.md to the standard table) and `i-have-adhd` (CHANGES.md table
+  format). All 98 own-work records have pinned commits. Report:
+  `reviews/LICENCE-AUDIT-2026-12-21.md`.
 
 ## Open items
 

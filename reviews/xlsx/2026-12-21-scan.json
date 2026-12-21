@@ -1,0 +1,73 @@
+{
+ "folder": "skills/xlsx",
+ "content_sha256": "72f8ef78cfef5a29564a3db2b5980884b430764ccc1b1d40a410225910f090be",
+ "files": 6,
+ "code_files": 2,
+ "code_lines": 1281,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "scripts/office/soffice.py:1",
+   "scripts/recalc.py:1",
+   "source.json:22"
+  ],
+  "openoffice.org": [
+   "scripts/recalc.py:39"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/office/soffice.py:69",
+   "scripts/recalc.py:54",
+   "scripts/recalc.py:320",
+   "scripts/recalc.py:321"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": "package install (check pinning): > `openpyxl`, `pandas`, and `markitdown` are preinstalled — do not run `pip install` first; write the script and import directl",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2142,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10482,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/office/soffice.py",
+   "bytes": 9951,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/recalc.py",
+   "bytes": 38270,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1987,
+   "kind": "text"
+  }
+ ]
+}
