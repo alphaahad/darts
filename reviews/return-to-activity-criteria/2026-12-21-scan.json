@@ -1,0 +1,44 @@
+{
+ "folder": "skills/return-to-activity-criteria",
+ "content_sha256": "bdaf2ff74b23efcbd88424eaa6fc441caeb2f02915cc8b8f24b270bf1372364d",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 735,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7240,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 4604,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2072,
+   "kind": "text"
+  }
+ ]
+}

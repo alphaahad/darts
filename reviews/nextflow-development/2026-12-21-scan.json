@@ -1,6 +1,6 @@
 {
  "folder": "skills/nextflow-development",
- "content_sha256": "f9976196bf18cffde47352537937530f7c4edbda90a860b029947dbb007d9560",
+ "content_sha256": "cea9a0b7cb91d768086667a5639da6365be8957fb1316eb31975a4d5b538f39a",
  "files": 24,
  "code_files": 10,
  "code_lines": 4076,
@@ -13,7 +13,7 @@
    "scripts/manage_genomes.py:298"
   ],
   "docs.docker.com": [
-   "SKILL.md:69",
+   "SKILL.md:73",
    "references/installation.md:29",
    "references/installation.md:84",
    "scripts/check_environment.py:55"
@@ -34,15 +34,15 @@
   "github.com": [
    "CHANGES.md:4",
    "CHANGES.md:19",
-   "SKILL.md:6",
-   "SKILL.md:286",
-   "SKILL.md:292"
+   "SKILL.md:10",
+   "SKILL.md:290",
+   "SKILL.md:296"
   ],
   "hub.docker.com": [
    "scripts/check_environment.py:320"
   ],
   "nf-co.re": [
-   "SKILL.md:290",
+   "SKILL.md:294",
    "references/pipelines/atacseq.md:5",
    "references/pipelines/atacseq.md:136",
    "references/pipelines/atacseq.md:137",
@@ -57,8 +57,8 @@
    "scripts/utils/ncbi_utils.py:315"
   ],
   "www.nextflow.io": [
-   "SKILL.md:77",
-   "SKILL.md:291",
+   "SKILL.md:81",
+   "SKILL.md:295",
    "references/installation.md:15",
    "scripts/check_environment.py:121"
   ]
@@ -93,7 +93,7 @@
    "rule": "R15",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 6,
+   "line": 10,
    "detail": "privilege elevation: > Modified by Skilling, 2026-12-13: replaced curl-to-bash and sudo commands with user-run prerequisites. Original: https://github.com/anthr",
    "hard": false
   },
@@ -189,7 +189,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1451,
+   "bytes": 1564,
    "kind": "text"
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 9489,
+   "bytes": 9893,
    "kind": "text"
   },
   {
@@ -304,7 +304,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2435,
+   "bytes": 2479,
    "kind": "text"
   }
  ]

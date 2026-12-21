@@ -1,0 +1,39 @@
+{
+ "folder": "skills/claims-triage",
+ "content_sha256": "5a4b80db2891ae978be9ccec585bb72da2efb9fada7368fc93af06073827d54c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 721,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6426,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/reading-withholding",
+ "content_sha256": "51f628759564514f035c2ea91681a79de04b92cf07d539b2d2fd89405c2753bc",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:12",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 714,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1426,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5866,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1853,
+   "kind": "text"
+  }
+ ]
+}

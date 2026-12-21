@@ -1,12 +1,13 @@
 {
  "folder": "skills/meeting-briefing",
- "content_sha256": "1eb4103d525c6a9257c335be07ef80a2bbc61cdf4e1111ad16ded69f8576f82a",
- "files": 3,
+ "content_sha256": "c62390703310fb23ebae63f94632c53edd2868b7d35fdc5864e397ebbeb56503",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:22",
    "source.json:30"
   ],
@@ -19,18 +20,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 618,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 11819,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 9210,
+   "bytes": 9394,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 2013,
+   "bytes": 2056,
    "kind": "text"
   }
  ]

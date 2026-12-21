@@ -3,6 +3,10 @@ name: acquirer-red-team
 description: "Simulate the acquirer's diligence team hunting for reasons to cut your price — their internal red-flags memo with a price-chip estimate per finding. Use when asked to red-team my company before a sale, how will an acquirer attack our valuation, pre-diligence audit, or what will DD find. Produces the acquirer's internal memo (revenue quality, key-person, tech debt, concentration, legal) and a debrief on which flags are fixable before a process."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Acquirer Red Team Skill

@@ -3,6 +3,10 @@ name: contract-renewal-tracker
 description: "Never get auto-renewed into another year again — the contract inventory with the dates that matter (notice deadlines, not renewal dates), the calendar system with decision-time buffers, and the renewal-decision ritual that renegotiates instead of rubber-stamping. Use when asked track our contracts and renewals, we got auto-renewed again, when do we have to decide on this vendor, or set up renewal management. Produces the inventory with notice-deadline math, the alert system, the renewal-decision checklist, and the negotiation-window playbook."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Contract Renewal Tracker Skill

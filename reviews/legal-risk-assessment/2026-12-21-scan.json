@@ -1,12 +1,13 @@
 {
  "folder": "skills/legal-risk-assessment",
- "content_sha256": "00f16de7f07ff7603fff35a9097f91073973f254d292e93376ed217f62664626",
- "files": 3,
+ "content_sha256": "e0a8a195e7606c2159ad9672342d6e6a912442af592f0650a470c46e64ea7fb9",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:22",
    "source.json:30"
   ],
@@ -19,18 +20,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 628,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 11819,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 12846,
+   "bytes": 12985,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 2034,
+   "bytes": 2082,
    "kind": "text"
   }
  ]

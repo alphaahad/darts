@@ -152,7 +152,10 @@ class McpTest(unittest.TestCase):
         self.assertEqual(matches[0]["id"], "jira-sprint-report")
         self.assertEqual(matches[0]["risk_class"], "B")
         self.assertEqual(matches[0]["url"], "https://darts.surf/skills/jira-sprint-report/")
-        self.assertEqual(set(matches[0]), {"id", "name", "description", "field", "risk_class", "url"})
+        self.assertEqual(set(matches[0]), {
+            "id", "name", "description", "field", "risk_class",
+            "licence", "author", "source_url", "url",
+        })
 
     def test_find_dart_limit(self) -> None:
         with self._patch_index():
@@ -177,6 +180,56 @@ class McpTest(unittest.TestCase):
             _, res = _post(_tool_call("find_dart", {"query": long_query}))
         self.assertNotIn("isError", res["result"])
         self.assertLessEqual(len(spy.call_args[0][1]), mcp.MAX_QUERY)
+
+    def test_find_dart_structured_filters(self) -> None:
+        enriched = [
+            {"id": "pdf", "n": "PDF Toolkit", "d": "Work with pdf documents.", "m": "Productivity", "r": "General",
+             "mi": "productivity", "ri": "general", "k": "A", "l": "MIT", "u": "https://github.com/a/b", "nw": False},
+            {"id": "jira-sprint-report", "n": "Jira Sprint Report", "d": "Build sprint reports.", "m": "Product",
+             "r": "Product Manager", "mi": "product", "ri": "product-manager", "k": "B", "l": "Apache-2.0",
+             "u": "https://github.com/c/d", "nw": False},
+            {"id": "budget-helper", "n": "Budget Helper", "d": "Track a household budget.", "m": "Finance",
+             "r": "Personal Finance", "mi": "finance", "ri": "personal-finance", "k": "C", "l": "MIT",
+             "u": "https://github.com/e/f", "nw": True},
+        ]
+        with self._patch_index(enriched):
+            _, res = _post(_tool_call("find_dart", {"risk_class": "b", "limit": 5}))
+            matches = json.loads(res["result"]["content"][0]["text"])["matches"]
+            self.assertEqual([m["id"] for m in matches], ["jira-sprint-report"])
+            self.assertEqual(matches[0]["licence"], "Apache-2.0")
+            self.assertEqual(matches[0]["author"], "")
+            self.assertEqual(matches[0]["source_url"], "https://github.com/c/d")
+
+            _, res = _post(_tool_call("find_dart", {"market": "finance", "network": True}))
+            matches = json.loads(res["result"]["content"][0]["text"])["matches"]
+            self.assertEqual([m["id"] for m in matches], ["budget-helper"])
+
+            _, res = _post(_tool_call("find_dart", {"licence": "mit"}))
+            matches = json.loads(res["result"]["content"][0]["text"])["matches"]
+            self.assertEqual({m["id"] for m in matches}, {"pdf", "budget-helper"})
+
+            _, res = _post(_tool_call("find_dart", {"query": "budget", "risk_class": "A"}))
+            matches = json.loads(res["result"]["content"][0]["text"])["matches"]
+            self.assertEqual(matches, [])
+
+    def test_find_dart_bad_filters(self) -> None:
+        for args in ({"risk_class": "D"}, {"network": "yes"}, {"market": 3}, {"licence": ["MIT"]},
+                     {"role": "x" * 121}):
+            with self.subTest(args=args), self._patch_index():
+                _, res = _post(_tool_call("find_dart", args))
+                self.assertTrue(res["result"]["isError"])
+
+    def test_initialize_logs_aggregate_client_info_only(self) -> None:
+        payload = _rpc("initialize", {"protocolVersion": mcp.PROTOCOL_VERSION,
+                                      "clientInfo": {"name": "opencode", "version": "1.2.3", "extra": "ignored"}})
+        buf = io.StringIO()
+        with mock.patch("sys.stdout", buf):
+            h, res = _post(payload)
+        self.assertEqual(h.status, 200)
+        self.assertIn("result", res)
+        line = buf.getvalue().strip().splitlines()[-1]
+        logged = json.loads(line)
+        self.assertEqual(logged, {"event": "mcp_client_info", "client": "opencode", "version": "1.2.3"})
 
     def test_index_unavailable_is_32603(self) -> None:
         with mock.patch.object(mcp, "_INDEX_CACHE", None), \

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/meltdown-map",
+ "content_sha256": "5eb07ded6de0e802d6966a445c7fba3784f03a04aae347658713196f76e80000",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 720,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6881,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2069,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,12 +1,13 @@
 {
  "folder": "skills/scientific-problem-selection",
- "content_sha256": "48ce4b8db108a26aa0e217fa4503e2779a39729d15990adc73423de3bb9b0a9d",
- "files": 12,
+ "content_sha256": "b74577bda05cc71f03be198fd788ccc81d08137d840d43ff7fa6474310471c35",
+ "files": 13,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:25",
    "source.json:33"
   ],
@@ -19,13 +20,18 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 649,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE.txt",
    "bytes": 10254,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 11184,
+   "bytes": 11588,
    "kind": "text"
   },
   {
@@ -75,7 +81,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2207,
+   "bytes": 2262,
    "kind": "text"
   }
  ]

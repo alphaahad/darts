@@ -1,6 +1,6 @@
 {
  "folder": "skills/histolab",
- "content_sha256": "de99a0cb4224b571a89f3510254bdba09d1c6cf51fd85ec6f4187d107c30b193",
+ "content_sha256": "30265a5e03852108bae500ec6359e3a4849af2e5eb363c87a5f947bfc835a5a7",
  "files": 11,
  "code_files": 0,
  "code_lines": 0,
@@ -11,8 +11,8 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
-   "SKILL.md:28",
+   "SKILL.md:17",
+   "SKILL.md:32",
    "references/filters_preprocessing.md:3",
    "references/filters_preprocessing.md:4"
   ],
@@ -21,7 +21,7 @@
    "references/slide_management.md:101"
   ],
   "openslide.org": [
-   "SKILL.md:33"
+   "SKILL.md:37"
   ]
  },
  "hard_failures": 0,
@@ -30,7 +30,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 38,
+   "line": 42,
    "detail": "package install (check pinning): uv pip install --python .venv-histolab/bin/python 'histolab==0.7.0' 'pooch==1.8.2' 'matplotlib==3.8.4'",
    "hard": false
   }
@@ -38,7 +38,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 958,
+   "bytes": 1053,
    "kind": "text"
   },
   {
@@ -48,7 +48,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 8583,
+   "bytes": 8835,
    "kind": "text"
   },
   {
@@ -88,7 +88,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2113,
+   "bytes": 2148,
    "kind": "text"
   }
  ]

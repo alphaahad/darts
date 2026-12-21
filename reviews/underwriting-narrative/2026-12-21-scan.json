@@ -1,0 +1,41 @@
+{
+ "folder": "skills/underwriting-narrative",
+ "content_sha256": "501cb9b4435493b1a515db8f8c4de20a4ed69815926c71b17eb088577662cff8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:10",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1161,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6358,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1954,
+   "kind": "text"
+  }
+ ]
+}

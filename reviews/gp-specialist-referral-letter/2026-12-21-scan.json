@@ -1,0 +1,39 @@
+{
+ "folder": "skills/gp-specialist-referral-letter",
+ "content_sha256": "e55900ab359b09fed9e4ad6c7dc7994e1add608321cd89c5ede0d65e537fb6c8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 628,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4317,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2045,
+   "kind": "text"
+  }
+ ]
+}

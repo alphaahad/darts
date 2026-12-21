@@ -3,6 +3,10 @@ name: purchase-justification
 description: "Write the purchase request that gets approved — the cost-of-not-buying framing, the ROI math at the approver's altitude, the alternatives-considered section that preempts the obvious pushback, and the right-sized ask for the approval tier. Use when asked justify this tool/hire/equipment purchase, write the budget request, my requests keep getting deferred, or make the business case for this spend. Produces the justification memo: the problem priced, the ROI shown, alternatives dispatched, and the ask sized to its approval path."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-19: removed the author's promotional browser line; replaced dangling links to skills outside this folder with plain text. Original: https://github.com/mohitagw15856/pm-claude-skills/tree/37d4b5baaccd44d74752e57462ff67b2ae94b0ef/skills/purchase-justification*
 
 # Purchase Justification Skill

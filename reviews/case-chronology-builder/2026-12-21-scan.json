@@ -1,0 +1,39 @@
+{
+ "folder": "skills/case-chronology-builder",
+ "content_sha256": "48b7820ca3c536594a92e5e360516c1ec082716dcf22e0878a42dcf612291d2b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 616,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3736,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1883,
+   "kind": "text"
+  }
+ ]
+}

@@ -4,6 +4,11 @@ description: >
   控除証明書（生命保険料・地震保険料等）の画像を読み取り構造化データを返す。
   他のスキルから呼び出されるほか、直接ユーザーが呼び出すことも可能。
 ---
+
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Darts, 2026-12-19: added a tax-professional boundary section (SAFETY.md R23). Original: https://github.com/kazukinagata/shinkoku (MIT).
 
 # 控除証明書 画像読み取り

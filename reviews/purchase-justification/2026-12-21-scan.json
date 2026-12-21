@@ -1,0 +1,40 @@
+{
+ "folder": "skills/purchase-justification",
+ "content_sha256": "98b2fa04bb057679adc6aa6d3879f15bfb8094fc97abee0f4691ed513dc1daa3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1012,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6721,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2024,
+   "kind": "text"
+  }
+ ]
+}

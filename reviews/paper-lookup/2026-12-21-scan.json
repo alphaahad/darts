@@ -1,6 +1,6 @@
 {
  "folder": "skills/paper-lookup",
- "content_sha256": "44cd9a65f0af88d5f7474d29918e3f64c9b6baa8bebd052f7ada57ae660325fa",
+ "content_sha256": "b5d97a1c1cb8a22d12591e6ed857d62dc82c7dae302f3735edd82d15c4432702",
  "files": 27,
  "code_files": 5,
  "code_lines": 1446,
@@ -37,7 +37,7 @@
    "references/figshare.md:14"
   ],
   "api.openalex.org": [
-   "SKILL.md:219",
+   "SKILL.md:223",
    "references/openalex.md:8",
    "references/openalex.md:64",
    "references/openalex.md:93",
@@ -54,7 +54,7 @@
    "references/ror.md:20"
   ],
   "api.semanticscholar.org": [
-   "SKILL.md:156",
+   "SKILL.md:160",
    "references/semantic-scholar.md:8",
    "references/semantic-scholar.md:9",
    "references/semantic-scholar.md:66",
@@ -72,10 +72,10 @@
    "references/arxiv.md:136"
   ],
   "community.crossref.org": [
-   "SKILL.md:194"
+   "SKILL.md:198"
   ],
   "core.ac.uk": [
-   "SKILL.md:134",
+   "SKILL.md:138",
    "references/core.md:17",
    "references/core.md:130"
   ],
@@ -109,14 +109,14 @@
    "references/europepmc.md:232"
   ],
   "eutils.ncbi.nlm.nih.gov": [
-   "SKILL.md:212",
+   "SKILL.md:216",
    "references/pmc.md:10",
    "references/pmc.md:35",
    "references/pubmed.md:8",
    "references/pubmed.md:43"
   ],
   "export.arxiv.org": [
-   "SKILL.md:216",
+   "SKILL.md:220",
    "references/arxiv.md:10",
    "references/arxiv.md:20",
    "references/arxiv.md:59",
@@ -127,7 +127,7 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
+   "SKILL.md:17",
    "references/crossref.md:187",
    "source.json:25",
    "source.json:33"
@@ -144,7 +144,7 @@
    "references/arxiv.md:280"
   ],
   "openalex.org": [
-   "SKILL.md:136",
+   "SKILL.md:140",
    "references/openalex.md:13",
    "references/openalex.md:124",
    "references/openalex.md:139",
@@ -161,8 +161,8 @@
    "scripts/paginate.py:491"
   ],
   "ror.org": [
-   "SKILL.md:115",
-   "SKILL.md:115",
+   "SKILL.md:119",
+   "SKILL.md:119",
    "references/ror.md:4",
    "references/ror.md:29",
    "references/ror.md:30"
@@ -186,21 +186,21 @@
    "references/crossref.md:188"
   ],
   "www.ebi.ac.uk": [
-   "SKILL.md:89",
+   "SKILL.md:93",
    "references/biostudies.md:17",
    "references/biostudies.md:63",
    "references/biostudies.md:109",
    "references/biostudies.md:124"
   ],
   "www.ncbi.nlm.nih.gov": [
-   "SKILL.md:133",
+   "SKILL.md:137",
    "references/pmc.md:97",
    "references/pmc.md:114",
    "references/pmc.md:203",
    "references/pubmed.md:130"
   ],
   "www.semanticscholar.org": [
-   "SKILL.md:135",
+   "SKILL.md:139",
    "references/semantic-scholar.md:17"
   ],
   "www.w3.org": [
@@ -226,7 +226,7 @@
    "rule": "R13",
    "check": "credential-path",
    "file": "SKILL.md",
-   "line": 13,
+   "line": 17,
    "detail": ".env file: > Modified by Skilling, 2026-12-14: removed .env file reading instruction (R13) and unasked self-citation block (R24). Original: https://github.com/K",
    "hard": false
   },
@@ -234,7 +234,7 @@
    "rule": "R13",
    "check": "credential-path",
    "file": "SKILL.md",
-   "line": 140,
+   "line": 144,
    "detail": ".env file: **Loading keys:** Check the environment for the four named variables in the table above (`$NCBI_API_KEY`, `$CORE_API_KEY`, `$S2_API_KEY`, `$OPENALEX_",
    "hard": false
   },
@@ -242,7 +242,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 216,
+   "line": 220,
    "detail": "download piped to interpreter: curl -s \"https://export.arxiv.org/api/query?id_list=1706.03762\" | python3 scripts/arxiv_atom.py -",
    "hard": false
   },
@@ -250,7 +250,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 219,
+   "line": 223,
    "detail": "download piped to interpreter: curl -s \"https://api.openalex.org/works/doi:10.7717/peerj.4375\" | python3 scripts/openalex_abstract.py -",
    "hard": false
   },
@@ -298,7 +298,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 970,
+   "bytes": 1083,
    "kind": "text"
   },
   {
@@ -308,7 +308,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 25587,
+   "bytes": 25690,
    "kind": "text"
   },
   {
@@ -428,7 +428,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2910,
+   "bytes": 2949,
    "kind": "text"
   }
  ]

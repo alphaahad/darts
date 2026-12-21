@@ -1,0 +1,40 @@
+{
+ "folder": "skills/cowork-home-inventory",
+ "content_sha256": "6941ca9fddb1c1109fd9a8e1e602e6ae235a5bec52be6773abec097a67e247fb",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 798,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4402,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1985,
+   "kind": "text"
+  }
+ ]
+}

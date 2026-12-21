@@ -3,6 +3,10 @@ name: social-work-assessment-writeup
 description: "Structure a social work assessment from visit notes and agency information: what was seen and said, what it means for the person or child, strengths and risks set side by side, the views of those involved, and analysis that leads to a recommendation. Use when asked to write up my assessment, structure this child and family assessment, draft the analysis section or turn these visit notes into an assessment. Produces a structured write-up with evidence separated from analysis, a views section and a list of gaps."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Social Work Assessment Writeup Skill
 
 Assessments are criticised for being descriptive: pages of what happened and a recommendation that appears from nowhere. The analysis, the so what, is the hard part. This skill keeps evidence and analysis apart, makes each analytic claim point to its evidence, and shows what is still unknown.

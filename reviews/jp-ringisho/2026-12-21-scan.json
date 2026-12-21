@@ -1,0 +1,39 @@
+{
+ "folder": "skills/jp-ringisho",
+ "content_sha256": "1698f0a4d74ba471f75606ab9043f1b965b9a6258b17594e63ef80d118d14d8f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 719,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4241,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2122,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/investor-pitch-deck",
+ "content_sha256": "bcde01932d1800572259ff990b0a619c041b30ba26549df1d0f5489668acb149",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:26",
+   "source.json:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 727,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4031,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2021,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/gdpr-compliance",
+ "content_sha256": "5fe758461d52008288b9684da289f4401ed524e0df116fe16c81e0ed4bdffe5a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:26",
+   "source.json:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 603,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1061,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11443,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1944,
+   "kind": "text"
+  }
+ ]
+}

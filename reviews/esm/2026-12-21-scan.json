@@ -1,24 +1,24 @@
 {
  "folder": "skills/esm",
- "content_sha256": "b10570c325523eefb58e1389162fa400633fb0627da7b8b8e43bbf65dd807cf6",
+ "content_sha256": "e2dd8f8fc621340c4ddd2fd77f80e1709e51f318e101584fd77d0ad29a0c7f67",
  "files": 11,
  "code_files": 1,
  "code_lines": 106,
  "suggested_min_class": "C",
  "domains": {
   "biohub.ai": [
-   "SKILL.md:21",
-   "SKILL.md:144",
-   "SKILL.md:158",
+   "SKILL.md:25",
+   "SKILL.md:148",
+   "SKILL.md:162",
    "references/biohub-platform.md:31",
    "references/esm-c-api.md:89"
   ],
   "biohub.org": [
-   "SKILL.md:199"
+   "SKILL.md:203"
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
+   "SKILL.md:17",
    "references/biohub-platform.md:103",
    "references/biohub-platform.md:105",
    "references/biohub-platform.md:106"
@@ -49,7 +49,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 35,
+   "line": 39,
    "detail": "package install (check pinning): uv pip install --python .venv-esm/bin/python \"esm==3.4.1.post1\"",
    "hard": false
   }
@@ -57,7 +57,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 757,
+   "bytes": 858,
    "kind": "text"
   },
   {
@@ -67,7 +67,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 10518,
+   "bytes": 10719,
    "kind": "text"
   },
   {
@@ -107,7 +107,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2187,
+   "bytes": 2217,
    "kind": "text"
   }
  ]

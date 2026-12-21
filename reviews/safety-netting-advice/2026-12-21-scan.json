@@ -1,0 +1,39 @@
+{
+ "folder": "skills/safety-netting-advice",
+ "content_sha256": "4178d445d4d3c0a6a6f545ab6fb0886708da7703a49dde835f02ced6dae5ae00",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 612,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4155,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2046,
+   "kind": "text"
+  }
+ ]
+}

@@ -3,6 +3,10 @@ name: rehab-programme-design
 description: "Design a rehabilitation programme the patient will actually do — dosed and progressed against stated criteria, built around their week rather than an ideal one, and with the progression rule written down so it does not depend on being remembered. Use when asked to design a rehab programme, prescribe exercises, progress a rehabilitation plan, or when a patient is not doing their exercises. Produces the programme by phase, the dosage and progression criteria, the adherence design, the reassessment schedule, and the patient-facing version. A structuring framework for a licensed clinician; it prescribes nothing for any individual patient."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Rehabilitation Programme Design

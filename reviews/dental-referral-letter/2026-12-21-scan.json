@@ -1,0 +1,39 @@
+{
+ "folder": "skills/dental-referral-letter",
+ "content_sha256": "b7826e170553348aeeb0ebbba8dd74d5ef76daefe932cb156cdab34ac4c21f26",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 730,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5982,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2118,
+   "kind": "text"
+  }
+ ]
+}

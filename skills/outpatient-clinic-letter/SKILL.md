@@ -3,6 +3,10 @@ name: outpatient-clinic-letter
 description: "Write an outpatient clinic letter addressed to the patient and copied to the GP, from dictated or bulleted notes: diagnosis list, what was discussed, the plan, and exactly what the GP is being asked to do. Use when asked to write up this clinic appointment, draft a clinic letter to the GP, turn my dictation into a letter or write to the patient after clinic. Produces a structured clinic letter with an actions-for-GP box, a medicines changes table and a list of gaps."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Outpatient Clinic Letter Skill
 
 A clinic letter has two readers with different needs: the patient wants to know what was said, and the GP wants to know what changed and what they must do. Most letters serve neither quickly. This skill puts diagnoses, changes and requested actions at the top and writes the body to the patient in plain language.

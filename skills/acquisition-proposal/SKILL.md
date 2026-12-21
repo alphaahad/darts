@@ -3,6 +3,10 @@ name: acquisition-proposal
 description: "Write a proposal to acquire or to dispose of a collection item for a committee: what it is, how it fits the collecting policy, provenance and title as known, condition, costs of care, risks and a recommendation with the questions still open. Use when asked to write an acquisition proposal, make the case for accepting this donation, prepare a deaccession report or assess this offer against our collecting policy. Produces a committee paper, a provenance and title table, a costs of ownership estimate from supplied figures and a due-diligence list."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Acquisition Proposal Skill
 
 Museums accept things because someone kind offered them, and pay to store them for a century. A committee paper should make the fit with policy and the lifetime cost visible, and should be frank about gaps in provenance. This skill sets that out and treats title and legal questions as open until someone qualified closes them.

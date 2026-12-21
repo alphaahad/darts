@@ -1,6 +1,6 @@
 {
  "folder": "skills/instrument-data-to-allotrope",
- "content_sha256": "14b7138d19c07d879d8b2729e2e1decd2a181c7b0a97a40d6f42aefbd1b1e473",
+ "content_sha256": "6f0ae1fff5c1e682df7e5c6db4ddb92b5c992a957fd91dadde21c70cc55b5ea7",
  "files": 13,
  "code_files": 4,
  "code_lines": 2384,
@@ -8,13 +8,13 @@
  "domains": {
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:6",
+   "SKILL.md:10",
    "references/field_classification_guide.md:242",
    "references/field_classification_guide.md:502",
    "requirements.txt:1"
   ],
   "gitlab.com": [
-   "SKILL.md:111",
+   "SKILL.md:115",
    "references/asm_schema_overview.md:75",
    "references/asm_schema_overview.md:191",
    "scripts/validate_asm.py:17",
@@ -41,7 +41,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 39,
+   "line": 43,
    "detail": "package install (check pinning): # pip install -r requirements.txt",
    "hard": false
   },
@@ -49,7 +49,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 269,
+   "line": 273,
    "detail": "package install (check pinning): pip install -r requirements.txt",
    "hard": false
   },
@@ -113,7 +113,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1034,
+   "bytes": 1147,
    "kind": "text"
   },
   {
@@ -123,7 +123,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 11218,
+   "bytes": 11622,
    "kind": "text"
   },
   {
@@ -173,7 +173,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2292,
+   "bytes": 2347,
    "kind": "text"
   }
  ]

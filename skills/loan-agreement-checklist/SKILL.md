@@ -3,6 +3,10 @@ name: loan-agreement-checklist
 description: "Prepare the checklist and summary for an incoming or outgoing museum loan: what is being lent, dates, the conditions each side must meet, environment and security requirements as stated, transport, insurance or indemnity arrangements, and open items before signature. Use when asked to summarise this loan agreement, check what we must do for this loan, prepare the loan file or complete the facilities information for a lender. Produces a loan summary, an obligations checklist with owners and dates, a facilities information sheet from supplied facts and a list of open questions."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Loan Agreement Checklist Skill
 
 Loan agreements arrive as a lender's standard form with twenty conditions, and three of them will be hard for your building. Finding those early is the whole job. This skill lists every obligation against an owner and a date, sets your stated facilities against the lender's stated requirements, and leaves insurance and legal terms to the people who sign.

@@ -1,13 +1,13 @@
 {
  "folder": "skills/alphagenome",
- "content_sha256": "1b293e522fbb61e1e1151c7417e7a30edf78c238fa5b0ac5ca05d049a234d36d",
+ "content_sha256": "437f61a83824a975636d7d1f5b279183c750be9eebe80ced2cf4bd2de9a1882b",
  "files": 11,
  "code_files": 4,
  "code_lines": 1498,
  "suggested_min_class": "C",
  "domains": {
   "alphagenome.google": [
-   "SKILL.md:258",
+   "SKILL.md:262",
    "references/atlas.md:214",
    "references/atlas.md:231",
    "references/atlas.md:255"
@@ -16,7 +16,7 @@
    "references/atlas.md:275"
   ],
   "deepmind.google.com": [
-   "SKILL.md:51",
+   "SKILL.md:55",
    "references/atlas.md:230",
    "references/model-api.md:14",
    "scripts/_common.py:32",
@@ -30,7 +30,7 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:20",
+   "SKILL.md:24",
    "references/atlas.md:263",
    "references/atlas.md:269",
    "references/atlas.md:270"
@@ -44,7 +44,7 @@
    "scripts/_common.py:40"
   ],
   "www.alphagenomedocs.com": [
-   "SKILL.md:263",
+   "SKILL.md:267",
    "references/atlas.md:274",
    "references/interpretation.md:49",
    "references/interpretation.md:50",
@@ -57,7 +57,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 30,
+   "line": 34,
    "detail": "package install (check pinning): Both are reached through one `uv pip install \"alphagenome==0.9.0\"` and one API key.",
    "hard": false
   },
@@ -65,7 +65,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 50,
+   "line": 54,
    "detail": "package install (check pinning): uv pip install \"alphagenome==0.9.0\"           # PyPI; tested on Python 3.12 and 3.13, alphagenome 0.9.0",
    "hard": false
   },
@@ -89,7 +89,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1127,
+   "bytes": 1240,
    "kind": "text"
   },
   {
@@ -99,7 +99,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 16777,
+   "bytes": 17181,
    "kind": "text"
   },
   {
@@ -139,7 +139,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2262,
+   "bytes": 2300,
    "kind": "text"
   }
  ]

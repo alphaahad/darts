@@ -3,6 +3,10 @@ name: compounding-record
 description: "Write a compounding worksheet and record that reproduces the preparation exactly and survives inspection — formula, calculations shown, components with lot numbers, in-process checks, and the beyond-use date with its basis. Use when asked to document a compounded preparation, write a master formulation record, create a compounding worksheet, or prepare compounding documentation for inspection. Produces the master formula, the batch record, the component and lot table, in-process checks, labelling, and the beyond-use-date rationale. Documentation only; standards and stability data must come from current official references."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Darts, 2026-12-19: added a professional-review boundary (SAFETY.md R23). Original: https://github.com/mohitagw15856/pm-claude-skills/tree/37d4b5baaccd44d74752e57462ff67b2ae94b0ef/skills/compounding-record
 
 # Compounding Record

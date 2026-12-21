@@ -1,6 +1,6 @@
 {
  "folder": "skills/iso-standards-readiness",
- "content_sha256": "40e9a3364a967479307eb0684757f2fefc6126a17eb2d44d3ed9e1b85c3c379f",
+ "content_sha256": "32821b10f8bfbf75daeee2e91492a5ce1096c60d237c327eaa6d65235b8cf15b",
  "files": 35,
  "code_files": 10,
  "code_lines": 2332,
@@ -23,12 +23,12 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:14",
+   "SKILL.md:18",
    "source.json:26",
    "source.json:34"
   ],
   "global-aci.org": [
-   "SKILL.md:210",
+   "SKILL.md:214",
    "references/iso-17025.md:212",
    "references/source-ledger.md:264"
   ],
@@ -105,8 +105,8 @@
    "references/source-ledger.md:197"
   ],
   "www.iso.org": [
-   "SKILL.md:54",
-   "SKILL.md:57",
+   "SKILL.md:58",
+   "SKILL.md:61",
    "references/evidence-architecture.md:28",
    "references/iso-13485.md:10",
    "references/iso-13485.md:12"
@@ -124,7 +124,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 783,
+   "bytes": 896,
    "kind": "text"
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 17941,
+   "bytes": 17977,
    "kind": "text"
   },
   {
@@ -294,7 +294,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2471,
+   "bytes": 2521,
    "kind": "text"
   }
  ]

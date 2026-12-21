@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Pinned `matplotlib==3.9.2` and `pandas==2.2.3` in `uv pip install` command | SAFETY.md R11 | not yet |
 | 2026-12-14 | `LICENSE.md` | Copied verbatim from repository root at the pinned commit | CREDITS.md §4 | — |
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

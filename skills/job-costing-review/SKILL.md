@@ -3,6 +3,10 @@ name: job-costing-review
 description: "Compare what a job was quoted at with what it actually cost: hours, materials, travel and extras, the margin achieved, why it differed, and what to change in future quotes. Use when asked to review this job's profit, work out why I lost money on this job, compare my quote with actual costs or improve my pricing from past jobs. Produces a quoted-against-actual table, a margin calculation, a variance explanation and pricing rules to adjust."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Job Costing Review Skill
 
 Small firms quote by feel and never look back, so the same underpriced job is quoted again next month. Ten minutes comparing quote with actual after each job is the cheapest business training available. This skill does the arithmetic from your figures and turns the difference into a rule for the next quote.

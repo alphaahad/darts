@@ -18,3 +18,4 @@ Each changed file also starts with a notice like:
 ```
 Modified by Skilling, 2026-12-13: <short description>. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/bio-research/skills/nextflow-development
 ```
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

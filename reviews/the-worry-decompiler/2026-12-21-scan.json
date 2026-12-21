@@ -1,0 +1,40 @@
+{
+ "folder": "skills/the-worry-decompiler",
+ "content_sha256": "c27e32bcaf20b19e095c1b4633104c619e8efb8dbebedc1d738d2f84d7e1be64",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 812,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5140,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1900,
+   "kind": "text"
+  }
+ ]
+}

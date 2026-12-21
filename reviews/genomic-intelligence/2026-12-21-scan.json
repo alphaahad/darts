@@ -1,35 +1,35 @@
 {
  "folder": "skills/genomic-intelligence",
- "content_sha256": "a88149f2caced736f9570c7920a9c326ff69709757705a50037939816d989c80",
+ "content_sha256": "44d11091153ca25cf36bd36ae8511ea14700d9cced7458ef7395909966a1e21e",
  "files": 9,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "api.genomicintelligence.ai": [
-   "SKILL.md:32",
-   "SKILL.md:66",
-   "SKILL.md:82",
-   "SKILL.md:217",
+   "SKILL.md:36",
+   "SKILL.md:70",
+   "SKILL.md:86",
+   "SKILL.md:221",
    "references/api-and-auth.md:5"
   ],
   "docs.genomicintelligence.ai": [
-   "SKILL.md:31",
-   "SKILL.md:76",
+   "SKILL.md:35",
+   "SKILL.md:80",
    "references/api-and-auth.md:13",
    "references/api-and-auth.md:150",
    "references/review.md:13"
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:19",
+   "SKILL.md:23",
    "references/api-and-auth.md:1",
    "source.json:24",
    "source.json:36"
   ],
   "mcp.genomicintelligence.ai": [
-   "SKILL.md:33",
-   "SKILL.md:56",
+   "SKILL.md:37",
+   "SKILL.md:60",
    "references/mcp.md:3",
    "references/review.md:24"
   ],
@@ -58,7 +58,7 @@
    "rule": "R13",
    "check": "credential-path",
    "file": "SKILL.md",
-   "line": 19,
+   "line": 23,
    "detail": ".env file: > Modified by Skilling, 2026-12-14: removed .env / python-dotenv credential guidance so GI_API_KEY is read only from the environment (SAFETY.md R13),",
    "hard": false
   },
@@ -74,7 +74,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1129,
+   "bytes": 1223,
    "kind": "text"
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 25721,
+   "bytes": 25708,
    "kind": "text"
   },
   {
@@ -114,7 +114,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2657,
+   "bytes": 2701,
    "kind": "text"
   }
  ]

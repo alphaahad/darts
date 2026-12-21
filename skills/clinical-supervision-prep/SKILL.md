@@ -3,6 +3,10 @@ name: clinical-supervision-prep
 description: "Prepare a therapist or counsellor for a supervision session: choose which clients to bring, frame a clear question for each, summarise only what the supervisor needs, and note the practitioner's own reactions worth exploring. Use when asked to prepare for supervision, help me decide what to take to my supervisor, structure a case presentation for supervision or get my thoughts in order before Thursday. Produces a supervision agenda, a one-page case brief per client and a record template for what was agreed."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Clinical Supervision Prep Skill
 
 Supervision hours are scarce and easily spent retelling a case from the beginning. The question is what makes it useful: what am I stuck on, and what do I want from my supervisor? This skill forces that question for each client and trims the story to what serves it.

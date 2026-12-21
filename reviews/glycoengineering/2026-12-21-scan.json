@@ -1,6 +1,6 @@
 {
  "folder": "skills/glycoengineering",
- "content_sha256": "1e4dfb3519fcabb6d9c271337ff69899e095724cea882a533024e4fcd78b630c",
+ "content_sha256": "83117af46a0e0adb6db822b3dea0dfc2f81ee45a3570333916d500132ca5be05",
  "files": 8,
  "code_files": 2,
  "code_lines": 190,
@@ -16,17 +16,17 @@
    "references/glycan_databases.md:96"
   ],
   "doi.org": [
-   "SKILL.md:44",
-   "SKILL.md:132"
+   "SKILL.md:48",
+   "SKILL.md:136"
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:12",
+   "SKILL.md:16",
    "source.json:24",
    "source.json:36"
   ],
   "gitlab.mpcdf.mpg.de": [
-   "SKILL.md:129",
+   "SKILL.md:133",
    "references/glycoshield.md:4",
    "references/glycoshield.md:14",
    "references/glycoshield.md:127",
@@ -45,10 +45,10 @@
    "references/glycoshield.md:88"
   ],
   "pubmed.ncbi.nlm.nih.gov": [
-   "SKILL.md:163",
-   "SKILL.md:165",
-   "SKILL.md:166",
-   "SKILL.md:173",
+   "SKILL.md:167",
+   "SKILL.md:169",
+   "SKILL.md:170",
+   "SKILL.md:177",
    "references/glycan_databases.md:99"
   ],
   "purl.jp": [
@@ -61,11 +61,11 @@
    "scripts/glytoucan_lookup.py:24"
   ],
   "services.healthtech.dtu.dk": [
-   "SKILL.md:121",
-   "SKILL.md:122"
+   "SKILL.md:125",
+   "SKILL.md:126"
   ],
   "support.proteinmetrics.com": [
-   "SKILL.md:180"
+   "SKILL.md:184"
   ],
   "ts.glytoucan.org": [
    "references/glycan_databases.md:31",
@@ -108,7 +108,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 947,
+   "bytes": 1042,
    "kind": "text"
   },
   {
@@ -118,7 +118,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 12785,
+   "bytes": 12999,
    "kind": "text"
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2478,
+   "bytes": 2521,
    "kind": "text"
   }
  ]

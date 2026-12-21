@@ -3,6 +3,10 @@ name: safety-netting-advice
 description: "Write safety-netting advice for a patient going home with an uncertain or evolving problem, from the clinician's own list of what to watch for: what to expect, the specific changes that mean come back, how fast, and where to go. Use when asked to write safety-netting advice, give me worsening advice for this patient, draft a what-to-look-out-for leaflet or document my safety-netting. Produces patient wording, a matching record entry and a check that each warning sign has an action and a timescale."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Safety Netting Advice Skill
 
 Come back if it gets worse is not safety-netting, because the patient does not know what worse looks like. Useful advice names the specific changes, how quickly to act on each, and where to go. This skill writes the clinician's own warning signs as plain instructions and a record entry that says the same thing.

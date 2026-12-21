@@ -3,6 +3,10 @@ name: doctor-on-call-handover
 description: "Build a doctor's on-call or end-of-shift handover list from scribbled notes: sickest first, each patient with the situation, what is outstanding, who must do it by when, and what should trigger a call. Use when asked to write my handover, sort this on-call list, prepare the night handover for the ward or make a jobs list for the next doctor. Produces a prioritised handover list, an outstanding-jobs table with times and a list of patients whose escalation plan is unclear."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Doctor On Call Handover Skill
 
 Handover fails on the jobs nobody owned and the patient nobody flagged. A list in bed order hides both. This skill orders by concern, makes every outstanding job carry a time and a trigger, and shows where the escalation plan has not been decided.

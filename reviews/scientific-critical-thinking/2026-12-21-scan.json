@@ -1,0 +1,156 @@
+{
+ "folder": "skills/scientific-critical-thinking",
+ "content_sha256": "dbe018e79a47e9b0e06b3e92e60fe64257af4e25755b1b61f599d441efaddea3",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "amstar.ca": [
+   "references/review_sources.md:15"
+  ],
+  "arriveguidelines.org": [
+   "references/review_sources.md:49"
+  ],
+  "arxiv.org": [
+   "SKILL.md:234",
+   "SKILL.md:236"
+  ],
+  "book.gradepro.org": [
+   "references/review_sources.md:25",
+   "references/review_sources.md:26",
+   "references/review_sources.md:27"
+  ],
+  "casp-uk.net": [
+   "references/review_sources.md:18"
+  ],
+  "doi.org": [
+   "SKILL.md:232"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:237"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:27",
+   "source.json:35"
+  ],
+  "link.springer.com": [
+   "references/review_sources.md:40"
+  ],
+  "miguelhernan.org": [
+   "references/review_sources.md:43"
+  ],
+  "ohri.ca": [
+   "references/review_sources.md:17"
+  ],
+  "openrouter.ai": [
+   "SKILL.md:82"
+  ],
+  "pedro.org.au": [
+   "references/review_sources.md:16"
+  ],
+  "www.amstat.org": [
+   "references/review_sources.md:37"
+  ],
+  "www.bristol.ac.uk": [
+   "references/review_sources.md:14"
+  ],
+  "www.care-statement.org": [
+   "references/review_sources.md:24"
+  ],
+  "www.cochrane.org": [
+   "SKILL.md:143",
+   "references/review_sources.md:12",
+   "references/review_sources.md:28",
+   "references/review_sources.md:46"
+  ],
+  "www.consort-spirit.org": [
+   "references/review_sources.md:19",
+   "references/review_sources.md:19"
+  ],
+  "www.equator-network.org": [
+   "references/review_sources.md:22",
+   "references/review_sources.md:23"
+  ],
+  "www.fda.gov": [
+   "references/review_sources.md:52"
+  ],
+  "www.prisma-statement.org": [
+   "references/review_sources.md:21"
+  ],
+  "www.riskofbias.info": [
+   "references/review_sources.md:13"
+  ],
+  "www.strobe-statement.org": [
+   "references/review_sources.md:20"
+  ],
+  "www.wma.net": [
+   "references/review_sources.md:55"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 630,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13550,
+   "kind": "text"
+  },
+  {
+   "file": "references/common_biases.md",
+   "bytes": 12368,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_capabilities.md",
+   "bytes": 16975,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence_hierarchy.md",
+   "bytes": 17435,
+   "kind": "text"
+  },
+  {
+   "file": "references/experimental_design.md",
+   "bytes": 18227,
+   "kind": "text"
+  },
+  {
+   "file": "references/logical_fallacies.md",
+   "bytes": 18659,
+   "kind": "text"
+  },
+  {
+   "file": "references/review_sources.md",
+   "bytes": 7557,
+   "kind": "text"
+  },
+  {
+   "file": "references/scientific_method.md",
+   "bytes": 7641,
+   "kind": "text"
+  },
+  {
+   "file": "references/statistical_pitfalls.md",
+   "bytes": 21151,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2250,
+   "kind": "text"
+  }
+ ]
+}

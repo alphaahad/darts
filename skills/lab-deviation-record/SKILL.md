@@ -3,6 +3,10 @@ name: lab-deviation-record
 description: "Document a deviation, out-of-specification result or unexpected event in a lab or facility: what happened against what should have happened, immediate containment, impact assessment on samples and data, cause analysis and proposed actions for the quality lead. Use when asked to write up this deviation, document an out-of-spec result, record the freezer excursion or prepare a deviation report for QA. Produces a deviation record, an impact table and a cause and action proposal."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Lab Deviation Record Skill
 
 A deviation record answers three questions for someone who was not there: what happened, what is affected, and can the affected work still be trusted? Records written defensively answer none of them. This skill separates the event from its impact and cause, and presents the impact assessment in a form the quality lead can decide on.

@@ -1,6 +1,6 @@
 {
  "folder": "skills/omero-integration",
- "content_sha256": "a637941d20fd01c2a184de2de909c2c2b8d2ae25831fd8a85f1a0d8d8d7ecc2d",
+ "content_sha256": "3a97431a3841de1a11e08573e6075be3efbb9ce75c59c030e68297ae01d22d43",
  "files": 18,
  "code_files": 5,
  "code_lines": 1911,
@@ -12,13 +12,13 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:37",
+   "SKILL.md:41",
    "references/sources.md:37",
    "references/sources.md:38",
    "references/sources.md:39"
   ],
   "omero.readthedocs.io": [
-   "SKILL.md:153",
+   "SKILL.md:157",
    "references/sources.md:27",
    "references/sources.md:60",
    "references/sources.md:66",
@@ -46,7 +46,7 @@
    "rule": "R13",
    "check": "credential-path",
    "file": "SKILL.md",
-   "line": 75,
+   "line": 79,
    "detail": ".env file: Never search parent directories or load `.env` files.",
    "hard": false
   },
@@ -54,7 +54,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 120,
+   "line": 124,
    "detail": "package install (check pinning): uv pip install \"/absolute/path/to/zeroc_ice-3.6.5-<matching-tags>.whl\"",
    "hard": false
   },
@@ -62,7 +62,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 121,
+   "line": 125,
    "detail": "package install (check pinning): uv pip install \"omero-py==5.22.1\"",
    "hard": false
   },
@@ -126,7 +126,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 933,
+   "bytes": 1046,
    "kind": "text"
   },
   {
@@ -136,7 +136,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 10645,
+   "bytes": 10812,
    "kind": "text"
   },
   {
@@ -211,7 +211,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2428,
+   "bytes": 2472,
    "kind": "text"
   }
  ]

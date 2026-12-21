@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.alphaahad/darts",
+  "description": "Free, safety-reviewed AI agent skills from Darts (darts.surf): search by task or filter by market, risk class, licence and network use; fetch pinned SKILL.md files, file manifests and zip downloads.",
+  "version": "3.0.0",
+  "repository": {
+    "url": "https://github.com/alphaahad/darts",
+    "source": "github"
+  },
+  "websiteUrl": "https://darts.surf",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://darts.surf/api/mcp"
+    }
+  ]
+}

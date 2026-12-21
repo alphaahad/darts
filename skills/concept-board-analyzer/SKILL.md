@@ -4,6 +4,10 @@ description: 分析概念板块（同花顺/东方财富）的实时/历史表�
 license: Apache-2.0
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Darts, 2026-12-19: removed references to an external data toolkit and added a professional-advice note. Original: https://github.com/yuping322/finskills/tree/dcce68f4bfae8f8f41af61383b7ea0fb2d63a2a5/China-market/concept-board-analyzer
 
 # 概念板块分析器

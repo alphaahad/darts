@@ -1,0 +1,39 @@
+{
+ "folder": "skills/research-protocol",
+ "content_sha256": "80810e0f3619b6cceabe67bd3931d251677beccf4500dbaf149f1f4c24d4b0b3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 725,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4282,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2186,
+   "kind": "text"
+  }
+ ]
+}

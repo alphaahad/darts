@@ -1,0 +1,39 @@
+{
+ "folder": "skills/investing-policy-statement",
+ "content_sha256": "8599ca9a4611223b638fdfd8a8c9a1c88216b0be8c86387eda433a858438bae2",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 734,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4252,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2033,
+   "kind": "text"
+  }
+ ]
+}

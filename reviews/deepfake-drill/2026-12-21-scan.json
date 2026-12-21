@@ -1,0 +1,39 @@
+{
+ "folder": "skills/deepfake-drill",
+ "content_sha256": "b0db8eb9c318e6cb0d2e1cd186b491de347c7e52ffceb47e5130e7c7e6d49bc1",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 722,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6450,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2007,
+   "kind": "text"
+  }
+ ]
+}

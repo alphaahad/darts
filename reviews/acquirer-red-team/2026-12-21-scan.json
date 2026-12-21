@@ -1,0 +1,44 @@
+{
+ "folder": "skills/acquirer-red-team",
+ "content_sha256": "fcf65bbd7da5bb8647eb4d3dc7ee1ee222051c98808a5b7ed58f8d7c19f567c2",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 725,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5332,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 4655,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1978,
+   "kind": "text"
+  }
+ ]
+}

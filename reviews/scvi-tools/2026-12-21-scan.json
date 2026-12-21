@@ -1,6 +1,6 @@
 {
  "folder": "skills/scvi-tools",
- "content_sha256": "5b9579d86a30637797c365787a8292f9d04eeeb7613828b2ad962dc03de4dcbc",
+ "content_sha256": "ad929e8a9e0a2ddac29bef92bbeeaf9b6822900ab2ebedb5e0e8c55864d426fc",
  "files": 24,
  "code_files": 8,
  "code_lines": 2467,
@@ -13,8 +13,8 @@
    "references/troubleshooting.md:413"
   ],
   "docs.scvi-tools.org": [
-   "SKILL.md:154",
-   "SKILL.md:155",
+   "SKILL.md:158",
+   "SKILL.md:159",
    "references/spatial_deconvolution.md:438",
    "references/troubleshooting.md:411",
    "references/troubleshooting.md:414"
@@ -28,13 +28,13 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:6",
-   "SKILL.md:157",
+   "SKILL.md:10",
+   "SKILL.md:161",
    "references/environment_setup.md:3",
    "references/troubleshooting.md:412"
   ],
   "huggingface.co": [
-   "SKILL.md:156",
+   "SKILL.md:160",
    "references/label_transfer.md:159"
   ],
   "www.apache.org": [
@@ -232,7 +232,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 996,
+   "bytes": 1109,
    "kind": "text"
   },
   {
@@ -242,7 +242,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 7926,
+   "bytes": 8330,
    "kind": "text"
   },
   {
@@ -347,7 +347,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2196,
+   "bytes": 2233,
    "kind": "text"
   }
  ]

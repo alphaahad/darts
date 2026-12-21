@@ -1,7 +1,7 @@
 {
  "folder": "skills/13c-metabolic-flux",
- "content_sha256": "a9e127eb154a36a70ecb62594aa6e75cb527ba6c860b023e2f220a75346a702a",
- "files": 18,
+ "content_sha256": "ba1d6e27b36373f578e3ae67f392ccc9d6567859d0f2377512cc54a7ed6d3628",
+ "files": 19,
  "code_files": 3,
  "code_lines": 692,
  "suggested_min_class": "C",
@@ -11,18 +11,18 @@
    "references/inference.md:143"
   ],
   "doi.org": [
-   "SKILL.md:214",
-   "SKILL.md:215"
+   "SKILL.md:218",
+   "SKILL.md:219"
   ],
   "fumiomatsuda.github.io": [
-   "SKILL.md:213"
+   "SKILL.md:217"
   ],
   "github.com": [
-   "SKILL.md:213",
+   "CHANGES.md:4",
+   "SKILL.md:217",
    "assets/requirements.txt:1",
    "references/inference.md:128",
-   "source.json:24",
-   "source.json:32"
+   "source.json:24"
   ]
  },
  "hard_failures": 0,
@@ -31,12 +31,17 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 55,
+   "line": 59,
    "detail": "package install (check pinning): uv pip install --python .venv-mfa/bin/python -r \"$SKILL_DIR/assets/requirements.txt\"",
    "hard": false
   }
  ],
  "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 610,
+   "kind": "text"
+  },
   {
    "file": "LICENSE.md",
    "bytes": 1068,
@@ -44,7 +49,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 12711,
+   "bytes": 13115,
    "kind": "text"
   },
   {
@@ -124,7 +129,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2218,
+   "bytes": 2263,
    "kind": "text"
   }
  ]

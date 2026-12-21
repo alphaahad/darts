@@ -1,0 +1,28 @@
+<div class="wrap prose-page">
+<h1>Proof sheet</h1>
+<p class="lead">The evidence behind Darts: how skills are reviewed, how many made it, how many were rejected, and how every download is verified.</p>
+
+<h2>Registry at a glance</h2>
+<dl class="dl">
+$numbers
+</dl>
+
+<h2>The review standard</h2>
+<ol>
+  <li><strong>Pinned intake.</strong> Every skill is copied from an exact upstream commit and hashed.</li>
+  <li><strong>Automated scan.</strong> Hidden instructions, dangerous code patterns, credential access, network endpoints and oversized files are checked before a human reads anything.</li>
+  <li><strong>Full manual review.</strong> A reviewer reads every file, assigns a risk class (A instructions only, B local code, C goes online) and writes down what the skill is allowed to do.</li>
+  <li><strong>Sandbox test.</strong> Class B and C skills run in a sealed container with no network, canary credential files and full syscall tracing. Any canary read or undeclared action is a rejection.</li>
+  <li><strong>Second review.</strong> Class B and C skills get an independent second read before they can be approved.</li>
+  <li><strong>Named human sign-off.</strong> An AI may help with the reading; a named human maintainer signs off every approval and is accountable for it.</li>
+</ol>
+<p>Rejection reasons stay public in the <a href="$repo/tree/main/reviews/rejected" rel="noopener">review records</a>.</p>
+
+<h2>Sandbox results</h2>
+<p>$sandbox_note</p>
+
+<h2>Hashes, downloads and signing</h2>
+<p>Every skill record carries a SHA-256 hash of its reviewed files. The zip downloads on this site contain exactly those reviewed files plus a generated credit sheet.</p>
+$signing_note
+<p>Full rules: <a href="${root}safety/">Safety Standard</a> and <a href="$repo/blob/main/CREDITS.md" rel="noopener">Credits policy</a>.</p>
+</div>

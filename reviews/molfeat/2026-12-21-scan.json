@@ -1,6 +1,6 @@
 {
  "folder": "skills/molfeat",
- "content_sha256": "4c67dfaf0d426fd0f7a674206ab909c9720a5ae7e209d7500463bc5e9628b0b5",
+ "content_sha256": "06797fb9c8003de62a5ff0b36f6ef3ccd9cbfbac5791169fee799d97e6717db1",
  "files": 8,
  "code_files": 0,
  "code_lines": 0,
@@ -11,16 +11,16 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:14",
-   "SKILL.md:27",
-   "SKILL.md:162",
-   "SKILL.md:164"
+   "SKILL.md:18",
+   "SKILL.md:31",
+   "SKILL.md:166",
+   "SKILL.md:168"
   ],
   "huggingface.co": [
    "references/available_featurizers.md:76"
   ],
   "pypi.org": [
-   "SKILL.md:163"
+   "SKILL.md:167"
   ]
  },
  "hard_failures": 0,
@@ -29,7 +29,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 38,
+   "line": 42,
    "detail": "package install (check pinning): uv pip install --python .venv-molfeat/bin/python \"molfeat==1.0.0\"",
    "hard": false
   },
@@ -45,7 +45,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 913,
+   "bytes": 1026,
    "kind": "text"
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 8911,
+   "bytes": 9149,
    "kind": "text"
   },
   {
@@ -80,7 +80,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2188,
+   "bytes": 2222,
    "kind": "text"
   }
  ]

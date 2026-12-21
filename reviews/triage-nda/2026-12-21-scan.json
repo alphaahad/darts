@@ -1,12 +1,13 @@
 {
  "folder": "skills/triage-nda",
- "content_sha256": "924f0563c5b12e162c43920396ce41d1b5bb715df80164846e935a007ab5b7ce",
- "files": 3,
+ "content_sha256": "8a263ecae6cd82418e9faccb73305be9f32666894f16e08ae92046aa18fbf571",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:22",
    "source.json:30"
   ],
@@ -19,18 +20,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 606,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 11819,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 14845,
+   "bytes": 14987,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 1986,
+   "bytes": 2023,
    "kind": "text"
   }
  ]

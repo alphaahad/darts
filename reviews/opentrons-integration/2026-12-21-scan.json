@@ -1,13 +1,13 @@
 {
  "folder": "skills/opentrons-integration",
- "content_sha256": "ea8b33c2a98d4a3a1a0d43770f0f2d4dc18e2aa652fd82403ff86059596237a7",
+ "content_sha256": "cf400dc96f87eb39fb1fc7c1f50f5f6a329f5f9e1e1c79496d909dda3c755a91",
  "files": 19,
  "code_files": 6,
  "code_lines": 592,
  "suggested_min_class": "C",
  "domains": {
   "docs.opentrons.com": [
-   "SKILL.md:256",
+   "SKILL.md:260",
    "references/api_reference.md:5",
    "references/api_reference.md:53",
    "references/api_reference.md:75",
@@ -15,7 +15,7 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
+   "SKILL.md:17",
    "references/sources.md:139",
    "references/sources.md:141",
    "references/sources.md:143"
@@ -38,7 +38,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 116,
+   "line": 120,
    "detail": "package install (check pinning): uv pip install --python .venv-opentrons/bin/python -r skills/opentrons-integration/requirements-flex.txt",
    "hard": false
   },
@@ -54,7 +54,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 941,
+   "bytes": 1054,
    "kind": "text"
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 14816,
+   "bytes": 14881,
    "kind": "text"
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2339,
+   "bytes": 2387,
    "kind": "text"
   }
  ]

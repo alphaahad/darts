@@ -1,0 +1,40 @@
+{
+ "folder": "skills/prescription-cost-navigator",
+ "content_sha256": "a59c61a240b6419ea19d2f46548dc574d0211fc9277bc9ed399e0bfb424be35c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 826,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6742,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1971,
+   "kind": "text"
+  }
+ ]
+}

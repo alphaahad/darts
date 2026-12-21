@@ -1,0 +1,39 @@
+{
+ "folder": "skills/therapy-treatment-plan",
+ "content_sha256": "c06bc8a5ecf2520d0470e8c3f3570f67e4a2b32f5c8c46c0f76603905eca3dd5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 614,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4068,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1949,
+   "kind": "text"
+  }
+ ]
+}

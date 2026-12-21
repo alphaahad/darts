@@ -1,0 +1,39 @@
+{
+ "folder": "skills/social-work-assessment-writeup",
+ "content_sha256": "aef787ae0406f3b5ab77ea2d21f552b9686ac40850b8f688624fa4beda1a7916",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 630,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4059,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2131,
+   "kind": "text"
+  }
+ ]
+}

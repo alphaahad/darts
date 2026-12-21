@@ -3,6 +3,9 @@
 Remote Streamable HTTP MCP server (JSON-RPC 2.0) for Darts (https://darts.surf).
 Exposes find_dart, get_dart and list_fields as tools, plus MCP resources for
 every approved skill (its SKILL.md and any other text file it ships with).
+find_dart supports free-text queries and structured filters (market, role,
+risk class, licence, network capability). Only aggregate client name+version
+is logged, never per-user identity.
 Stateless: no SSE stream, no session state. Standard library only.
 """
 from __future__ import annotations
@@ -28,7 +31,7 @@ MAX_QUERY = 500
 MAX_RESOURCE_BYTES = 100 * 1024
 PROTOCOL_VERSION = "2025-06-18"
 SUPPORTED_PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
-SERVER_INFO = {"name": "darts-mcp", "version": "1.1.0"}
+SERVER_INFO = {"name": "darts-mcp", "version": "3.0.0"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,79}$")
 REPO_RAW = "https://raw.githubusercontent.com/alphaahad/darts/main"
 SKILLS_DIR = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "skills"))
@@ -238,6 +241,21 @@ def _text_error(message: str) -> dict:
     return {"isError": True, "content": [{"type": "text", "text": message}]}
 
 
+_CLIENT_TOKEN_RE = re.compile(r"[^A-Za-z0-9 ._@/+:-]")
+
+
+def _log_client_info(params: dict) -> None:
+    """Log aggregate client name+version only (no IP, no identity)."""
+    info = params.get("clientInfo")
+    if not isinstance(info, dict):
+        return
+    name = _CLIENT_TOKEN_RE.sub("", str(info.get("name") or ""))[:64].strip()
+    version = _CLIENT_TOKEN_RE.sub("", str(info.get("version") or ""))[:32].strip()
+    if not name:
+        return
+    print(json.dumps({"event": "mcp_client_info", "client": name, "version": version}), flush=True)
+
+
 def _match(item: dict) -> dict:
     sid = item.get("id")
     return {
@@ -246,21 +264,78 @@ def _match(item: dict) -> dict:
         "description": item.get("d") or item.get("description"),
         "field": f"{item.get('m', '')} / {item.get('r', '')}".strip(" /"),
         "risk_class": item.get("k") or item.get("c") or item.get("risk_class") or "A",
+        "licence": item.get("l") or "",
+        "author": item.get("a") or "",
+        "source_url": item.get("u") or "",
         "url": f"https://darts.surf/skills/{sid}/",
     }
 
 
+def _matches_filters(item: dict, filters: dict) -> bool:
+    if "market" in filters:
+        want = filters["market"].lower()
+        if want not in (str(item.get("m") or "").lower(), str(item.get("mi") or "").lower()):
+            return False
+    if "role" in filters:
+        want = filters["role"].lower()
+        if want not in (str(item.get("r") or "").lower(), str(item.get("ri") or "").lower()):
+            return False
+    if "risk_class" in filters:
+        if str(item.get("k") or "A").upper() != filters["risk_class"]:
+            return False
+    if "licence" in filters:
+        if str(item.get("l") or "").strip().lower() != filters["licence"]:
+            return False
+    if "network" in filters:
+        if bool(item.get("nw")) != filters["network"]:
+            return False
+    return True
+
+
+def _parse_filters(args: dict) -> tuple[dict | None, str | None]:
+    filters: dict = {}
+    for key in ("market", "role", "licence"):
+        if key in args and args[key] is not None:
+            value = args[key]
+            if not isinstance(value, str):
+                return None, f"Invalid '{key}': must be a string."
+            value = value.strip()
+            if len(value) > 120:
+                return None, f"Invalid '{key}': too long (max 120 characters)."
+            if value:
+                filters[key] = value.lower() if key != "licence" else value
+    risk = args.get("risk_class", args.get("class"))
+    if risk is not None:
+        if not isinstance(risk, str) or risk.strip().upper() not in ("A", "B", "C"):
+            return None, "Invalid 'risk_class': must be one of A, B, C."
+        filters["risk_class"] = risk.strip().upper()
+    if args.get("network") is not None:
+        if not isinstance(args["network"], bool):
+            return None, "Invalid 'network': must be true or false."
+        filters["network"] = args["network"]
+    return filters, None
+
+
 def _tool_find_dart(args: dict) -> dict:
     query = args.get("query")
-    if not isinstance(query, str) or not query.strip():
-        return _text_error("Missing required 'query' string.")
-    query = query.strip()[:MAX_QUERY]
+    if query is not None and not isinstance(query, str):
+        return _text_error("Invalid 'query': must be a string.")
+    query = (query or "").strip()[:MAX_QUERY]
+
+    filters, problem = _parse_filters(args)
+    if problem:
+        return _text_error(problem)
+    if not query and not filters:
+        return _text_error("Missing required 'query' string (or give at least one filter: market, role, risk_class, licence, network).")
 
     limit = args.get("limit", 5)
     if isinstance(limit, bool) or not isinstance(limit, int) or not 1 <= limit <= 10:
         return _text_error("Invalid 'limit': must be an integer between 1 and 10.")
 
-    ranked = _search_skills(_load_index(), query)
+    items = _load_index()
+    ranked = _search_skills(items, query) if query else items
+    if filters:
+        ranked = [item for item in ranked if _matches_filters(item, filters)]
     matches = [_match(item) for item in ranked[:limit]]
     return {"content": [{"type": "text", "text": json.dumps({"matches": matches}, indent=2)}]}
 
@@ -375,14 +450,18 @@ def _tool_read_resource(params: dict) -> dict:
 TOOLS = [
     {
         "name": "find_dart",
-        "description": "Search Darts' safety-reviewed AI skills by natural-language task or keyword.",
+        "description": "Search Darts' safety-reviewed AI skills by natural-language task or keyword, optionally filtered by market, role, risk class, licence or network access.",
         "inputSchema": {
             "type": "object",
             "properties": {
-                "query": {"type": "string", "description": "Task description or keywords (e.g. 'sprint reports from jira'), max 500 characters."},
+                "query": {"type": "string", "description": "Task description or keywords (e.g. 'sprint reports from jira'), max 500 characters. Optional when a filter is given."},
+                "market": {"type": "string", "description": "Filter by market name or id (e.g. 'Software Engineering' or 'engineering')."},
+                "role": {"type": "string", "description": "Filter by role name or id (e.g. 'Code Review & Quality')."},
+                "risk_class": {"type": "string", "enum": ["A", "B", "C"], "description": "Filter by risk class: A instructions only, B runs local code, C goes online."},
+                "licence": {"type": "string", "description": "Filter by licence (case-insensitive, e.g. 'MIT')."},
+                "network": {"type": "boolean", "description": "true: only skills declared to use network; false: only skills declared to use none."},
                 "limit": {"type": "integer", "description": "Max results (1-10, default 5)."},
             },
-            "required": ["query"],
         },
     },
     {
@@ -536,6 +615,7 @@ class handler(BaseHTTPRequestHandler):
 
     def _dispatch(self, rid, method: str, params: dict) -> None:
         if method == "initialize":
+            _log_client_info(params)
             requested = params.get("protocolVersion")
             version = requested if requested in SUPPORTED_PROTOCOL_VERSIONS else PROTOCOL_VERSION
             self._send(200, {

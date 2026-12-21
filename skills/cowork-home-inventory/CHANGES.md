@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Added one Rule line: documentation support, not insurance advice or an appraisal; confirm coverage and valuations with the insurer or a licensed agent/adjuster | SAFETY.md R23: regulated insurance market needs boundary wording | Not yet |
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

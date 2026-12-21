@@ -1,0 +1,14 @@
+<div class="wrap prose-page">
+<p class="small"><a href="${root}clients/">&larr; All clients</a></p>
+<h1>$name</h1>
+<p class="lead">$summary</p>
+<h2>MCP configuration &mdash; <code>$config_title</code></h2>
+<pre><code>$config</code></pre>
+<h2>Installing a skill folder</h2>
+<p>$skills</p>
+<h2>Verify what you install</h2>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/alphaahad/darts/main/cli/darts.py -o darts
+python darts install &lt;skill-id&gt; --dir &lt;your folder&gt;
+python darts verify &lt;folder&gt;</code></pre>
+<p class="small">The CLI checks the skill's RSA signature and content hash against the published registry before copying anything. Full API docs: <a href="${root}developers/">/developers/</a>.</p>
+</div>

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/expense-audit",
+ "content_sha256": "59b45a6e6b230a4e27791a39e8889282cd2dd3bca109ba8bb5622cf63f8b427b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 721,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3561,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2061,
+   "kind": "text"
+  }
+ ]
+}

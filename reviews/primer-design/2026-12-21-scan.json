@@ -1,6 +1,6 @@
 {
  "folder": "skills/primer-design",
- "content_sha256": "199101849557f5df622e145c1be4331e3353dde11e78910841819931b2120d51",
+ "content_sha256": "176fa6874bb3e765c234e29f214b032847779e4bdc52be99e270d7de011b8528",
  "files": 18,
  "code_files": 5,
  "code_lines": 1107,
@@ -13,7 +13,7 @@
   "github.com": [
    "CHANGES.md:4",
    "CHANGES.md:18",
-   "SKILL.md:12",
+   "SKILL.md:16",
    "source.json:24",
    "source.json:32"
   ],
@@ -65,7 +65,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 73,
+   "line": 77,
    "detail": "package install (check pinning): uv pip install --python .venv-primer/bin/python -r \"$SKILL_DIR/assets/requirements.txt\"",
    "hard": false
   },
@@ -81,7 +81,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1037,
+   "bytes": 1131,
    "kind": "text"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 16547,
+   "bytes": 16677,
    "kind": "text"
   },
   {
@@ -166,7 +166,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2398,
+   "bytes": 2438,
    "kind": "text"
   }
  ]

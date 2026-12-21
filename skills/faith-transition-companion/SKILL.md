@@ -3,6 +3,10 @@ name: faith-transition-companion
 description: "Navigate questioning, leaving, or changing your religion — especially a high-control or all-encompassing one — with the relationship-preservation scripts for family who stayed, a way to grieve the community and certainty you're losing, and support for rebuilding meaning. Use when someone says 'I'm losing my faith', 'I left my religion and my family is devastated', 'religious deconstruction', 'how do I tell my believing parents', or is leaving a high-demand group. Produces conversation scripts, a grief-and-identity map, and a rebuilding plan. Not persuasion in any direction, and not therapy — a companion for a hard passage."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Faith Transition Companion Skill

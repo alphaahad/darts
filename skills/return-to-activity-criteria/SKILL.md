@@ -3,6 +3,10 @@ name: return-to-activity-criteria
 description: "Set criteria-based return-to-activity milestones so the decision rests on what the patient can demonstrate rather than on how long it has been — the test battery, the thresholds, the graded reintroduction, and the honest conversation about residual risk. Use when asked to plan a return to sport or work, set return-to-play criteria, decide whether someone is ready to return, or handle pressure to clear someone early. Produces the criteria by stage, the test battery with thresholds, the graded exposure plan, the residual-risk discussion, and the decision record. The clearance decision is the treating clinician's, made with the patient and the relevant medical team."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Return-to-Activity Criteria

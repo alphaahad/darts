@@ -17,3 +17,4 @@ Each changed file also starts with a notice like:
 ```
 Modified by Skilling, 2026-12-14: <short description>. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/protocolsio-integration
 ```
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

@@ -1,6 +1,6 @@
 {
  "folder": "skills/protocolsio-integration",
- "content_sha256": "043b3de65c9caf479644ff04e7f7ccc442f7a9e59d06d44e644ce9908929710a",
+ "content_sha256": "ae991770421dbd4346724b06a2f95caa16de6cc462a2941b903660c667ba2bb3",
  "files": 18,
  "code_files": 7,
  "code_lines": 2551,
@@ -16,7 +16,7 @@
   "github.com": [
    "CHANGES.md:4",
    "CHANGES.md:18",
-   "SKILL.md:24",
+   "SKILL.md:28",
    "source.json:25",
    "source.json:33"
   ],
@@ -37,9 +37,9 @@
    "scripts/validate_auth_config.py:46"
   ],
   "www.protocols.io": [
-   "SKILL.md:97",
-   "SKILL.md:160",
-   "SKILL.md:236",
+   "SKILL.md:101",
+   "SKILL.md:164",
+   "SKILL.md:240",
    "references/additional_features.md:90",
    "references/additional_features.md:176"
   ]
@@ -58,7 +58,7 @@
    "rule": "R13",
    "check": "credential-path",
    "file": "SKILL.md",
-   "line": 43,
+   "line": 47,
    "detail": ".env file: for `.env` files, traverse parent directories, or accept a token/secret in a",
    "hard": false
   },
@@ -106,7 +106,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1063,
+   "bytes": 1157,
    "kind": "text"
   },
   {
@@ -116,7 +116,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 13034,
+   "bytes": 13176,
    "kind": "text"
   },
   {
@@ -191,7 +191,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2351,
+   "bytes": 2401,
    "kind": "text"
   }
  ]

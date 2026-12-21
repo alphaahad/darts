@@ -2,6 +2,11 @@
 name: therapy-intake-summary
 description: "Turn intake or assessment notes into a structured summary a therapist can work from: presenting concerns in the client's words, history relevant to them, risk as assessed, strengths, the client's goals and a working formulation marked as provisional. Use when asked to write up this intake, summarise my assessment session, draft an initial assessment summary or structure these first-session notes. Produces an intake summary, a provisional formulation and a list of what was not asked."
 ---
+
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Darts, 2026-12-18: added the qualified-professional boundary line (SAFETY.md R23, health). See CHANGES.md. Original: https://github.com/mohitagw15856/pm-claude-skills @ 37d4b5baaccd44d74752e57462ff67b2ae94b0ef
 
 

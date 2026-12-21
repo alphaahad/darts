@@ -1,0 +1,39 @@
+{
+ "folder": "skills/fleet-compliance-audit-prep",
+ "content_sha256": "9ac21249e56d4042870cc42ec5efb4345b34809f1be697cf0f19f7ee2ede94d4",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 735,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7238,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2121,
+   "kind": "text"
+  }
+ ]
+}

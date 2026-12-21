@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Removed the "Citing Scientific Agent Skills" section (unrequested citation injection and arXiv fetch) | SAFETY.md R24, R12 | not yet |
 | 2026-12-14 | `LICENSE.md` | Copied verbatim from repository root at the pinned commit | CREDITS.md §4 | — |
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

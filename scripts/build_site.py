@@ -307,7 +307,9 @@ class Site:
         nav = []
         for key, href, label in [("browse", "markets/", "Browse Fields"), ("safety", "safety/", "Safety Standard"),
                                  ("credits", "credits/", "Credits Policy"), ("contribute", "contribute/", "Suggest a Skill"),
-                                 ("about", "about/", "About")]:
+                                 ("proof", "proof/", "Proof Sheet"), ("stats", "stats/", "Stats"),
+                                 ("policy", "policy/", "Policy Packs"), ("clients", "clients/", "Client Setup"),
+                                 ("developers", "developers/", "API Docs"), ("about", "about/", "About")]:
             cur = ' aria-current="page"' if key == current else ""
             nav.append(f'<li><a href="{root}{href}"{cur}><span>{label}</span><span>&rarr;</span></a></li>')
         banner = ""
@@ -807,8 +809,336 @@ class Site:
         for key, (title, desc, cur) in pages.items():
             body = self.tpl[key].substitute(root="../", repo=REPO_URL)
             self.page(f"{key}/index.html", title, body, desc, cur)
+        dev_body = self.tpl["developers"].substitute(root="../", repo=REPO_URL)
+        self.page("developers/index.html", "Public API v1 | Darts",
+                  "Read-only JSON API for the approved Darts registry, with credit fields, rate limits and licence pass-through obligations.",
+                  dev_body, "developers")
         body = self.tpl["notfound"].substitute(root=self.base_path, repo=REPO_URL)
         self.page("404.html", "Page not found | Darts", body, "Page not found.", root_override=self.base_path)
+
+    def build_kits(self):
+        by_id = {s["id"]: s for s in self._approved()}
+        kit_files = sorted((ROOT / "kits").glob("*.json")) if (ROOT / "kits").is_dir() else []
+        self.kits = []
+        cards = []
+        for kf in kit_files:
+            try:
+                k = json.loads(kf.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                self.warnings.append(f"{kf.name}: invalid kit JSON ({exc}); skipped")
+                continue
+            if not isinstance(k, dict) or not all(k.get(x) for x in ("id", "title", "segment", "job", "skills")):
+                self.warnings.append(f"{kf.name}: missing required kit fields; skipped")
+                continue
+            kid = str(k["id"])
+            if kid != kf.stem or not re.match(r"^[a-z0-9][a-z0-9-]{0,79}$", kid):
+                self.warnings.append(f"{kf.name}: kit id must match filename and use lowercase letters, digits, hyphens; skipped")
+                continue
+            chosen = []
+            for sid in k["skills"]:
+                if isinstance(sid, str) and sid in by_id and sid not in chosen:
+                    chosen.append(sid)
+                else:
+                    self.warnings.append(f"kit {kid}: skill '{sid}' is not an approved dart; left out")
+            if not chosen:
+                self.warnings.append(f"kit {kid}: no approved skills left; skipped")
+                continue
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+                for sid in chosen:
+                    s = by_id[sid]
+                    folder = s["_folder"]
+                    for p in skill_files(folder):
+                        rel = p.relative_to(folder).as_posix()
+                        zi = zipfile.ZipInfo(f"{sid}/{rel}", ZIP_TIME)
+                        zi.compress_type = zipfile.ZIP_DEFLATED
+                        zi.external_attr = 0o644 << 16
+                        z.writestr(zi, p.read_bytes())
+                    credits = self.credits_txt(s).encode("utf-8")
+                    zi = zipfile.ZipInfo(f"{sid}/CREDITS.txt", ZIP_TIME)
+                    zi.compress_type = zipfile.ZIP_DEFLATED
+                    zi.external_attr = 0o644 << 16
+                    z.writestr(zi, credits)
+                manifest = [
+                    f"Darts kit: {k['title']} ({kid})",
+                    f"Target segment: {k['segment']}",
+                    "",
+                    "Job to be done:",
+                    k["job"].strip(),
+                    "",
+                    "Skills in this kit:",
+                ]
+                for sid in chosen:
+                    s = by_id[sid]
+                    manifest.append(f"- {sid}: {s['_name']} | {s.get('license')} | "
+                                    + ", ".join(a.get("name", "") for a in s.get("authors", []) if a.get("name"))
+                                    + f" | {(s.get('source') or {}).get('url', '')}")
+                manifest += ["", "Each skill keeps its own licence. Credit lines are in each skill's CREDITS.txt.",
+                             f"Listed by Darts, a free, non-commercial collection: {REPO_URL}"]
+                zi = zipfile.ZipInfo("KIT.txt", ZIP_TIME)
+                zi.compress_type = zipfile.ZIP_DEFLATED
+                zi.external_attr = 0o644 << 16
+                z.writestr(zi, "\n".join(manifest) + "\n")
+            out = DIST / "downloads" / f"dart-kit-{kid}.zip"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_bytes(buf.getvalue())
+            rows = []
+            for sid in chosen:
+                s = by_id[sid]
+                rows.append(
+                    f'  <div class="dl-row"><dt><a href="../../skills/{esc(sid)}/">{esc(sid)}</a></dt>'
+                    f'<dd>{esc(s["_name"])} &middot; Class {esc(s.get("risk_class", "A"))} &middot; '
+                    f'{esc(s.get("license") or "see source")} &middot; {esc(", ".join(a.get("name", "") for a in s.get("authors", []) if a.get("name")))}</dd></div>'
+                )
+            body = self.tpl["kit"].substitute(
+                root="../../", id=esc(kid), title=esc(k["title"]), job=esc(k["job"].strip()),
+                segment=esc(k["segment"]),
+                count_text=f"{len(chosen)} approved {'dart' if len(chosen) == 1 else 'darts'} in this kit.",
+                skill_rows="\n".join(rows),
+            )
+            self.page(f"kits/{kid}/index.html", f"{k['title']} | Darts",
+                      f"Kit: {k['title']} — {len(chosen)} approved darts for {k['segment']}.", body, "kits")
+            self.kits.append({"id": kid, "title": k["title"], "segment": k["segment"], "count": len(chosen),
+                              "size": out.stat().st_size})
+            cards.append(
+                f'  <div class="dl-row"><dt><a href="../kits/{esc(kid)}/">{esc(k["title"])}</a></dt>'
+                f'<dd>{esc(k["job"].strip())} <span class="small">({len(chosen)} darts)</span></dd></div>'
+            )
+        body = self.tpl["kits"].substitute(root="../", cards="\n".join(cards) or "<p>No kits published yet.</p>")
+        self.page("kits/index.html", "Kits | Darts",
+                  "Curated bundles of approved Darts skills for one job, with a single zip download.",
+                  body, "kits")
+
+    def build_landings(self):
+        for f in sorted((SRC / "templates").glob("for-*.html")):
+            seg = f.stem[4:]
+            if not re.match(r"^[a-z0-9][a-z0-9-]{0,60}$", seg):
+                self.warnings.append(f"landing template {f.name}: bad segment name; skipped")
+                continue
+            body = string.Template(f.read_text(encoding="utf-8")).substitute(root="../../", repo=REPO_URL)
+            self.page(f"for/{seg}/index.html", f"Darts for {seg.replace('-', ' ').title()} | Darts",
+                      f"Safety-reviewed AI skills for {seg.replace('-', ' ')}.", body, "")
+
+    def build_clients(self):
+        data = json.loads((SRC / "clients.json").read_text(encoding="utf-8"))
+        cards = "\n".join(
+            f'  <div class="dl-row"><dt><a href="../clients/{esc(c["id"])}/">{esc(c["name"])}</a></dt><dd>{esc(c["summary"])}</dd></div>'
+            for c in data
+        )
+        body = self.tpl["clients"].substitute(root="../", cards=cards)
+        self.page("clients/index.html", "Client setup | Darts",
+                  "Configure Darts MCP or skill folders in OpenCode, Claude Code, Cursor, Gemini CLI, Codex, Cline, Continue, Goose, VS Code Copilot and Aider.",
+                  body, "clients")
+        for c in data:
+            body = self.tpl["client"].substitute(
+                root="../../", name=esc(c["name"]), summary=esc(c["summary"]),
+                config_title=esc(c["config_title"]), config=esc(c["config"]), skills=esc(c["skills"]),
+            )
+            self.page(f"clients/{c['id']}/index.html", f"{c['name']} setup | Darts",
+                      f"How to connect {c['name']} to Darts.", body, "clients")
+
+    def build_signatures(self):
+        reg = ROOT / "signatures" / "registry.json"
+        if not reg.is_file():
+            return
+        try:
+            data = json.loads(reg.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            return
+        out = DIST / "signatures"
+        out.mkdir(parents=True, exist_ok=True)
+        for sid, entry in (data.get("skills") or {}).items():
+            payload = {
+                "id": sid,
+                "key_id": data.get("key_id"),
+                "algorithm": data.get("algorithm"),
+                "content_sha256": entry.get("content_sha256"),
+                "risk_class": entry.get("risk_class"),
+                "signature": entry.get("signature"),
+            }
+            (out / f"{sid}.json").write_text(json.dumps(payload, indent=1) + "\n", encoding="utf-8")
+        (out / "registry.json").write_text(json.dumps(data, separators=(",", ":")) + "\n", encoding="utf-8")
+
+    def _approved(self):
+        return [s for s in self.skills if s["review"]["status"] == "approved"]
+
+    @staticmethod
+    def _sandbox_summary(root: Path) -> dict:
+        reports = sorted((root / "reviews").glob("*/*sandbox-report.md"))
+        verdicts: dict[str, int] = {}
+        for p in reports:
+            text = p.read_text(encoding="utf-8", errors="replace")
+            m = re.search(r"verdict=([A-Z]+)", text) or re.search(r"\*\*Verdict:\s*([A-Z]+)\*\*", text)
+            v = m.group(1) if m else "UNRECORDED"
+            verdicts[v] = verdicts.get(v, 0) + 1
+        return {"reports": len(reports), "verdicts": verdicts}
+
+    def _proof_numbers(self) -> list[dict]:
+        approved = self._approved()
+        risk = {k: sum(1 for s in approved if s.get("risk_class", "A") == k) for k in ("A", "B", "C")}
+        rejected = len(list((ROOT / "reviews" / "rejected").glob("*.md")))
+        reports = list((ROOT / "reviews").glob("*/*sandbox-report.md"))
+        sb = self._sandbox_summary(ROOT)
+        clean = sb["verdicts"].get("CLEAN", 0)
+        review = sb["verdicts"].get("REVIEW", 0)
+        return [
+            ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} &middot; Class B {risk['B']:,} &middot; Class C {risk['C']:,}"),
+            ("Rejected after review", f"{rejected:,}", "Reasons kept in the public review records"),
+            ("Sandbox reports", f"{len(reports):,}", f"Class B/C runs: {clean:,} clean, {review:,} flagged for reviewer follow-up"),
+            ("Content hashes", f"{len(approved):,}", "SHA-256 pinned for every approved dart"),
+        ]
+
+    def build_proof(self):
+        sb = self._sandbox_summary(ROOT)
+        clean = sb["verdicts"].get("CLEAN", 0)
+        review = sb["verdicts"].get("REVIEW", 0)
+        unrec = sb["verdicts"].get("UNRECORDED", 0)
+        sandbox_note = (
+            f"{sb['reports']:,} sandbox reports are on disk. {clean:,} finished clean (no canary reads, "
+            f"no undeclared actions), {review:,} were flagged for reviewer follow-up and {unrec:,} predate "
+            "the structured verdict line. A clean harness run is one input to approval, not a substitute "
+            "for the second review and human sign-off."
+        )
+        key = ROOT / "keys" / "darts-public-key.json"
+        if key.is_file():
+            try:
+                kd = json.loads(key.read_text(encoding="utf-8"))
+                signing_note = (
+                    f"Each approved dart's content hash is signed with the Darts signing key "
+                    f"<code>{esc(kd.get('key_id', 'unknown'))}</code>. The public key is published at "
+                    f"<a href='{SITE_URL}/keys/darts-public-key.json'>/keys/darts-public-key.json</a>, and "
+                    "<code>darts verify &lt;id&gt;</code> checks a skill's hash and signature against this registry. "
+                    "Trust model and rotation: <a href='https://github.com/alphaahad/darts/blob/main/keys/README.md' rel='noopener'>keys/README.md</a>."
+                )
+            except (OSError, json.JSONDecodeError):
+                signing_note = "Each approved dart's content hash is recorded in its review record and search entry."
+        else:
+            signing_note = "Each approved dart's content hash is recorded in its review record and search entry."
+        numbers = "\n".join(
+            f'  <div class="dl-row"><dt>{esc(label)}</dt><dd><strong>{value}</strong> &mdash; {detail}</dd></div>'
+            for label, value, detail in self._proof_numbers()
+        )
+        body = self.tpl["proof"].substitute(
+            root="../", repo=REPO_URL, numbers=numbers, sandbox_note=esc(sandbox_note), signing_note=signing_note,
+        )
+        self.page("proof/index.html", "Proof sheet | Darts",
+                  "How Darts reviews every skill, with live counts: approvals, rejections, sandbox results and hashes.",
+                  body, "proof")
+
+    def build_stats(self):
+        approved = self._approved()
+        risk = {k: sum(1 for s in approved if s.get("risk_class", "A") == k) for k in ("A", "B", "C")}
+        all_skills = [s for s in self.skills if not s.get("_sample")]
+        awaiting = sum(1 for s in all_skills if s["review"]["status"] != "approved")
+        authors = set()
+        sources = set()
+        for s in approved:
+            for a in s.get("authors", []):
+                if a.get("name"):
+                    authors.add(a["name"])
+            u = (s.get("source") or {}).get("url") or ""
+            m = re.search(r"github\.com/([^/]+/[^/]+)", u)
+            sources.add(m.group(1).removesuffix(".git") if m else (u or "own-work"))
+        batches = sorted((ROOT / "candidates").glob("batch-*/batch.json"))
+        candidates = 0
+        for bj in batches:
+            try:
+                data = json.loads(bj.read_text(encoding="utf-8"))
+                candidates += len(data if isinstance(data, list) else data.get("candidates", []))
+            except (OSError, json.JSONDecodeError):
+                pass
+        market_counts: dict[str, int] = {}
+        for s in approved:
+            prim = s["categories"]["primary"]
+            if prim in self.roles:
+                name = self.roles[prim][0]["name"]
+                market_counts[name] = market_counts.get(name, 0) + 1
+        registry = [
+            ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} &middot; Class B {risk['B']:,} &middot; Class C {risk['C']:,}"),
+            ("Awaiting human sign-off", f"{awaiting:,}", "Prepared but not public"),
+            ("Upstream sources", f"{len(sources):,}", "Distinct repositories, each pinned to a commit"),
+            ("Contributors credited", f"{len(authors):,}", "Distinct author names on approved darts"),
+            ("Batch candidates processed", f"{candidates:,}", f"Across {len(batches)} intake batches"),
+            ("Curated kits", f"{len(getattr(self, 'kits', [])):,}", "Bundles of approved darts, one job each"),
+            ("Segment landing pages", f"{len(list((SRC / 'templates').glob('for-*.html'))):,}", "Generated from /for/<segment>/ templates"),
+            ("Download counts", "not tracked", "Zero-tracker site: downloads are served without cookies or beacons"),
+        ]
+        sb = self._sandbox_summary(ROOT)
+        clean = sb["verdicts"].get("CLEAN", 0)
+        flagged = sb["verdicts"].get("REVIEW", 0)
+        review_rows = [
+            ("Sandbox reports", f"{sb['reports']:,}", f"{clean:,} clean, {flagged:,} flagged for follow-up"),
+            ("Rejected skills", f"{len(list((ROOT / 'reviews' / 'rejected').glob('*.md'))):,}", "Public rejection records"),
+        ]
+        mk = "\n".join(
+            f'  <div class="dl-row"><dt>{esc(name)}</dt><dd>{n:,} approved darts</dd></div>'
+            for name, n in sorted(market_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+        )
+        self.page("stats/index.html", "Stats | Darts",
+                  "Aggregate registry, market, review and MCP statistics for Darts.",
+                  self.tpl["stats"].substitute(
+                      root="../",
+                      registry="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in registry),
+                      markets=mk,
+                      review="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in review_rows),
+                      mcp_note=esc("The MCP server logs only aggregate client name and version (for example 'opencode 1.2.3') "
+                                   "as structured lines in the server log; it never records IP addresses or per-user identities. "
+                                   "Client counts are read from those logs when preparing releases."),
+                  ), "stats")
+
+    def build_policy(self):
+        permissive = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "0BSD", "CC0-1.0", "Unlicense", "CC-BY-4.0"}
+        approved = self._approved()
+        packs = [
+            ("class-a-only", "Class A only",
+             "Every listed dart is Class A (instructions only): no bundled code and no network access.",
+             "risk_class == 'A'",
+             lambda s: s.get("risk_class", "A") == "A"),
+            ("no-network", "No network access",
+             "Every listed dart declares no network use. This includes all Class A skills and Class B skills whose local code never goes online.",
+             "capabilities.network is empty",
+             lambda s: not (s.get("capabilities") or {}).get("network")),
+            ("permissive-licences", "Permissive licences",
+             "Every listed dart is under MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, 0BSD, CC0-1.0, Unlicense or CC-BY-4.0.",
+             "licence in the permissive allow-list",
+             lambda s: (s.get("license") or "") in permissive),
+        ]
+        out_dir = DIST / "policy"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        cards = []
+        for pid, title, guarantee, rule, fn in packs:
+            chosen = [s for s in approved if fn(s)]
+            data = {
+                "schema_version": "1.0",
+                "pack": pid,
+                "title": title,
+                "guarantee": guarantee,
+                "rule": rule,
+                "generated": dt.date.today().isoformat(),
+                "total": len(chosen),
+                "skills": [
+                    {
+                        "id": s["id"], "name": s["_name"], "risk_class": s.get("risk_class", "A"),
+                        "licence": s.get("license") or "", "author": ", ".join(a.get("name", "") for a in s.get("authors", [])),
+                        "source_url": (s.get("source") or {}).get("url") or "",
+                        "content_sha256": s.get("content_sha256", ""),
+                        "url": f"{SITE_URL}/skills/{s['id']}/",
+                        "download": f"{SITE_URL}/downloads/dart-{s['id']}.zip",
+                    }
+                    for s in sorted(chosen, key=lambda x: x["id"])
+                ],
+            }
+            (out_dir / f"{pid}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            cards.append(
+                f'<h2>{esc(title)}</h2><p>{esc(guarantee)}</p>'
+                f'<p><strong>{len(chosen):,}</strong> darts &middot; '
+                f'<a href="../policy/{esc(pid)}.json"><code>/policy/{esc(pid)}.json</code></a></p>'
+                f'<p class="small">Rule: <code>{esc(rule)}</code></p>'
+            )
+        body = self.tpl["policy"].substitute(root="../", packs="\n".join(cards))
+        self.page("policy/index.html", "Policy packs | Darts",
+                  "Approved Darts skills filtered by risk class, network access and licence, as machine-readable JSON packs.",
+                  body, "policy")
 
     def build_index(self):
         idx = []
@@ -825,10 +1155,15 @@ class Site:
             idx.append({
                 "id": s["id"], "n": s["_name"], "d": s["description"][:240],
                 "m": m["name"], "r": r["name"],
+                "mi": m["id"], "ri": r["id"],
                 "x": " ".join(self.roles[x][1]["name"] + " " + " ".join(self.roles[x][1].get("examples", [])) for x in s["_roles"]),
                 "kw": kw,
                 "a": ", ".join(a["name"] for a in s.get("authors", [])),
                 "k": s.get("risk_class", "A"), "rk": RISK.get(s.get("risk_class"), ("",))[0],
+                "l": s.get("license") or "",
+                "u": (s.get("source") or {}).get("url") or "",
+                "h": s.get("content_sha256") or "",
+                "nw": bool((s.get("capabilities") or {}).get("network")),
                 "p": s["review"]["status"] != "approved",
                 "v": "verified-creator" in (s.get("labels") or []),
             })
@@ -856,11 +1191,20 @@ class Site:
             else:
                 child.unlink()
         shutil.copytree(SRC / "assets", DIST / "assets", dirs_exist_ok=True)
+        if (ROOT / "keys").is_dir():
+            shutil.copytree(ROOT / "keys", DIST / "keys", dirs_exist_ok=True)
         self.build_home()
         self.build_markets()
         for s in self.skills:
             self.build_skill(s)
         self.build_static()
+        self.build_landings()
+        self.build_clients()
+        self.build_kits()
+        self.build_policy()
+        self.build_proof()
+        self.build_stats()
+        self.build_signatures()
         self.build_index()
         self.build_seo()
         (DIST / ".nojekyll").write_text("", encoding="utf-8")

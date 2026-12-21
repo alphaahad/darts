@@ -1,0 +1,44 @@
+{
+ "folder": "skills/the-due-diligence-call",
+ "content_sha256": "a52b33352c221ce86db159572b4463239a34b03ac90c7e2d5a33ccfbba1b0192",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 730,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5970,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 5316,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1986,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/reading-deduction-cert",
+ "content_sha256": "41aa89304e0a7b5a606235b5f34ca9d4acc6dfa7ee36483941dc1b67fa5b6cdf",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:12",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 521,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1550,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5719,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1914,
+   "kind": "text"
+  }
+ ]
+}

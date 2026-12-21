@@ -1,12 +1,13 @@
 {
  "folder": "skills/policy-lookup",
- "content_sha256": "488824f30dcb82f77fb1578c2c5e272a5eef40dfb78ad150a6dc1e6e92fa327f",
- "files": 3,
+ "content_sha256": "8b9059779c40c4c6901b22c560bbb84168d32410e46be0d4b01324504c762240",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:22",
    "source.json:30"
   ],
@@ -19,18 +20,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 622,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 11819,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 4293,
+   "bytes": 4603,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 2014,
+   "bytes": 2054,
    "kind": "text"
   }
  ]

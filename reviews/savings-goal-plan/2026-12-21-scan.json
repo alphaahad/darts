@@ -1,0 +1,39 @@
+{
+ "folder": "skills/savings-goal-plan",
+ "content_sha256": "ea975c475023100722cc69c71933ff3e3b2a27d3884b504e528cd30270f02d88",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 725,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3561,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1962,
+   "kind": "text"
+  }
+ ]
+}

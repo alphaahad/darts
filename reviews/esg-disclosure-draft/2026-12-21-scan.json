@@ -1,0 +1,39 @@
+{
+ "folder": "skills/esg-disclosure-draft",
+ "content_sha256": "6a74009429b20b942139ee5be50471f21fce9d3851825a5a96aed240fe2121b3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 728,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6839,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2119,
+   "kind": "text"
+  }
+ ]
+}

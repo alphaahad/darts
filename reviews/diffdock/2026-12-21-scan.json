@@ -1,14 +1,14 @@
 {
  "folder": "skills/diffdock",
- "content_sha256": "7198c76fbf37cc4de632f8b19f2a1d21204bf254a42a6e6c9a3898f09d63568e",
+ "content_sha256": "eb45cad0174604285160e2d7155ca45683155a2013d3d03a15df873994b2cc7c",
  "files": 12,
  "code_files": 3,
  "code_lines": 922,
  "suggested_min_class": "C",
  "domains": {
   "arxiv.org": [
-   "SKILL.md:216",
-   "SKILL.md:217",
+   "SKILL.md:220",
+   "SKILL.md:221",
    "references/confidence_and_limitations.md:75",
    "references/confidence_and_limitations.md:76"
   ],
@@ -17,13 +17,13 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
-   "SKILL.md:24",
-   "SKILL.md:34",
-   "SKILL.md:209"
+   "SKILL.md:17",
+   "SKILL.md:28",
+   "SKILL.md:38",
+   "SKILL.md:213"
   ],
   "huggingface.co": [
-   "SKILL.md:211"
+   "SKILL.md:215"
   ],
   "posebusters.readthedocs.io": [
    "references/confidence_and_limitations.md:77"
@@ -34,7 +34,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 815,
+   "bytes": 916,
    "kind": "text"
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 11927,
+   "bytes": 12110,
    "kind": "text"
   },
   {
@@ -89,7 +89,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2176,
+   "bytes": 2211,
    "kind": "text"
   }
  ]

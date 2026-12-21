@@ -1,22 +1,28 @@
 {
  "folder": "skills/adapted-physical-education-specialist",
- "content_sha256": "4b78832492e7fa30ee57788cf4b82304f072f5c23fd91bf8d2020448413b7724",
- "files": 6,
+ "content_sha256": "9bb3fcd468f646fc3bfff1a3008d3792b562125a0b66bcf389de1062a1d32181",
+ "files": 7,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:23",
    "source.json:31"
   ],
   "www.apens.org": [
-   "SKILL.md:112"
+   "SKILL.md:116"
   ]
  },
  "hard_failures": 0,
  "findings": [],
  "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 638,
+   "kind": "text"
+  },
   {
    "file": "LICENSE",
    "bytes": 1100,
@@ -24,7 +30,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 15759,
+   "bytes": 16163,
    "kind": "text"
   },
   {
@@ -44,7 +50,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2198,
+   "bytes": 2262,
    "kind": "text"
   }
  ]

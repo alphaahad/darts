@@ -3,6 +3,10 @@ name: travel-medication-checklist
 description: Builds a travel medication checklist for a trip - an inventory of what the traveller takes, what to ask a pharmacist about before leaving, refills, prescriptions, documentation for controlled medicines, storage, time-zone reminders and an emergency plan. Use when someone is preparing for a holiday, a long trip, study or work abroad, or travelling with children, older relatives or a long-term condition. It produces questions for a pharmacist, not dosing advice.
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Travel medication checklist
 
 Running out of a regular medicine abroad, or carrying one without the right paperwork, is a common and avoidable travel problem. This skill turns what the traveller takes into a practical checklist: what to take, what to ask, what to carry in writing, and what to do if something goes wrong.

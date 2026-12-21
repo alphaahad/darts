@@ -1,0 +1,39 @@
+{
+ "folder": "skills/gulf-residence-visa-admin",
+ "content_sha256": "2b0659ac80657806ec10561075764f2e6b802afe517b1f5d1197e0f4cb6cfeed",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:27",
+   "source.json:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 733,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6728,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2257,
+   "kind": "text"
+  }
+ ]
+}

@@ -18,3 +18,4 @@ Each changed file starts with a notice like:
 ```
 Modified by Skilling, 2026-12-14: <short description>. Original: <url>
 ```
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/doctor-on-call-handover",
+ "content_sha256": "a14fa75aaa6ac7652500fcc03066bfbee9f7d7f01f887a86d83b3a9925d48c6e",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 616,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3760,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

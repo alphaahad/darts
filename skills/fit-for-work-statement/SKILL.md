@@ -3,6 +3,10 @@ name: fit-for-work-statement
 description: "Draft the wording of a fit-for-work or sick note statement from the clinician's assessment: what the person can and cannot do, for how long, and the adjustments that would let them work. Use when asked to word a fit note, write a sick note comment, draft a return-to-work recommendation or say what adjustments this patient needs. Produces statement wording in functional terms, an adjustments list and questions the clinician should settle before signing."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Fit For Work Statement Skill
 
 The useful part of a work statement is the comment box, and it is usually left empty or filled with a diagnosis. Employers cannot act on a diagnosis; they can act on what the person can do. This skill turns the clinician's assessment into functional wording an employer can use, without disclosing more than the patient agreed to.

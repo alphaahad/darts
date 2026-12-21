@@ -1,0 +1,53 @@
+<div class="wrap prose-page">
+<h1>Public API v1</h1>
+<p class="lead">A read-only, versioned JSON API over the approved Darts registry. No key is needed; rate limits are 120 requests per minute per IP. Every response includes the credit fields for each skill: author, licence and source URL.</p>
+
+<h2>Endpoints</h2>
+<dl class="dl">
+  <div class="dl-row"><dt><code>GET /api/v1</code></dt><dd>Endpoint index and API version.</dd></div>
+  <div class="dl-row"><dt><code>GET /api/v1/skills</code></dt><dd>List or search approved skills. Query parameters: <code>q</code>, <code>market</code>, <code>role</code>, <code>risk_class</code> (A/B/C), <code>licence</code>, <code>network</code> (true/false), <code>limit</code> (1-100), <code>offset</code>.</dd></div>
+  <div class="dl-row"><dt><code>GET /api/v1/skills/{id}</code></dt><dd>One skill with its credit block, capabilities, source pin and review summary.</dd></div>
+  <div class="dl-row"><dt><code>GET /api/v1/markets</code></dt><dd>Markets and roles with approved counts.</dd></div>
+  <div class="dl-row"><dt><code>GET /api/v1/export</code></dt><dd>Bulk metadata export of every approved skill, with credit fields.</dd></div>
+</dl>
+
+<h2>Example</h2>
+<pre><code>curl "https://darts.surf/api/v1/skills?q=accessibility&amp;risk_class=A&amp;limit=3"</code></pre>
+<pre><code>{
+  "api_version": "v1",
+  "total": 12,
+  "skills": [
+    {
+      "id": "accessibility-audit",
+      "risk_class": "A",
+      "author": "Example Author",
+      "licence": "MIT",
+      "source_url": "https://github.com/example/skills",
+      "credit": {"author": "Example Author", "licence": "MIT", "source_url": "https://github.com/example/skills"},
+      "url": "https://darts.surf/skills/accessibility-audit/",
+      "download": "https://darts.surf/downloads/dart-accessibility-audit.zip"
+    }
+  ]
+}</code></pre>
+
+<h2>Licence pass-through obligations</h2>
+<p>Darts does not relicense other people's skills. Each skill keeps its own licence, shown in its <code>licence</code> field. If you redistribute or display skills through the API:</p>
+<ul>
+  <li><strong>Keep the credit fields.</strong> Show or store the author, licence and source URL (TASL: Title, Author, Source, Licence) wherever the skill or its content appears.</li>
+  <li><strong>Carry licence terms.</strong> Include the licence text (or a link to it) and any <code>NOTICE</code> or copyright line shipped with the skill. Skills marked changed by Darts include a <code>CHANGES.md</code> file.</li>
+  <li><strong>Do not imply endorsement.</strong> Do not state or suggest that a skill's author or Darts endorses your product.</li>
+  <li><strong>Respect non-commercial and copyleft labels.</strong> Some skills are non-commercial, share-alike or copyleft only. Check <code>licence</code> and the skill folder files before redistributing.</li>
+  <li><strong>Do not strip the request.</strong> The API's <code>credit_notice</code> field states the credit obligation in every response.</li>
+</ul>
+
+<h2>Rate limits and fair use</h2>
+<p>Requests are limited per IP with a token bucket (120 requests per minute, bursts allowed up to the same). A 429 response includes <code>Retry-After</code>. Bulk download of the catalogue is available through <code>/api/v1/export</code>; scraping the site to resell or republish without credit is not permitted.</p>
+
+<h2>Machine-readable extras</h2>
+<dl class="dl">
+  <div class="dl-row"><dt><a href="../policy/">Policy packs</a></dt><dd>Pre-filtered skill lists (<code>class-a-only</code>, <code>no-network</code>, <code>permissive-licences</code>) as JSON.</dd></div>
+  <div class="dl-row"><dt><code>/api/mcp</code></dt><dd>Remote MCP server for AI clients: <code>find_dart</code> with structured filters, <code>get_dart</code>, <code>list_fields</code>.</dd></div>
+  <div class="dl-row"><dt><code>/api/health</code></dt><dd>Uptime-friendly health check returning service status, version and time.</dd></div>
+  <div class="dl-row"><dt><code>/search-index.json</code></dt><dd>The static search index that powers the site search.</dd></div>
+</dl>
+</div>

@@ -9,6 +9,10 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Skilling, 2026-12-14: added R23 clinical/regulated genomics consultation notice and removed unasked citation-insertion instructions (R24). Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/dnanexus-integration/SKILL.md
 
 # DNAnexus Integration

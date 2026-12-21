@@ -1,0 +1,40 @@
+{
+ "folder": "skills/therapy-intake-summary",
+ "content_sha256": "1ff7884eb40cf05ca51c10d63fdaeb6a7eda565618ef713136e4d867aeba20f8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:3",
+   "SKILL.md:10",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 531,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4435,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1926,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/expense-discipline",
+ "content_sha256": "eef774bace9e379b945fbe3f02c1ed12d46f3dfd7ec106991b256a8dd22df755",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 952,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6447,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1961,
+   "kind": "text"
+  }
+ ]
+}

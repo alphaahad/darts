@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Compile tooling
-        run: python3 -m compileall -q scripts api
+        run: python3 -m compileall -q scripts api cli
       - name: Validate source.json records against the schema
         run: python3 scripts/validate_skills.py
       - name: Approved skills have their review records on disk
@@ -44,5 +44,9 @@ jobs:
           python3 -I scripts/scan_skill.py skills/pdf --json | python3 -c "import json,sys; r=json.load(sys.stdin); print(r['files'], 'files scanned,', len(r['findings']), 'findings')"
       - name: Content hashes match the skill folders
         run: python3 scripts/recompute_hashes.py --check
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -p "test_*.py"
+      - name: Registry signature verifies
+        run: python3 scripts/sign_registry.py verify pdf
       - name: Site builds
         run: python3 scripts/build_site.py

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/cn-financing-bp",
+ "content_sha256": "5ad61ecddea672006775273c414609747f0087ab24ef90592182dcfaf44851c4",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 723,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6461,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2107,
+   "kind": "text"
+  }
+ ]
+}

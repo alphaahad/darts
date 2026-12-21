@@ -1,0 +1,90 @@
+{
+ "folder": "skills/scikit-bio",
+ "content_sha256": "8539527f1504aeafe1bcc03a2557521cf9092462c535a9815efdd310cc5dfe5a",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "amplicon-docs.qiime2.org": [
+   "references/review.md:30"
+  ],
+  "biom-format.org": [
+   "references/review.md:28"
+  ],
+  "forum.qiime2.org": [
+   "SKILL.md:476"
+  ],
+  "github.com": [
+   "CHANGES.md:3",
+   "SKILL.md:18",
+   "SKILL.md:473",
+   "SKILL.md:474",
+   "references/review.md:18"
+  ],
+  "pypi.org": [
+   "references/review.md:17"
+  ],
+  "scikit.bio": [
+   "SKILL.md:398",
+   "SKILL.md:472",
+   "references/review.md:21",
+   "references/review.md:21",
+   "references/review.md:21"
+  ],
+  "www.nature.com": [
+   "SKILL.md:475"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "package install (check pinning): compatibility: Requires Python 3.10+ and scikit-bio 0.7.4 (uv pip install scikit-bio==0.7.4). NumPy 2.0+ is required. Optional ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 442,
+   "detail": "package install (check pinning): uv pip install scikit-bio==0.7.4",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 686,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23515,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 23352,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 8748,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1884,
+   "kind": "text"
+  }
+ ]
+}

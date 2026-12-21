@@ -1,0 +1,48 @@
+{
+ "folder": "skills/the-year-of-firsts",
+ "content_sha256": "754c80fe7213ed960cae2215cb6c6c625cd6b35237c4d2afa7737fba7ffe5f2c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 57,
+   "detail": "- [ ] Gives keep/change/skip permission for each, guilt-free",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 726,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5386,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2017,
+   "kind": "text"
+  }
+ ]
+}

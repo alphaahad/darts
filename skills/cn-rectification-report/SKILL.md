@@ -3,6 +3,10 @@ name: cn-rectification-report
 description: "Write a rectification report in reply to an inspection, audit or supervision finding in a Chinese public body or enterprise (整改报告): each finding answered with cause, measures taken, evidence, the responsible person, the deadline and what prevents a repeat. Use when asked 帮我写整改报告, 检查发现的问题怎么回复, 审计整改情况报告, or reply to inspection findings. Produces a report with an overview, a finding-by-finding ledger (整改台账), a long-term measures section and a list of evidence to attach."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # 整改报告 (Rectification Report) Skill
 
 Inspectors reject rectification reports that promise to 加强管理 without saying what changed. They want each finding closed with evidence, or given a dated plan. This skill builds the ledger first and writes the report from it. Write the output in Simplified Chinese, in the formal written register used inside government bodies and public institutions, unless asked otherwise.

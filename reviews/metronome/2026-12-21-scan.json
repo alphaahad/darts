@@ -1,26 +1,27 @@
 {
  "folder": "skills/metronome",
- "content_sha256": "e97f08e8f68b31786c8d04f439cc33dd3b1e0f402da1f7bb7360d42019f7c954",
- "files": 3,
+ "content_sha256": "7550924374e70faee9aef3b4400b31c09c361b25ec239147c0aefbce0481ceb9",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "api.metronome.com": [
-   "SKILL.md:19",
-   "SKILL.md:38"
+   "SKILL.md:23",
+   "SKILL.md:42"
   ],
   "docs.metronome.com": [
-   "SKILL.md:25",
-   "SKILL.md:25",
-   "SKILL.md:25",
-   "SKILL.md:25",
-   "SKILL.md:26"
+   "SKILL.md:29",
+   "SKILL.md:29",
+   "SKILL.md:29",
+   "SKILL.md:29",
+   "SKILL.md:30"
   ],
   "docs.stripe.com": [
-   "SKILL.md:78"
+   "SKILL.md:82"
   ],
   "github.com": [
+   "CHANGES.md:4",
    "source.json:23",
    "source.json:31"
   ]
@@ -29,18 +30,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 598,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 1101,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 13064,
+   "bytes": 13390,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 1760,
+   "bytes": 1793,
    "kind": "text"
   }
  ]

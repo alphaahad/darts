@@ -1,0 +1,39 @@
+{
+ "folder": "skills/social-work-case-note",
+ "content_sha256": "f5651ccaef1a689dd335a0ee19b271fe324207aa367943c7cff22092450b43f6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 612,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3844,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2038,
+   "kind": "text"
+  }
+ ]
+}

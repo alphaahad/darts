@@ -1,0 +1,39 @@
+{
+ "folder": "skills/acquisition-proposal",
+ "content_sha256": "d17c648308ae15ef038e1182c1daf35e9faa1dba9e83a81b195eb4acb8c91ad3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 610,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4243,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2017,
+   "kind": "text"
+  }
+ ]
+}

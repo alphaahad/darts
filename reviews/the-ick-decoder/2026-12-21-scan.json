@@ -1,0 +1,40 @@
+{
+ "folder": "skills/the-ick-decoder",
+ "content_sha256": "3914856da95604a11d617e4d841388005b7dbfc833ec10c9cbd102b91b9c2ee5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 699,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7490,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1988,
+   "kind": "text"
+  }
+ ]
+}

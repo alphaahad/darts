@@ -1,12 +1,13 @@
 {
  "folder": "skills/single-cell-rna-qc",
- "content_sha256": "583f2c0414482f3c470c41ab0727588a030a65450268932b00715fb3c181af53",
- "files": 7,
+ "content_sha256": "d02da6fa0970a4fc6540f1c622ca94c4125fba774f193b70e91eecf3dfda22e8",
+ "files": 8,
  "code_files": 3,
  "code_lines": 700,
  "suggested_min_class": "C",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:24",
    "source.json:32"
   ],
@@ -24,13 +25,18 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 629,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE.txt",
    "bytes": 10254,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 7980,
+   "bytes": 8384,
    "kind": "text"
   },
   {
@@ -55,7 +61,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2229,
+   "bytes": 2274,
    "kind": "text"
   }
  ]

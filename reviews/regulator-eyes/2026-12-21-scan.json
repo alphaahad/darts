@@ -1,0 +1,44 @@
+{
+ "folder": "skills/regulator-eyes",
+ "content_sha256": "140e615dac0aba641758ff4ca7178a73690755f1dfc918c44015db3bf8097855",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 722,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4912,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 4731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2225,
+   "kind": "text"
+  }
+ ]
+}

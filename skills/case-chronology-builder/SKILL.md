@@ -3,6 +3,10 @@ name: case-chronology-builder
 description: "Build a chronology from case notes, emails and reports: significant events in date order, each with its source and its significance for the person, so that patterns become visible. Use when asked to build a chronology, put these case notes in date order, make a timeline for court or review, or update the chronology on this case. Produces a dated chronology table, a patterns summary and a list of undated or conflicting entries."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Case Chronology Builder Skill
 
 A chronology is the single most useful document on a file and the one most often left as a copy of the case notes. Its job is to show pattern: the third missed appointment, the gap of four months with no contact. This skill selects significant events, records the source of each, and points out what the sequence shows.

@@ -3,6 +3,10 @@ name: clinical-complaint-response
 description: "Draft a response to a patient complaint about clinical care: acknowledge, set out what happened from the record in date order, answer each point raised, say what has changed, and explain the next step if the patient remains unhappy. Use when asked to respond to this patient complaint, draft a complaint reply for the practice, write an apology letter after a missed diagnosis or answer this complaint point by point. Produces a point-by-point response letter, a timeline from the record and a list of matters needing the complaints lead or defence organisation."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Clinical Complaint Response Skill
 
 Complaint replies go wrong in two ways: defensive letters that answer points nobody raised, and apologies so vague they read as none. A good reply answers each point the person made, in their order, from the record. This skill builds the timeline first, then writes a reply that is specific about what happened and what is different now.

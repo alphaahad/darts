@@ -1,0 +1,39 @@
+{
+ "folder": "skills/clinical-trial-protocol",
+ "content_sha256": "ece12d40638aa15dc9129f94fc3a402a368622645bfc1403e56073602794bad1",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 731,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5386,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2213,
+   "kind": "text"
+  }
+ ]
+}

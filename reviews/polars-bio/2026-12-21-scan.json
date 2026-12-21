@@ -1,6 +1,6 @@
 {
  "folder": "skills/polars-bio",
- "content_sha256": "14f948d50157af8a9da4485f68a6aa0f1a09a3a06c5054876d4c6f2a45f5cb1d",
+ "content_sha256": "0e0b7a20b305dfb817b59e53f37578270ab2c7c0d0fac01432b47b0e9f73423b",
  "files": 10,
  "code_files": 0,
  "code_lines": 0,
@@ -19,12 +19,12 @@
   "github.com": [
    "CHANGES.md:4",
    "CHANGES.md:18",
-   "SKILL.md:14",
-   "SKILL.md:30",
+   "SKILL.md:18",
+   "SKILL.md:34",
    "references/configuration.md:3"
   ],
   "pypi.org": [
-   "SKILL.md:31"
+   "SKILL.md:35"
   ]
  },
  "hard_failures": 0,
@@ -33,7 +33,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 25,
+   "line": 29,
    "detail": "package install (check pinning): uv pip install \"polars-bio==0.36.0\" \"polars==1.44.2\"",
    "hard": false
   },
@@ -41,7 +41,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 27,
+   "line": 31,
    "detail": "package install (check pinning): uv pip install \"polars-bio[pandas]==0.36.0\" \"polars==1.44.2\"",
    "hard": false
   },
@@ -57,7 +57,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1024,
+   "bytes": 1118,
    "kind": "text"
   },
   {
@@ -67,7 +67,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 12329,
+   "bytes": 12522,
    "kind": "text"
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2127,
+   "bytes": 2164,
    "kind": "text"
   }
  ]

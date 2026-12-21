@@ -1,6 +1,6 @@
 {
  "folder": "skills/geniml",
- "content_sha256": "1641c0132bd4c13f603ec92b4612f01d53aaf3b2c5d014d27e6b71feef5e256f",
+ "content_sha256": "b35939203eecff908789ef4913e7a2e07007a731f7fd9692502d0e4417eff389",
  "files": 17,
  "code_files": 8,
  "code_lines": 2671,
@@ -10,7 +10,7 @@
    "references/utilities.md:445"
   ],
   "api.bedbase.org": [
-   "SKILL.md:273",
+   "SKILL.md:277",
    "references/utilities.md:192"
   ],
   "docs.bedbase.org": [
@@ -29,8 +29,8 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:14",
-   "SKILL.md:172",
+   "SKILL.md:18",
+   "SKILL.md:176",
    "references/bedspace.md:217",
    "references/bedspace.md:274"
   ],
@@ -51,7 +51,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 49,
+   "line": 53,
    "detail": "package install (check pinning): uv pip install \"geniml==0.8.4\" \"gtars==0.10.0\"",
    "hard": false
   },
@@ -59,7 +59,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 55,
+   "line": 59,
    "detail": "package install (check pinning): uv pip install \"torch==2.14.1\" \"gensim==4.4.0\" \"huggingface-hub==2.0.0\" \\",
    "hard": false
   }
@@ -67,7 +67,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 903,
+   "bytes": 998,
    "kind": "text"
   },
   {
@@ -77,7 +77,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 16096,
+   "bytes": 16159,
    "kind": "text"
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2209,
+   "bytes": 2242,
    "kind": "text"
   }
  ]

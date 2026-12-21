@@ -17,3 +17,4 @@ Modified by Darts, 2026-12-18: <short description>. Original: https://github.com
 ```
 
 Added file: `source.json` (Darts credit/review record). `LICENSE` copied verbatim from the downloaded skill folder.
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

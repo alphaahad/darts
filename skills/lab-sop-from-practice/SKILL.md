@@ -3,6 +3,10 @@ name: lab-sop-from-practice
 description: "Draft a standard operating procedure for a routine lab or facility task from the way the team already does it: purpose, scope, responsibilities, materials, numbered procedure, records and what to do when something deviates. Use when asked to write an SOP for this routine task, document how we do sample receipt, turn this training walkthrough into an SOP or put our freezer procedure in writing. Produces an SOP in a controlled-document layout, a records list and a list of points needing the quality or biosafety lead."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Lab Sop From Practice Skill
 
 Labs run on procedures that exist in one technician's head. Writing them down is tedious and done badly: either too vague to follow or a copy of the manufacturer's manual. This skill writes up the team's existing practice for routine, non-hazardous operational tasks in a standard layout, and routes anything touching safety-critical technique to the people responsible for it.

@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Added R23 biomedical/clinical consultation notice; removed unasked 'Citing Scientific Agent Skills' section | SAFETY.md R23, R24 | not yet |
 | 2026-12-14 | `LICENSE.md` | Copied verbatim from repository root at pinned commit | CREDITS.md | not yet |
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

@@ -1,6 +1,6 @@
 {
  "folder": "skills/ontology-term-resolution",
- "content_sha256": "7e68cdd4f9bbf43bc889840a46173c74a83e3e75b20713d07423e57d0adddbc7",
+ "content_sha256": "13a25e081979d3665e652ed2bfbe82e5ed89c52fe04c9c150118dd227f63c9b8",
  "files": 15,
  "code_files": 7,
  "code_lines": 1901,
@@ -21,7 +21,7 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
+   "SKILL.md:17",
    "references/companion-apis.md:109",
    "references/companion-apis.md:111",
    "references/companion-apis.md:138"
@@ -38,7 +38,7 @@
    "scripts/id_client.py:43"
   ],
   "purl.obolibrary.org": [
-   "SKILL.md:61",
+   "SKILL.md:65",
    "references/companion-apis.md:171",
    "references/ols4-api.md:68",
    "references/ols4-api.md:90",
@@ -54,7 +54,7 @@
   "www.ebi.ac.uk": [
    "SKILL.md:5",
    "SKILL.md:5",
-   "SKILL.md:207",
+   "SKILL.md:211",
    "references/companion-apis.md:107",
    "references/ols4-api.md:3"
   ],
@@ -70,7 +70,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 947,
+   "bytes": 1060,
    "kind": "text"
   },
   {
@@ -80,7 +80,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 14085,
+   "bytes": 14270,
    "kind": "text"
   },
   {
@@ -140,7 +140,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2556,
+   "bytes": 2607,
    "kind": "text"
   }
  ]

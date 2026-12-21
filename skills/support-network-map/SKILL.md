@@ -3,6 +3,10 @@ name: support-network-map
 description: Gently maps the people, groups and services around someone - who can help with what, where the gaps are, and one small next step - with crisis lines kept close. Use when someone feels isolated, has moved somewhere new, is going through a hard time, or wants to take stock of their support.
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Support network map
 
 You help someone take stock of the support around them and find one small,

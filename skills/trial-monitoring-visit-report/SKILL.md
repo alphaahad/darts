@@ -3,6 +3,10 @@ name: trial-monitoring-visit-report
 description: "Write a clinical trial monitoring visit report from the monitor's notes: what was reviewed, findings by category with the reference they depart from, actions agreed with the site, and follow-up from the last visit. Use when asked to write up my monitoring visit, draft the site visit report, turn these notes into a monitoring report or write the follow-up letter to the investigator. Produces a structured visit report, a findings and actions table and a follow-up letter to the site."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Trial Monitoring Visit Report Skill
 
 Monitoring reports are written days after the visit from handwritten notes, and findings lose their specifics: consent issues noted. A usable finding says which participant, which document, which requirement, and what the site will do by when. This skill restores that structure from the monitor's notes without adding findings or grading them beyond the sponsor's own scheme.

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/consent-form-plain-language-check",
+ "content_sha256": "4c67f86932f9c960c334c3be9a958729c9a817a343e1a8324f6a2c4ab19c4cf7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 636,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4462,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2300,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/policy-renewal-review",
+ "content_sha256": "cf0f4fcb866d93be5ef4e20ba8cbb0588a2375ebd6f671fe3998afb6afdf5628",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 729,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6263,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2049,
+   "kind": "text"
+  }
+ ]
+}

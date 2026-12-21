@@ -1,0 +1,39 @@
+{
+ "folder": "skills/physio-initial-assessment",
+ "content_sha256": "a83c1d6e10410ce4e2c52c72f205d604c3acbdfd2beffdeebcb13d18bc95f280",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 733,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7766,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2116,
+   "kind": "text"
+  }
+ ]
+}

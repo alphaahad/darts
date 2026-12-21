@@ -1,4 +1,10 @@
 {
+  "rewrites": [
+    { "source": "/api/v1/skills", "destination": "/api/v1?route=skills" },
+    { "source": "/api/v1/skills/:id", "destination": "/api/v1?route=skill&id=:id" },
+    { "source": "/api/v1/markets", "destination": "/api/v1?route=markets" },
+    { "source": "/api/v1/export", "destination": "/api/v1?route=export" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

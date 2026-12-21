@@ -1,0 +1,39 @@
+{
+ "folder": "skills/doctor-visit-prep",
+ "content_sha256": "e06e7af0ccaf84db9be232308433ebd88ca82fd2d28d2cc06811b8619028e76c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 725,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6054,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2050,
+   "kind": "text"
+  }
+ ]
+}

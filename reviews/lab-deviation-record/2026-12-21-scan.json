@@ -1,0 +1,39 @@
+{
+ "folder": "skills/lab-deviation-record",
+ "content_sha256": "bbfb931e049145411f558626abe3c8acb9282fd9da9c890111f11e0e5d5d370d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 610,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4258,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1971,
+   "kind": "text"
+  }
+ ]
+}

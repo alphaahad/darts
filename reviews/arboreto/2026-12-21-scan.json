@@ -1,31 +1,31 @@
 {
  "folder": "skills/arboreto",
- "content_sha256": "38c7b89c5f526dae8fac4d00c30f2314e4eaa3f2b6aa45e51ccc5131bf5e8d1c",
+ "content_sha256": "a6c72c3b4487a301d4fbcf68f265a2300464328f33e984181ceeaaec29252e26",
  "files": 8,
  "code_files": 1,
  "code_lines": 104,
  "suggested_min_class": "C",
  "domains": {
   "arboreto.readthedocs.io": [
-   "SKILL.md:180",
+   "SKILL.md:184",
    "references/distributed_computing.md:95"
   ],
   "docs.dask.org": [
    "references/distributed_computing.md:99"
   ],
   "docs.scipy.org": [
-   "SKILL.md:184",
+   "SKILL.md:188",
    "references/distributed_computing.md:100"
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:12",
-   "SKILL.md:181",
-   "SKILL.md:182",
-   "SKILL.md:183"
+   "SKILL.md:16",
+   "SKILL.md:185",
+   "SKILL.md:186",
+   "SKILL.md:187"
   ],
   "pypi.org": [
-   "SKILL.md:179"
+   "SKILL.md:183"
   ],
   "scikit-learn.org": [
    "references/algorithms.md:91"
@@ -37,7 +37,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 36,
+   "line": 40,
    "detail": "package install (check pinning): uv pip install --python .venv-arboreto/bin/python \\",
    "hard": false
   }
@@ -45,7 +45,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 766,
+   "bytes": 879,
    "kind": "text"
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 9964,
+   "bytes": 10368,
    "kind": "text"
   },
   {
@@ -80,7 +80,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2144,
+   "bytes": 2179,
    "kind": "text"
   }
  ]

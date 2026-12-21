@@ -1,0 +1,39 @@
+{
+ "folder": "skills/outpatient-clinic-letter",
+ "content_sha256": "81a07adf1bdecee469456d06400de8770bb7931a420e7216c8ead8cedebe9cda",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 618,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4104,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2174,
+   "kind": "text"
+  }
+ ]
+}

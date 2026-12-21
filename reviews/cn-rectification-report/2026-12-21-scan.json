@@ -1,0 +1,39 @@
+{
+ "folder": "skills/cn-rectification-report",
+ "content_sha256": "e80e1ef8a4b6fe15193bf3c9e5c027304ac9252264c09a4e6a55acb68656197b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 616,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3638,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2111,
+   "kind": "text"
+  }
+ ]
+}

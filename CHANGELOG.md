@@ -2,6 +2,20 @@
 
 Changes to Darts's standards and policies. Skill additions and removals are recorded in their own review records.
 
+## 2026-12-21 (later)
+
+- **Public API v1** (`api/v1.py`, `/developers/`): read-only JSON endpoints with
+  mandatory credit fields and 120 req/min rate limit.
+- **MCP v3**: `find_dart` structured filters (market, role, risk class, licence,
+  network); `server.json` metadata; `/api/health`.
+- **Signing**: `scripts/sign_registry.py` signs approved skill hashes; public key
+  at `keys/darts-public-key.json`, served at `/keys/`.
+- **CLI**: `cli/darts.py` (`search`, `install`, `verify`).
+- **Site**: `/proof/`, `/stats/`, `/policy/`, `/clients/`, `/kits/`,
+  `/for/<segment>/` landing pages.
+- **R23 boundary notes** added to 146 regulated skills; all 465 regulated
+  approved skills now carry wording.
+
 ## 2026-12-12 (later)
 
 - SAFETY.md v1.2: new rule R24 (a skill must not insert promotion, links or citations into the user's work unasked). While there is one maintainer, the second review for Class B/C may be a separate AI run; the named human still signs off.

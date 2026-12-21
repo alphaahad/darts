@@ -1,6 +1,6 @@
 {
  "folder": "skills/nextflow",
- "content_sha256": "472c1cd452ff3fb5356ccf0b7f43afa2caad40fcfdf49bc02093ae0bd5060f7d",
+ "content_sha256": "cb0f1c3557b00c60ba072c5751f2459fcb0b5aad308e764592f3163d31b6614b",
  "files": 11,
  "code_files": 0,
  "code_lines": 0,
@@ -13,8 +13,8 @@
    "references/containers.md:37"
   ],
   "docs.seqera.io": [
-   "SKILL.md:41",
-   "SKILL.md:201",
+   "SKILL.md:45",
+   "SKILL.md:205",
    "references/configuration.md:3",
    "references/configuration.md:3",
    "references/configuration.md:3"
@@ -24,20 +24,20 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:13",
-   "SKILL.md:41",
-   "SKILL.md:46",
+   "SKILL.md:17",
+   "SKILL.md:45",
+   "SKILL.md:50",
    "references/language.md:3"
   ],
   "nf-co.re": [
-   "SKILL.md:201",
+   "SKILL.md:205",
    "references/developing.md:3",
    "references/developing.md:307",
    "references/nf-core-tools.md:3",
    "references/nf-core-tools.md:91"
   ],
   "training.nextflow.io": [
-   "SKILL.md:201"
+   "SKILL.md:205"
   ],
   "www.htslib.org": [
    "references/developing.md:165"
@@ -102,7 +102,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 993,
+   "bytes": 1106,
    "kind": "text"
   },
   {
@@ -112,7 +112,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 14397,
+   "bytes": 14600,
    "kind": "text"
   },
   {
@@ -152,7 +152,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2269,
+   "bytes": 2304,
    "kind": "text"
   }
  ]

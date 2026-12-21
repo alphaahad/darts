@@ -1,12 +1,13 @@
 {
  "folder": "skills/vendor-review",
- "content_sha256": "6cff8a13d837312fe08bfe195e94d9ddce2ba19906765b39824065c2cd099382",
- "files": 3,
+ "content_sha256": "6a952b0ba1a489a201d0663c4ae015598523ed584572e8beb7bc4374f4e88c32",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:23",
    "source.json:31"
   ],
@@ -19,18 +20,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 617,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 11819,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 3274,
+   "bytes": 3574,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 2042,
+   "bytes": 2079,
    "kind": "text"
   }
  ]

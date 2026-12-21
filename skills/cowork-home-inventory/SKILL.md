@@ -5,6 +5,10 @@ tools: Read, Glob, Grep, Write, Bash, WebSearch
 model: inherit
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Cowork Home Inventory
 
 > **Modified by Darts, 2026-12-19:** added an insurance-boundary rule (SAFETY.md R23, regulated insurance market). Original: https://github.com/onewave-ai/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72/cowork-home-inventory

@@ -4,6 +4,10 @@ description: 识别A股市场中被忽视的小市值高成长公司。当用户
 license: Apache-2.0
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Darts, 2026-12-19: removed references to an external data toolkit and added a professional-advice note. Original: https://github.com/yuping322/finskills/tree/dcce68f4bfae8f8f41af61383b7ea0fb2d63a2a5/China-market/small-cap-growth-identifier
 
 # 小盘成长股发现器

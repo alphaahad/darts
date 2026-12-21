@@ -192,13 +192,52 @@ entries short; link to the detailed record instead of copying it.
   the 146 R23 candidates need human reads; the 6 duplicate pairs and 5 low
   usefulness scores need merge/differentiate or improve decisions.
 
+## 2026-12-21 (later) - Phase 3: API, MCP v3, signing, CLI, kits
+
+- **R23 boundary notes applied**: all 146 flagged regulated skills got a short
+  not-professional-advice block at the top of `SKILL.md`, a `CHANGES.md` entry
+  and a fresh scan record; `audit_r23.py` now reports 465/465 with wording.
+- **MCP v3 (`api/mcp.py`, version 3.0.0)**: `find_dart` supports structured
+  filters (`market`, `role`, `risk_class`, `licence`, `network`) with `query`
+  optional; clientInfo is logged only as an aggregate event, never stored.
+  `server.json` added at the repository root for MCP registry metadata.
+- **Public API v1 (`api/v1.py`)**: read-only JSON endpoints `/api/v1`,
+  `/api/v1/skills`, `/api/v1/skills/{id}`, `/api/v1/markets`, `/api/v1/export`
+  (rewrites in `vercel.json`); every skill carries credit fields, responses
+  state the credit obligation, rate limit 120 requests/min per IP. Docs at
+  `/developers/`.
+- **Health endpoint (`api/health.py`)**: service, version and time for uptime
+  checks.
+- **Signing and provenance (`scripts/sign_registry.py`, `keys/`, `signatures/`)**:
+  approved skills are signed with RSASSA-PKCS1-v1_5 + SHA-256 (2048-bit RSA)
+  over id, risk class and content hash. The private key lives outside the
+  repository (`~/.darts-signing/private-key.json`); only the public key and the
+  signatures are committed and served.
+- **CLI (`cli/darts.py`)**: single-file stdlib Python tool with `search`,
+  `install` (verifies signature and content hash before copying) and `verify`.
+  No npm or pip package.
+- **Site additions**: `/proof/` (proof sheet with review, rejection and sandbox
+  numbers), `/stats/`, `/policy/` with `class-a-only.json`, `no-network.json`,
+  `permissive-licences.json`; `/clients/` setup snippets for ten clients;
+  `/kits/` with the first kit `security-review-starter`; `/for/security-teams/`
+  landing page; `/signatures/<id>.json` and `/keys/`.
+- **CI**: checks now compile `cli/`, run all unit tests, verify a registry
+  signature and build the site; over 2,700 internal links checked locally with
+  zero broken.
+- **Batch 012 re-grade queue**: 44 approved skills re-classed B/C on 2026-12-21;
+  the 197-skill awaiting B/C queue is being run through `sandbox.yml` in batches
+  by `sandbox_queue.py` (results recorded under `reviews/<id>/2026-12-21-sandbox-report.md`).
+
 ## Open items
 
-- **Class B/C sandbox queue** (197 awaiting, plus the approved Class B/C skills
-  still due periodic re-review) and independent second reviews before
-  approval.
-- **Batch 012 re-grade queue**: 44 approved skills re-classed B/C on 2026-12-21
-  await sandbox reports; 46 stayed A.
+- **Class B/C sandbox queue**: 197 awaiting skills were dispatched to
+  `sandbox.yml`; each has a `2026-12-21-sandbox-report.md`. Instruction-only
+  skills are marked PARTIAL (agent-behaviour prompt tests not yet automated).
+  Independent second reviews and the maintainer's sign-off are still pending
+  for all 197.
+- **Approved Class B/C skills** still due periodic re-review.
+- **Phase 2.5 decisions**: 6 duplicate pairs and 5 low-usefulness skills await
+  merge/differentiate or improve decisions.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).
-- **Vercel git integration**: investigate why a push to `main` no longer triggers
-  a production deployment.
+- **Vercel git integration**: confirm production deploy triggers on
+  `git push origin main` after the Phase 3 push.

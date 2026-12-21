@@ -1,6 +1,6 @@
 {
  "folder": "skills/neuropixels-analysis",
- "content_sha256": "d66dcf90e5d111706f652fa1b42c6ae2558da8e2a778087e5627eb3883912e08",
+ "content_sha256": "c91f6611b79304ff18c97375276a8e71ecd03e23bc77bfa7254b2d60d5c654f6",
  "files": 22,
  "code_files": 8,
  "code_lines": 1371,
@@ -13,27 +13,27 @@
    "references/AI_CURATION.md:157"
   ],
   "docs.astral.sh": [
-   "SKILL.md:393"
+   "SKILL.md:397"
   ],
   "docs.internationalbrainlab.org": [
    "references/QUALITY_METRICS.md:120"
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:18",
-   "SKILL.md:445",
-   "SKILL.md:446",
-   "SKILL.md:447"
+   "SKILL.md:22",
+   "SKILL.md:449",
+   "SKILL.md:450",
+   "SKILL.md:451"
   ],
   "huggingface.co": [
-   "SKILL.md:444",
+   "SKILL.md:448",
    "references/AUTOMATED_CURATION.md:120"
   ],
   "kilosort.readthedocs.io": [
    "references/SPIKE_SORTING.md:106"
   ],
   "neuroconv.readthedocs.io": [
-   "SKILL.md:293",
+   "SKILL.md:297",
    "references/ANALYSIS.md:333"
   ],
   "platform.claude.com": [
@@ -43,10 +43,10 @@
    "references/PREPROCESSING.md:92"
   ],
   "spikeinterface.readthedocs.io": [
-   "SKILL.md:25",
-   "SKILL.md:441",
-   "SKILL.md:442",
-   "SKILL.md:443",
+   "SKILL.md:29",
+   "SKILL.md:445",
+   "SKILL.md:446",
+   "SKILL.md:447",
    "references/AI_CURATION.md:158"
   ]
  },
@@ -56,7 +56,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 397,
+   "line": 401,
    "detail": "package install (check pinning): uv pip install \"spikeinterface==0.105.0\" \"probeinterface==0.4.0\" \"neo==0.14.5\" \"numpy==2.5.5\" \"scipy==1.18.1\" \"pandas==3.1.2\" \"",
    "hard": false
   },
@@ -64,7 +64,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 400,
+   "line": 404,
    "detail": "package install (check pinning): uv pip install \"kilosort==4.1.7\"          # Separate environment; follow upstream PyTorch/CUDA setup",
    "hard": false
   },
@@ -72,7 +72,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 402,
+   "line": 406,
    "detail": "package install (check pinning): uv pip install \"mountainsort5==0.5.10\"     # Mountainsort5 (CPU)",
    "hard": false
   },
@@ -80,7 +80,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 405,
+   "line": 409,
    "detail": "package install (check pinning): uv pip install \"huggingface_hub==2.7.0\" \"skops==0.16.0\"",
    "hard": false
   },
@@ -88,7 +88,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 408,
+   "line": 412,
    "detail": "package install (check pinning): uv pip install \"anthropic==2.20.0\"",
    "hard": false
   },
@@ -96,7 +96,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 411,
+   "line": 415,
    "detail": "package install (check pinning): uv pip install \"ibl-neuropixel==1.15.1\" \"ibllib==4.2.0\" \"bombcell==0.94\"",
    "hard": false
   }
@@ -104,7 +104,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 999,
+   "bytes": 1112,
    "kind": "text"
   },
   {
@@ -114,7 +114,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 20040,
+   "bytes": 19995,
    "kind": "text"
   },
   {
@@ -209,7 +209,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2906,
+   "bytes": 2953,
    "kind": "text"
   }
  ]

@@ -3,6 +3,10 @@ name: gp-specialist-referral-letter
 description: "Draft a referral letter from a GP or ward doctor to a specialty so that it can be triaged in one read: the question being asked, the findings that support it, what has been tried, and what the patient has been told. Use when asked to write a referral letter, refer this patient to cardiology, draft a two-week-wait style referral or tidy my referral before I send it. Produces a structured referral letter with a one-line ask, a triage summary and a list of missing information."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Gp Specialist Referral Letter Skill
 
 A referral is read by someone deciding in under a minute how soon to see the patient. Letters that bury the question under the full history get triaged on guesswork. This skill puts the ask first, gives the triager the facts that change urgency, and shows what is missing before the letter goes.

@@ -1,19 +1,20 @@
 {
  "folder": "skills/connect-required-verification-information",
- "content_sha256": "fd3025fdba4ca8bbbd5f1239251b4c5c10dd6a97e9912174723a328cc0d574ac",
- "files": 3,
+ "content_sha256": "07a2475cd596baa1b5983ff6c22a4004b1b3208f20ca513141714911c1133b9d",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "docs.stripe.com": [
-   "SKILL.md:142",
-   "SKILL.md:143",
-   "SKILL.md:144",
-   "SKILL.md:154",
-   "SKILL.md:155"
+   "SKILL.md:146",
+   "SKILL.md:147",
+   "SKILL.md:148",
+   "SKILL.md:158",
+   "SKILL.md:159"
   ],
   "github.com": [
+   "CHANGES.md:4",
    "source.json:23",
    "source.json:31"
   ]
@@ -22,18 +23,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 662,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 1101,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 29259,
+   "bytes": 29246,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 1885,
+   "bytes": 1950,
    "kind": "text"
   }
  ]

@@ -1,0 +1,23 @@
+<div class="wrap prose-page">
+<h1>Darts for security-conscious teams</h1>
+<p class="lead">Reviewed, instructions-only skills that help a small engineering team review changes the same way every time: threat model, code and access review, and CI workflow hardening. Every skill is pinned to a source commit, scanned, and signed.</p>
+
+<h2>Start with a kit</h2>
+<p><a class="btn btn-primary" href="${root}kits/security-review-starter/">Open the Security Review Starter kit</a></p>
+<p>The kit bundles four Class A (instructions only, no network) skills under MIT and Apache-2.0 licences, with a single verified zip download and a credit sheet for every author.</p>
+
+<h2>Use a policy pack</h2>
+<ul>
+  <li><a href="${root}policy/class-a-only.json"><code>class-a-only.json</code></a> &mdash; instructions only, no code, no network.</li>
+  <li><a href="${root}policy/no-network.json"><code>no-network.json</code></a> &mdash; declared no network use.</li>
+  <li><a href="${root}policy/permissive-licences.json"><code>permissive-licences.json</code></a> &mdash; MIT, Apache-2.0, BSD, ISC, CC0, Unlicense or CC-BY-4.0.</li>
+</ul>
+
+<h2>Verify before you deploy</h2>
+<p>Every approved dart has a content hash signed with the Darts signing key. Check a skill folder on a build agent before it is used:</p>
+<pre><code>python darts verify &lt;skill-folder&gt;</code></pre>
+<p class="small">Public key: <a href="${root}keys/darts-public-key.json"><code>/keys/darts-public-key.json</code></a>. Trust model: <a href="$repo/blob/main/keys/README.md" rel="noopener">keys/README.md</a>. The <a href="${root}proof/">proof sheet</a> shows review, rejection and sandbox numbers.</p>
+
+<h2>Connect your AI client</h2>
+<p>Add the remote MCP server <code>https://darts.surf/api/mcp</code> to OpenCode, Claude Code, Cursor, Codex, Gemini CLI or another client. <a href="${root}clients/">Client setup snippets</a> list the exact configuration for each.</p>
+</div>

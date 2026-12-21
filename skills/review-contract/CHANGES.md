@@ -18,3 +18,4 @@ Modified by Skilling, 2026-12-12: <short description>. Original: <url>
 ```
 
 Added file: `LICENSE`, copied verbatim from the repository root at the pinned commit (the original skill folder had none). The upstream LICENSE file carries a few lines of unrelated text after the Apache-2.0 terms; it is kept verbatim.
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

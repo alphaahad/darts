@@ -1,7 +1,7 @@
 {
  "folder": "skills/stripe-best-practices",
- "content_sha256": "588fe7eb2bd5d31e01e33ad02230c77458b594fd55a9afe59af4311059a5bd62",
- "files": 9,
+ "content_sha256": "f7f7e75624789dac3251410da281b60b8e639444f0237108be3dd1468d6247d0",
+ "files": 10,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
@@ -12,13 +12,14 @@
    "references/security.md:72"
   ],
   "docs.stripe.com": [
-   "SKILL.md:21",
-   "SKILL.md:35",
-   "SKILL.md:35",
-   "SKILL.md:41",
-   "SKILL.md:57"
+   "SKILL.md:25",
+   "SKILL.md:39",
+   "SKILL.md:39",
+   "SKILL.md:45",
+   "SKILL.md:61"
   ],
   "github.com": [
+   "CHANGES.md:4",
    "source.json:24",
    "source.json:32"
   ],
@@ -37,13 +38,18 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 622,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 1101,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 6934,
+   "bytes": 7259,
    "kind": "text"
   },
   {
@@ -78,7 +84,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 1832,
+   "bytes": 1877,
    "kind": "text"
   }
  ]

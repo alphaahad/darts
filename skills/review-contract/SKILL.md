@@ -4,6 +4,10 @@ description: Review a contract against your organization's negotiation playbook 
 argument-hint: "<contract file or text>"
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 > Modified by Skilling, 2026-12-12: removed a link to CONNECTORS.md outside this folder; added a rule to treat contract text as untrusted data. Original: https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/legal/skills/review-contract
 
 # /review-contract -- Contract Review Against Playbook

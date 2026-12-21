@@ -1,19 +1,19 @@
 {
  "folder": "skills/molecular-dynamics",
- "content_sha256": "df10d8ab79b9623d687a23104c9bbcb485aa05e50516f9ef4fd1608d09f9f1e1",
+ "content_sha256": "1f18beadca08008264e9475fcd412320c5826400fd1bbbd3d486364515892967",
  "files": 6,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "ambermd.org": [
-   "SKILL.md:477"
+   "SKILL.md:481"
   ],
   "charmm-gui.org": [
-   "SKILL.md:476"
+   "SKILL.md:480"
   ],
   "docs.mdanalysis.org": [
-   "SKILL.md:473",
+   "SKILL.md:477",
    "references/mdanalysis_analysis.md:253",
    "references/mdanalysis_analysis.md:254",
    "references/mdanalysis_analysis.md:255",
@@ -32,23 +32,23 @@
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:12",
+   "SKILL.md:16",
    "references/system_preparation.md:81",
    "references/system_preparation.md:82",
    "references/system_preparation.md:85"
   ],
   "manual.gromacs.org": [
-   "SKILL.md:474"
+   "SKILL.md:478"
   ],
   "mdanalysis.org": [
-   "SKILL.md:21"
+   "SKILL.md:25"
   ],
   "openmm.org": [
-   "SKILL.md:20",
-   "SKILL.md:472"
+   "SKILL.md:24",
+   "SKILL.md:476"
   ],
   "www.ks.uiuc.edu": [
-   "SKILL.md:475"
+   "SKILL.md:479"
   ]
  },
  "hard_failures": 0,
@@ -65,7 +65,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 31,
+   "line": 35,
    "detail": "package install (check pinning): uv pip install --python .venv-md/bin/python \"openmm==8.6.1\" \"MDAnalysis==2.10.0\" \"matplotlib==3.9.2\" \"pandas==2.2.3\"",
    "hard": false
   },
@@ -81,7 +81,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 741,
+   "bytes": 854,
    "kind": "text"
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 19708,
+   "bytes": 19633,
    "kind": "text"
   },
   {
@@ -106,7 +106,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2296,
+   "bytes": 2341,
    "kind": "text"
   }
  ]

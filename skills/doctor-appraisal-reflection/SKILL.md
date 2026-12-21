@@ -3,6 +3,10 @@ name: doctor-appraisal-reflection
 description: "Turn a doctor's raw notes about a case, course, audit or piece of feedback into a reflective entry for an appraisal or revalidation portfolio: what happened, what was learned, what changed in practice, and what evidence shows it. Use when asked to write a reflection for my appraisal, turn this CPD into a reflective note, reflect on this patient feedback or help with my portfolio entry. Produces a concise reflective entry, a link to the relevant domains of professional practice and an evidence list."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Doctor Appraisal Reflection Skill
 
 Appraisal reflections are often a description of the event followed by the sentence I will be more careful. An appraiser is looking for a change in practice and evidence of it. This skill keeps the description short and spends the words on what changed, anonymised so the entry is safe to keep.

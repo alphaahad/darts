@@ -3,6 +3,10 @@ name: court-report-structure
 description: "Structure a social worker's report or statement for a court or panel from the assessment and chronology: what the court is being asked to decide, the evidence in order, analysis of the realistic options, the recommendation and the person's views. Use when asked to structure my court statement, draft a report for the panel, set out the options analysis or check my court report before legal see it. Produces a report skeleton with the evidence mapped to each section, an options table and a list of points for the legal team."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Court Report Structure Skill
 
 A court report is read by people testing every sentence. The weak points are always the same: assertion without evidence, an option dismissed in a line, and the family's views tacked on at the end. This skill lays out the argument so each conclusion can be traced, and leaves legal questions to the lawyers.

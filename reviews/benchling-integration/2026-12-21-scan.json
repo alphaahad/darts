@@ -1,28 +1,28 @@
 {
  "folder": "skills/benchling-integration",
- "content_sha256": "d9f19a68c5d942dc3ed7a35613d8edc2627511569479b133d54440dde9dcb63c",
+ "content_sha256": "c99a4612cd344057102bcdb932b17cd4d841b34622168b1e69ce2f1452b591d4",
  "files": 9,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "benchling.com": [
-   "SKILL.md:179",
-   "SKILL.md:180",
+   "SKILL.md:183",
+   "SKILL.md:184",
    "references/api_endpoints.md:3",
    "references/authentication.md:140",
    "references/eventbridge.md:12"
   ],
   "docs.benchling.com": [
-   "SKILL.md:50",
-   "SKILL.md:51",
+   "SKILL.md:54",
+   "SKILL.md:55",
    "references/api_endpoints.md:13",
    "references/api_endpoints.md:271",
    "references/api_endpoints.md:281"
   ],
   "github.com": [
    "CHANGES.md:4",
-   "SKILL.md:40",
+   "SKILL.md:44",
    "source.json:23",
    "source.json:31"
   ],
@@ -37,7 +37,7 @@
    "rule": "R11",
    "check": "shell-pattern",
    "file": "SKILL.md",
-   "line": 82,
+   "line": 86,
    "detail": "package install (check pinning): uv pip install \"benchling-sdk==1.25.0\"",
    "hard": false
   },
@@ -53,7 +53,7 @@
  "inventory": [
   {
    "file": "CHANGES.md",
-   "bytes": 1087,
+   "bytes": 1200,
    "kind": "text"
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "file": "SKILL.md",
-   "bytes": 8221,
+   "bytes": 8625,
    "kind": "text"
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "file": "source.json",
-   "bytes": 2042,
+   "bytes": 2090,
    "kind": "text"
   }
  ]

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/doctor-appraisal-reflection",
+ "content_sha256": "4a47430845358b260ec944ef5465c1825e1443f38aff5cf513f6444116b120cd",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 624,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3925,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2111,
+   "kind": "text"
+  }
+ ]
+}

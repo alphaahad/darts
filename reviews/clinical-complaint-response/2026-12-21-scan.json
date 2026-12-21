@@ -1,0 +1,39 @@
+{
+ "folder": "skills/clinical-complaint-response",
+ "content_sha256": "a9906c101fcadba7f9d5708de94a01e6a804a3d9d9d4c2b96004122c7ac2fc1e",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 624,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4299,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2045,
+   "kind": "text"
+  }
+ ]
+}

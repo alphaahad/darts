@@ -1,0 +1,39 @@
+{
+ "folder": "skills/cash-watch",
+ "content_sha256": "07373206b62cb1c4371f29179082cbad7cabb1a8a0738bf72a85da7ec1e7eb2a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 718,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4643,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2013,
+   "kind": "text"
+  }
+ ]
+}

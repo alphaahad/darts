@@ -1,12 +1,13 @@
 {
  "folder": "skills/support-network-map",
- "content_sha256": "de3c5a9b63f3518c0d7ba38633315eacd98531ac6cdaec05d19b56bfa9ac1d8e",
- "files": 3,
+ "content_sha256": "52e241f03121e4082ec757ae7a65db47fdde25d351ecab5db7a53efe74fccc75",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:21",
    "source.json:29"
   ]
@@ -15,18 +16,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 593,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 1075,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 7672,
+   "bytes": 8076,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 1878,
+   "bytes": 1924,
    "kind": "text"
   }
  ]

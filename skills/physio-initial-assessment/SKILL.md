@@ -3,6 +3,10 @@ name: physio-initial-assessment
 description: "Structure a physiotherapy initial assessment so the subjective drives the objective and the plan follows from both — the history that localises the problem, the red and yellow flags screened deliberately, and goals set in the patient's own terms. Use when asked to structure a physio initial assessment, write an assessment template, document a first appointment, or improve subjective examination. Produces the subjective structure, the flag screen, the objective examination plan, the working hypothesis with competing explanations, and patient-centred goals. A documentation framework for a licensed clinician."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Physiotherapy Initial Assessment

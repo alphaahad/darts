@@ -3,6 +3,10 @@ name: therapy-treatment-plan
 description: "Draft a treatment plan from an assessment: the problems to work on, goals the client would recognise, how progress will be measured, the interventions planned in the practitioner's model, session frequency and a review date. Use when asked to write a treatment plan, set therapy goals with this client, draft a care plan for counselling or plan the next twelve sessions. Produces a plan table with measurable goals, a session outline and a review schedule."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Therapy Treatment Plan Skill
 
 Plans written for a funder say reduce anxiety and nothing else. A plan the client helped write says what they will be doing differently and how both of you will know. This skill turns the assessment into goals that can be seen and counted, linked to what the practitioner intends to do.

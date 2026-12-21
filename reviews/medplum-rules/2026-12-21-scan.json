@@ -1,0 +1,57 @@
+{
+ "folder": "skills/medplum-rules",
+ "content_sha256": "b5534b58cd6246a0dd61c1ec8007f2b8f6117e3b1b3fbc1976ff11032a03979c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "SKILL.md:269"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "hl7.org": [
+   "SKILL.md:37",
+   "SKILL.md:44",
+   "SKILL.md:126"
+  ],
+  "loinc.org": [
+   "SKILL.md:37"
+  ],
+  "snomed.info": [
+   "SKILL.md:37"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 597,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17438,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1902,
+   "kind": "text"
+  }
+ ]
+}

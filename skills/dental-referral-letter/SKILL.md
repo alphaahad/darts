@@ -3,6 +3,10 @@ name: dental-referral-letter
 description: "Write a dental referral letter a specialist can act on without ringing you back — the question you are actually asking, the findings and images that support it, and what you have already tried. Use when asked to write a referral to an endodontist, oral surgeon, periodontist or orthodontist, refer a patient to a specialist, or when a referral was returned for more information. Produces the referral letter, the attachment list, the urgency marker, and the patient-facing explanation. Communication support only; the clinical assessment and the decision to refer are the referring clinician's."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Dental Referral Letter

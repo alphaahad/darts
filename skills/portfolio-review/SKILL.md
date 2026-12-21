@@ -3,6 +3,10 @@ name: portfolio-review
 description: "Review a personal investment portfolio against the owner's own goals and rules: how it is spread, where it is concentrated, what it costs, how far it has drifted from its targets, and which questions to take to an adviser. Use when asked to review my portfolio, am I too concentrated, check my asset allocation, how far have I drifted from my targets, or prepare questions for my financial adviser. Produces an allocation breakdown computed from the holdings supplied, a concentration and cost check, a drift table against stated targets, and a list of decisions for the owner. It is general information, not personalised financial advice."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 *Modified by Darts, 2026-12-18: removed promotional or dangling external references*
 
 # Portfolio Review Skill

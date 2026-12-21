@@ -1,0 +1,39 @@
+{
+ "folder": "skills/trial-monitoring-visit-report",
+ "content_sha256": "46037832356046a1af3165f01c1daded43841025e3f55abed135185f2b6f4d61",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 628,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4476,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2264,
+   "kind": "text"
+  }
+ ]
+}

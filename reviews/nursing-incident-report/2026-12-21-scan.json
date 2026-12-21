@@ -1,0 +1,39 @@
+{
+ "folder": "skills/nursing-incident-report",
+ "content_sha256": "b9c707285d0d743528a912ab51e5517a93ebbe015a5593958bc827d77d9ac3ce",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 731,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5314,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2099,
+   "kind": "text"
+  }
+ ]
+}

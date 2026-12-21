@@ -1,0 +1,92 @@
+[
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "summary": "Add Darts as a remote MCP server in opencode.json, or install a skill folder directly.",
+    "config_title": "opencode.json",
+    "config_lang": "json",
+    "config": "{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"mcp\": {\n    \"darts\": {\n      \"type\": \"remote\",\n      \"url\": \"https://darts.surf/api/mcp\",\n      \"enabled\": true\n    }\n  }\n}",
+    "skills": "Skills are plain folders with SKILL.md. Download one from its page or with the CLI and place it where your OpenCode setup loads skills, then start a new session."
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "summary": "Add Darts with one command, or install skill folders into ~/.claude/skills/.",
+    "config_title": "Terminal command",
+    "config_lang": "bash",
+    "config": "claude mcp add --transport http darts https://darts.surf/api/mcp",
+    "skills": "Unzip a downloaded dart into ~/.claude/skills/ (personal) or .claude/skills/ (one project). The repository also ships .claude-plugin/marketplace.json for plugin marketplaces."
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "summary": "Add Darts to the project or user MCP configuration.",
+    "config_title": ".cursor/mcp.json (project) or ~/.cursor/mcp.json (user)",
+    "config_lang": "json",
+    "config": "{\n  \"mcpServers\": {\n    \"darts\": {\n      \"url\": \"https://darts.surf/api/mcp\"\n    }\n  }\n}",
+    "skills": "Cursor uses the MCP server to search skills on demand. To keep a skill locally, extract the zip into your project and reference its SKILL.md from your rules."
+  },
+  {
+    "id": "gemini-cli",
+    "name": "Gemini CLI",
+    "summary": "Add Darts as a streamable HTTP MCP server in Gemini CLI settings.",
+    "config_title": "~/.gemini/settings.json",
+    "config_lang": "json",
+    "config": "{\n  \"mcpServers\": {\n    \"darts\": {\n      \"httpUrl\": \"https://darts.surf/api/mcp\"\n    }\n  }\n}",
+    "skills": "Prefer local folders? Unzip a dart into the skills folder your Gemini CLI setup uses and restart the session."
+  },
+  {
+    "id": "codex",
+    "name": "Codex",
+    "summary": "Add Darts to the Codex config.toml as an MCP server.",
+    "config_title": "~/.codex/config.toml",
+    "config_lang": "toml",
+    "config": "[mcp_servers.darts]\nurl = \"https://darts.surf/api/mcp\"",
+    "skills": "You can also unpack a downloaded dart into ~/.codex/skills/ and mention it in a prompt."
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "summary": "Add Darts to Cline's MCP servers JSON.",
+    "config_title": "Cline MCP settings (cline_mcp_settings.json)",
+    "config_lang": "json",
+    "config": "{\n  \"mcpServers\": {\n    \"darts\": {\n      \"type\": \"streamableHttp\",\n      \"url\": \"https://darts.surf/api/mcp\",\n      \"disabled\": false,\n      \"autoApprove\": []\n    }\n  }\n}",
+    "skills": "Cline calls the MCP tools to search and read approved skills. Nothing is executed on your machine unless you install and run a Class B or C skill yourself."
+  },
+  {
+    "id": "continue",
+    "name": "Continue",
+    "summary": "Add Darts to Continue's config.yaml MCP server list.",
+    "config_title": "~/.continue/config.yaml",
+    "config_lang": "yaml",
+    "config": "mcpServers:\n  - name: Darts\n    type: streamable-http\n    url: https://darts.surf/api/mcp",
+    "skills": "Continue can also read local skill folders when you add them to its context providers; MCP is the shortest path."
+  },
+  {
+    "id": "goose",
+    "name": "Goose",
+    "summary": "Add Darts as a streamable HTTP extension in Goose's config.yaml.",
+    "config_title": "~/.config/goose/config.yaml",
+    "config_lang": "yaml",
+    "config": "extensions:\n  darts:\n    type: streamable_http\n    uri: https://darts.surf/api/mcp\n    enabled: true",
+    "skills": "Goose discovers the Darts tools through the extension and can fetch any approved SKILL.md on request."
+  },
+  {
+    "id": "vscode-copilot",
+    "name": "VS Code Copilot",
+    "summary": "Add Darts to the workspace MCP configuration (.vscode/mcp.json).",
+    "config_title": ".vscode/mcp.json",
+    "config_lang": "json",
+    "config": "{\n  \"servers\": {\n    \"darts\": {\n      \"type\": \"http\",\n      \"url\": \"https://darts.surf/api/mcp\"\n    }\n  }\n}",
+    "skills": "In Agent mode, enable the darts server in the tools picker. To use a skill as instructions without MCP, download the zip and keep its SKILL.md in your workspace."
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "summary": "Aider reads files rather than remote MCP servers: install a dart with the CLI and add its SKILL.md to Aider's read list.",
+    "config_title": ".aider.conf.yml",
+    "config_lang": "yaml",
+    "config": "read:\n  - skills/darts/<skill-id>/SKILL.md",
+    "skills": "Install with: ./darts install <skill-id> --dir skills/darts. Aider then loads that skill's instructions as read-only context for the session."
+  }
+]

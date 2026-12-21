@@ -1,0 +1,76 @@
+{
+ "folder": "skills/concept-board-analyzer",
+ "content_sha256": "fd90132c507417b17e36cafd58686e05a631b85c93826529c682ceea4d899cd4",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "references/data-queries.md:3",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:186",
+   "LICENSE:195",
+   "LICENSE.txt:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 3,
+   "detail": "package install (check pinning): - **2026-12-19** — `SKILL.md` and `references/data-queries.md`: removed instructions that installed and ran an external data to",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 855,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11274,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 565,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2635,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-queries.md",
+   "bytes": 3346,
+   "kind": "text"
+  },
+  {
+   "file": "references/methodology.md",
+   "bytes": 13939,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-template.md",
+   "bytes": 833,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

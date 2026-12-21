@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-14 | `scripts/pipeline_analyzer.py`, `scripts/forecast_accuracy_tracker.py`, `scripts/gtm_efficiency_calculator.py` | Confined input file paths so any path resolving (after following symlinks) outside the current working folder is refused before opening | Sandbox testing showed scripts could read arbitrary paths outside the working folder (SAFETY.md checklist C) | not yet |
+| 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |

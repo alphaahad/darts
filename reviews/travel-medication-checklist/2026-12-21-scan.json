@@ -1,12 +1,13 @@
 {
  "folder": "skills/travel-medication-checklist",
- "content_sha256": "274a901fceebf1f4c293eeea637610732d363132d7f9a56b9d69fb75573f3ea8",
- "files": 3,
+ "content_sha256": "af4ff58a29757d3d6ec682ad9a5c981b8e2b65b5251b162811af74da0109a146",
+ "files": 4,
  "code_files": 0,
  "code_lines": 0,
  "suggested_min_class": "A",
  "domains": {
   "github.com": [
+   "CHANGES.md:4",
    "source.json:22",
    "source.json:30"
   ]
@@ -15,18 +16,23 @@
  "findings": [],
  "inventory": [
   {
+   "file": "CHANGES.md",
+   "bytes": 609,
+   "kind": "text"
+  },
+  {
    "file": "LICENSE",
    "bytes": 1075,
    "kind": "text"
   },
   {
    "file": "SKILL.md",
-   "bytes": 10104,
+   "bytes": 10508,
    "kind": "text"
   },
   {
    "file": "source.json",
-   "bytes": 2003,
+   "bytes": 2057,
    "kind": "text"
   }
  ]

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/comparative-market-analysis",
+ "content_sha256": "ddfc13f3a01c1306353ec1ecb5c057bfb577ae921447a787adf1c81bd9276271",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 735,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4716,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2109,
+   "kind": "text"
+  }
+ ]
+}

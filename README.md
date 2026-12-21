@@ -52,6 +52,15 @@ scripts/build_taxonomy.py   regenerates TAXONOMY.md
 scripts/build_site.py       builds the static site and skill zip bundles
 ```
 
+## Use it from code
+
+- **CLI:** [cli/README.md](cli/README.md) — one-file `darts search`, `darts install`, `darts verify` (stdlib Python, no npm/pip package).
+- **Public API v1:** https://darts.surf/developers/ — read-only JSON endpoints for list/search, get-by-id, markets and bulk export, with mandatory credit fields and per-IP rate limits.
+- **Remote MCP server:** `https://darts.surf/api/mcp` — `find_dart` with structured filters (market, role, risk class, licence, network), `get_dart`, `list_fields`, plus resources. Client snippets: https://darts.surf/clients/
+- **Signing:** [keys/README.md](keys/README.md) — approved skill hashes are signed with the Darts RSA key; public key at https://darts.surf/keys/darts-public-key.json.
+- **Policy packs and kits:** https://darts.surf/policy/ and https://darts.surf/kits/ — machine-readable filtered lists and curated bundles.
+- **Proof and stats:** https://darts.surf/proof/ and https://darts.surf/stats/ — live review, rejection and sandbox numbers.
+
 ## Get involved
 
 - **Suggest a skill:** open an issue using the *Suggest a skill* form.

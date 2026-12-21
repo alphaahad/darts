@@ -1,0 +1,39 @@
+{
+ "folder": "skills/climate-risk-assessment",
+ "content_sha256": "db16f00a7b44bd0609e0bc54bd2274d49a5a830e8bc23ee353a3daeded9ce931",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 731,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7003,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2096,
+   "kind": "text"
+  }
+ ]
+}

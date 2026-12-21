@@ -1,0 +1,39 @@
+{
+ "folder": "skills/clinical-supervision-prep",
+ "content_sha256": "673ba54374f06a97c32cb4c31d461688f91cde743a8bf543f652d5de05500833",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 620,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3900,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2014,
+   "kind": "text"
+  }
+ ]
+}

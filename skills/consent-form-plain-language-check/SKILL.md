@@ -3,6 +3,10 @@ name: consent-form-plain-language-check
 description: "Check a participant information sheet and consent form for plain language and completeness against the headings your ethics committee or sponsor template requires: reading level, sentence length, undefined terms, missing sections and statements that overpromise. Use when asked to check my consent form is readable, simplify this participant information sheet, review the consent document before ethics submission or find the jargon in this form. Produces a readability report, a section checklist against the supplied template, a list of rewrites and questions for the investigator."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Consent Form Plain Language Check Skill
 
 Consent documents are written by researchers and approved by committees, and participants sign what they have not understood. Plain language is a requirement in most ethics guidance and rarely achieved. This skill measures the text, rewrites the worst sentences, and checks sections against the template you supply. It does not decide what the ethics committee requires.

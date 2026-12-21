@@ -1,0 +1,39 @@
+{
+ "folder": "skills/second-opinion-request",
+ "content_sha256": "8ee25665a01c221e5bbc35b4036f009a8d15ea85d02966dc94f4702cf57fddfc",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 931,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6931,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2084,
+   "kind": "text"
+  }
+ ]
+}

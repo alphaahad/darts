@@ -3,6 +3,10 @@ name: inspection-deficiency-response
 description: "Draft the response to deficiencies raised at a port state, vetting or class inspection: each deficiency as recorded, immediate rectification, root cause, corrective and preventive action, evidence and close-out status. Use when asked to respond to these inspection deficiencies, write the corrective action plan after the vetting inspection, answer the port state control report or close out these observations. Produces a deficiency response table, a corrective action plan and an evidence index."
 ---
 
+*Modified by Darts, 2026-12-21: added a not-professional-advice boundary note. Original author and source: see CHANGES.md.*
+
+> **Not professional advice.** This skill provides general information and drafting help only. It is not a substitute for advice from a qualified professional (legal, medical, financial or tax, as relevant). For decisions about your situation, consult a qualified professional.
+
 # Inspection Deficiency Response Skill
 
 Inspection responses are judged on whether the operator understood why the deficiency existed, not on how fast the item was fixed. A reply of lamp replaced closes the item and tells the reader the system did not catch it. This skill separates the fix from the cause and asks, for each one, what else on board or in the fleet shares it.

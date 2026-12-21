@@ -1,0 +1,39 @@
+{
+ "folder": "skills/client-discharge-notes",
+ "content_sha256": "7c1149e87db950682e4d0f945d697005ae2c7a3cb730522083fc0c846a4a54bb",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 730,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4120,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2025,
+   "kind": "text"
+  }
+ ]
+}

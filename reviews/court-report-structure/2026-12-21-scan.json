@@ -1,0 +1,39 @@
+{
+ "folder": "skills/court-report-structure",
+ "content_sha256": "9595d54c96003dd4f8522a7d1a1a00d9c5d3931f07501108cda4bd8dba65e49c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 614,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4114,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2055,
+   "kind": "text"
+  }
+ ]
+}

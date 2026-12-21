@@ -1,0 +1,39 @@
+{
+ "folder": "skills/faith-transition-companion",
+ "content_sha256": "acefdd19fba75118e50b4c5de08513ae26ee9e793955320483e959e1afa759b6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 734,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8375,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2060,
+   "kind": "text"
+  }
+ ]
+}
