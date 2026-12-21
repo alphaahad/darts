@@ -178,6 +178,19 @@ entries short; link to the detailed record instead of copying it.
   rewrote CHANGES.md to the standard table) and `i-have-adhd` (CHANGES.md table
   format). All 98 own-work records have pinned commits. Report:
   `reviews/LICENCE-AUDIT-2026-12-21.md`.
+- **Phase 2.5 first pass (machine-assisted, pending human spot-check)**:
+  `audit_r23.py` scanned 465 approved health/legal/finance skills for
+  not-professional-advice boundary wording: 319 have it, 146 need a human R23
+  read (`reviews/R23-AUDIT-2026-12-21.md`). `find_duplicates.py` found 6
+  near-duplicate description pairs (`reviews/DUPLICATES-2026-12-21.md`).
+  `score_usefulness.py` scored all 2,569 approved skills on the rubric
+  trigger clarity + non-overlap + testability (average 2.94; 5 scored 0-1 for
+  spot-check: market-research, product-research, seo-ai-visibility, smb-router,
+  stripe-docs; report `reviews/USEFULNESS-2026-12-21.md`).
+- **Open for next run**: the 197-skill B/C sandbox queue needs Docker or the
+  manual `sandbox.yml` dispatch (no Docker on the maintainer's machine yet);
+  the 146 R23 candidates need human reads; the 6 duplicate pairs and 5 low
+  usefulness scores need merge/differentiate or improve decisions.
 
 ## Open items
 
