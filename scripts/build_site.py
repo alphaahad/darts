@@ -811,8 +811,9 @@ class Site:
             self.page(f"{key}/index.html", title, body, desc, cur)
         dev_body = self.tpl["developers"].substitute(root="../", repo=REPO_URL)
         self.page("developers/index.html", "Public API v1 | Darts",
+                  dev_body,
                   "Read-only JSON API for the approved Darts registry, with credit fields, rate limits and licence pass-through obligations.",
-                  dev_body, "developers")
+                  "developers")
         body = self.tpl["notfound"].substitute(root=self.base_path, repo=REPO_URL)
         self.page("404.html", "Page not found | Darts", body, "Page not found.", root_override=self.base_path)
 
@@ -897,7 +898,7 @@ class Site:
                 skill_rows="\n".join(rows),
             )
             self.page(f"kits/{kid}/index.html", f"{k['title']} | Darts",
-                      f"Kit: {k['title']} — {len(chosen)} approved darts for {k['segment']}.", body, "kits")
+                      body, f"Kit: {k['title']} — {len(chosen)} approved darts for {k['segment']}.", "kits")
             self.kits.append({"id": kid, "title": k["title"], "segment": k["segment"], "count": len(chosen),
                               "size": out.stat().st_size})
             cards.append(
@@ -906,8 +907,9 @@ class Site:
             )
         body = self.tpl["kits"].substitute(root="../", cards="\n".join(cards) or "<p>No kits published yet.</p>")
         self.page("kits/index.html", "Kits | Darts",
+                  body,
                   "Curated bundles of approved Darts skills for one job, with a single zip download.",
-                  body, "kits")
+                  "kits")
 
     def build_landings(self):
         for f in sorted((SRC / "templates").glob("for-*.html")):
@@ -917,7 +919,7 @@ class Site:
                 continue
             body = string.Template(f.read_text(encoding="utf-8")).substitute(root="../../", repo=REPO_URL)
             self.page(f"for/{seg}/index.html", f"Darts for {seg.replace('-', ' ').title()} | Darts",
-                      f"Safety-reviewed AI skills for {seg.replace('-', ' ')}.", body, "")
+                      body, f"Safety-reviewed AI skills for {seg.replace('-', ' ')}.")
 
     def build_clients(self):
         data = json.loads((SRC / "clients.json").read_text(encoding="utf-8"))
@@ -927,15 +929,16 @@ class Site:
         )
         body = self.tpl["clients"].substitute(root="../", cards=cards)
         self.page("clients/index.html", "Client setup | Darts",
+                  body,
                   "Configure Darts MCP or skill folders in OpenCode, Claude Code, Cursor, Gemini CLI, Codex, Cline, Continue, Goose, VS Code Copilot and Aider.",
-                  body, "clients")
+                  "clients")
         for c in data:
             body = self.tpl["client"].substitute(
                 root="../../", name=esc(c["name"]), summary=esc(c["summary"]),
                 config_title=esc(c["config_title"]), config=esc(c["config"]), skills=esc(c["skills"]),
             )
             self.page(f"clients/{c['id']}/index.html", f"{c['name']} setup | Darts",
-                      f"How to connect {c['name']} to Darts.", body, "clients")
+                      body, f"How to connect {c['name']} to Darts.", "clients")
 
     def build_signatures(self):
         reg = ROOT / "signatures" / "registry.json"
@@ -1022,8 +1025,9 @@ class Site:
             root="../", repo=REPO_URL, numbers=numbers, sandbox_note=esc(sandbox_note), signing_note=signing_note,
         )
         self.page("proof/index.html", "Proof sheet | Darts",
+                  body,
                   "How Darts reviews every skill, with live counts: approvals, rejections, sandbox results and hashes.",
-                  body, "proof")
+                  "proof")
 
     def build_stats(self):
         approved = self._approved()
@@ -1075,7 +1079,6 @@ class Site:
             for name, n in sorted(market_counts.items(), key=lambda kv: (-kv[1], kv[0]))
         )
         self.page("stats/index.html", "Stats | Darts",
-                  "Aggregate registry, market, review and MCP statistics for Darts.",
                   self.tpl["stats"].substitute(
                       root="../",
                       registry="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in registry),
@@ -1084,7 +1087,8 @@ class Site:
                       mcp_note=esc("The MCP server logs only aggregate client name and version (for example 'opencode 1.2.3') "
                                    "as structured lines in the server log; it never records IP addresses or per-user identities. "
                                    "Client counts are read from those logs when preparing releases."),
-                  ), "stats")
+                  ),
+                  "Aggregate registry, market, review and MCP statistics for Darts.", "stats")
 
     def build_policy(self):
         permissive = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "0BSD", "CC0-1.0", "Unlicense", "CC-BY-4.0"}
@@ -1137,8 +1141,9 @@ class Site:
             )
         body = self.tpl["policy"].substitute(root="../", packs="\n".join(cards))
         self.page("policy/index.html", "Policy packs | Darts",
+                  body,
                   "Approved Darts skills filtered by risk class, network access and licence, as machine-readable JSON packs.",
-                  body, "policy")
+                  "policy")
 
     def build_index(self):
         idx = []
