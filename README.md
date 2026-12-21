@@ -10,7 +10,7 @@ Darts collects the good ones, checks them properly, and credits the people who m
 > **Status: 2,569 skills approved, 319 awaiting sign-off.**
 > Approved: 2,290 Class A (instructions only), 196 Class B (local code), 83 Class C (goes online).
 > Awaiting: 122 A, 36 B, 161 C. Across 19 markets and 135 roles.
-> Class B/C queue: 197 skills, 197 sandbox reports, 48 independent second reviews.
+> Class B/C queue: 197 skills, 197 sandbox reports, 50 independent second reviews.
 > See [FLOW.md](FLOW.md) for the whole journey and [DECISIONS.md](DECISIONS.md) for the dated log.
 <!-- darts-facts:end -->
 

@@ -238,6 +238,16 @@ entries short; link to the detailed record instead of copying it.
   approved skills; the layout and roadmap now list the Phase 3 pieces (API,
   MCP v3, CLI, signing, kits, policy packs, proof and stats).
 
+## 2026-12-21 (later) - Phase 4 shared assets: kits and landing pages
+
+- Five more kits (all Class A, all approved skills): `everyday-digital-reset`,
+  `finding-work`, `teacher-week`, `running-a-charity` and `smb-cash-flow`,
+  each with a rendered page and `dart-kit-<id>.zip` including per-skill credit
+  sheets and a `KIT.txt`.
+- Five segment landing pages: `/for/everyday/`, `/for/job-seekers/`,
+  `/for/teachers/`, `/for/nonprofits/` and `/for/small-business/`, each
+  linking its kit, policy packs and verification instructions.
+
 ## Open items
 
 - **Class B/C sandbox queue**: 197 awaiting skills were dispatched to
