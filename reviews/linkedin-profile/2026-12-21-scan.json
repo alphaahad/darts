@@ -1,0 +1,68 @@
+{
+ "folder": "skills/linkedin-profile",
+ "content_sha256": "413a9ec065ca4e463dae26c5ab07a590da60cad06af5ecd67f9a23f169f99916",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 939,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4884,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_profile.json",
+   "bytes": 1556,
+   "kind": "text"
+  },
+  {
+   "file": "assets/profile_worksheet.md",
+   "bytes": 1970,
+   "kind": "text"
+  },
+  {
+   "file": "references/headline_and_positioning.md",
+   "bytes": 5880,
+   "kind": "text"
+  },
+  {
+   "file": "references/profile_architecture.md",
+   "bytes": 6021,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/about_section_builder.py",
+   "bytes": 13127,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/headline_scorer.py",
+   "bytes": 16080,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/profile_completeness_auditor.py",
+   "bytes": 14591,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2007,
+   "kind": "text"
+  }
+ ]
+}

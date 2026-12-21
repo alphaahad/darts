@@ -1,0 +1,77 @@
+{
+ "folder": "skills/nwb-conversion",
+ "content_sha256": "e1731727c538c689b4ad79b9541031da13a2162d4d67cc37ab6374e8718a0f50",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 249,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:111",
+   "SKILL.md:112",
+   "references/upstream-review.md:33",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "neuroconv.readthedocs.io": [
+   "SKILL.md:109",
+   "SKILL.md:110",
+   "references/upstream-review.md:10",
+   "references/upstream-review.md:17",
+   "references/upstream-review.md:21"
+  ],
+  "pynwb.readthedocs.io": [
+   "references/upstream-review.md:25",
+   "references/upstream-review.md:27",
+   "references/upstream-review.md:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "package install (check pinning): uv pip install --python nwb-env/bin/python 'neuroconv[tiff]==0.10.2' pynwb==4.2.0 \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7693,
+   "kind": "text"
+  },
+  {
+   "file": "assets/session-template.json",
+   "bytes": 1379,
+   "kind": "text"
+  },
+  {
+   "file": "references/input-contract.md",
+   "bytes": 4929,
+   "kind": "text"
+  },
+  {
+   "file": "references/upstream-review.md",
+   "bytes": 4074,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/convert_session.py",
+   "bytes": 16347,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2087,
+   "kind": "text"
+  }
+ ]
+}

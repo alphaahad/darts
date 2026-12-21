@@ -1,0 +1,26 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\content-aeo-optimizer",
+ "content_sha256": "de69837f4e969d5ce978bc04700f9ca55e0320462c8040fa261627fd293678b1",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "connector.get-ryze.ai": [
+   "SKILL.md:15",
+   "SKILL.md:16"
+  ],
+  "www.get-ryze.ai": [
+   "SKILL.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 4815,
+   "kind": "text"
+  }
+ ]
+}

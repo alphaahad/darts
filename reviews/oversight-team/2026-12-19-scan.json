@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\oversight-team",
+ "content_sha256": "b01fc569be47989752885bbfc6a33962c8a108c8d5263a01c48d6de86cf6578a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10763,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6347,
+   "kind": "text"
+  }
+ ]
+}

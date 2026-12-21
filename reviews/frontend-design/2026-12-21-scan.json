@@ -1,0 +1,43 @@
+{
+ "folder": "skills/frontend-design",
+ "content_sha256": "ff182038d10f1f571f7d98f558314f094b68c5f907d4e33ae34c6493b2874625",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1177,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 10174,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9776,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1871,
+   "kind": "text"
+  }
+ ]
+}

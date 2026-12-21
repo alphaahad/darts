@@ -1,0 +1,62 @@
+{
+ "folder": "skills/migrating-mastra-to-pydantic-ai",
+ "content_sha256": "31aeea8d797b65647582b46db2a83cec14cfd8fb52134d177ec26d7a91333ddc",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "mastra.ai": [
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9"
+  ],
+  "pydantic.dev": [
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8128,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 305,
+   "kind": "text"
+  },
+  {
+   "file": "references/RESEARCH-AND-MAPPING.md",
+   "bytes": 9382,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 6279,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2058,
+   "kind": "text"
+  }
+ ]
+}

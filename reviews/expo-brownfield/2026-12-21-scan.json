@@ -1,0 +1,118 @@
+{
+ "folder": "skills/expo-brownfield",
+ "content_sha256": "904c2e7f9b6c2ec7f6840d603f7f688cd6832504de2c43f21855dd057f04de57",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:44",
+   "references/feature-integration.md:151",
+   "references/feature-integration.md:163",
+   "references/feature-integration.md:165",
+   "references/troubleshooting.md:13"
+  ],
+  "expo.dev": [
+   "references/version-compatibility.md:10",
+   "references/version-compatibility.md:42"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/brownfield-integrated.md:1",
+   "references/brownfield-integrated.md:63",
+   "references/brownfield-integrated.md:132"
+  ],
+  "maven.example.com": [
+   "references/brownfield-isolated.md:149"
+  ],
+  "www.npmjs.com": [
+   "references/version-compatibility.md:42"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/brownfield-integrated.md",
+   "line": 53,
+   "detail": "package install (check pinning): Run `yarn install` at the root. This installs `node_modules` at the workspace root so Gradle and CocoaPods scripts can resolve ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 22,
+   "detail": "package install (check pinning): - Install with `npx --no @expo/agent-cli install <package>` rather than plain `yarn add` — `expo install` picks the version com",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 75,
+   "detail": "package install (check pinning): - Confirm `node_modules/` is installed at the workspace root (`yarn install` from the monorepo root, not from the Expo project ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 887,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6392,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 424,
+   "kind": "text"
+  },
+  {
+   "file": "references/brownfield-integrated.md",
+   "bytes": 23793,
+   "kind": "text"
+  },
+  {
+   "file": "references/brownfield-isolated.md",
+   "bytes": 23632,
+   "kind": "text"
+  },
+  {
+   "file": "references/comparison.md",
+   "bytes": 7130,
+   "kind": "text"
+  },
+  {
+   "file": "references/feature-integration.md",
+   "bytes": 10602,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 8932,
+   "kind": "text"
+  },
+  {
+   "file": "references/version-compatibility.md",
+   "bytes": 4830,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2074,
+   "kind": "text"
+  }
+ ]
+}

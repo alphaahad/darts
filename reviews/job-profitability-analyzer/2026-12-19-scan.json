@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\job-profitability-analyzer",
+ "content_sha256": "94340b928fa089ba397506f009ea2e874cd866f762bea0e4b52e3427ea60440a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 788,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3441,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1998,
+   "kind": "text"
+  }
+ ]
+}

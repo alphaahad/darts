@@ -1,0 +1,386 @@
+{
+ "folder": "skills/react-native-brownfield-migration",
+ "content_sha256": "9378661387e6dc53a59e39d983ba7b231728185e73032eeaa549489b8e7455c6",
+ "files": 17,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/expo-create-app.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "oss.callstack.com": [
+   "SKILL.md:48",
+   "SKILL.md:49",
+   "SKILL.md:50",
+   "SKILL.md:51",
+   "SKILL.md:52"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | `SKILL.md` | Removed out-of-folder relative links `../assess-react-native-migration/SKILL.md` (referred by skill",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `SKILL.md` | Removed out-of-folder relative links `../assess-react-native-migration/SKILL.md` (referred by ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-14 | `references/expo-create-app.md` | Added explicit user confirmation requirement before running unpinned `npx crea",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `references/expo-create-app.md` | Added explicit user confirmation requirement before running unpinned `npx",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 7,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-14: removed out-of-folder relative links to `assess-react-native-migration` (mentioned by ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "npx runs a package from the registry: 4. Run `npx brownfield <command> --help` before relying on any flag table in these references; help output wins.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "package install (check pinning): 9. Require explicit user confirmation before running `npx create-expo-app@latest`, `npm install`, or `gem install` commands, an",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: 9. Require explicit user confirmation before running `npx create-expo-app@latest`, `npm install`, or `gem install` command",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-android-aar-generation.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx brownfield package:android --variant release --module-name <android_module_name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-android-aar-generation.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: npx brownfield publish:android --module-name <android_module_name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-android-aar-generation.md",
+   "line": 80,
+   "detail": "npx runs a package from the registry: - `npx brownfield package:android --variant release --module-name <android_module_name>`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-android-aar-generation.md",
+   "line": 82,
+   "detail": "npx runs a package from the registry: - `npx brownfield publish:android --module-name <android_module_name>`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-ios-native-integration.md",
+   "line": 69,
+   "detail": "npx runs a package from the registry: - Debug with Metro (`npx react-native start`)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-ios-xcframework-generation.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx brownfield package:ios --scheme <framework_target_name> --configuration Release --destination simulator",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-ios-xcframework-generation.md",
+   "line": 62,
+   "detail": "npx runs a package from the registry: - `npx brownfield package:ios --scheme <framework_target_name> --configuration Release --destination simulator`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bare-quick-start.md",
+   "line": 14,
+   "detail": "package install (check pinning): npm install @callstack/react-native-brownfield",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-config.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: Flags move between versions. Run `npx brownfield <command> --help` for the command you are about to",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-config.md",
+   "line": 31,
+   "detail": "npx runs a package from the registry: `@callstack/react-native-brownfield` — installing the brownfield package is enough to get `npx brownfield`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-config.md",
+   "line": 80,
+   "detail": "npx runs a package from the registry: A project driven this way runs a bare `npx brownfield package:ios`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-android-integration.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx brownfield package:android --module-name <android_module_name> --variant release",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-android-integration.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: npx brownfield publish:android --module-name <android_module_name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-android-integration.md",
+   "line": 47,
+   "detail": "npx runs a package from the registry: - `npx brownfield package:android --module-name <android_module_name> --variant release`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-android-integration.md",
+   "line": 49,
+   "detail": "npx runs a package from the registry: - `npx brownfield publish:android --module-name <android_module_name>`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-create-app.md",
+   "line": 7,
+   "detail": "package install (check pinning): > Modified by Skilling, 2026-12-14: added explicit user confirmation requirement before running unpinned `npx create-expo-app@l",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-create-app.md",
+   "line": 7,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-14: added explicit user confirmation requirement before running unpinned `npx create-expo-",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-create-app.md",
+   "line": 15,
+   "detail": "package install (check pinning): Ask for explicit user confirmation before running unpinned `npx create-expo-app@latest` or `npm install` commands.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-create-app.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: Ask for explicit user confirmation before running unpinned `npx create-expo-app@latest` or `npm install` commands.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-create-app.md",
+   "line": 18,
+   "detail": "npx runs a package from the registry: npx create-expo-app@latest my-expo-brownfield --yes",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-create-app.md",
+   "line": 42,
+   "detail": "package install (check pinning): 3. Install brownfield package: `npm install @callstack/react-native-brownfield`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-ios-integration.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx brownfield package:ios --scheme <framework_target_name> --configuration Release --destination simulator",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-ios-integration.md",
+   "line": 80,
+   "detail": "npx runs a package from the registry: - `npx brownfield package:ios --scheme <framework_target_name> --configuration Release --destination simulator`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-ios-integration.md",
+   "line": 153,
+   "detail": "package install (check pinning): # gem install xcodeproj",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-quick-start.md",
+   "line": 14,
+   "detail": "package install (check pinning): npm install @callstack/react-native-brownfield",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quick-start.md",
+   "line": 14,
+   "detail": "package install (check pinning): npm install @callstack/react-native-brownfield",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8880,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 476,
+   "kind": "text"
+  },
+  {
+   "file": "references/bare-android-aar-generation.md",
+   "bytes": 4462,
+   "kind": "text"
+  },
+  {
+   "file": "references/bare-android-native-integration.md",
+   "bytes": 3349,
+   "kind": "text"
+  },
+  {
+   "file": "references/bare-ios-native-integration.md",
+   "bytes": 3796,
+   "kind": "text"
+  },
+  {
+   "file": "references/bare-ios-xcframework-generation.md",
+   "bytes": 3545,
+   "kind": "text"
+  },
+  {
+   "file": "references/bare-quick-start.md",
+   "bytes": 2111,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli-and-config.md",
+   "bytes": 9837,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-android-integration.md",
+   "bytes": 3836,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-create-app.md",
+   "bytes": 2132,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-ios-integration.md",
+   "bytes": 11763,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-quick-start.md",
+   "bytes": 4016,
+   "kind": "text"
+  },
+  {
+   "file": "references/quick-start.md",
+   "bytes": 2316,
+   "kind": "text"
+  },
+  {
+   "file": "references/runtime-api.md",
+   "bytes": 10545,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2164,
+   "kind": "text"
+  }
+ ]
+}

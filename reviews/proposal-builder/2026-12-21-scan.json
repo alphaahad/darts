@@ -1,0 +1,62 @@
+{
+ "folder": "skills/proposal-builder",
+ "content_sha256": "a63dec48f036dc1888633f4f6b01e5dbc37ae13c708557460db772f4a44d0069",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15433,
+   "kind": "text"
+  },
+  {
+   "file": "reference/discovery_extraction.md",
+   "bytes": 6352,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5495,
+   "kind": "text"
+  },
+  {
+   "file": "reference/output_template.md",
+   "bytes": 4161,
+   "kind": "text"
+  },
+  {
+   "file": "reference/pricing_method.md",
+   "bytes": 5347,
+   "kind": "text"
+  },
+  {
+   "file": "reference/proposal_structure.md",
+   "bytes": 4880,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1832,
+   "kind": "text"
+  }
+ ]
+}

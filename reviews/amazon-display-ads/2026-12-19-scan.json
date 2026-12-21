@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\amazon-display-ads",
+ "content_sha256": "57c1688dc8deecb8dbdfd1da69d73154c52b15ab821a70ee2238fd9a19f30641",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.nexscope.ai": [
+   "SKILL.md:460",
+   "SKILL.md:468",
+   "SKILL.md:490"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/Amazon-Skills --skill amazon-display-ads -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23442,
+   "kind": "text"
+  }
+ ]
+}

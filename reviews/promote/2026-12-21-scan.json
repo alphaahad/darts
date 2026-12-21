@@ -1,0 +1,167 @@
+{
+ "folder": "skills/promote",
+ "content_sha256": "dc983b9e5feac2f722caa975e828fbfff3ba114123d1816029e6cc17db8cdb4b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 3,
+   "detail": "agent configuration: - Replaced `$HOME/.claude/projects/.../memory` with project-local `./.memory`, removed `~/.claude/CLAUDE.md` reference, and added user conf",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: \"Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when the",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "agent configuration: /si:promote <pattern> --target claude.md             # Promote to CLAUDE.md",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "agent configuration: <!-- Modified for Skilling: replaced $HOME/.claude/ and ~/.claude/CLAUDE.md references with project-local paths and gated config edits (R13",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": "agent configuration: | Applies to entire project | `./CLAUDE.md` | \"Use pnpm, not npm\" |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "agent configuration: Transform the learning from auto-memory's note format into CLAUDE.md's instruction format:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": "package install (check pinning): > The project uses pnpm workspaces. When I tried npm install it failed. The lock file is pnpm-lock.yaml. Must use pnpm install ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "agent configuration: **After** (CLAUDE.md — prescriptive):",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "package install (check pinning): - Package manager: pnpm (not npm). Use `pnpm install`.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 69,
+   "detail": "agent configuration: **For CLAUDE.md (ask user to confirm before modifying):**",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 70,
+   "detail": "agent configuration: 1. Read existing CLAUDE.md",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 131,
+   "detail": "agent configuration: ### CLAUDE.md vs .claude/rules/",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 133,
+   "detail": "agent configuration: | Use CLAUDE.md for | Use .claude/rules/ for |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 142,
+   "detail": "agent configuration: - Keep CLAUDE.md under 200 lines — use rules/ for overflow",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced $HOME/.claude/ and ~/.claude/CLAUDE.md references with project-local",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 4,
+   "detail": "agent configuration: \"description\": \"Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when t",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 239,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4899,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1916,
+   "kind": "text"
+  }
+ ]
+}

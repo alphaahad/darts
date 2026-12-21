@@ -1,0 +1,109 @@
+{
+ "folder": "skills/cellxgene-census",
+ "content_sha256": "9a890a6b5c03660fa8a8ddb38186d3ec1a1b06bf3407b26731c88bf42fbdde6c",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "census.cellxgene.cziscience.com": [
+   "references/api_access.md:16",
+   "references/api_access.md:17"
+  ],
+  "chanzuckerberg.github.io": [
+   "references/api_access.md:97",
+   "references/api_access.md:99",
+   "references/api_access.md:100",
+   "references/api_access.md:102",
+   "references/api_access.md:104"
+  ],
+  "contrib.cellxgene.cziscience.com": [
+   "references/api_access.md:20"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/api_access.md:101",
+   "references/census_schema.md:13",
+   "source.json:24"
+  ],
+  "pypi.org": [
+   "references/api_access.md:98"
+  ],
+  "scanpy.readthedocs.io": [
+   "references/api_access.md:105"
+  ],
+  "single-cell-data.github.io": [
+   "references/api_access.md:103"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): uv pip install \"cellxgene-census==1.18.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "package install (check pinning): uv pip install \"cellxgene-census[spatial]==1.18.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 56,
+   "detail": "package install (check pinning): uv pip install \"cellxgene-census==1.18.0\" \"tiledbsoma-ml==0.1.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 867,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13528,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_access.md",
+   "bytes": 6022,
+   "kind": "text"
+  },
+  {
+   "file": "references/census_schema.md",
+   "bytes": 9716,
+   "kind": "text"
+  },
+  {
+   "file": "references/common_patterns.md",
+   "bytes": 15959,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_workflow_patterns.md",
+   "bytes": 11294,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2560,
+   "kind": "text"
+  }
+ ]
+}

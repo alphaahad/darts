@@ -1,0 +1,130 @@
+{
+ "folder": "skills/transformers-js",
+ "content_sha256": "48ed2fb4751424ffb5b14aafe81cc363c4c52e577955a7aae12758174f3893bd",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.example.com": [
+   "SKILL.md:417",
+   "references/CONFIGURATION.md:85",
+   "references/CONFIGURATION.md:339"
+  ],
+  "cdn.jsdelivr.net": [
+   "SKILL.md:37",
+   "references/CONFIGURATION.md:218",
+   "references/EXAMPLES.md:35",
+   "references/EXAMPLES.md:109",
+   "references/TEXT_GENERATION.md:79"
+  ],
+  "developer.mozilla.org": [
+   "references/CACHE.md:39",
+   "references/CACHE.md:86"
+  ],
+  "example.com": [
+   "SKILL.md:178",
+   "SKILL.md:186",
+   "SKILL.md:193",
+   "SKILL.md:199"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:9",
+   "SKILL.md:13",
+   "SKILL.md:647",
+   "SKILL.md:648"
+  ],
+  "huggingface.co": [
+   "SKILL.md:75",
+   "SKILL.md:77",
+   "SKILL.md:78",
+   "SKILL.md:79",
+   "SKILL.md:271"
+  ],
+  "models.mycompany.com": [
+   "references/CONFIGURATION.md:100",
+   "references/CONFIGURATION.md:104"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "package install (check pinning): npm install @huggingface/transformers@4.3.2",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 458,
+   "detail": "package install (check pinning): npm install @huggingface/tokenizers@0.2.0",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 888,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 25875,
+   "kind": "text"
+  },
+  {
+   "file": "references/CACHE.md",
+   "bytes": 9534,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONFIGURATION.md",
+   "bytes": 11481,
+   "kind": "text"
+  },
+  {
+   "file": "references/EXAMPLES.md",
+   "bytes": 16551,
+   "kind": "text"
+  },
+  {
+   "file": "references/MODEL_ARCHITECTURES.md",
+   "bytes": 5757,
+   "kind": "text"
+  },
+  {
+   "file": "references/MODEL_REGISTRY.md",
+   "bytes": 6249,
+   "kind": "text"
+  },
+  {
+   "file": "references/PIPELINE_OPTIONS.md",
+   "bytes": 15507,
+   "kind": "text"
+  },
+  {
+   "file": "references/TEXT_GENERATION.md",
+   "bytes": 8433,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2202,
+   "kind": "text"
+  }
+ ]
+}

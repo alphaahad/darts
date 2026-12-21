@@ -1,0 +1,67 @@
+{
+ "folder": "skills/research-summarizer",
+ "content_sha256": "c9fab41313048eebc92fa9c7f5562685fc629e10cff754a795ffc9faaeeecb64",
+ "files": 7,
+ "code_files": 2,
+ "code_lines": 553,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "references/citation-formats.md:8",
+   "references/citation-formats.md:11",
+   "scripts/extract_citations.py:53",
+   "scripts/extract_citations.py:129",
+   "scripts/extract_citations.py:155"
+  ],
+  "github.com": [
+   "SKILL.md:255",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.producttalk.org": [
+   "references/citation-formats.md:23"
+  ],
+  "www.svpg.com": [
+   "scripts/extract_citations.py:212"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10958,
+   "kind": "text"
+  },
+  {
+   "file": "references/citation-formats.md",
+   "bytes": 3389,
+   "kind": "text"
+  },
+  {
+   "file": "references/summary-templates.md",
+   "bytes": 4249,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/extract_citations.py",
+   "bytes": 10013,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/format_summary.py",
+   "bytes": 11078,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1947,
+   "kind": "text"
+  }
+ ]
+}

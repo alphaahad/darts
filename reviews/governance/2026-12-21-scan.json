@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\governance",
+ "content_sha256": "e1abf8445cf47d077b44d0b37f735fbb89e7ba967670506d24b4de29ba0297b5",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: the design-system library. Install it with `npx ux-ui-agent-skills@3.1.1 init`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: or as the Claude Code plugin. `npx skills@1.7.6 add` copies the skill folder and",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": "agent configuration: 5. Wire any new file into `CLAUDE.md` (File Reference Map + relevant table/router) and add a changelog entry.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3126,
+   "kind": "text"
+  }
+ ]
+}

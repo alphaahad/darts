@@ -1,0 +1,40 @@
+{
+ "folder": "skills/form-explainer",
+ "content_sha256": "37ef2033578cfe02f246dcf65e31d2e7c3715c1fe5201009cb2d30206fc3575a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1004,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5258,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1940,
+   "kind": "text"
+  }
+ ]
+}

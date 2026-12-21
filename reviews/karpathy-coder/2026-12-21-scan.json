@@ -1,0 +1,125 @@
+{
+ "folder": "skills/karpathy-coder",
+ "content_sha256": "dd9becef1954d09b7cc4b8b075fe7c20a8ecf5be483d1115095d6ca61d128492",
+ "files": 14,
+ "code_files": 4,
+ "code_lines": 911,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "x.com": [
+   "SKILL.md:15",
+   "references/karpathy-principles.md:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 100,
+   "detail": "agent configuration: `hooks/karpathy-gate.sh` — runs `complexity_checker.py` and `diff_surgeon.py` on staged files. Warns (non-blocking) when violations are fou",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 123,
+   "detail": "agent configuration: | Claude Code | `CLAUDE.md` (auto-loaded by plugin) |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/enforcement-patterns.md",
+   "line": 37,
+   "detail": "npx runs a package from the registry: npx husky add .husky/pre-commit \"bash path/to/karpathy-gate.sh\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/enforcement-patterns.md",
+   "line": 43,
+   "detail": "agent configuration: // .claude/settings.json",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5759,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/assumption_linter.json",
+   "bytes": 967,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/complexity_checker.json",
+   "bytes": 612,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/diff_surgeon.json",
+   "bytes": 167,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/goal_verifier.json",
+   "bytes": 873,
+   "kind": "text"
+  },
+  {
+   "file": "references/anti-patterns.md",
+   "bytes": 5133,
+   "kind": "text"
+  },
+  {
+   "file": "references/enforcement-patterns.md",
+   "bytes": 3879,
+   "kind": "text"
+  },
+  {
+   "file": "references/karpathy-principles.md",
+   "bytes": 3821,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/assumption_linter.py",
+   "bytes": 7000,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/complexity_checker.py",
+   "bytes": 11293,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/diff_surgeon.py",
+   "bytes": 8135,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/goal_verifier.py",
+   "bytes": 6840,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1940,
+   "kind": "text"
+  }
+ ]
+}

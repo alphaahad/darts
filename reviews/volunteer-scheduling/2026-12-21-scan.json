@@ -1,0 +1,41 @@
+{
+ "folder": "skills/volunteer-scheduling",
+ "content_sha256": "69d9ed6cbfffb80d7bffdeef6351eeb7d0cd06d4acf4ec6e716a6529e9692283",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:6",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1144,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8418,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1913,
+   "kind": "text"
+  }
+ ]
+}

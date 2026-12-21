@@ -1,0 +1,62 @@
+{
+ "folder": "skills/migrating-openai-agents-sdk-to-pydantic-ai",
+ "content_sha256": "3e442619a70c2634cd83f5df1e83b872dff135b11d6f785d19c7622765fcdb3c",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "openai.github.io": [
+   "references/CONCEPT-MAPPING.md:94",
+   "references/CONCEPT-MAPPING.md:94",
+   "references/CONCEPT-MAPPING.md:94",
+   "references/CONCEPT-MAPPING.md:94",
+   "references/CONCEPT-MAPPING.md:94"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:16",
+   "SKILL.md:17",
+   "SKILL.md:19",
+   "SKILL.md:20",
+   "references/CONCEPT-MAPPING.md:21"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7067,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 321,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONCEPT-MAPPING.md",
+   "bytes": 10124,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 6331,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2100,
+   "kind": "text"
+  }
+ ]
+}

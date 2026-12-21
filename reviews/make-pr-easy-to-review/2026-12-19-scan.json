@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\make-pr-easy-to-review",
+ "content_sha256": "2d0a8ffab857cafb10a92c6725a7c8329bf2a83f3e09a432cffc3d8517f1a39e",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "- Do not bypass hooks unless the user explicitly asks.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2275,
+   "kind": "text"
+  }
+ ]
+}

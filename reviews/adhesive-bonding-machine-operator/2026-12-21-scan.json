@@ -1,0 +1,48 @@
+{
+ "folder": "skills/adhesive-bonding-machine-operator",
+ "content_sha256": "c35a86a1dbc5783e39ca14f356b473508123451ab8a185df321c2b8a7be52941",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9582,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 2532,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 3475,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 5080,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2172,
+   "kind": "text"
+  }
+ ]
+}

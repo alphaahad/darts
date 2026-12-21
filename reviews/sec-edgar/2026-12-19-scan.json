@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\sec-edgar",
+ "content_sha256": "03a2362f23209dcfa9b15e52537194f9e092e6fdd26b0541b9de66681b34e6fc",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "SKILL.md:9",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 765,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4132,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

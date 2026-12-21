@@ -1,0 +1,47 @@
+{
+ "folder": "skills/agent-protocol",
+ "content_sha256": "9a1cea326188b2892b346a6a8d25f49aa1303ff303b992b96eaff3fcba0287cf",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "references/invocation-patterns.md",
+   "line": 140,
+   "detail": "- Bridge options: $500K credit line (pre-approved), defer 2 planned hires",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17161,
+   "kind": "text"
+  },
+  {
+   "file": "references/invocation-patterns.md",
+   "bytes": 9639,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1871,
+   "kind": "text"
+  }
+ ]
+}

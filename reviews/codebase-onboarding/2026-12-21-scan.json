@@ -1,0 +1,103 @@
+{
+ "folder": "skills/codebase-onboarding",
+ "content_sha256": "43501c89e8f90fcc3f29cef8c31b0d081ad79ae53171c798fb57bd6956a93d67",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 205,
+ "suggested_min_class": "C",
+ "domains": {
+  "codecov.io": [
+   "references/onboarding-template.md:11",
+   "references/onboarding-template.md:11"
+  ],
+  "docker.com": [
+   "references/onboarding-template.md:31"
+  ],
+  "docs.myapp.com": [
+   "references/onboarding-template.md:19"
+  ],
+  "github.com": [
+   "references/onboarding-template.md:10",
+   "references/onboarding-template.md:10",
+   "references/onboarding-template.md:37",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "myapp.com": [
+   "references/onboarding-template.md:17"
+  ],
+  "staging.myapp.com": [
+   "references/onboarding-template.md:18"
+  ],
+  "yourorg.atlassian.net": [
+   "references/output-format-templates.md:27"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/onboarding-template.md",
+   "line": 30,
+   "detail": "package install (check pinning): | pnpm | 8+ | `npm i -g pnpm` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/onboarding-template.md",
+   "line": 39,
+   "detail": "package install (check pinning): pnpm install",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/onboarding-template.md",
+   "line": 41,
+   "detail": ".env file: cp .env.example .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/onboarding-template.md",
+   "line": 91,
+   "detail": ".env file: | `.env.example` | Required variables |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2560,
+   "kind": "text"
+  },
+  {
+   "file": "references/onboarding-template.md",
+   "bytes": 3600,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-format-templates.md",
+   "bytes": 1019,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/codebase_analyzer.py",
+   "bytes": 5773,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1968,
+   "kind": "text"
+  }
+ ]
+}

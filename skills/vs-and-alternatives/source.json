@@ -1,0 +1,72 @@
+{
+  "id": "vs-and-alternatives",
+  "name": "VS and Alternatives Pages",
+  "description": "Plans and ships honest competitor comparison pages (/vs/[competitor], /[competitor]-alternative and 'Best [category] for [persona]' listicles) in your site's repo, built on sourced switching triggers, real pricing maths, migration steps and a mandatory 'where the competitor is better' section, then links them into navigation.",
+  "categories": {
+    "primary": "marketing/seo",
+    "also": [
+      "marketing/product-marketing",
+      "media/copywriting"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/illyism/seo-skills",
+    "path": "seo/vs-and-alternatives",
+    "commit": "2a9cbc690e88c286841500484602b854fc593de1",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Ilias Ism",
+      "url": "https://github.com/illyism",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Ilias Ism",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "077cdedb855ed536ec77f632a3ad600127eddc26fdc0f60b86ce3cb49cb3f3eb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/vs-and-alternatives/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/vs-and-alternatives/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

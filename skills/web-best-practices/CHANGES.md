@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Replaced the polyfill.io script recommendation with a self-hosted polyfill example and a warning | polyfill.io changed hands and served malware in 2024; a best-practices skill must not recommend it | Not yet |
+| 2026-12-21 | `SKILL.md` | Replaced dangling links outside this skill folder with plain text: ../web-quality-audit/SKILL.md | SAFETY.md R9 (no references to files outside the skill) | Not yet |

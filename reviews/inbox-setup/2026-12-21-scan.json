@@ -1,0 +1,67 @@
+{
+ "folder": "skills/inbox-setup",
+ "content_sha256": "73b17df8cde6a4acd1434f0f6376d87b4a5e4e3c42c92e7bce81260229660c2b",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 823,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 408,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14935,
+   "kind": "text"
+  },
+  {
+   "file": "references/grill_me_section_walk.md",
+   "bytes": 7408,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_file_contract.md",
+   "bytes": 6390,
+   "kind": "text"
+  },
+  {
+   "file": "references/voice_calibration.md",
+   "bytes": 8481,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/kb_validator.py",
+   "bytes": 10973,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/section_progress_tracker.py",
+   "bytes": 10927,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/voice_sample_analyzer.py",
+   "bytes": 11689,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1813,
+   "kind": "text"
+  }
+ ]
+}

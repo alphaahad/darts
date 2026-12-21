@@ -1,0 +1,66 @@
+{
+ "folder": "skills/analytics",
+ "content_sha256": "898ce321f330d70f5d8e181073132bdb49da86b940d4e40c701bee07cda8c33c",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "connect.facebook.net": [
+   "references/gtm-implementation.md:238"
+  ],
+  "github.com": [
+   "SKILL.md:389",
+   "SKILL.md:393",
+   "SKILL.md:394",
+   "SKILL.md:395",
+   "SKILL.md:396"
+  ],
+  "google.com": [
+   "references/event-library.md:207"
+  ],
+  "support.google.com": [
+   "references/ga4-implementation.md:37",
+   "references/ga4-implementation.md:59"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18317,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 8819,
+   "kind": "text"
+  },
+  {
+   "file": "references/event-library.md",
+   "bytes": 8654,
+   "kind": "text"
+  },
+  {
+   "file": "references/ga4-implementation.md",
+   "bytes": 7189,
+   "kind": "text"
+  },
+  {
+   "file": "references/gtm-implementation.md",
+   "bytes": 8413,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2082,
+   "kind": "text"
+  }
+ ]
+}

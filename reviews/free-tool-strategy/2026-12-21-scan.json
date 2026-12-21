@@ -1,0 +1,48 @@
+{
+ "folder": "skills/free-tool-strategy",
+ "content_sha256": "9baece0c0311ac8edb1a4ad5e4435f734d21c384a428ff92bd08125c27eb8dc1",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 401,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12507,
+   "kind": "text"
+  },
+  {
+   "file": "references/launch-playbook.md",
+   "bytes": 8369,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool-types-guide.md",
+   "bytes": 9620,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/tool_roi_estimator.py",
+   "bytes": 16171,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1944,
+   "kind": "text"
+  }
+ ]
+}

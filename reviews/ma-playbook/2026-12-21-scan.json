@@ -1,0 +1,43 @@
+{
+ "folder": "skills/ma-playbook",
+ "content_sha256": "f04b9f6e8327f419cc414e71544d0568f7c7c582e4b51ba6687fc7ee2a80b651",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6109,
+   "kind": "text"
+  },
+  {
+   "file": "references/due-diligence-checklist.md",
+   "bytes": 5091,
+   "kind": "text"
+  },
+  {
+   "file": "references/integration-playbook.md",
+   "bytes": 5878,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1807,
+   "kind": "text"
+  }
+ ]
+}

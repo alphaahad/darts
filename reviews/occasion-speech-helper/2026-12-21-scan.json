@@ -1,0 +1,33 @@
+{
+ "folder": "skills/occasion-speech-helper",
+ "content_sha256": "225fbb42e620e76992f982dd834466794b4dc60680bf04fc46b67bb57d7b2057",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3959,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2105,
+   "kind": "text"
+  }
+ ]
+}

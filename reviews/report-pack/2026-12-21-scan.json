@@ -1,0 +1,37 @@
+{
+ "folder": "skills/report-pack",
+ "content_sha256": "40b2d686a4e6044a2ae3b91e6fbbc01732eb40114ba783e277f8415b60c4b07a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6282,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2005,
+   "kind": "text"
+  }
+ ]
+}

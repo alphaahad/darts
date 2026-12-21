@@ -1,0 +1,77 @@
+{
+ "folder": "skills/hf-cloud-aws-context-discovery",
+ "content_sha256": "362c1fababa09b0d08c7c033e9c044cc196e37ce450cc64ef3bb384a9951bcc5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "cloud credentials: | 2026-12-14 | `SKILL.md` | Explicitly declared strictly read-only access scope for `~/.aws/config` and `~/.aws/credentials` when `aws` CLI f",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "cloud credentials: > Modified by Skilling, 2026-12-14: explicitly declared read-only access scope for `~/.aws/config` and `~/.aws/credentials`. Original: https:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "cloud credentials: `aws configure list` handles env-var overrides and shows the resolved effective values. Prefer it over parsing `~/.aws/config` yourself. If t",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "source.json",
+   "line": 54,
+   "detail": "cloud credentials: \"~/.aws/credentials\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 834,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4396,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2433,
+   "kind": "text"
+  }
+ ]
+}

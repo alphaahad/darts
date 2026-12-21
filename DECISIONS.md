@@ -125,10 +125,47 @@ entries short; link to the detailed record instead of copying it.
   batch of this size will need paced GitHub code-search discovery or more
   authored originals.
 
+## 2026-12-21 - Batch 012 and the QA incident
+
+- **Batch 012**: 500 candidates selected (see `candidates/batch-012/`); 187 approved
+  and live after QA, 201 awaiting sign-off, 112 dropped or rejected.
+- **Incident**: a wave of Batch 012 approvals went live before QA finished. QA of the
+  236 pre-QA approvals found about 45 failures and 55 fixable skills; 89 skills were
+  pulled from the live list and set back to `awaiting-sign-off` (log in
+  `reviews/` and the batch README). Nine skills were rejected outright and delisted
+  where hosted: offensive-initial-access, offensive-dependency-confusion,
+  using-offensive-claude, hunt-race-condition, hunt-dispatch, red-team, and the
+  unhosted ssrf-oob, offensive-ai-security, offensive-exploit-dev-course
+  (`reviews/rejected/`).
+- **Rule: offensive security (R20)**, decided by the maintainer: skills whose main
+  content is attack technique (initial access, exploitation, exploit development,
+  attack orchestration) are rejected even when framed for authorised engagements.
+  Defensive, triage, hardening and reporting skills stay. Recorded in SAFETY.md 6.
+- **Rule: network through the agent's own tools (Class C)**, decided by the
+  maintainer: Class C if the skill makes the agent change remote state, publish, or
+  act with the user's logins or credentials (API keys, tokens, a logged-in CLI such
+  as `gh`, or a user-installed MCP server acting on an account). Read-only built-in
+  web search/fetch stays Class A; code examples for the user's own application do not
+  count. Recorded in SAFETY.md 4. Re-grading 90 flagged approved Class A skills moved
+  38 to C and 6 to B (all now awaiting sign-off); 46 stayed A. The 24 Cloudflare
+  skills that embedded a `gh issue create` feedback step had that step removed
+  (user creates the issue) and were kept A.
+- **Scan reports backfilled**: 1,115 approved skills had no saved scan report; each
+  now has `reviews/<id>/2026-12-21-scan.json`. The backfill surfaced 4 hard failures:
+  i18n-localization (literal bidi controls in a pseudo-localization test script,
+  fixed by writing them as escapes) and three skills with a code file over 1,500
+  lines (api-design-reviewer, incident-commander, stock-analysis), which were
+  pulled back to await a maintainer exception or split.
+- **Repository state**: 2,888 skill folders; 2,569 approved (A 2,290, B 196, C 83);
+  319 awaiting sign-off (A 122, B 36, C 161).
+
 ## Open items
 
-- **Class B/C sandbox queue** (38 skills) and independent second reviews before
-  their approval.
+- **Class B/C sandbox queue** (197 awaiting, plus the approved Class B/C skills
+  still due periodic re-review) and independent second reviews before
+  approval.
+- **Batch 012 re-grade queue**: 44 approved skills re-classed B/C on 2026-12-21
+  await sandbox reports; 46 stayed A.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).
 - **Vercel git integration**: investigate why a push to `main` no longer triggers
   a production deployment.

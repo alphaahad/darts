@@ -1,0 +1,68 @@
+{
+  "id": "researchers-journalism",
+  "name": "Journalism Researcher",
+  "description": "Research sub-agent for documentary music projects: finds investigative articles, interviews and news coverage, ranks outlets by tier, traces stories to original reporting, checks corrections, and reports citations, quotes, timelines and possible lyric hooks with items flagged for human verification.",
+  "categories": {
+    "primary": "media/journalism",
+    "also": [
+      "design/music-audio"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/researchers-journalism",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "977d0e1c55c823faf61568c876d9a4a4dfb46fb23653b7f23bb4d252d89ea434",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/researchers-journalism/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/researchers-journalism/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

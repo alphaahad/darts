@@ -1,0 +1,68 @@
+{
+ "folder": "skills/regulatory-affairs-head",
+ "content_sha256": "ff5fa30fb7b35dfec65df1e42f43a4287cd6acd22b5ab601852537e13dbf5ec0",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 756,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 333,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 20581,
+   "kind": "text"
+  },
+  {
+   "file": "references/eu-mdr-submission-guide.md",
+   "bytes": 3367,
+   "kind": "text"
+  },
+  {
+   "file": "references/fda-submission-guide.md",
+   "bytes": 4572,
+   "kind": "text"
+  },
+  {
+   "file": "references/global-regulatory-pathways.md",
+   "bytes": 10089,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso-regulatory-requirements.md",
+   "bytes": 15080,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/regulatory_pathway_analyzer.py",
+   "bytes": 23634,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/regulatory_tracker.py",
+   "bytes": 8422,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2116,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "folder": "skills/datamol",
+ "content_sha256": "759bb88f4f72728ccdf9a9c3f362edf842823135be27e16179ac44ad290a7f03",
+ "files": 13,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.datamol.io": [
+   "SKILL.md:215",
+   "references/conformers_module.md:3",
+   "references/core_api.md:3",
+   "references/descriptors_viz.md:3",
+   "references/descriptors_viz.md:4"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "SKILL.md:217",
+   "references/review.md:11",
+   "references/review.md:14"
+  ],
+  "pypi.org": [
+   "references/review.md:9"
+  ],
+  "www.rdkit.org": [
+   "SKILL.md:216"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "package install (check pinning): uv pip install \"datamol==0.13.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 716,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10427,
+   "kind": "text"
+  },
+  {
+   "file": "references/conformers_module.md",
+   "bytes": 4652,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_api.md",
+   "bytes": 4924,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_workflows.md",
+   "bytes": 9192,
+   "kind": "text"
+  },
+  {
+   "file": "references/descriptors_viz.md",
+   "bytes": 4936,
+   "kind": "text"
+  },
+  {
+   "file": "references/fragments_scaffolds.md",
+   "bytes": 4355,
+   "kind": "text"
+  },
+  {
+   "file": "references/io_module.md",
+   "bytes": 4634,
+   "kind": "text"
+  },
+  {
+   "file": "references/reactions_data.md",
+   "bytes": 4509,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 3379,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow_patterns.md",
+   "bytes": 5506,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2241,
+   "kind": "text"
+  }
+ ]
+}

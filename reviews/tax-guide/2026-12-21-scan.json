@@ -1,0 +1,45 @@
+{
+ "folder": "skills/tax-guide",
+ "content_sha256": "a71120c330bf00bb4c4672ba6ac8120dad5774f8ae7d8dc8e56d1c762b23be4d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "claudeblattman.com": [
+   "SKILL.md:158",
+   "SKILL.md:163",
+   "SKILL.md:164"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2260,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12203,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1977,
+   "kind": "text"
+  }
+ ]
+}

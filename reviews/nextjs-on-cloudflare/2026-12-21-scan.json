@@ -1,0 +1,70 @@
+{
+ "folder": "skills/nextjs-on-cloudflare",
+ "content_sha256": "30da4d5b1edc984c604f97f7c7b9276ec3dcb56f2a5d51248782bd2d53cbfb37",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:8"
+  ],
+  "github.com": [
+   "SKILL.md:12",
+   "SKILL.md:21",
+   "SKILL.md:27",
+   "SKILL.md:29",
+   "SKILL.md:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "npx runs a package from the registry: description: Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js projec",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: npx skills add cloudflare/vinext",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 648,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2935,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2723,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2097,
+   "kind": "text"
+  }
+ ]
+}

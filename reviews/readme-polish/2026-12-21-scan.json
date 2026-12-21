@@ -1,0 +1,80 @@
+{
+ "folder": "skills/readme-polish",
+ "content_sha256": "f93b7282181f62a86a3763ed3db360a02f533522547a9010f2381780df96f79f",
+ "files": 10,
+ "code_files": 1,
+ "code_lines": 431,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "README.md:10",
+   "source.json:20"
+  ],
+  "img.shields.io": [
+   "references/components.md:34",
+   "references/components.md:35",
+   "references/components.md:36",
+   "scripts/check_readme.py:396"
+  ],
+  "www.python.org": [
+   "references/components.md:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 617,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1794,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4580,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 2166,
+   "kind": "text"
+  },
+  {
+   "file": "references/archetypes.md",
+   "bytes": 1987,
+   "kind": "text"
+  },
+  {
+   "file": "references/checklist.md",
+   "bytes": 2765,
+   "kind": "text"
+  },
+  {
+   "file": "references/components.md",
+   "bytes": 4160,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_readme.py",
+   "bytes": 16274,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  }
+ ]
+}

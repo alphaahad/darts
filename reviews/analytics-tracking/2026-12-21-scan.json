@@ -1,0 +1,59 @@
+{
+ "folder": "skills/analytics-tracking",
+ "content_sha256": "aa7eafc311f7724ebd13d00e140063d399c5b20998b942f768d49b25c7bf5599",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 386,
+ "suggested_min_class": "C",
+ "domains": {
+  "app.co": [
+   "SKILL.md:91"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.google-analytics.com": [
+   "references/debugging-playbook.md:63"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15418,
+   "kind": "text"
+  },
+  {
+   "file": "references/debugging-playbook.md",
+   "bytes": 8364,
+   "kind": "text"
+  },
+  {
+   "file": "references/event-taxonomy-guide.md",
+   "bytes": 8132,
+   "kind": "text"
+  },
+  {
+   "file": "references/gtm-patterns.md",
+   "bytes": 8646,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/tracking_plan_generator.py",
+   "bytes": 15135,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2012,
+   "kind": "text"
+  }
+ ]
+}

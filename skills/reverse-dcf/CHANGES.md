@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Added item 5 under "Step 7: Be Honest About Limitations": not investment advice; consult a qualified financial professional before acting on it | SAFETY.md R23: regulated finance market needs boundary wording | Not yet |
+| 2026-12-21 | `SKILL.md` | Replaced the live data-fetch instructions and the "Recommended Data Sources" table with asking the user for the figures and listing where they can find them | SAFETY.md: no undeclared network access | Not yet |

@@ -1,0 +1,102 @@
+{
+ "folder": "skills/privacy-notice-eu",
+ "content_sha256": "51640bf24663047dd87f8ed7d44629c87b30b2f7f6274119f29ead5fa47af52d",
+ "files": 13,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "README.md:1",
+   "SKILL.md:30",
+   "evals/evals.json:2",
+   "references/DE.md:1"
+  ],
+  "www.apache.org": [
+   "LICENSE:6",
+   "LICENSE:198"
+  ],
+  "www.cnil.fr": [
+   "references/FR.md:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/NOTICE_TYPES.md",
+   "line": 257,
+   "detail": "browser or OS credential store: - **IT**: login data, email (if monitored), internet usage logs, access badges",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3288,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11396,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 3786,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 31724,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 9073,
+   "kind": "text"
+  },
+  {
+   "file": "examples/privacy-notice-eu-worked-example.md",
+   "bytes": 4264,
+   "kind": "text"
+  },
+  {
+   "file": "references/DE.md",
+   "bytes": 9649,
+   "kind": "text"
+  },
+  {
+   "file": "references/EU_COMMON.md",
+   "bytes": 19024,
+   "kind": "text"
+  },
+  {
+   "file": "references/FR.md",
+   "bytes": 7762,
+   "kind": "text"
+  },
+  {
+   "file": "references/NOTICE_TYPES.md",
+   "bytes": 29464,
+   "kind": "text"
+  },
+  {
+   "file": "references/OTHER_EU.md",
+   "bytes": 5759,
+   "kind": "text"
+  },
+  {
+   "file": "references/templates.md",
+   "bytes": 24871,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2100,
+   "kind": "text"
+  }
+ ]
+}

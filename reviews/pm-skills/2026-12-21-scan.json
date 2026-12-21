@@ -1,0 +1,123 @@
+{
+ "folder": "skills/pm-skills",
+ "content_sha256": "3bb9e712111886752e6ba34408500529823d17c4c96bbde82a20530764cecf12",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 613,
+ "suggested_min_class": "C",
+ "domains": {
+  "dora.dev": [
+   "references/agentic_delivery_governance.md:67",
+   "references/flow_forecasting_canon.md:72"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "handbook.gitlab.com": [
+   "references/pm_loop_playbook.md:89"
+  ],
+  "hbr.org": [
+   "references/pm_loop_playbook.md:87"
+  ],
+  "kanbanguides.org": [
+   "references/flow_forecasting_canon.md:65",
+   "references/pm_loop_playbook.md:85"
+  ],
+  "linear.app": [
+   "references/agentic_delivery_governance.md:59",
+   "references/agentic_delivery_governance.md:60"
+  ],
+  "mcp.atlassian.com": [
+   "SKILL.md:21"
+  ],
+  "queue.acm.org": [
+   "references/flow_forecasting_canon.md:76"
+  ],
+  "siliconangle.com": [
+   "references/agentic_delivery_governance.md:71"
+  ],
+  "support.atlassian.com": [
+   "references/agentic_delivery_governance.md:62"
+  ],
+  "www.anthropic.com": [
+   "references/agentic_delivery_governance.md:64"
+  ],
+  "www.atlassian.com": [
+   "references/agentic_delivery_governance.md:61"
+  ],
+  "www.scrum.org": [
+   "references/flow_forecasting_canon.md:69",
+   "references/flow_forecasting_canon.md:71",
+   "references/flow_forecasting_canon.md:74"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": "agent configuration: human waives it. The bundled `.mcp.json` wires the Atlassian Remote MCP",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10054,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_flow_metrics.json",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_jira_snapshot.json",
+   "bytes": 4605,
+   "kind": "text"
+  },
+  {
+   "file": "references/agentic_delivery_governance.md",
+   "bytes": 4352,
+   "kind": "text"
+  },
+  {
+   "file": "references/flow_forecasting_canon.md",
+   "bytes": 4105,
+   "kind": "text"
+  },
+  {
+   "file": "references/pm_loop_playbook.md",
+   "bytes": 4869,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/delivery_loop_gate.py",
+   "bytes": 7630,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/jira_snapshot_bridge.py",
+   "bytes": 12702,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pm_goal_router.py",
+   "bytes": 6992,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1971,
+   "kind": "text"
+  }
+ ]
+}

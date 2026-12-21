@@ -1,0 +1,68 @@
+{
+ "folder": "skills/rag-architect",
+ "content_sha256": "4aa78e496dad4fff8fb71d67ed638b81a78254d79c619d811b6fb17f48360795",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 2088,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 364,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4367,
+   "kind": "text"
+  },
+  {
+   "file": "chunking_optimizer.py",
+   "bytes": 30728,
+   "kind": "code"
+  },
+  {
+   "file": "rag_pipeline_designer.py",
+   "bytes": 29367,
+   "kind": "code"
+  },
+  {
+   "file": "references/chunking_strategies_comparison.md",
+   "bytes": 10467,
+   "kind": "text"
+  },
+  {
+   "file": "references/embedding_model_benchmark.md",
+   "bytes": 13068,
+   "kind": "text"
+  },
+  {
+   "file": "references/rag_evaluation_framework.md",
+   "bytes": 15567,
+   "kind": "text"
+  },
+  {
+   "file": "retrieval_evaluator.py",
+   "bytes": 24610,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1877,
+   "kind": "text"
+  }
+ ]
+}

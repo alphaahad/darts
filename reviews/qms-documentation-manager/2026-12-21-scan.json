@@ -1,0 +1,61 @@
+{
+ "folder": "skills/qms-documentation-manager",
+ "content_sha256": "db6fa57b2d31cc055102dca4f0ca582cc943243ad24f214f8c0df25afda8e2db",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 1146,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:20",
+   "references/21cfr11-compliance-guide.md:1",
+   "references/document-control-procedures.md:1",
+   "scripts/document_validator.py:2"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3315,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17756,
+   "kind": "text"
+  },
+  {
+   "file": "references/21cfr11-compliance-guide.md",
+   "bytes": 14040,
+   "kind": "text"
+  },
+  {
+   "file": "references/document-control-procedures.md",
+   "bytes": 13384,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/document_validator.py",
+   "bytes": 23197,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/document_version_control.py",
+   "bytes": 19804,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2044,
+   "kind": "text"
+  }
+ ]
+}

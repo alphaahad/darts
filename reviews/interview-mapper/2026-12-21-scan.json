@@ -1,0 +1,517 @@
+{
+ "folder": "skills/interview-mapper",
+ "content_sha256": "525e90c6f726c68337fc9b28433f2160c68e238540e6afb7ee962881af7d052f",
+ "files": 99,
+ "code_files": 15,
+ "code_lines": 3533,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/batch_prepare.py:31",
+   "scripts/number_lines.py:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7876,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/evals.json",
+   "bytes": 17535,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/brand-positioning/claims.json",
+   "bytes": 5546,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/brand-positioning/gold.md",
+   "bytes": 6956,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/brand-positioning/transcript.txt",
+   "bytes": 9621,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/candidate/claims.json",
+   "bytes": 8674,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/candidate/gold.md",
+   "bytes": 8821,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/candidate/review-example.md",
+   "bytes": 20879,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/candidate/transcript.txt",
+   "bytes": 11336,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/change-readiness/claims.json",
+   "bytes": 6614,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/change-readiness/gold.md",
+   "bytes": 10482,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/change-readiness/transcript.txt",
+   "bytes": 12176,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/conflict-mediation/claims.json",
+   "bytes": 6879,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/conflict-mediation/gold.md",
+   "bytes": 9661,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/conflict-mediation/transcript.txt",
+   "bytes": 11772,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/custdev/claims.json",
+   "bytes": 8280,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/custdev/gold.md",
+   "bytes": 12356,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/custdev/transcript.txt",
+   "bytes": 8106,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/ethnographic/claims.json",
+   "bytes": 7829,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/ethnographic/gold.md",
+   "bytes": 9201,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/ethnographic/transcript.txt",
+   "bytes": 10235,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/exit/claims.json",
+   "bytes": 7665,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/exit/gold.md",
+   "bytes": 9647,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/exit/transcript.txt",
+   "bytes": 10163,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/expert/claims.json",
+   "bytes": 12082,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/expert/gold.md",
+   "bytes": 14584,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/expert/transcript.txt",
+   "bytes": 14497,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/focus-group/claims.json",
+   "bytes": 6671,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/focus-group/gold.md",
+   "bytes": 9601,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/focus-group/transcript.txt",
+   "bytes": 11834,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/intercept/claims.json",
+   "bytes": 3923,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/intercept/gold.md",
+   "bytes": 5113,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/intercept/transcript.txt",
+   "bytes": 4649,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/jtbd/claims.json",
+   "bytes": 7466,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/jtbd/gold.md",
+   "bytes": 11013,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/jtbd/transcript.txt",
+   "bytes": 11605,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/mappings/nuggets.json",
+   "bytes": 3348,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/org-mapping-vmdi/claims.json",
+   "bytes": 17162,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/org-mapping-vmdi/gold.md",
+   "bytes": 22049,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/org-mapping-vmdi/transcript.txt",
+   "bytes": 15119,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/team-retro/claims.json",
+   "bytes": 11124,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/team-retro/gold.md",
+   "bytes": 13003,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/team-retro/transcript.txt",
+   "bytes": 12090,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/usability/claims.json",
+   "bytes": 7783,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/usability/gold.md",
+   "bytes": 10427,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/usability/transcript.txt",
+   "bytes": 8455,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/visitor-experience/claims.json",
+   "bytes": 10122,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/visitor-experience/gold.md",
+   "bytes": 10984,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/visitor-experience/transcript.txt",
+   "bytes": 11314,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/winloss/claims.json",
+   "bytes": 9358,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/winloss/gold.md",
+   "bytes": 10241,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/fixtures/winloss/transcript.txt",
+   "bytes": 9829,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/gold/gold.json",
+   "bytes": 6838,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evals/gold/transcript.txt",
+   "bytes": 2901,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-outputs/decision-memo.md",
+   "bytes": 1200,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-outputs/insight-cards.md",
+   "bytes": 1306,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-outputs/journey-map.md",
+   "bytes": 1243,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-outputs/opportunity-prioritization.md",
+   "bytes": 1333,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-outputs/personas.md",
+   "bytes": 1209,
+   "kind": "text"
+  },
+  {
+   "file": "references/ethics.md",
+   "bytes": 4509,
+   "kind": "text"
+  },
+  {
+   "file": "references/intake.md",
+   "bytes": 5956,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipeline.md",
+   "bytes": 7680,
+   "kind": "text"
+  },
+  {
+   "file": "references/reliability.md",
+   "bytes": 5850,
+   "kind": "text"
+  },
+  {
+   "file": "references/rubric.md",
+   "bytes": 4255,
+   "kind": "text"
+  },
+  {
+   "file": "references/synthesis.md",
+   "bytes": 8915,
+   "kind": "text"
+  },
+  {
+   "file": "references/validation.md",
+   "bytes": 5664,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/batch_prepare.py",
+   "bytes": 13806,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/build_provenance.py",
+   "bytes": 6711,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/calibrate_threshold.py",
+   "bytes": 8129,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_support.py",
+   "bytes": 8126,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/compare_to_gold.py",
+   "bytes": 8100,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/consensus.py",
+   "bytes": 10281,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/coverage_gaps.py",
+   "bytes": 9634,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/extract_claims.py",
+   "bytes": 5060,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/extract_nuggets.py",
+   "bytes": 5424,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/make_adjudication.py",
+   "bytes": 4852,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/number_lines.py",
+   "bytes": 12644,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/render_board.py",
+   "bytes": 9033,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/route.py",
+   "bytes": 9594,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/score_insights.py",
+   "bytes": 9190,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/verify_quotes.py",
+   "bytes": 13430,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1930,
+   "kind": "text"
+  },
+  {
+   "file": "templates/brand-positioning.md",
+   "bytes": 2259,
+   "kind": "text"
+  },
+  {
+   "file": "templates/candidate.md",
+   "bytes": 3124,
+   "kind": "text"
+  },
+  {
+   "file": "templates/change-readiness.md",
+   "bytes": 3826,
+   "kind": "text"
+  },
+  {
+   "file": "templates/conflict-mediation.md",
+   "bytes": 3409,
+   "kind": "text"
+  },
+  {
+   "file": "templates/custdev.md",
+   "bytes": 2143,
+   "kind": "text"
+  },
+  {
+   "file": "templates/ethnographic.md",
+   "bytes": 3590,
+   "kind": "text"
+  },
+  {
+   "file": "templates/exit.md",
+   "bytes": 2838,
+   "kind": "text"
+  },
+  {
+   "file": "templates/expert.md",
+   "bytes": 1992,
+   "kind": "text"
+  },
+  {
+   "file": "templates/focus-group.md",
+   "bytes": 3459,
+   "kind": "text"
+  },
+  {
+   "file": "templates/intercept.md",
+   "bytes": 3161,
+   "kind": "text"
+  },
+  {
+   "file": "templates/jtbd.md",
+   "bytes": 2278,
+   "kind": "text"
+  },
+  {
+   "file": "templates/org-mapping-vmdi.md",
+   "bytes": 6612,
+   "kind": "text"
+  },
+  {
+   "file": "templates/team-retro.md",
+   "bytes": 3199,
+   "kind": "text"
+  },
+  {
+   "file": "templates/usability.md",
+   "bytes": 2801,
+   "kind": "text"
+  },
+  {
+   "file": "templates/visitor-experience.md",
+   "bytes": 2496,
+   "kind": "text"
+  },
+  {
+   "file": "templates/winloss.md",
+   "bytes": 2749,
+   "kind": "text"
+  }
+ ]
+}

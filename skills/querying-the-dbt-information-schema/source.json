@@ -1,7 +1,7 @@
 {
   "id": "querying-the-dbt-information-schema",
   "name": "Querying The Dbt Information Schema",
-  "description": "Use when answering questions about a dbt v2 project's own metadata \u2014 which models, sources, tests, columns, configs, tags, packages or lineage exist, what is untested or undocumented, what depends on what, how long...",
+  "description": "Use when answering questions about a dbt v2 project's own metadata — which models, sources, tests, columns, configs, tags, packages or lineage exist, what is untested or undocumented, what depends on what, how long...",
   "categories": {
     "primary": "engineering/data-eng",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/querying-the-dbt-information-schema/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/querying-the-dbt-information-schema/2026-12-14-checklist.md",
     "approved": "2026-12-14",

@@ -1,0 +1,88 @@
+{
+ "folder": "skills/scrum-master",
+ "content_sha256": "4796af91de0e954a6cb6c25a6fa0ada182d0d034cf33ef3f63f25553c5749c46",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 2240,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9677,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 3840,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_velocity_output.json",
+   "bytes": 2162,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_sprint_data.json",
+   "bytes": 25431,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sprint_report_template.md",
+   "bytes": 7709,
+   "kind": "text"
+  },
+  {
+   "file": "assets/team_health_check_template.md",
+   "bytes": 10344,
+   "kind": "text"
+  },
+  {
+   "file": "references/retro-formats.md",
+   "bytes": 8499,
+   "kind": "text"
+  },
+  {
+   "file": "references/team-dynamics-framework.md",
+   "bytes": 25181,
+   "kind": "text"
+  },
+  {
+   "file": "references/velocity-forecasting-guide.md",
+   "bytes": 14016,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/retrospective_analyzer.py",
+   "bytes": 37096,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sprint_health_scorer.py",
+   "bytes": 29494,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/velocity_analyzer.py",
+   "bytes": 22714,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1920,
+   "kind": "text"
+  }
+ ]
+}

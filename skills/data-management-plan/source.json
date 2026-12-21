@@ -1,0 +1,70 @@
+{
+  "id": "data-management-plan",
+  "name": "Data Management Plan",
+  "description": "Drafts a funder-compliant Data Management Plan (NSF DMP, NIH DMS 2023, ERC, Horizon Europe): funder detection, data-sensitivity classification, six mapped sections, IRB and disclosure-avoidance rules for restricted or human-subjects data, repository and DOI choice, reproducibility commitments and a funder checklist, with [CLARIFY:] placeholders instead of invented facts.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "public/policy"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
+    "path": ".claude/skills/data-management-plan",
+    "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Pedro H. C. Sant'Anna",
+      "url": "https://github.com/pedrohcgs",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pedro H. C. Sant'Anna",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4472782cc3e4db6783a4a7b576b834acc0e256e986d200464bc7d65c7ac16f79",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/data-management-plan/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/data-management-plan/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

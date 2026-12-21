@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\squid-grilling",
+ "content_sha256": "530d244f480cb0abd183fb63a477079ef76b6a4b600b471ad43d18f58fb143dc",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:34",
+   "SKILL.md:34"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11347,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2452,
+   "kind": "text"
+  }
+ ]
+}

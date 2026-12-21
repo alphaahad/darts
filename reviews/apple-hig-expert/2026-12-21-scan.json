@@ -1,0 +1,71 @@
+{
+ "folder": "skills/apple-hig-expert",
+ "content_sha256": "805186ff57cf361806d18a0e23b1348a0e7da2f39029ffeb6242fa7898768e2f",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 97,
+ "suggested_min_class": "C",
+ "domains": {
+  "developer.apple.com": [
+   "SKILL.md:14",
+   "references/accessibility.md:51",
+   "references/accessibility.md:52",
+   "references/accessibility.md:53",
+   "references/accessibility.md:54"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.apple.com": [
+   "references/visual-design.md:69"
+  ],
+  "www.w3.org": [
+   "references/accessibility.md:55"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5269,
+   "kind": "text"
+  },
+  {
+   "file": "references/accessibility.md",
+   "bytes": 2798,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-specifics.md",
+   "bytes": 2832,
+   "kind": "text"
+  },
+  {
+   "file": "references/visual-design.md",
+   "bytes": 3575,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/hig_checker.py",
+   "bytes": 3711,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1924,
+   "kind": "text"
+  },
+  {
+   "file": "templates/hig-audit-template.md",
+   "bytes": 2139,
+   "kind": "text"
+  }
+ ]
+}

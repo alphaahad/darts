@@ -1,7 +1,7 @@
 {
   "id": "sibling-sweep",
   "name": "Sweeping Defect Siblings",
-  "description": "Turns one reported defect into the full list of places the same defect class occurs: names the class, sweeps every affected tool with tests/sweep.py and a path-parity probe, separates decided refusals from real siblings, and lands one regression test per class instead of per report. Use before writing a fix, and when triaging an external review or audit.",
+  "description": "For the kajisho5/ffmpeg-skill repository: turns one reported defect into the full list of places the same defect class occurs: names the class, sweeps every affected tool with tests/sweep.py and a path-parity probe, separates decided refusals from real siblings, and lands one regression test per class instead of per report. Use before writing a fix, and when triaging an external review or audit.",
   "categories": {
     "primary": "engineering/qa",
     "also": [

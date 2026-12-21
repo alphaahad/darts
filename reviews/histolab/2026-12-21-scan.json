@@ -1,0 +1,95 @@
+{
+ "folder": "skills/histolab",
+ "content_sha256": "de99a0cb4224b571a89f3510254bdba09d1c6cf51fd85ec6f4187d107c30b193",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "girder.github.io": [
+   "references/slide_management.md:58"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:28",
+   "references/filters_preprocessing.md:3",
+   "references/filters_preprocessing.md:4"
+  ],
+  "histolab.readthedocs.io": [
+   "references/core_capabilities.md:5",
+   "references/slide_management.md:101"
+  ],
+  "openslide.org": [
+   "SKILL.md:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": "package install (check pinning): uv pip install --python .venv-histolab/bin/python 'histolab==0.7.0' 'pooch==1.8.2' 'matplotlib==3.8.4'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 958,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8583,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_capabilities.md",
+   "bytes": 1849,
+   "kind": "text"
+  },
+  {
+   "file": "references/filters_preprocessing.md",
+   "bytes": 7797,
+   "kind": "text"
+  },
+  {
+   "file": "references/slide_management.md",
+   "bytes": 6300,
+   "kind": "text"
+  },
+  {
+   "file": "references/tile_extraction.md",
+   "bytes": 7901,
+   "kind": "text"
+  },
+  {
+   "file": "references/tissue_masks.md",
+   "bytes": 5957,
+   "kind": "text"
+  },
+  {
+   "file": "references/typical_workflows.md",
+   "bytes": 4863,
+   "kind": "text"
+  },
+  {
+   "file": "references/visualization.md",
+   "bytes": 6779,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2113,
+   "kind": "text"
+  }
+ ]
+}

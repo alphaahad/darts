@@ -1,0 +1,33 @@
+{
+ "folder": "skills/amazon-profit-analyzer",
+ "content_sha256": "3ca2de30590ef588b341ceb463595d3e062c7be98b54a4417556122a5d749a9f",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1131,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12761,
+   "kind": "text"
+  }
+ ]
+}

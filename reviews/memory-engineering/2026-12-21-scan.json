@@ -1,0 +1,122 @@
+{
+ "folder": "skills/memory-engineering",
+ "content_sha256": "8fe43b3ab985ace869d4f84dc38a9d0386026602b2d8307720b975a25d4bbe0f",
+ "files": 14,
+ "code_files": 4,
+ "code_lines": 1934,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.internal": [
+   "scripts/memory_density_auditor.py:626",
+   "scripts/memory_density_auditor.py:665"
+  ],
+  "arxiv.org": [
+   "references/forgetting_policy_design.md:165",
+   "references/forgetting_policy_design.md:167",
+   "references/memory_cost_canon.md:133",
+   "references/what_to_keep.md:146"
+  ],
+  "claude.com": [
+   "references/forgetting_policy_design.md:177",
+   "references/memory_control_and_governance.md:146"
+  ],
+  "github.com": [
+   "references/memory_control_and_governance.md:150",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "huggingface.co": [
+   "references/what_to_keep.md:148"
+  ],
+  "www.microsoft.com": [
+   "references/what_to_keep.md:141",
+   "references/what_to_keep.md:144"
+  ],
+  "x.com": [
+   "SKILL.md:99"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_density_auditor.py",
+   "line": 15,
+   "detail": "agent configuration: --dir   a directory of markdown/text memory files (CLAUDE.md, a wiki vault,",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6603,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forgetting_policy_template.md",
+   "bytes": 4647,
+   "kind": "text"
+  },
+  {
+   "file": "assets/memory_design_spec.example.json",
+   "bytes": 2169,
+   "kind": "text"
+  },
+  {
+   "file": "assets/memory_engineer_worksheet.md",
+   "bytes": 5610,
+   "kind": "text"
+  },
+  {
+   "file": "references/forgetting_policy_design.md",
+   "bytes": 9061,
+   "kind": "text"
+  },
+  {
+   "file": "references/memory_control_and_governance.md",
+   "bytes": 7709,
+   "kind": "text"
+  },
+  {
+   "file": "references/memory_cost_canon.md",
+   "bytes": 7184,
+   "kind": "text"
+  },
+  {
+   "file": "references/what_to_keep.md",
+   "bytes": 7945,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/forgetting_policy_linter.py",
+   "bytes": 15929,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/memory_architecture_picker.py",
+   "bytes": 16192,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/memory_cost_profiler.py",
+   "bytes": 14054,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/memory_density_auditor.py",
+   "bytes": 27284,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1957,
+   "kind": "text"
+  }
+ ]
+}

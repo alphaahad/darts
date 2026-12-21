@@ -1,0 +1,68 @@
+{
+ "folder": "skills/linkedin-analytics",
+ "content_sha256": "189c83aac47f50ef1dc2eb69aecca7c9c1c90b7c02dedc8bda7b3f950f3e12dc",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 839,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5189,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_post_export.csv",
+   "bytes": 1005,
+   "kind": "text"
+  },
+  {
+   "file": "assets/measurement_log_template.md",
+   "bytes": 2504,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence_thresholds.md",
+   "bytes": 6724,
+   "kind": "text"
+  },
+  {
+   "file": "references/linkedin_metrics_canon.md",
+   "bytes": 6049,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/experiment_planner.py",
+   "bytes": 11134,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pattern_miner.py",
+   "bytes": 16222,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/post_performance_analyzer.py",
+   "bytes": 13413,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2015,
+   "kind": "text"
+  }
+ ]
+}

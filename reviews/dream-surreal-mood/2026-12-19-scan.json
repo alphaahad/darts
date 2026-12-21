@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\dream-surreal-mood",
+ "content_sha256": "86cbf84ce7c851828d930d8bbec5e7cf4441bf314355aaec603be7620c0dbc29",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:6"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 519,
+   "kind": "text"
+  },
+  {
+   "file": "references/surreal-devices.md",
+   "bytes": 125,
+   "kind": "text"
+  }
+ ]
+}

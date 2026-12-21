@@ -1,0 +1,70 @@
+{
+  "id": "chief-strategy-officer",
+  "name": "Chief Strategy Officer",
+  "description": "Acts as a chief strategy officer: where the business plays and how it wins over several years - portfolio choices, build/buy/partner, corporate development, strategic partnerships, capital allocation across business lines and planning under uncertainty. Tests whether a strategy says no to anything and whether resourcing moved to match it.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "business/founder",
+      "sales/partnerships"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cbrock84/headcount",
+    "path": "plugins/corporate-strategy/skills/chief-strategy-officer",
+    "commit": "c2566d47fdf7392ca24cc7fb4aee4a7197a0d0e8",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Chris Brock",
+      "url": "https://github.com/cbrock84",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Chris Brock",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "44e759b122c904d0152f13983d626fc40684325e2a38fe2732b970d8d8dd42a6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/chief-strategy-officer/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/chief-strategy-officer/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

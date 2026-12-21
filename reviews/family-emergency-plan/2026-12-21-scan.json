@@ -1,0 +1,40 @@
+{
+ "folder": "skills/family-emergency-plan",
+ "content_sha256": "8f8a70962fea8143477a5130d3afdc9ceb3feffa6a27bd1a9414cd06aa00e08c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1117,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5841,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1978,
+   "kind": "text"
+  }
+ ]
+}

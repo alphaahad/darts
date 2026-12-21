@@ -1,0 +1,114 @@
+{
+ "folder": "skills/esm",
+ "content_sha256": "b10570c325523eefb58e1389162fa400633fb0627da7b8b8e43bbf65dd807cf6",
+ "files": 11,
+ "code_files": 1,
+ "code_lines": 106,
+ "suggested_min_class": "C",
+ "domains": {
+  "biohub.ai": [
+   "SKILL.md:21",
+   "SKILL.md:144",
+   "SKILL.md:158",
+   "references/biohub-platform.md:31",
+   "references/esm-c-api.md:89"
+  ],
+  "biohub.org": [
+   "SKILL.md:199"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/biohub-platform.md:103",
+   "references/biohub-platform.md:105",
+   "references/biohub-platform.md:106"
+  ],
+  "huggingface.co": [
+   "references/biohub-platform.md:104",
+   "references/esm-c-api.md:143",
+   "references/review.md:22",
+   "references/review.md:22",
+   "references/review.md:22"
+  ],
+  "pypi.org": [
+   "references/esm-c-api.md:139",
+   "references/review.md:12",
+   "references/review.md:12"
+  ],
+  "scikit-learn.org": [
+   "references/review.md:24",
+   "references/review.md:24",
+   "references/review.md:24",
+   "references/workflows.md:139",
+   "references/workflows.md:140"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "package install (check pinning): uv pip install --python .venv-esm/bin/python \"esm==3.4.1.post1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 757,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10518,
+   "kind": "text"
+  },
+  {
+   "file": "references/biohub-platform.md",
+   "bytes": 5496,
+   "kind": "text"
+  },
+  {
+   "file": "references/esm-c-api.md",
+   "bytes": 6798,
+   "kind": "text"
+  },
+  {
+   "file": "references/esm3-api.md",
+   "bytes": 6818,
+   "kind": "text"
+  },
+  {
+   "file": "references/forge-api.md",
+   "bytes": 7159,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6127,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 7389,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/esm_embeddings.py",
+   "bytes": 4846,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2187,
+   "kind": "text"
+  }
+ ]
+}

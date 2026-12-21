@@ -1,0 +1,82 @@
+{
+ "folder": "skills/expo-examples",
+ "content_sha256": "c2cc85914c933888d477754edaef08c3b0da1628a038f3e79237f790e2ca04a2",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "SKILL.md:12",
+   "SKILL.md:60",
+   "references/catalog.md:1"
+  ],
+  "launch.expo.dev": [
+   "SKILL.md:88"
+  ],
+  "raw.githubusercontent.com": [
+   "SKILL.md:52"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `SKILL.md`, `references/catalog.md` | Replaced `npx --yes @expo/agent-cli@latest` and `npx degit` with `npx",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 8,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-14: replaced `npx --yes @expo/agent-cli@latest` and `npx degit` with `npx --no` (requires ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "agents/openai.yaml",
+   "line": 4,
+   "detail": "npx runs a package from the registry: default_prompt: \"Use $expo-examples when integrating a third-party library or service into an Expo app to find the canonic",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 814,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7496,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 403,
+   "kind": "text"
+  },
+  {
+   "file": "references/catalog.md",
+   "bytes": 4629,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2107,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "folder": "skills/room-refresh-brief",
+ "content_sha256": "569e5f96fda68caec9277a0cbc173fac23102af3e4acf006d16039123cebc4a5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:26",
+   "source.json:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5080,
+   "kind": "text"
+  },
+  {
+   "file": "references/measuring.md",
+   "bytes": 1586,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2017,
+   "kind": "text"
+  }
+ ]
+}

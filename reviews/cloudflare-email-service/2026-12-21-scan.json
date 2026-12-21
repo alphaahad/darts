@@ -1,0 +1,158 @@
+{
+ "folder": "skills/cloudflare-email-service",
+ "content_sha256": "a76537d89be9b1817ed310e6c00a01d7cfa2dae29f231bbc9665abe53d4ff82e",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.cloudflare.com": [
+   "references/cli-and-mcp.md:116",
+   "references/deliverability.md:79",
+   "references/deliverability.md:100",
+   "references/deliverability.md:128",
+   "references/deliverability.md:139"
+  ],
+  "dash.cloudflare.com": [
+   "references/deliverability.md:53"
+  ],
+  "developers.cloudflare.com": [
+   "SKILL.md:18",
+   "SKILL.md:19",
+   "SKILL.md:21",
+   "SKILL.md:38",
+   "references/cli-and-mcp.md:5"
+  ],
+  "github.com": [
+   "references/cli-and-mcp.md:55",
+   "references/skill-feedback.md:27",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "graphql.cloudflare.com": [
+   "references/deliverability.md:145"
+  ],
+  "mcp.cloudflare.com": [
+   "references/cli-and-mcp.md:55"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.npmjs.com": [
+   "SKILL.md:20",
+   "references/routing.md:94"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "npx runs a package from the registry: 1. **Domain onboarded?** Run `npx wrangler email sending list` to see which domains have email sending enabled. If the dom",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-mcp.md",
+   "line": 5,
+   "detail": "npx runs a package from the registry: For full CLI reference, run `npx wrangler email --help`. For Dashboard setup, see the [getting started docs](https://devel",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-mcp.md",
+   "line": 35,
+   "detail": "npx runs a package from the registry: npx wrangler email sending enable yourdomain.com",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-mcp.md",
+   "line": 36,
+   "detail": "npx runs a package from the registry: npx wrangler email sending dns get yourdomain.com   # Verify records",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-mcp.md",
+   "line": 48,
+   "detail": "npx runs a package from the registry: npx wrangler dev",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-and-mcp.md",
+   "line": 106,
+   "detail": "npx runs a package from the registry: npx wrangler email sending send \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/routing.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: The `message` parameter is a `ForwardableEmailMessage`. Run `npx wrangler types` to get the full type definition. Key prop",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 652,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6883,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli-and-mcp.md",
+   "bytes": 4172,
+   "kind": "text"
+  },
+  {
+   "file": "references/deliverability.md",
+   "bytes": 9343,
+   "kind": "text"
+  },
+  {
+   "file": "references/rest-api.md",
+   "bytes": 1885,
+   "kind": "text"
+  },
+  {
+   "file": "references/routing.md",
+   "bytes": 7669,
+   "kind": "text"
+  },
+  {
+   "file": "references/sending.md",
+   "bytes": 2640,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1953,
+   "kind": "text"
+  }
+ ]
+}

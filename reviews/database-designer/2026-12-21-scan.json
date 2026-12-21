@@ -1,0 +1,136 @@
+{
+ "folder": "skills/database-designer",
+ "content_sha256": "59c3557a14c52d19490f3fe7edc963bf919e2327a06b5874b5cca56abe37232b",
+ "files": 17,
+ "code_files": 3,
+ "code_lines": 3107,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "expected_outputs/migration_sample.txt",
+   "line": 37,
+   "detail": "destructive operation: Rollback SQL: DROP TABLE IF EXISTS brands;",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "migration_generator.py",
+   "line": 495,
+   "detail": "destructive operation: drop_sql = f\"DROP TABLE IF EXISTS {table.name};\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "migration_generator.py",
+   "line": 934,
+   "detail": "destructive operation: drop_sql = f\"DROP TABLE {table.name};\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "migration_generator.py",
+   "line": 944,
+   "detail": "destructive operation: description=f\"Drop table {table.name}\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 12353,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13566,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_query_patterns.json",
+   "bytes": 9618,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_schema.json",
+   "bytes": 9736,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_schema.sql",
+   "bytes": 8507,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/index_optimization_sample.txt",
+   "bytes": 2698,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/migration_sample.txt",
+   "bytes": 4632,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/schema_analysis_sample.txt",
+   "bytes": 7695,
+   "kind": "text"
+  },
+  {
+   "file": "index_optimizer.py",
+   "bytes": 39821,
+   "kind": "code"
+  },
+  {
+   "file": "migration_generator.py",
+   "bytes": 51571,
+   "kind": "code"
+  },
+  {
+   "file": "references/database-design-reference.md",
+   "bytes": 14490,
+   "kind": "text"
+  },
+  {
+   "file": "references/database_selection_decision_tree.md",
+   "bytes": 16716,
+   "kind": "text"
+  },
+  {
+   "file": "references/index_strategy_patterns.md",
+   "bytes": 12254,
+   "kind": "text"
+  },
+  {
+   "file": "references/normalization_guide.md",
+   "bytes": 11025,
+   "kind": "text"
+  },
+  {
+   "file": "schema_analyzer.py",
+   "bytes": 43015,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1994,
+   "kind": "text"
+  }
+ ]
+}

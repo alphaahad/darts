@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\product-launch-strategy",
+ "content_sha256": "33d2b904639b788be464fa2dd941b5736a8097bee4a057c095a68775c2cad413",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:60",
+   "SKILL.md:62"
+  ],
+  "www.nexscope.ai": [
+   "SKILL.md:16",
+   "SKILL.md:64"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 21,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/eCommerce-Skills --skill product-launch-strategy -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2475,
+   "kind": "text"
+  }
+ ]
+}

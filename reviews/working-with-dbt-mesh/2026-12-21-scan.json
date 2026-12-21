@@ -1,0 +1,60 @@
+{
+ "folder": "skills/working-with-dbt-mesh",
+ "content_sha256": "0d3ae1dc7c88e19402db58cb89fa1e193a859c35e6045f8799fbb10db8de50aa",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.getdbt.com": [
+   "references/model-versions.md:198"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19206,
+   "kind": "text"
+  },
+  {
+   "file": "references/cross-project-collaboration.md",
+   "bytes": 6509,
+   "kind": "text"
+  },
+  {
+   "file": "references/groups-and-access.md",
+   "bytes": 6389,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-contracts.md",
+   "bytes": 6460,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-versions.md",
+   "bytes": 14302,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2070,
+   "kind": "text"
+  }
+ ]
+}

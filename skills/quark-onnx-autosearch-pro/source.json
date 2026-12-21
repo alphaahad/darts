@@ -1,0 +1,70 @@
+{
+  "id": "quark-onnx-autosearch-pro",
+  "name": "Quark ONNX AutoSearchPro",
+  "description": "Runs an AMD Quark AutoSearchPro quantization hyperparameter search for float ONNX models: graph intake, search-space and trial-budget planning (including the silent budget clamp), a generated script and manifest, an explicit execution gate, and a verified report of the best configuration.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/amd/skills",
+    "path": "skills/quark-onnx-autosearch-pro",
+    "commit": "d80447b6c7b634bf8e434dc6924c0c7131dfba5a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "AMD",
+      "url": "https://github.com/amd",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Advanced Micro Devices, Inc. All rights reserved.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5f8efa7a7640520c47cacfb3befd34df7924a6470799a8a3c283cadb7b045c4b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "deleting losing trial models to reclaim disk (only offered as a follow-up the user chooses)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/quark-onnx-autosearch-pro/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/quark-onnx-autosearch-pro/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

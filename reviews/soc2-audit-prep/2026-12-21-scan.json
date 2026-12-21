@@ -1,0 +1,37 @@
+{
+ "folder": "skills/soc2-audit-prep",
+ "content_sha256": "eb12f1cfd26e25ff84c104d912fd6638bb81825035ba81f06db376c353f9d34a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 304,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6617,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1593,
+   "kind": "text"
+  }
+ ]
+}

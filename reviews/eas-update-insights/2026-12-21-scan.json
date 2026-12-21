@@ -1,0 +1,59 @@
+{
+ "folder": "skills/eas-update-insights",
+ "content_sha256": "5932c78e4cbf82df3c5c8b2331cd735d32a14b8f3f880656008aaa303c527d40",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "expo.dev": [
+   "SKILL.md:11"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "references/channel-insights-schema.md:1",
+   "references/update-insights-schema.md:1",
+   "source.json:23"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 793,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13448,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 398,
+   "kind": "text"
+  },
+  {
+   "file": "references/channel-insights-schema.md",
+   "bytes": 2759,
+   "kind": "text"
+  },
+  {
+   "file": "references/update-insights-schema.md",
+   "bytes": 2903,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2131,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "folder": "skills/product-research",
+ "content_sha256": "b8793814871ae22f6de4f7ab1bc62189eb035c6b5493b672eabe82817260d547",
+ "files": 14,
+ "code_files": 6,
+ "code_lines": 704,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 261,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10892,
+   "kind": "text"
+  },
+  {
+   "file": "assets/research_plan_template.md",
+   "bytes": 1596,
+   "kind": "text"
+  },
+  {
+   "file": "references/repository_and_synthesis.md",
+   "bytes": 2654,
+   "kind": "text"
+  },
+  {
+   "file": "references/research_methods_canon.md",
+   "bytes": 2641,
+   "kind": "text"
+  },
+  {
+   "file": "references/sampling_and_saturation.md",
+   "bytes": 2565,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ar_evaluator.py",
+   "bytes": 2702,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config_loader.py",
+   "bytes": 4036,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/insight_synthesizer.py",
+   "bytes": 5042,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/onboard.py",
+   "bytes": 4543,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/saturation_planner.py",
+   "bytes": 6063,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/study_designer.py",
+   "bytes": 6673,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1823,
+   "kind": "text"
+  }
+ ]
+}

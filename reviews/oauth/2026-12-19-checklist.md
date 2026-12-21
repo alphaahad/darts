@@ -34,3 +34,7 @@ None - copied verbatim (no outside-folder links and no promotional line).
 ## Notes
 
 All 23 files reviewed. The two scope references (classic-scopes.md, 4,498 lines; granular-scopes.md, 2,964 lines) are generated Zoom scope tables; the whole files were checked line-by-line for structure and anomalies (every line classified; only expected headings, scope tables, API links and descriptions; no hidden Unicode, no instructions, no code beyond scope names). The only oddity is mojibake apostrophes in a few classic scope descriptions. All other files read in full. Domains (zoom.us, api.zoom.us, developers.zoom.us, marketplace.zoom.us, datatracker.ietf.org, github.com, example.com and scope-reference links) are documentation, endpoints the user's app calls, or RFC references; the skill itself contacts nothing.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

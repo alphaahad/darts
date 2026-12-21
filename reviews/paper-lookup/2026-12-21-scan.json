@@ -1,0 +1,435 @@
+{
+ "folder": "skills/paper-lookup",
+ "content_sha256": "44cd9a65f0af88d5f7474d29918e3f64c9b6baa8bebd052f7ada57ae660325fa",
+ "files": 27,
+ "code_files": 5,
+ "code_lines": 1446,
+ "suggested_min_class": "C",
+ "domains": {
+  "...pdf": [
+   "references/semantic-scholar.md:100"
+  ],
+  "a9.com": [
+   "scripts/arxiv_atom.py:36"
+  ],
+  "agentskills.io": [
+   "scripts/paginate.py:46"
+  ],
+  "api.biorxiv.org": [
+   "references/biorxiv.md:10",
+   "references/biorxiv.md:37",
+   "references/biorxiv.md:38",
+   "references/biorxiv.md:39",
+   "references/biorxiv.md:40"
+  ],
+  "api.core.ac.uk": [
+   "references/core.md:8",
+   "references/core.md:55",
+   "references/core.md:159"
+  ],
+  "api.crossref.org": [
+   "references/crossref.md:8",
+   "references/crossref.md:51",
+   "references/crossref.md:64",
+   "scripts/paginate.py:258"
+  ],
+  "api.figshare.com": [
+   "references/figshare.md:14"
+  ],
+  "api.openalex.org": [
+   "SKILL.md:219",
+   "references/openalex.md:8",
+   "references/openalex.md:64",
+   "references/openalex.md:93",
+   "scripts/openalex_abstract.py:14"
+  ],
+  "api.opencitations.net": [
+   "references/opencitations.md:18",
+   "references/opencitations.md:19",
+   "references/opencitations.md:142",
+   "references/opencitations.md:143"
+  ],
+  "api.ror.org": [
+   "references/ror.md:13",
+   "references/ror.md:20"
+  ],
+  "api.semanticscholar.org": [
+   "SKILL.md:156",
+   "references/semantic-scholar.md:8",
+   "references/semantic-scholar.md:9",
+   "references/semantic-scholar.md:66",
+   "references/semantic-scholar.md:89"
+  ],
+  "api.unpaywall.org": [
+   "references/unpaywall.md:8",
+   "references/unpaywall.md:31"
+  ],
+  "arxiv.org": [
+   "references/arxiv.md:113",
+   "references/arxiv.md:121",
+   "references/arxiv.md:123",
+   "references/arxiv.md:124",
+   "references/arxiv.md:136"
+  ],
+  "community.crossref.org": [
+   "SKILL.md:194"
+  ],
+  "core.ac.uk": [
+   "SKILL.md:134",
+   "references/core.md:17",
+   "references/core.md:130"
+  ],
+  "dash.harvard.edu": [
+   "references/unpaywall.md:57",
+   "references/unpaywall.md:58",
+   "references/unpaywall.md:59"
+  ],
+  "developers.zenodo.org": [
+   "references/zenodo.md:17",
+   "references/zenodo.md:113"
+  ],
+  "doaj.org": [
+   "references/doaj.md:21",
+   "references/doaj.md:24",
+   "references/doaj.md:68",
+   "references/doaj.md:123"
+  ],
+  "docs.figshare.com": [
+   "references/figshare.md:17",
+   "references/figshare.md:94"
+  ],
+  "doi.org": [
+   "references/openalex.md:38",
+   "references/openalex.md:125",
+   "references/openalex.md:136",
+   "references/unpaywall.md:48"
+  ],
+  "europepmc.org": [
+   "references/europepmc.md:137",
+   "references/europepmc.md:232"
+  ],
+  "eutils.ncbi.nlm.nih.gov": [
+   "SKILL.md:212",
+   "references/pmc.md:10",
+   "references/pmc.md:35",
+   "references/pubmed.md:8",
+   "references/pubmed.md:43"
+  ],
+  "export.arxiv.org": [
+   "SKILL.md:216",
+   "references/arxiv.md:10",
+   "references/arxiv.md:20",
+   "references/arxiv.md:59",
+   "references/arxiv.md:64"
+  ],
+  "ftp.ncbi.nlm.nih.gov": [
+   "references/pubtator.md:29"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/crossref.md:187",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "help.openalex.org": [
+   "references/openalex.md:176",
+   "references/openalex.md:177",
+   "references/openalex.md:178",
+   "references/openalex.md:179",
+   "references/openalex.md:180"
+  ],
+  "info.arxiv.org": [
+   "references/arxiv.md:279",
+   "references/arxiv.md:280"
+  ],
+  "openalex.org": [
+   "SKILL.md:136",
+   "references/openalex.md:13",
+   "references/openalex.md:124",
+   "references/openalex.md:139",
+   "references/openalex.md:146"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/pmc.md:83",
+   "references/pmc.md:84",
+   "references/pmc.md:156",
+   "references/pmc.md:171",
+   "references/pmc.md:200"
+  ],
+  "provenance.invalid": [
+   "scripts/paginate.py:491"
+  ],
+  "ror.org": [
+   "SKILL.md:115",
+   "SKILL.md:115",
+   "references/ror.md:4",
+   "references/ror.md:29",
+   "references/ror.md:30"
+  ],
+  "ror.readme.io": [
+   "references/ror.md:16",
+   "references/ror.md:55",
+   "references/ror.md:56",
+   "references/ror.md:125",
+   "references/ror.md:126"
+  ],
+  "unpaywall.org": [
+   "references/unpaywall.md:112",
+   "references/unpaywall.md:113"
+  ],
+  "www.biorxiv.org": [
+   "references/biorxiv.md:107"
+  ],
+  "www.crossref.org": [
+   "references/crossref.md:186",
+   "references/crossref.md:188"
+  ],
+  "www.ebi.ac.uk": [
+   "SKILL.md:89",
+   "references/biostudies.md:17",
+   "references/biostudies.md:63",
+   "references/biostudies.md:109",
+   "references/biostudies.md:124"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "SKILL.md:133",
+   "references/pmc.md:97",
+   "references/pmc.md:114",
+   "references/pmc.md:203",
+   "references/pubmed.md:130"
+  ],
+  "www.semanticscholar.org": [
+   "SKILL.md:135",
+   "references/semantic-scholar.md:17"
+  ],
+  "www.w3.org": [
+   "references/arxiv.md:107",
+   "references/arxiv.md:189",
+   "scripts/arxiv_atom.py:34"
+  ],
+  "zenodo.org": [
+   "references/zenodo.md:14"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md` | Removed `.env` file reading instruction, removed unasked 'Citing Scientific Agent Skills' section (lines 301-316), and ad",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: removed .env file reading instruction (R13) and unasked self-citation block (R24). Original: https://github.com/K",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 140,
+   "detail": ".env file: **Loading keys:** Check the environment for the four named variables in the table above (`$NCBI_API_KEY`, `$CORE_API_KEY`, `$S2_API_KEY`, `$OPENALEX_",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 216,
+   "detail": "download piped to interpreter: curl -s \"https://export.arxiv.org/api/query?id_list=1706.03762\" | python3 scripts/arxiv_atom.py -",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 219,
+   "detail": "download piped to interpreter: curl -s \"https://api.openalex.org/works/doi:10.7717/peerj.4375\" | python3 scripts/openalex_abstract.py -",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/arxiv.md",
+   "line": 182,
+   "detail": "download piped to interpreter: curl -s \"https://export.arxiv.org/api/query?id_list=1706.03762\" | python3 scripts/arxiv_atom.py -",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/opencitations.md",
+   "line": 29,
+   "detail": ".env file: `.env` key for this; proceed without one.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/arxiv_atom.py",
+   "line": 17,
+   "detail": "download piped to interpreter: curl -s \"https://export.arxiv.org/api/query?id_list=1706.03762\" | python3 arxiv_atom.py -",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/jats_to_text.py",
+   "line": 19,
+   "detail": "download piped to interpreter: curl -s \".../efetch.fcgi?db=pmc&id=7029759&retmode=xml\" | python3 jats_to_text.py -",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/openalex_abstract.py",
+   "line": 14,
+   "detail": "download piped to interpreter: curl -s \"https://api.openalex.org/works/doi:10.7717/peerj.4375\" | python3 openalex_abstract.py -",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 970,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 25587,
+   "kind": "text"
+  },
+  {
+   "file": "references/arxiv.md",
+   "bytes": 12435,
+   "kind": "text"
+  },
+  {
+   "file": "references/biorxiv.md",
+   "bytes": 7006,
+   "kind": "text"
+  },
+  {
+   "file": "references/biostudies.md",
+   "bytes": 4173,
+   "kind": "text"
+  },
+  {
+   "file": "references/core.md",
+   "bytes": 4916,
+   "kind": "text"
+  },
+  {
+   "file": "references/crossref.md",
+   "bytes": 5830,
+   "kind": "text"
+  },
+  {
+   "file": "references/doaj.md",
+   "bytes": 4471,
+   "kind": "text"
+  },
+  {
+   "file": "references/europepmc.md",
+   "bytes": 9447,
+   "kind": "text"
+  },
+  {
+   "file": "references/figshare.md",
+   "bytes": 3219,
+   "kind": "text"
+  },
+  {
+   "file": "references/medrxiv.md",
+   "bytes": 5287,
+   "kind": "text"
+  },
+  {
+   "file": "references/openalex.md",
+   "bytes": 5816,
+   "kind": "text"
+  },
+  {
+   "file": "references/opencitations.md",
+   "bytes": 4877,
+   "kind": "text"
+  },
+  {
+   "file": "references/pmc.md",
+   "bytes": 7492,
+   "kind": "text"
+  },
+  {
+   "file": "references/pubmed.md",
+   "bytes": 4784,
+   "kind": "text"
+  },
+  {
+   "file": "references/pubtator.md",
+   "bytes": 4812,
+   "kind": "text"
+  },
+  {
+   "file": "references/ror.md",
+   "bytes": 4475,
+   "kind": "text"
+  },
+  {
+   "file": "references/semantic-scholar.md",
+   "bytes": 7429,
+   "kind": "text"
+  },
+  {
+   "file": "references/unpaywall.md",
+   "bytes": 3685,
+   "kind": "text"
+  },
+  {
+   "file": "references/zenodo.md",
+   "bytes": 4041,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 8604,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/arxiv_atom.py",
+   "bytes": 8393,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/jats_to_text.py",
+   "bytes": 11628,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/openalex_abstract.py",
+   "bytes": 6594,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/paginate.py",
+   "bytes": 20178,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2910,
+   "kind": "text"
+  }
+ ]
+}

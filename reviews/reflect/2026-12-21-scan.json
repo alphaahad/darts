@@ -1,0 +1,63 @@
+{
+ "folder": "skills/reflect",
+ "content_sha256": "f5d64b99c0ea6e804c65eac29ef5cd2cde1ba48bc949990c2953199877349280",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 646,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9367,
+   "kind": "text"
+  },
+  {
+   "file": "references/cognitive_bias_canon.md",
+   "bytes": 8583,
+   "kind": "text"
+  },
+  {
+   "file": "references/conversation_reflection_practice.md",
+   "bytes": 8919,
+   "kind": "text"
+  },
+  {
+   "file": "references/honest_output_discipline.md",
+   "bytes": 9852,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/bias_pattern_detector.py",
+   "bytes": 7480,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/conversation_depth_analyzer.py",
+   "bytes": 7364,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/directional_recommendation_validator.py",
+   "bytes": 9896,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1900,
+   "kind": "text"
+  }
+ ]
+}

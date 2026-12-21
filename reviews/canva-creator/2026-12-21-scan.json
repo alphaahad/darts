@@ -1,0 +1,81 @@
+{
+ "folder": "skills/canva-creator",
+ "content_sha256": "babdd30e088cd5ae9d313f83a5e445eacb53e0ae61e53fb75a0f48db558ee380",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.canva.com": [
+   "reference/canva-api.md:3"
+  ],
+  "api.hubapi.com": [
+   "reference/hubspot-staging.md:4"
+  ],
+  "app.hubspot.com": [
+   "reference/examples/boutique-brief-campaign.md:130",
+   "reference/hubspot-staging.md:101"
+  ],
+  "canva.com": [
+   "reference/examples/boutique-brief-campaign.md:64",
+   "reference/examples/boutique-brief-campaign.md:65",
+   "reference/examples/boutique-brief-campaign.md:66",
+   "reference/gotchas.md:280",
+   "reference/gotchas.md:284"
+  ],
+  "design.canva.ai": [
+   "reference/gotchas.md:254"
+  ],
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.canva.com": [
+   "SKILL.md:295",
+   "reference/gotchas.md:262"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 20242,
+   "kind": "text"
+  },
+  {
+   "file": "reference/canva-api.md",
+   "bytes": 6971,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/boutique-brief-campaign.md",
+   "bytes": 6075,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 13222,
+   "kind": "text"
+  },
+  {
+   "file": "reference/hubspot-staging.md",
+   "bytes": 3767,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1876,
+   "kind": "text"
+  }
+ ]
+}

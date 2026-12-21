@@ -1,0 +1,114 @@
+{
+ "folder": "skills/ci-cd-and-automation",
+ "content_sha256": "3c7433c0829b94700d631cec4d9f4d2df31291d63d9479c0963d97ccfe4156a0",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 88,
+   "detail": "npx runs a package from the registry: run: npx tsc --noEmit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 128,
+   "detail": "npx runs a package from the registry: run: npx prisma migrate deploy",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 152,
+   "detail": "npx runs a package from the registry: run: npx playwright install --with-deps chromium",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 156,
+   "detail": "npx runs a package from the registry: run: npx playwright test",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 207,
+   "detail": "npx runs a package from the registry: run: npx vercel --token=${{ secrets.VERCEL_TOKEN }}",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 273,
+   "detail": "npx runs a package from the registry: npx vercel rollback \"$VERSION\" --token \"$VERCEL_TOKEN\" --yes",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 279,
+   "detail": ".env file: .env.example       → Committed (template for developers)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 280,
+   "detail": ".env file: .env                → NOT committed (local development)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 281,
+   "detail": ".env file: .env.test           → Committed (test environment, no real secrets)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 353,
+   "detail": "npx runs a package from the registry: - run: npx tsc --noEmit",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11677,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1983,
+   "kind": "text"
+  }
+ ]
+}

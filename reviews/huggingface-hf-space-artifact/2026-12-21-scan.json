@@ -1,0 +1,50 @@
+{
+ "folder": "skills/huggingface-hf-space-artifact",
+ "content_sha256": "6fcb27cf0cb26d8c55d9bba2061732343df88932cfe4736f0d8bd26e28e54e4b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "SKILL.md:41"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "huggingface.co": [
+   "SKILL.md:11"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 882,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6283,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2172,
+   "kind": "text"
+  }
+ ]
+}

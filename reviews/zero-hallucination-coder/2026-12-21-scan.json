@@ -1,0 +1,36 @@
+{
+ "folder": "skills/zero-hallucination-coder",
+ "content_sha256": "5abca92ebfb20a26e9f6ff694fd80da53857f400d67a6916fb26f17fc4ac5429",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:26",
+   "SKILL.md:26",
+   "SKILL.md:27",
+   "SKILL.md:27",
+   "SKILL.md:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13838,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1986,
+   "kind": "text"
+  }
+ ]
+}

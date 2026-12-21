@@ -1,0 +1,56 @@
+{
+ "folder": "skills/personal-budget-planner",
+ "content_sha256": "719bf9df3963e30288b5c6cf7be4ddddb6f6e79b88a447cdbaf5785bd6269a78",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:9",
+   "examples/monthly-budget.md:1",
+   "references/debt-payoff.md:1"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1536,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5144,
+   "kind": "text"
+  },
+  {
+   "file": "examples/monthly-budget.md",
+   "bytes": 2450,
+   "kind": "text"
+  },
+  {
+   "file": "references/debt-payoff.md",
+   "bytes": 2332,
+   "kind": "text"
+  },
+  {
+   "file": "references/methods.md",
+   "bytes": 1724,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1884,
+   "kind": "text"
+  }
+ ]
+}

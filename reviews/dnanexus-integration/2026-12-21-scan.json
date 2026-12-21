@@ -1,0 +1,138 @@
+{
+ "folder": "skills/dnanexus-integration",
+ "content_sha256": "8751f27d7614f5fe13977e50493719e7c90112698caec85ddc7880655f06c46d",
+ "files": 15,
+ "code_files": 2,
+ "code_lines": 1174,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.dnanexus.com": [
+   "references/python-sdk.md:541"
+  ],
+  "autodoc.dnanexus.com": [
+   "references/sources.md:42"
+  ],
+  "documentation.dnanexus.com": [
+   "references/sources.md:35",
+   "references/sources.md:36",
+   "references/sources.md:37",
+   "references/sources.md:38",
+   "references/sources.md:63"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/sources.md:39",
+   "references/sources.md:40",
+   "references/sources.md:65"
+  ],
+  "pypi.org": [
+   "references/sources.md:41",
+   "references/sources.md:190"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 227,
+   "detail": "and cost policy are already approved.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/configuration.md",
+   "line": 362,
+   "detail": "package install (check pinning): python3 -m pip install --requirement \"requirements.txt\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sources.md",
+   "line": 182,
+   "detail": "package install (check pinning): | Runtime `pip install` as primary dependency strategy | Prefer pinned venv/assets/saved images |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 799,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12302,
+   "kind": "text"
+  },
+  {
+   "file": "references/app-development.md",
+   "bytes": 10214,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication.md",
+   "bytes": 8853,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 13444,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-operations.md",
+   "bytes": 14302,
+   "kind": "text"
+  },
+  {
+   "file": "references/job-execution.md",
+   "bytes": 13344,
+   "kind": "text"
+  },
+  {
+   "file": "references/operations-and-troubleshooting.md",
+   "bytes": 14764,
+   "kind": "text"
+  },
+  {
+   "file": "references/python-sdk.md",
+   "bytes": 13643,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 12899,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-languages.md",
+   "bytes": 9740,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/inspect_dxpy.py",
+   "bytes": 10713,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_dxapp.py",
+   "bytes": 28556,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2405,
+   "kind": "text"
+  }
+ ]
+}

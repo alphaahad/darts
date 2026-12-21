@@ -1,0 +1,40 @@
+{
+ "folder": "skills/component-spec",
+ "content_sha256": "916423b0d434f598e42dfe8d4fb7022f450e4c9f44d97a1fd4bd0e866dd41dee",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 853,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13058,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2090,
+   "kind": "text"
+  }
+ ]
+}

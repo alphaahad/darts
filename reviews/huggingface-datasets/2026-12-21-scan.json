@@ -1,0 +1,102 @@
+{
+ "folder": "skills/huggingface-datasets",
+ "content_sha256": "45c84b9bb794b98d9aa1d52fa087ed0f5ad61f312b69abe33e2b554f0c7d60d8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "datasets-server.huggingface.co": [
+   "SKILL.md:23",
+   "SKILL.md:46",
+   "SKILL.md:47",
+   "SKILL.md:71"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "huggingface.co": [
+   "SKILL.md:66"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `SKILL.md` | Replaced `npx -y @huggingface/hub` with `npx --no @huggingface/hub` requiring pre-installed pi",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-14: replaced `npx -y @huggingface/hub` with `npx --no @huggingface/hub` requiring a pre-in",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 98,
+   "detail": "agent configuration: **User confirmation required:** Always ask for explicit user confirmation before reading or uploading any files from local agent session di",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 103,
+   "detail": "agent configuration: - Codex: `~/.codex/sessions`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 110,
+   "detail": "agent configuration: hf upload <namespace>/<repo> ~/.codex/sessions codex/<project-or-cwd> --type dataset",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 56,
+   "detail": "agent configuration: \"~/.codex/sessions\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 888,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5439,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2109,
+   "kind": "text"
+  }
+ ]
+}

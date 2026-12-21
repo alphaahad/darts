@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\live-polls",
+ "content_sha256": "c9b883c5ff49e7d6dc889a1de98ac70892aadc0dbc51a00177275b6a20582891",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "askone.org": [
+   "SKILL.md:12",
+   "SKILL.md:12",
+   "SKILL.md:16"
+  ],
+  "www.productcompass.pm": [
+   "SKILL.md:78"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: **With AskOne's MCP server connected, the agent prepares and runs the polls** (see Running it with an agent). Connect `htt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7071,
+   "kind": "text"
+  }
+ ]
+}

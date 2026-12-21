@@ -1,0 +1,40 @@
+{
+ "folder": "skills/punch-list-builder",
+ "content_sha256": "135675b69cead15a09c5ef28f909187fa66ed4e68b527d2f486cf66f6ae40d80",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 959,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6324,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1973,
+   "kind": "text"
+  }
+ ]
+}

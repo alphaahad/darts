@@ -1,0 +1,33 @@
+{
+ "folder": "skills/support-network-map",
+ "content_sha256": "de3c5a9b63f3518c0d7ba38633315eacd98531ac6cdaec05d19b56bfa9ac1d8e",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7672,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1878,
+   "kind": "text"
+  }
+ ]
+}

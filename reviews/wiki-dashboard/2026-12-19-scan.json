@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\wiki-dashboard",
+ "content_sha256": "4112c1fa65c946eaebc71e6cbe73d7ddc898ca03741b612817477aa7bd95deaa",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": ".env file: 1. **Resolve config** \u2014 follow the Config Resolution Protocol in `llm-wiki/SKILL.md` (inline `@name` override \u2192 walk up CWD for `.env` \u2192 global confi",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1062,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12887,
+   "kind": "text"
+  }
+ ]
+}

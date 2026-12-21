@@ -1,0 +1,82 @@
+{
+ "folder": "skills/crm-autopilot",
+ "content_sha256": "2bfad75cdf3dc6239a5db038150e292f940848794873306ae2607f251bfc3c0e",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15370,
+   "kind": "text"
+  },
+  {
+   "file": "reference/cleanup-checklist.md",
+   "bytes": 4582,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/cleanup-deal.md",
+   "bytes": 4067,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/log-call-happy-path.md",
+   "bytes": 2964,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/log-email-happy-path.md",
+   "bytes": 2221,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5275,
+   "kind": "text"
+  },
+  {
+   "file": "reference/hubspot-fields.md",
+   "bytes": 4737,
+   "kind": "text"
+  },
+  {
+   "file": "reference/lightweight_crm.md",
+   "bytes": 4278,
+   "kind": "text"
+  },
+  {
+   "file": "reference/salesforce-fields.md",
+   "bytes": 6174,
+   "kind": "text"
+  },
+  {
+   "file": "reference/standing_mode.md",
+   "bytes": 5324,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1839,
+   "kind": "text"
+  }
+ ]
+}

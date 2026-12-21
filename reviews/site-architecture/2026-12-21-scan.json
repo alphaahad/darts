@@ -1,0 +1,70 @@
+{
+ "folder": "skills/site-architecture",
+ "content_sha256": "da3be5a532d9da590c870d456e1184df9ca6e13e3aade1194c0c0e05eaa90997",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 375,
+ "suggested_min_class": "C",
+ "domains": {
+  "example.com": [
+   "SKILL.md:201",
+   "references/url-design-guide.md:195",
+   "scripts/sitemap_analyzer.py:7",
+   "scripts/sitemap_analyzer.py:45",
+   "scripts/sitemap_analyzer.py:51"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.google.com": [
+   "scripts/sitemap_analyzer.py:32",
+   "scripts/sitemap_analyzer.py:33",
+   "scripts/sitemap_analyzer.py:34"
+  ],
+  "www.sitemaps.org": [
+   "scripts/sitemap_analyzer.py:31",
+   "scripts/sitemap_analyzer.py:41",
+   "scripts/sitemap_analyzer.py:164",
+   "scripts/sitemap_analyzer.py:170",
+   "scripts/sitemap_analyzer.py:171"
+  ],
+  "www.w3.org": [
+   "scripts/sitemap_analyzer.py:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13926,
+   "kind": "text"
+  },
+  {
+   "file": "references/internal-linking-playbook.md",
+   "bytes": 8867,
+   "kind": "text"
+  },
+  {
+   "file": "references/url-design-guide.md",
+   "bytes": 8725,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/sitemap_analyzer.py",
+   "bytes": 15608,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1930,
+   "kind": "text"
+  }
+ ]
+}

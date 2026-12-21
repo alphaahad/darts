@@ -1,0 +1,56 @@
+{
+ "folder": "skills/web-perf",
+ "content_sha256": "bddad1d5969d57e084b023993452afc25ee19543f7c653f8cfd51eced731d497",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.chrome.com": [
+   "SKILL.md:15",
+   "SKILL.md:16"
+  ],
+  "github.com": [
+   "SKILL.md:22",
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "web.dev": [
+   "SKILL.md:14"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 636,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8651,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2699,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1943,
+   "kind": "text"
+  }
+ ]
+}

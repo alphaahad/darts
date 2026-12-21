@@ -1,0 +1,49 @@
+{
+ "folder": "skills/querying-the-dbt-information-schema",
+ "content_sha256": "cc270bc30d14bb99a4cca9084620c2ad3275c99dcc4bf245d9bc61b879e414af",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.getdbt.com": [
+   "SKILL.md:248",
+   "SKILL.md:256",
+   "SKILL.md:256",
+   "SKILL.md:256",
+   "SKILL.md:256"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17736,
+   "kind": "text"
+  },
+  {
+   "file": "references/view-columns.md",
+   "bytes": 5260,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2088,
+   "kind": "text"
+  }
+ ]
+}

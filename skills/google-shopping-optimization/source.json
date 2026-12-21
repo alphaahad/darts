@@ -1,7 +1,7 @@
 {
   "id": "google-shopping-optimization",
   "name": "Google Shopping Optimization",
-  "description": "Optimize Google Shopping campaigns and product feeds for maximum visibility and ROAS. Feed optimization, bidding strategy, campaign structure, and Performance Max integration.",
+  "description": "A short prompt for reviewing a Google Shopping setup: it gathers your products, platform, ROAS and budget, asks one round of follow-up questions, then gives prioritized suggestions on product feeds, Merchant Center errors, Standard Shopping vs Performance Max structure, bidding and negative keywords. No data sources or tools of its own.",
   "categories": {
     "primary": "marketing/performance",
     "also": [
@@ -40,10 +40,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "98222721454584a641a65e63554cb26883d5d54cc93788a081df89de695a1948",
+  "content_sha256": "237da63ed1be97435ae54cd1e2f79bc4a1843d2ceaa9763ebca76621186d78a4",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,

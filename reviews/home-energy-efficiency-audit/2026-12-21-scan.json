@@ -1,0 +1,40 @@
+{
+ "folder": "skills/home-energy-efficiency-audit",
+ "content_sha256": "104d1e907fb02a4112b8740bebe91a3f3f4e36a916fbe0d1b3aa50fe5762fc34",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1843,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6846,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1924,
+   "kind": "text"
+  }
+ ]
+}

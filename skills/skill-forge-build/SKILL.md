@@ -7,6 +7,8 @@ description: >
   "scaffold skill", "generate skill", "create SKILL.md", or "implement skill".
 ---
 
+*Modified by Darts, 2026-12-21: turned references to unbundled files and commands (description-guide.md, validate_skill.py, init_skill.py, /skill-forge plan) into plain text.*
+
 # Skill Builder — Scaffold & Generate
 
 ## Process
@@ -14,7 +16,7 @@ description: >
 ### Step 1: Gather Inputs
 
 Determine what we're building from:
-- **Plan document**: Output from `/skill-forge plan` (preferred)
+- **Plan document**: Output from a skill-forge planning pass (preferred; the separate skill-forge plan command is not included here)
 - **Description**: Natural language description of the skill
 - **Existing skill**: Path to a skill to use as foundation
 
@@ -40,7 +42,7 @@ The most critical step. The description field determines activation.
 - Mention file types if relevant
 - Add negative triggers if risk of over-triggering
 
-**Use `references/description-guide.md` for the full framework.**
+The upstream skill-forge description guide (not included here) has the full framework.
 
 ### Step 3: Write Main SKILL.md
 
@@ -199,8 +201,7 @@ Create `install.sh` that copies files to `~/.claude/skills/` and `~/.claude/agen
 
 ### Step 9: Validate
 
-Run `python scripts/validate_skill.py <path>` on the generated skill.
-Check all quality gates from the main SKILL.md.
+Check the generated skill against the quality gates above (the upstream validate_skill.py script is not included here).
 
 ### Step 10: Output Summary
 
@@ -213,9 +214,4 @@ Present the user with:
 
 ## Scaffolding Command
 
-For quick scaffolding, use:
-```bash
-python scripts/init_skill.py <skill-name> --tier <1-4> --path <output-path>
-```
-
-This creates the full directory structure with placeholder content.
+Upstream skill-forge has an init_skill.py scaffolding script, which is not included here. Create the directory structure and placeholder files directly with normal file edits.

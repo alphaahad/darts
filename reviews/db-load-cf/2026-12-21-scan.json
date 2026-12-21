@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\db-load-cf",
+ "content_sha256": "433eb092e0b94d85786172c1ec75b0927596ca746df3d2dd58c10b4eaa20b85a",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 166,
+ "suggested_min_class": "C",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "github.com": [
+   "scripts/db-load-cf.ps1:2"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/db-load-cf.ps1",
+   "line": 164,
+   "detail": "recursive delete: Remove-Item -Path $tempDir -Recurse -Force -ErrorAction SilentlyContinue",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4471,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/db-load-cf.ps1",
+   "bytes": 4725,
+   "kind": "code"
+  }
+ ]
+}

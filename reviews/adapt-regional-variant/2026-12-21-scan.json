@@ -1,0 +1,41 @@
+{
+ "folder": "skills/adapt-regional-variant",
+ "content_sha256": "0d7bc26d792e2bb4385f2632b5a4531969540b272c4f6ff6f266967fd7dc037d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4188,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 318,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1986,
+   "kind": "text"
+  }
+ ]
+}

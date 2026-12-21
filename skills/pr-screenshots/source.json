@@ -43,31 +43,36 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "f4a4c52f4102b87119b7c2a3fb1f3e943c80c358fcb78a9b6a25d5c5234cbfce",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "github.com",
+      "sentry.io"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "edit the PR body or upload screenshots via gh (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/pr-screenshots/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/pr-screenshots/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

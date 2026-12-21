@@ -16,11 +16,11 @@ Use Stefano Amorelli's **sec-edgar-mcp** (built on edgartools) when the agent ne
 
 **Before querying EDGAR, the user must:**
 
-1. Follow **[install/sec-edgar-mcp.md](../../../install/sec-edgar-mcp.md)**
+1. Follow **install/sec-edgar-mcp.md**
 2. Set a real User-Agent: `SEC_EDGAR_USER_AGENT="Name (email@institution.edu)"` (SEC fair-access requirement)
 3. Prefer MCP tools over ad-hoc scraping when the server is registered
 
-**When to use WRDS instead:** Compustat fundamentals panels, CRSP returns, CCM links, ExecuComp, ISS, TRACE/TAQ — use the [`wrds`](../../econometrics/wrds/) skill + wrds-mcp. EDGAR is for filing text, XBRL facts, 8-K events, and public insider Forms 3/4/5 when you do not need WRDS panel infrastructure.
+**When to use WRDS instead:** Compustat fundamentals panels, CRSP returns, CCM links, ExecuComp, ISS, TRACE/TAQ — use the `wrds` skill + wrds-mcp. EDGAR is for filing text, XBRL facts, 8-K events, and public insider Forms 3/4/5 when you do not need WRDS panel infrastructure.
 
 ---
 

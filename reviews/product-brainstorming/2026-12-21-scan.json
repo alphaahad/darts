@@ -1,0 +1,37 @@
+{
+ "folder": "skills/product-brainstorming",
+ "content_sha256": "bf51eeaf6e27918e191be669cb17b2e2cd945335d46223f55a8206e0fa1b620e",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16217,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2041,
+   "kind": "text"
+  }
+ ]
+}

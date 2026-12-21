@@ -1,0 +1,69 @@
+{
+  "id": "product-launch-strategy",
+  "name": "Product Launch Strategy",
+  "description": "Plans e-commerce product launches for Amazon, Shopify and multi-channel sellers: pre-launch checklist, 4-8 week timeline, launch pricing, compliant review generation, PPC ramp-up, influencer seeding and post-launch optimisation at days 7, 14 and 30.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "product-launch-strategy",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "33d2b904639b788be464fa2dd941b5736a8097bee4a057c095a68775c2cad413",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/product-launch-strategy/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/product-launch-strategy/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

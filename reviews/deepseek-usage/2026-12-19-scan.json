@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\deepseek-usage",
+ "content_sha256": "28adce1943180559b80125db02737d99060ea89f642ab4aea491575a8c7dd503",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdnjs.cloudflare.com": [
+   "SKILL.md:75"
+  ],
+  "platform.deepseek.com": [
+   "SKILL.md:47",
+   "SKILL.md:68"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8272,
+   "kind": "text"
+  }
+ ]
+}

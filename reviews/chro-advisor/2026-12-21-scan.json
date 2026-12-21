@@ -1,0 +1,58 @@
+{
+ "folder": "skills/chro-advisor",
+ "content_sha256": "8e76976fe6cdc376dbf137b8dff40f478758ee786a88308de3369bc0712a24c4",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 1185,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7193,
+   "kind": "text"
+  },
+  {
+   "file": "references/comp_frameworks.md",
+   "bytes": 12890,
+   "kind": "text"
+  },
+  {
+   "file": "references/org_design.md",
+   "bytes": 14044,
+   "kind": "text"
+  },
+  {
+   "file": "references/people_strategy.md",
+   "bytes": 13108,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/comp_benchmarker.py",
+   "bytes": 28153,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/hiring_plan_modeler.py",
+   "bytes": 25218,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1880,
+   "kind": "text"
+  }
+ ]
+}

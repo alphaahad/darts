@@ -1,0 +1,33 @@
+{
+ "folder": "skills/release-notes-writer",
+ "content_sha256": "a986b204aea76c588e282a68c46d523b4d129e4cd6d968e08ecb3ad25f78f117",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6077,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1857,
+   "kind": "text"
+  }
+ ]
+}

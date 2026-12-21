@@ -1,0 +1,71 @@
+{
+ "folder": "skills/monetize",
+ "content_sha256": "5b1908db8dd73347e3c7b5eb1d3a511e38a83b2229b81330ce83decc3906ea0e",
+ "files": 10,
+ "code_files": 1,
+ "code_lines": 224,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "README.md:7",
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 656,
+   "kind": "text"
+  },
+  {
+   "file": "CHANGES.md",
+   "bytes": 406,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 3834,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6446,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 3123,
+   "kind": "text"
+  },
+  {
+   "file": "references/market-calibration.md",
+   "bytes": 1518,
+   "kind": "text"
+  },
+  {
+   "file": "references/modules.md",
+   "bytes": 5781,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/report_lint.py",
+   "bytes": 8256,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2095,
+   "kind": "text"
+  }
+ ]
+}

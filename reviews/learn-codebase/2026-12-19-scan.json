@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\learn-codebase",
+ "content_sha256": "902c506907aadf983e23badaa12298576fa2e26e4f3e8a63a66cff95a10341e4",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11358,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 901,
+   "kind": "text"
+  }
+ ]
+}

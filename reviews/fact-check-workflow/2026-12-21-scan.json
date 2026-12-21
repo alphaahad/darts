@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\fact-check-workflow",
+ "content_sha256": "4c226b68abdfc37b6cb221ae81c6ac6a05fdc6732211ffa44dd8df74bba66296",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11272,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 106,
+   "kind": "text"
+  }
+ ]
+}

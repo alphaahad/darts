@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\jlcpcb",
+ "content_sha256": "c14709aaf39384062adbf439f072121aeeac77691d02871a66cc9da89f04c11f",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.jlcpcb.com": [
+   "SKILL.md:72"
+  ],
+  "cart.jlcpcb.com": [
+   "SKILL.md:153",
+   "SKILL.md:162"
+  ],
+  "jlcpcb.com": [
+   "SKILL.md:42",
+   "SKILL.md:43"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11399,
+   "kind": "text"
+  }
+ ]
+}

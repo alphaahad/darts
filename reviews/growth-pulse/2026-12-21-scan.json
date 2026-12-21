@@ -1,0 +1,57 @@
+{
+ "folder": "skills/growth-pulse",
+ "content_sha256": "601097dcc3ca3b6336ea79c16c0910e35114b28b2ceb1e9c3c26f51dcb48633b",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9927,
+   "kind": "text"
+  },
+  {
+   "file": "reference/data_sources.md",
+   "bytes": 5883,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5174,
+   "kind": "text"
+  },
+  {
+   "file": "reference/output_template.md",
+   "bytes": 3911,
+   "kind": "text"
+  },
+  {
+   "file": "reference/thresholds.md",
+   "bytes": 3055,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1842,
+   "kind": "text"
+  }
+ ]
+}

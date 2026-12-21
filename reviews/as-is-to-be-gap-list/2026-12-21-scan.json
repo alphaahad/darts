@@ -1,0 +1,33 @@
+{
+ "folder": "skills/as-is-to-be-gap-list",
+ "content_sha256": "f1424b327d763ecb88e17e9995faf01ebeb4fefaa3e882ff122ed5184228d2c6",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6632,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1839,
+   "kind": "text"
+  }
+ ]
+}

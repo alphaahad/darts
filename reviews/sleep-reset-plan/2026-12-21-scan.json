@@ -1,0 +1,40 @@
+{
+ "folder": "skills/sleep-reset-plan",
+ "content_sha256": "dc1236a014ad6e41960ab154acd0d0e38ca310fef0388348d59f56b88a4af39b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 989,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4940,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1925,
+   "kind": "text"
+  }
+ ]
+}

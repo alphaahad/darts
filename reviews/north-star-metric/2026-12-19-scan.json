@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\north-star-metric",
+ "content_sha256": "442e345de6b70a64273942a4154ab88f0d6e8bf2904e6de7e3d14e0f0ab2e071",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "learn.productcompass.pm": [
+   "SKILL.md:15"
+  ],
+  "www.productcompass.pm": [
+   "SKILL.md:71",
+   "SKILL.md:72",
+   "SKILL.md:73",
+   "SKILL.md:74"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4152,
+   "kind": "text"
+  }
+ ]
+}

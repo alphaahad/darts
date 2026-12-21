@@ -1,0 +1,146 @@
+{
+ "folder": "skills/alphagenome",
+ "content_sha256": "1b293e522fbb61e1e1151c7417e7a30edf78c238fa5b0ac5ca05d049a234d36d",
+ "files": 11,
+ "code_files": 4,
+ "code_lines": 1498,
+ "suggested_min_class": "C",
+ "domains": {
+  "alphagenome.google": [
+   "SKILL.md:258",
+   "references/atlas.md:214",
+   "references/atlas.md:231",
+   "references/atlas.md:255"
+  ],
+  "deepmind.google": [
+   "references/atlas.md:275"
+  ],
+  "deepmind.google.com": [
+   "SKILL.md:51",
+   "references/atlas.md:230",
+   "references/model-api.md:14",
+   "scripts/_common.py:32",
+   "scripts/_common.py:33"
+  ],
+  "docs.cloud.google.com": [
+   "references/atlas.md:220"
+  ],
+  "doi.org": [
+   "references/atlas.md:11"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:20",
+   "references/atlas.md:263",
+   "references/atlas.md:269",
+   "references/atlas.md:270"
+  ],
+  "pypi.org": [
+   "references/atlas.md:268"
+  ],
+  "storage.googleapis.com": [
+   "references/atlas.md:250",
+   "references/model-api.md:205",
+   "scripts/_common.py:40"
+  ],
+  "www.alphagenomedocs.com": [
+   "SKILL.md:263",
+   "references/atlas.md:274",
+   "references/interpretation.md:49",
+   "references/interpretation.md:50",
+   "references/model-api.md:247"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "package install (check pinning): Both are reached through one `uv pip install \"alphagenome==0.9.0\"` and one API key.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "package install (check pinning): uv pip install \"alphagenome==0.9.0\"           # PyPI; tested on Python 3.12 and 3.13, alphagenome 0.9.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/model-api.md",
+   "line": 13,
+   "detail": "package install (check pinning): uv pip install \"alphagenome==0.9.0\"  # PyPI; Python >= 3.10, tested here on 3.12 and 3.13",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_common.py",
+   "line": 99,
+   "detail": "package install (check pinning): \"alphagenome is not installed. Run: uv pip install 'alphagenome==0.9.0' \"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16777,
+   "kind": "text"
+  },
+  {
+   "file": "references/atlas.md",
+   "bytes": 17194,
+   "kind": "text"
+  },
+  {
+   "file": "references/interpretation.md",
+   "bytes": 8608,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-api.md",
+   "bytes": 14521,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 20090,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/atlas_link.py",
+   "bytes": 7493,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/atlas_query.py",
+   "bytes": 24048,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/score_variants.py",
+   "bytes": 11425,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2262,
+   "kind": "text"
+  }
+ ]
+}

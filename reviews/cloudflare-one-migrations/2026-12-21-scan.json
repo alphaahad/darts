@@ -1,0 +1,55 @@
+{
+ "folder": "skills/cloudflare-one-migrations",
+ "content_sha256": "0470810106c634a49e0199d8138545e2352ac9be6d8a141b0f9eafb91b2e7897",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:16",
+   "SKILL.md:28",
+   "SKILL.md:29",
+   "SKILL.md:29",
+   "SKILL.md:29"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 653,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12796,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2733,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2049,
+   "kind": "text"
+  }
+ ]
+}

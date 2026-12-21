@@ -1,0 +1,28 @@
+{
+ "folder": "skills/plan-review",
+ "content_sha256": "aa9b00536f96acce69624e49ebb26892115720ca2283638a6c14fdcc0cc50e4c",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10763,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3386,
+   "kind": "text"
+  }
+ ]
+}

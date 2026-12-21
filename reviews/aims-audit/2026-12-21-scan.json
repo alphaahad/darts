@@ -1,0 +1,38 @@
+{
+ "folder": "skills/aims-audit",
+ "content_sha256": "9b438823c32892a3dad461c5ce12502c23670f2e472a934e2df03069a490d958",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 84,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5722,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1666,
+   "kind": "text"
+  }
+ ]
+}

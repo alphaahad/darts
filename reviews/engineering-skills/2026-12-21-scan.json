@@ -1,0 +1,58 @@
+{
+ "folder": "skills/engineering-skills",
+ "content_sha256": "f2222be2d8d508f41058a860f75312ce9a0854ea1adcb83609b1e8a96e8b1b1a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "npx runs a package from the registry: npx agent-skills-cli add alirezarezvani/claude-skills/engineering-team",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 86,
+   "detail": "package install (check pinning): No pip install needed. Scripts include embedded samples for demo mode.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 92,
+   "detail": "agent configuration: - Check CLAUDE.md for tool usage examples and workflows",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3470,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1916,
+   "kind": "text"
+  }
+ ]
+}

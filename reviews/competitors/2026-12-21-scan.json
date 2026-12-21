@@ -1,0 +1,48 @@
+{
+ "folder": "skills/competitors",
+ "content_sha256": "d6d286954442240fb1089e562f2380801de11f8859487012c988e32556af1d6a",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11511,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 9137,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-architecture.md",
+   "bytes": 7745,
+   "kind": "text"
+  },
+  {
+   "file": "references/templates.md",
+   "bytes": 5649,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2105,
+   "kind": "text"
+  }
+ ]
+}

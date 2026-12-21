@@ -1,0 +1,111 @@
+{
+ "folder": "skills/observability-designer",
+ "content_sha256": "11e9be4f9eb25f8f53a41f79768db2109a053de551ca80f56ff607847b74b020",
+ "files": 16,
+ "code_files": 3,
+ "code_lines": 2987,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "grafana.company.com": [
+   "references/alert_design_patterns.md:297"
+  ],
+  "hooks.slack.com": [
+   "assets/sample_alerts.json:258"
+  ],
+  "runbooks.company.com": [
+   "README.md:143",
+   "assets/sample_alerts.json:15",
+   "assets/sample_alerts.json:34",
+   "assets/sample_alerts.json:54",
+   "assets/sample_alerts.json:110"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 385,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 12260,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14561,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_alerts.json",
+   "bytes": 8472,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_service_api.json",
+   "bytes": 1869,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_service_web.json",
+   "bytes": 2537,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_dashboard.json",
+   "bytes": 20408,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_slo_framework.json",
+   "bytes": 22616,
+   "kind": "text"
+  },
+  {
+   "file": "references/alert_design_patterns.md",
+   "bytes": 12440,
+   "kind": "text"
+  },
+  {
+   "file": "references/dashboard_best_practices.md",
+   "bytes": 14687,
+   "kind": "text"
+  },
+  {
+   "file": "references/slo_cookbook.md",
+   "bytes": 10936,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/alert_optimizer.py",
+   "bytes": 48310,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dashboard_generator.py",
+   "bytes": 51276,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/slo_designer.py",
+   "bytes": 30614,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1907,
+   "kind": "text"
+  }
+ ]
+}

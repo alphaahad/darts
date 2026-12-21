@@ -1,0 +1,53 @@
+{
+ "folder": "skills/idea-refine",
+ "content_sha256": "e425cdb69145b40d6cd3bfb5bcf84446987cf2fd04f224803aeb271e813e4a31",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 15,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9404,
+   "kind": "text"
+  },
+  {
+   "file": "examples.md",
+   "bytes": 20284,
+   "kind": "text"
+  },
+  {
+   "file": "frameworks.md",
+   "bytes": 5404,
+   "kind": "text"
+  },
+  {
+   "file": "refinement-criteria.md",
+   "bytes": 5738,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/idea-refine.sh",
+   "bytes": 342,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2131,
+   "kind": "text"
+  }
+ ]
+}

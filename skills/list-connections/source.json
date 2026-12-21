@@ -1,0 +1,73 @@
+{
+  "id": "list-connections",
+  "name": "List Power Platform Connections",
+  "description": "Lists the Power Platform connections in your current environment with the Power Apps CLI (`pa connection list`) so you can pick a connection ID for a code app. Creating a missing connection is only done after you confirm.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/code-apps/skills/list-connections",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "e7e9d735a7b3f89fb7f268b4b145bcba634fb3e94553e5b245d2ff79bad2030c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "pa (Power Apps CLI, user-installed)"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "make.powerapps.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/list-connections/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/list-connections/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

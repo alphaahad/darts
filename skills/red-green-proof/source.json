@@ -1,7 +1,7 @@
 {
   "id": "red-green-proof",
   "name": "Red Green Proof",
-  "description": "Turns a suspected bug into a proven one. Verify the cause against reality before claiming it, write a test that FAILS on the current code, apply the fix, watch it pass \u2014 then revert the fix and confirm the test goes...",
+  "description": "Turns a suspected bug into a proven one. Verify the cause against reality before claiming it, write a test that FAILS on the current code, apply the fix, watch it pass — then revert the fix and confirm the test goes...",
   "categories": {
     "primary": "engineering/fullstack",
     "also": [],
@@ -63,7 +63,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/red-green-proof/2026-12-21-scan.json",
     "sandbox_report": "reviews/red-green-proof/2026-12-14-sandbox-report.md",
     "checklist": "reviews/red-green-proof/2026-12-14-checklist.md",
     "approved": "2026-12-14",

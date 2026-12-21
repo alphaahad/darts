@@ -1,0 +1,71 @@
+{
+  "id": "ecommerce-business-plan",
+  "name": "E-Commerce Business Plan",
+  "description": "Builds an e-commerce business plan for a new or growing store: market sizing (TAM/SAM/SOM), competitors, business model, financial projections and break-even, marketing with CAC and LTV targets, operations, and a 3-6-12 month milestone roadmap, with estimates clearly marked.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "business/founder",
+      "services/retail"
+    ],
+    "audience": [
+      "small-business",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "ecommerce-business-plan",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0489d38942c53635753446fe90d7fc0f08e2b3324c8e2e19b2505bdc2377eb21",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ecommerce-business-plan/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ecommerce-business-plan/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

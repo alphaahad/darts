@@ -1,0 +1,68 @@
+{
+ "folder": "skills/linkedin-engagement",
+ "content_sha256": "ca3f97d030a0132ffc90c6b9a2d3d7b0356763f4966d74fb52696a76cefc5395",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 736,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5201,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_outreach.json",
+   "bytes": 616,
+   "kind": "text"
+  },
+  {
+   "file": "assets/outreach_worksheet.md",
+   "bytes": 2554,
+   "kind": "text"
+  },
+  {
+   "file": "references/comment_strategy.md",
+   "bytes": 6901,
+   "kind": "text"
+  },
+  {
+   "file": "references/outreach_ethics_and_benchmarks.md",
+   "bytes": 6764,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/comment_target_planner.py",
+   "bytes": 11420,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/outreach_message_builder.py",
+   "bytes": 14542,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/outreach_volume_guard.py",
+   "bytes": 9655,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2022,
+   "kind": "text"
+  }
+ ]
+}

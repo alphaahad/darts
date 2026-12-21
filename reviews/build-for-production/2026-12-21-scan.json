@@ -1,0 +1,43 @@
+{
+ "folder": "skills/build-for-production",
+ "content_sha256": "cb46a7e6e09dfd3b70fe48f19f7c82abce7d81230477a7a94b06dfbf98315939",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "design-system.service.alpha.gov.bb": [
+   "SKILL.md:113"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 785,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14253,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2092,
+   "kind": "text"
+  }
+ ]
+}

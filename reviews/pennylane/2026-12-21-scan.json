@@ -1,0 +1,137 @@
+{
+ "folder": "skills/pennylane",
+ "content_sha256": "fc4ddf8645ffe058b0831f2a246aa68c23db8dd6952ed13b6472fff796b73842",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "amazon-braket-pennylane-plugin-python.readthedocs.io": [
+   "references/devices_backends.md:167"
+  ],
+  "docs.ionq.com": [
+   "references/devices_backends.md:172"
+  ],
+  "docs.pennylane.ai": [
+   "SKILL.md:121",
+   "SKILL.md:123",
+   "references/advanced_features.md:182",
+   "references/advanced_features.md:184",
+   "references/advanced_features.md:185"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:14",
+   "SKILL.md:122",
+   "references/advanced_features.md:183"
+  ],
+  "pypi.org": [
+   "references/devices_backends.md:169",
+   "references/devices_backends.md:171"
+  ],
+  "quantum.cloud.ibm.com": [
+   "references/devices_backends.md:165"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "package install (check pinning): uv pip install --python .venv-pennylane/bin/python \"pennylane==0.45.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/devices_backends.md",
+   "line": 53,
+   "detail": "package install (check pinning): uv pip install \"pennylane==0.45.1\" \"pennylane-qiskit==0.45.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/devices_backends.md",
+   "line": 54,
+   "detail": "package install (check pinning): uv pip install \"pennylane==0.45.1\" \"amazon-braket-pennylane-plugin==1.35.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/devices_backends.md",
+   "line": 55,
+   "detail": "package install (check pinning): uv pip install \"pennylane==0.45.1\" \"pennylane-cirq==0.44.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/devices_backends.md",
+   "line": 56,
+   "detail": "package install (check pinning): uv pip install \"pennylane==0.45.1\" \"pennylane-ionq==0.45.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1021,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6583,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced_features.md",
+   "bytes": 8061,
+   "kind": "text"
+  },
+  {
+   "file": "references/devices_backends.md",
+   "bytes": 9265,
+   "kind": "text"
+  },
+  {
+   "file": "references/getting_started.md",
+   "bytes": 4160,
+   "kind": "text"
+  },
+  {
+   "file": "references/optimization.md",
+   "bytes": 7025,
+   "kind": "text"
+  },
+  {
+   "file": "references/quantum_chemistry.md",
+   "bytes": 7799,
+   "kind": "text"
+  },
+  {
+   "file": "references/quantum_circuits.md",
+   "bytes": 5199,
+   "kind": "text"
+  },
+  {
+   "file": "references/quantum_ml.md",
+   "bytes": 6794,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2374,
+   "kind": "text"
+  }
+ ]
+}

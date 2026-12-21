@@ -1,0 +1,290 @@
+{
+ "folder": "skills/clinical-decision-support",
+ "content_sha256": "88168560b6983a67f243f4e03ab8ff65cd58d639f222dbf92882bfbff9d2f6f7",
+ "files": 31,
+ "code_files": 8,
+ "code_lines": 2287,
+ "suggested_min_class": "C",
+ "domains": {
+  "book.gradepro.org": [
+   "references/evidence_profiles.md:7",
+   "references/evidence_profiles.md:89",
+   "references/evidence_profiles.md:93",
+   "references/sources.md:45",
+   "references/sources.md:50"
+  ],
+  "database.ich.org": [
+   "assets/survival_analysis_plan_template.json:124",
+   "references/regulatory_and_governance.md:85",
+   "references/regulatory_and_governance.md:86",
+   "references/sources.md:101",
+   "references/sources.md:103"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "gradepro.org": [
+   "references/sources.md:47"
+  ],
+  "healthit.gov": [
+   "references/regulatory_and_governance.md:58",
+   "references/regulatory_and_governance.md:64",
+   "references/sources.md:31",
+   "references/sources.md:33",
+   "references/sources.md:38"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/model_biomarker_evaluation.md:86",
+   "references/sources.md:123",
+   "references/sources.md:129",
+   "references/sources.md:131",
+   "references/survival_analysis.md:83"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "assets/survival_analysis_plan_template.json:130",
+   "references/model_biomarker_evaluation.md:64",
+   "references/sources.md:69",
+   "references/sources.md:87",
+   "references/sources.md:125"
+  ],
+  "www.bmj.com": [
+   "references/model_biomarker_evaluation.md:86",
+   "references/sources.md:57",
+   "references/sources.md:65",
+   "references/sources.md:121",
+   "references/study_reporting.md:41"
+  ],
+  "www.consort-spirit.org": [
+   "references/sources.md:79",
+   "references/sources.md:80",
+   "references/study_reporting.md:114"
+  ],
+  "www.ecfr.gov": [
+   "assets/deidentification_checklist_template.json:37",
+   "references/privacy_and_disclosure.md:19",
+   "references/regulatory_and_governance.md:58",
+   "references/sources.md:36",
+   "references/sources.md:96"
+  ],
+  "www.equator-network.org": [
+   "references/sources.md:59",
+   "references/sources.md:73",
+   "references/sources.md:82",
+   "references/sources.md:114",
+   "references/study_reporting.md:92"
+  ],
+  "www.fda.gov": [
+   "references/regulatory_and_governance.md:20",
+   "references/regulatory_and_governance.md:26",
+   "references/regulatory_and_governance.md:27",
+   "references/regulatory_and_governance.md:28",
+   "references/regulatory_and_governance.md:29"
+  ],
+  "www.federalregister.gov": [
+   "references/regulatory_and_governance.md:62",
+   "references/sources.md:27"
+  ],
+  "www.gradeworkinggroup.org": [
+   "references/evidence_profiles.md:7",
+   "references/sources.md:43"
+  ],
+  "www.healthit.gov": [
+   "references/regulatory_and_governance.md:63",
+   "references/sources.md:29"
+  ],
+  "www.hhs.gov": [
+   "assets/deidentification_checklist_template.json:31",
+   "references/privacy_and_disclosure.md:18",
+   "references/sources.md:94"
+  ],
+  "www.ich.org": [
+   "references/regulatory_and_governance.md:87",
+   "references/sources.md:105"
+  ],
+  "www.nature.com": [
+   "references/sources.md:61",
+   "references/sources.md:63",
+   "references/sources.md:67",
+   "references/sources.md:71",
+   "references/sources.md:75"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/sources.md:116",
+   "references/sources.md:118",
+   "references/study_reporting.md:79"
+  ],
+  "www.probast.org": [
+   "references/sources.md:89"
+  ],
+  "www.record-statement.org": [
+   "references/sources.md:112",
+   "references/study_reporting.md:33"
+  ],
+  "www.strobe-statement.org": [
+   "references/sources.md:110",
+   "references/study_reporting.md:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 745,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13711,
+   "kind": "text"
+  },
+  {
+   "file": "assets/aggregate_cohort_table_template.json",
+   "bytes": 3254,
+   "kind": "text"
+  },
+  {
+   "file": "assets/aggregate_model_evaluation_template.json",
+   "bytes": 3792,
+   "kind": "text"
+  },
+  {
+   "file": "assets/artifact_intended_use_template.json",
+   "bytes": 3400,
+   "kind": "text"
+  },
+  {
+   "file": "assets/decision_logic_traceability_template.json",
+   "bytes": 4476,
+   "kind": "text"
+  },
+  {
+   "file": "assets/deidentification_checklist_template.json",
+   "bytes": 6332,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evidence_profile_template.json",
+   "bytes": 4624,
+   "kind": "text"
+  },
+  {
+   "file": "assets/survival_analysis_plan_template.json",
+   "bytes": 7415,
+   "kind": "text"
+  },
+  {
+   "file": "references/README.md",
+   "bytes": 3324,
+   "kind": "text"
+  },
+  {
+   "file": "references/cohort_evaluation.md",
+   "bytes": 5804,
+   "kind": "text"
+  },
+  {
+   "file": "references/decision_logic_traceability.md",
+   "bytes": 3496,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence_profiles.md",
+   "bytes": 5953,
+   "kind": "text"
+  },
+  {
+   "file": "references/model_biomarker_evaluation.md",
+   "bytes": 6708,
+   "kind": "text"
+  },
+  {
+   "file": "references/privacy_and_disclosure.md",
+   "bytes": 4907,
+   "kind": "text"
+  },
+  {
+   "file": "references/regulatory_and_governance.md",
+   "bytes": 7811,
+   "kind": "text"
+  },
+  {
+   "file": "references/safety_and_scope.md",
+   "bytes": 4737,
+   "kind": "text"
+  },
+  {
+   "file": "references/security_validation.md",
+   "bytes": 3647,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 13511,
+   "kind": "text"
+  },
+  {
+   "file": "references/study_reporting.md",
+   "bytes": 7682,
+   "kind": "text"
+  },
+  {
+   "file": "references/survival_analysis.md",
+   "bytes": 5882,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 7964,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cohort_table_generator.py",
+   "bytes": 12086,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/decision_logic_traceability.py",
+   "bytes": 11466,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/deidentification_checklist.py",
+   "bytes": 10294,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/evidence_profile_check.py",
+   "bytes": 11112,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/model_biomarker_evaluation.py",
+   "bytes": 14763,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/survival_plan_validator.py",
+   "bytes": 11494,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_cds_artifact.py",
+   "bytes": 10345,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2258,
+   "kind": "text"
+  }
+ ]
+}

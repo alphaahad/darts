@@ -141,3 +141,7 @@ None. Files copied verbatim from the pinned commit.
 ## Decision
 
 **Prepared** - awaiting human sign-off. No blocker-level finding.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

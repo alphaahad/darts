@@ -1,0 +1,73 @@
+{
+ "folder": "skills/hf-cloud-sagemaker-iam-preflight",
+ "content_sha256": "d2945d0a0cc6ab4b14a9697ea3fb23aef61a1bd4ad6d7ed56a167c2d8c22c49f",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 302,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "source.json",
+   "line": 59,
+   "detail": "cloud credentials: \"~/.aws/credentials\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 880,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7717,
+   "kind": "text"
+  },
+  {
+   "file": "references/minimum-permissions.json",
+   "bytes": 1090,
+   "kind": "text"
+  },
+  {
+   "file": "references/trust-policy.json",
+   "bytes": 209,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_role.py",
+   "bytes": 7046,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/create_role.py",
+   "bytes": 3974,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2815,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "folder": "skills/content-production",
+ "content_sha256": "730ceecd08fc428c0ab6222657c2c5586f79f1664fb0968ba425fed4e06c7211",
+ "files": 12,
+ "code_files": 4,
+ "code_lines": 1370,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11686,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-citation-readiness.md",
+   "bytes": 3212,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-brief-guide.md",
+   "bytes": 6158,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-templates.md",
+   "bytes": 3581,
+   "kind": "text"
+  },
+  {
+   "file": "references/optimization-checklist.md",
+   "bytes": 5434,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/brand_voice_analyzer.py",
+   "bytes": 7258,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/content_quality_gates.py",
+   "bytes": 10484,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/content_scorer.py",
+   "bytes": 17661,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/seo_optimizer.py",
+   "bytes": 16458,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1939,
+   "kind": "text"
+  },
+  {
+   "file": "templates/content-brief-template.md",
+   "bytes": 2743,
+   "kind": "text"
+  }
+ ]
+}

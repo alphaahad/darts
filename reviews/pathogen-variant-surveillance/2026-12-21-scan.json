@@ -1,0 +1,120 @@
+{
+ "folder": "skills/pathogen-variant-surveillance",
+ "content_sha256": "eebb1e5593236546cd5bc4594cb213f6568f0be2017dd0adebcadb7d051401d2",
+ "files": 12,
+ "code_files": 5,
+ "code_lines": 1720,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.nextstrain.org": [
+   "references/lineage-nomenclature.md:51"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:13",
+   "references/lapis-api.md:98",
+   "references/lineage-nomenclature.md:8"
+  ],
+  "lapis.cov-spectrum.org": [
+   "references/lapis-api.md:13",
+   "references/lapis-api.md:28",
+   "references/lapis-api.md:66",
+   "references/lapis-api.md:69",
+   "references/lapis-api.md:97"
+  ],
+  "lapis.genspectrum.org": [
+   "references/lapis-api.md:14",
+   "references/lapis-api.md:67",
+   "scripts/lapis_client.py:36",
+   "scripts/lapis_client.py:37",
+   "scripts/lapis_client.py:38"
+  ],
+  "lapis.pathoplexus.org": [
+   "references/lapis-api.md:15",
+   "references/lapis-api.md:68",
+   "scripts/lapis_client.py:40",
+   "scripts/lapis_client.py:41",
+   "scripts/lapis_client.py:42"
+  ],
+  "pathoplexus.org": [
+   "SKILL.md:53",
+   "references/lapis-api.md:29",
+   "references/lapis-api.md:30",
+   "references/lineage-nomenclature.md:87",
+   "references/surveillance-caveats.md:89"
+  ],
+  "raw.githubusercontent.com": [
+   "scripts/lapis_client.py:56",
+   "scripts/lapis_client.py:60"
+  ],
+  "www.who.int": [
+   "references/lineage-nomenclature.md:42",
+   "references/surveillance-caveats.md:90"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1145,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10691,
+   "kind": "text"
+  },
+  {
+   "file": "references/lapis-api.md",
+   "bytes": 11152,
+   "kind": "text"
+  },
+  {
+   "file": "references/lineage-nomenclature.md",
+   "bytes": 5842,
+   "kind": "text"
+  },
+  {
+   "file": "references/surveillance-caveats.md",
+   "bytes": 6349,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/lapis_client.py",
+   "bytes": 31271,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/lineage_prevalence.py",
+   "bytes": 15534,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/mutation_profile.py",
+   "bytes": 10849,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/reporting_lag.py",
+   "bytes": 8392,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/resolve_lineage.py",
+   "bytes": 7806,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2602,
+   "kind": "text"
+  }
+ ]
+}

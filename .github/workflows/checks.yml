@@ -27,6 +27,8 @@ jobs:
         run: python3 -m compileall -q scripts api
       - name: Validate source.json records against the schema
         run: python3 scripts/validate_skills.py
+      - name: Approved skills have their review records on disk
+        run: python3 scripts/check_review_records.py
       - name: Taxonomy is up to date
         run: python3 scripts/build_taxonomy.py --check
       - name: Marketplace manifest is up to date

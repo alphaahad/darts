@@ -1,0 +1,69 @@
+{
+ "folder": "skills/eas-hosting",
+ "content_sha256": "ea5e4cb2a2ebbc9037ffa3e04fb920a18de1d43ae829cabc589f6e374c372a60",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:321"
+  ],
+  "api.openai.com": [
+   "SKILL.md:147"
+  ],
+  "api.weather.com": [
+   "SKILL.md:409"
+  ],
+  "docs.expo.dev": [
+   "SKILL.md:273"
+  ],
+  "expo.dev": [
+   "SKILL.md:12"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 166,
+   "detail": ".env file: - **Local**: Create `.env` file (never commit)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 914,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12576,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 448,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2266,
+   "kind": "text"
+  }
+ ]
+}

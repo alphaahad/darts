@@ -1,0 +1,82 @@
+{
+ "folder": "skills/feature-flags-architect",
+ "content_sha256": "41c290c5cb6ea23b7a4ca9fb9c72b1a7540da9981fa91c41aeee4f62283c2499",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 409,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/flag_lifecycle.md",
+   "line": 72,
+   "detail": "- Default-to-true in production (skip the safety wheels)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9807,
+   "kind": "text"
+  },
+  {
+   "file": "assets/flag_request_template.md",
+   "bytes": 1835,
+   "kind": "text"
+  },
+  {
+   "file": "references/flag_lifecycle.md",
+   "bytes": 6040,
+   "kind": "text"
+  },
+  {
+   "file": "references/flag_taxonomy.md",
+   "bytes": 4636,
+   "kind": "text"
+  },
+  {
+   "file": "references/provider_comparison.md",
+   "bytes": 5307,
+   "kind": "text"
+  },
+  {
+   "file": "references/rollout_strategies.md",
+   "bytes": 5164,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/flag_debt_scanner.py",
+   "bytes": 4967,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/kill_switch_audit.py",
+   "bytes": 5146,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rollout_planner.py",
+   "bytes": 4696,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1983,
+   "kind": "text"
+  }
+ ]
+}

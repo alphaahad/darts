@@ -1,0 +1,88 @@
+{
+ "folder": "skills/ms365-tenant-manager",
+ "content_sha256": "fe9d1bcc9219595880bd037a3fd541f2cd5be3009848756d095b47cabc651ac5",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 1461,
+ "suggested_min_class": "C",
+ "domains": {
+  "admin.microsoft.com": [
+   "scripts/tenant_setup.py:44"
+  ],
+  "aka.ms": [
+   "references/troubleshooting.md:26"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 98,
+   "detail": "recursive delete: Remove-Item \"$env:USERPROFILE\\.local\\share\\powershell\\*\" -Recurse -Force",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11180,
+   "kind": "text"
+  },
+  {
+   "file": "expected_output.json",
+   "bytes": 2138,
+   "kind": "text"
+  },
+  {
+   "file": "references/powershell-templates.md",
+   "bytes": 22215,
+   "kind": "text"
+  },
+  {
+   "file": "references/security-policies.md",
+   "bytes": 9149,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 10220,
+   "kind": "text"
+  },
+  {
+   "file": "sample_input.json",
+   "bytes": 492,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/powershell_generator.py",
+   "bytes": 16516,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tenant_setup.py",
+   "bytes": 18931,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/user_management.py",
+   "bytes": 19209,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2055,
+   "kind": "text"
+  }
+ ]
+}

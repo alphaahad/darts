@@ -1,0 +1,33 @@
+{
+ "folder": "skills/catalogue-record-cleaner",
+ "content_sha256": "55a30189382fe58b404af151a3d5476e8827e76c4106c4ae2f2ab473aca32707",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11092,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1920,
+   "kind": "text"
+  }
+ ]
+}

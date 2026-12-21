@@ -1,0 +1,66 @@
+{
+ "folder": "skills/eas-workflows",
+ "content_sha256": "d3b7cc4a279eccefa5f5df9151bd297c6b30c3c904e9dc949388003df2d24375",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 124,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.expo.dev": [
+   "SKILL.md:25"
+  ],
+  "expo.dev": [
+   "SKILL.md:12"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "scripts/fetch.js:2",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "raw.githubusercontent.com": [
+   "SKILL.md:32",
+   "SKILL.md:37"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1126,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5414,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 335,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/fetch.js",
+   "bytes": 3824,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/package.json",
+   "bytes": 109,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2310,
+   "kind": "text"
+  }
+ ]
+}

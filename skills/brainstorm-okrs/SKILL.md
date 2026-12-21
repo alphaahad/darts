@@ -3,6 +3,8 @@ name: brainstorm-okrs
 description: "Brainstorm team-level OKRs aligned with company objectives — qualitative objectives with measurable key results. Use when setting quarterly OKRs, aligning team goals with company strategy, drafting objectives, or learning how to write effective OKRs."
 ---
 
+*Modified by Darts, 2026-12-21: removed the paid video course (Masterclass) link.*
+
 # Brainstorm Team OKRs
 
 ## Purpose
@@ -77,4 +79,3 @@ OKRs are fundamentally about: (1) Setting a single, inspiring goal. (2) Empoweri
 - [Objectives and Key Results (OKRs) 101](https://www.productcompass.pm/p/okrs-101-advanced-techniques)
 - [OKR vs KPI: What's the Difference?](https://www.productcompass.pm/p/okr-vs-kpi-whats-the-difference)
 - [Business Outcomes vs Product Outcomes vs Customer Outcomes](https://www.productcompass.pm/p/business-outcomes-vs-product-outcomes)
-- [From Strategy to Objectives Masterclass](https://www.productcompass.pm/p/product-vision-strategy-objectives-course) (video course)

@@ -1,0 +1,77 @@
+{
+ "folder": "skills/deep-work",
+ "content_sha256": "ba599dea183eff806bcfbe076a9ba6596f5a1c951b9aeadee46b18cf725159c4",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 760,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 403,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6195,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_time_block_plan.md",
+   "bytes": 3962,
+   "kind": "text"
+  },
+  {
+   "file": "assets/shutdown_checklist.md",
+   "bytes": 2064,
+   "kind": "text"
+  },
+  {
+   "file": "references/deep_work_canon.md",
+   "bytes": 6653,
+   "kind": "text"
+  },
+  {
+   "file": "references/shallow_work_budget.md",
+   "bytes": 6682,
+   "kind": "text"
+  },
+  {
+   "file": "references/time_blocking_method.md",
+   "bytes": 6227,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/focus_session_logger.py",
+   "bytes": 11071,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/shallow_work_auditor.py",
+   "bytes": 8593,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/time_block_planner.py",
+   "bytes": 13586,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2059,
+   "kind": "text"
+  }
+ ]
+}

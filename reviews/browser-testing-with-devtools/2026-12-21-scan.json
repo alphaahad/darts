@@ -1,0 +1,81 @@
+{
+ "folder": "skills/browser-testing-with-devtools",
+ "content_sha256": "bad7198844fbbdc3baf48f27775fd1345e952d1524cd4826dc11fc92bf6eeb15",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-13 | `SKILL.md` | Replaced `npx -y chrome-devtools-mcp@latest` in the `.mcp.json` snippet and setup note with `n",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "agent configuration: | 2026-12-13 | `SKILL.md` | Replaced `npx -y chrome-devtools-mcp@latest` in the `.mcp.json` snippet and setup note with `npx --no chrome-de",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-13: replaced `npx -y chrome-devtools-mcp@latest` in the `.mcp.json` snippet with `npx --no",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "agent configuration: > Modified by Skilling, 2026-12-13: replaced `npx -y chrome-devtools-mcp@latest` in the `.mcp.json` snippet with `npx --no chrome-devtools-",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "agent configuration: Add the following to your project's `.mcp.json` or Claude Code settings:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 883,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15227,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2138,
+   "kind": "text"
+  }
+ ]
+}

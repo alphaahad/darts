@@ -1,0 +1,48 @@
+{
+ "folder": "skills/product-analytics",
+ "content_sha256": "059b7e40babd2a5d8a5d0de89899be080a324d379a2836427b9ced849cfb4cf4",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 195,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5648,
+   "kind": "text"
+  },
+  {
+   "file": "references/dashboard-templates.md",
+   "bytes": 2080,
+   "kind": "text"
+  },
+  {
+   "file": "references/metrics-frameworks.md",
+   "bytes": 2509,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/metrics_calculator.py",
+   "bytes": 7544,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1880,
+   "kind": "text"
+  }
+ ]
+}

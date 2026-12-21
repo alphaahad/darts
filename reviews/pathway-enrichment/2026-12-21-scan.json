@@ -1,0 +1,123 @@
+{
+ "folder": "skills/pathway-enrichment",
+ "content_sha256": "507029f3883c66ea41b1106ffdbfa24c5c0c437e1cd1f51e393c2bc66a708a60",
+ "files": 9,
+ "code_files": 1,
+ "code_lines": 266,
+ "suggested_min_class": "C",
+ "domains": {
+  "biit.cs.ut.ee": [
+   "SKILL.md:226",
+   "references/verified-api.md:56",
+   "references/verified-api.md:57",
+   "references/verified-api.md:61"
+  ],
+  "data.broadinstitute.org": [
+   "references/verified-api.md:92"
+  ],
+  "decoupler.scverse.org": [
+   "references/databases-and-gene-sets.md:169",
+   "references/verified-api.md:127"
+  ],
+  "docs.gsea-msigdb.org": [
+   "SKILL.md:158",
+   "references/verified-api.md:125",
+   "references/verified-api.md:126"
+  ],
+  "docs.mygene.info": [
+   "references/verified-api.md:104"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:12",
+   "SKILL.md:225",
+   "references/verified-api.md:11"
+  ],
+  "gseapy.readthedocs.io": [
+   "SKILL.md:225",
+   "references/verified-api.md:14"
+  ],
+  "maayanlab.cloud": [
+   "SKILL.md:227",
+   "references/verified-api.md:15",
+   "references/verified-api.md:17",
+   "references/verified-api.md:30"
+  ],
+  "mygene.info": [
+   "references/verified-api.md:115"
+  ],
+  "pypi.org": [
+   "SKILL.md:226",
+   "references/verified-api.md:58"
+  ],
+  "www.ensembl.org": [
+   "references/verified-api.md:102"
+  ],
+  "www.gsea-msigdb.org": [
+   "SKILL.md:227",
+   "references/databases-and-gene-sets.md:62",
+   "references/verified-api.md:86",
+   "references/verified-api.md:87",
+   "references/verified-api.md:88"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 52,
+   "detail": "package install (check pinning): uv pip install gseapy==1.3.1 gprofiler-official==1.0.0 mygene==3.2.2 lxml==6.1.3",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16257,
+   "kind": "text"
+  },
+  {
+   "file": "references/databases-and-gene-sets.md",
+   "bytes": 9195,
+   "kind": "text"
+  },
+  {
+   "file": "references/gseapy.md",
+   "bytes": 10051,
+   "kind": "text"
+  },
+  {
+   "file": "references/interpretation.md",
+   "bytes": 7645,
+   "kind": "text"
+  },
+  {
+   "file": "references/verified-api.md",
+   "bytes": 8399,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/run_enrichment.py",
+   "bytes": 13871,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2582,
+   "kind": "text"
+  }
+ ]
+}

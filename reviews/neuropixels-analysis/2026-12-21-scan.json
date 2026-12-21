@@ -1,0 +1,216 @@
+{
+ "folder": "skills/neuropixels-analysis",
+ "content_sha256": "d66dcf90e5d111706f652fa1b42c6ae2558da8e2a778087e5627eb3883912e08",
+ "files": 22,
+ "code_files": 8,
+ "code_lines": 1371,
+ "suggested_min_class": "C",
+ "domains": {
+  "allensdk.readthedocs.io": [
+   "references/QUALITY_METRICS.md:119"
+  ],
+  "developers.openai.com": [
+   "references/AI_CURATION.md:157"
+  ],
+  "docs.astral.sh": [
+   "SKILL.md:393"
+  ],
+  "docs.internationalbrainlab.org": [
+   "references/QUALITY_METRICS.md:120"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:18",
+   "SKILL.md:445",
+   "SKILL.md:446",
+   "SKILL.md:447"
+  ],
+  "huggingface.co": [
+   "SKILL.md:444",
+   "references/AUTOMATED_CURATION.md:120"
+  ],
+  "kilosort.readthedocs.io": [
+   "references/SPIKE_SORTING.md:106"
+  ],
+  "neuroconv.readthedocs.io": [
+   "SKILL.md:293",
+   "references/ANALYSIS.md:333"
+  ],
+  "platform.claude.com": [
+   "references/AI_CURATION.md:156"
+  ],
+  "probeinterface.readthedocs.io": [
+   "references/PREPROCESSING.md:92"
+  ],
+  "spikeinterface.readthedocs.io": [
+   "SKILL.md:25",
+   "SKILL.md:441",
+   "SKILL.md:442",
+   "SKILL.md:443",
+   "references/AI_CURATION.md:158"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 397,
+   "detail": "package install (check pinning): uv pip install \"spikeinterface==0.105.0\" \"probeinterface==0.4.0\" \"neo==0.14.5\" \"numpy==2.5.5\" \"scipy==1.18.1\" \"pandas==3.1.2\" \"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 400,
+   "detail": "package install (check pinning): uv pip install \"kilosort==4.1.7\"          # Separate environment; follow upstream PyTorch/CUDA setup",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 402,
+   "detail": "package install (check pinning): uv pip install \"mountainsort5==0.5.10\"     # Mountainsort5 (CPU)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 405,
+   "detail": "package install (check pinning): uv pip install \"huggingface_hub==2.7.0\" \"skops==0.16.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 408,
+   "detail": "package install (check pinning): uv pip install \"anthropic==2.20.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 411,
+   "detail": "package install (check pinning): uv pip install \"ibl-neuropixel==1.15.1\" \"ibllib==4.2.0\" \"bombcell==0.94\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 999,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 20040,
+   "kind": "text"
+  },
+  {
+   "file": "assets/analysis_template.py",
+   "bytes": 9818,
+   "kind": "code"
+  },
+  {
+   "file": "references/AI_CURATION.md",
+   "bytes": 6673,
+   "kind": "text"
+  },
+  {
+   "file": "references/ANALYSIS.md",
+   "bytes": 11782,
+   "kind": "text"
+  },
+  {
+   "file": "references/AUTOMATED_CURATION.md",
+   "bytes": 6526,
+   "kind": "text"
+  },
+  {
+   "file": "references/MOTION_CORRECTION.md",
+   "bytes": 4805,
+   "kind": "text"
+  },
+  {
+   "file": "references/PREPROCESSING.md",
+   "bytes": 4976,
+   "kind": "text"
+  },
+  {
+   "file": "references/QUALITY_METRICS.md",
+   "bytes": 6512,
+   "kind": "text"
+  },
+  {
+   "file": "references/SPIKE_SORTING.md",
+   "bytes": 6072,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 8320,
+   "kind": "text"
+  },
+  {
+   "file": "references/plotting_guide.md",
+   "bytes": 12433,
+   "kind": "text"
+  },
+  {
+   "file": "references/standard_workflow.md",
+   "bytes": 10497,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 2798,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/compute_metrics.py",
+   "bytes": 5804,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/explore_recording.py",
+   "bytes": 6052,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/export_to_phy.py",
+   "bytes": 2782,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/neuropixels_pipeline.py",
+   "bytes": 13230,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/preprocess_recording.py",
+   "bytes": 4929,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run_sorting.py",
+   "bytes": 2825,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2906,
+   "kind": "text"
+  }
+ ]
+}

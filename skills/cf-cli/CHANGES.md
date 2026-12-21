@@ -11,3 +11,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-14 | `SKILL.md` | Required pre-installed pinned `cf` or explicit user confirmation before `npm install --global cf@<pinned-version>`; replaced `npx wrangler` with `npx --no wrangler` | SAFETY.md R11 | not yet |
 | 2026-12-14 | `SKILL.md` | Required explicit user confirmation before editing user-level `AGENTS.md`, `CLAUDE.md`, or equivalent | SAFETY.md R14 | not yet |
 | 2026-12-14 | `LICENSE` | Added: copied verbatim from repository root at pinned commit | CREDITS.md | not yet |
+| 2026-12-21 | `references/skill-feedback.md` | Removed the `gh issue create` step; the user creates feedback issues themselves via the link | SAFETY.md 2026-12-21 rule: the agent does not use the user's `gh` login to post issues | Not yet |

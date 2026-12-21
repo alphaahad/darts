@@ -1,0 +1,58 @@
+{
+ "folder": "skills/information-security-manager-iso27001",
+ "content_sha256": "546fc65e9d189ca53c497c37bec559ae5df409b069747efe219dcdb9e8ca154f",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 801,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11965,
+   "kind": "text"
+  },
+  {
+   "file": "references/incident-response.md",
+   "bytes": 11693,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso27001-controls.md",
+   "bytes": 10048,
+   "kind": "text"
+  },
+  {
+   "file": "references/risk-assessment-guide.md",
+   "bytes": 8702,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/compliance_checker.py",
+   "bytes": 16599,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/risk_assessment.py",
+   "bytes": 17759,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2015,
+   "kind": "text"
+  }
+ ]
+}

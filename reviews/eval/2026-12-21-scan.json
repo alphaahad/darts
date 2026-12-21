@@ -1,0 +1,33 @@
+{
+ "folder": "skills/eval",
+ "content_sha256": "69983eb120d41c5937bccee754d3a27fad7be22fe0dd38fa97c4d9c87e577fb5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2499,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1757,
+   "kind": "text"
+  }
+ ]
+}

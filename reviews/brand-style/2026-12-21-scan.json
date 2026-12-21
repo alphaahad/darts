@@ -1,0 +1,37 @@
+{
+ "folder": "skills/brand-style",
+ "content_sha256": "94d6594be0af70bd16ee5fa944ebf2deaa4dfc5e7b26bcf9498363256d17f883",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5243,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1836,
+   "kind": "text"
+  }
+ ]
+}

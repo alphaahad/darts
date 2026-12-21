@@ -1,0 +1,58 @@
+{
+ "folder": "skills/mdr-745-specialist",
+ "content_sha256": "3d0eaca0f577b2c10f3413ca09f85ccfb110959fcb94f8cc9c89611a37700e6d",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 511,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 447,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10919,
+   "kind": "text"
+  },
+  {
+   "file": "references/clinical-evidence-requirements.md",
+   "bytes": 9711,
+   "kind": "text"
+  },
+  {
+   "file": "references/mdr-classification-guide.md",
+   "bytes": 9237,
+   "kind": "text"
+  },
+  {
+   "file": "references/technical-documentation-templates.md",
+   "bytes": 10719,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/mdr_gap_analyzer.py",
+   "bytes": 18682,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1952,
+   "kind": "text"
+  }
+ ]
+}

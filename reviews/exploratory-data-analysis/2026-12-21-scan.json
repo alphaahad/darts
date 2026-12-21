@@ -1,0 +1,365 @@
+{
+ "folder": "skills/exploratory-data-analysis",
+ "content_sha256": "744ea9c2176c1aa4413919cef67d7b555b8deee46ef5c142b60eccad46c5198b",
+ "files": 24,
+ "code_files": 13,
+ "code_lines": 3850,
+ "suggested_min_class": "C",
+ "domains": {
+  "academic.oup.com": [
+   "SKILL.md:295",
+   "references/bioinformatics_genomics_formats.md:193",
+   "references/general_scientific_formats.md:263",
+   "references/proteomics_metabolomics_formats.md:219"
+  ],
+  "anndata.readthedocs.io": [
+   "references/bioinformatics_genomics_formats.md:190"
+  ],
+  "biopython.org": [
+   "SKILL.md:288",
+   "references/bioinformatics_genomics_formats.md:182"
+  ],
+  "cclib.github.io": [
+   "references/chemistry_molecular_formats.md:182"
+  ],
+  "docs.h5py.org": [
+   "SKILL.md:287",
+   "references/general_scientific_formats.md:253"
+  ],
+  "docs.pola.rs": [
+   "SKILL.md:286",
+   "references/general_scientific_formats.md:251"
+  ],
+  "docs.python.org": [
+   "SKILL.md:281",
+   "SKILL.md:282",
+   "references/general_scientific_formats.md:242",
+   "references/general_scientific_formats.md:243"
+  ],
+  "doi.org": [
+   "SKILL.md:296",
+   "SKILL.md:297",
+   "references/general_scientific_formats.md:257",
+   "references/general_scientific_formats.md:264",
+   "references/general_scientific_formats.md:265"
+  ],
+  "genome.ucsc.edu": [
+   "references/bioinformatics_genomics_formats.md:188"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/bioinformatics_genomics_formats.md:186",
+   "references/bioinformatics_genomics_formats.md:189",
+   "references/proteomics_metabolomics_formats.md:81"
+  ],
+  "iupac.org": [
+   "references/spectroscopy_analytical_formats.md:188"
+  ],
+  "mmcif.wwpdb.org": [
+   "references/chemistry_molecular_formats.md:175",
+   "references/chemistry_molecular_formats.md:176"
+  ],
+  "nmrglue.readthedocs.io": [
+   "references/spectroscopy_analytical_formats.md:191"
+  ],
+  "numpy.org": [
+   "SKILL.md:283",
+   "SKILL.md:284",
+   "references/general_scientific_formats.md:244",
+   "references/general_scientific_formats.md:245",
+   "references/general_scientific_formats.md:246"
+  ],
+  "ome-model.readthedocs.io": [
+   "SKILL.md:290",
+   "references/microscopy_imaging_formats.md:193",
+   "references/microscopy_imaging_formats.md:194"
+  ],
+  "openms.de": [
+   "references/proteomics_metabolomics_formats.md:214"
+  ],
+  "openslide.org": [
+   "references/microscopy_imaging_formats.md:196"
+  ],
+  "pandas.pydata.org": [
+   "SKILL.md:285",
+   "references/general_scientific_formats.md:249"
+  ],
+  "pillow.readthedocs.io": [
+   "SKILL.md:289",
+   "references/microscopy_imaging_formats.md:185"
+  ],
+  "pypi.org": [
+   "references/bioinformatics_genomics_formats.md:184",
+   "references/general_scientific_formats.md:250",
+   "references/general_scientific_formats.md:252",
+   "references/general_scientific_formats.md:254",
+   "references/microscopy_imaging_formats.md:186"
+  ],
+  "pyteomics.readthedocs.io": [
+   "references/proteomics_metabolomics_formats.md:213"
+  ],
+  "scikit-learn.org": [
+   "SKILL.md:294",
+   "references/bioinformatics_genomics_formats.md:192",
+   "references/chemistry_molecular_formats.md:184",
+   "references/general_scientific_formats.md:262",
+   "references/proteomics_metabolomics_formats.md:220"
+  ],
+  "userguide.mdanalysis.org": [
+   "references/chemistry_molecular_formats.md:181"
+  ],
+  "www.cgohlke.com": [
+   "references/microscopy_imaging_formats.md:187"
+  ],
+  "www.dicomstandard.org": [
+   "references/microscopy_imaging_formats.md:195"
+  ],
+  "www.epa.gov": [
+   "SKILL.md:293",
+   "references/general_scientific_formats.md:260",
+   "references/proteomics_metabolomics_formats.md:215",
+   "references/spectroscopy_analytical_formats.md:192"
+  ],
+  "www.fda.gov": [
+   "SKILL.md:292",
+   "references/general_scientific_formats.md:258",
+   "references/proteomics_metabolomics_formats.md:217",
+   "references/spectroscopy_analytical_formats.md:195"
+  ],
+  "www.itl.nist.gov": [
+   "SKILL.md:264",
+   "SKILL.md:291",
+   "references/bioinformatics_genomics_formats.md:191",
+   "references/chemistry_molecular_formats.md:183",
+   "references/general_scientific_formats.md:255"
+  ],
+  "www.itu.int": [
+   "references/microscopy_imaging_formats.md:192"
+  ],
+  "www.iucr.org": [
+   "references/chemistry_molecular_formats.md:178"
+  ],
+  "www.loc.gov": [
+   "references/microscopy_imaging_formats.md:191"
+  ],
+  "www.psidev.info": [
+   "references/proteomics_metabolomics_formats.md:204",
+   "references/proteomics_metabolomics_formats.md:206",
+   "references/proteomics_metabolomics_formats.md:207",
+   "references/spectroscopy_analytical_formats.md:184"
+  ],
+  "www.rdkit.org": [
+   "references/chemistry_molecular_formats.md:180"
+  ],
+  "www.wwpdb.org": [
+   "references/chemistry_molecular_formats.md:172",
+   "references/chemistry_molecular_formats.md:177"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "package install (check pinning): uv pip install \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 77,
+   "detail": "package install (check pinning): uv pip install \"pandas==3.0.6\" \"polars==1.44.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bioinformatics_genomics_formats.md",
+   "line": 171,
+   "detail": "package install (check pinning): uv pip install \"biopython==1.88\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/general_scientific_formats.md",
+   "line": 227,
+   "detail": "package install (check pinning): uv pip install \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/microscopy_imaging_formats.md",
+   "line": 170,
+   "detail": "package install (check pinning): uv pip install \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_structured.py",
+   "line": 174,
+   "detail": "package install (check pinning): 'optional dependency missing; install with: uv pip install \"numpy==2.5.3\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_structured.py",
+   "line": 259,
+   "detail": "package install (check pinning): 'optional dependency missing; install with: uv pip install \"h5py==3.16.0\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/image_inspector.py",
+   "line": 75,
+   "detail": "package install (check pinning): 'optional dependency missing; install with: uv pip install \"pillow==13.0.0\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/image_inspector.py",
+   "line": 116,
+   "detail": "package install (check pinning): 'optional dependency missing; install with: uv pip install \"tifffile==2026.9.20\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/sequence_inspector.py",
+   "line": 97,
+   "detail": "package install (check pinning): 'optional dependency missing; install with: uv pip install \"biopython==1.88\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1932,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14408,
+   "kind": "text"
+  },
+  {
+   "file": "assets/report_template.md",
+   "bytes": 7873,
+   "kind": "text"
+  },
+  {
+   "file": "references/bioinformatics_genomics_formats.md",
+   "bytes": 8977,
+   "kind": "text"
+  },
+  {
+   "file": "references/chemistry_molecular_formats.md",
+   "bytes": 8732,
+   "kind": "text"
+  },
+  {
+   "file": "references/general_scientific_formats.md",
+   "bytes": 12276,
+   "kind": "text"
+  },
+  {
+   "file": "references/microscopy_imaging_formats.md",
+   "bytes": 9254,
+   "kind": "text"
+  },
+  {
+   "file": "references/proteomics_metabolomics_formats.md",
+   "bytes": 9821,
+   "kind": "text"
+  },
+  {
+   "file": "references/spectroscopy_analytical_formats.md",
+   "bytes": 9555,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 69,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_capabilities.py",
+   "bytes": 20714,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 14293,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_structured.py",
+   "bytes": 14683,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_tabular.py",
+   "bytes": 32782,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/capability_manifest.py",
+   "bytes": 5433,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/distribution_sensitivity.py",
+   "bytes": 3304,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/eda_analyzer.py",
+   "bytes": 10547,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/image_inspector.py",
+   "bytes": 7931,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/missingness_leakage_audit.py",
+   "bytes": 3904,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/report_scaffold.py",
+   "bytes": 4247,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sequence_inspector.py",
+   "bytes": 8621,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tabular_profile.py",
+   "bytes": 3077,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2465,
+   "kind": "text"
+  }
+ ]
+}

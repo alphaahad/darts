@@ -1,0 +1,78 @@
+{
+ "folder": "skills/prisma-client-api",
+ "content_sha256": "4b4160086f3a8a44ea760e780ea0c0a8125d347f89de2417e7b883d5c472c371",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.prisma.io": [
+   "SKILL.md:210",
+   "SKILL.md:211",
+   "SKILL.md:212"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6571,
+   "kind": "text"
+  },
+  {
+   "file": "references/client-methods.md",
+   "bytes": 4250,
+   "kind": "text"
+  },
+  {
+   "file": "references/constructor.md",
+   "bytes": 5130,
+   "kind": "text"
+  },
+  {
+   "file": "references/filters.md",
+   "bytes": 3714,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-queries.md",
+   "bytes": 5051,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-options.md",
+   "bytes": 4323,
+   "kind": "text"
+  },
+  {
+   "file": "references/raw-queries.md",
+   "bytes": 4560,
+   "kind": "text"
+  },
+  {
+   "file": "references/relations.md",
+   "bytes": 4743,
+   "kind": "text"
+  },
+  {
+   "file": "references/transactions.md",
+   "bytes": 4008,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1968,
+   "kind": "text"
+  }
+ ]
+}

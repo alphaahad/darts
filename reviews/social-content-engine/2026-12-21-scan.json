@@ -1,0 +1,96 @@
+{
+ "folder": "skills/social-content-engine",
+ "content_sha256": "36e13449db98048dfead05a83ffb939d4fb2b42d654185585991a71c4fd1bed0",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.canva.com": [
+   "reference/canva-api.md:3"
+  ],
+  "api.hubapi.com": [
+   "reference/publishing.md:28"
+  ],
+  "app.hubspot.com": [
+   "reference/publishing.md:114"
+  ],
+  "canva.com": [
+   "reference/gotchas.md:347",
+   "reference/gotchas.md:351",
+   "reference/publishing.md:133"
+  ],
+  "design.canva.ai": [
+   "reference/gotchas.md:321"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.canva.com": [
+   "reference/gotchas.md:329"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "reference/gotchas.md",
+   "line": 11,
+   "detail": "from a blank calendar, the owner re-approves dates they already approved, and",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13562,
+   "kind": "text"
+  },
+  {
+   "file": "reference/calendar.md",
+   "bytes": 4864,
+   "kind": "text"
+  },
+  {
+   "file": "reference/canva-api.md",
+   "bytes": 6971,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/okonkwo-campaign.md",
+   "bytes": 6236,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 15466,
+   "kind": "text"
+  },
+  {
+   "file": "reference/publishing.md",
+   "bytes": 4828,
+   "kind": "text"
+  },
+  {
+   "file": "reference/shopify-assets.md",
+   "bytes": 3082,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1859,
+   "kind": "text"
+  }
+ ]
+}

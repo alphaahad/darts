@@ -1,0 +1,180 @@
+{
+ "folder": "skills/instrument-data-to-allotrope",
+ "content_sha256": "14b7138d19c07d879d8b2729e2e1decd2a181c7b0a97a40d6f42aefbd1b1e473",
+ "files": 13,
+ "code_files": 4,
+ "code_lines": 2384,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/field_classification_guide.md:242",
+   "references/field_classification_guide.md:502",
+   "requirements.txt:1"
+  ],
+  "gitlab.com": [
+   "SKILL.md:111",
+   "references/asm_schema_overview.md:75",
+   "references/asm_schema_overview.md:191",
+   "scripts/validate_asm.py:17",
+   "scripts/validate_asm.py:38"
+  ],
+  "purl.allotrope.org": [
+   "references/asm_schema_overview.md:17",
+   "references/asm_schema_overview.md:18",
+   "scripts/convert_to_asm.py:323",
+   "scripts/convert_to_asm.py:325"
+  ],
+  "www.allotrope.org": [
+   "references/field_classification_guide.md:501",
+   "references/field_classification_guide.md:503"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:3",
+   "LICENSE.txt:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "package install (check pinning): # pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 269,
+   "detail": "package install (check pinning): pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "requirements.txt",
+   "line": 9,
+   "detail": "package install (check pinning): #   pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/convert_to_asm.py",
+   "line": 179,
+   "detail": "package install (check pinning): \"Warning: allotropy not installed. Run in a virtual environment (with user confirmation): pip install allotropy==0.1.55\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/export_parser.py",
+   "line": 35,
+   "detail": "package install (check pinning): pip install allotropy==0.1.55 pandas==2.0.3 openpyxl==3.1.2",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/export_parser.py",
+   "line": 56,
+   "detail": "package install (check pinning): print(\"Warning: allotropy not installed. Install with: pip install allotropy==0.1.55\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/export_parser.py",
+   "line": 76,
+   "detail": "package install (check pinning): raise ImportError(\"allotropy library required. Install with: pip install allotropy==0.1.55\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/export_parser.py",
+   "line": 199,
+   "detail": "package install (check pinning): \"# !pip install allotropy==0.1.55 pandas==2.0.3 openpyxl==3.1.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/flatten_asm.py",
+   "line": 149,
+   "detail": "package install (check pinning): \"pandas is required for CSV output. Install with: pip install pandas==2.0.3\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1034,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 10254,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11218,
+   "kind": "text"
+  },
+  {
+   "file": "references/asm_schema_overview.md",
+   "bytes": 6110,
+   "kind": "text"
+  },
+  {
+   "file": "references/field_classification_guide.md",
+   "bytes": 17665,
+   "kind": "text"
+  },
+  {
+   "file": "references/flattening_guide.md",
+   "bytes": 7500,
+   "kind": "text"
+  },
+  {
+   "file": "references/supported_instruments.md",
+   "bytes": 5304,
+   "kind": "text"
+  },
+  {
+   "file": "requirements.txt",
+   "bytes": 1087,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/convert_to_asm.py",
+   "bytes": 17579,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/export_parser.py",
+   "bytes": 14548,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/flatten_asm.py",
+   "bytes": 7578,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_asm.py",
+   "bytes": 36719,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2292,
+   "kind": "text"
+  }
+ ]
+}

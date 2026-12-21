@@ -1,0 +1,181 @@
+{
+ "folder": "skills/research-grants",
+ "content_sha256": "12d852acd951920c5225ac13fea3ab541acc39d386c281e7636ddd4f4b95bf42",
+ "files": 19,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arpa-e-foa.energy.gov": [
+   "references/doe_guidelines.md:37"
+  ],
+  "arpa-e.energy.gov": [
+   "references/doe_guidelines.md:93"
+  ],
+  "eere-exchange.energy.gov": [
+   "references/doe_guidelines.md:39"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/broader_impacts.md:1",
+   "references/writing_principles.md:1",
+   "source.json:22"
+  ],
+  "grants.nih.gov": [
+   "SKILL.md:52",
+   "SKILL.md:96",
+   "SKILL.md:97",
+   "assets/budget_justification_template.md:22",
+   "assets/budget_justification_template.md:82"
+  ],
+  "law.nstc.gov.tw": [
+   "references/nstc_guidelines.md:103"
+  ],
+  "pamspublic.science.energy.gov": [
+   "references/doe_guidelines.md:32"
+  ],
+  "sam.gov": [
+   "references/darpa_guidelines.md:11"
+  ],
+  "science.osti.gov": [
+   "references/doe_guidelines.md:17",
+   "references/doe_guidelines.md:18",
+   "references/doe_guidelines.md:34",
+   "references/doe_guidelines.md:84"
+  ],
+  "www.darpa.mil": [
+   "references/darpa_guidelines.md:5",
+   "references/darpa_guidelines.md:10",
+   "references/darpa_guidelines.md:18",
+   "references/darpa_guidelines.md:29"
+  ],
+  "www.energy.gov": [
+   "references/doe_guidelines.md:22",
+   "references/doe_guidelines.md:75"
+  ],
+  "www.grants.gov": [
+   "references/doe_guidelines.md:30"
+  ],
+  "www.grants.nih.gov": [
+   "assets/budget_justification_template.md:94",
+   "assets/nih_specific_aims_template.md:54",
+   "references/nih_guidelines.md:5",
+   "references/nih_guidelines.md:26",
+   "references/nih_guidelines.md:77"
+  ],
+  "www.nsf.gov": [
+   "SKILL.md:80",
+   "assets/nsf_project_summary_template.md:4",
+   "assets/nsf_project_summary_template.md:33",
+   "references/broader_impacts.md:7",
+   "references/broader_impacts.md:22"
+  ],
+  "www.nstc.gov.tw": [
+   "references/nstc_guidelines.md:5",
+   "references/nstc_guidelines.md:6",
+   "references/nstc_guidelines.md:14",
+   "references/nstc_guidelines.md:17",
+   "references/nstc_guidelines.md:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2600,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16218,
+   "kind": "text"
+  },
+  {
+   "file": "assets/budget_justification_template.md",
+   "bytes": 7414,
+   "kind": "text"
+  },
+  {
+   "file": "assets/nih_specific_aims_template.md",
+   "bytes": 3118,
+   "kind": "text"
+  },
+  {
+   "file": "assets/nsf_project_summary_template.md",
+   "bytes": 2571,
+   "kind": "text"
+  },
+  {
+   "file": "references/README.md",
+   "bytes": 2493,
+   "kind": "text"
+  },
+  {
+   "file": "references/broader_impacts.md",
+   "bytes": 24674,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_components.md",
+   "bytes": 16469,
+   "kind": "text"
+  },
+  {
+   "file": "references/darpa_guidelines.md",
+   "bytes": 7145,
+   "kind": "text"
+  },
+  {
+   "file": "references/doe_guidelines.md",
+   "bytes": 7713,
+   "kind": "text"
+  },
+  {
+   "file": "references/nih_guidelines.md",
+   "bytes": 13591,
+   "kind": "text"
+  },
+  {
+   "file": "references/nsf_guidelines.md",
+   "bytes": 7963,
+   "kind": "text"
+  },
+  {
+   "file": "references/nstc_guidelines.md",
+   "bytes": 7660,
+   "kind": "text"
+  },
+  {
+   "file": "references/proposal_types_and_resubmission.md",
+   "bytes": 3252,
+   "kind": "text"
+  },
+  {
+   "file": "references/review_criteria.md",
+   "bytes": 2858,
+   "kind": "text"
+  },
+  {
+   "file": "references/specific_aims_guide.md",
+   "bytes": 21099,
+   "kind": "text"
+  },
+  {
+   "file": "references/writing_principles.md",
+   "bytes": 3849,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2513,
+   "kind": "text"
+  }
+ ]
+}

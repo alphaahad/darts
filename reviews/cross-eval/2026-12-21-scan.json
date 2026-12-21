@@ -1,0 +1,38 @@
+{
+ "folder": "skills/cross-eval",
+ "content_sha256": "614887bc1e61a8fea38b16ec095f39d2553072b23ab36690cc2d86a040cee08a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 191,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4492,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1705,
+   "kind": "text"
+  }
+ ]
+}

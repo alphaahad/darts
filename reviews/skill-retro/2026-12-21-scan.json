@@ -1,0 +1,137 @@
+{
+ "folder": "skills/skill-retro",
+ "content_sha256": "0e9ff2e13e67aa6fec22d342d85d352063f6a548e0215b776ff9378f2df94f44",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 1403,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 9,
+   "detail": "dynamic eval/exec: distinct_from: \"skillopt-sleep (nightly automated replay loop with adopt gate; this is one interactive graded pass); write-a-skill (authors a",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "agent configuration: discovers repo skills (`.claude/skills`, `.agents/skills`, `.codex/skills`, plugin",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/session_mining_privacy.md",
+   "line": 11,
+   "detail": "agent configuration: `~/.codex/sessions/**`) is never modified, moved, or re-written — only parsed.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/transcript_scoring_canon.md",
+   "line": 24,
+   "detail": "dynamic eval/exec: | Rationale-free verdicts | G-Eval (source 2) | Reasons are mandatory and length-checked (≥ 20 chars, must cite specifics) |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/collect_sessions.py",
+   "line": 106,
+   "detail": "agent configuration: help=\"also discover skills outside the repo (~/.claude/skills, ~/.agents/skills, ~/.codex/skills)\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/collect_sessions.py",
+   "line": 564,
+   "detail": ".env file: (\"output\", \"export OPENAI_API_KEY=sk-abcdefghijklmnopqrstuv1234 loaded from .env\"),",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6350,
+   "kind": "text"
+  },
+  {
+   "file": "assets/report.example.json",
+   "bytes": 2181,
+   "kind": "text"
+  },
+  {
+   "file": "assets/session_scores.example.json",
+   "bytes": 1709,
+   "kind": "text"
+  },
+  {
+   "file": "assets/suggestions.example.json",
+   "bytes": 1210,
+   "kind": "text"
+  },
+  {
+   "file": "references/session_mining_privacy.md",
+   "bytes": 5156,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill_edit_governance.md",
+   "bytes": 5991,
+   "kind": "text"
+  },
+  {
+   "file": "references/transcript_scoring_canon.md",
+   "bytes": 4873,
+   "kind": "text"
+  },
+  {
+   "file": "scorers/code-quality.md",
+   "bytes": 4818,
+   "kind": "text"
+  },
+  {
+   "file": "scorers/efficiency.md",
+   "bytes": 3374,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/collect_sessions.py",
+   "bytes": 35426,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/render_report.py",
+   "bytes": 11986,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/score_aggregator.py",
+   "bytes": 16089,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1986,
+   "kind": "text"
+  }
+ ]
+}

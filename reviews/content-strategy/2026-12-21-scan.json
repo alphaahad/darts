@@ -1,0 +1,51 @@
+{
+ "folder": "skills/content-strategy",
+ "content_sha256": "96ea97181b2eab05d0e1e68c3db715e38c9115f574659307d7b7ccf636f1e475",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/headless-cms.md:202",
+   "references/headless-cms.md:203",
+   "references/headless-cms.md:204",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19040,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 10190,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-distribution.md",
+   "bytes": 5576,
+   "kind": "text"
+  },
+  {
+   "file": "references/headless-cms.md",
+   "bytes": 9070,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2128,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "folder": "skills/security-guidance",
+ "content_sha256": "e2b5331cdc522ec1838975b8a8032a742513918abd14d213bf45ab0a8bc9d79b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cwe.mitre.org": [
+   "references/pretooluse_hook_canon.md:131"
+  ],
+  "docs.claude.com": [
+   "references/pretooluse_hook_canon.md:127"
+  ],
+  "docs.python.org": [
+   "references/pretooluse_hook_canon.md:135"
+  ],
+  "github.blog": [
+   "references/pretooluse_hook_canon.md:133"
+  ],
+  "github.com": [
+   "SKILL.md:116",
+   "SKILL.md:159",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "pyyaml.org": [
+   "references/pretooluse_hook_canon.md:137"
+  ],
+  "react.dev": [
+   "references/pretooluse_hook_canon.md:139"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": "dynamic eval/exec: | `child_process.exec`, `exec(`, `execSync(` | Substring | Node.js command injection |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "dynamic eval/exec: | `eval(` | Substring | JS code injection |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 73,
+   "detail": "dynamic eval/exec: If a specific file legitimately needs `eval()` or `pickle` (e.g., a sandboxed REPL, a deliberately unsafe parser for a fuzzer), document it i",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 85,
+   "detail": "dynamic eval/exec: Trade-off: AST-based detection would be more precise (no false positives on string literals containing \"eval(\"). Substring-based is:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pretooluse_hook_canon.md",
+   "line": 26,
+   "detail": "dynamic eval/exec: - **`eval(<user_input>)`** in production code: high severity (RCE), hard to reverse if it ships → **BLOCK**",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/pretooluse_hook_canon.md",
+   "line": 29,
+   "detail": ".env file: - **Editing `.env` file**: high severity (secrets), but the user explicitly asked → **WARN** (let the user proceed)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pretooluse_hook_canon.md",
+   "line": 39,
+   "detail": "dynamic eval/exec: The caching is keyed by `<file_path>-<rule_name>`. Different rules on the same file each trigger independently (a file might warn for both `e",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pretooluse_hook_canon.md",
+   "line": 55,
+   "detail": "dynamic eval/exec: | `eval(` | ~5% | Mostly only appears in code-eval contexts; very low FP |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pretooluse_hook_canon.md",
+   "line": 74,
+   "detail": "dynamic eval/exec: - Patterns where context matters semantically (a function called `safe_eval` should not match `eval(`)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7652,
+   "kind": "text"
+  },
+  {
+   "file": "references/pretooluse_hook_canon.md",
+   "bytes": 8226,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1951,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "folder": "skills/hotel-desk-clerk-walks",
+ "content_sha256": "e2452e196f5123f0404cd69cfc48c63d170f9585bf18f2cd9349bc0122f1af2f",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1015,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13173,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 3515,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 3986,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 4908,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

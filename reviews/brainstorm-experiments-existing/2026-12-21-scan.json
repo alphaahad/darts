@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\brainstorm-experiments-existing",
+ "content_sha256": "a08fe385c5a4001f5b479ef5cebfe8bffb426981ce95ec03163f874b65bef4df",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.productcompass.pm": [
+   "SKILL.md:48",
+   "SKILL.md:49",
+   "SKILL.md:50",
+   "SKILL.md:51"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2408,
+   "kind": "text"
+  }
+ ]
+}

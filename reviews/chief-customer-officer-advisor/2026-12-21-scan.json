@@ -1,0 +1,68 @@
+{
+ "folder": "skills/chief-customer-officer-advisor",
+ "content_sha256": "d2f8485abd8119c74fe433126335c9d13263a0974d29d759785f0f48a7fcb8bf",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 942,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11874,
+   "kind": "text"
+  },
+  {
+   "file": "references/cs_coverage_model.md",
+   "bytes": 7406,
+   "kind": "text"
+  },
+  {
+   "file": "references/cs_team_org_evolution.md",
+   "bytes": 10736,
+   "kind": "text"
+  },
+  {
+   "file": "references/customer_segmentation_strategy.md",
+   "bytes": 7735,
+   "kind": "text"
+  },
+  {
+   "file": "references/retention_decomposition.md",
+   "bytes": 7243,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cs_coverage_calculator.py",
+   "bytes": 11364,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/customer_segmentation_designer.py",
+   "bytes": 12685,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/retention_decomposition_analyzer.py",
+   "bytes": 11893,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2016,
+   "kind": "text"
+  }
+ ]
+}

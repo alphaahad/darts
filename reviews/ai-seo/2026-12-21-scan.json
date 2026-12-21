@@ -1,0 +1,260 @@
+{
+ "folder": "skills/ai-seo",
+ "content_sha256": "d5387002346fe91c6466132fc0b9e6696aafefa4e60bbb99280037be3102f8e9",
+ "files": 22,
+ "code_files": 1,
+ "code_lines": 498,
+ "suggested_min_class": "C",
+ "domains": {
+  "agentready.org": [
+   "references/agent-readiness.md:24"
+  ],
+  "cloro.dev": [
+   "references/linkedin-ai-citations.md:126"
+  ],
+  "cloud.google.com": [
+   "SKILL.md:289",
+   "references/okf.md:3",
+   "references/platform-ranking-factors.md:51"
+  ],
+  "developers.cloudflare.com": [
+   "references/agent-readiness.md:50"
+  ],
+  "developers.facebook.com": [
+   "references/platform-ranking-factors.md:184",
+   "scripts/check-ai-crawlers.mjs:14",
+   "scripts/check-ai-crawlers.mjs:22",
+   "scripts/check-ai-crawlers.mjs:27"
+  ],
+  "developers.google.com": [
+   "SKILL.md:205",
+   "SKILL.md:206",
+   "SKILL.md:383",
+   "references/how-ai-search-works.md:38",
+   "references/platform-ranking-factors.md:57"
+  ],
+  "developers.openai.com": [
+   "references/platform-ranking-factors.md:184"
+  ],
+  "docs.perplexity.ai": [
+   "references/platform-ranking-factors.md:184"
+  ],
+  "example.com": [
+   "SKILL.md:135"
+  ],
+  "github.com": [
+   "SKILL.md:424",
+   "references/agent-readiness.md:93",
+   "references/okf.md:25",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "higoodie.com": [
+   "references/linkedin-ai-citations.md:127"
+  ],
+  "is-agentic.com": [
+   "references/agent-readiness.md:9"
+  ],
+  "llmstxt.org": [
+   "SKILL.md:283"
+  ],
+  "openai.com": [
+   "scripts/check-ai-crawlers.mjs:11",
+   "scripts/check-ai-crawlers.mjs:19",
+   "scripts/check-ai-crawlers.mjs:25"
+  ],
+  "otterly.ai": [
+   "references/linkedin-ai-citations.md:125"
+  ],
+  "perplexity.ai": [
+   "scripts/check-ai-crawlers.mjs:12",
+   "scripts/check-ai-crawlers.mjs:21"
+  ],
+  "privacy.anthropic.com": [
+   "references/platform-ranking-factors.md:184"
+  ],
+  "scrunch.com": [
+   "references/linkedin-ai-citations.md:128"
+  ],
+  "suganthan.com": [
+   "references/okf.md:49",
+   "references/okf.md:78",
+   "references/okf.md:82"
+  ],
+  "support.anthropic.com": [
+   "scripts/check-ai-crawlers.mjs:13",
+   "scripts/check-ai-crawlers.mjs:20",
+   "scripts/check-ai-crawlers.mjs:26"
+  ],
+  "support.google.com": [
+   "SKILL.md:383",
+   "references/platform-ranking-factors.md:59"
+  ],
+  "ucpchecker.com": [
+   "references/agent-readiness.md:107"
+  ],
+  "www.bing.com": [
+   "scripts/check-ai-crawlers.mjs:16"
+  ],
+  "www.frase.io": [
+   "references/agent-readiness.md:10"
+  ],
+  "www.google.com": [
+   "scripts/check-ai-crawlers.mjs:15"
+  ],
+  "www.linkedin.com": [
+   "references/linkedin-ai-citations.md:59"
+  ],
+  "www.semrush.com": [
+   "references/linkedin-ai-citations.md:124"
+  ],
+  "www.tryprofound.com": [
+   "references/linkedin-ai-citations.md:123"
+  ],
+  "yoursite.com": [
+   "references/okf.md:34"
+  ],
+  "yourstore.com": [
+   "references/agent-readiness.md:107"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "evals/evals.json",
+   "line": 119,
+   "detail": "npx runs a package from the registry: \"expected_output\": \"Should load references/agent-readiness.md and address both halves. (1) Agent readiness: recommend runn",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/agent-readiness.md",
+   "line": 9,
+   "detail": "npx runs a package from the registry: | **Is Agentic** (Vercel + Ora) | `npx is-agentic yourdomain.com` or [is-agentic.com](https://is-agentic.com) | 100+ check",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/agent-readiness.md",
+   "line": 12,
+   "detail": "npx runs a package from the registry: For developer documentation specifically, Fern's **Agent Score** grades a docs site for coding agents (run `npx afdocs che",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 34688,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 22337,
+   "kind": "text"
+  },
+  {
+   "file": "references/agent-defaults.md",
+   "bytes": 9344,
+   "kind": "text"
+  },
+  {
+   "file": "references/agent-readiness.md",
+   "bytes": 21329,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-attribution.md",
+   "bytes": 4302,
+   "kind": "text"
+  },
+  {
+   "file": "references/answer-accuracy.md",
+   "bytes": 5829,
+   "kind": "text"
+  },
+  {
+   "file": "references/citations-vs-recommendations.md",
+   "bytes": 13244,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-patterns.md",
+   "bytes": 13220,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-types.md",
+   "bytes": 3558,
+   "kind": "text"
+  },
+  {
+   "file": "references/fact-consistency.md",
+   "bytes": 8652,
+   "kind": "text"
+  },
+  {
+   "file": "references/format-volatility.md",
+   "bytes": 7269,
+   "kind": "text"
+  },
+  {
+   "file": "references/how-ai-search-works.md",
+   "bytes": 6356,
+   "kind": "text"
+  },
+  {
+   "file": "references/linkedin-ai-citations.md",
+   "bytes": 9367,
+   "kind": "text"
+  },
+  {
+   "file": "references/multilingual-and-commerce.md",
+   "bytes": 4880,
+   "kind": "text"
+  },
+  {
+   "file": "references/okf.md",
+   "bytes": 6342,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-ranking-factors.md",
+   "bytes": 19101,
+   "kind": "text"
+  },
+  {
+   "file": "references/positioning-and-consensus.md",
+   "bytes": 7283,
+   "kind": "text"
+  },
+  {
+   "file": "references/prompt-portfolio.md",
+   "bytes": 7712,
+   "kind": "text"
+  },
+  {
+   "file": "references/youtube-ai-citations.md",
+   "bytes": 4478,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check-ai-crawlers.mjs",
+   "bytes": 20011,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2137,
+   "kind": "text"
+  }
+ ]
+}

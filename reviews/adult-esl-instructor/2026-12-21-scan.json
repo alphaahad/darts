@@ -1,0 +1,48 @@
+{
+ "folder": "skills/adult-esl-instructor",
+ "content_sha256": "e59e184adac27f0fb33b68b104ef104639f1a7db0db9839a95c4de6bfa5d60a1",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9859,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 3260,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 4276,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 4956,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2188,
+   "kind": "text"
+  }
+ ]
+}

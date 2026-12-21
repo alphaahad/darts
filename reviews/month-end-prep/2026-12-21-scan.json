@@ -1,0 +1,84 @@
+{
+ "folder": "skills/month-end-prep",
+ "content_sha256": "8f8968270673a19f7932cafdf4cac8a2e9f8ae5181a2dbd673fb3f7b5efabf8b",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:19",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 835,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19982,
+   "kind": "text"
+  },
+  {
+   "file": "reference/close-packet-format.md",
+   "bytes": 4745,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/pl-narrative.md",
+   "bytes": 2141,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 4117,
+   "kind": "text"
+  },
+  {
+   "file": "reference/paypal-settlements.md",
+   "bytes": 3932,
+   "kind": "text"
+  },
+  {
+   "file": "reference/quickbooks-reconcile.md",
+   "bytes": 2892,
+   "kind": "text"
+  },
+  {
+   "file": "reference/v2_sources.md",
+   "bytes": 6332,
+   "kind": "text"
+  },
+  {
+   "file": "reference/xero-reconcile.md",
+   "bytes": 7434,
+   "kind": "text"
+  },
+  {
+   "file": "reference/zoho-books-reconcile.md",
+   "bytes": 7014,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2367,
+   "kind": "text"
+  }
+ ]
+}

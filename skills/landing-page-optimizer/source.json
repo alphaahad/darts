@@ -1,0 +1,72 @@
+{
+  "id": "landing-page-optimizer",
+  "name": "Landing Page Optimizer",
+  "description": "Audits and improves landing pages with the 'one goal, one message, one action' approach: message match, above-the-fold, copy, CTAs, forms, trust elements, visual hierarchy and A/B testing, with a pre-launch checklist, brief template and test plan template.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "marketing/growth",
+      "marketing/performance"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/guia-matthieu/clawfu-skills",
+    "path": "skills/content/landing-page-optimizer",
+    "commit": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Matthieu",
+      "url": "https://github.com/guia-matthieu",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Guia",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "55c1a5796108f428912abed71d7ad7dae91ebb1122e835d66d85eed83c105d8f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/landing-page-optimizer/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/landing-page-optimizer/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

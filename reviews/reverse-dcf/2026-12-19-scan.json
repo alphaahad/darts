@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\reverse-dcf",
+ "content_sha256": "abe3710bd05216dd91c4566a5d2c8577812b89cc70757f5ebb867fb22ef9715a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "emweb.securities.eastmoney.com": [
+   "SKILL.md:201"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8"
+  ],
+  "zhuanlan.zhihu.com": [
+   "SKILL.md:214",
+   "SKILL.md:215"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 654,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11253,
+   "kind": "text"
+  }
+ ]
+}

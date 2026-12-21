@@ -1,0 +1,39 @@
+{
+ "folder": "skills/behuman",
+ "content_sha256": "e3d7144c4781c11014adeaf419eb673c654850a77f10ae316dabb0ad315f3631",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:8",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8176,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-integration.md",
+   "bytes": 3271,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1905,
+   "kind": "text"
+  }
+ ]
+}

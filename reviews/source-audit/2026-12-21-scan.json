@@ -1,0 +1,69 @@
+{
+ "folder": "skills/source-audit",
+ "content_sha256": "82daccccfe427854820d4d8c6e8ab422c7bc4932b61d2087ff2820c30c594789",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 131,
+ "suggested_min_class": "C",
+ "domains": {
+  "example.com": [
+   "scripts/extract_claims.py:26",
+   "scripts/extract_claims.py:98",
+   "scripts/extract_claims.py:104"
+  ],
+  "github.com": [
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "scripts/extract_claims.py:24",
+   "scripts/extract_claims.py:98"
+  ],
+  "raw.githubusercontent.com": [
+   "references/verdict-examples.md:75"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 561,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1108,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4487,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 1700,
+   "kind": "text"
+  },
+  {
+   "file": "references/verdict-examples.md",
+   "bytes": 3689,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/extract_claims.py",
+   "bytes": 4763,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2063,
+   "kind": "text"
+  }
+ ]
+}

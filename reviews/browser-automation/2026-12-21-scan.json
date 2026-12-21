@@ -1,0 +1,119 @@
+{
+ "folder": "skills/browser-automation",
+ "content_sha256": "37143ac99d4d5c3ed8866c59c404c08544007c9b97c9b691fb48ddc0ea515978",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 1096,
+ "suggested_min_class": "C",
+ "domains": {
+  "abrahamjuliot.github.io": [
+   "references/anti_detection_patterns.md:414"
+  ],
+  "bot.sannysoft.com": [
+   "references/anti_detection_patterns.md:413",
+   "references/anti_detection_patterns.md:423"
+  ],
+  "browserleaks.com": [
+   "references/anti_detection_patterns.md:415",
+   "references/anti_detection_patterns.md:416"
+  ],
+  "example.com": [
+   "references/data_extraction_recipes.md:330",
+   "references/playwright_browser_api.md:71",
+   "references/playwright_browser_api.md:72",
+   "references/playwright_browser_api.md:73",
+   "references/playwright_browser_api.md:74"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "proxy.example.com": [
+   "references/anti_detection_patterns.md:268",
+   "references/anti_detection_patterns.md:277"
+  ],
+  "proxy1.example.com": [
+   "references/anti_detection_patterns.md:288"
+  ],
+  "proxy2.example.com": [
+   "references/anti_detection_patterns.md:289"
+  ],
+  "proxy3.example.com": [
+   "references/anti_detection_patterns.md:290"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 243,
+   "detail": ".env file: **Good:** Use environment variables, `.env` files (gitignored), or a secrets manager. Pass credentials via CLI arguments.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/form_automation_builder.py",
+   "line": 184,
+   "detail": "package install (check pinning): pip install playwright",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/scraping_toolkit.py",
+   "line": 108,
+   "detail": "package install (check pinning): pip install playwright",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14067,
+   "kind": "text"
+  },
+  {
+   "file": "references/anti_detection_patterns.md",
+   "bytes": 14417,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_extraction_recipes.md",
+   "bytes": 19617,
+   "kind": "text"
+  },
+  {
+   "file": "references/playwright_browser_api.md",
+   "bytes": 13724,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/anti_detection_checker.py",
+   "bytes": 22557,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/form_automation_builder.py",
+   "bytes": 10561,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/scraping_toolkit.py",
+   "bytes": 8158,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2001,
+   "kind": "text"
+  }
+ ]
+}

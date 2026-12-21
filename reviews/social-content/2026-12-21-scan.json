@@ -1,0 +1,48 @@
+{
+ "folder": "skills/social-content",
+ "content_sha256": "d412f644b66be8dd050b9c2b660c452d2421f6a949d62aa098d0e77fff2129e2",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11378,
+   "kind": "text"
+  },
+  {
+   "file": "references/platforms.md",
+   "bytes": 4515,
+   "kind": "text"
+  },
+  {
+   "file": "references/post-templates.md",
+   "bytes": 3513,
+   "kind": "text"
+  },
+  {
+   "file": "references/reverse-engineering.md",
+   "bytes": 5599,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1905,
+   "kind": "text"
+  }
+ ]
+}

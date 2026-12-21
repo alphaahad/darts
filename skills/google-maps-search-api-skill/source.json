@@ -1,0 +1,77 @@
+{
+  "id": "google-maps-search-api-skill",
+  "name": "Google Maps Search (BrowserAct API)",
+  "description": "Extracts structured business listings from Google Maps search results (name, address, rating, review count, price range, category, amenities, review snippet) through the BrowserAct workflow API, for local lead lists, competitor mapping and market research.",
+  "categories": {
+    "primary": "sales/sdr",
+    "also": [
+      "data/analyst",
+      "business/strategy"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/browser-act/skills",
+    "path": "solutions/lead-generation/google-maps-search-api-skill",
+    "commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "BrowserAct",
+      "url": "https://github.com/browser-act",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 BrowserAct",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ee16aa68bbbaf7712a2981ab5c2c223827d16a716a748ecf66046194f40e42fb",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "python"
+    ],
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "api.browseract.com"
+    ],
+    "credentials": [
+      "BROWSERACT_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/google-maps-search-api-skill/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/google-maps-search-api-skill/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

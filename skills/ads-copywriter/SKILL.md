@@ -39,9 +39,13 @@ related_skills:
   - landing-page
 ---
 
+*Modified by Darts, 2026-12-21: added a rule against invented claims and removed the collection footer.*
+
 # Ads Copywriter
 
 Generate high-converting ad copy for Google Ads, Meta/Facebook, TikTok, and LinkedIn with platform-specific optimization and A/B testing variants.
+
+**Rule:** Use only claims, numbers, ratings, testimonials, deadlines and scarcity the user supplies and can substantiate; never invent them. The figures in the templates and examples below are placeholders.
 
 ## Platform Specifications
 
@@ -400,7 +404,3 @@ No credit card required. Cancel anytime.
 **Description:**
 "All-in-one platform for tasks, docs, and team collaboration. Start free."
 ```
-
----
-
-*Ads Copywriter Skill - Part of Claude Office Skills*

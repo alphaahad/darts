@@ -1,0 +1,69 @@
+{
+  "id": "health-score-monitor",
+  "name": "Customer Health Score Monitor",
+  "description": "Designs and maintains customer health scoring: product, support, financial and relationship dimensions with weights, scoring rules, alert thresholds that cut noise, monitoring cadence, dashboard views and portfolio trend analysis. The user decides weights, thresholds and interventions.",
+  "categories": {
+    "primary": "sales/success",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/guia-matthieu/clawfu-skills",
+    "path": "skills/customer-success/health-score-monitor",
+    "commit": "4108f5c010ccaa8b5707fa05ca1d888ae167e548",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Matthieu",
+      "url": "https://github.com/guia-matthieu",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Guia",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "38cb0fe49ccfe55e669b08e5c8a47f6c2b19298d6560ec1ab8debe84a2eb59d8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/health-score-monitor/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/health-score-monitor/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

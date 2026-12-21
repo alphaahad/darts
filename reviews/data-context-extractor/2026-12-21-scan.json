@@ -1,0 +1,62 @@
+{
+ "folder": "skills/data-context-extractor",
+ "content_sha256": "3646277a9fd1c9a469a9dc43b1d30e8ade6108f5d6cc1ea90b23a663fd2ccc2b",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 126,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7460,
+   "kind": "text"
+  },
+  {
+   "file": "references/domain-template.md",
+   "bytes": 3637,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-output.md",
+   "bytes": 6445,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-template.md",
+   "bytes": 3968,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql-dialects.md",
+   "bytes": 4678,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/package_data_skill.py",
+   "bytes": 3891,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1986,
+   "kind": "text"
+  }
+ ]
+}

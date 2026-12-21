@@ -1,0 +1,40 @@
+{
+ "folder": "skills/job-description-writer",
+ "content_sha256": "a795a498fe1414ab185b9107c74dfc7ad64f4f3d186ed3b26903d80aaf87610f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1087,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3888,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1922,
+   "kind": "text"
+  }
+ ]
+}

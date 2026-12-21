@@ -1,0 +1,63 @@
+{
+ "folder": "skills/webinar-marketing",
+ "content_sha256": "c42b3808202ca245758eaf5191d46dc2efd30ba8f950d6a62c929a596987dfac",
+ "files": 9,
+ "code_files": 1,
+ "code_lines": 196,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12599,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 2074,
+   "kind": "text"
+  },
+  {
+   "file": "references/benchmarks.md",
+   "bytes": 3395,
+   "kind": "text"
+  },
+  {
+   "file": "references/promotion-playbook.md",
+   "bytes": 5258,
+   "kind": "text"
+  },
+  {
+   "file": "references/webinar-formats.md",
+   "bytes": 3680,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/webinar_funnel_scorer.py",
+   "bytes": 7033,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1916,
+   "kind": "text"
+  },
+  {
+   "file": "templates/webinar-plan-template.md",
+   "bytes": 2779,
+   "kind": "text"
+  }
+ ]
+}

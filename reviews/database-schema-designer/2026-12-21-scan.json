@@ -1,0 +1,55 @@
+{
+ "folder": "skills/database-schema-designer",
+ "content_sha256": "25fbb9850468c1b7c01dec1673fc532199697446f964dc33b89866f1ec3931b7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 223,
+   "detail": "npx runs a package from the registry: npx prisma-erd-generator",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 224,
+   "detail": "npx runs a package from the registry: # or: npx @dbml/cli prisma2dbml -i schema.prisma | npx dbml-to-mermaid",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7778,
+   "kind": "text"
+  },
+  {
+   "file": "references/full-schema-examples.md",
+   "bytes": 13494,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1894,
+   "kind": "text"
+  }
+ ]
+}

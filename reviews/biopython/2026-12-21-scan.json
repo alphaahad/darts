@@ -1,0 +1,121 @@
+{
+ "folder": "skills/biopython",
+ "content_sha256": "571bbc97ae9ce64dc2f7854178f44410f93ef26023be84bf877449c0fb1d3677",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "biopython.org": [
+   "SKILL.md:444",
+   "SKILL.md:445",
+   "SKILL.md:446",
+   "references/review.md:33",
+   "references/review.md:47"
+  ],
+  "blast.ncbi.nlm.nih.gov": [
+   "references/blast.md:11",
+   "references/review.md:40",
+   "references/review.md:45",
+   "references/review.md:46"
+  ],
+  "eutils.ncbi.nlm.nih.gov": [
+   "references/review.md:12"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:21",
+   "SKILL.md:27",
+   "SKILL.md:447",
+   "SKILL.md:448"
+  ],
+  "ncbiinsights.ncbi.nlm.nih.gov": [
+   "references/review.md:35"
+  ],
+  "pypi.org": [
+   "SKILL.md:437",
+   "references/advanced.md:319"
+  ],
+  "www.drive5.com": [
+   "references/review.md:71"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "SKILL.md:75",
+   "references/databases.md:26",
+   "references/review.md:36"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 63,
+   "detail": "package install (check pinning): uv pip install \"biopython==1.88\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 814,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17175,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced.md",
+   "bytes": 16711,
+   "kind": "text"
+  },
+  {
+   "file": "references/alignment.md",
+   "bytes": 10336,
+   "kind": "text"
+  },
+  {
+   "file": "references/blast.md",
+   "bytes": 14546,
+   "kind": "text"
+  },
+  {
+   "file": "references/databases.md",
+   "bytes": 14315,
+   "kind": "text"
+  },
+  {
+   "file": "references/phylogenetics.md",
+   "bytes": 15759,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6409,
+   "kind": "text"
+  },
+  {
+   "file": "references/sequence_io.md",
+   "bytes": 8512,
+   "kind": "text"
+  },
+  {
+   "file": "references/structure.md",
+   "bytes": 13986,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2328,
+   "kind": "text"
+  }
+ ]
+}

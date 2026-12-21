@@ -1,0 +1,33 @@
+{
+ "folder": "skills/medication-schedule-builder",
+ "content_sha256": "ba129d691c932cc186cf87452195aa17d1a1fa128496ce3798f323d658fc5079",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7504,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

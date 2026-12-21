@@ -1,0 +1,44 @@
+{
+ "folder": "skills/process-doc",
+ "content_sha256": "8fe88c9b15a461f4c21220c54cd684339b9f0def471b7f540ba913b541ecf40f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1158,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3186,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2051,
+   "kind": "text"
+  }
+ ]
+}

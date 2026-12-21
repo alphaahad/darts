@@ -36,3 +36,7 @@ None - copied verbatim (`modified: false`).
 ## Notes
 
 Agent-permission auditing skill; pure instructions. One soft scan hit (R13 credential-path at SKILL.md:29) is a false positive: the line names `.env` as an example of a dangerous read-secrets + network combination to guard against, not an instruction to read credentials. The only domain is the author's browser-link, never contacted by the agent.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

@@ -1,0 +1,72 @@
+{
+ "folder": "skills/arbor",
+ "content_sha256": "73a35ba478919200dcd16a0449e35023d61119a0a63344c6d1c53d178d48f0ca",
+ "files": 9,
+ "code_files": 1,
+ "code_lines": 607,
+ "suggested_min_class": "C",
+ "domains": {
+  "arxiv.org": [
+   "references/htr-methodology.md:5"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "references/arbor-upstream.md:9",
+   "references/arbor-upstream.md:28",
+   "references/arbor-upstream.md:33"
+  ],
+  "pypi.org": [
+   "references/arbor-upstream.md:8"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 760,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16375,
+   "kind": "text"
+  },
+  {
+   "file": "references/arbor-upstream.md",
+   "bytes": 5860,
+   "kind": "text"
+  },
+  {
+   "file": "references/executor-brief.md",
+   "bytes": 3224,
+   "kind": "text"
+  },
+  {
+   "file": "references/htr-methodology.md",
+   "bytes": 11061,
+   "kind": "text"
+  },
+  {
+   "file": "references/report-template.md",
+   "bytes": 1816,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/tree.py",
+   "bytes": 24457,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2137,
+   "kind": "text"
+  }
+ ]
+}

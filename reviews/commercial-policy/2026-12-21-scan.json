@@ -1,0 +1,119 @@
+{
+ "folder": "skills/commercial-policy",
+ "content_sha256": "0485039f44f3c59dab34eaa2a7520eb2230aaa62f18f5e69898f251212afd9ba",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 925,
+ "suggested_min_class": "C",
+ "domains": {
+  "bridgegroupinc.com": [
+   "references/discount_governance_canon.md:86"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "key.com": [
+   "references/discount_governance_canon.md:73"
+  ],
+  "mitsloan.mit.edu": [
+   "references/policy_anti_patterns.md:138",
+   "references/policy_design_canon.md:65"
+  ],
+  "openviewpartners.com": [
+   "references/discount_governance_canon.md:18",
+   "references/policy_anti_patterns.md:136"
+  ],
+  "tomtunguz.com": [
+   "references/discount_governance_canon.md:46",
+   "references/policy_anti_patterns.md:137"
+  ],
+  "winningbydesign.com": [
+   "references/policy_anti_patterns.md:140",
+   "references/policy_design_canon.md:34"
+  ],
+  "www.bain.com": [
+   "references/policy_anti_patterns.md:143",
+   "references/policy_design_canon.md:91"
+  ],
+  "www.bvp.com": [
+   "references/discount_governance_canon.md:60"
+  ],
+  "www.forentrepreneurs.com": [
+   "references/discount_governance_canon.md:32"
+  ],
+  "www.forrester.com": [
+   "references/discount_governance_canon.md:116",
+   "references/policy_anti_patterns.md:141",
+   "references/policy_design_canon.md:51"
+  ],
+  "www.mckinsey.com": [
+   "references/policy_design_canon.md:78"
+  ],
+  "www.revopscoop.com": [
+   "references/discount_governance_canon.md:100",
+   "references/policy_anti_patterns.md:142"
+  ],
+  "www.saastr.com": [
+   "references/policy_anti_patterns.md:139",
+   "references/policy_design_canon.md:21"
+  ],
+  "www.salesforce.com": [
+   "references/policy_design_canon.md:105"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14072,
+   "kind": "text"
+  },
+  {
+   "file": "assets/policy_design_template.md",
+   "bytes": 6932,
+   "kind": "text"
+  },
+  {
+   "file": "references/discount_governance_canon.md",
+   "bytes": 8377,
+   "kind": "text"
+  },
+  {
+   "file": "references/policy_anti_patterns.md",
+   "bytes": 10909,
+   "kind": "text"
+  },
+  {
+   "file": "references/policy_design_canon.md",
+   "bytes": 7726,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/discount_matrix_builder.py",
+   "bytes": 14474,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/exception_router.py",
+   "bytes": 10666,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/policy_linter.py",
+   "bytes": 17839,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1935,
+   "kind": "text"
+  }
+ ]
+}

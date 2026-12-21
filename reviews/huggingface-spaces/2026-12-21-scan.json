@@ -1,0 +1,368 @@
+{
+ "folder": "skills/huggingface-spaces",
+ "content_sha256": "4ef2a2da60534e162abc4204f482a624500af0f44de90293f7ac4d7ec3cc9a09",
+ "files": 18,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "download.blender.org": [
+   "references/3d-models.md:196",
+   "references/3d-outputs.md:75"
+  ],
+  "download.pytorch.org": [
+   "references/3d-models.md:25"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "README.md:9",
+   "SKILL.md:6",
+   "references/3d-cuda-extensions.md:1",
+   "references/3d-cuda-extensions.md:26"
+  ],
+  "huggingface.co": [
+   "README.md:3",
+   "SKILL.md:16",
+   "SKILL.md:26",
+   "SKILL.md:43",
+   "SKILL.md:95"
+  ],
+  "pypi.org": [
+   "references/requirements.md:61"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ],
+  "www.gradio.app": [
+   "references/gradio.md:114"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-14 | Skill files | pin `pip install -U huggingface_hub` in SKILL.md and unpinned runtime pip/git examples in referenc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "package install (check pinning): 1. Check the `hf` CLI is installed: `which hf`. If not, `pip install huggingface_hub==2.7.0`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 27,
+   "detail": "package install (check pinning): pip install huggingface_hub==2.7.0 && \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 31,
+   "detail": "package install (check pinning): Then reference `https://huggingface.co/datasets/<user>/zerogpu-wheels/resolve/main/wheels/<file>.whl` in requirements.txt, or d",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 41,
+   "detail": "package install (check pinning): subprocess.run(shlex.split(\"pip install custom_rasterizer-0.1-cp310-cp310-linux_x86_64.whl\"), check=True)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 51,
+   "detail": "os.system: os.system(\"cd /home/user/app/hy3dpaint/DifferentiableRenderer && bash compile_mesh_painter.sh\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 61,
+   "detail": "package install (check pinning): shlex.split(\"pip install --no-build-isolation ./texture_baker\"),",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 67,
+   "detail": "package install (check pinning): *Inside a one-shot `@spaces.GPU(duration=600)` setup function called at module import* (`trellis-community/TRELLIS`, `dylaneber",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 69,
+   "detail": "os.system: JIT costs: slower cold starts, a burned GPU allocation (second variant), and breakage when the runtime image moves. Prefer wheels; when you do JIT-bu",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 69,
+   "detail": "package install (check pinning): JIT costs: slower cold starts, a burned GPU allocation (second variant), and breakage when the runtime image moves. Prefer whee",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-cuda-extensions.md",
+   "line": 111,
+   "detail": "package install (check pinning): 6. App RUNNING but a feature is missing (e.g. texture button gone) → a startup `pip install`/compile failed silently; read the ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-generation.md",
+   "line": 95,
+   "detail": "package install (check pinning): - Compiling CUDA extensions via `requirements.txt` (no nvcc at build time), or `pip install`-ing PyPI lookalike packages for th",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-gsplat.md",
+   "line": 23,
+   "detail": "package install (check pinning): **Shape B — a real rasterizer (only for server-rendered orbit videos).** If the code uses the upstream Inria API, take the preb",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 16,
+   "detail": "package install (check pinning): There is no usable pip package (`trellis-3d` on PyPI ships only the pure-Python tree without the CUDA extensions or real depend",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 75,
+   "detail": "package install (check pinning): - `pip install --no-build-isolation ./extensions/nvdiffrast` (vendored source), then the mip-splatting `diff-gaussian-rasteriza",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 128,
+   "detail": "package install (check pinning): shlex.split(\"pip install --no-build-isolation git+https://github.com/tatsy/torchmcubes.git@<commit-sha>\"),",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 156,
+   "detail": "os.system: os.system(",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 158,
+   "detail": "package install (check pinning): \"pip install -vv --no-build-isolation ./texture_baker ./uv_unwrapper\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 189,
+   "detail": "package install (check pinning): subprocess.run(shlex.split(\"pip install custom_rasterizer-0.1-cp310-cp310-linux_x86_64.whl\"), check=True)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/3d-models.md",
+   "line": 191,
+   "detail": "os.system: os.system(\"cd /home/user/app/hy3dpaint/DifferentiableRenderer && bash compile_mesh_painter.sh\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/debugging.md",
+   "line": 171,
+   "detail": "SSH keys: - Generate a keypair locally: `ssh-keygen -t ed25519 -f ~/.ssh/hf_dev -N ''` (no passphrase keeps automation simple; user can pick differently if they",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/debugging.md",
+   "line": 172,
+   "detail": "SSH keys: - Add the **public** key (`~/.ssh/hf_dev.pub`) at https://huggingface.co/settings/keys.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/debugging.md",
+   "line": 173,
+   "detail": "SSH keys: - Keep the **private** key (`~/.ssh/hf_dev`) on the machine they'll SSH from.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/debugging.md",
+   "line": 191,
+   "detail": "SSH keys: ssh -i ~/.ssh/hf_dev -o BatchMode=yes -o StrictHostKeyChecking=accept-new \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debugging.md",
+   "line": 199,
+   "detail": "package install (check pinning): It's a normal container at `/home/user/app/`. You can edit files, `pip install`, run repros, call `@spaces.GPU`-decorated funct",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/requirements.md",
+   "line": 58,
+   "detail": "package install (check pinning): Verification after `pip install` or `uv lock --upgrade`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/requirements.md",
+   "line": 70,
+   "detail": "package install (check pinning): This is the **first** thing to reach for when a CUDA-extension package has no upstream wheel matching the ZeroGPU torch / CUDA ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/requirements.md",
+   "line": 108,
+   "detail": "package install (check pinning): | `pytorch3d` | a runtime `pip install git+…pytorch3d.git` inside `@spaces.GPU` | **0.7.9**. Needs `numpy`, `iopath`, `fvcore` ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/requirements.md",
+   "line": 111,
+   "detail": "package install (check pinning): | `torchmcubes` | a runtime `pip install git+…torchmcubes.git` | **0.1.0**. **sm_120 only** (no fatbin for older archs). Works ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 896,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 421,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18343,
+   "kind": "text"
+  },
+  {
+   "file": "references/3d-cuda-extensions.md",
+   "bytes": 9719,
+   "kind": "text"
+  },
+  {
+   "file": "references/3d-generation.md",
+   "bytes": 8858,
+   "kind": "text"
+  },
+  {
+   "file": "references/3d-gsplat.md",
+   "bytes": 7429,
+   "kind": "text"
+  },
+  {
+   "file": "references/3d-models.md",
+   "bytes": 20587,
+   "kind": "text"
+  },
+  {
+   "file": "references/3d-outputs.md",
+   "bytes": 9667,
+   "kind": "text"
+  },
+  {
+   "file": "references/buckets.md",
+   "bytes": 4473,
+   "kind": "text"
+  },
+  {
+   "file": "references/debugging.md",
+   "bytes": 11798,
+   "kind": "text"
+  },
+  {
+   "file": "references/gradio.md",
+   "bytes": 9623,
+   "kind": "text"
+  },
+  {
+   "file": "references/grants.md",
+   "bytes": 3266,
+   "kind": "text"
+  },
+  {
+   "file": "references/inference-providers.md",
+   "bytes": 3970,
+   "kind": "text"
+  },
+  {
+   "file": "references/known-errors.md",
+   "bytes": 14095,
+   "kind": "text"
+  },
+  {
+   "file": "references/requirements.md",
+   "bytes": 11927,
+   "kind": "text"
+  },
+  {
+   "file": "references/zerogpu.md",
+   "bytes": 21750,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2239,
+   "kind": "text"
+  }
+ ]
+}

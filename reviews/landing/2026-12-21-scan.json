@@ -1,0 +1,92 @@
+{
+ "folder": "skills/landing",
+ "content_sha256": "cf91ba30696c0b293bf5b1ffe54f838d73ae565c5f05dbf6faf3c03b5b571696",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 678,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdnjs.cloudflare.com": [
+   "SKILL.md:264",
+   "SKILL.md:265",
+   "scripts/html_validator.py:81",
+   "scripts/html_validator.py:82"
+  ],
+  "developer.mozilla.org": [
+   "references/single_file_html_discipline.md:167"
+  ],
+  "fonts.googleapis.com": [
+   "SKILL.md:263",
+   "scripts/html_validator.py:51"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "greensock.com": [
+   "references/gsap_animation_patterns.md:206"
+  ],
+  "www.w3.org": [
+   "references/brand_system_design.md:146",
+   "references/gsap_animation_patterns.md:218"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/single_file_html_discipline.md",
+   "line": 14,
+   "detail": "package install (check pinning): - `npm install` / build steps",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14896,
+   "kind": "text"
+  },
+  {
+   "file": "references/brand_system_design.md",
+   "bytes": 8559,
+   "kind": "text"
+  },
+  {
+   "file": "references/gsap_animation_patterns.md",
+   "bytes": 9872,
+   "kind": "text"
+  },
+  {
+   "file": "references/single_file_html_discipline.md",
+   "bytes": 8707,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/brand_palette_validator.py",
+   "bytes": 9532,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/html_validator.py",
+   "bytes": 12753,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/kebab_slug_generator.py",
+   "bytes": 4032,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1963,
+   "kind": "text"
+  }
+ ]
+}

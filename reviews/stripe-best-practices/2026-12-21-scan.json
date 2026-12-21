@@ -1,0 +1,85 @@
+{
+ "folder": "skills/stripe-best-practices",
+ "content_sha256": "588fe7eb2bd5d31e01e33ad02230c77458b594fd55a9afe59af4311059a5bd62",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dashboard.stripe.com": [
+   "references/payments.md:65",
+   "references/payments.md:83",
+   "references/security.md:72"
+  ],
+  "docs.stripe.com": [
+   "SKILL.md:21",
+   "SKILL.md:35",
+   "SKILL.md:35",
+   "SKILL.md:41",
+   "SKILL.md:57"
+  ],
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ],
+  "stripe.com": [
+   "references/connect.md:110"
+  ],
+  "support.stripe.com": [
+   "references/security.md:70",
+   "references/security.md:76"
+  ],
+  "vercel.com": [
+   "references/security.md:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6934,
+   "kind": "text"
+  },
+  {
+   "file": "references/billing.md",
+   "bytes": 10739,
+   "kind": "text"
+  },
+  {
+   "file": "references/connect.md",
+   "bytes": 14283,
+   "kind": "text"
+  },
+  {
+   "file": "references/payments.md",
+   "bytes": 9378,
+   "kind": "text"
+  },
+  {
+   "file": "references/security.md",
+   "bytes": 10515,
+   "kind": "text"
+  },
+  {
+   "file": "references/tax.md",
+   "bytes": 27389,
+   "kind": "text"
+  },
+  {
+   "file": "references/treasury.md",
+   "bytes": 809,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1832,
+   "kind": "text"
+  }
+ ]
+}

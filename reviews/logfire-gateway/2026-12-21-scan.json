@@ -1,0 +1,39 @@
+{
+ "folder": "skills/logfire-gateway",
+ "content_sha256": "3aff051b1c843b9d5c433e58e440f22b3ff81386ed5d29e8d40afff69f6c4238",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:9",
+   "SKILL.md:15",
+   "SKILL.md:50",
+   "SKILL.md:156"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8635,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2024,
+   "kind": "text"
+  }
+ ]
+}

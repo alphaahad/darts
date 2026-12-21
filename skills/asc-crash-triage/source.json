@@ -1,0 +1,71 @@
+{
+  "id": "asc-crash-triage",
+  "name": "App Store Connect Crash Triage",
+  "description": "Triages TestFlight crashes, beta-tester feedback and performance diagnostics (hangs, disk writes, launches) with the `asc` App Store Connect CLI, resolving app and build IDs correctly and summarising by signature, build, device, OS and timeline.",
+  "categories": {
+    "primary": "engineering/mobile",
+    "also": [
+      "engineering/qa"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/rorkai/app-store-connect-cli-skills",
+    "path": "skills/asc-crash-triage",
+    "commit": "6b09259f4a9dd976fbde810c83c71eec50cf0912",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Rork",
+      "url": "https://github.com/rorkai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Rudrank Riyam",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "20807763408ea8fcc7290253c5f6606d2b348b6b18f4c96b8ff568bbc37c0a2a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.appstoreconnect.apple.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/asc-crash-triage/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/asc-crash-triage/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

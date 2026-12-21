@@ -3,6 +3,8 @@ name: starting-a-new-project
 description: "Use when the workspace is empty, has no code, and the user brings a raw project idea. Normally reached via setting-up-a-project; not for an existing project."
 ---
 
+*Modified by Darts, 2026-12-21: added a fallback to normal file edits when writing-specs or the spec_* tools are unavailable.*
+
 # Starting a new project
 
 The workspace is empty: no code, no decisions. Turn the user's idea into one clear, living product
@@ -84,6 +86,7 @@ binary Success Conditions instead of metrics). Reject vague goals inline: "'Bett
   `title`, `status: "draft"`; replace the scaffold with the chosen template + the sections settled so far.
 - `edit` to add each confirmed section in template order.
 - `spec_update` `status: draft → active` once the user approves the reviewed draft.
+- If writing-specs or the `spec_*` tools are unavailable, write `goal-and-requirements.md` with normal file edits.
 
 ## Next
 

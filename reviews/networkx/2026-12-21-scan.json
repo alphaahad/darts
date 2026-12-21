@@ -1,0 +1,116 @@
+{
+ "folder": "skills/networkx",
+ "content_sha256": "48b3c891d44869ed70178f6e3a0cb2eeb5c00366561a1e93081d5b15d526cc38",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.momepy.org": [
+   "references/review.md:89",
+   "references/review.md:90"
+  ],
+  "docs.scipy.org": [
+   "references/review.md:82"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:461",
+   "references/io.md:1",
+   "source.json:26"
+  ],
+  "networkx.org": [
+   "SKILL.md:458",
+   "SKILL.md:459",
+   "SKILL.md:460",
+   "references/review.md:65",
+   "references/review.md:67"
+  ],
+  "plotly.com": [
+   "references/review.md:87"
+  ],
+  "pyvis.readthedocs.io": [
+   "references/review.md:88"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 286,
+   "detail": "package install (check pinning): # uv pip install \"networkx==3.7\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 287,
+   "detail": "package install (check pinning): # uv pip install \"networkx[default]==3.7\"  # With optional dependencies",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/io.md",
+   "line": 398,
+   "detail": "package install (check pinning): # uv pip install \"geopandas==1.2.1\" \"momepy==1.0.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1099,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16709,
+   "kind": "text"
+  },
+  {
+   "file": "references/algorithms.md",
+   "bytes": 14230,
+   "kind": "text"
+  },
+  {
+   "file": "references/generators.md",
+   "bytes": 10386,
+   "kind": "text"
+  },
+  {
+   "file": "references/graph-basics.md",
+   "bytes": 8111,
+   "kind": "text"
+  },
+  {
+   "file": "references/io.md",
+   "bytes": 16021,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6295,
+   "kind": "text"
+  },
+  {
+   "file": "references/visualization.md",
+   "bytes": 14666,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2306,
+   "kind": "text"
+  }
+ ]
+}

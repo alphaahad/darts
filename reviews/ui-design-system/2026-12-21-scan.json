@@ -1,0 +1,63 @@
+{
+ "folder": "skills/ui-design-system",
+ "content_sha256": "fc4b3568f6d96bb1e9a07642739704241c00aeb73b0c73f9df9975d87dae0969",
+ "files": 9,
+ "code_files": 1,
+ "code_lines": 590,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10993,
+   "kind": "text"
+  },
+  {
+   "file": "assets/design_system_doc_template.md",
+   "bytes": 7086,
+   "kind": "text"
+  },
+  {
+   "file": "references/component-architecture.md",
+   "bytes": 10525,
+   "kind": "text"
+  },
+  {
+   "file": "references/developer-handoff.md",
+   "bytes": 10753,
+   "kind": "text"
+  },
+  {
+   "file": "references/responsive-calculations.md",
+   "bytes": 9156,
+   "kind": "text"
+  },
+  {
+   "file": "references/token-generation.md",
+   "bytes": 8854,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/design_token_generator.py",
+   "bytes": 21172,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1863,
+   "kind": "text"
+  }
+ ]
+}

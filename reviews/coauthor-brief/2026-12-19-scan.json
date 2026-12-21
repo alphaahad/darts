@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\coauthor-brief",
+ "content_sha256": "7a8f32a69ccdc1e81963381ae08ad54b40c3c0f70c6d2f798341e73abd5cf950",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 100,
+   "detail": "package install (check pinning): 2. Restore environment: `Rscript -e 'renv::restore()'` (or `pip install -r requirements.txt` / Stata `do scripts/stata/00_insta",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12347,
+   "kind": "text"
+  }
+ ]
+}

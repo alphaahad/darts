@@ -1,0 +1,173 @@
+{
+ "folder": "skills/primer-design",
+ "content_sha256": "199101849557f5df622e145c1be4331e3353dde11e78910841819931b2120d51",
+ "files": 18,
+ "code_files": 5,
+ "code_lines": 1107,
+ "suggested_min_class": "C",
+ "domains": {
+  "academic.oup.com": [
+   "references/design-workflows.md:70",
+   "references/sources.md:52"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:12",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "libnano.github.io": [
+   "references/sources.md:12",
+   "references/sources.md:15",
+   "references/sources.md:17",
+   "references/thermodynamics.md:26",
+   "references/thermodynamics.md:50"
+  ],
+  "media.neb.com": [
+   "references/thermodynamics.md:81"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/design-workflows.md:98",
+   "references/sources.md:28",
+   "references/specificity.md:70"
+  ],
+  "primer3.org": [
+   "references/sources.md:9",
+   "references/thermodynamics.md:37"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "references/design-workflows.md:136",
+   "references/design-workflows.md:151",
+   "references/design-workflows.md:162",
+   "references/design-workflows.md:163",
+   "references/sources.md:43"
+  ],
+  "pypi.org": [
+   "references/sources.md:19"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/design-workflows.md:61",
+   "references/sources.md:24",
+   "references/sources.md:26",
+   "references/sources.md:30",
+   "references/specificity.md:120"
+  ],
+  "www.neb.com": [
+   "references/design-workflows.md:117",
+   "references/sources.md:55",
+   "references/thermodynamics.md:82"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 73,
+   "detail": "package install (check pinning): uv pip install --python .venv-primer/bin/python -r \"$SKILL_DIR/assets/requirements.txt\"",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/demo-template.fasta",
+   "line": 0,
+   "detail": "unrecognised file type '.fasta'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1037,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16547,
+   "kind": "text"
+  },
+  {
+   "file": "assets/assay-report-template.md",
+   "bytes": 2496,
+   "kind": "text"
+  },
+  {
+   "file": "assets/demo-template.fasta",
+   "bytes": 586,
+   "kind": "other"
+  },
+  {
+   "file": "assets/qpcr-config.json",
+   "bytes": 252,
+   "kind": "text"
+  },
+  {
+   "file": "assets/requirements.txt",
+   "bytes": 19,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-workflows.md",
+   "bytes": 10747,
+   "kind": "text"
+  },
+  {
+   "file": "references/input-contract.md",
+   "bytes": 12116,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 4626,
+   "kind": "text"
+  },
+  {
+   "file": "references/specificity.md",
+   "bytes": 10740,
+   "kind": "text"
+  },
+  {
+   "file": "references/thermodynamics.md",
+   "bytes": 7291,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 5760,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_specificity.py",
+   "bytes": 20990,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_thermodynamics.py",
+   "bytes": 8878,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/design_primers.py",
+   "bytes": 15938,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/screen_specificity.py",
+   "bytes": 11187,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2398,
+   "kind": "text"
+  }
+ ]
+}

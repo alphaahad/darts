@@ -1,0 +1,87 @@
+{
+ "folder": "skills/using-dbt-for-analytics-engineering",
+ "content_sha256": "2edd1b67a87e9ef3303b7075daab6722cdaf350f518c64daa790ff639515d5e9",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.getdbt.com": [
+   "SKILL.md:86"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "hub.getdbt.com": [
+   "references/managing-packages.md:14",
+   "references/managing-packages.md:16",
+   "references/managing-packages.md:18",
+   "references/managing-packages.md:19",
+   "references/managing-packages.md:21"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7541,
+   "kind": "text"
+  },
+  {
+   "file": "references/debugging-dbt-errors.md",
+   "bytes": 4313,
+   "kind": "text"
+  },
+  {
+   "file": "references/discovering-data.md",
+   "bytes": 6739,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluating-impact-of-a-dbt-model-change.md",
+   "bytes": 3728,
+   "kind": "text"
+  },
+  {
+   "file": "references/managing-packages.md",
+   "bytes": 2502,
+   "kind": "text"
+  },
+  {
+   "file": "references/planning-dbt-models.md",
+   "bytes": 7491,
+   "kind": "text"
+  },
+  {
+   "file": "references/writing-data-tests.md",
+   "bytes": 6574,
+   "kind": "text"
+  },
+  {
+   "file": "references/writing-documentation.md",
+   "bytes": 1112,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/review_run_results.md",
+   "bytes": 1797,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2083,
+   "kind": "text"
+  }
+ ]
+}

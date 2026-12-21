@@ -1,0 +1,142 @@
+{
+ "folder": "skills/stripe-apps",
+ "content_sha256": "11c13ab0ebac47642301b5b8ea91ecff522752c331b9e964c047c899654d4e0f",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dashboard.stripe.com": [
+   "references/publishing.md:61",
+   "references/publishing.md:83",
+   "references/webhooks.md:85",
+   "references/workflow.md:130",
+   "references/workflow.md:150"
+  ],
+  "docs.stripe.com": [
+   "SKILL.md:29",
+   "SKILL.md:29",
+   "SKILL.md:30",
+   "SKILL.md:31",
+   "SKILL.md:31"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "references/feedback.md:1",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "marketplace.stripe.com": [
+   "references/publishing.md:99"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/publishing.md",
+   "line": 18,
+   "detail": "**Don’t skip sandbox testing.** Even if your app looks correct locally with `stripe apps start`, you must install it in a sandbox and verify it works with the a",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/workflow.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 3 | `pnpm install` | Install dependencies |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/workflow.md",
+   "line": 73,
+   "detail": "package install (check pinning): pnpm install",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 826,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7842,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication.md",
+   "bytes": 4851,
+   "kind": "text"
+  },
+  {
+   "file": "references/backend.md",
+   "bytes": 4570,
+   "kind": "text"
+  },
+  {
+   "file": "references/canonical-docs.md",
+   "bytes": 4541,
+   "kind": "text"
+  },
+  {
+   "file": "references/discovery.md",
+   "bytes": 9915,
+   "kind": "text"
+  },
+  {
+   "file": "references/extension-types.md",
+   "bytes": 5364,
+   "kind": "text"
+  },
+  {
+   "file": "references/feedback.md",
+   "bytes": 2324,
+   "kind": "text"
+  },
+  {
+   "file": "references/onboarding-ux.md",
+   "bytes": 2799,
+   "kind": "text"
+  },
+  {
+   "file": "references/publishing.md",
+   "bytes": 5958,
+   "kind": "text"
+  },
+  {
+   "file": "references/script-extensions.md",
+   "bytes": 7588,
+   "kind": "text"
+  },
+  {
+   "file": "references/ui-extensions.md",
+   "bytes": 21359,
+   "kind": "text"
+  },
+  {
+   "file": "references/webhooks.md",
+   "bytes": 3581,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow.md",
+   "bytes": 8647,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2223,
+   "kind": "text"
+  }
+ ]
+}

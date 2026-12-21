@@ -1,7 +1,7 @@
 {
   "id": "hf-cloud-aws-context-discovery",
   "name": "AWS Context Discovery",
-  "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work \u2014 deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the r...",
+  "description": "Discover the user's local AWS context (active profile, region, account ID, caller identity) at the start of any AWS task. Use this skill before any other AWS work — deploying to SageMaker, creating resources, calling AWS APIs, or anything that touches an AWS account. Use it especially when the user has not specified a region or profile explicitly, when they say things like \"use my AWS account\", \"deploy to AWS\", \"use my profile\", or when about to make any AWS CLI or SDK call. Never guess the r...",
   "categories": {
     "primary": "engineering/devops",
     "audience": [
@@ -73,7 +73,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/hf-cloud-aws-context-discovery/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/hf-cloud-aws-context-discovery/2026-12-14-checklist.md",
     "approved": "2026-12-14",

@@ -1,0 +1,39 @@
+{
+ "folder": "skills/named-persona-adversarial-review",
+ "content_sha256": "4c90a2e9870800901dc6b2c213614849854c55ac2f1fdb26f339879c6b1e2199",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:162",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10923,
+   "kind": "text"
+  },
+  {
+   "file": "references/persona_principles.md",
+   "bytes": 5575,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2001,
+   "kind": "text"
+  }
+ ]
+}

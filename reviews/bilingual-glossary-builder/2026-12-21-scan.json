@@ -1,0 +1,33 @@
+{
+ "folder": "skills/bilingual-glossary-builder",
+ "content_sha256": "dc55b53f8998e8c7adaee9a8e9f50e680da45ec34ee7d6dbd1a8c7a48f2edae4",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5990,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1944,
+   "kind": "text"
+  }
+ ]
+}

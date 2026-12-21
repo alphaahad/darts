@@ -1,0 +1,363 @@
+{
+ "folder": "skills/citation-management",
+ "content_sha256": "778472767a2096d673a60ed8661bfe4b4e04358f28e5d17866e8f34edfdfd9cc",
+ "files": 25,
+ "code_files": 8,
+ "code_lines": 3382,
+ "suggested_min_class": "C",
+ "domains": {
+  "alphafold.ebi.ac.uk": [
+   "assets/bibtex_template.bib:188",
+   "references/bibtex_formatting.md:885",
+   "references/metadata_extraction.md:541"
+  ],
+  "api.crossref.org": [
+   "SKILL.md:281",
+   "references/api_contracts.md:13",
+   "references/metadata_extraction.md:121",
+   "references/metadata_extraction.md:133",
+   "scripts/extract_metadata.py:132"
+  ],
+  "api.datacite.org": [
+   "SKILL.md:284",
+   "references/api_contracts.md:14",
+   "references/metadata_extraction.md:338",
+   "references/metadata_extraction.md:344",
+   "scripts/validate_citations.py:232"
+  ],
+  "api.openalex.org": [
+   "references/api_contracts.md:9",
+   "scripts/search_openalex.py:33"
+  ],
+  "arxiv.org": [
+   "SKILL.md:283",
+   "references/citation_validation.md:299",
+   "references/metadata_extraction.md:299",
+   "references/metadata_extraction.md:305",
+   "references/metadata_extraction.md:640"
+  ],
+  "community.crossref.org": [
+   "references/api_contracts.md:51",
+   "references/metadata_extraction.md:127"
+  ],
+  "docs.openalex.org": [
+   "SKILL.md:280"
+  ],
+  "doi.org": [
+   "SKILL.md:288",
+   "assets/citation_checklist.md:28",
+   "assets/citation_checklist.md:147",
+   "references/api_contracts.md:15",
+   "references/bibtex_formatting.md:589"
+  ],
+  "dx.doi.org": [
+   "references/metadata_extraction.md:632",
+   "scripts/format_bibtex.py:84",
+   "scripts/format_bibtex.py:85"
+  ],
+  "eutils.ncbi.nlm.nih.gov": [
+   "references/api_contracts.md:10",
+   "references/metadata_extraction.md:196",
+   "references/metadata_extraction.md:207",
+   "references/pubmed_search.md:348",
+   "references/pubmed_search.md:383"
+  ],
+  "example.com": [
+   "references/bibtex_formatting.md:390"
+  ],
+  "export.arxiv.org": [
+   "references/api_contracts.md:17",
+   "references/metadata_extraction.md:283",
+   "references/metadata_extraction.md:291",
+   "scripts/extract_metadata.py:268"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:27",
+   "references/api_contracts.md:51",
+   "references/bibtex_formatting.md:317",
+   "scripts/search_google_scholar.py:2"
+  ],
+  "help.openalex.org": [
+   "SKILL.md:317",
+   "references/api_contracts.md:48",
+   "references/api_contracts.md:48",
+   "references/api_contracts.md:48"
+  ],
+  "info.arxiv.org": [
+   "references/api_contracts.md:53",
+   "references/api_contracts.md:53"
+  ],
+  "meshb.nlm.nih.gov": [
+   "SKILL.md:287",
+   "references/pubmed_search.md:58",
+   "references/search_strategies.md:37"
+  ],
+  "ncbiinsights.ncbi.nlm.nih.gov": [
+   "references/api_contracts.md:49",
+   "references/pubmed_search.md:369"
+  ],
+  "openalex.org": [
+   "SKILL.md:274"
+  ],
+  "pandas.pydata.org": [
+   "assets/bibtex_template.bib:202"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/api_contracts.md:12",
+   "references/api_contracts.md:50",
+   "references/metadata_extraction.md:360",
+   "references/metadata_extraction.md:366",
+   "scripts/extract_metadata.py:509"
+  ],
+  "proceedings.neurips.cc": [
+   "assets/bibtex_template.bib:88"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "SKILL.md:276",
+   "SKILL.md:277",
+   "assets/bibtex_template.bib:215",
+   "references/metadata_extraction.md:636",
+   "references/pubmed_search.md:261"
+  ],
+  "pyzotero.readthedocs.io": [
+   "references/api_contracts.md:55",
+   "references/core_workflow.md:564"
+  ],
+  "scholar.google.com": [
+   "SKILL.md:275",
+   "references/api_contracts.md:54",
+   "references/google_scholar_search.md:727",
+   "references/search_strategies.md:10"
+  ],
+  "scholarly.readthedocs.io": [
+   "references/api_contracts.md:54",
+   "references/google_scholar_search.md:727"
+  ],
+  "support.datacite.org": [
+   "references/api_contracts.md:52",
+   "references/api_contracts.md:52",
+   "references/metadata_extraction.md:355"
+  ],
+  "www.bibtex.org": [
+   "SKILL.md:289",
+   "SKILL.md:292"
+  ],
+  "www.crossref.org": [
+   "assets/citation_checklist.md:252",
+   "references/api_contracts.md:51"
+  ],
+  "www.example.com": [
+   "references/bibtex_formatting.md:600"
+  ],
+  "www.nature.com": [
+   "references/citation_validation.md:298",
+   "references/core_workflow.md:118",
+   "references/metadata_extraction.md:618",
+   "references/metadata_extraction.md:633",
+   "references/script_reference.md:142"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "SKILL.md:282",
+   "references/api_contracts.md:49",
+   "references/metadata_extraction.md:637",
+   "references/pubmed_search.md:362",
+   "references/pubmed_search.md:499"
+  ],
+  "www.nlm.nih.gov": [
+   "references/api_contracts.md:49"
+  ],
+  "www.overleaf.com": [
+   "SKILL.md:293"
+  ],
+  "www.w3.org": [
+   "scripts/extract_metadata.py:285"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 300,
+   "detail": "package install (check pinning): uv pip install \"requests==2.34.2\"  # HTTP access to CrossRef, PubMed, OpenAlex, arXiv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 310,
+   "detail": "package install (check pinning): uv pip install \"scholarly==1.7.11\"  # only for search_google_scholar.py",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/metadata_extraction.md",
+   "line": 302,
+   "detail": "HTML comment addressed to the reader/agent: Additional authors omitted in this schematic, never omit them in a citation.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/search_google_scholar.py",
+   "line": 8,
+   "detail": "package install (check pinning): Install with: uv pip install \"scholarly==1.7.11\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/search_google_scholar.py",
+   "line": 32,
+   "detail": "package install (check pinning): print('Warning: scholarly library not installed. Install with: uv pip install \"scholarly==1.7.11\"', file=sys.stderr)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/search_google_scholar.py",
+   "line": 45,
+   "detail": "package install (check pinning): raise ImportError('scholarly library required. Install with: uv pip install \"scholarly==1.7.11\"')",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/search_google_scholar.py",
+   "line": 225,
+   "detail": "package install (check pinning): print('Install with: uv pip install \"scholarly==1.7.11\"', file=sys.stderr)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 927,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16330,
+   "kind": "text"
+  },
+  {
+   "file": "assets/bibtex_template.bib",
+   "bytes": 9570,
+   "kind": "text"
+  },
+  {
+   "file": "assets/citation_checklist.md",
+   "bytes": 10819,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_contracts.md",
+   "bytes": 6767,
+   "kind": "text"
+  },
+  {
+   "file": "references/best_practices.md",
+   "bytes": 2814,
+   "kind": "text"
+  },
+  {
+   "file": "references/bibtex_formatting.md",
+   "bytes": 20302,
+   "kind": "text"
+  },
+  {
+   "file": "references/citation_validation.md",
+   "bytes": 19828,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_workflow.md",
+   "bytes": 21550,
+   "kind": "text"
+  },
+  {
+   "file": "references/example_workflows.md",
+   "bytes": 3508,
+   "kind": "text"
+  },
+  {
+   "file": "references/google_scholar_search.md",
+   "bytes": 18720,
+   "kind": "text"
+  },
+  {
+   "file": "references/metadata_extraction.md",
+   "bytes": 22312,
+   "kind": "text"
+  },
+  {
+   "file": "references/pubmed_search.md",
+   "bytes": 20088,
+   "kind": "text"
+  },
+  {
+   "file": "references/script_reference.md",
+   "bytes": 7790,
+   "kind": "text"
+  },
+  {
+   "file": "references/search_strategies.md",
+   "bytes": 2800,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 11243,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/doi_to_bibtex.py",
+   "bytes": 6995,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/extract_metadata.py",
+   "bytes": 30394,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/format_bibtex.py",
+   "bytes": 11431,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/search_google_scholar.py",
+   "bytes": 9308,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/search_openalex.py",
+   "bytes": 12380,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/search_pubmed.py",
+   "bytes": 15346,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_citations.py",
+   "bytes": 29074,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2685,
+   "kind": "text"
+  }
+ ]
+}

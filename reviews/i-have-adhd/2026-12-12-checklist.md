@@ -14,3 +14,7 @@ Decide: none.
 ## Limits of this review
 - No agent-behaviour tests (SAFETY.md section 10: three realistic and two adversarial prompts through an AI agent) were run.
 - `content_sha256` is the hash of the upstream folder at the pinned commit (for modified skills it is not the hash of the files served here).
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

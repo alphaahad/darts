@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\file-operations",
+ "content_sha256": "349db10cb85a6bb42364eff88f7a3f2e3fbeeff0eaba58f6464d94c884c31c36",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:63"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 9663,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2701,
+   "kind": "text"
+  }
+ ]
+}

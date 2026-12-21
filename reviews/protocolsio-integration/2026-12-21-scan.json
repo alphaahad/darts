@@ -1,0 +1,198 @@
+{
+ "folder": "skills/protocolsio-integration",
+ "content_sha256": "043b3de65c9caf479644ff04e7f7ccc442f7a9e59d06d44e644ce9908929710a",
+ "files": 18,
+ "code_files": 7,
+ "code_lines": 2551,
+ "suggested_min_class": "C",
+ "domains": {
+  "apidoc.protocols.io": [
+   "references/additional_features.md:178",
+   "references/authentication.md:5",
+   "references/authentication.md:131",
+   "references/discussions.md:4",
+   "references/discussions.md:188"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:24",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "json-schema.org": [
+   "assets/protocol-snapshot.schema.json:2"
+  ],
+  "protocols.io": [
+   "scripts/plan_write_request.py:571",
+   "scripts/protocols_read.py:305"
+  ],
+  "scientific-agent-skills.local": [
+   "assets/protocol-snapshot.schema.json:3"
+  ],
+  "tenant.protocols.io": [
+   "references/workspaces.md:161",
+   "references/workspaces.md:170",
+   "scripts/protocols_read.py:180",
+   "scripts/validate_auth_config.py:46"
+  ],
+  "www.protocols.io": [
+   "SKILL.md:97",
+   "SKILL.md:160",
+   "SKILL.md:236",
+   "references/additional_features.md:90",
+   "references/additional_features.md:176"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 11,
+   "detail": ".env file: load .env files or execute mutations.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": ".env file: for `.env` files, traverse parent directories, or accept a token/secret in a",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication.md",
+   "line": 38,
+   "detail": ".env file: - load or search for `.env` files;",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication.md",
+   "line": 43,
+   "detail": "browser or OS credential store: Configure secrets through the execution host's credential manager. Validate",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication.md",
+   "line": 51,
+   "detail": ".env file: no network access, and never loads `.env`.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/_common.py",
+   "line": 3,
+   "detail": ".env file: The helpers use only the Python standard library. They never load ``.env``",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_auth_config.py",
+   "line": 36,
+   "detail": ".env file: \"access, .env loading, or secret output.\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1063,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13034,
+   "kind": "text"
+  },
+  {
+   "file": "assets/protocol-snapshot.schema.json",
+   "bytes": 4508,
+   "kind": "text"
+  },
+  {
+   "file": "references/additional_features.md",
+   "bytes": 10231,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication.md",
+   "bytes": 6702,
+   "kind": "text"
+  },
+  {
+   "file": "references/discussions.md",
+   "bytes": 6754,
+   "kind": "text"
+  },
+  {
+   "file": "references/file_manager.md",
+   "bytes": 10727,
+   "kind": "text"
+  },
+  {
+   "file": "references/protocols_api.md",
+   "bytes": 11851,
+   "kind": "text"
+  },
+  {
+   "file": "references/workspaces.md",
+   "bytes": 8470,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 77,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 20899,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pagination_helper.py",
+   "bytes": 7913,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_write_request.py",
+   "bytes": 24257,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/protocols_read.py",
+   "bytes": 16439,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_auth_config.py",
+   "bytes": 3657,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_protocol_json.py",
+   "bytes": 12740,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2351,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "writing-hive-skills",
+  "name": "Writing Hive Skills",
+  "description": "Guides authoring a new Agent Skill for a Hive agent: where skills live, using the write_skill tool with queen, colony or global scope, folder layout, frontmatter rules, writing a good description, progressive disclosure, scripts, validation with the Hive CLI, and registering framework defaults. Creates skills only with the user's agreement.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/aden-hive/hive",
+    "path": "core/framework/skills/_default_skills/writing-hive-skills",
+    "commit": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Aden",
+      "url": "https://github.com/aden-hive",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2024 Aden",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "66eee60376bbfc674f12774cc1e211ffd7d10369b818ed5236dc7134a0884180",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "working-folder",
+        "Hive skill folders via the Hive write_skill tool, after user confirmation"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/writing-hive-skills/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/writing-hive-skills/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

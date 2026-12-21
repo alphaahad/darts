@@ -44,6 +44,8 @@ related_skills:
   - image-generation
 ---
 
+*Modified by Darts, 2026-12-21: removed the promotional footer line.*
+
 # Infographic Skill
 
 ## Overview
@@ -416,6 +418,3 @@ I'll provide:
 - Specifications need designer implementation
 - Complex custom illustrations need artists
 
----
-
-*Built by the Claude Office Skills community. Contributions welcome!*

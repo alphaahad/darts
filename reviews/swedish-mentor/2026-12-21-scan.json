@@ -1,0 +1,60 @@
+{
+ "folder": "skills/swedish-mentor",
+ "content_sha256": "60397eeab16114b39df2a1fe3c564a688ee7cee1d855fabe983508f8bcf275ae",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "sverigesradio.se": [
+   "references/swedish-resources.md:12",
+   "references/swedish-resources.md:13",
+   "references/swedish-resources.md:14"
+  ],
+  "urplay.se": [
+   "references/swedish-resources.md:23"
+  ],
+  "www.coe.int": [
+   "references/swedish-resources.md:29"
+  ],
+  "www.skolverket.se": [
+   "references/swedish-resources.md:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 833,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11275,
+   "kind": "text"
+  },
+  {
+   "file": "references/swedish-resources.md",
+   "bytes": 4123,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1890,
+   "kind": "text"
+  }
+ ]
+}

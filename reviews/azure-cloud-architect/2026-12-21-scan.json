@@ -1,0 +1,66 @@
+{
+ "folder": "skills/azure-cloud-architect",
+ "content_sha256": "f9e62bfb1ed80c83067e370cc8c39c7a2f4c9b39fc6c42d98741327b05812198",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 1859,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "token.actions.githubusercontent.com": [
+   "references/best_practices.md:135"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14149,
+   "kind": "text"
+  },
+  {
+   "file": "references/architecture_patterns.md",
+   "bytes": 18324,
+   "kind": "text"
+  },
+  {
+   "file": "references/best_practices.md",
+   "bytes": 12594,
+   "kind": "text"
+  },
+  {
+   "file": "references/service_selection.md",
+   "bytes": 11369,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/architecture_designer.py",
+   "bytes": 22558,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/bicep_generator.py",
+   "bytes": 24438,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cost_optimizer.py",
+   "bytes": 21695,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2020,
+   "kind": "text"
+  }
+ ]
+}

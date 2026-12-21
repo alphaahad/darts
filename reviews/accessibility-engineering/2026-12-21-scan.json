@@ -1,0 +1,84 @@
+{
+ "folder": "skills/accessibility-engineering",
+ "content_sha256": "2cccd511a5b386d9c53b35b63f5ac30befea8b65c9ae6eb80f547e505a2b1e2b",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 237,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/shared/accessibility-checklist.md:1",
+   "scripts/audit-a11y.sh:3",
+   "source.json:24"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "package install (check pinning): **Prerequisite tools.** The audit uses `@axe-core/cli@4.13.0` and `pa11y@9.1.1` (with the browser and driver they use), already",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/shared/accessibility-checklist.md",
+   "line": 68,
+   "detail": "HTML comment addressed to the reader/agent: NEVER use div/span as buttons",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/audit-a11y.sh",
+   "line": 21,
+   "detail": "recursive delete: trap 'rm -rf \"$TEMP_DIR\"' EXIT",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "source.json",
+   "line": 56,
+   "detail": ".env file: \"~/.browser-driver-manager/.env\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2347,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9468,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/accessibility-checklist.md",
+   "bytes": 5938,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/audit-a11y.sh",
+   "bytes": 8622,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2552,
+   "kind": "text"
+  }
+ ]
+}

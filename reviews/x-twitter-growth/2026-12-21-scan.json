@@ -1,0 +1,68 @@
+{
+ "folder": "skills/x-twitter-growth",
+ "content_sha256": "053c7f185a484e2dee3a896b2265c826b5b366211405ef0b7e517f2fb3c39853",
+ "files": 10,
+ "code_files": 5,
+ "code_lines": 1288,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".gitignore",
+   "bytes": 15,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8824,
+   "kind": "text"
+  },
+  {
+   "file": "references/algorithm-signals.md",
+   "bytes": 2894,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/competitor_analyzer.py",
+   "bytes": 8556,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/content_planner.py",
+   "bytes": 7584,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/growth_tracker.py",
+   "bytes": 10171,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/profile_auditor.py",
+   "bytes": 11815,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tweet_composer.py",
+   "bytes": 10739,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1924,
+   "kind": "text"
+  }
+ ]
+}

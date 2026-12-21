@@ -1,0 +1,88 @@
+{
+ "folder": "skills/senior-pm",
+ "content_sha256": "5c6546b28f26e50ca0ffbe017c1814a3cfbddf47bf07d41dc115528d974fe409",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 2358,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16486,
+   "kind": "text"
+  },
+  {
+   "file": "assets/executive_report_template.md",
+   "bytes": 10815,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 4682,
+   "kind": "text"
+  },
+  {
+   "file": "assets/project_charter_template.md",
+   "bytes": 11154,
+   "kind": "text"
+  },
+  {
+   "file": "assets/raci_matrix_template.md",
+   "bytes": 11767,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_project_data.json",
+   "bytes": 14124,
+   "kind": "text"
+  },
+  {
+   "file": "references/portfolio-kpis.md",
+   "bytes": 1310,
+   "kind": "text"
+  },
+  {
+   "file": "references/portfolio-prioritization-models.md",
+   "bytes": 21807,
+   "kind": "text"
+  },
+  {
+   "file": "references/risk-management-framework.md",
+   "bytes": 17532,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/project_health_dashboard.py",
+   "bytes": 34128,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/resource_capacity_planner.py",
+   "bytes": 35313,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/risk_matrix_analyzer.py",
+   "bytes": 28035,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1910,
+   "kind": "text"
+  }
+ ]
+}

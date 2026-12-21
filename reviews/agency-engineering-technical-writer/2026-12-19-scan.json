@@ -1,0 +1,70 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\agency-engineering-technical-writer",
+ "content_sha256": "85d60dc3241ee1f968a42c68a5bdc5353b11a9dcbb446c4679fda7ada65a90f2",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "app.example.com": [
+   "SKILL.md:135"
+  ],
+  "badge.fury.io": [
+   "SKILL.md:59",
+   "SKILL.md:59"
+  ],
+  "docs.example.com": [
+   "SKILL.md:139",
+   "SKILL.md:142"
+  ],
+  "docs.yourproject.com": [
+   "SKILL.md:112",
+   "SKILL.md:264"
+  ],
+  "github.com": [
+   "SKILL.md:120",
+   "SKILL.md:271",
+   "SKILL.md:301"
+  ],
+  "img.shields.io": [
+   "SKILL.md:60"
+  ],
+  "opensource.org": [
+   "SKILL.md:60"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 71,
+   "detail": "package install (check pinning): npm install your-package",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 88,
+   "detail": "package install (check pinning): npm install your-package",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 90,
+   "detail": "package install (check pinning): yarn add your-package",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 14137,
+   "kind": "text"
+  }
+ ]
+}

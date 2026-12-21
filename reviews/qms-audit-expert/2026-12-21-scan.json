@@ -1,0 +1,53 @@
+{
+ "folder": "skills/qms-audit-expert",
+ "content_sha256": "1718e714ffdc5d579f61955555fbdd54d0ffdfd5e36c8ce0d5a21ab3fb5fac54",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 420,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10154,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso13485-audit-guide.md",
+   "bytes": 11324,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso13485_audit_playbook.md",
+   "bytes": 10345,
+   "kind": "text"
+  },
+  {
+   "file": "references/nonconformity-classification.md",
+   "bytes": 7115,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/audit_schedule_optimizer.py",
+   "bytes": 14139,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1902,
+   "kind": "text"
+  }
+ ]
+}

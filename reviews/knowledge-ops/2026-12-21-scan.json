@@ -1,0 +1,73 @@
+{
+ "folder": "skills/knowledge-ops",
+ "content_sha256": "16147219081a27a4d803a1d96d1d8e42d5c437736a9e4056d01b0ea589e9b4cc",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 1489,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15878,
+   "kind": "text"
+  },
+  {
+   "file": "assets/runbook_template.md",
+   "bytes": 5896,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sop_template.md",
+   "bytes": 4776,
+   "kind": "text"
+  },
+  {
+   "file": "references/5w2h_sop_canon.md",
+   "bytes": 6071,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_hygiene_anti_patterns.md",
+   "bytes": 9892,
+   "kind": "text"
+  },
+  {
+   "file": "references/runbook_canon.md",
+   "bytes": 6805,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/kb_ingester.py",
+   "bytes": 19905,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/runbook_validator.py",
+   "bytes": 16993,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sop_generator.py",
+   "bytes": 17565,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1930,
+   "kind": "text"
+  }
+ ]
+}

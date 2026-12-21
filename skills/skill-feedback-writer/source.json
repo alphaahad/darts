@@ -1,7 +1,7 @@
 {
   "id": "skill-feedback-writer",
   "name": "Skill Feedback Writer",
-  "description": "Evaluates whether another skill's output was good enough for the task and returns structured JSON feedback with a risk summary, comment evaluation, the skill to improve, a score and the missing instruction.",
+  "description": "A demo-specific evaluator for the pr-comment-evaluator and diff-risk-explainer skills: judges whether their output was good enough for the task and returns structured JSON feedback with a risk summary, comment evaluation, the skill to improve, a score and the missing instruction.",
   "categories": {
     "primary": "engineering/ml-ai",
     "also": [

@@ -1,0 +1,377 @@
+{
+ "folder": "skills/train-sentence-transformers",
+ "content_sha256": "bd0b33f5161b267aa7b74b7c393d47c15c0e4c631066551c6f217cc7b1493956",
+ "files": 34,
+ "code_files": 14,
+ "code_lines": 3597,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/hf_jobs_execution.md:1",
+   "scripts/mine_hard_negatives.py:9",
+   "scripts/train_cross_encoder_distillation_example.py:11"
+  ],
+  "hf.co": [
+   "CHANGES.md:13"
+  ],
+  "huggingface.co": [
+   "references/base_model_selection.md:31",
+   "references/hardware_guide.md:82",
+   "references/hf_jobs_execution.md:41",
+   "references/hf_jobs_execution.md:57",
+   "references/model_architectures.md:119"
+  ],
+  "sbert.net": [
+   "references/hardware_guide.md:47"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 13,
+   "detail": "download piped to shell: | 2026-12-14 | Skill files | replace `curl -LsSf https://hf.co/cli/install.sh | bash -s` in references/hf_jobs_execution.md (R11) | SAF",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 106,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]>=5.0\"        # add [train,image] / [audio] / [video] for [SentenceTransformer] multim",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 108,
+   "detail": "package install (check pinning): pip install trackio                                    # optional tracker (or wandb / tensorboard / mlflow)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/base_model_selection.md",
+   "line": 79,
+   "detail": "package install (check pinning): - **`hf datasets sql` requires DuckDB** (`pip install duckdb`). Without it, fall back to `python -c \"from datasets import load_",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/hf_jobs_execution.md",
+   "line": 1,
+   "detail": "download piped to shell: > Modified by Skilling, 2026-12-14: Replace curl|bash CLI install with pinned pip install huggingface_hub==2.7.0 and pin inline PEP 723",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/hf_jobs_execution.md",
+   "line": 1,
+   "detail": "package install (check pinning): > Modified by Skilling, 2026-12-14: Replace curl|bash CLI install with pinned pip install huggingface_hub==2.7.0 and pin inline",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/hf_jobs_execution.md",
+   "line": 11,
+   "detail": "package install (check pinning): - Access to the `hf_jobs()` MCP tool, or the `hf` CLI (`pip install huggingface_hub==2.7.0`).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/model_architectures.md",
+   "line": 141,
+   "detail": "package install (check pinning): Install multimodal extras: `pip install \"sentence-transformers[image]\"` (or `[audio]`, `[video]`).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/training_args.md",
+   "line": 192,
+   "detail": "package install (check pinning): - **W&B** for larger teams or sweep / report features. `pip install wandb && wandb login` (or set `WANDB_API_KEY`).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/training_args.md",
+   "line": 251,
+   "detail": "package install (check pinning): Install a backend: `pip install optuna` (or `ray[tune]`).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 90,
+   "detail": "package install (check pinning): - Trackio: confirm `pip install trackio` succeeded. No login step. Trackio uses your `HF_TOKEN` (set by `hf auth login` or the ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_cross_encoder_distillation_example.py",
+   "line": 35,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_cross_encoder_example.py",
+   "line": 25,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_cross_encoder_listwise_example.py",
+   "line": 37,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_multi_vector_encoder_example.py",
+   "line": 24,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_sentence_transformer_example.py",
+   "line": 24,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_sentence_transformer_matryoshka_example.py",
+   "line": 22,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_sentence_transformer_static_embedding_example.py",
+   "line": 40,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_sentence_transformer_with_lora_example.py",
+   "line": 71,
+   "detail": "package install (check pinning): `pip install bitsandbytes` first. Linux-only for bitsandbytes (Windows: the",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_sparse_encoder_distillation_example.py",
+   "line": 31,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_sparse_encoder_example.py",
+   "line": 24,
+   "detail": "package install (check pinning): pip install \"sentence-transformers[train]==6.3.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1199,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11007,
+   "kind": "text"
+  },
+  {
+   "file": "references/base_model_selection.md",
+   "bytes": 7726,
+   "kind": "text"
+  },
+  {
+   "file": "references/dataset_formats.md",
+   "bytes": 6612,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluators_cross_encoder.md",
+   "bytes": 5718,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluators_multi_vector_encoder.md",
+   "bytes": 7320,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluators_sentence_transformer.md",
+   "bytes": 6137,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluators_sparse_encoder.md",
+   "bytes": 5145,
+   "kind": "text"
+  },
+  {
+   "file": "references/hardware_guide.md",
+   "bytes": 6136,
+   "kind": "text"
+  },
+  {
+   "file": "references/hf_jobs_execution.md",
+   "bytes": 7684,
+   "kind": "text"
+  },
+  {
+   "file": "references/losses_cross_encoder.md",
+   "bytes": 9873,
+   "kind": "text"
+  },
+  {
+   "file": "references/losses_multi_vector_encoder.md",
+   "bytes": 12347,
+   "kind": "text"
+  },
+  {
+   "file": "references/losses_sentence_transformer.md",
+   "bytes": 11226,
+   "kind": "text"
+  },
+  {
+   "file": "references/losses_sparse_encoder.md",
+   "bytes": 5280,
+   "kind": "text"
+  },
+  {
+   "file": "references/model_architectures.md",
+   "bytes": 9354,
+   "kind": "text"
+  },
+  {
+   "file": "references/prompts_and_instructions.md",
+   "bytes": 6700,
+   "kind": "text"
+  },
+  {
+   "file": "references/training_args.md",
+   "bytes": 15657,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 13462,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/mine_hard_negatives.py",
+   "bytes": 8908,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_cross_encoder_distillation_example.py",
+   "bytes": 9954,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_cross_encoder_example.py",
+   "bytes": 9760,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_cross_encoder_listwise_example.py",
+   "bytes": 10977,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_multi_vector_encoder_example.py",
+   "bytes": 9539,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_distillation_example.py",
+   "bytes": 12828,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_example.py",
+   "bytes": 8231,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_make_multilingual_example.py",
+   "bytes": 12431,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_matryoshka_example.py",
+   "bytes": 7807,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_multi_dataset_example.py",
+   "bytes": 10667,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_static_embedding_example.py",
+   "bytes": 11099,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sentence_transformer_with_lora_example.py",
+   "bytes": 11133,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sparse_encoder_distillation_example.py",
+   "bytes": 10206,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_sparse_encoder_example.py",
+   "bytes": 8772,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 3606,
+   "kind": "text"
+  }
+ ]
+}

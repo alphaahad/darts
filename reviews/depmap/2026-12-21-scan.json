@@ -1,0 +1,72 @@
+{
+ "folder": "skills/depmap",
+ "content_sha256": "6501e3761425b78b96eaece7461f2caa3d456b5f4e3464455f323b68a7f20149",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 201,
+ "suggested_min_class": "C",
+ "domains": {
+  "depmap.org": [
+   "SKILL.md:30",
+   "SKILL.md:37",
+   "SKILL.md:46",
+   "SKILL.md:228",
+   "references/dependency_analysis.md:10"
+  ],
+  "doi.org": [
+   "SKILL.md:227"
+  ],
+  "forum.depmap.org": [
+   "SKILL.md:44",
+   "SKILL.md:114",
+   "SKILL.md:202",
+   "SKILL.md:224",
+   "SKILL.md:225"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:113",
+   "SKILL.md:226",
+   "references/dependency_analysis.md:33"
+  ],
+  "ndownloader.figshare.com": [
+   "references/dependency_analysis.md:161",
+   "references/dependency_analysis.md:162"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 730,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14628,
+   "kind": "text"
+  },
+  {
+   "file": "references/dependency_analysis.md",
+   "bytes": 10328,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/depmap_data.py",
+   "bytes": 9438,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2238,
+   "kind": "text"
+  }
+ ]
+}

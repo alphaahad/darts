@@ -1,0 +1,124 @@
+{
+ "folder": "skills/tc-tracker",
+ "content_sha256": "2ed1a789692b4d940eb298427077ec1601a2c7cbc80e49266bcb2cb817b02d97",
+ "files": 13,
+ "code_files": 5,
+ "code_lines": 1381,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 3,
+   "detail": "agent configuration: - Removed the `Installation` section from `README.md` that instructed copying files into `~/.claude/skills/` and `~/.codex/skills/` (R14).",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 60,
+   "detail": "agent configuration: <!-- Modified for Skilling: removed Installation section writing to ~/.claude/skills/ and ~/.codex/skills/ (R14). -->",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "README.md",
+   "line": 60,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: removed Installation section writing to ~/.claude/skills/ and ~/.codex/skills",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/tc_init.py",
+   "line": 36,
+   "detail": "agent configuration: \"\"\"Try CLAUDE.md heading, package.json name, pyproject.toml name, then directory basename.\"\"\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/tc_init.py",
+   "line": 37,
+   "detail": "agent configuration: claude_md = root / \"CLAUDE.md\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 150,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 2266,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10498,
+   "kind": "text"
+  },
+  {
+   "file": "references/handoff-format.md",
+   "bytes": 5430,
+   "kind": "text"
+  },
+  {
+   "file": "references/lifecycle.md",
+   "bytes": 4135,
+   "kind": "text"
+  },
+  {
+   "file": "references/tc-schema.md",
+   "bytes": 5590,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/tc_create.py",
+   "bytes": 10213,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tc_init.py",
+   "bytes": 7057,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tc_status.py",
+   "bytes": 7535,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tc_update.py",
+   "bytes": 14542,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tc_validator.py",
+   "bytes": 14573,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1933,
+   "kind": "text"
+  }
+ ]
+}

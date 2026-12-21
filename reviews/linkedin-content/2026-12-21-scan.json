@@ -1,0 +1,78 @@
+{
+ "folder": "skills/linkedin-content",
+ "content_sha256": "5d476ddff323716a1308e92f7c158b850576a09c01a7e9504b213a161cda96a9",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 903,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5274,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_post.md",
+   "bytes": 2379,
+   "kind": "text"
+  },
+  {
+   "file": "assets/post_templates.md",
+   "bytes": 4007,
+   "kind": "text"
+  },
+  {
+   "file": "references/accessibility_and_inclusion.md",
+   "bytes": 6040,
+   "kind": "text"
+  },
+  {
+   "file": "references/hook_and_fold_mechanics.md",
+   "bytes": 6317,
+   "kind": "text"
+  },
+  {
+   "file": "references/post_formats_canon.md",
+   "bytes": 6261,
+   "kind": "text"
+  },
+  {
+   "file": "references/repurposing_discipline.md",
+   "bytes": 6087,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/format_picker.py",
+   "bytes": 12287,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/post_linter.py",
+   "bytes": 16956,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/repurpose_splitter.py",
+   "bytes": 13264,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1992,
+   "kind": "text"
+  }
+ ]
+}

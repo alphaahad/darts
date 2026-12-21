@@ -1,0 +1,41 @@
+{
+ "folder": "skills/accept-job-offer-in-writing",
+ "content_sha256": "2d9c48cb18db47b29d70fdc60aff538413e7b69d7ee256a0dc263e50138e1c7a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4002,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 305,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1976,
+   "kind": "text"
+  }
+ ]
+}

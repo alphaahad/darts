@@ -1,0 +1,77 @@
+{
+ "folder": "skills/deslop",
+ "content_sha256": "b660d0e88c05b83e0d7be5b1988070cd8a6ebda0d3f2a1da1205345e5c05d6cc",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "claude.ai": [
+   "README.md:19"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "README.md:19",
+   "README.md:26",
+   "README.md:75"
+  ],
+  "hvpandya.com": [
+   "README.md:75"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".gitignore",
+   "bytes": 78,
+   "kind": "text"
+  },
+  {
+   "file": "CHANGES.md",
+   "bytes": 1997,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE-stop-slop",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 3399,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8260,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 10321,
+   "kind": "text"
+  },
+  {
+   "file": "references/phrases.md",
+   "bytes": 5278,
+   "kind": "text"
+  },
+  {
+   "file": "references/structures.md",
+   "bytes": 11103,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2084,
+   "kind": "text"
+  }
+ ]
+}

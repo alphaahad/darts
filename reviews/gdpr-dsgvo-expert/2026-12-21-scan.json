@@ -1,0 +1,82 @@
+{
+ "folder": "skills/gdpr-dsgvo-expert",
+ "content_sha256": "d93f51a05a5ede1385edef5fbb5665d23d0bac8043a2317ac768fb2e6fafe852",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 1674,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/gdpr_compliance_checker.py",
+   "line": 154,
+   "detail": ".env file: \".yml\", \".xml\", \".html\", \".env\", \".config\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 378,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9159,
+   "kind": "text"
+  },
+  {
+   "file": "references/dpia_methodology.md",
+   "bytes": 11411,
+   "kind": "text"
+  },
+  {
+   "file": "references/gdpr_audit_playbook.md",
+   "bytes": 10890,
+   "kind": "text"
+  },
+  {
+   "file": "references/gdpr_compliance_guide.md",
+   "bytes": 9450,
+   "kind": "text"
+  },
+  {
+   "file": "references/german_bdsg_requirements.md",
+   "bytes": 9193,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/data_subject_rights_tracker.py",
+   "bytes": 20879,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dpia_generator.py",
+   "bytes": 21353,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/gdpr_compliance_checker.py",
+   "bytes": 15910,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2000,
+   "kind": "text"
+  }
+ ]
+}

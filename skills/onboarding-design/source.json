@@ -1,0 +1,70 @@
+{
+  "id": "onboarding-design",
+  "name": "Onboarding Design",
+  "description": "Designs a product's first-run experience: activation path and time to first value, onboarding patterns (progressive, setup wizard, sample data, product tour), empty states, reducing setup friction, and how to measure onboarding success.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "product/pm",
+      "marketing/growth"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "interaction-design/skills/onboarding-design",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9d216c203901f93dff4826252d538c8f4e8b460f1118ff33aef27ece2de2e804",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/onboarding-design/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/onboarding-design/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

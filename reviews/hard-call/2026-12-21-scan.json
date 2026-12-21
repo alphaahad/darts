@@ -1,0 +1,33 @@
+{
+ "folder": "skills/hard-call",
+ "content_sha256": "d0cbff7e40a084d12bd6b5444749e2ae22f46c3380a28e526859689f51b89ce0",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7426,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1839,
+   "kind": "text"
+  }
+ ]
+}

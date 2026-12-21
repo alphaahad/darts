@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\session-retro",
+ "content_sha256": "ab3a88d3d71031eabb521d7fe236b663a6783f67558655afaf3e40ffe56aa1ec",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 21,
+   "detail": "agent configuration: 3. If any lessons are universal (not project-specific), suggest adding to project CLAUDE.md",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 859,
+   "kind": "text"
+  }
+ ]
+}

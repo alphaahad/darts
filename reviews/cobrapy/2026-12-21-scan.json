@@ -1,0 +1,84 @@
+{
+ "folder": "skills/cobrapy",
+ "content_sha256": "4c6ac2b4a7f2f4bbac7d0c31d86443c1e540f1c6f66d1c4ca0634f27007e85cd",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "bigg.ucsd.edu": [
+   "references/api_quick_reference.md:50",
+   "references/api_quick_reference.md:67",
+   "references/api_quick_reference.md:302"
+  ],
+  "cobrapy.readthedocs.io": [
+   "SKILL.md:27",
+   "references/api_quick_reference.md:298",
+   "references/api_quick_reference.md:303",
+   "references/api_quick_reference.md:304",
+   "references/api_quick_reference.md:305"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:226",
+   "references/api_quick_reference.md:297",
+   "references/api_quick_reference.md:299"
+  ],
+  "www.biomodels.org": [
+   "references/api_quick_reference.md:51",
+   "references/api_quick_reference.md:52"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "package install (check pinning): uv pip install \"cobra==0.32.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 32,
+   "detail": "package install (check pinning): uv pip install \"cobra[array]==0.32.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 713,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11184,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_quick_reference.md",
+   "bytes": 16678,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 16424,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2038,
+   "kind": "text"
+  }
+ ]
+}

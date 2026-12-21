@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\research-mastery",
+ "content_sha256": "e8a641dee573c0e881cb7f59844ae1705a1d473e85909ac983c0f6566cba03b7",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7131,
+   "kind": "text"
+  }
+ ]
+}

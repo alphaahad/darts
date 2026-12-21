@@ -1,0 +1,65 @@
+{
+ "folder": "skills/launch",
+ "content_sha256": "1c000150de4f69c5927c28f23bf1e7c9ec43e14a6b7c79c9d24d605c40dacc7f",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "references/site-launch-qa.md:3",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "supabase.com": [
+   "references/launch-week.md:7",
+   "references/launch-week.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1179,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15677,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 10567,
+   "kind": "text"
+  },
+  {
+   "file": "references/launch-week.md",
+   "bytes": 4735,
+   "kind": "text"
+  },
+  {
+   "file": "references/shipped-changes.md",
+   "bytes": 4703,
+   "kind": "text"
+  },
+  {
+   "file": "references/site-launch-qa.md",
+   "bytes": 3679,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1921,
+   "kind": "text"
+  }
+ ]
+}

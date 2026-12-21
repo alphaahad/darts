@@ -1,0 +1,106 @@
+{
+ "folder": "skills/cra-readiness",
+ "content_sha256": "9a04142d15231a6f018d8ee6bc8be5e9a4cc9739fe7e68b166f7ac57c0016a6a",
+ "files": 15,
+ "code_files": 4,
+ "code_lines": 1122,
+ "suggested_min_class": "C",
+ "domains": {
+  "digital-strategy.ec.europa.eu": [
+   "references/reporting_article14.md:123"
+  ],
+  "eur-lex.europa.eu": [
+   "references/essential_requirements_and_evidence.md:96",
+   "references/reporting_article14.md:122",
+   "references/reporting_article14.md:129",
+   "references/scope_classes_and_routes.md:108"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.enisa.europa.eu": [
+   "references/reporting_article14.md:124",
+   "references/reporting_article14.md:125"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6245,
+   "kind": "text"
+  },
+  {
+   "file": "assets/article14_runbook.md",
+   "bytes": 2853,
+   "kind": "text"
+  },
+  {
+   "file": "assets/assessment.example.csv",
+   "bytes": 1666,
+   "kind": "text"
+  },
+  {
+   "file": "assets/events.example.csv",
+   "bytes": 987,
+   "kind": "text"
+  },
+  {
+   "file": "assets/inventory.example.csv",
+   "bytes": 923,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sbom.example.cdx.json",
+   "bytes": 1391,
+   "kind": "text"
+  },
+  {
+   "file": "references/essential_requirements_and_evidence.md",
+   "bytes": 7178,
+   "kind": "text"
+  },
+  {
+   "file": "references/reporting_article14.md",
+   "bytes": 8789,
+   "kind": "text"
+  },
+  {
+   "file": "references/scope_classes_and_routes.md",
+   "bytes": 7844,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/annex_i_gap_check.py",
+   "bytes": 15198,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/art14_report_clock.py",
+   "bytes": 15754,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cra_scope_classifier.py",
+   "bytes": 22617,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sbom_check.py",
+   "bytes": 12048,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1935,
+   "kind": "text"
+  }
+ ]
+}

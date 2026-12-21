@@ -1,7 +1,7 @@
 {
   "id": "plan-payroll",
   "name": "Plan Payroll",
-  "description": "Runs the payroll-confidence chain end to end \u2014 forecasts cash across the payroll window with cash-flow-snapshot, ranks and drafts overdue-invoice reminders with invoice-chase to close any gap, then assembles...",
+  "description": "Runs the payroll-confidence chain end to end — forecasts cash across the payroll window with cash-flow-snapshot, ranks and drafts overdue-invoice reminders with invoice-chase to close any gap, then assembles...",
   "categories": {
     "primary": "business/small-business",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/plan-payroll/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/plan-payroll/2026-12-14-checklist.md",
     "approved": "2026-12-14",

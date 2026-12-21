@@ -1,0 +1,143 @@
+{
+ "folder": "skills/bulk-rnaseq",
+ "content_sha256": "dbf9f2766322ab591dce53233ce7d2a4f9a760ff3d95b7b15f095451948fa033",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 581,
+ "suggested_min_class": "C",
+ "domains": {
+  "bioconductor.org": [
+   "references/counts-and-handoff.md:165",
+   "references/design-and-qc.md:73"
+  ],
+  "combine-lab.github.io": [
+   "SKILL.md:215"
+  ],
+  "docs.seqera.io": [
+   "references/upstream-manual.md:151"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:215",
+   "SKILL.md:216",
+   "SKILL.md:216"
+  ],
+  "multiqc.info": [
+   "SKILL.md:216"
+  ],
+  "nf-co.re": [
+   "SKILL.md:215",
+   "references/counts-and-handoff.md:168",
+   "references/upstream-nfcore.md:121",
+   "references/upstream-nfcore.md:122"
+  ],
+  "pydeseq2.readthedocs.io": [
+   "references/counts-and-handoff.md:166",
+   "references/counts-and-handoff.md:167"
+  ],
+  "pytximport.complextissue.com": [
+   "SKILL.md:217",
+   "references/counts-and-handoff.md:163",
+   "references/counts-and-handoff.md:164"
+  ],
+  "subread.sourceforge.net": [
+   "SKILL.md:217"
+  ],
+  "www.bioinformatics.babraham.ac.uk": [
+   "references/upstream-manual.md:151"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 82,
+   "detail": "package install (check pinning): uv pip install \"pytximport==0.13.0\" \"pandas==3.1.2\" \"numpy==2.5.5\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 85,
+   "detail": "package install (check pinning): #   pydeseq2 skill           -> uv pip install \"pydeseq2==0.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 86,
+   "detail": "package install (check pinning): #   pathway-enrichment skill -> uv pip install \"gseapy==1.3.2\" \"gprofiler-official==1.0.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/build_counts_matrix.py",
+   "line": 101,
+   "detail": "package install (check pinning): sys.exit(\"Salmon mode needs pytximport. Install with: uv pip install pytximport==0.13.0\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1140,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16530,
+   "kind": "text"
+  },
+  {
+   "file": "references/counts-and-handoff.md",
+   "bytes": 8651,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-and-qc.md",
+   "bytes": 6461,
+   "kind": "text"
+  },
+  {
+   "file": "references/upstream-manual.md",
+   "bytes": 7554,
+   "kind": "text"
+  },
+  {
+   "file": "references/upstream-nfcore.md",
+   "bytes": 7596,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_tabular.py",
+   "bytes": 996,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/build_counts_matrix.py",
+   "bytes": 14987,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_samplesheet.py",
+   "bytes": 10767,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2519,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "folder": "skills/expo-project-structure",
+ "content_sha256": "8ce98dcb3407dc6e54e84280b415cb3a586382e41a0e5d8416ead6482e5bab53",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:81",
+   "SKILL.md:106"
+  ],
+  "expo.dev": [
+   "SKILL.md:106"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": "agent configuration: Agent instructions live at the repo root — `AGENTS.md` / `CLAUDE.md`, with project skills under `.claude/`. Other config and assets stay ou",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7062,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 320,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2010,
+   "kind": "text"
+  }
+ ]
+}

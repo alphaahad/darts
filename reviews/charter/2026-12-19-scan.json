@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\charter",
+ "content_sha256": "8b92022ef9601b1df97203b27c77e5a5b089b25b6c4fc77a03a6f1e15f176b15",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 34,
+ "suggested_min_class": "C",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10169,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4835,
+   "kind": "text"
+  },
+  {
+   "file": "references/questions.md",
+   "bytes": 847,
+   "kind": "text"
+  },
+  {
+   "file": "references/template.md",
+   "bytes": 2447,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/selftest/run-selftest.sh",
+   "bytes": 1561,
+   "kind": "code"
+  }
+ ]
+}

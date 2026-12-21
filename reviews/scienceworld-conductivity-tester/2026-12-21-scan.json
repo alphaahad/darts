@@ -1,0 +1,28 @@
+{
+ "folder": "skills/scienceworld-conductivity-tester",
+ "content_sha256": "4d66df14cd5cc95080b8817476e9773c312c50d7a2f71f734301736a91906f51",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1063,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1888,
+   "kind": "text"
+  },
+  {
+   "file": "references/circuit_diagram.md",
+   "bytes": 535,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\product-marketing-context",
+ "content_sha256": "679882b72e011ba1e9e2be9e6e6eca307fc2960fa7e12fef160fc2ff75d3e477",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "corey.co": [
+   "LICENSE:26"
+  ],
+  "github.com": [
+   "LICENSE:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1308,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4378,
+   "kind": "text"
+  }
+ ]
+}

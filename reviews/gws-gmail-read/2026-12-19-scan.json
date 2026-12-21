@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\gws-gmail-read",
+ "content_sha256": "38cc5f684b67a3f18325df062278ce66f986eafcf6bc5aa52a47b68f5df0dd97",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11358,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1400,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "restock",
   "name": "restock",
-  "description": "Turns what is actually selling into a reorder decision and gets it all the way into the books \u2014 computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the...",
+  "description": "Turns what is actually selling into a reorder decision and gets it all the way into the books — computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the...",
   "categories": {
     "primary": "business/procurement",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/restock/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/restock/2026-12-14-checklist.md",
     "approved": "2026-12-14",

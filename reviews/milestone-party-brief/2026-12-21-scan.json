@@ -1,0 +1,33 @@
+{
+ "folder": "skills/milestone-party-brief",
+ "content_sha256": "f866ade68203bbf2b1dbf5436dd4ed626d5e4365317633650686bec98ba3fb97",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6714,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1868,
+   "kind": "text"
+  }
+ ]
+}

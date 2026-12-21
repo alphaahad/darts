@@ -1,0 +1,223 @@
+{
+ "folder": "skills/agents-sdk",
+ "content_sha256": "bfe5acbc332e084687757181b10c00c42e860ab4394e48f000de440b47e820c1",
+ "files": 24,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:12",
+   "SKILL.md:16",
+   "SKILL.md:17",
+   "SKILL.md:18",
+   "SKILL.md:19"
+  ],
+  "example.com": [
+   "references/browse-the-web.md:62"
+  ],
+  "github.com": [
+   "SKILL.md:48",
+   "SKILL.md:48",
+   "references/skill-feedback.md:27",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "my-worker.workers.dev": [
+   "references/routing.md:65"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 81,
+   "detail": "package install (check pinning): npm install agents",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 86,
+   "detail": "package install (check pinning): npm install agents @cloudflare/ai-chat ai @ai-sdk/react",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/codemode.md",
+   "line": 31,
+   "detail": "package install (check pinning): npm install @cloudflare/codemode ai zod",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/configuration.md",
+   "line": 57,
+   "detail": "npx runs a package from the registry: npx wrangler types",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/think.md",
+   "line": 8,
+   "detail": "package install (check pinning): npm install @cloudflare/think",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/voice.md",
+   "line": 8,
+   "detail": "package install (check pinning): npm install @cloudflare/voice",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/webhooks-push.md",
+   "line": 48,
+   "detail": "package install (check pinning): npm install web-push",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/webhooks-push.md",
+   "line": 86,
+   "detail": "npx runs a package from the registry: VAPID keys: generate with `npx web-push generate-vapid-keys`, store as secrets.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 638,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12481,
+   "kind": "text"
+  },
+  {
+   "file": "references/browse-the-web.md",
+   "bytes": 1690,
+   "kind": "text"
+  },
+  {
+   "file": "references/callable.md",
+   "bytes": 2219,
+   "kind": "text"
+  },
+  {
+   "file": "references/client-sdk.md",
+   "bytes": 1227,
+   "kind": "text"
+  },
+  {
+   "file": "references/codemode.md",
+   "bytes": 3026,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 1922,
+   "kind": "text"
+  },
+  {
+   "file": "references/durable-execution.md",
+   "bytes": 1768,
+   "kind": "text"
+  },
+  {
+   "file": "references/email.md",
+   "bytes": 3702,
+   "kind": "text"
+  },
+  {
+   "file": "references/human-in-the-loop.md",
+   "bytes": 939,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp.md",
+   "bytes": 1338,
+   "kind": "text"
+  },
+  {
+   "file": "references/observability.md",
+   "bytes": 1396,
+   "kind": "text"
+  },
+  {
+   "file": "references/queue-retries.md",
+   "bytes": 1481,
+   "kind": "text"
+  },
+  {
+   "file": "references/routing.md",
+   "bytes": 1919,
+   "kind": "text"
+  },
+  {
+   "file": "references/server-driven-messages.md",
+   "bytes": 875,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2703,
+   "kind": "text"
+  },
+  {
+   "file": "references/state-scheduling.md",
+   "bytes": 1557,
+   "kind": "text"
+  },
+  {
+   "file": "references/streaming-chat.md",
+   "bytes": 1480,
+   "kind": "text"
+  },
+  {
+   "file": "references/think.md",
+   "bytes": 3045,
+   "kind": "text"
+  },
+  {
+   "file": "references/voice.md",
+   "bytes": 1986,
+   "kind": "text"
+  },
+  {
+   "file": "references/webhooks-push.md",
+   "bytes": 2552,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 2399,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1883,
+   "kind": "text"
+  }
+ ]
+}

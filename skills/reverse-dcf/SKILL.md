@@ -7,6 +7,8 @@ version: 1.0.0
 
 > **Modified by Darts, 2026-12-19:** added a professional-boundary item under Step 7 (SAFETY.md R23, regulated finance market). Original: https://github.com/openminis/minisskills/tree/a582ae4d07f719e93ccf21e7258645b72642415b/reverse-dcf
 
+*Modified by Darts, 2026-12-21: replaced the live data-fetch instructions with asking the user for the figures; the data-sources table now lists where the user can find them.*
+
 ## Core Idea
 
 Forward DCF: given assumptions, calculate a target price. The parameters can be adjusted arbitrarily and end up "serving the conclusion."
@@ -195,17 +197,19 @@ You can also use the Exit Multiple method instead of the Gordon Growth Model to 
 
 ## Recommended Data Sources
 
-| Data | Recommended acquisition method |
-|:---|---|
-| Stock price/market capitalization | `browser_use navigate` to Sina Finance or Xueqiu individual stock pages, then use `get_text` to extract |
-| Financial statement data | Use `browser_use navigate` to open `https://emweb.securities.eastmoney.com/PC_HSF10/NewFinanceAnalysis/Index?type=web&code=<stock-code>`; the income statement, balance sheet, and cash flow statement tabs provide the complete data. |
-| Details of interest-bearing debt | Same as above, balance sheet tab: short-term borrowings, long-term borrowings, lease liabilities, and bonds payable |
-| CFO/Capex | Same as above, cash flow statement tab: net cash flow from operating activities and cash paid to acquire and construct fixed assets |
-| Industry β/ERP | Damodaran Online (pages.stern.nyu.edu/~adamodar/) |
-| 10-year government bond yield | TradingView or official central bank websites, retrieved with `browser_use navigate` |
-| Historical revenue/CAGR | East Money PC_HSF10 income statement tab, pull 5-10 years of revenue data and calculate manually |
+Ask the user for the figures; these are sources where they can find them.
 
-> Note: All data should be retrieved in real time through `browser_use`; do not rely on training data. A-share stock codes in emweb format are `SH600519` (Shanghai) or `SZ000651` (Shenzhen), and Hong Kong stocks use `HK00700`.
+| Data | Where the user can find it |
+|:---|---|
+| Stock price/market capitalization | Sina Finance or Xueqiu individual stock pages |
+| Financial statement data | East Money F10 financial analysis pages (income statement, balance sheet, and cash flow statement tabs), or the company's annual report |
+| Details of interest-bearing debt | Balance sheet: short-term borrowings, long-term borrowings, lease liabilities, and bonds payable |
+| CFO/Capex | Cash flow statement: net cash flow from operating activities and cash paid to acquire and construct fixed assets |
+| Industry β/ERP | Damodaran Online (pages.stern.nyu.edu/~adamodar/) |
+| 10-year government bond yield | TradingView or official central bank websites |
+| Historical revenue/CAGR | Income statements for the past 5-10 years; calculate the CAGR manually |
+
+> Note: Use current figures supplied by the user; do not rely on training data for prices or financials.
 
 ## Practical Case References
 

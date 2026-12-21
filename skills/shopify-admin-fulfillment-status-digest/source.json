@@ -1,0 +1,74 @@
+{
+  "id": "shopify-admin-fulfillment-status-digest",
+  "name": "Shopify Fulfillment Status Digest",
+  "description": "Read-only daily fulfilment triage digest for a Shopify store: every unfulfilled or partially fulfilled order bucketed by age (configurable thresholds) and a separate list of orders on fulfilment hold, via Shopify Admin GraphQL.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "services/retail",
+      "business/operations"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/fulfillment-ops/shopify-admin-fulfillment-status-digest",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "9897f651581a5277572fe45ba04df79234e8910e67b07501bbf83694772e8edb",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-fulfillment-status-digest/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-fulfillment-status-digest/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

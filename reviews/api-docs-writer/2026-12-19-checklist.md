@@ -15,3 +15,7 @@
 - **Modifications:** none - copied verbatim (no CHANGES.md needed).
 - **Safety notes:** No R1-R5 concerns. Examples use obviously fake placeholder tokens (sk_test_...) and example.com hosts; no real credentials. The curl/python snippets are illustrative docs, not commands the skill runs. No code bundled, no network.
 - **Human sign-off:** pending (named maintainer required).
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

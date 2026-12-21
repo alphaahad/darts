@@ -8,6 +8,8 @@ metadata:
   mcp-server: "@clawfu/mcp-skills"
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # Transcription to Content
 
 > Transform podcast transcripts into multiple content assets—blog posts, social snippets, newsletters, and SEO-optimized landing pages—using systematic repurposing workflows.
@@ -673,9 +675,9 @@ Mark Johnson leads content at TechCorp, where he built a content operation produ
 
 ## Related Skills
 
-- [podcast-production](../podcast-production/) - Creating the source content
-- [podcast-seo](../podcast-seo/) - Detailed SEO optimization
-- [podcast-interview](../podcast-interview/) - Conducting interviews worth repurposing
+- podcast-production - Creating the source content
+- podcast-seo - Detailed SEO optimization
+- podcast-interview - Conducting interviews worth repurposing
 
 ---
 

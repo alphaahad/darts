@@ -1,0 +1,84 @@
+{
+ "folder": "skills/huggingface-hf-share-trace",
+ "content_sha256": "ef1a2a168c47f71dbc0d844f248812250eca261c25b1d4182b54f8eeeecbad07",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:19",
+   "source.json:27"
+  ],
+  "hf.co": [
+   "SKILL.md:10"
+  ],
+  "huggingface.co": [
+   "SKILL.md:37",
+   "SKILL.md:38"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "agent configuration: | 2026-12-14 | `SKILL.md` | Declared read access to local agent session directories (`~/.claude/projects`, `~/.codex/sessions`, `~/.pi/agen",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 12,
+   "detail": "agent configuration: - **Privacy, local access & destination**: Reading and uploading local agent session directories (`~/.claude/projects`, `~/.codex/sessions`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": "agent configuration: - **Codex**: `~/.codex/sessions/YYYY/MM/DD/rollout-<ts>-<uuid>.jsonl` (or `~/.codex/archived_sessions/`); shared across workspaces—match li",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 51,
+   "detail": "agent configuration: \"~/.codex/sessions\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 908,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5375,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2131,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\recon",
+ "content_sha256": "5909c4bf37bc218f4f9f848b7649129ddfd2ebec6df5fb82afd185c810a9ebea",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": "HTML comment addressed to the reader/agent: CANONICAL: shared/model-tier-policy.md",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "consumer-mapper-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "diagnostic-gatherer-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "friction-scanner-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "impact-analyst-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "manifest-builder-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "pattern-scout-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "pattern-scout-prompt.md",
+   "line": 208,
+   "detail": "HTML comment addressed to the reader/agent: What you looked for and couldn't determine",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "readiness-checker-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "structure-scout-prompt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: DISPATCH: disk-mediated | This template is written to a dispatch file,\n     not pasted into the Agen",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "structure-scout-prompt.md",
+   "line": 193,
+   "detail": "HTML comment addressed to the reader/agent: What you looked for and couldn't determine",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1063,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 47928,
+   "kind": "text"
+  },
+  {
+   "file": "consumer-mapper-prompt.md",
+   "bytes": 3522,
+   "kind": "text"
+  },
+  {
+   "file": "diagnostic-gatherer-prompt.md",
+   "bytes": 3260,
+   "kind": "text"
+  },
+  {
+   "file": "friction-scanner-prompt.md",
+   "bytes": 2906,
+   "kind": "text"
+  },
+  {
+   "file": "impact-analyst-prompt.md",
+   "bytes": 5918,
+   "kind": "text"
+  },
+  {
+   "file": "manifest-builder-prompt.md",
+   "bytes": 3586,
+   "kind": "text"
+  },
+  {
+   "file": "pattern-scout-prompt.md",
+   "bytes": 8999,
+   "kind": "text"
+  },
+  {
+   "file": "readiness-checker-prompt.md",
+   "bytes": 3218,
+   "kind": "text"
+  },
+  {
+   "file": "structure-scout-prompt.md",
+   "bytes": 8299,
+   "kind": "text"
+  }
+ ]
+}

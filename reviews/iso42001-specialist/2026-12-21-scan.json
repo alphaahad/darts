@@ -1,0 +1,68 @@
+{
+ "folder": "skills/iso42001-specialist",
+ "content_sha256": "a48a081eb35e0c697c27e53a876bb289b28d085599e360d11a69fe628241d38b",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 770,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13737,
+   "kind": "text"
+  },
+  {
+   "file": "references/aims_controls_annex_a.md",
+   "bytes": 10156,
+   "kind": "text"
+  },
+  {
+   "file": "references/aims_implementation_guide.md",
+   "bytes": 8694,
+   "kind": "text"
+  },
+  {
+   "file": "references/cross_framework_mapping_ai.md",
+   "bytes": 9250,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso42001_clauses.md",
+   "bytes": 9191,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ai_risk_register_builder.py",
+   "bytes": 11119,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/aims_audit_scheduler.py",
+   "bytes": 11289,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/aims_gap_analyzer.py",
+   "bytes": 11807,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1967,
+   "kind": "text"
+  }
+ ]
+}

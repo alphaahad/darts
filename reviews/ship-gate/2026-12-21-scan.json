@@ -1,0 +1,291 @@
+{
+ "folder": "skills/ship-gate",
+ "content_sha256": "31f9901e710d306310984b09c837556179b0e6663fbaa861052cd80f338ec423",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 1231,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "references/checks.md:418",
+   "scripts/ship_gate_scanner.py:4",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/checks.md",
+   "line": 40,
+   "detail": "dynamic eval/exec: | SEC-13 | No eval() or dangerouslySetInnerHTML without sanitization | auto | high | js/ts |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/checks.md",
+   "line": 44,
+   "detail": ".env file: | SEC-17 | No hardcoded secrets in .env committed to repo | auto | critical | all |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/checks.md",
+   "line": 45,
+   "detail": ".env file: | SEC-18 | .env files listed in .gitignore | auto | critical | all |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/checks.md",
+   "line": 132,
+   "detail": ".env file: ### SEC-17: No hardcoded secrets in .env committed",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/checks.md",
+   "line": 134,
+   "detail": ".env file: Check git history for .env files: `git log --all --name-only | grep .env`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/checks.md",
+   "line": 135,
+   "detail": ".env file: Check if .env exists in the working tree and is not in .gitignore.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/checks.md",
+   "line": 137,
+   "detail": ".env file: Remediation: Add .env* to .gitignore. Rotate any exposed secrets.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 195,
+   "detail": ".env file: ### SEC-17/18: .env in repo",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 198,
+   "detail": ".env file: # Check if .env files exist in working tree",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 199,
+   "detail": ".env file: find . -maxdepth 3 -name \".env*\" -not -path \"*/node_modules/*\" \\",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 200,
+   "detail": ".env file: -not -name \".env.example\" -not -name \".env.sample\" 2>/dev/null",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 202,
+   "detail": ".env file: # Check if .env is in .gitignore",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 203,
+   "detail": ".env file: grep -n \"\\.env\" .gitignore 2>/dev/null",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 205,
+   "detail": ".env file: # Check git history for .env commits",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 206,
+   "detail": ".env file: git log --all --name-only --diff-filter=A 2>/dev/null | grep \"\\.env\" || true",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 264,
+   "detail": ".env file: --include=\"*.ts\" --include=\"*.js\" --include=\"*.py\" --include=\"*.env*\" \\",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/patterns.md",
+   "line": 270,
+   "detail": ".env file: --include=\"*.env*\" --include=\"*.ts\" --include=\"*.js\" \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 308,
+   "detail": "dynamic eval/exec: \"SEC-13\": CheckDef(\"SEC-13\", \"No eval() or dangerouslySetInnerHTML without sanitization\", Severity.HIGH, \"SEC\", stack=\"js\"),  # noqa: SEC-AUD",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 310,
+   "detail": ".env file: \"SEC-17\": CheckDef(\"SEC-17\", \"No hardcoded secrets in .env committed to repo\", Severity.CRITICAL, \"SEC\"),",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 311,
+   "detail": ".env file: \"SEC-18\": CheckDef(\"SEC-18\", \".env files listed in .gitignore\", Severity.CRITICAL, \"SEC\"),",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 390,
+   "detail": ".env file: findings += grep_files(root, pat, exts=JS_EXTS | {\".env\", \".json\"},",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 500,
+   "detail": "dynamic eval/exec: return Result(c, Status.FAIL, \"Unsafe eval() or unsanitized dangerouslySetInnerHTML\", all_findings)  # noqa: SEC-AUDITOR",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 520,
+   "detail": ".env file: # Check for .env files that are not .example/.sample",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 524,
+   "detail": ".env file: if name.startswith(\".env\") and name not in (\".env.example\", \".env.sample\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 525,
+   "detail": ".env file: \".env.template\", \".env.local.example\"):",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 534,
+   "detail": ".env file: if \".env\" in content:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 537,
+   "detail": ".env file: f\".env file(s) exist ({', '.join(env_files)}) and may not be gitignored\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 547,
+   "detail": ".env file: if re.search(r\"\\.env\", content):",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 549,
+   "detail": ".env file: return Result(c, Status.FAIL, \".env not listed in .gitignore\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/ship_gate_scanner.py",
+   "line": 577,
+   "detail": ".env file: exts=ALL_CODE_EXTS | {\".env\", \".env.local\", \".env.production\"})",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6600,
+   "kind": "text"
+  },
+  {
+   "file": "references/checks.md",
+   "bytes": 19571,
+   "kind": "text"
+  },
+  {
+   "file": "references/patterns.md",
+   "bytes": 17467,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ship_gate_scanner.py",
+   "bytes": 51670,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1964,
+   "kind": "text"
+  }
+ ]
+}

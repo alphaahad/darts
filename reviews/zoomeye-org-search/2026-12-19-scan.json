@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\zoomeye-org-search",
+ "content_sha256": "3d6564efcba40876c47e5d54994f1971f20e2a06a7fd6fbffa06dee7c201a864",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.zoomeye.org": [
+   "SKILL.md:64",
+   "SKILL.md:102"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": "package install (check pinning): pip3 install zoomeye",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 21453,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/design-review",
+ "content_sha256": "535c97b336660cc80c002fd7e5f0c80f203888c55fce39b24d5e06de3c039cc8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "design-system.service.alpha.gov.bb": [
+   "SKILL.md:12",
+   "SKILL.md:83"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 883,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14183,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2070,
+   "kind": "text"
+  }
+ ]
+}

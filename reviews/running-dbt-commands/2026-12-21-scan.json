@@ -1,0 +1,38 @@
+{
+ "folder": "skills/running-dbt-commands",
+ "content_sha256": "65a764ce6f629b8f07bda5341b7208e5ee487a577d718b74850a6f96c2e9aac8",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:80",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6839,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2023,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "folder": "skills/agent-launcher-orchestrator",
+ "content_sha256": "ec5941815b16470d26c5daca76e8117162c8f7b0e051d6ab78be26ace4eaa61d",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 578,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1295,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4712,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/goal_router.py",
+   "bytes": 6420,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/goal_state.py",
+   "bytes": 7805,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/loop_compiler.py",
+   "bytes": 7842,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1975,
+   "kind": "text"
+  }
+ ]
+}

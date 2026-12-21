@@ -1,0 +1,77 @@
+{
+ "folder": "skills/primekg",
+ "content_sha256": "72a6d8361f005eae36f571b6911e7c93252a768d3f33f100379ace4bd3db3a3c",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 214,
+ "suggested_min_class": "C",
+ "domains": {
+  "dataverse.harvard.edu": [
+   "SKILL.md:53",
+   "references/data-contract.md:14",
+   "references/data-contract.md:61",
+   "references/data-contract.md:85",
+   "references/data-contract.md:124"
+  ],
+  "doi.org": [
+   "SKILL.md:34",
+   "SKILL.md:156",
+   "SKILL.md:157",
+   "scripts/query_primekg.py:25"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:13",
+   "SKILL.md:26",
+   "references/data-contract.md:87"
+  ],
+  "guides.dataverse.org": [
+   "references/data-contract.md:125",
+   "references/data-contract.md:126"
+  ],
+  "pypi.org": [
+   "references/data-contract.md:127"
+  ],
+  "tdcommons.ai": [
+   "references/data-contract.md:130"
+  ],
+  "zitniklab.hms.harvard.edu": [
+   "references/data-contract.md:122"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1111,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9449,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-contract.md",
+   "bytes": 7800,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/query_primekg.py",
+   "bytes": 10018,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2222,
+   "kind": "text"
+  }
+ ]
+}

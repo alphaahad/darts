@@ -1,0 +1,292 @@
+{
+ "folder": "skills/market-research-reports",
+ "content_sha256": "d18fe57e81a58335b12efd5361920b409b66b3448aa1b797508e72b9958b97f4",
+ "files": 29,
+ "code_files": 8,
+ "code_lines": 2543,
+ "suggested_min_class": "C",
+ "domains": {
+  "aapor.org": [
+   "SKILL.md:239",
+   "references/methods_and_ethics.md:13",
+   "references/methods_and_ethics.md:18",
+   "references/methods_and_ethics.md:19",
+   "references/sources.md:53"
+  ],
+  "apps.bea.gov": [
+   "references/official_data_sources.md:83",
+   "references/sources.md:24"
+  ],
+  "ctan.org": [
+   "references/sources.md:66",
+   "references/sources.md:68"
+  ],
+  "data.imf.org": [
+   "references/official_data_sources.md:129",
+   "references/sources.md:35"
+  ],
+  "datacatalog.worldbank.org": [
+   "references/official_data_sources.md:122",
+   "references/sources.md:34"
+  ],
+  "datahelpdesk.worldbank.org": [
+   "references/official_data_sources.md:118",
+   "references/sources.md:33"
+  ],
+  "developer.ons.gov.uk": [
+   "references/official_data_sources.md:170",
+   "references/sources.md:43"
+  ],
+  "docs.python.org": [
+   "references/sources.md:63"
+  ],
+  "dsbb.imf.org": [
+   "references/sources.md:36"
+  ],
+  "ec.europa.eu": [
+   "references/official_data_sources.md:150",
+   "references/official_data_sources.md:157",
+   "references/official_data_sources.md:188",
+   "references/sources.md:39",
+   "references/sources.md:40"
+  ],
+  "eur-lex.europa.eu": [
+   "references/data_analysis_patterns.md:251",
+   "references/methods_and_ethics.md:133",
+   "references/sources.md:50"
+  ],
+  "example.invalid": [
+   "assets/source_ledger_template.csv:2",
+   "assets/source_ledger_template.csv:3",
+   "assets/source_ledger_template.csv:4"
+  ],
+  "force11.org": [
+   "references/sources.md:58"
+  ],
+  "fred.stlouisfed.org": [
+   "references/official_data_sources.md:102",
+   "references/official_data_sources.md:105",
+   "references/sources.md:26",
+   "references/sources.md:27"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:26",
+   "source.json:34"
+  ],
+  "ico.org.uk": [
+   "references/methods_and_ethics.md:97",
+   "references/sources.md:59"
+  ],
+  "statspolicy.gov": [
+   "references/methods_and_ethics.md:54",
+   "references/sources.md:56",
+   "references/sources.md:57"
+  ],
+  "www.bea.gov": [
+   "references/data_analysis_patterns.md:208",
+   "references/sources.md:25"
+  ],
+  "www.bls.gov": [
+   "references/official_data_sources.md:66",
+   "references/sources.md:23"
+  ],
+  "www.census.gov": [
+   "references/official_data_sources.md:45",
+   "references/official_data_sources.md:48",
+   "references/official_data_sources.md:50",
+   "references/official_data_sources.md:57",
+   "references/official_data_sources.md:60"
+  ],
+  "www.gov.uk": [
+   "references/data_analysis_patterns.md:181",
+   "references/sources.md:52"
+  ],
+  "www.justice.gov": [
+   "references/data_analysis_patterns.md:249",
+   "references/methods_and_ethics.md:131",
+   "references/sources.md:49"
+  ],
+  "www.oecd.org": [
+   "references/data_analysis_patterns.md:104",
+   "references/official_data_sources.md:141",
+   "references/sources.md:37",
+   "references/sources.md:38"
+  ],
+  "www.sec.gov": [
+   "references/official_data_sources.md:31",
+   "references/official_data_sources.md:33",
+   "references/sources.md:16",
+   "references/sources.md:17"
+  ],
+  "www.statcan.gc.ca": [
+   "references/official_data_sources.md:166",
+   "references/sources.md:42"
+  ],
+  "www.whitehouse.gov": [
+   "references/data_analysis_patterns.md:176",
+   "references/data_analysis_patterns.md:179",
+   "references/sources.md:51",
+   "references/sources.md:51"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/market_research.sty",
+   "line": 0,
+   "detail": "unrecognised file type '.sty'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 783,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14981,
+   "kind": "text"
+  },
+  {
+   "file": "assets/FORMATTING_GUIDE.md",
+   "bytes": 6072,
+   "kind": "text"
+  },
+  {
+   "file": "assets/claims_ledger_template.csv",
+   "bytes": 961,
+   "kind": "text"
+  },
+  {
+   "file": "assets/competitor_feature_matrix_template.csv",
+   "bytes": 688,
+   "kind": "text"
+  },
+  {
+   "file": "assets/consistency_check_template.csv",
+   "bytes": 435,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forecast_sensitivity_template.json",
+   "bytes": 1897,
+   "kind": "text"
+  },
+  {
+   "file": "assets/market_report_template.tex",
+   "bytes": 10324,
+   "kind": "text"
+  },
+  {
+   "file": "assets/market_research.sty",
+   "bytes": 6750,
+   "kind": "other"
+  },
+  {
+   "file": "assets/market_sizing_scenarios_template.json",
+   "bytes": 3306,
+   "kind": "text"
+  },
+  {
+   "file": "assets/report_manifest_template.json",
+   "bytes": 909,
+   "kind": "text"
+  },
+  {
+   "file": "assets/source_ledger_template.csv",
+   "bytes": 1357,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_analysis_patterns.md",
+   "bytes": 10317,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence_model.md",
+   "bytes": 6287,
+   "kind": "text"
+  },
+  {
+   "file": "references/methods_and_ethics.md",
+   "bytes": 8257,
+   "kind": "text"
+  },
+  {
+   "file": "references/official_data_sources.md",
+   "bytes": 11004,
+   "kind": "text"
+  },
+  {
+   "file": "references/report_structure_guide.md",
+   "bytes": 8913,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 10806,
+   "kind": "text"
+  },
+  {
+   "file": "references/visual_generation_guide.md",
+   "bytes": 5395,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 11527,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/audit_claim_citations.py",
+   "bytes": 11377,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/calculate_market_sizing.py",
+   "bytes": 14127,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_unit_consistency.py",
+   "bytes": 7339,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/forecast_sensitivity.py",
+   "bytes": 11428,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_report_scaffold.py",
+   "bytes": 15737,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_competitor_matrix.py",
+   "bytes": 8030,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_evidence_ledger.py",
+   "bytes": 9493,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2257,
+   "kind": "text"
+  }
+ ]
+}

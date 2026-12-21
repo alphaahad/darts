@@ -1,0 +1,63 @@
+{
+ "folder": "skills/social-media-analyzer",
+ "content_sha256": "a02641edb420011f2bea93077a2ccda776a8a9b980c9f55477c029d0e6e0bd09",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 327,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "HOW_TO_USE.md",
+   "bytes": 1902,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8748,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 1580,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_input.json",
+   "bytes": 909,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-benchmarks.md",
+   "bytes": 6246,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/analyze_performance.py",
+   "bytes": 7511,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/calculate_metrics.py",
+   "bytes": 5687,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1935,
+   "kind": "text"
+  }
+ ]
+}

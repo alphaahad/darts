@@ -1,0 +1,155 @@
+{
+ "folder": "skills/hivemind",
+ "content_sha256": "c779b0896a1551d06ebc68f0b5cc380f9ca4aad650fd7f38dd1d91af94659fd3",
+ "files": 23,
+ "code_files": 5,
+ "code_lines": 615,
+ "suggested_min_class": "C",
+ "domains": {
+  "alirezarezvani.com": [
+   ".claude-plugin/plugin.json:7"
+  ],
+  "github.com": [
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "opencode.ai": [
+   "README.md:3",
+   "SKILL.md:13"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 19,
+   "detail": "package install (check pinning): | `opencode` CLI on `PATH` | `npm i -g opencode-ai` (or the installer opencode documents). |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 893,
+   "kind": "text"
+  },
+  {
+   "file": ".gitignore",
+   "bytes": 29,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11554,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12286,
+   "kind": "text"
+  },
+  {
+   "file": "assets/agents/coder.md",
+   "bytes": 643,
+   "kind": "text"
+  },
+  {
+   "file": "assets/agents/scout.md",
+   "bytes": 633,
+   "kind": "text"
+  },
+  {
+   "file": "assets/agents/tester.md",
+   "bytes": 719,
+   "kind": "text"
+  },
+  {
+   "file": "assets/agents/verifier.md",
+   "bytes": 1977,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/hive.md",
+   "bytes": 2163,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/migration.md",
+   "bytes": 1495,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/oc.md",
+   "bytes": 747,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/research-sweep.md",
+   "bytes": 1297,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/review-panel.md",
+   "bytes": 1507,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/swarm.md",
+   "bytes": 2013,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commands/test-fleet.md",
+   "bytes": 1355,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/bench/grader-prompt.md",
+   "bytes": 1389,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/bench/run-bench.mjs",
+   "bytes": 6960,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/oc-aggregate.mjs",
+   "bytes": 2857,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/oc-status.mjs",
+   "bytes": 2280,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/oc-verify.mjs",
+   "bytes": 4885,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/oc-worker.mjs",
+   "bytes": 10324,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1991,
+   "kind": "text"
+  }
+ ]
+}

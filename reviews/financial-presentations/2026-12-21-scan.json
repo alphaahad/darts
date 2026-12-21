@@ -1,0 +1,38 @@
+{
+ "folder": "skills/financial-presentations",
+ "content_sha256": "868c35339c1b5a067830f4ea94121586da6c96ddd7eee62134818971c819c03d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.txt",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18315,
+   "kind": "text"
+  },
+  {
+   "file": "references/financial-reporting-standards.md",
+   "bytes": 13539,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2161,
+   "kind": "text"
+  }
+ ]
+}

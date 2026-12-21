@@ -1,0 +1,120 @@
+{
+ "folder": "skills/access-lifecycle",
+ "content_sha256": "bfa47f4818809d011e73ceeec25c053aa80bb25c61a6f246bd1e31ac59f5c270",
+ "files": 13,
+ "code_files": 3,
+ "code_lines": 811,
+ "suggested_min_class": "C",
+ "domains": {
+  "csrc.nist.gov": [
+   "references/access_review_campaigns.md:80",
+   "references/control_crosswalk.md:57",
+   "references/joiner_mover_leaver_standards.md:74"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "pcaobus.org": [
+   "references/access_review_campaigns.md:77",
+   "references/access_review_campaigns.md:78",
+   "references/control_crosswalk.md:60",
+   "references/control_crosswalk.md:61"
+  ],
+  "schneiderdowns.com": [
+   "references/access_review_campaigns.md:83",
+   "references/joiner_mover_leaver_standards.md:78"
+  ],
+  "www.aicpa-cima.com": [
+   "references/access_review_campaigns.md:82",
+   "references/control_crosswalk.md:56",
+   "references/joiner_mover_leaver_standards.md:72"
+  ],
+  "www.ecfr.gov": [
+   "references/control_crosswalk.md:59",
+   "references/joiner_mover_leaver_standards.md:76"
+  ],
+  "www.fedramp.gov": [
+   "references/access_review_campaigns.md:81",
+   "references/joiner_mover_leaver_standards.md:75"
+  ],
+  "www.iso.org": [
+   "references/control_crosswalk.md:55",
+   "references/joiner_mover_leaver_standards.md:77"
+  ],
+  "www.pcisecuritystandards.org": [
+   "references/access_review_campaigns.md:79",
+   "references/control_crosswalk.md:58",
+   "references/joiner_mover_leaver_standards.md:73"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5917,
+   "kind": "text"
+  },
+  {
+   "file": "assets/access_review_signoff.md",
+   "bytes": 1569,
+   "kind": "text"
+  },
+  {
+   "file": "assets/accounts.example.csv",
+   "bytes": 750,
+   "kind": "text"
+  },
+  {
+   "file": "assets/campaign.example.csv",
+   "bytes": 598,
+   "kind": "text"
+  },
+  {
+   "file": "assets/hr_roster.example.csv",
+   "bytes": 434,
+   "kind": "text"
+  },
+  {
+   "file": "references/access_review_campaigns.md",
+   "bytes": 4629,
+   "kind": "text"
+  },
+  {
+   "file": "references/control_crosswalk.md",
+   "bytes": 3576,
+   "kind": "text"
+  },
+  {
+   "file": "references/joiner_mover_leaver_standards.md",
+   "bytes": 5546,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/access_diff.py",
+   "bytes": 17637,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/access_review_campaign.py",
+   "bytes": 16354,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/control_evidence_mapper.py",
+   "bytes": 13251,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1946,
+   "kind": "text"
+  }
+ ]
+}

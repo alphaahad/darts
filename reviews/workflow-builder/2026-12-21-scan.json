@@ -1,0 +1,104 @@
+{
+ "folder": "skills/workflow-builder",
+ "content_sha256": "9bf1b92ebd6ca67137d68dc964f468cb9ae637b8034e13bd6af53b6088d7f29e",
+ "files": 17,
+ "code_files": 8,
+ "code_lines": 1008,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:6",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1501,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5356,
+   "kind": "text"
+  },
+  {
+   "file": "assets/examples/pr-triage.js",
+   "bytes": 3708,
+   "kind": "code"
+  },
+  {
+   "file": "assets/templates/fan-out.js",
+   "bytes": 1175,
+   "kind": "code"
+  },
+  {
+   "file": "assets/templates/loop-until-budget.js",
+   "bytes": 1255,
+   "kind": "code"
+  },
+  {
+   "file": "assets/templates/pipeline.js",
+   "bytes": 1296,
+   "kind": "code"
+  },
+  {
+   "file": "expected_outputs/intake_pr_review.json",
+   "bytes": 1243,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/scaffold_pipeline.js",
+   "bytes": 1279,
+   "kind": "code"
+  },
+  {
+   "file": "expected_outputs/validate_sample.txt",
+   "bytes": 561,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 6528,
+   "kind": "text"
+  },
+  {
+   "file": "references/decision_and_intake_guide.md",
+   "bytes": 6031,
+   "kind": "text"
+  },
+  {
+   "file": "references/orchestration_patterns.md",
+   "bytes": 5682,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/scaffold_workflow.py",
+   "bytes": 7027,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_workflow.py",
+   "bytes": 11214,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/workflow_intake.py",
+   "bytes": 10718,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2003,
+   "kind": "text"
+  }
+ ]
+}

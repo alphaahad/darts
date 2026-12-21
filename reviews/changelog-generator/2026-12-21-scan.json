@@ -1,0 +1,102 @@
+{
+ "folder": "skills/changelog-generator",
+ "content_sha256": "8f8decb6af23dd489811931655f47393fc27bcf7a152431d4d25784784183e1b",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 1030,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.datadog.com": [
+   "references/hotfix-procedures.md:431",
+   "references/hotfix-procedures.md:436"
+  ],
+  "api.ourapp.com": [
+   "references/hotfix-procedures.md:317",
+   "references/hotfix-procedures.md:427"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "staging.ourapp.com": [
+   "references/hotfix-procedures.md:374",
+   "references/hotfix-procedures.md:393"
+  ],
+  "status.ourapp.com": [
+   "references/hotfix-procedures.md:266"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 43,
+   "detail": "agent configuration: cp -R engineering/changelog-generator ~/.codex/skills/changelog-generator",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1501,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7447,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_git_log.txt",
+   "bytes": 2033,
+   "kind": "text"
+  },
+  {
+   "file": "references/changelog-formatting-guide.md",
+   "bytes": 333,
+   "kind": "text"
+  },
+  {
+   "file": "references/ci-integration.md",
+   "bytes": 535,
+   "kind": "text"
+  },
+  {
+   "file": "references/hotfix-procedures.md",
+   "bytes": 16400,
+   "kind": "text"
+  },
+  {
+   "file": "references/monorepo-strategy.md",
+   "bytes": 1395,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/commit_linter.py",
+   "bytes": 4151,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_changelog.py",
+   "bytes": 8158,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/version_bumper.py",
+   "bytes": 23937,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2017,
+   "kind": "text"
+  }
+ ]
+}

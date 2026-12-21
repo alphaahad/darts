@@ -1,0 +1,45 @@
+{
+ "folder": "skills/travel-itinerary-builder",
+ "content_sha256": "22ec1f507ca9ed0d189fa205fa588b8fbad32617948f73390acdbe73a3fdcf1a",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1128,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 3257,
+   "kind": "text"
+  },
+  {
+   "file": "NOTICE.md",
+   "bytes": 335,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2455,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2056,
+   "kind": "text"
+  }
+ ]
+}

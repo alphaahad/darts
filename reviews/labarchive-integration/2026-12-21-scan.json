@@ -1,0 +1,190 @@
+{
+ "folder": "skills/labarchive-integration",
+ "content_sha256": "e1ccf02e1e29c6fbc56cef80936a90cf1655fdb6eea95050e09a29baa159d5bd",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 1099,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.github.com": [
+   "references/sources.md:228",
+   "references/sources.md:229"
+  ],
+  "api.labarchives.com": [
+   "references/api_reference.md:30",
+   "references/authentication_guide.md:62",
+   "scripts/setup_config.py:24"
+  ],
+  "au-mynotebook.labarchives.com": [
+   "references/authentication_guide.md:64",
+   "scripts/setup_config.py:33"
+  ],
+  "auapi.labarchives.com": [
+   "references/api_reference.md:32",
+   "references/authentication_guide.md:64",
+   "scripts/setup_config.py:34"
+  ],
+  "ca-mynotebook.labarchives.com": [
+   "references/authentication_guide.md:63",
+   "scripts/setup_config.py:28"
+  ],
+  "caapi.labarchives.com": [
+   "references/api_reference.md:31",
+   "references/authentication_guide.md:63",
+   "scripts/setup_config.py:29"
+  ],
+  "eu-mynotebook.labarchives.com": [
+   "references/authentication_guide.md:66",
+   "scripts/setup_config.py:43"
+  ],
+  "euapi.labarchives.com": [
+   "references/api_reference.md:34",
+   "references/authentication_guide.md:66",
+   "scripts/setup_config.py:44"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:17",
+   "references/integrations.md:84",
+   "references/sources.md:198",
+   "references/sources.md:214"
+  ],
+  "help.labarchives.com": [
+   "references/authentication_guide.md:17",
+   "references/authentication_guide.md:33",
+   "references/authentication_guide.md:70",
+   "references/integrations.md:5",
+   "references/integrations.md:49"
+  ],
+  "iapi.labarchives.com": [
+   "SKILL.md:87",
+   "references/api_reference.md:160",
+   "references/authentication_guide.md:80",
+   "references/sources.md:136",
+   "scripts/setup_config.py:48"
+  ],
+  "mynotebook.labarchives.com": [
+   "references/api_reference.md:8",
+   "references/api_reference.md:63",
+   "references/api_reference.md:65",
+   "references/api_reference.md:67",
+   "references/api_reference.md:83"
+  ],
+  "nimh-dsst.github.io": [
+   "references/sources.md:215"
+  ],
+  "pypi.org": [
+   "references/sources.md:213",
+   "references/sources.md:227"
+  ],
+  "uk-mynotebook.labarchives.com": [
+   "references/authentication_guide.md:65",
+   "scripts/setup_config.py:38"
+  ],
+  "ukapi.labarchives.com": [
+   "references/api_reference.md:33",
+   "references/authentication_guide.md:65",
+   "scripts/setup_config.py:39"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 10,
+   "detail": ".env file: scripts read only named LABARCHIVES_* environment variables and never load .env files.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": ".env file: or committed `.env` files. The bundled tools never search for `.env` files.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication_guide.md",
+   "line": 110,
+   "detail": "browser or OS credential store: Use a shell session, OS keychain, workload secret store, or institution-approved",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/authentication_guide.md",
+   "line": 114,
+   "detail": ".env file: - never walk parent directories for `.env`,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/setup_config.py",
+   "line": 4,
+   "detail": ".env file: This utility never reads .env files, writes configuration, authenticates, or",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 781,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11245,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 13325,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication_guide.md",
+   "bytes": 9817,
+   "kind": "text"
+  },
+  {
+   "file": "references/integrations.md",
+   "bytes": 7081,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 11548,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/entry_operations.py",
+   "bytes": 13512,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/notebook_operations.py",
+   "bytes": 16110,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/setup_config.py",
+   "bytes": 9001,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2602,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "close-month",
   "name": "Close Month",
-  "description": "Closes the books and turns them into a decision as a three-link chain \u2014 month-end-prep reconciles the ledger against every connected payment processor and writes the P&L narrative, cash-flow-snapshot then refreshes the 30/60/90-day forecast off the newly closed numbers rather than raw ones, and report-builder publishes and distributes the close packet. Requires a ledger (MYOB, NetSuite, QuickBooks, Xero, or Zoho Books) and uses Gusto, PayPal, Ramp, Shopify, Square, and Stripe when...",
+  "description": "Closes the books and turns them into a decision as a three-link chain — month-end-prep reconciles the ledger against every connected payment processor and writes the P&L narrative, cash-flow-snapshot then refreshes the 30/60/90-day forecast off the newly closed numbers rather than raw ones, and report-builder publishes and distributes the close packet. Requires a ledger (MYOB, NetSuite, QuickBooks, Xero, or Zoho Books) and uses Gusto, PayPal, Ramp, Shopify, Square, and Stripe when...",
   "categories": {
     "primary": "finance/accounting",
     "also": [
@@ -69,7 +69,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/close-month/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/close-month/2026-12-14-checklist.md",
     "approved": "2026-12-14",

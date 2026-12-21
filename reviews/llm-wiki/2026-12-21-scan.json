@@ -1,0 +1,482 @@
+{
+ "folder": "skills/llm-wiki",
+ "content_sha256": "d4dc54e766255f783703c576d4986b641e67981c698be9cb276d899519a271d4",
+ "files": 45,
+ "code_files": 8,
+ "code_lines": 1369,
+ "suggested_min_class": "C",
+ "domains": {
+  "gist.github.com": [
+   "SKILL.md:15"
+  ],
+  "github.com": [
+   "SKILL.md:147",
+   "references/memex-principles.md:61",
+   "scripts/wiki_search.py:8",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "agent configuration: ├── CLAUDE.md               # Schema + conventions (Claude Code)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": "agent configuration: - **Layer 3 (CLAUDE.md / AGENTS.md)** — the *schema*. Conventions, workflows, frontmatter rules. Co-evolved by you and the LLM.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": "agent configuration: | `init_vault.py` | Create folder structure + seed CLAUDE.md, AGENTS.md, index.md, log.md |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 116,
+   "detail": "agent configuration: The vault's **schema** lives in CLAUDE.md (Claude Code) or AGENTS.md (Codex/Cursor/Antigravity/OpenCode). The same content works in both. T",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 119,
+   "detail": "agent configuration: CLAUDE.md       → Claude Code",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 172,
+   "detail": "agent configuration: - `CLAUDE.md.template`, `AGENTS.md.template`, `.cursorrules.template` — schema loaders per tool",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/AGENTS.md.template",
+   "line": 0,
+   "detail": "unrecognised file type '.template'",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/AGENTS.md.template",
+   "line": 5,
+   "detail": "agent configuration: > **Tool:** Any AGENTS.md-aware CLI (Codex, Cursor, Antigravity, OpenCode, Gemini CLI, etc.). Claude Code uses `CLAUDE.md`, which is identi",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/CLAUDE.md.template",
+   "line": 0,
+   "detail": "unrecognised file type '.template'",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/CLAUDE.md.template",
+   "line": 14,
+   "detail": "agent configuration: CLAUDE.md / AGENTS.md → schema (this file). Co-evolved with the user.",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/cursorrules.template",
+   "line": 0,
+   "detail": "unrecognised file type '.template'",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/example-vault/README.md",
+   "line": 24,
+   "detail": "agent configuration: ├── CLAUDE.md",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/index.md.template",
+   "line": 0,
+   "detail": "unrecognised file type '.template'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/log.md.template",
+   "line": 0,
+   "detail": "unrecognised file type '.template'",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/log.md.template",
+   "line": 12,
+   "detail": "agent configuration: Schema loader: `CLAUDE.md` + `AGENTS.md` + `.cursorrules`.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "expected_outputs/init_vault.json",
+   "line": 8,
+   "detail": "agent configuration: \"CLAUDE.md\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/cross-tool-setup.md",
+   "line": 9,
+   "detail": "agent configuration: | Claude Code | `CLAUDE.md` | Loaded automatically when CC starts in the vault dir |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/cross-tool-setup.md",
+   "line": 16,
+   "detail": "agent configuration: | Aider | `CONVENTIONS.md` or `.aider.conf.yml` | Point Aider at `CLAUDE.md` with `--read CLAUDE.md` |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/cross-tool-setup.md",
+   "line": 18,
+   "detail": "agent configuration: **Recommendation:** ship **both** `CLAUDE.md` and `AGENTS.md` in every vault. `init_vault.py --tool all` does this by default.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/cross-tool-setup.md",
+   "line": 29,
+   "detail": "agent configuration: - `CLAUDE.md`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/cross-tool-setup.md",
+   "line": 37,
+   "detail": "agent configuration: ln -sf CLAUDE.md AGENTS.md",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/obsidian-setup.md",
+   "line": 8,
+   "detail": "agent configuration: 2. The vault already has `wiki/`, `raw/`, `CLAUDE.md`, `AGENTS.md`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/wiki-schema.md",
+   "line": 23,
+   "detail": "agent configuration: ├── CLAUDE.md                   # schema file for Claude Code",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/init_vault.py",
+   "line": 6,
+   "detail": "agent configuration: starter templates for CLAUDE.md, AGENTS.md, index.md, log.md, and page templates.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/init_vault.py",
+   "line": 13,
+   "detail": "agent configuration: claude-code  → CLAUDE.md (default)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/init_vault.py",
+   "line": 17,
+   "detail": "agent configuration: all          → CLAUDE.md + AGENTS.md + .cursorrules (recommended for multi-tool)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/init_vault.py",
+   "line": 42,
+   "detail": "agent configuration: \"claude-code\": [\"CLAUDE.md.template:CLAUDE.md\"],",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/init_vault.py",
+   "line": 49,
+   "detail": "agent configuration: \"CLAUDE.md.template:CLAUDE.md\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/init_vault.py",
+   "line": 105,
+   "detail": "agent configuration: # Schema files (CLAUDE.md / AGENTS.md / .cursorrules)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10261,
+   "kind": "text"
+  },
+  {
+   "file": "assets/AGENTS.md.template",
+   "bytes": 4518,
+   "kind": "other"
+  },
+  {
+   "file": "assets/CLAUDE.md.template",
+   "bytes": 5246,
+   "kind": "other"
+  },
+  {
+   "file": "assets/cursorrules.template",
+   "bytes": 1290,
+   "kind": "other"
+  },
+  {
+   "file": "assets/example-vault/README.md",
+   "bytes": 1396,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-vault/wiki/concepts/sparse-autoencoder.md",
+   "bytes": 1488,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-vault/wiki/entities/anthropic.md",
+   "bytes": 1059,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-vault/wiki/index.md",
+   "bytes": 917,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-vault/wiki/log.md",
+   "bytes": 427,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-vault/wiki/sources/monosemanticity.md",
+   "bytes": 1462,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example-vault/wiki/synthesis/interpretability-overview.md",
+   "bytes": 1323,
+   "kind": "text"
+  },
+  {
+   "file": "assets/index.md.template",
+   "bytes": 943,
+   "kind": "other"
+  },
+  {
+   "file": "assets/log.md.template",
+   "bytes": 531,
+   "kind": "other"
+  },
+  {
+   "file": "assets/page-templates/comparison.md",
+   "bytes": 804,
+   "kind": "text"
+  },
+  {
+   "file": "assets/page-templates/concept.md",
+   "bytes": 720,
+   "kind": "text"
+  },
+  {
+   "file": "assets/page-templates/entity.md",
+   "bytes": 807,
+   "kind": "text"
+  },
+  {
+   "file": "assets/page-templates/source-summary.md",
+   "bytes": 964,
+   "kind": "text"
+  },
+  {
+   "file": "assets/page-templates/synthesis.md",
+   "bytes": 996,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/README.md",
+   "bytes": 779,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/append_log.json",
+   "bytes": 246,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/export_marp.json",
+   "bytes": 232,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/graph_analyzer.json",
+   "bytes": 483,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/ingest_source.json",
+   "bytes": 565,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/init_vault.json",
+   "bytes": 603,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/lint_wiki.json",
+   "bytes": 191,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/update_index.json",
+   "bytes": 209,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/wiki_search.json",
+   "bytes": 388,
+   "kind": "text"
+  },
+  {
+   "file": "references/cross-tool-setup.md",
+   "bytes": 3766,
+   "kind": "text"
+  },
+  {
+   "file": "references/ingest-workflow.md",
+   "bytes": 4023,
+   "kind": "text"
+  },
+  {
+   "file": "references/lint-workflow.md",
+   "bytes": 3704,
+   "kind": "text"
+  },
+  {
+   "file": "references/memex-principles.md",
+   "bytes": 4175,
+   "kind": "text"
+  },
+  {
+   "file": "references/obsidian-setup.md",
+   "bytes": 3076,
+   "kind": "text"
+  },
+  {
+   "file": "references/page-formats.md",
+   "bytes": 5366,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-workflow.md",
+   "bytes": 3205,
+   "kind": "text"
+  },
+  {
+   "file": "references/wiki-schema.md",
+   "bytes": 4626,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/append_log.py",
+   "bytes": 4425,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/export_marp.py",
+   "bytes": 4707,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/graph_analyzer.py",
+   "bytes": 4956,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ingest_source.py",
+   "bytes": 5886,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/init_vault.py",
+   "bytes": 7401,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/lint_wiki.py",
+   "bytes": 6967,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/update_index.py",
+   "bytes": 6784,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/wiki_search.py",
+   "bytes": 4916,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1906,
+   "kind": "text"
+  }
+ ]
+}

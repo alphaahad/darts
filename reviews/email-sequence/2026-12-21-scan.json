@@ -1,0 +1,37 @@
+{
+ "folder": "skills/email-sequence",
+ "content_sha256": "a4b7c54767fe388c3091354579351ac7e6eb9d188810cda762b9bbedf4e50588",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10847,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2029,
+   "kind": "text"
+  }
+ ]
+}

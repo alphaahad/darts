@@ -1,0 +1,33 @@
+{
+ "folder": "skills/brand-guidelines-drafter",
+ "content_sha256": "2658645053ebc465a7140e59248a826508e0ae7a22c66c881c40a05cfbc1bc94",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6844,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1927,
+   "kind": "text"
+  }
+ ]
+}

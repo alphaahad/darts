@@ -39,37 +39,44 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "b55ef7b7af09ed46ab8eb3dcff902ab3cc65053e1d1b2f9b3b462e95481baede",
-  "risk_class": "A",
+  "content_sha256": "21cd9427f7f4105434179780ce1e92bfd2233e4885075fd778cfe77bcaf18d0a",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.cloudflare.com",
+      "api.sql.cloudflarestorage.com"
+    ],
+    "credentials": [
+      "API_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "create or delete streams, sinks or pipelines (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/basin/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/basin/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

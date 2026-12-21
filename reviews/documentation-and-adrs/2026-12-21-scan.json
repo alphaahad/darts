@@ -1,0 +1,89 @@
+{
+ "folder": "skills/documentation-and-adrs",
+ "content_sha256": "599879f7ac66266a1fdd9f3298d2ed2cfa216ef4424e8c29e7071f406f909f09",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "agent configuration: | 2026-12-12 | `SKILL.md` | Agent instruction files (CLAUDE.md etc.): changes are proposed to the user, not made unasked; checklist item re",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "agent configuration: *Modified by Skilling, 2026-12-12: the agent no longer runs `git fetch --unshallow` (it hands that to the user); proposes, rather than make",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 214,
+   "detail": "package install (check pinning): 2. Install dependencies: `npm install`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 215,
+   "detail": ".env file: 3. Set up environment: `cp .env.example .env`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 257,
+   "detail": "agent configuration: - **CLAUDE.md / rules files** — Document project conventions so agents follow them (propose changes to the user; don't edit agent instructi",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 323,
+   "detail": "agent configuration: - [ ] Rules files (CLAUDE.md etc.) checked; any needed updates proposed to the user",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1122,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14249,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2001,
+   "kind": "text"
+  }
+ ]
+}

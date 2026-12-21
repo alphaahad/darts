@@ -1,0 +1,132 @@
+{
+ "folder": "skills/vendor-management",
+ "content_sha256": "b31f8bba9f5fff6c3bc9740ffad673756a831e87dfca7ef2bc1ecae4c6079684",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1145,
+ "suggested_min_class": "C",
+ "domains": {
+  "aws.amazon.com": [
+   "references/sla_design_patterns.md:52"
+  ],
+  "cloud.google.com": [
+   "references/sla_design_patterns.md:54"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "nvlpubs.nist.gov": [
+   "references/vendor_management_canon.md:44"
+  ],
+  "occ.gov": [
+   "references/vendor_risk_anti_patterns.md:52"
+  ],
+  "sharedassessments.org": [
+   "references/vendor_management_canon.md:21"
+  ],
+  "sre.google": [
+   "references/sla_design_patterns.md:17"
+  ],
+  "www.atlassian.com": [
+   "references/sla_design_patterns.md:27"
+  ],
+  "www.axelos.com": [
+   "references/sla_design_patterns.md:36"
+  ],
+  "www.bloomberg.com": [
+   "references/vendor_risk_anti_patterns.md:64"
+  ],
+  "www.cisa.gov": [
+   "references/vendor_risk_anti_patterns.md:16",
+   "references/vendor_risk_anti_patterns.md:88"
+  ],
+  "www.commerce.senate.gov": [
+   "references/vendor_risk_anti_patterns.md:28"
+  ],
+  "www.forrester.com": [
+   "references/vendor_management_canon.md:53"
+  ],
+  "www.gartner.com": [
+   "references/sla_design_patterns.md:46",
+   "references/vendor_management_canon.md:13"
+  ],
+  "www.isaca.org": [
+   "references/vendor_management_canon.md:62",
+   "references/vendor_management_canon.md:62"
+  ],
+  "www.iso.org": [
+   "references/sla_design_patterns.md:78",
+   "references/vendor_management_canon.md:34"
+  ],
+  "www.microsoft.com": [
+   "references/sla_design_patterns.md:53"
+  ],
+  "www.okta.com": [
+   "references/vendor_risk_anti_patterns.md:76"
+  ],
+  "www.tropicapp.io": [
+   "references/vendor_management_canon.md:69"
+  ],
+  "www.vendr.com": [
+   "references/vendor_management_canon.md:68"
+  ],
+  "www.wired.com": [
+   "references/vendor_risk_anti_patterns.md:40"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11112,
+   "kind": "text"
+  },
+  {
+   "file": "assets/vendor_catalog_template.md",
+   "bytes": 7009,
+   "kind": "text"
+  },
+  {
+   "file": "references/sla_design_patterns.md",
+   "bytes": 6664,
+   "kind": "text"
+  },
+  {
+   "file": "references/vendor_management_canon.md",
+   "bytes": 5617,
+   "kind": "text"
+  },
+  {
+   "file": "references/vendor_risk_anti_patterns.md",
+   "bytes": 8807,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/sla_compliance_tracker.py",
+   "bytes": 11021,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/vendor_risk_classifier.py",
+   "bytes": 12641,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/vendor_scorer.py",
+   "bytes": 13765,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1941,
+   "kind": "text"
+  }
+ ]
+}

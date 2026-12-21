@@ -1,0 +1,55 @@
+{
+ "folder": "skills/code-simplifier",
+ "content_sha256": "134b3865aa001053ff9cf7b55352ffd5e71f17553877a643ac9eb58369f2e65a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:8",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 23,
+   "detail": "agent configuration: Follow the established coding standards from CLAUDE.md including:",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "HTML comment addressed to the reader/agent: Based on Anthropic's code-simplifier agent:\r\nhttps://github.com/anthropics/claude-plugins-official/b",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4082,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1976,
+   "kind": "text"
+  }
+ ]
+}

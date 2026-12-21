@@ -1,0 +1,105 @@
+{
+ "folder": "skills/connect-recommend",
+ "content_sha256": "04b237dc5dc8e63adae085ca10f451602de785179100e75d2b60663861265a6a",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.stripe.com": [
+   "references/account-types.md:78",
+   "references/account-types.md:115",
+   "references/account-types.md:150",
+   "references/charge-patterns.md:79",
+   "references/charge-patterns.md:130"
+  ],
+  "dashboard.stripe.com": [
+   "SKILL.md:159",
+   "references/account-types.md:145",
+   "references/decision-matrix.md:233",
+   "references/decision-matrix.md:280",
+   "references/discovery-questions.md:106"
+  ],
+  "docs.stripe.com": [
+   "SKILL.md:162",
+   "references/account-types.md:19",
+   "references/account-types.md:32",
+   "references/account-types.md:112",
+   "references/charge-patterns.md:187"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "stripe.com": [
+   "SKILL.md:157",
+   "SKILL.md:265",
+   "references/account-types.md:67",
+   "references/account-types.md:68",
+   "references/charge-patterns.md:187"
+  ],
+  "yoursite.com": [
+   "references/charge-patterns.md:60",
+   "references/charge-patterns.md:147"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23828,
+   "kind": "text"
+  },
+  {
+   "file": "references/account-types.md",
+   "bytes": 19304,
+   "kind": "text"
+  },
+  {
+   "file": "references/charge-patterns.md",
+   "bytes": 12955,
+   "kind": "text"
+  },
+  {
+   "file": "references/company-researcher.md",
+   "bytes": 7939,
+   "kind": "text"
+  },
+  {
+   "file": "references/compatibility-matrix.md",
+   "bytes": 17445,
+   "kind": "text"
+  },
+  {
+   "file": "references/decision-matrix.md",
+   "bytes": 38539,
+   "kind": "text"
+  },
+  {
+   "file": "references/discovery-questions.md",
+   "bytes": 20639,
+   "kind": "text"
+  },
+  {
+   "file": "references/recommendation-template.md",
+   "bytes": 17952,
+   "kind": "text"
+  },
+  {
+   "file": "references/terminology-rules.md",
+   "bytes": 9208,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1794,
+   "kind": "text"
+  }
+ ]
+}

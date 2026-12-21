@@ -1,0 +1,115 @@
+{
+ "folder": "skills/compliance-os",
+ "content_sha256": "dc2d762fe33a4ec1b287d61a70938e97f5d423fd44e1285d9fd26c3fce3ced5b",
+ "files": 16,
+ "code_files": 4,
+ "code_lines": 1494,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "assets/mock_audit_library.json",
+   "line": 198,
+   "detail": "{\"id\": \"F-IR-012\", \"theme\": \"incident_response\", \"severity\": \"minor\", \"title\": \"External communications template missing\", \"description\": \"External communicatio",
+   "hard": false
+  },
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "assets/mock_audit_library.json",
+   "line": 207,
+   "detail": "{\"id\": \"F-BC-007\", \"theme\": \"business_continuity\", \"severity\": \"minor\", \"title\": \"Communications plan missing for major outage\", \"description\": \"BCP covers tech",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12985,
+   "kind": "text"
+  },
+  {
+   "file": "assets/company_profile_template.json",
+   "bytes": 769,
+   "kind": "text"
+  },
+  {
+   "file": "assets/control_library_template.json",
+   "bytes": 505,
+   "kind": "text"
+  },
+  {
+   "file": "assets/mock_audit_library.json",
+   "bytes": 89075,
+   "kind": "text"
+  },
+  {
+   "file": "references/audit_simulation_methodology.md",
+   "bytes": 8412,
+   "kind": "text"
+  },
+  {
+   "file": "references/compliance_os_pattern.md",
+   "bytes": 9668,
+   "kind": "text"
+  },
+  {
+   "file": "references/cross_framework_overlap.md",
+   "bytes": 7179,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence_artifact_reuse_index.md",
+   "bytes": 11530,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence_management.md",
+   "bytes": 8639,
+   "kind": "text"
+  },
+  {
+   "file": "references/multi_framework_audit_playbook.md",
+   "bytes": 9472,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/audit_simulator.py",
+   "bytes": 16522,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cross_framework_mapper.py",
+   "bytes": 22492,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/evidence_pool_generator.py",
+   "bytes": 14102,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/framework_selector.py",
+   "bytes": 13898,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

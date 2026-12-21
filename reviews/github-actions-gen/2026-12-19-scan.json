@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\github-actions-gen",
+ "content_sha256": "52afec240896b7f5129b46ab9f6959ec8b3b3cb0214a3802fd380217f03d2b5d",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 119,
+   "detail": ".env file: - \u67e5\u770b\u6700\u7ec8 diff\uff0c\u786e\u8ba4\u6ca1\u6709\u5199\u5165 Token\u3001\u8d26\u53f7\u3001\u771f\u5b9e webhook\u3001`.env` \u6216\u65e0\u5173\u914d\u7f6e\u3002",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7042,
+   "kind": "text"
+  }
+ ]
+}

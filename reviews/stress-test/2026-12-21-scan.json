@@ -1,0 +1,33 @@
+{
+ "folder": "skills/stress-test",
+ "content_sha256": "c33aa3bb5b48d5db1c2077540197f83d6486fc2d72434568fe0a2ffa157a0995",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8008,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1831,
+   "kind": "text"
+  }
+ ]
+}

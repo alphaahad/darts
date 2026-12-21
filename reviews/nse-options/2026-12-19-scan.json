@@ -1,0 +1,43 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\nse-options",
+ "content_sha256": "de224e745fb28578222e5058d65a0726689b3f28a3be5db63699f37d468bcaca",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ],
+  "www.nseindia.com": [
+   "SKILL.md:26",
+   "SKILL.md:27",
+   "SKILL.md:28",
+   "SKILL.md:39",
+   "SKILL.md:40"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 35184,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4665,
+   "kind": "text"
+  },
+  {
+   "file": "skill.json",
+   "bytes": 509,
+   "kind": "text"
+  }
+ ]
+}

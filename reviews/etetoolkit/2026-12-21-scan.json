@@ -1,0 +1,224 @@
+{
+ "folder": "skills/etetoolkit",
+ "content_sha256": "f8dd6935e8543e691f971e2198f69a53d8330034c547aa23bdcd9ad7a9c17865",
+ "files": 12,
+ "code_files": 2,
+ "code_lines": 949,
+ "suggested_min_class": "C",
+ "domains": {
+  "etetoolkit.github.io": [
+   "SKILL.md:42",
+   "SKILL.md:344",
+   "SKILL.md:345",
+   "references/api_reference.md:551",
+   "references/api_reference.md:552"
+  ],
+  "ftp.ncbi.nlm.nih.gov": [
+   "references/review.md:62",
+   "references/taxonomy.md:97"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:346",
+   "SKILL.md:348",
+   "SKILL.md:349"
+  ],
+  "gtdb.ecogenomic.org": [
+   "references/taxonomy.md:398"
+  ],
+  "pypi.org": [
+   "SKILL.md:347",
+   "references/migration-ete3-to-ete4.md:576",
+   "references/review.md:80"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/taxonomy.md:397"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": "package install (check pinning): uv pip install \"ete4==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 72,
+   "detail": "package install (check pinning): uv pip install \"ete4[render-sm]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 75,
+   "detail": "package install (check pinning): uv pip install \"ete4[treeview]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migration-ete3-to-ete4.md",
+   "line": 17,
+   "detail": "package install (check pinning): uv pip install \"ete4==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migration-ete3-to-ete4.md",
+   "line": 429,
+   "detail": "package install (check pinning): uv pip install \"ete4[treeview]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/visualization.md",
+   "line": 34,
+   "detail": "package install (check pinning): uv pip install \"ete4==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/visualization.md",
+   "line": 40,
+   "detail": "package install (check pinning): uv pip install \"ete4[render-sm]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/visualization.md",
+   "line": 46,
+   "detail": "package install (check pinning): uv pip install \"ete4[treeview]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/visualization.md",
+   "line": 496,
+   "detail": "package install (check pinning): uv pip install \"ete4[render-sm]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/visualization.md",
+   "line": 510,
+   "detail": "package install (check pinning): uv pip install \"ete4[treeview]==4.4.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/quick_visualize.py",
+   "line": 19,
+   "detail": "package install (check pinning): 'ETE 4 is required. Install it with: uv pip install \"ete4==4.4.0\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/quick_visualize.py",
+   "line": 107,
+   "detail": "package install (check pinning): 'SmartView is unavailable; reinstall with: uv pip install \"ete4==4.4.0\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/quick_visualize.py",
+   "line": 248,
+   "detail": "package install (check pinning): 'uv pip install \"ete4[render-sm]==4.4.0\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/quick_visualize.py",
+   "line": 271,
+   "detail": "package install (check pinning): 'uv pip install \"ete4[treeview]==4.4.0\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/tree_operations.py",
+   "line": 21,
+   "detail": "package install (check pinning): 'ETE 4 is required. Install it with: uv pip install \"ete4==4.4.0\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 786,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13261,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 15684,
+   "kind": "text"
+  },
+  {
+   "file": "references/migration-ete3-to-ete4.md",
+   "bytes": 12424,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 5575,
+   "kind": "text"
+  },
+  {
+   "file": "references/taxonomy.md",
+   "bytes": 11245,
+   "kind": "text"
+  },
+  {
+   "file": "references/visualization.md",
+   "bytes": 13730,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 16719,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/quick_visualize.py",
+   "bytes": 17276,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tree_operations.py",
+   "bytes": 17099,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2420,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "folder": "skills/skill-writer",
+ "content_sha256": "2f8ae7576acf0a3ced508d5e06cd94b39027ab093ef55d019c544ab080694b68",
+ "files": 49,
+ "code_files": 1,
+ "code_lines": 155,
+ "suggested_min_class": "C",
+ "domains": {
+  "agentskills.io": [
+   "SOURCES.md:12",
+   "SOURCES.md:13",
+   "SOURCES.md:21",
+   "SOURCES.md:22"
+  ],
+  "axis.run": [
+   "SOURCES.md:17"
+  ],
+  "cacm.acm.org": [
+   "SOURCES.md:33"
+  ],
+  "code.claude.com": [
+   "SOURCES.md:23",
+   "SOURCES.md:24",
+   "SOURCES.md:25"
+  ],
+  "developers.openai.com": [
+   "SOURCES.md:27"
+  ],
+  "diataxis.fr": [
+   "SOURCES.md:34"
+  ],
+  "dita-lang.org": [
+   "SOURCES.md:35"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SOURCES.md:16",
+   "scripts/quick_validate.py:1",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "huggingface.co": [
+   "SOURCES.md:31",
+   "SOURCES.md:32"
+  ],
+  "openai.com": [
+   "SOURCES.md:28"
+  ],
+  "openai.github.io": [
+   "SOURCES.md:29",
+   "SOURCES.md:30"
+  ],
+  "platform.openai.com": [
+   "SOURCES.md:14",
+   "SOURCES.md:15"
+  ],
+  "www.anthropic.com": [
+   "SOURCES.md:26"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ],
+  "www.promptfoo.dev": [
+   "SOURCES.md:18"
+  ],
+  "www.writethedocs.org": [
+   "SOURCES.md:36"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 26,
+   "detail": "npx runs a package from the registry: npx @netlify/axis run --config skills/skill-writer/evals/axis.config.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 32,
+   "detail": "npx runs a package from the registry: npx @netlify/axis run \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 40,
+   "detail": "npx runs a package from the registry: npx @netlify/axis reports latest --config skills/skill-writer/evals/axis.config.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 41,
+   "detail": "npx runs a package from the registry: npx @netlify/axis reports latest --config skills/skill-writer/evals/axis.config.json --html",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 47,
+   "detail": "npx runs a package from the registry: npx @netlify/axis run \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 55,
+   "detail": "npx runs a package from the registry: npx @netlify/axis baseline set --config skills/skill-writer/evals/axis.config.json",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "evals/scenarios/iteration-from-bad-output.json",
+   "line": 71,
+   "detail": "agent configuration: \".claude/settings.json\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "evals/scenarios/reference-backed-integration.json",
+   "line": 55,
+   "detail": "agent configuration: \".claude/settings.json\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "evals/scenarios/small-inline-workflow.json",
+   "line": 51,
+   "detail": "agent configuration: \".claude/settings.json\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/claude-hook-backed.md",
+   "line": 23,
+   "detail": ".env file: 4. Avoid sensitive files such as `.env`, `.git/`, and keys.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/skill-evals.md",
+   "line": 84,
+   "detail": "npx runs a package from the registry: npx @netlify/axis run --config skills/<skill>/evals/axis.config.json --scenario <case>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/skill-evals.md",
+   "line": 85,
+   "detail": "npx runs a package from the registry: npx @netlify/axis reports latest --config skills/<skill>/evals/axis.config.json --html",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/skill-evals.md",
+   "line": 86,
+   "detail": "npx runs a package from the registry: npx @netlify/axis run --config skills/<skill>/evals/axis.config.json --compare-baseline",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/structure-troubleshooting.md",
+   "line": 29,
+   "detail": "agent configuration: ## Duplicating CLAUDE.md Or AGENTS.md",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 715,
+   "kind": "text"
+  },
+  {
+   "file": "EVAL.md",
+   "bytes": 6699,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10173,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCES.md",
+   "bytes": 19660,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 10112,
+   "kind": "text"
+  },
+  {
+   "file": "evals/axis.config.json",
+   "bytes": 339,
+   "kind": "text"
+  },
+  {
+   "file": "evals/scenarios/iteration-from-bad-output.json",
+   "bytes": 2985,
+   "kind": "text"
+  },
+  {
+   "file": "evals/scenarios/reference-backed-integration.json",
+   "bytes": 2039,
+   "kind": "text"
+  },
+  {
+   "file": "evals/scenarios/small-inline-workflow.json",
+   "bytes": 2010,
+   "kind": "text"
+  },
+  {
+   "file": "references/authoring-path.md",
+   "bytes": 4887,
+   "kind": "text"
+  },
+  {
+   "file": "references/claude-argument-substitutions.md",
+   "bytes": 644,
+   "kind": "text"
+  },
+  {
+   "file": "references/claude-dynamic-context.md",
+   "bytes": 595,
+   "kind": "text"
+  },
+  {
+   "file": "references/claude-frontmatter-invocation.md",
+   "bytes": 2000,
+   "kind": "text"
+  },
+  {
+   "file": "references/claude-hook-backed.md",
+   "bytes": 941,
+   "kind": "text"
+  },
+  {
+   "file": "references/claude-subagent-fork.md",
+   "bytes": 740,
+   "kind": "text"
+  },
+  {
+   "file": "references/description-optimization.md",
+   "bytes": 1062,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-principles.md",
+   "bytes": 3826,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-documentation-skill.md",
+   "bytes": 2889,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-hook-backed-skill.md",
+   "bytes": 1028,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-router-skill.md",
+   "bytes": 1080,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-subagent-fork-skill.md",
+   "bytes": 1118,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-workflow-process-skill.md",
+   "bytes": 2568,
+   "kind": "text"
+  },
+  {
+   "file": "references/execution-shapes.md",
+   "bytes": 4775,
+   "kind": "text"
+  },
+  {
+   "file": "references/iteration-evidence.md",
+   "bytes": 2757,
+   "kind": "text"
+  },
+  {
+   "file": "references/iteration-path.md",
+   "bytes": 1545,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout-argument-driven-skill.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout-asset-template-skill.md",
+   "bytes": 839,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout-inline-skill.md",
+   "bytes": 759,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout-reference-backed-skill.md",
+   "bytes": 1292,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout-script-backed-workflow.md",
+   "bytes": 877,
+   "kind": "text"
+  },
+  {
+   "file": "references/mode-selection.md",
+   "bytes": 3369,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-contracts.md",
+   "bytes": 1165,
+   "kind": "text"
+  },
+  {
+   "file": "references/reference-architecture.md",
+   "bytes": 2610,
+   "kind": "text"
+  },
+  {
+   "file": "references/registration-validation.md",
+   "bytes": 3663,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-evals.md",
+   "bytes": 5897,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-adaptation.md",
+   "bytes": 2235,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-discovery.md",
+   "bytes": 2691,
+   "kind": "text"
+  },
+  {
+   "file": "references/spec-template.md",
+   "bytes": 2329,
+   "kind": "text"
+  },
+  {
+   "file": "references/structure-troubleshooting.md",
+   "bytes": 4190,
+   "kind": "text"
+  },
+  {
+   "file": "references/synthesis-path.md",
+   "bytes": 3955,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-orchestrator-workers.md",
+   "bytes": 677,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-parallel.md",
+   "bytes": 561,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-plan-validate-execute.md",
+   "bytes": 704,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-prompt-chaining.md",
+   "bytes": 572,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-routing.md",
+   "bytes": 856,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-validation-loops.md",
+   "bytes": 684,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/quick_validate.py",
+   "bytes": 5157,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2265,
+   "kind": "text"
+  }
+ ]
+}

@@ -39,12 +39,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "adf519036b64a830e7804875b99eb0580a44abced8b59dc7577c93e73608ff44",
+  "content_sha256": "b743446fe386ca12709a8c7b93465873411ab84452749a9bf375eb508ae5f47e",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/workers-best-practices/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/workers-best-practices/2026-12-14-checklist.md",
     "approved": "2026-12-14",

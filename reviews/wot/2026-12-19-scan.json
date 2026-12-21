@@ -1,0 +1,34 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\wot",
+ "content_sha256": "baebdb21de7d0a690aa2b72438378c3a98f74dc564854f536395820b4e3b4c57",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "maximumsats.com": [
+   "SKILL.md:191"
+  ],
+  "wot.klabo.world": [
+   "AGENT.md:22",
+   "AGENT.md:23",
+   "AGENT.md:24",
+   "AGENT.md:25",
+   "AGENT.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "AGENT.md",
+   "bytes": 6562,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7964,
+   "kind": "text"
+  }
+ ]
+}

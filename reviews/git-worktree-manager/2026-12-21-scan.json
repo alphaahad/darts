@@ -1,0 +1,147 @@
+{
+ "folder": "skills/git-worktree-manager",
+ "content_sha256": "af9af2bbf713e079e4c8ae4ccd3121fff11d52617056466a67d5fc6c38647467",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 436,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "README.md",
+   "line": 23,
+   "detail": ".env file: - `scripts/worktree_manager.py`: create/list-prep workflow, deterministic ports, `.env*` sync, optional dependency install",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 44,
+   "detail": "agent configuration: cp -R engineering/git-worktree-manager ~/.codex/skills/git-worktree-manager",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": ".env file: - Copy local environment files (`.env*`) from main repo to new worktree",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "recursive delete: - You want repeatable cleanup instead of ad-hoc `rm -rf` operations",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": ".env file: - Copy `.env*` files",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 140,
+   "detail": ".env file: 3. `.env` files copied successfully (if present in source repo).",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/docker-compose-patterns.md",
+   "line": 28,
+   "detail": ".env file: ## Pattern 2: `.env` Driven Ports",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/docker-compose-patterns.md",
+   "line": 30,
+   "detail": ".env file: Use compose variable substitution and write worktree-specific values into `.env.local`.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/docker-compose-patterns.md",
+   "line": 42,
+   "detail": ".env file: Worktree `.env.local`:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/worktree_manager.py",
+   "line": 7,
+   "detail": ".env file: - .env file sync from main repo",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/worktree_manager.py",
+   "line": 23,
+   "detail": ".env file: ENV_FILES = [\".env\", \".env.local\", \".env.development\", \".envrc\"]",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1342,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7041,
+   "kind": "text"
+  },
+  {
+   "file": "references/docker-compose-patterns.md",
+   "bytes": 1211,
+   "kind": "text"
+  },
+  {
+   "file": "references/port-allocation-strategy.md",
+   "bytes": 1076,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/worktree_cleanup.py",
+   "bytes": 6816,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/worktree_manager.py",
+   "bytes": 8806,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

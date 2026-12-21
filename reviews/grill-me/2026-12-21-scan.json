@@ -1,0 +1,66 @@
+{
+ "folder": "skills/grill-me",
+ "content_sha256": "8f3197b91bba3e51acf7e45030d6e773c02d9bfdf8157049dccc6ec25113a9cd",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 555,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:6",
+   "SKILL.md:15",
+   "references/companion_tooling.md:53",
+   "references/companion_tooling.md:59",
+   "references/forcing_question_patterns.md:145"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2969,
+   "kind": "text"
+  },
+  {
+   "file": "references/companion_tooling.md",
+   "bytes": 3333,
+   "kind": "text"
+  },
+  {
+   "file": "references/forcing_question_patterns.md",
+   "bytes": 6938,
+   "kind": "text"
+  },
+  {
+   "file": "references/when_to_stop_grilling.md",
+   "bytes": 6775,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/decision_tree_extractor.py",
+   "bytes": 4832,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/grill_session_tracker.py",
+   "bytes": 8791,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/question_generator.py",
+   "bytes": 5685,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1965,
+   "kind": "text"
+  }
+ ]
+}

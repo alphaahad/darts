@@ -1,0 +1,57 @@
+{
+ "folder": "skills/nmrglue",
+ "content_sha256": "6b4cfc0dac4be9040f57eba2229f12bfe1b0ad3f01f290d60f6bc5224185b5b7",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 190,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:130",
+   "SKILL.md:136",
+   "references/acquisition-and-validation.md:76",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "nmrglue.readthedocs.io": [
+   "SKILL.md:124",
+   "SKILL.md:126",
+   "SKILL.md:128",
+   "references/acquisition-and-validation.md:22"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8586,
+   "kind": "text"
+  },
+  {
+   "file": "assets/processing.json",
+   "bytes": 379,
+   "kind": "text"
+  },
+  {
+   "file": "references/acquisition-and-validation.md",
+   "bytes": 6249,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/process_1d.py",
+   "bytes": 10977,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2021,
+   "kind": "text"
+  }
+ ]
+}

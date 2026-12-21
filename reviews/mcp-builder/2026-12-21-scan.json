@@ -1,0 +1,236 @@
+{
+ "folder": "skills/mcp-builder",
+ "content_sha256": "e18f6b8fbb7d1f5873c1d67b1b8aa3a2034fc95b64155ca2590bbada23512d5d",
+ "files": 13,
+ "code_files": 2,
+ "code_lines": 541,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "reference/node_mcp_server.md:603",
+   "reference/node_mcp_server_v2.md:296",
+   "reference/python_mcp_server.md:353"
+  ],
+  "example.com": [
+   "reference/evaluation.md:460",
+   "reference/evaluation.md:473",
+   "scripts/evaluation.py:323",
+   "scripts/evaluation.py:326"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "reference/evaluation.md:1",
+   "reference/node_mcp_server_v2.md:1",
+   "reference/node_mcp_server_v2.md:7"
+  ],
+  "mcp.example.com": [
+   "reference/node_mcp_server_v2.md:526"
+  ],
+  "modelcontextprotocol.io": [
+   "SKILL.md:45",
+   "SKILL.md:47",
+   "SKILL.md:218"
+  ],
+  "raw.githubusercontent.com": [
+   "SKILL.md:74",
+   "SKILL.md:76",
+   "SKILL.md:79",
+   "SKILL.md:227",
+   "SKILL.md:228"
+  ],
+  "ts.sdk.modelcontextprotocol.io": [
+   "SKILL.md:74",
+   "SKILL.md:228",
+   "reference/node_mcp_server_v2.md:7",
+   "reference/node_mcp_server_v2.md:516",
+   "reference/node_mcp_server_v2.md:550"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 68,
+   "detail": "npx runs a package from the registry: - **v1** (`@modelcontextprotocol/sdk`): receives bug and security fixes only. Use it only when the project's `package.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 70,
+   "detail": "npx runs a package from the registry: If the project already uses v1, tell the user once, in a sentence or two, that v2 (`@modelcontextprotocol/server`) is the ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 156,
+   "detail": "npx runs a package from the registry: - Test with MCP Inspector: `npx @modelcontextprotocol/inspector@<version>` (pin an exact version the user has approved in ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/evaluation.md",
+   "line": 389,
+   "detail": "package install (check pinning): pip install -r scripts/requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/evaluation.md",
+   "line": 394,
+   "detail": "package install (check pinning): pip install anthropic==0.39.0 mcp==1.30.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/evaluation.md",
+   "line": 560,
+   "detail": "package install (check pinning): pip install -r scripts/requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server.md",
+   "line": 543,
+   "detail": "recursive delete: \"clean\": \"rm -rf dist\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 16,
+   "detail": "package install (check pinning): npm install --save-exact @modelcontextprotocol/server zod",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 17,
+   "detail": "package install (check pinning): npm install --save-exact @modelcontextprotocol/express @modelcontextprotocol/node express   # Streamable HTTP only",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 18,
+   "detail": "package install (check pinning): npm install --save-exact -D @modelcontextprotocol/client typescript tsx @types/node @types/express",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 195,
+   "detail": "Annotations are hints for clients, for example to auto-approve read-only tools or to confirm destructive ones. They never change how the SDK runs the tool.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 686,
+   "detail": "npx runs a package from the registry: - For manual exploration, `npx @modelcontextprotocol/inspector@<version> node dist/index.js` (exact, user-approved version",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 714,
+   "detail": "npx runs a package from the registry: npx @modelcontextprotocol/codemod@<version> v1-to-v2 .   # exact, user-approved version; not @latest",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/node_mcp_server_v2.md",
+   "line": 716,
+   "detail": "npx runs a package from the registry: npx tsc --noEmit",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3524,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12970,
+   "kind": "text"
+  },
+  {
+   "file": "reference/evaluation.md",
+   "bytes": 22108,
+   "kind": "text"
+  },
+  {
+   "file": "reference/mcp_best_practices.md",
+   "bytes": 7330,
+   "kind": "text"
+  },
+  {
+   "file": "reference/node_mcp_server.md",
+   "bytes": 28745,
+   "kind": "text"
+  },
+  {
+   "file": "reference/node_mcp_server_v2.md",
+   "bytes": 35789,
+   "kind": "text"
+  },
+  {
+   "file": "reference/python_mcp_server.md",
+   "bytes": 25099,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/connections.py",
+   "bytes": 5422,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/evaluation.py",
+   "bytes": 13284,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/example_evaluation.xml",
+   "bytes": 1194,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/requirements.txt",
+   "bytes": 329,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2157,
+   "kind": "text"
+  }
+ ]
+}

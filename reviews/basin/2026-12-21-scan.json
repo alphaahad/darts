@@ -1,0 +1,311 @@
+{
+ "folder": "skills/basin",
+ "content_sha256": "21cd9427f7f4105434179780ce1e92bfd2233e4885075fd778cfe77bcaf18d0a",
+ "files": 20,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.cloudflare.com": [
+   "references/catalog/api.md:22",
+   "references/pipelines/api.md:51",
+   "references/pipelines/api.md:109",
+   "references/pipelines/configuration.md:65",
+   "references/pipelines/patterns.md:90"
+  ],
+  "api.example.com": [
+   "references/pipelines/patterns.md:48"
+  ],
+  "api.sql.cloudflarestorage.com": [
+   "references/pipelines/api.md:114",
+   "references/sql/README.md:25",
+   "references/sql/api.md:8",
+   "references/sql/configuration.md:36",
+   "references/sql/patterns.md:22"
+  ],
+  "developers.cloudflare.com": [
+   "SKILL.md:8",
+   "SKILL.md:18",
+   "SKILL.md:19",
+   "SKILL.md:20",
+   "SKILL.md:22"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "iceberg.apache.org": [
+   "references/catalog/api.md:45"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/README.md",
+   "line": 43,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines setup",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/api.md",
+   "line": 32,
+   "detail": "npx runs a package from the registry: Get `{stream-id}` from `npx wrangler basin pipelines streams list`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/configuration.md",
+   "line": 32,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines setup   # creates stream + sink + pipeline, optionally bucket + catalog",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/configuration.md",
+   "line": 39,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines streams create my_stream --schema-file schema.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/configuration.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines sinks create my_sink \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/configuration.md",
+   "line": 49,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines sinks create my_sink \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/configuration.md",
+   "line": 55,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines create my_pipeline \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/configuration.md",
+   "line": 108,
+   "detail": "npx runs a package from the registry: > Binding field is `\"stream\"` as of June 2026 (was `\"pipeline\"`, still accepted). Use the **stream ID** (`wrangler basin p",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/pipelines/patterns.md",
+   "line": 109,
+   "detail": "npx runs a package from the registry: npx wrangler basin pipelines streams create events_v2 --schema-file v2.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/README.md",
+   "line": 26,
+   "detail": "npx runs a package from the registry: | Wrangler | `npx wrangler basin sql query \"{WAREHOUSE}\" \"<SQL>\"` with `WRANGLER_BASIN_SQL_AUTH_TOKEN` set |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/README.md",
+   "line": 34,
+   "detail": "npx runs a package from the registry: npx wrangler basin catalog enable my-bucket           # 1. enable catalog",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/README.md",
+   "line": 36,
+   "detail": "npx runs a package from the registry: npx wrangler basin sql query \"$ACCOUNT_ID\"_my-bucket \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/api.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: CLI: `npx wrangler basin sql query \"{WAREHOUSE}\" \"<SQL>\"` (with `WRANGLER_BASIN_SQL_AUTH_TOKEN`).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/configuration.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: npx wrangler basin catalog enable my-bucket",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/sql/configuration.md",
+   "line": 27,
+   "detail": ".env file: # or a .env file in the project dir (auto-loaded): WRANGLER_BASIN_SQL_AUTH_TOKEN=<your-token>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/configuration.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: npx wrangler basin sql query \"${ACCOUNT_ID}_my-bucket\" \"SHOW DATABASES\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/configuration.md",
+   "line": 45,
+   "detail": "npx runs a package from the registry: npx wrangler basin sql query \"${ACCOUNT_ID}_my-bucket\" \"SHOW TABLES IN default\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/patterns.md",
+   "line": 10,
+   "detail": "npx runs a package from the registry: npx wrangler basin sql query \"${ACCOUNT_ID}_my-bucket\" \"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/patterns.md",
+   "line": 75,
+   "detail": "npx runs a package from the registry: npx wrangler secret put R2_SQL_TOKEN",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sql/patterns.md",
+   "line": 114,
+   "detail": "npx runs a package from the registry: After `npx wrangler basin pipelines setup` (Basin Catalog destination), wait for first flush (3–7 min), then query the tab",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 633,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2865,
+   "kind": "text"
+  },
+  {
+   "file": "references/catalog/README.md",
+   "bytes": 1255,
+   "kind": "text"
+  },
+  {
+   "file": "references/catalog/api.md",
+   "bytes": 3412,
+   "kind": "text"
+  },
+  {
+   "file": "references/catalog/configuration.md",
+   "bytes": 2185,
+   "kind": "text"
+  },
+  {
+   "file": "references/catalog/gotchas.md",
+   "bytes": 2247,
+   "kind": "text"
+  },
+  {
+   "file": "references/catalog/patterns.md",
+   "bytes": 1769,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/README.md",
+   "bytes": 4670,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/api.md",
+   "bytes": 5242,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/configuration.md",
+   "bytes": 6392,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/gotchas.md",
+   "bytes": 3117,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/patterns.md",
+   "bytes": 4882,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2693,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql/README.md",
+   "bytes": 3507,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql/api.md",
+   "bytes": 5042,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql/configuration.md",
+   "bytes": 1859,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql/gotchas.md",
+   "bytes": 2079,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql/patterns.md",
+   "bytes": 4500,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  }
+ ]
+}

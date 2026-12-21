@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\cloud-uploader",
+ "content_sha256": "ce623a23ad9d492aaad52baea2b0bea9437d83d30b994a8efbd2245a08209e55",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "creativecommons.org": [
+   "LICENSE:116"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 82,
+   "detail": "package install (check pinning): ~/.bitwize-music/venv/bin/pip install -r ${CLAUDE_PLUGIN_ROOT}/requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 85,
+   "detail": "package install (check pinning): pip install boto3",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 6556,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8630,
+   "kind": "text"
+  }
+ ]
+}

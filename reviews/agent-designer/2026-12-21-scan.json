@@ -1,0 +1,108 @@
+{
+ "folder": "skills/agent-designer",
+ "content_sha256": "d910fcf7cdfc486000fabdbc56cb653ffc5d2c3d8711e3e82f1c7d3e1561463f",
+ "files": 16,
+ "code_files": 3,
+ "code_lines": 3107,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.example.com": [
+   "references/tool_design_best_practices.md:203"
+  ],
+  "example.com": [
+   "assets/sample_execution_logs.json:133",
+   "assets/sample_execution_logs.json:454",
+   "assets/sample_tool_descriptions.json:95",
+   "assets/sample_tool_descriptions.json:302",
+   "expected_outputs/sample_tool_schemas.json:172"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 12940,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4014,
+   "kind": "text"
+  },
+  {
+   "file": "agent_evaluator.py",
+   "bytes": 54753,
+   "kind": "code"
+  },
+  {
+   "file": "agent_planner.py",
+   "bytes": 39778,
+   "kind": "code"
+  },
+  {
+   "file": "assets/sample_execution_logs.json",
+   "bytes": 16389,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_system_requirements.json",
+   "bytes": 2348,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_tool_descriptions.json",
+   "bytes": 16660,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_agent_architecture.json",
+   "bytes": 14420,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_evaluation_report.json",
+   "bytes": 15905,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_tool_schemas.json",
+   "bytes": 12403,
+   "kind": "text"
+  },
+  {
+   "file": "references/agent_architecture_patterns.md",
+   "bytes": 10320,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluation_methodology.md",
+   "bytes": 21224,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool_design_best_practices.md",
+   "bytes": 14187,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1925,
+   "kind": "text"
+  },
+  {
+   "file": "tool_schema_generator.py",
+   "bytes": 38790,
+   "kind": "code"
+  }
+ ]
+}

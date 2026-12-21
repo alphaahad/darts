@@ -1,0 +1,228 @@
+{
+ "folder": "skills/skill-tester",
+ "content_sha256": "d828013ecf3dcb50acc385dc400bcb21c02a6e6725ea98cc23f672a031157dd3",
+ "files": 21,
+ "code_files": 6,
+ "code_lines": 4473,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 113,
+   "detail": "persistence location: # .git/hooks/pre-commit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quality-scoring-rubric.md",
+   "line": 452,
+   "detail": "dynamic eval/exec: - **Dangerous Functions**: `os.system()`, `eval()`, `exec()`, `subprocess` with `shell=True`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quality-scoring-rubric.md",
+   "line": 452,
+   "detail": "os.system: - **Dangerous Functions**: `os.system()`, `eval()`, `exec()`, `subprocess` with `shell=True`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quality-scoring-rubric.md",
+   "line": 512,
+   "detail": "os.system: os.system(f\"ls {user_input}\")  # BAD",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quality-scoring-rubric.md",
+   "line": 515,
+   "detail": "dynamic eval/exec: eval(user_input)  # VERY BAD",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/security_scorer.py",
+   "line": 430,
+   "detail": "os.system: - os.system(), os.popen() usage",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/security_scorer.py",
+   "line": 432,
+   "detail": "dynamic eval/exec: - eval(), exec() usage",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "tests/test_security_scorer.py",
+   "line": 123,
+   "detail": "os.system: code = 'os.system(\"ls -la\")'  # noqa: SEC-AUDITOR (test fixture for the security scorer; never run)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "tests/test_security_scorer.py",
+   "line": 128,
+   "detail": "dynamic eval/exec: code = 'result = eval(user_input)'  # noqa: SEC-AUDITOR (test fixture for the security scorer; never run)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "tests/test_security_scorer.py",
+   "line": 133,
+   "detail": "dynamic eval/exec: code = 'exec(user_code)'  # noqa: SEC-AUDITOR (test fixture for the security scorer; never run)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "tests/test_security_scorer.py",
+   "line": 444,
+   "detail": "os.system: os.system(\"echo \" + user_input)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "tests/test_security_scorer.py",
+   "line": 493,
+   "detail": "dynamic eval/exec: return eval(user_input)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "tests/test_security_scorer.py",
+   "line": 516,
+   "detail": "dynamic eval/exec: exec(user_code)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 205,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 7057,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5363,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/README.md",
+   "bytes": 1015,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/SKILL.md",
+   "bytes": 5991,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/assets/sample_text.txt",
+   "bytes": 877,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/assets/test_data.csv",
+   "bytes": 554,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/expected_outputs/sample_text_analysis.json",
+   "bytes": 246,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/references/api-reference.md",
+   "bytes": 2634,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-skill/scripts/text_processor.py",
+   "bytes": 14582,
+   "kind": "code"
+  },
+  {
+   "file": "expected_outputs/sample_validation_report.json",
+   "bytes": 1769,
+   "kind": "text"
+  },
+  {
+   "file": "references/quality-scoring-rubric.md",
+   "bytes": 21275,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-structure-specification.md",
+   "bytes": 12299,
+   "kind": "text"
+  },
+  {
+   "file": "references/tier-requirements-matrix.md",
+   "bytes": 18415,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/quality_scorer.py",
+   "bytes": 51652,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/script_tester.py",
+   "bytes": 31971,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/security_scorer.py",
+   "bytes": 24202,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_validator.py",
+   "bytes": 31197,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1826,
+   "kind": "text"
+  },
+  {
+   "file": "tests/test_security_scorer.py",
+   "bytes": 30105,
+   "kind": "code"
+  }
+ ]
+}

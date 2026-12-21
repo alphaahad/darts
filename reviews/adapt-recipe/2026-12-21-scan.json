@@ -1,0 +1,41 @@
+{
+ "folder": "skills/adapt-recipe",
+ "content_sha256": "d6e719f0dd9c133a150c6945ab5f65690080f64440239f929342bd385b7978a7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3903,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 294,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

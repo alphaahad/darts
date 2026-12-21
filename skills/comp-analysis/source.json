@@ -1,7 +1,7 @@
 {
   "id": "comp-analysis",
   "name": "Comp Analysis",
-  "description": "Analyze compensation \u2014 benchmarking, band placement, and equity modeling. Trigger with \"what should we pay a [role]\", \"is this offer competitive\", \"model this equity grant\", or when uploading comp data to find...",
+  "description": "Analyze compensation — benchmarking, band placement, and equity modeling. Trigger with \"what should we pay a [role]\", \"is this offer competitive\", \"model this equity grant\", or when uploading comp data to find...",
   "categories": {
     "primary": "people/compensation",
     "also": [
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/comp-analysis/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/comp-analysis/2026-12-14-checklist.md",
     "approved": "2026-12-14",

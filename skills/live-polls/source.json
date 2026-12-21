@@ -1,0 +1,73 @@
+{
+  "id": "live-polls",
+  "name": "Live Polls",
+  "description": "Helps run polls in meetings, workshops and training: when a poll is worth it, how to word it, collecting votes before discussion, hiding results until close, reading the spread, patterns for dot-voting, confidence votes, estimates, word clouds and quizzes, and recording what each result decided. Works with any polling tool.",
+  "categories": {
+    "primary": "people/learning-dev",
+    "also": [
+      "product/pm",
+      "business/project-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-execution/skills/live-polls",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c4503bccd69736fe14396d363b0743d1ccff754db1f16d835d98eff32ce8f522",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "askone.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "close a poll or room someone else is running (only after asking)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/live-polls/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/live-polls/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

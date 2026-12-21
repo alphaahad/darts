@@ -1,0 +1,88 @@
+{
+ "folder": "skills/jira-expert",
+ "content_sha256": "96cf46b086a677e2cb0314589ae73dcfd7b5abf7cc06f8624fa7cdf3c7093e9d",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 918,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 293,
+   "detail": "agent configuration: **Primary Tool**: Atlassian Remote MCP server (bundled `.mcp.json`, server key `atlassian`). Tools surface as `mcp__atlassian__<toolName>`.",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/automation-examples.md",
+   "line": 215,
+   "detail": "### Auto-approve small bugs",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/automation-examples.md",
+   "line": 222,
+   "detail": "- Add comment: \"Auto-approved (low-priority bug)\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13269,
+   "kind": "text"
+  },
+  {
+   "file": "references/AUTOMATION.md",
+   "bytes": 9459,
+   "kind": "text"
+  },
+  {
+   "file": "references/WORKFLOWS.md",
+   "bytes": 6628,
+   "kind": "text"
+  },
+  {
+   "file": "references/automation-examples.md",
+   "bytes": 10091,
+   "kind": "text"
+  },
+  {
+   "file": "references/jql-examples.md",
+   "bytes": 8235,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/jql_query_builder.py",
+   "bytes": 18447,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/workflow_validator.py",
+   "bytes": 14396,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1941,
+   "kind": "text"
+  }
+ ]
+}

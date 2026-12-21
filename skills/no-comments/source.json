@@ -1,0 +1,71 @@
+{
+  "id": "no-comments",
+  "name": "No Comments",
+  "description": "Spawns the pstack comment-sicko reviewer on the current diff, vets its findings, deletes unneeded code comments, keeps or restores comments about constraints the team cannot change, and offers to encode claimed constraints as types, tests or lint rules with the user's approval.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "path": "plugins/pstack/skills/no-comments",
+    "commit": "e7a33843782be4657b28b1207c24a51cb722d96e",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Michael Denyer",
+      "url": "https://github.com/michael-denyer",
+      "role": "author"
+    },
+    {
+      "name": "Lauren Tan",
+      "url": "https://github.com/poteto",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lauren Tan\nCopyright (c) 2026 Michael Denyer",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "fd42c93d91b52843065e9ebe3b5fa70320a586e6060b184479f12037933b3d32",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/no-comments/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/no-comments/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

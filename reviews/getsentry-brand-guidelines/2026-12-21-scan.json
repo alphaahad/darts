@@ -1,0 +1,41 @@
+{
+ "folder": "skills/getsentry-brand-guidelines",
+ "content_sha256": "ee6e24ef8d68a20a4aea7577b447d9db13cf69fd768e4390c284a321fe52306a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "develop.sentry.dev": [
+   "SKILL.md:167",
+   "SKILL.md:168"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5406,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2031,
+   "kind": "text"
+  }
+ ]
+}

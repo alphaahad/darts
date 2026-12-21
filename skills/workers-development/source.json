@@ -39,12 +39,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "b32e7f5cfde20ffad52574f07effe40073036e72170bb643d7343b9ab711653f",
+  "content_sha256": "e1cc3f1eb6bf435648888d898bc76c43a878f0c182e252ef4d1cb4b2ca5024e6",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/workers-development/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/workers-development/2026-12-14-checklist.md",
     "approved": "2026-12-14",

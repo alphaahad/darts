@@ -48,6 +48,8 @@ languages:
 
 > Modified by Darts, 2026-12-19: replaced the placeholder frontmatter description (`">"`) with a real one. Original: https://github.com/claude-office-skills/skills/tree/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/office-to-md
 
+*Modified by Darts, 2026-12-21: reworded the pip install lines as a user prerequisite and removed the Anthropic vision API example.*
+
 # Office to Markdown Skill
 
 ## Overview
@@ -120,8 +122,7 @@ md = MarkItDown(
 
 #### Command Line
 ```bash
-# Install
-pip install markitdown
+# Prerequisite: the user installs markitdown themselves (see Installation)
 
 # Convert file
 markitdown document.docx > output.md
@@ -243,26 +244,6 @@ result = md.convert("document.pdf")
 # Extracts text content
 # Tables converted where detected
 print(result.text_content)
-```
-
-### Image Conversion (with Vision Model)
-
-```python
-from markitdown import MarkItDown
-import anthropic
-
-# Use Claude for image description
-client = anthropic.Anthropic()
-
-md = MarkItDown(
-    llm_client=client,
-    llm_model="claude-sonnet-4-20250514"
-)
-
-result = md.convert("diagram.png")
-print(result.text_content)
-
-# Output: Description of the image content
 ```
 
 ### Batch Conversion
@@ -526,7 +507,10 @@ with open('data_dictionary.md', 'w') as f:
 
 ## Installation
 
+markitdown is a prerequisite: the user installs it themselves before using this skill; the agent does not install packages.
+
 ```bash
+# Run by the user, not the agent
 pip install markitdown
 
 # For image/audio processing

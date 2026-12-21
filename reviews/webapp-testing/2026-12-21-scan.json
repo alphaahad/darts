@@ -1,0 +1,65 @@
+{
+ "folder": "skills/webapp-testing",
+ "content_sha256": "b96ddf1e8033bf421f7071ff712a55a22a399fc730cb93944ed292492124188d",
+ "files": 8,
+ "code_files": 4,
+ "code_lines": 241,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "examples/console_logging.py:1",
+   "examples/element_discovery.py:1",
+   "examples/static_html_automation.py:1"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2837,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4870,
+   "kind": "text"
+  },
+  {
+   "file": "examples/console_logging.py",
+   "bytes": 1181,
+   "kind": "code"
+  },
+  {
+   "file": "examples/element_discovery.py",
+   "bytes": 1654,
+   "kind": "code"
+  },
+  {
+   "file": "examples/static_html_automation.py",
+   "bytes": 1108,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/with_server.py",
+   "bytes": 4939,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2005,
+   "kind": "text"
+  }
+ ]
+}

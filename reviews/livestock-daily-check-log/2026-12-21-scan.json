@@ -1,0 +1,33 @@
+{
+ "folder": "skills/livestock-daily-check-log",
+ "content_sha256": "880d0caf0cfe45ecf635165bbfa036eda785a4613b927b007ed7902652dbafd9",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8194,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1897,
+   "kind": "text"
+  }
+ ]
+}

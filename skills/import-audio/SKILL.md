@@ -16,9 +16,11 @@ allowed-tools:
   - mcp__suno__workspaces-update-clips
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 ## Your Task
 
-In Codex, first follow the [direct-entry guide](../../reference/runtime-compatibility.md#direct-entry-in-codex) from this installed skill's directory.
+In Codex, first follow the direct-entry guide from this installed skill's directory.
 
 **Input**: $ARGUMENTS
 

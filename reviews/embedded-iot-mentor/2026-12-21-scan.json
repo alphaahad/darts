@@ -1,0 +1,38 @@
+{
+ "folder": "skills/embedded-iot-mentor",
+ "content_sha256": "b8d890c462f7755c1ad34c8b66b58d205bddc3201d92595dd40d14cdabdd4fb6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10252,
+   "kind": "text"
+  },
+  {
+   "file": "references/hardware-selection.md",
+   "bytes": 3637,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1949,
+   "kind": "text"
+  }
+ ]
+}

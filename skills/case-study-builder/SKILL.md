@@ -3,6 +3,8 @@ name: case-study-builder
 description: Turn client wins into formatted case studies for proposals, social proof, and sales conversations. Use when someone needs to document results, build credibility, or create reusable proof assets.
 ---
 
+*Modified by Darts, 2026-12-21: removed the "Skill by Brian Wagner" promotional footer (author credit is kept in the catalogue entry).*
+
 # Case Study Builder
 
 Everyone wants social proof. Nobody makes time to create it. You finish a project, the client's happy, you move on — and six months later you're in a sales call with nothing to show.
@@ -220,7 +222,3 @@ Result tier: [1/2/3/4]
 ---
 
 **Cross-reference:** If a client quote was captured here, run `testimonial-collector` to properly format and score it for your testimonial library.
-
----
-
-*Skill by Brian Wagner | AI Marketing Architect | brianrwagner.com*

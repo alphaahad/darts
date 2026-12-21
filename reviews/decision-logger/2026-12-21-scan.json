@@ -1,0 +1,81 @@
+{
+ "folder": "skills/decision-logger",
+ "content_sha256": "d12b248028191ca0a52616f5c3d2d30d993035a6f8e19059b948fae066a35c94",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 631,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 156,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced ~/.claude/ home-dir paths with project-local .skilling/ paths (R13/R",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/decision-entry.md",
+   "line": 18,
+   "detail": "HTML comment addressed to the reader/agent: Leave blank if founder approved the agent recommendation.\r\n     Fill in if founder changed something",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/decision-entry.md",
+   "line": 24,
+   "detail": "HTML comment addressed to the reader/agent: List every proposal explicitly rejected in this discussion.\r\n     These must not be resurfaced witho",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/decision-entry.md",
+   "line": 65,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced ~/.claude/ home-dir paths with project-local .skilling/ paths (R13/R",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 287,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5873,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/decision_tracker.py",
+   "bytes": 24572,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1948,
+   "kind": "text"
+  },
+  {
+   "file": "templates/decision-entry.md",
+   "bytes": 2496,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\block-deal-monitor",
+ "content_sha256": "2124497090549131b8675d094b75be403272d240f0918141305dfa7dc3e721c1",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:186",
+   "LICENSE:195",
+   "LICENSE.txt:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/data-queries.md",
+   "line": 15,
+   "detail": "package install (check pinning): python -m pip install -r ../findata-toolkit-cn/requirements.txt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11274,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 566,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2302,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-queries.md",
+   "bytes": 4399,
+   "kind": "text"
+  },
+  {
+   "file": "references/methodology.md",
+   "bytes": 8748,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-template.md",
+   "bytes": 1392,
+   "kind": "text"
+  }
+ ]
+}

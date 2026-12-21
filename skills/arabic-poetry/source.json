@@ -1,0 +1,76 @@
+{
+  "id": "arabic-poetry",
+  "name": "Arabic Poetry",
+  "description": "Arabic poetry helper (instructions in Arabic): finds verses, explains a line (poet, metre, meaning, rhetoric, occasion), outlines the classical metres with examples, and writes new poems after asking topic, form and length, keeping metre and rhyme. Can search aldiwan.net with curl.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [
+      "everyday/hobbies",
+      "everyday/learning"
+    ],
+    "audience": [
+      "everyone",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "learn",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moshe-ship/hurmoz",
+    "path": "arabic-poetry",
+    "commit": "e053ba8a324984b326710769151d4ae155e40041",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Musa",
+      "url": "https://github.com/moshe-ship",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Musa the Carpenter",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "567fb4c58d40e12b45379db4e106575afc7da2849246d8756f051ebb6448706e",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "curl"
+    ],
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "www.aldiwan.net"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/arabic-poetry/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/arabic-poetry/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

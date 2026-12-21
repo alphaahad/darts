@@ -1,0 +1,58 @@
+{
+ "folder": "skills/agile-product-owner",
+ "content_sha256": "9a62d354fd9d05df3492e398712cecf8ee360ee0296ad41e43c66105d97eb8eb",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 400,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13012,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sprint_planning_template.md",
+   "bytes": 2412,
+   "kind": "text"
+  },
+  {
+   "file": "assets/user_story_template.md",
+   "bytes": 1338,
+   "kind": "text"
+  },
+  {
+   "file": "references/sprint-planning-guide.md",
+   "bytes": 9081,
+   "kind": "text"
+  },
+  {
+   "file": "references/user-story-templates.md",
+   "bytes": 8723,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/user_story_generator.py",
+   "bytes": 16183,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1921,
+   "kind": "text"
+  }
+ ]
+}

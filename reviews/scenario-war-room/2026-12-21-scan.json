@@ -1,0 +1,43 @@
+{
+ "folder": "skills/scenario-war-room",
+ "content_sha256": "3485da222285d702038a66a14854bfd0b321db9ba1a6f281e1155df6d841e397",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 486,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8097,
+   "kind": "text"
+  },
+  {
+   "file": "references/scenario-planning.md",
+   "bytes": 8223,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/scenario_modeler.py",
+   "bytes": 18192,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1881,
+   "kind": "text"
+  }
+ ]
+}

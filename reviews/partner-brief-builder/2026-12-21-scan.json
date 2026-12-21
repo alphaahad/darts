@@ -1,0 +1,33 @@
+{
+ "folder": "skills/partner-brief-builder",
+ "content_sha256": "e2f58768a63e056c3d6eede5772b9ca40b286885ae7c47232ed808d181bdb7a5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6056,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1889,
+   "kind": "text"
+  }
+ ]
+}

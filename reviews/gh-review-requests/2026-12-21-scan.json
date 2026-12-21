@@ -1,0 +1,51 @@
+{
+ "folder": "skills/gh-review-requests",
+ "content_sha256": "a3b6815a3242c48dcaef6f61b85c13d1c4277278ae999aed0a35b12d158ce62e",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 113,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.github.com": [
+   "scripts/fetch_review_requests.py:65"
+  ],
+  "docs.astral.sh": [
+   "SKILL.md:13"
+  ],
+  "github.com": [
+   "SKILL.md:44",
+   "SKILL.md:64",
+   "scripts/fetch_review_requests.py:68",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2574,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/fetch_review_requests.py",
+   "bytes": 3652,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2147,
+   "kind": "text"
+  }
+ ]
+}

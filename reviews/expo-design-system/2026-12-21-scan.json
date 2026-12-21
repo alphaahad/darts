@@ -1,0 +1,54 @@
+{
+ "folder": "skills/expo-design-system",
+ "content_sha256": "9719dcb744fb90c8662967ea6f1bdbbde014ec9bb5ecf37bfd50f60560c13f86",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.apple.com": [
+   "references/native-slop.md:30"
+  ],
+  "expo.dev": [
+   "SKILL.md:344"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19425,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 580,
+   "kind": "text"
+  },
+  {
+   "file": "references/audit.md",
+   "bytes": 8652,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-slop.md",
+   "bytes": 8514,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1981,
+   "kind": "text"
+  }
+ ]
+}

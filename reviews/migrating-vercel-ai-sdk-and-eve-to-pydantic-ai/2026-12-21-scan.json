@@ -1,0 +1,66 @@
+{
+ "folder": "skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai",
+ "content_sha256": "b4bf159e503609aaba7abbfd455ea38b2ab498a6503024aad8fdfbee922e4534",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "ai-sdk.dev": [
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9"
+  ],
+  "eve.dev": [
+   "references/RESEARCH-AND-MAPPING.md:10"
+  ],
+  "github.com": [
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "pydantic.dev": [
+   "references/RESEARCH-AND-MAPPING.md:11",
+   "references/RESEARCH-AND-MAPPING.md:11",
+   "references/RESEARCH-AND-MAPPING.md:11",
+   "references/RESEARCH-AND-MAPPING.md:11",
+   "references/RESEARCH-AND-MAPPING.md:11"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9294,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 328,
+   "kind": "text"
+  },
+  {
+   "file": "references/RESEARCH-AND-MAPPING.md",
+   "bytes": 12516,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 8357,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2143,
+   "kind": "text"
+  }
+ ]
+}

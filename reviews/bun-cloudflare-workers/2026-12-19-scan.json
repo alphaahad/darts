@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\bun-cloudflare-workers",
+ "content_sha256": "debfbd525cbe02a5764c0d2fcf00c8e863d9a84ab80fa97a1f0693982105decb",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:334"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "package install (check pinning): - **Audit before installing** \u2014 Run `socket package score npm <pkg>` or use `socket npm install <pkg>` to check packages",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1082,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9256,
+   "kind": "text"
+  }
+ ]
+}

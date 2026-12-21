@@ -1,0 +1,163 @@
+{
+ "folder": "skills/hugging-science",
+ "content_sha256": "3946863aaaef56619893a93312d4a34d3f6119298e41458a2c3fc52199b847c3",
+ "files": 11,
+ "code_files": 1,
+ "code_lines": 382,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/flagship-resources.md:83",
+   "references/review.md:40",
+   "references/review.md:50"
+  ],
+  "huggingface.co": [
+   "SKILL.md:93",
+   "references/flagship-resources.md:83",
+   "references/flagship-resources.md:83",
+   "references/flagship-resources.md:83",
+   "references/flagship-resources.md:83"
+  ],
+  "huggingscience.co": [
+   "SKILL.md:62",
+   "SKILL.md:63",
+   "SKILL.md:64",
+   "references/review.md:11",
+   "references/review.md:12"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md` | Added explicit license: MIT frontmatter, removed .env / python-dotenv loading instructions, and removed 'Citing Scientifi",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": ".env file: | 2026-12-14 | `references/using-datasets.md`, `references/using-models.md`, `references/using-spaces.md` | Pinned huggingface-hub==1.33.0 and remove",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 12,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: added explicit `license: MIT` frontmatter (R22), removed `.env` / `python-dotenv` credential loading instructions",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/using-datasets.md",
+   "line": 1,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: pinned `huggingface-hub==1.33.0` and removed `python-dotenv` / `.env` loading guidance (SAFETY.md R11, R13). Orig",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/using-datasets.md",
+   "line": 16,
+   "detail": "package install (check pinning): uv pip install 'datasets==5.0.1' 'huggingface-hub==1.33.0'",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/using-models.md",
+   "line": 1,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: removed `python-dotenv` / `.env` loading guidance (SAFETY.md R11, R13). Original: https://github.com/K-Dense-AI/s",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/using-models.md",
+   "line": 28,
+   "detail": "package install (check pinning): uv pip install 'transformers==5.18.0' 'torch==2.14.1' 'datasets==5.0.1' 'huggingface-hub==1.33.0' 'gradio-client==2.7.1'",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/using-spaces.md",
+   "line": 1,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: pinned `huggingface-hub==1.33.0` and removed `python-dotenv` / `.env` loading guidance (SAFETY.md R11, R13). Orig",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/using-spaces.md",
+   "line": 13,
+   "detail": "package install (check pinning): uv pip install 'gradio-client==2.7.1' 'huggingface-hub==1.33.0'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1189,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10901,
+   "kind": "text"
+  },
+  {
+   "file": "references/flagship-resources.md",
+   "bytes": 6191,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6020,
+   "kind": "text"
+  },
+  {
+   "file": "references/topics-and-slugs.md",
+   "bytes": 4670,
+   "kind": "text"
+  },
+  {
+   "file": "references/using-datasets.md",
+   "bytes": 5549,
+   "kind": "text"
+  },
+  {
+   "file": "references/using-models.md",
+   "bytes": 7099,
+   "kind": "text"
+  },
+  {
+   "file": "references/using-spaces.md",
+   "bytes": 5651,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/fetch_catalog.py",
+   "bytes": 14642,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2572,
+   "kind": "text"
+  }
+ ]
+}

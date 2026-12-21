@@ -1,0 +1,45 @@
+{
+ "folder": "skills/write-grant-application",
+ "content_sha256": "999328d859f134025d1dc18ade861fa4c887e3b0bbe26591887d25295a1b79e3",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 564,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4510,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 309,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

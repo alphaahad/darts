@@ -1,0 +1,42 @@
+{
+ "folder": "skills/engineering-advanced-skills",
+ "content_sha256": "0e0b7ce0c63349be1569feab5bd1333c060b3262235029d4b836226cda014f51",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "npx runs a package from the registry: npx agent-skills-cli add alirezarezvani/claude-skills/engineering",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4459,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1913,
+   "kind": "text"
+  }
+ ]
+}

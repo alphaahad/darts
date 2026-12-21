@@ -1,0 +1,48 @@
+{
+ "folder": "skills/alirezarezvani-churn-prevention",
+ "content_sha256": "4cb7fcc4d6f24ac2f69f4442d7fbaaba47e5e8602fb33401207c4fe98d857cd2",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 199,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11073,
+   "kind": "text"
+  },
+  {
+   "file": "references/cancel-flow-playbook.md",
+   "bytes": 8827,
+   "kind": "text"
+  },
+  {
+   "file": "references/dunning-guide.md",
+   "bytes": 8928,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/churn_impact_calculator.py",
+   "bytes": 8108,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2041,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "folder": "skills/stripe-docs",
+ "content_sha256": "016719a20c64ceb84ab55d2377ce99aab8e3937570a3bf54b9013207f3d6ad67",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.stripe.com": [
+   "SKILL.md:16",
+   "SKILL.md:16",
+   "SKILL.md:18"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1403,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1774,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "folder": "skills/datalad",
+ "content_sha256": "73a2177ad1b82ab2894ab69099f5fe67762f86f2a76bed3e37e612f39fbe2369",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "bids.neuroimaging.io": [
+   "references/provenance.md:237"
+  ],
+  "blog.datalad.org": [
+   "references/data-access.md:35",
+   "references/data-access.md:177"
+  ],
+  "checklist.stamped-principles.org": [
+   "references/provenance.md:42",
+   "references/provenance.md:250"
+  ],
+  "datasets.datalad.org": [
+   "references/data-access.md:8"
+  ],
+  "docs.datalad.org": [
+   "SKILL.md:317",
+   "SKILL.md:322",
+   "references/provenance.md:253",
+   "references/publishing.md:199",
+   "references/publishing.md:200"
+  ],
+  "examples.stamped-principles.org": [
+   "references/provenance.md:43",
+   "references/provenance.md:251"
+  ],
+  "git-annex.branchable.com": [
+   "SKILL.md:323",
+   "references/publishing.md:202"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:90",
+   "SKILL.md:329",
+   "references/data-access.md:9"
+  ],
+  "handbook.datalad.org": [
+   "SKILL.md:318",
+   "SKILL.md:319",
+   "SKILL.md:320",
+   "references/provenance.md:247",
+   "references/provenance.md:248"
+  ],
+  "registry.datalad.org": [
+   "SKILL.md:324",
+   "references/data-access.md:7"
+  ],
+  "stamped-principles.org": [
+   "SKILL.md:321",
+   "references/provenance.md:18",
+   "references/provenance.md:249"
+  ],
+  "store.datalad.org": [
+   "references/data-access.md:26"
+  ],
+  "www.w3.org": [
+   "references/provenance.md:231"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 57,
+   "detail": "package install (check pinning): uv pip install \"git-annex==10.20260901.post1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 61,
+   "detail": "package install (check pinning): uv pip install \"datalad==1.6.5\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 62,
+   "detail": "package install (check pinning): uv pip install \"datalad-container==1.2.6\"   # only for containers-run",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 839,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18526,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-access.md",
+   "bytes": 9894,
+   "kind": "text"
+  },
+  {
+   "file": "references/provenance.md",
+   "bytes": 14340,
+   "kind": "text"
+  },
+  {
+   "file": "references/publishing.md",
+   "bytes": 11380,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2650,
+   "kind": "text"
+  }
+ ]
+}

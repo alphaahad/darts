@@ -1,0 +1,87 @@
+{
+ "folder": "skills/arboreto",
+ "content_sha256": "38c7b89c5f526dae8fac4d00c30f2314e4eaa3f2b6aa45e51ccc5131bf5e8d1c",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 104,
+ "suggested_min_class": "C",
+ "domains": {
+  "arboreto.readthedocs.io": [
+   "SKILL.md:180",
+   "references/distributed_computing.md:95"
+  ],
+  "docs.dask.org": [
+   "references/distributed_computing.md:99"
+  ],
+  "docs.scipy.org": [
+   "SKILL.md:184",
+   "references/distributed_computing.md:100"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:181",
+   "SKILL.md:182",
+   "SKILL.md:183"
+  ],
+  "pypi.org": [
+   "SKILL.md:179"
+  ],
+  "scikit-learn.org": [
+   "references/algorithms.md:91"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "package install (check pinning): uv pip install --python .venv-arboreto/bin/python \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 766,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9964,
+   "kind": "text"
+  },
+  {
+   "file": "references/algorithms.md",
+   "bytes": 4411,
+   "kind": "text"
+  },
+  {
+   "file": "references/basic_inference.md",
+   "bytes": 5264,
+   "kind": "text"
+  },
+  {
+   "file": "references/distributed_computing.md",
+   "bytes": 5019,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/basic_grn_inference.py",
+   "bytes": 5033,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2144,
+   "kind": "text"
+  }
+ ]
+}

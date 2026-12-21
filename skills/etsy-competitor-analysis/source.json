@@ -1,0 +1,71 @@
+{
+  "id": "etsy-competitor-analysis",
+  "name": "Etsy Competitor Analysis",
+  "description": "Helps Etsy sellers research competitors - pricing comparison, bestseller analysis and differentiation strategy - and returns a current-state assessment, prioritised actions, tool and strategy options, a timeline and KPIs. General guidance; no Etsy API access.",
+  "categories": {
+    "primary": "business/small-business",
+    "also": [
+      "marketing/performance",
+      "services/retail"
+    ],
+    "audience": [
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "etsy-competitor-analysis",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "801b06025d73b3347340c2133f26e627c66bca494124e0bac2d378c88d1c4e4c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/etsy-competitor-analysis/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/etsy-competitor-analysis/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "folder": "skills/frontend-ui-engineering",
+ "content_sha256": "166e1a39e7811651105f3aa6f4cce17e2467b16dd8cb44272f03aa4ae7c74785",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.w3.org": [
+   "SKILL.md:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/shared/accessibility-checklist.md",
+   "line": 66,
+   "detail": "HTML comment addressed to the reader/agent: NEVER use div/span as buttons",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12573,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/accessibility-checklist.md",
+   "bytes": 5569,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2090,
+   "kind": "text"
+  }
+ ]
+}

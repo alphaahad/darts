@@ -1,0 +1,83 @@
+{
+ "folder": "skills/expo-router",
+ "content_sha256": "a102157195d2e2cb794941ab3e05348a1dd831c1d6f35148ce8b6de8bc3f537b",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.apple.com": [
+   "references/zoom-transitions.md:158"
+  ],
+  "docs.expo.dev": [
+   "references/toolbar-and-headers.md:284",
+   "references/zoom-transitions.md:156",
+   "references/zoom-transitions.md:157"
+  ],
+  "example.com": [
+   "references/zoom-transitions.md:18",
+   "references/zoom-transitions.md:36",
+   "references/zoom-transitions.md:61",
+   "references/zoom-transitions.md:79",
+   "references/zoom-transitions.md:96"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7443,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 426,
+   "kind": "text"
+  },
+  {
+   "file": "references/form-sheet.md",
+   "bytes": 6573,
+   "kind": "text"
+  },
+  {
+   "file": "references/route-structure.md",
+   "bytes": 5335,
+   "kind": "text"
+  },
+  {
+   "file": "references/search.md",
+   "bytes": 5421,
+   "kind": "text"
+  },
+  {
+   "file": "references/tabs.md",
+   "bytes": 13756,
+   "kind": "text"
+  },
+  {
+   "file": "references/toolbar-and-headers.md",
+   "bytes": 8345,
+   "kind": "text"
+  },
+  {
+   "file": "references/zoom-transitions.md",
+   "bytes": 5006,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1957,
+   "kind": "text"
+  }
+ ]
+}

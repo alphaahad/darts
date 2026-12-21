@@ -9,6 +9,8 @@ author: Claude Code
 tags: [learning-path]
 ---
 
+*Modified by Darts, 2026-12-21: removed the "Part of the claude-skills collection" footer.*
+
 # Learning Path
 
 ## Overview
@@ -61,7 +63,3 @@ Required: none
 ## Platforms
 
 Available on: claude.ai, api
-
----
-
-*Part of the [claude-skills](https://github.com/inbharatai/claude-skills) collection — 183+ skills for Claude.*

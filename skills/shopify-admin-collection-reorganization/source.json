@@ -1,0 +1,77 @@
+{
+  "id": "shopify-admin-collection-reorganization",
+  "name": "Shopify Collection Reorganization",
+  "description": "Reorders products in a manual Shopify collection by inventory level so in-stock items show first and out-of-stock items sink to the bottom; previews with dry-run and requires explicit confirmation before the reorder mutation.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/merchandising/shopify-admin-collection-reorganization",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "da682eacc64dbeb821e5a35865c07f2459dbd84aac6387e6835216b0bb34ccf9",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "overwrites a manual collection's product order via collectionReorderProducts (dry-run preview; explicit user confirmation required before the mutation)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-collection-reorganization/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-collection-reorganization/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

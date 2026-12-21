@@ -1,0 +1,37 @@
+{
+ "folder": "skills/grow-pipeline",
+ "content_sha256": "252093316b303996f6c6c5f745a8e42fb185a1304d04484c6299dd3fd7d313bc",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8978,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  }
+ ]
+}

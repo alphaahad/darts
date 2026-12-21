@@ -1,0 +1,43 @@
+{
+ "folder": "skills/signup-flow-cro",
+ "content_sha256": "55928972c02926efec287fd919daafb7eb713b98619f6f8e94b82ee2f60b0a1e",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 320,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9679,
+   "kind": "text"
+  },
+  {
+   "file": "references/signup-cro-playbook.md",
+   "bytes": 4958,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/funnel_drop_analyzer.py",
+   "bytes": 12000,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1903,
+   "kind": "text"
+  }
+ ]
+}

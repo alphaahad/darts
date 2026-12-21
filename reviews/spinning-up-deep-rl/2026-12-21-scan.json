@@ -1,0 +1,222 @@
+{
+ "folder": "skills/spinning-up-deep-rl",
+ "content_sha256": "2e2aa8b15c611000e501f2fcd8420e5da891a4e7bcf50594950ea2b91a163e14",
+ "files": 26,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "chapters/ch02-installation.md:39",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 10,
+   "detail": "package install (check pinning): by a successful `pip install`, it is confirmed by an agent visibly learning.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 23,
+   "detail": "package install (check pinning): - **Editable install**: `pip install -e .` from the cloned repo, so edits to the algorithm",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 35,
+   "detail": "privilege elevation: sudo apt-get update && sudo apt-get install libopenmpi-dev",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 41,
+   "detail": "package install (check pinning): pip install -e .",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 56,
+   "detail": "package install (check pinning): pip install gym[mujoco,robotics]",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 65,
+   "detail": "package install (check pinning): | OpenAI Gym | Required | Installed by `pip install -e .`, MuJoCo envs excluded |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch02-installation.md",
+   "line": 81,
+   "detail": "package install (check pinning): 2. `pip install -e .` (editable) because you are expected to modify the code.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch04-running-experiments.md",
+   "line": 43,
+   "detail": "dynamic eval/exec: - **`eval()` passthrough**: flag values pass through `eval()` before use, so you can name",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "chapters/ch04-running-experiments.md",
+   "line": 127,
+   "detail": "dynamic eval/exec: 5. Values go through `eval()`, so activations and other objects can be named on the command line.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11235,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch01-introduction.md",
+   "bytes": 6247,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch02-installation.md",
+   "bytes": 3963,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch03-algorithm-lineup.md",
+   "bytes": 5896,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch04-running-experiments.md",
+   "bytes": 6317,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch05-experiment-outputs.md",
+   "bytes": 4685,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch06-plotting-results.md",
+   "bytes": 4007,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch07-key-concepts-in-rl.md",
+   "bytes": 8168,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch08-kinds-of-rl-algorithms.md",
+   "bytes": 8342,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch09-intro-to-policy-optimization.md",
+   "bytes": 8873,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch10-spinning-up-as-a-researcher.md",
+   "bytes": 10525,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch11-key-papers-in-deep-rl.md",
+   "bytes": 4678,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch12-exercises.md",
+   "bytes": 5633,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch13-benchmarks.md",
+   "bytes": 5073,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch14-vpg.md",
+   "bytes": 5061,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch15-trpo.md",
+   "bytes": 6175,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch16-ppo.md",
+   "bytes": 7125,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch17-ddpg.md",
+   "bytes": 7663,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch18-td3.md",
+   "bytes": 6144,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch19-sac.md",
+   "bytes": 7985,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch20-logger-and-utilities.md",
+   "bytes": 4906,
+   "kind": "text"
+  },
+  {
+   "file": "cheatsheet.md",
+   "bytes": 5097,
+   "kind": "text"
+  },
+  {
+   "file": "glossary.md",
+   "bytes": 5502,
+   "kind": "text"
+  },
+  {
+   "file": "patterns.md",
+   "bytes": 8058,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1963,
+   "kind": "text"
+  }
+ ]
+}

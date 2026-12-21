@@ -1,0 +1,48 @@
+{
+ "folder": "skills/administrative-services-manager",
+ "content_sha256": "842203d027f497b4d7034e6c607facf65781ac539cc59614a935b40ff37b0957",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10862,
+   "kind": "text"
+  },
+  {
+   "file": "references/artifacts.md",
+   "bytes": 3985,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 5623,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 6517,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2187,
+   "kind": "text"
+  }
+ ]
+}

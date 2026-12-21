@@ -1,0 +1,37 @@
+{
+ "folder": "skills/anthropics-customer-research",
+ "content_sha256": "28de95371601e43eacd4a275d48ce3d381040df83c39850d5f2a7faca40688b9",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10484,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2066,
+   "kind": "text"
+  }
+ ]
+}

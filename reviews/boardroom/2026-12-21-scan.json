@@ -1,0 +1,38 @@
+{
+ "folder": "skills/boardroom",
+ "content_sha256": "0b347c6012cf28543b1f48cc1e05942c194b2abddd7a8d368965e78492139454",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 190,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5072,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1752,
+   "kind": "text"
+  }
+ ]
+}

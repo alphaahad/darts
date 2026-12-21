@@ -1,0 +1,137 @@
+{
+ "folder": "skills/exa-search",
+ "content_sha256": "841791198a7516d959a7a4b00d982ec500262e362642e9610090f3240ba9986e",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 310,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.exa.ai": [
+   "SKILL.md:87",
+   "SKILL.md:101"
+  ],
+  "arxiv.org": [
+   "references/web-search.md:129",
+   "scripts/exa_extract.py:11"
+  ],
+  "dashboard.exa.ai": [
+   "SKILL.md:75"
+  ],
+  "doi.org": [
+   "references/web-search.md:128"
+  ],
+  "exa.ai": [
+   "SKILL.md:10",
+   "SKILL.md:11",
+   "SKILL.md:24",
+   "SKILL.md:97",
+   "SKILL.md:98"
+  ],
+  "example.com": [
+   "references/web-search.md:132"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:20",
+   "SKILL.md:61",
+   "references/web-extract.md:74",
+   "scripts/exa_extract.py:2"
+  ],
+  "www.nature.com": [
+   "scripts/exa_extract.py:12"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md` | Pinned exa-py==2.23.0 and removed python-dotenv[cli]; removed .env file loading in favor of EXA_API_KEY environment varia",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: pinned exa-py==2.23.0 (R11), removed .env loading instructions in favor of EXA_API_KEY environment variable only ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 70,
+   "detail": "package install (check pinning): uv pip install \"exa-py==2.23.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 77,
+   "detail": ".env file: Export the key for the session (do not read `.env` files on disk):",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/exa_extract.py",
+   "line": 29,
+   "detail": "package install (check pinning): 'exa_py not installed. Run: uv pip install \"exa-py==2.23.0\"  (or invoke with: uv run --with \"exa-py==2.23.0\")',",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/exa_search.py",
+   "line": 30,
+   "detail": "package install (check pinning): 'exa_py not installed. Run: uv pip install \"exa-py==2.23.0\"  (or invoke with: uv run --with \"exa-py==2.23.0\")',",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1140,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6321,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-extract.md",
+   "bytes": 3515,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-search.md",
+   "bytes": 6785,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/exa_extract.py",
+   "bytes": 4822,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/exa_search.py",
+   "bytes": 6852,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2286,
+   "kind": "text"
+  }
+ ]
+}

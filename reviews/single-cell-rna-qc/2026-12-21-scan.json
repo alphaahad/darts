@@ -1,0 +1,62 @@
+{
+ "folder": "skills/single-cell-rna-qc",
+ "content_sha256": "583f2c0414482f3c470c41ab0727588a030a65450268932b00715fb3c181af53",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 700,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:3",
+   "LICENSE.txt:195"
+  ],
+  "www.sc-best-practices.org": [
+   "references/scverse_qc_guidelines.md:183",
+   "scripts/qc_analysis.py:5",
+   "scripts/qc_core.py:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.txt",
+   "bytes": 10254,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7980,
+   "kind": "text"
+  },
+  {
+   "file": "references/scverse_qc_guidelines.md",
+   "bytes": 7587,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/qc_analysis.py",
+   "bytes": 9533,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/qc_core.py",
+   "bytes": 6675,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/qc_plotting.py",
+   "bytes": 8501,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2229,
+   "kind": "text"
+  }
+ ]
+}

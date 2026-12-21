@@ -1,0 +1,33 @@
+{
+ "folder": "skills/brand-naming-workshop",
+ "content_sha256": "752d9a35a0556c9ab42cec61811f1589a3739695b009fb131e45065a0bf1ded7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6983,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1900,
+   "kind": "text"
+  }
+ ]
+}

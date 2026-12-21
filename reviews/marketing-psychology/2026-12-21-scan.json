@@ -1,0 +1,38 @@
+{
+ "folder": "skills/marketing-psychology",
+ "content_sha256": "3ecdca981aff27aba7d8537884db60461ac16a8c66d3ac1a680e3b95c762d5e6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6792,
+   "kind": "text"
+  },
+  {
+   "file": "references/mental-models-catalog.md",
+   "bytes": 19341,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1902,
+   "kind": "text"
+  }
+ ]
+}

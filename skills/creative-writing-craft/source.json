@@ -1,0 +1,69 @@
+{
+  "id": "creative-writing-craft",
+  "name": "Creative Writing Craft",
+  "description": "Fiction craft reference loaded per pass: production modes (fresh draft, revision, bridge, alternate take, line polish), prose technique (psychic distance, free indirect discourse, rhythm, interiority, POV), scene construction, style analysis, and short genre notes for fantasy, horror, literary fiction, mystery, romance and thriller.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "learn",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/haowjy/creative-writing-skills",
+    "path": "plugin/agy/skills/creative-writing-craft",
+    "commit": "d9fbc565c208a4c0cef37bc022a466d8c1ae8689",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Jimmy Yao",
+      "url": "https://github.com/haowjy",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "57f643bb9059b3e3fe4a95bc724011e6ff2933dafd317e793afa3efbc44c91f4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/creative-writing-craft/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/creative-writing-craft/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

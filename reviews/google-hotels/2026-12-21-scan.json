@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\google-hotels",
+ "content_sha256": "fec2c15a25edcea8e1c2e39857f90932318bfd6013aad80f7b3d79880384a20f",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "www.example-hotel.com": [
+   "SKILL.md:124"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ],
+  "www.google.com": [
+   "SKILL.md:63",
+   "SKILL.md:78"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 35184,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6104,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "folder": "skills/google-workspace-cli",
+ "content_sha256": "f7d1955e6a256d111b8bb9582e6cb42daf902d94cf91c134a2793d52413c9dff",
+ "files": 14,
+ "code_files": 5,
+ "code_lines": 1717,
+ "suggested_min_class": "C",
+ "domains": {
+  "console.cloud.google.com": [
+   "scripts/auth_setup_guide.py:69"
+  ],
+  "github.com": [
+   "SKILL.md:8",
+   "SKILL.md:59",
+   "SKILL.md:65",
+   "assets/persona-profiles.md:5",
+   "references/gws-command-reference.md:3"
+  ],
+  "www.googleapis.com": [
+   "scripts/auth_setup_guide.py:28",
+   "scripts/auth_setup_guide.py:29",
+   "scripts/auth_setup_guide.py:30",
+   "scripts/auth_setup_guide.py:31",
+   "scripts/auth_setup_guide.py:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 3,
+   "detail": "package install (check pinning): - Pinned `@googleworkspace/cli@0.6.1` in `npm install -g` commands across `SKILL.md`, `references/troubleshooting.md`, `scripts",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): npm install -g @googleworkspace/cli@0.6.1",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 59,
+   "detail": "package install (check pinning): cargo install --git https://github.com/googleworkspace/cli --locked",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": ".env file: # Generate .env template",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gws-command-reference.md",
+   "line": 5,
+   "detail": "package install (check pinning): > **Verify against your installed version.** `gws` builds its command surface dynamically from Google's Discovery Service and i",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 22,
+   "detail": "package install (check pinning): npm install -g @googleworkspace/cli@0.6.1",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 27,
+   "detail": "persistence location: # Add to ~/.zshrc or ~/.bashrc for persistence",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 41,
+   "detail": "npx runs a package from the registry: # Option 2: Use npx without installing",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: npx @googleworkspace/cli --version",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 55,
+   "detail": "package install (check pinning): cargo clean && cargo install --git https://github.com/googleworkspace/cli --locked",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 88,
+   "detail": "browser or OS credential store: ### Keyring/keychain errors",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 90,
+   "detail": "browser or OS credential store: **Error:** `Failed to access keyring` or `SecKeychainFindGenericPassword failed`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 94,
+   "detail": "browser or OS credential store: # macOS: Unlock keychain",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 95,
+   "detail": "browser or OS credential store: security unlock-keychain ~/Library/Keychains/login.keychain-db",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 98,
+   "detail": "privilege elevation: sudo apt install gnome-keyring  # or libsecret",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 244,
+   "detail": "browser or OS credential store: **Keychain access prompts:**",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 246,
+   "detail": "browser or OS credential store: # Allow gws to access keychain without repeated prompts",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 247,
+   "detail": "browser or OS credential store: # In Keychain Access.app, find \"gws\" entries and set \"Allow all applications\"",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 276,
+   "detail": "privilege elevation: sudo apt install gnome-keyring libsecret-1-dev",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 290,
+   "detail": "npx runs a package from the registry: npx @googleworkspace/cli --version",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/auth_setup_guide.py",
+   "line": 6,
+   "detail": ".env file: generates .env templates, lists required scopes, and validates auth.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/auth_setup_guide.py",
+   "line": 162,
+   "detail": ".env file: # Copy to .env and fill in values",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/auth_setup_guide.py",
+   "line": 290,
+   "detail": ".env file: %(prog)s --generate-env               # Generate .env template",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/auth_setup_guide.py",
+   "line": 299,
+   "detail": ".env file: help=\"Generate .env template\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/auth_setup_guide.py",
+   "line": 359,
+   "detail": "package install (check pinning): \"note\": \"Install gws first: npm install -g @googleworkspace/cli@0.6.1  OR  https://github.com/googleworkspace/cli/releases\"}  #",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/gws_doctor.py",
+   "line": 73,
+   "detail": "package install (check pinning): \"Install via: npm install -g @googleworkspace/cli@0.6.1  OR  download from https://github.com/googleworkspace/cli/releases\")  #",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 335,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13238,
+   "kind": "text"
+  },
+  {
+   "file": "assets/persona-profiles.md",
+   "bytes": 9185,
+   "kind": "text"
+  },
+  {
+   "file": "assets/workspace-config.json",
+   "bytes": 1823,
+   "kind": "text"
+  },
+  {
+   "file": "references/gws-command-reference.md",
+   "bytes": 11391,
+   "kind": "text"
+  },
+  {
+   "file": "references/recipes-cookbook.md",
+   "bytes": 9678,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 7933,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/auth_setup_guide.py",
+   "bytes": 14532,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/gws_doctor.py",
+   "bytes": 9603,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/gws_recipe_runner.py",
+   "bytes": 22314,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/output_analyzer.py",
+   "bytes": 11912,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/workspace_audit.py",
+   "bytes": 11666,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2134,
+   "kind": "text"
+  }
+ ]
+}

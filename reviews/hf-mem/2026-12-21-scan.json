@@ -1,0 +1,44 @@
+{
+ "folder": "skills/hf-mem",
+ "content_sha256": "afa07cc18badd70d6425a0e0a6a65dd1639f94d3eb8994db5f70f47348edeaa6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 825,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2370,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1961,
+   "kind": "text"
+  }
+ ]
+}

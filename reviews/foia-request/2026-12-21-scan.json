@@ -1,0 +1,40 @@
+{
+ "folder": "skills/foia-request",
+ "content_sha256": "563e1e025e98cfdbc21489eae8cf54c4b89db148b6f3ddbfc28e9f9707941482",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 944,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4992,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1909,
+   "kind": "text"
+  }
+ ]
+}

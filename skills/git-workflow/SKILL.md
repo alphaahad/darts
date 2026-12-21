@@ -4,6 +4,8 @@ description: "Guided git workflows: prepare PRs, clean up branches, resolve merg
 compatibility: claude-code-only
 ---
 
+*Modified by Darts, 2026-12-21: removed the "Generated with Claude Code" PR-body line; added a confirmation step before push / PR creation.*
+
 # Git Workflow
 
 Guided workflows for common git operations that benefit from structured steps.
@@ -23,6 +25,7 @@ When preparing a pull request:
    - Use the commit history to write the summary — don't rely on memory
 
 3. **Push and create**
+   Confirm with the user before `git push` / `gh pr create`.
    ```bash
    git push -u origin HEAD
    gh pr create --title "..." --body "$(cat <<'EOF'
@@ -31,8 +34,6 @@ When preparing a pull request:
 
    ## Test plan
    - [ ] ...
-
-   🤖 Generated with [Claude Code](https://claude.com/claude-code)
    EOF
    )"
    ```

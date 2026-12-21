@@ -1,0 +1,151 @@
+{
+ "folder": "skills/opentrons-integration",
+ "content_sha256": "ea8b33c2a98d4a3a1a0d43770f0f2d4dc18e2aa652fd82403ff86059596237a7",
+ "files": 19,
+ "code_files": 6,
+ "code_lines": 592,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.opentrons.com": [
+   "SKILL.md:256",
+   "references/api_reference.md:5",
+   "references/api_reference.md:53",
+   "references/api_reference.md:75",
+   "references/api_reference.md:91"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/sources.md:139",
+   "references/sources.md:141",
+   "references/sources.md:143"
+  ],
+  "labware.opentrons.com": [
+   "references/protocol_authoring.md:145",
+   "references/sources.md:92"
+  ],
+  "opentrons.com": [
+   "references/sources.md:131"
+  ],
+  "pypi.org": [
+   "references/sources.md:11",
+   "references/sources.md:136"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 116,
+   "detail": "package install (check pinning): uv pip install --python .venv-opentrons/bin/python -r skills/opentrons-integration/requirements-flex.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/validation_and_operations.md",
+   "line": 28,
+   "detail": "package install (check pinning): uv pip install --python .venv-opentrons/bin/python -r skills/opentrons-integration/requirements-flex.txt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 941,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14816,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 13331,
+   "kind": "text"
+  },
+  {
+   "file": "references/liquid_handling.md",
+   "bytes": 13679,
+   "kind": "text"
+  },
+  {
+   "file": "references/migration-api-2-19-to-2-29.md",
+   "bytes": 9047,
+   "kind": "text"
+  },
+  {
+   "file": "references/modules_and_deck.md",
+   "bytes": 12585,
+   "kind": "text"
+  },
+  {
+   "file": "references/protocol_authoring.md",
+   "bytes": 12040,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 9467,
+   "kind": "text"
+  },
+  {
+   "file": "references/validation_and_operations.md",
+   "bytes": 10717,
+   "kind": "text"
+  },
+  {
+   "file": "requirements-flex.txt",
+   "bytes": 19,
+   "kind": "text"
+  },
+  {
+   "file": "requirements-ot2.txt",
+   "bytes": 18,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/absorbance_reader_template.py",
+   "bytes": 2411,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/basic_protocol_template.py",
+   "bytes": 1919,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ot2_basic_protocol_template.py",
+   "bytes": 1769,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pcr_setup_template.py",
+   "bytes": 4926,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/runtime_parameters_template.py",
+   "bytes": 3406,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/serial_dilution_template.py",
+   "bytes": 3536,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2339,
+   "kind": "text"
+  }
+ ]
+}

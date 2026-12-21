@@ -1,0 +1,144 @@
+{
+ "folder": "skills/social",
+ "content_sha256": "dca44dbb9edfd0171c93a6572bd8ffa1fe26e621e4792c714ce8d46eee32bb24",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "bsky.app": [
+   "references/listening.md:156"
+  ],
+  "example.com": [
+   "references/listening-sources-template.md:58"
+  ],
+  "example.substack.com": [
+   "references/listening-sources-template.md:59"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "SKILL.md:479",
+   "references/chinese-platforms.md:1",
+   "references/listening-sources-template.md:1"
+  ],
+  "hn.algolia.com": [
+   "references/listening.md:141",
+   "references/listening.md:147"
+  ],
+  "linkedin.com": [
+   "references/listening-sources-template.md:109",
+   "references/listening-sources-template.md:112"
+  ],
+  "news.ycombinator.com": [
+   "references/listening.md:142",
+   "references/listening.md:148"
+  ],
+  "public.api.bsky.app": [
+   "references/listening.md:155"
+  ],
+  "reddit.com": [
+   "references/listening.md:124",
+   "references/listening.md:131"
+  ],
+  "tgscope.io": [
+   "references/platforms.md:193",
+   "references/platforms.md:196"
+  ],
+  "www.reddit.com": [
+   "references/listening.md:123",
+   "references/listening.md:130"
+  ],
+  "www.youtube.com": [
+   "references/listening.md:164"
+  ],
+  "x.com": [
+   "references/listening-sources-template.md:115",
+   "references/ship-post.md:68"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3545,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 21600,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 17109,
+   "kind": "text"
+  },
+  {
+   "file": "references/carousel-frameworks.md",
+   "bytes": 11737,
+   "kind": "text"
+  },
+  {
+   "file": "references/chinese-platforms.md",
+   "bytes": 15356,
+   "kind": "text"
+  },
+  {
+   "file": "references/listening-sources-template.md",
+   "bytes": 4537,
+   "kind": "text"
+  },
+  {
+   "file": "references/listening.md",
+   "bytes": 16140,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-limits.md",
+   "bytes": 3072,
+   "kind": "text"
+  },
+  {
+   "file": "references/platforms.md",
+   "bytes": 8748,
+   "kind": "text"
+  },
+  {
+   "file": "references/post-templates.md",
+   "bytes": 4337,
+   "kind": "text"
+  },
+  {
+   "file": "references/reverse-engineering.md",
+   "bytes": 6343,
+   "kind": "text"
+  },
+  {
+   "file": "references/ship-post.md",
+   "bytes": 6355,
+   "kind": "text"
+  },
+  {
+   "file": "references/short-form-video.md",
+   "bytes": 11173,
+   "kind": "text"
+  },
+  {
+   "file": "references/x-algorithm.md",
+   "bytes": 7113,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2529,
+   "kind": "text"
+  }
+ ]
+}

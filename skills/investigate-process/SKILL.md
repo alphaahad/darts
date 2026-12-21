@@ -4,10 +4,12 @@ description: Use when a broad Process Mining business question, observed pattern
 allowed-tools: Read, AskUserQuestion
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # Investigate a process finding
 
-Use the [shared contract](../../references/analysis-contract.md) and
-[investigation method](../../references/investigation-method.md).
+Use the shared contract and
+investigation method.
 Exact metrics, rankings and cases go directly to a specialist; do not impose this loop
 or a baseline overview on a focused request. Route recipes, not new agents.
 
@@ -36,13 +38,13 @@ or a baseline overview on a focused request. Route recipes, not new agents.
 
 | Evidence needed | Use |
 |---|---|
-| Selection or overview | [analytics](../analytics/SKILL.md) |
-| Duration, workload, handoffs | [analyze-performance](../analyze-performance/SKILL.md) |
-| Variants, rework, a case | [analyze-variants](../analyze-variants/SKILL.md) |
-| Attribute associations, alternatives | [analyze-drivers](../analyze-drivers/SKILL.md) |
-| Matched comparisons | [compare-cohorts](../compare-cohorts/SKILL.md) |
-| Outcome/aggregation or metric gap | [derive-metric](../derive-metric/SKILL.md) |
-| Interacting objects | [analyze-objects](../analyze-objects/SKILL.md) |
+| Selection or overview | analytics |
+| Duration, workload, handoffs | analyze-performance |
+| Variants, rework, a case | analyze-variants |
+| Attribute associations, alternatives | analyze-drivers |
+| Matched comparisons | compare-cohorts |
+| Outcome/aggregation or metric gap | derive-metric |
+| Interacting objects | analyze-objects |
 
 Retain a compact audit record: question/definition/provenance, claim/status, selector and
 versions, baseline/modified filters, result references/arguments, counts/denominator,

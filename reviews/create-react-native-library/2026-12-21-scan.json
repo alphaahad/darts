@@ -1,0 +1,103 @@
+{
+ "folder": "skills/create-react-native-library",
+ "content_sha256": "2dcf166dce20a25b99d1d3d8af4304722ba90df5cde9655eb5390ff38a524d51",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/local-library.md:7",
+   "references/scaffold-library.md:7",
+   "source.json:20"
+  ],
+  "nitro.margelo.com": [
+   "references/local-library.md:88",
+   "references/scaffold-library.md:98"
+  ],
+  "oss.callstack.com": [
+   "references/local-library.md:85",
+   "references/scaffold-library.md:95"
+  ],
+  "reactnative.dev": [
+   "references/local-library.md:86",
+   "references/local-library.md:87",
+   "references/scaffold-library.md:96",
+   "references/scaffold-library.md:97"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `SKILL.md`, `references/local-library.md`, `references/scaffold-library.md` | Replaced `npx create-react-na",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/local-library.md",
+   "line": 57,
+   "detail": "package install (check pinning): - Run `yarn install` or `npm install` from the app root to create the symlink under `node_modules` that points to the local lib",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/scaffold-library.md",
+   "line": 31,
+   "detail": "package install (check pinning): - [ ] Run yarn install to set up dependencies",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/scaffold-library.md",
+   "line": 63,
+   "detail": "package install (check pinning): - Run `yarn install` after scaffolding to set up dependencies.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 900,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3072,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 390,
+   "kind": "text"
+  },
+  {
+   "file": "references/local-library.md",
+   "bytes": 4172,
+   "kind": "text"
+  },
+  {
+   "file": "references/scaffold-library.md",
+   "bytes": 4852,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2013,
+   "kind": "text"
+  }
+ ]
+}

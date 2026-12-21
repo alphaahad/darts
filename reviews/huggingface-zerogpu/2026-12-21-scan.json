@@ -1,0 +1,86 @@
+{
+ "folder": "skills/huggingface-zerogpu",
+ "content_sha256": "2f899b3357fe7e8cd06e090b908c4b86778ea22e169cd82c835c7cd78c5adf22",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/cuda-and-deps.md:9",
+   "references/cuda-and-deps.md:62",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "huggingface.co": [
+   "SKILL.md:12",
+   "SKILL.md:34",
+   "SKILL.md:55",
+   "SKILL.md:146",
+   "SKILL.md:262"
+  ],
+  "pypi.org": [
+   "references/cuda-and-deps.md:58"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 81,
+   "detail": "Do not run inference or CUDA kernels at module scope — the real GPU is not attached, so operations either silently run on CPU or fail.",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/how-zerogpu-works.md",
+   "line": 35,
+   "detail": "- At module scope, no real GPU is attached. The fake CUDA tensors do not have data after pack, so `pipe(...)` either fails or silently runs on something other t",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18567,
+   "kind": "text"
+  },
+  {
+   "file": "references/concurrency.md",
+   "bytes": 2643,
+   "kind": "text"
+  },
+  {
+   "file": "references/cuda-and-deps.md",
+   "bytes": 4868,
+   "kind": "text"
+  },
+  {
+   "file": "references/how-quota-works.md",
+   "bytes": 3961,
+   "kind": "text"
+  },
+  {
+   "file": "references/how-zerogpu-works.md",
+   "bytes": 4870,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1975,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/spec-driven-development",
+ "content_sha256": "41749763ab80b0c5af51f75ff231d63393bd66dd0e8b76ad5961cc8db1f3dfc1",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17003,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2057,
+   "kind": "text"
+  }
+ ]
+}

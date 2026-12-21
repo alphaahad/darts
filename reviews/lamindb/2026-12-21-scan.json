@@ -1,0 +1,118 @@
+{
+ "folder": "skills/lamindb",
+ "content_sha256": "44cd9f280c61d24d968f01152f15a5143433f992fb06a52e697f485c3dd8274a",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.lamin.ai": [
+   "references/annotation-validation.md:156",
+   "references/core-concepts.md:127",
+   "references/core-concepts.md:128",
+   "references/data-management.md:110",
+   "references/data-management.md:111"
+  ],
+  "duckdb.org": [
+   "references/integrations.md:137"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/annotation-validation.md:157",
+   "references/annotation-validation.md:158",
+   "references/core-concepts.md:129"
+  ],
+  "pypi.org": [
+   "references/sources.md:14",
+   "references/sources.md:15"
+  ],
+  "storage.example.org": [
+   "references/setup-deployment.md:73"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "package install (check pinning): uv pip install 'lamindb==2.10.0' 'bionty==2.5.0' 'ipython==9.17.1'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-deployment.md",
+   "line": 11,
+   "detail": "package install (check pinning): uv pip install 'lamindb==2.10.0' 'bionty==2.5.0' 'ipython==9.17.1'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-deployment.md",
+   "line": 24,
+   "detail": "package install (check pinning): uv pip install 'lamindb[gcp,zarr-v2,fcs]==2.10.0'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 904,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8033,
+   "kind": "text"
+  },
+  {
+   "file": "references/annotation-validation.md",
+   "bytes": 7101,
+   "kind": "text"
+  },
+  {
+   "file": "references/core-concepts.md",
+   "bytes": 5250,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-management.md",
+   "bytes": 4924,
+   "kind": "text"
+  },
+  {
+   "file": "references/integrations.md",
+   "bytes": 6755,
+   "kind": "text"
+  },
+  {
+   "file": "references/ontologies.md",
+   "bytes": 5945,
+   "kind": "text"
+  },
+  {
+   "file": "references/setup-deployment.md",
+   "bytes": 6520,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 3135,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2155,
+   "kind": "text"
+  }
+ ]
+}

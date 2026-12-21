@@ -1,0 +1,54 @@
+{
+ "folder": "skills/planning-and-task-breakdown",
+ "content_sha256": "b4c337c6d249f6cda57eb7e7da56c6f22d9f2705027fb9e493be8a8ff32f322e",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 164,
+   "detail": "agent configuration: - **External tracker:** if the project's agent rules (`CLAUDE.md`, `AGENTS.md`, etc.) or the user designate an issue tracker (e.g. GitHub I",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1054,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11046,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/definition-of-done.md",
+   "bytes": 3798,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2057,
+   "kind": "text"
+  }
+ ]
+}

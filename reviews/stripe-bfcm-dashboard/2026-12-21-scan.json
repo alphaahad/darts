@@ -1,0 +1,75 @@
+{
+ "folder": "skills/stripe-bfcm-dashboard",
+ "content_sha256": "0dbcd65708316b56dd986a84a2f6191386c4136b646ff9dbb0dd9415bd0030bb",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "references/dashboard-design.md:160"
+  ],
+  "docs.stripe.com": [
+   "SKILL.md:16",
+   "SKILL.md:16",
+   "SKILL.md:18",
+   "SKILL.md:75",
+   "SKILL.md:75"
+  ],
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "package install (check pinning): - **Charts: npm → CDN → inline SVG**: Try `npm install @stripe/charts` first (if the output is a project with a package manager",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/dashboard-design.md",
+   "line": 144,
+   "detail": "package install (check pinning): npm install @stripe/charts",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9955,
+   "kind": "text"
+  },
+  {
+   "file": "references/dashboard-design.md",
+   "bytes": 16635,
+   "kind": "text"
+  },
+  {
+   "file": "references/dashboard-output.md",
+   "bytes": 13900,
+   "kind": "text"
+  },
+  {
+   "file": "references/queries.md",
+   "bytes": 28682,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1822,
+   "kind": "text"
+  }
+ ]
+}

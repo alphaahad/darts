@@ -1,0 +1,33 @@
+{
+ "folder": "skills/verify-a-local-news-claim",
+ "content_sha256": "56e795436b366f773005607da2983abd824f9f8c3ccd2394586ee2baf966629e",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7589,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1873,
+   "kind": "text"
+  }
+ ]
+}

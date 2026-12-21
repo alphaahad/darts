@@ -1,0 +1,43 @@
+{
+ "folder": "skills/company-os",
+ "content_sha256": "f036368bb32885fe19fd1519789dc54e054af6b8631f63d0308544019ce2c9fb",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10638,
+   "kind": "text"
+  },
+  {
+   "file": "references/implementation-guide.md",
+   "bytes": 10239,
+   "kind": "text"
+  },
+  {
+   "file": "references/os-comparison.md",
+   "bytes": 11238,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1839,
+   "kind": "text"
+  }
+ ]
+}

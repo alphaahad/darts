@@ -1,0 +1,59 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\small-cap-growth-identifier",
+ "content_sha256": "bbd29078f9eaaa04c01a70024b91c3514c9741b5d63cc9c0f915cc82aa5ff792",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:186",
+   "LICENSE:195",
+   "LICENSE.txt:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/data-queries.md",
+   "line": 15,
+   "detail": "package install (check pinning): python -m pip install -r ../findata-toolkit-cn/requirements.txt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11274,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 565,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3877,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-queries.md",
+   "bytes": 2939,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-template.md",
+   "bytes": 3550,
+   "kind": "text"
+  },
+  {
+   "file": "references/small-cap-screening-criteria.md",
+   "bytes": 7042,
+   "kind": "text"
+  }
+ ]
+}

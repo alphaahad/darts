@@ -1,0 +1,58 @@
+{
+ "folder": "skills/game-universe-studio",
+ "content_sha256": "7dfb9d59df4dd884f064d7c42839f416050110be7da226a1c48a636353182872",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 240,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2924,
+   "kind": "text"
+  },
+  {
+   "file": "examples/indie-game-showcase-manifest.json",
+   "bytes": 1736,
+   "kind": "text"
+  },
+  {
+   "file": "references/character-ortho-spec.md",
+   "bytes": 1942,
+   "kind": "text"
+  },
+  {
+   "file": "references/game-manifest-schema.md",
+   "bytes": 2679,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-audio-synth-primitives.md",
+   "bytes": 2357,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/game_manifest_validator.py",
+   "bytes": 10366,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1944,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/playlist-brief",
+ "content_sha256": "7f53433daefa6957194c15810c607e754383d209ec5eff9aef5f3d55cbbec07c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6529,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1854,
+   "kind": "text"
+  }
+ ]
+}

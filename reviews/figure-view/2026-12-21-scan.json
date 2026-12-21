@@ -1,0 +1,80 @@
+{
+ "folder": "skills/figure-view",
+ "content_sha256": "dc1bab9e69eb19d6d478f6cb1711bf70cdfaab40589be6a90f6381a10bc97120",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 938,
+ "suggested_min_class": "C",
+ "domains": {
+  "gist.github.com": [
+   "references/design.md:57"
+  ],
+  "github.com": [
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "posit-dev.github.io": [
+   "references/design.md:45"
+  ],
+  "www.w3.org": [
+   "references/design.md:51"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 637,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 2987,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7677,
+   "kind": "text"
+  },
+  {
+   "file": "assets/enlarge-controls.html",
+   "bytes": 2741,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 1942,
+   "kind": "text"
+  },
+  {
+   "file": "references/design.md",
+   "bytes": 5104,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/render_figure.py",
+   "bytes": 14902,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/view_figure.py",
+   "bytes": 28640,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1968,
+   "kind": "text"
+  }
+ ]
+}

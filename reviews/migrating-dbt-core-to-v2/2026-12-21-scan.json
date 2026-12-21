@@ -1,0 +1,66 @@
+{
+ "folder": "skills/migrating-dbt-core-to-v2",
+ "content_sha256": "37a50c6a407b40f49f13e78a639d4509c060e6c4a45bb610de8c46b2c604ea74",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.github.com": [
+   "SKILL.md:174"
+  ],
+  "github.com": [
+   "SKILL.md:87",
+   "SKILL.md:89",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 174,
+   "detail": "- Known GitHub issues — **always search proactively**: use `WebFetch` with URL `https://api.github.com/search/issues?q=repo:dbt-labs/dbt-fusion+<error_code>+<ke",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18753,
+   "kind": "text"
+  },
+  {
+   "file": "references/README.md",
+   "bytes": 774,
+   "kind": "text"
+  },
+  {
+   "file": "references/classification-categories.md",
+   "bytes": 13146,
+   "kind": "text"
+  },
+  {
+   "file": "references/error-patterns-reference.md",
+   "bytes": 10490,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2186,
+   "kind": "text"
+  }
+ ]
+}

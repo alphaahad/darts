@@ -1,0 +1,58 @@
+{
+ "folder": "skills/i-have-adhd",
+ "content_sha256": "ca5fc552f5aae0d8670ccb6a0ede38c76e69f2a3f341924acce95f0815838086",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 124,
+   "detail": "recursive delete: 2. Destructive action ahead (`rm -rf`, force push, schema migration, dropping a table). Confirm before acting. Safety wins over brevity.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 512,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7201,
+   "kind": "text"
+  },
+  {
+   "file": "agents/gemini.toml",
+   "bytes": 2654,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 238,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1965,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "folder": "skills/saas-metrics-coach",
+ "content_sha256": "9d686f9477fc770cfe4702df3146f42302507dfea7523d22f7ad3252d98a7f13",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 595,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5947,
+   "kind": "text"
+  },
+  {
+   "file": "assets/input-template.md",
+   "bytes": 747,
+   "kind": "text"
+  },
+  {
+   "file": "references/benchmarks.md",
+   "bytes": 2631,
+   "kind": "text"
+  },
+  {
+   "file": "references/formulas.md",
+   "bytes": 2596,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/metrics_calculator.py",
+   "bytes": 9950,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/quick_ratio_calculator.py",
+   "bytes": 6315,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/unit_economics_simulator.py",
+   "bytes": 7310,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1926,
+   "kind": "text"
+  }
+ ]
+}

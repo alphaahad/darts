@@ -1,0 +1,38 @@
+{
+ "folder": "skills/observability-and-instrumentation",
+ "content_sha256": "c61f099d4512ed2b3aa733098f4139321b68d312b914513865692a209b77183c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13949,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/observability-checklist.md",
+   "bytes": 5129,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2000,
+   "kind": "text"
+  }
+ ]
+}

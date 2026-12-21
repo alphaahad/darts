@@ -1,0 +1,34 @@
+{
+ "folder": "skills/prisma-postgres",
+ "content_sha256": "2817f33e4186476c3c79e44c66c1b101573620499ebdde8e22d128a5535ac9cd",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:12",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 662,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1888,
+   "kind": "text"
+  }
+ ]
+}

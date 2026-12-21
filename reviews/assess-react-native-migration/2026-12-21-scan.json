@@ -1,0 +1,38 @@
+{
+ "folder": "skills/assess-react-native-migration",
+ "content_sha256": "d17c619f8472f60996a3396f8fa99e4e21977257d123901284ba6978b67cc418",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14783,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 431,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2060,
+   "kind": "text"
+  }
+ ]
+}

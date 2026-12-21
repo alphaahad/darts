@@ -1,0 +1,109 @@
+{
+ "folder": "skills/polars-bio",
+ "content_sha256": "14f948d50157af8a9da4485f68a6aa0f1a09a3a06c5054876d4c6f2a45f5cb1d",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "biodatageeks.org": [
+   "references/bioframe_migration.md:4",
+   "references/configuration.md:88",
+   "references/file_io.md:3",
+   "references/file_io.md:4",
+   "references/file_io.md:5"
+  ],
+  "bioframe.readthedocs.io": [
+   "references/bioframe_migration.md:5"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:14",
+   "SKILL.md:30",
+   "references/configuration.md:3"
+  ],
+  "pypi.org": [
+   "SKILL.md:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 25,
+   "detail": "package install (check pinning): uv pip install \"polars-bio==0.36.0\" \"polars==1.44.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "package install (check pinning): uv pip install \"polars-bio[pandas]==0.36.0\" \"polars==1.44.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bioframe_migration.md",
+   "line": 66,
+   "detail": "package install (check pinning): uv pip install \"polars-bio[pandas]==0.36.0\" \"polars==1.44.2\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1024,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12329,
+   "kind": "text"
+  },
+  {
+   "file": "references/bioframe_migration.md",
+   "bytes": 4983,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 4493,
+   "kind": "text"
+  },
+  {
+   "file": "references/file_io.md",
+   "bytes": 11968,
+   "kind": "text"
+  },
+  {
+   "file": "references/interval_operations.md",
+   "bytes": 7520,
+   "kind": "text"
+  },
+  {
+   "file": "references/pileup_operations.md",
+   "bytes": 6126,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql_processing.md",
+   "bytes": 5830,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2127,
+   "kind": "text"
+  }
+ ]
+}

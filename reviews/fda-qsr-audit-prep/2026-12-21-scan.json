@@ -1,0 +1,38 @@
+{
+ "folder": "skills/fda-qsr-audit-prep",
+ "content_sha256": "04f58a61c6be19b58071971d4a1702f40ae70df193dc1dca836fca660a845c9f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 92,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6877,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1712,
+   "kind": "text"
+  }
+ ]
+}

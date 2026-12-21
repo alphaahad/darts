@@ -1,0 +1,40 @@
+{
+ "folder": "skills/anti-defensive-writing",
+ "content_sha256": "70ca97c41223249f343cd936d66da3b710ea2a6f7940c6bf79d055e7fa18ec06",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:17",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1647,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8937,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2021,
+   "kind": "text"
+  }
+ ]
+}

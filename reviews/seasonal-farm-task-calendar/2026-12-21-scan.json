@@ -1,0 +1,33 @@
+{
+ "folder": "skills/seasonal-farm-task-calendar",
+ "content_sha256": "b9c7215d77987ee09b5337a1883f9d7f7d825e3ffd5f6850687736d3dd99bf5d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10571,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1891,
+   "kind": "text"
+  }
+ ]
+}

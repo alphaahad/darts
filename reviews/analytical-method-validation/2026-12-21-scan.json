@@ -1,0 +1,168 @@
+{
+ "folder": "skills/analytical-method-validation",
+ "content_sha256": "bf2eb8784e37d149e547c1c049c59649d3d1e1a0f9ca83135b875f33d49d3816",
+ "files": 20,
+ "code_files": 8,
+ "code_lines": 3363,
+ "suggested_min_class": "C",
+ "domains": {
+  "clsi.org": [
+   "references/compendial-and-clsi.md:52",
+   "references/compendial-and-clsi.md:53",
+   "references/compendial-and-clsi.md:54",
+   "references/compendial-and-clsi.md:55",
+   "references/compendial-and-clsi.md:56"
+  ],
+  "database.ich.org": [
+   "references/ich-m10-bioanalytical.md:6",
+   "references/ich-q2r2.md:7",
+   "references/source-ledger.md:16",
+   "references/source-ledger.md:17",
+   "references/source-ledger.md:18"
+  ],
+  "doi.usp.org": [
+   "references/source-ledger.md:44",
+   "references/source-ledger.md:47",
+   "references/source-ledger.md:50",
+   "scripts/_catalog.py:71",
+   "scripts/_catalog.py:86"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "itl.nist.gov": [
+   "references/source-ledger.md:87"
+  ],
+  "www.cms.gov": [
+   "references/compendial-and-clsi.md:75",
+   "references/source-ledger.md:79",
+   "references/source-ledger.md:80"
+  ],
+  "www.ema.europa.eu": [
+   "references/source-ledger.md:19"
+  ],
+  "www.iso.org": [
+   "references/compendial-and-clsi.md:85",
+   "references/source-ledger.md:75",
+   "scripts/_catalog.py:133"
+  ],
+  "www.itl.nist.gov": [
+   "references/source-ledger.md:88",
+   "references/source-ledger.md:89"
+  ],
+  "www.usp.org": [
+   "references/source-ledger.md:45"
+  ],
+  "www.uspnf.com": [
+   "references/compendial-and-clsi.md:35",
+   "references/source-ledger.md:53"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 806,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19196,
+   "kind": "text"
+  },
+  {
+   "file": "assets/validation-protocol-template.md",
+   "bytes": 4247,
+   "kind": "text"
+  },
+  {
+   "file": "assets/validation-report-template.md",
+   "bytes": 4027,
+   "kind": "text"
+  },
+  {
+   "file": "references/compendial-and-clsi.md",
+   "bytes": 7820,
+   "kind": "text"
+  },
+  {
+   "file": "references/framework-selection.md",
+   "bytes": 5427,
+   "kind": "text"
+  },
+  {
+   "file": "references/ich-m10-bioanalytical.md",
+   "bytes": 9001,
+   "kind": "text"
+  },
+  {
+   "file": "references/ich-q2r2.md",
+   "bytes": 13759,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-ledger.md",
+   "bytes": 7718,
+   "kind": "text"
+  },
+  {
+   "file": "references/statistics.md",
+   "bytes": 13379,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_catalog.py",
+   "bytes": 23851,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 34649,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_accuracy_precision.py",
+   "bytes": 16422,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_bioanalytical_run.py",
+   "bytes": 13832,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_detection_limits.py",
+   "bytes": 14834,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_response.py",
+   "bytes": 10262,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/compare_methods.py",
+   "bytes": 9346,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_validation.py",
+   "bytes": 15478,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2285,
+   "kind": "text"
+  }
+ ]
+}

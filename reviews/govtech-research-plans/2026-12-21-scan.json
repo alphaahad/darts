@@ -1,0 +1,71 @@
+{
+ "folder": "skills/govtech-research-plans",
+ "content_sha256": "4fc059d8c43e7242ec6297712654d1b44dbe5b4f532b6fe91a1ed81537f10fd0",
+ "files": 10,
+ "code_files": 1,
+ "code_lines": 116,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/docx-build.md:1",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10486,
+   "kind": "text"
+  },
+  {
+   "file": "references/concept-testing.md",
+   "bytes": 3329,
+   "kind": "text"
+  },
+  {
+   "file": "references/discovery-interviews.md",
+   "bytes": 3940,
+   "kind": "text"
+  },
+  {
+   "file": "references/docx-build.md",
+   "bytes": 2658,
+   "kind": "text"
+  },
+  {
+   "file": "references/standard-blocks.md",
+   "bytes": 6023,
+   "kind": "text"
+  },
+  {
+   "file": "references/usability-testing.md",
+   "bytes": 4178,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/docx_helpers.js",
+   "bytes": 4983,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2185,
+   "kind": "text"
+  }
+ ]
+}

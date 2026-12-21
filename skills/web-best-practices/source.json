@@ -42,7 +42,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "4580c49097c1b69867d18467acc21a4d55ba528f4dd2bef5198be69ebfc910ce",
+  "content_sha256": "078e3e2df4659acfd5081ea9dae0ddd61e8bd334cfe64f5369283dc7e66012de",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -58,13 +58,13 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/web-best-practices/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/web-best-practices/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

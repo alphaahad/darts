@@ -1,0 +1,429 @@
+{
+ "folder": "skills/bids",
+ "content_sha256": "1408955d95e25659f2da878a963cc891a11cb7325ead3f3881941b8812c56af0",
+ "files": 11,
+ "code_files": 1,
+ "code_lines": 101,
+ "suggested_min_class": "C",
+ "domains": {
+  "atlas.brain-map.org": [
+   "references/bids_schema.json:4917"
+  ],
+  "bids-specification--1680.org.readthedocs.build": [
+   "references/beps.yml:153"
+  ],
+  "bids-specification--1902.org.readthedocs.build": [
+   "references/beps.yml:133"
+  ],
+  "bids-specification--2022.org.readthedocs.build": [
+   "references/beps.yml:556"
+  ],
+  "bids-specification--2123.org.readthedocs.build": [
+   "references/beps.yml:381"
+  ],
+  "bids-specification--2231.org.readthedocs.build": [
+   "references/beps.yml:640"
+  ],
+  "bids-specification--2258.org.readthedocs.build": [
+   "references/beps.yml:109"
+  ],
+  "bids-specification--2267.org.readthedocs.build": [
+   "references/beps.yml:587"
+  ],
+  "bids-specification--2307.org.readthedocs.build": [
+   "references/beps.yml:276"
+  ],
+  "bids-specification--2333.org.readthedocs.build": [
+   "references/beps.yml:616"
+  ],
+  "bids-specification--518.org.readthedocs.build": [
+   "references/beps.yml:42"
+  ],
+  "bids-specification--519.org.readthedocs.build": [
+   "references/beps.yml:64"
+  ],
+  "bids-specification--967.org.readthedocs.build": [
+   "references/beps.yml:331"
+  ],
+  "bids-specification.readthedocs.io": [
+   "SKILL.md:102",
+   "SKILL.md:213",
+   "references/bids_specification.md:147",
+   "references/bids_specification.md:151",
+   "references/core_workflows.md:203"
+  ],
+  "bids-standard.github.io": [
+   "SKILL.md:215",
+   "SKILL.md:217"
+  ],
+  "bids-validator.readthedocs.io": [
+   "references/core_workflows.md:187"
+  ],
+  "bids.neuroimaging.io": [
+   "SKILL.md:214",
+   "references/beps.yml:262"
+  ],
+  "bidscoin.readthedocs.io": [
+   "references/conversion_tools.md:399",
+   "references/conversion_tools.md:487",
+   "references/conversion_tools.md:488"
+  ],
+  "citation-file-format.github.io": [
+   "references/bids_schema.json:4308"
+  ],
+  "creativecommons.org": [
+   "SKILL.md:9"
+  ],
+  "dicom.nema.org": [
+   "references/bids_schema.json:1492",
+   "references/bids_schema.json:19332"
+  ],
+  "docs.google.com": [
+   "references/beps.yml:24",
+   "references/beps.yml:40",
+   "references/beps.yml:85",
+   "references/beps.yml:131",
+   "references/beps.yml:151"
+  ],
+  "docs.openmicroscopy.org": [
+   "references/bids_schema.json:4211"
+  ],
+  "docutils.sourceforge.io": [
+   "references/bids_schema.json:4231",
+   "references/bids_schema.json:4313",
+   "references/bids_schema.json:4318"
+  ],
+  "doi.org": [
+   "references/bids_schema.json:2620",
+   "references/bids_schema.json:2627",
+   "references/bids_schema.json:2627",
+   "references/bids_schema.json:3894",
+   "references/bids_schema.json:4419"
+  ],
+  "eeglab.org": [
+   "references/bids_schema.json:2969",
+   "references/bids_schema.json:2974"
+  ],
+  "en.wikipedia.org": [
+   "references/bids_schema.json:4251"
+  ],
+  "fmriprep.org": [
+   "references/core_workflows.md:540"
+  ],
+  "genomebiology.biomedcentral.com": [
+   "references/bids_schema.json:6232"
+  ],
+  "gin.g-node.org": [
+   "references/beps.yml:439"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:17",
+   "SKILL.md:102",
+   "SKILL.md:103",
+   "SKILL.md:176"
+  ],
+  "heudiconv.readthedocs.io": [
+   "SKILL.md:219",
+   "references/conversion_tools.md:12",
+   "references/conversion_tools.md:13"
+  ],
+  "metacpan.org": [
+   "references/bids_schema.json:4303"
+  ],
+  "mne.tools": [
+   "references/bids_schema.json:2648"
+  ],
+  "mriqc.readthedocs.io": [
+   "references/core_workflows.md:541"
+  ],
+  "nipy.org": [
+   "references/bids_schema.json:3264"
+  ],
+  "nwb-schema.readthedocs.io": [
+   "references/bids_schema.json:4201"
+  ],
+  "obofoundry.org": [
+   "references/bids_schema.json:4983"
+  ],
+  "osf.io": [
+   "references/bids_schema.json:4171"
+  ],
+  "owncloud.gwdg.de": [
+   "references/bids_schema.json:9448"
+  ],
+  "qmrlab.org": [
+   "references/bids_schema.json:9584"
+  ],
+  "qsiprep.readthedocs.io": [
+   "references/core_workflows.md:542"
+  ],
+  "raw.githubusercontent.com": [
+   "scripts/update_schema.py:8",
+   "scripts/update_schema.py:25"
+  ],
+  "rrid.site": [
+   "references/bids_schema.json:2060",
+   "references/bids_schema.json:4434",
+   "references/bids_schema.json:7800",
+   "references/bids_schema.json:8158",
+   "references/bids_schema.json:8158"
+  ],
+  "sccn.ucsd.edu": [
+   "references/bids_schema.json:4131",
+   "references/bids_schema.json:4131",
+   "references/bids_schema.json:4236",
+   "references/bids_schema.json:4236"
+  ],
+  "tedana.readthedocs.io": [
+   "references/bids_schema.json:9564"
+  ],
+  "tee-ar-ex.github.io": [
+   "references/beps.yml:626"
+  ],
+  "unfmontreal.github.io": [
+   "references/conversion_tools.md:263",
+   "references/conversion_tools.md:485"
+  ],
+  "www.awaresystems.be": [
+   "references/bids_schema.json:4206"
+  ],
+  "www.biosemi.com": [
+   "references/bids_schema.json:4081"
+  ],
+  "www.brainproducts.com": [
+   "references/bids_schema.json:4126",
+   "references/bids_schema.json:4276",
+   "references/bids_schema.json:4281"
+  ],
+  "www.cognitiveatlas.org": [
+   "references/bids_schema.json:5085"
+  ],
+  "www.cogpo.org": [
+   "references/bids_schema.json:5092"
+  ],
+  "www.dicomlookup.com": [
+   "references/bids_schema.json:1492",
+   "references/bids_schema.json:4492",
+   "references/bids_schema.json:4719",
+   "references/bids_schema.json:4866",
+   "references/bids_schema.json:4885"
+  ],
+  "www.ebi.ac.uk": [
+   "references/bids_schema.json:4878"
+  ],
+  "www.edfplus.info": [
+   "references/bids_schema.json:4121",
+   "references/bids_schema.json:4121"
+  ],
+  "www.encodeproject.org": [
+   "references/bids_schema.json:1924"
+  ],
+  "www.fieldtriptoolbox.org": [
+   "references/bids_schema.json:3259"
+  ],
+  "www.hhs.gov": [
+   "references/bids_schema.json:11932"
+  ],
+  "www.json.org": [
+   "references/bids_schema.json:8510"
+  ],
+  "www.libpng.org": [
+   "references/bids_schema.json:4216"
+  ],
+  "www.markdownguide.org": [
+   "references/bids_schema.json:4313",
+   "references/bids_schema.json:4318",
+   "references/bids_schema.json:4318"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/bids_schema.json:2019",
+   "references/bids_schema.json:2021",
+   "references/bids_schema.json:4333",
+   "references/bids_schema.json:4525",
+   "references/bids_schema.json:6879"
+  ],
+  "www.nitrc.org": [
+   "references/bids_schema.json:3209",
+   "references/bids_schema.json:3214",
+   "references/bids_schema.json:3219",
+   "references/bids_schema.json:3224",
+   "references/bids_schema.json:3229"
+  ],
+  "www.nsf.gov": [
+   "references/beps.yml:450"
+  ],
+  "www.protocols.io": [
+   "references/bids_schema.json:6507",
+   "references/bids_schema.json:8130"
+  ],
+  "www.templateflow.org": [
+   "references/bids_specification.md:147"
+  ],
+  "www.teuniz.net": [
+   "references/bids_schema.json:4081"
+  ],
+  "www.w3schools.com": [
+   "references/bids_schema.json:8554"
+  ],
+  "zarr.readthedocs.io": [
+   "references/bids_schema.json:4186"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "package install (check pinning): uv pip install \"pybids==0.22.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "package install (check pinning): uv pip install \"bids-validator-deno==3.1.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 63,
+   "detail": "package install (check pinning): uv pip install \"heudiconv==1.7.0\"       # HeuDiConv - heuristic-based DICOM conversion",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "package install (check pinning): uv pip install \"dcm2bids==3.3.1\"        # dcm2bids - config-file-based conversion",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": "package install (check pinning): # BIDScoin: uv pip install \"bidscoin==4.6.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 68,
+   "detail": "package install (check pinning): uv pip install \"nibabel==5.5.0\"         # NIfTI/other neuroimaging file I/O",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 69,
+   "detail": "package install (check pinning): uv pip install \"pydicom==3.0.2\"         # DICOM file reading (used by converters)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/conversion_tools.md",
+   "line": 18,
+   "detail": "package install (check pinning): uv pip install \"heudiconv==1.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/conversion_tools.md",
+   "line": 268,
+   "detail": "package install (check pinning): uv pip install \"dcm2bids==3.3.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/conversion_tools.md",
+   "line": 404,
+   "detail": "package install (check pinning): uv pip install \"bidscoin[dcm2niix2bids]==4.6.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/core_workflows.md",
+   "line": 153,
+   "detail": "package install (check pinning): uv pip install \"bids-validator-deno==3.1.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/core_workflows.md",
+   "line": 179,
+   "detail": "package install (check pinning): The older Node.js-based validator (`npm install -g bids-validator@1.15.0`) is deprecated in favor of the Deno-based version. Us",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1220,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15511,
+   "kind": "text"
+  },
+  {
+   "file": "references/beps.yml",
+   "bytes": 26028,
+   "kind": "text"
+  },
+  {
+   "file": "references/bids_schema.json",
+   "bytes": 847041,
+   "kind": "text"
+  },
+  {
+   "file": "references/bids_specification.md",
+   "bytes": 9413,
+   "kind": "text"
+  },
+  {
+   "file": "references/conversion_tools.md",
+   "bytes": 21235,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_workflows.md",
+   "bytes": 21318,
+   "kind": "text"
+  },
+  {
+   "file": "references/metadata_fields.md",
+   "bytes": 11823,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/update_schema.py",
+   "bytes": 4149,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2475,
+   "kind": "text"
+  }
+ ]
+}

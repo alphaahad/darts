@@ -1,0 +1,157 @@
+{
+ "folder": "skills/ci-cd-pipeline-builder",
+ "content_sha256": "64c2c58ec910b54aa3f616410961906732ee721e1ab26778ab8c6b36ef896b3a",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 542,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 41,
+   "detail": "agent configuration: cp -R engineering/ci-cd-pipeline-builder ~/.codex/skills/ci-cd-pipeline-builder",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/github-actions-templates.md",
+   "line": 38,
+   "detail": "package install (check pinning): - run: python3 -m pip install -U pip",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/github-actions-templates.md",
+   "line": 39,
+   "detail": "package install (check pinning): - run: python3 -m pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gitlab-ci-templates.md",
+   "line": 36,
+   "detail": "package install (check pinning): - python3 -m pip install -U pip",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gitlab-ci-templates.md",
+   "line": 37,
+   "detail": "package install (check pinning): - python3 -m pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/pipeline_generator.py",
+   "line": 99,
+   "detail": "package install (check pinning): return \"pnpm install --frozen-lockfile\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/pipeline_generator.py",
+   "line": 101,
+   "detail": "package install (check pinning): return \"yarn install --frozen-lockfile\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/pipeline_generator.py",
+   "line": 150,
+   "detail": "package install (check pinning): \"      - run: python3 -m pip install -U pip\",  # noqa: SEC-AUDITOR (step text in the generated CI file)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/pipeline_generator.py",
+   "line": 151,
+   "detail": "package install (check pinning): \"      - run: python3 -m pip install -r requirements.txt || true\",  # noqa: SEC-AUDITOR (step text in the generated CI file)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/pipeline_generator.py",
+   "line": 250,
+   "detail": "package install (check pinning): \"    - python3 -m pip install -U pip\",  # noqa: SEC-AUDITOR (step text in the generated CI file)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/pipeline_generator.py",
+   "line": 251,
+   "detail": "package install (check pinning): \"    - python3 -m pip install -r requirements.txt || true\",  # noqa: SEC-AUDITOR (step text in the generated CI file)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1213,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3213,
+   "kind": "text"
+  },
+  {
+   "file": "references/deployment-gates.md",
+   "bytes": 446,
+   "kind": "text"
+  },
+  {
+   "file": "references/github-actions-templates.md",
+   "bytes": 799,
+   "kind": "text"
+  },
+  {
+   "file": "references/gitlab-ci-templates.md",
+   "bytes": 515,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipeline-design-notes.md",
+   "bytes": 2334,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/pipeline_generator.py",
+   "bytes": 11495,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/stack_detector.py",
+   "bytes": 6695,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2000,
+   "kind": "text"
+  }
+ ]
+}

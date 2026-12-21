@@ -1,0 +1,41 @@
+{
+ "folder": "skills/academic-writing-coach",
+ "content_sha256": "1e3bbbabf6457d2eb5e1fcdecb7b876b89f594e6c79f3f27dc6fad1471d0889c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4508,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 288,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2004,
+   "kind": "text"
+  }
+ ]
+}

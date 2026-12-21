@@ -1,0 +1,43 @@
+{
+ "folder": "skills/board-deck-builder",
+ "content_sha256": "789737f67091b10b9e885cfdd9844ac628fe21cce6023eb8207f9649f23bc53e",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7578,
+   "kind": "text"
+  },
+  {
+   "file": "references/deck-frameworks.md",
+   "bytes": 7136,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1866,
+   "kind": "text"
+  },
+  {
+   "file": "templates/board-deck-template.md",
+   "bytes": 6095,
+   "kind": "text"
+  }
+ ]
+}

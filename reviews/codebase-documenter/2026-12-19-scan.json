@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\codebase-documenter",
+ "content_sha256": "b514c1a02d6ddc3818798e579d29e3d3a7f178e505be2a10a4422508800a4348",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:63"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 9663,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3795,
+   "kind": "text"
+  }
+ ]
+}

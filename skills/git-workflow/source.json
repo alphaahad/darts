@@ -40,32 +40,36 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "c2a73aee8e70260093c366a3b7f351a7350970f98ad560d918bb829f0be76278",
-  "risk_class": "A",
+  "content_sha256": "f12662dffcd2f7b929c4fa85bd09f6ccfd89850099e75af57462c3ff75712b9e",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "github.com"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "git push and gh pr create (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/git-workflow/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/git-workflow/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

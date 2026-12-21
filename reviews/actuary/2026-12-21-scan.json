@@ -1,0 +1,56 @@
+{
+ "folder": "skills/actuary",
+ "content_sha256": "a1c3b46d5e13734381dfc681818584c7689c9287e1894a1b24659c589e67699f",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:14",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 875,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15615,
+   "kind": "text"
+  },
+  {
+   "file": "references/artifacts.md",
+   "bytes": 5795,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 5814,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 7517,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2120,
+   "kind": "text"
+  }
+ ]
+}

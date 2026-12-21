@@ -1,0 +1,149 @@
+{
+ "folder": "skills/optimize-for-gpu",
+ "content_sha256": "1a6deb5309e75ece770a6e0b3885e4483be21b0f8b12cafd197d0dac855988c7",
+ "files": 19,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.cupy.dev": [
+   "SKILL.md:155",
+   "references/cupy.md:8"
+  ],
+  "docs.nvidia.com": [
+   "references/cucim.md:11",
+   "references/cudf.md:8",
+   "references/cugraph.md:11",
+   "references/cugraph.md:670",
+   "references/cuml.md:11"
+  ],
+  "docs.rapids.ai": [
+   "references/cuspatial.md:8",
+   "references/cuspatial.md:10",
+   "references/cuxfilter.md:8",
+   "references/cuxfilter.md:12"
+  ],
+  "example.com": [
+   "references/kvikio.md:180",
+   "references/kvikio.md:223",
+   "references/kvikio.md:248"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/cucim.md:12",
+   "references/cugraph.md:13",
+   "references/cugraph.md:516"
+  ],
+  "nvidia.github.io": [
+   "references/numba.md:11",
+   "references/numba.md:12"
+  ],
+  "pypi.nvidia.com": [
+   "references/cucim.md:46",
+   "references/cucim.md:47",
+   "references/cudf.md:41",
+   "references/cugraph.md:40",
+   "references/cugraph.md:41"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 931,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13243,
+   "kind": "text"
+  },
+  {
+   "file": "references/code_transformation_patterns.md",
+   "bytes": 10339,
+   "kind": "text"
+  },
+  {
+   "file": "references/cucim.md",
+   "bytes": 22274,
+   "kind": "text"
+  },
+  {
+   "file": "references/cudf.md",
+   "bytes": 21950,
+   "kind": "text"
+  },
+  {
+   "file": "references/cugraph.md",
+   "bytes": 28744,
+   "kind": "text"
+  },
+  {
+   "file": "references/cuml.md",
+   "bytes": 25741,
+   "kind": "text"
+  },
+  {
+   "file": "references/cupy.md",
+   "bytes": 22790,
+   "kind": "text"
+  },
+  {
+   "file": "references/cuspatial.md",
+   "bytes": 15892,
+   "kind": "text"
+  },
+  {
+   "file": "references/cuvs.md",
+   "bytes": 23479,
+   "kind": "text"
+  },
+  {
+   "file": "references/cuxfilter.md",
+   "bytes": 19862,
+   "kind": "text"
+  },
+  {
+   "file": "references/decision_framework.md",
+   "bytes": 16325,
+   "kind": "text"
+  },
+  {
+   "file": "references/installation.md",
+   "bytes": 5793,
+   "kind": "text"
+  },
+  {
+   "file": "references/kvikio.md",
+   "bytes": 21233,
+   "kind": "text"
+  },
+  {
+   "file": "references/numba.md",
+   "bytes": 27769,
+   "kind": "text"
+  },
+  {
+   "file": "references/raft.md",
+   "bytes": 12368,
+   "kind": "text"
+  },
+  {
+   "file": "references/warp.md",
+   "bytes": 21458,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2281,
+   "kind": "text"
+  }
+ ]
+}

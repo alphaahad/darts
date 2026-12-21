@@ -1,0 +1,38 @@
+{
+ "folder": "skills/decide",
+ "content_sha256": "e4db09deb3dd4922ecd414a65e2883b286d3531828689049d119f93e41cd1b57",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 187,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3737,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1680,
+   "kind": "text"
+  }
+ ]
+}

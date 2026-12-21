@@ -1,0 +1,141 @@
+{
+ "folder": "skills/agent-regression-evals",
+ "content_sha256": "4e925adc7f9d68d0ca4b46d2b0d881533c6e4532530b0ddca6a4e76447db685d",
+ "files": 13,
+ "code_files": 3,
+ "code_lines": 767,
+ "suggested_min_class": "C",
+ "domains": {
+  "arxiv.org": [
+   "references/eval_statistics.md:99",
+   "references/eval_statistics.md:100",
+   "references/eval_statistics.md:101",
+   "references/flaky_cases_and_quarantine.md:92",
+   "references/flaky_cases_and_quarantine.md:93"
+  ],
+  "github.com": [
+   "references/trajectory_grading.md:79",
+   "references/trajectory_grading.md:82",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "huang.isis.vanderbilt.edu": [
+   "references/flaky_cases_and_quarantine.md:89"
+  ],
+  "inspect.ai-safety-institute.org.uk": [
+   "references/trajectory_grading.md:81"
+  ],
+  "testing.googleblog.com": [
+   "references/flaky_cases_and_quarantine.md:90"
+  ],
+  "www.anthropic.com": [
+   "references/eval_statistics.md:102",
+   "references/flaky_cases_and_quarantine.md:91",
+   "references/trajectory_grading.md:77"
+  ],
+  "www.itl.nist.gov": [
+   "references/eval_statistics.md:103",
+   "references/flaky_cases_and_quarantine.md:94"
+  ],
+  "www.medcalc.org": [
+   "references/eval_statistics.md:104"
+  ],
+  "www.swebench.com": [
+   "references/trajectory_grading.md:80"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 9,
+   "detail": "dynamic eval/exec: distinct_from: \"prompt-governance (versions and registers prompts; this gates a change with statistics); self-eval (grades one session's work",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_baseline.jsonl",
+   "line": 0,
+   "detail": "unrecognised file type '.jsonl'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_candidate.jsonl",
+   "line": 0,
+   "detail": "unrecognised file type '.jsonl'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5500,
+   "kind": "text"
+  },
+  {
+   "file": "assets/ci_eval_gate.example.yml",
+   "bytes": 1748,
+   "kind": "text"
+  },
+  {
+   "file": "assets/eval_case_spec.example.json",
+   "bytes": 710,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_baseline.jsonl",
+   "bytes": 3814,
+   "kind": "other"
+  },
+  {
+   "file": "assets/sample_candidate.jsonl",
+   "bytes": 3859,
+   "kind": "other"
+  },
+  {
+   "file": "references/eval_statistics.md",
+   "bytes": 5069,
+   "kind": "text"
+  },
+  {
+   "file": "references/flaky_cases_and_quarantine.md",
+   "bytes": 5029,
+   "kind": "text"
+  },
+  {
+   "file": "references/trajectory_grading.md",
+   "bytes": 4331,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/flake_detector.py",
+   "bytes": 10240,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/regression_gate.py",
+   "bytes": 12720,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/trajectory_checker.py",
+   "bytes": 11117,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1980,
+   "kind": "text"
+  }
+ ]
+}

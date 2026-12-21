@@ -1,0 +1,50 @@
+{
+ "folder": "skills/commercial-skills",
+ "content_sha256": "41254043838595d48e75983a1c2d2e8501e4ca9ae237e2ac18bd423414f03cd2",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 111,
+   "detail": "- Does not auto-approve deals. Every output is **a score + recommendation + human-approver routing**.",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 137,
+   "detail": "- ❌ Auto-approve discounts above policy — every >X% discount routes to a named human approver",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8951,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1930,
+   "kind": "text"
+  }
+ ]
+}

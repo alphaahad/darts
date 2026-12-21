@@ -1,0 +1,142 @@
+{
+ "folder": "skills/expo-data-fetching",
+ "content_sha256": "2a124ae2cf47273bce585e1383b60f8bf7fbaa5a27f20b72f609ef489267005a",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:57",
+   "SKILL.md:71",
+   "SKILL.md:298",
+   "references/expo-router-loaders.md:77",
+   "references/expo-router-loaders.md:127"
+  ],
+  "api.production.com": [
+   "SKILL.md:317"
+  ],
+  "api.stripe.com": [
+   "references/expo-router-loaders.md:202"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 297,
+   "detail": ".env file: // .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 313,
+   "detail": ".env file: // .env.development",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 316,
+   "detail": ".env file: // .env.production",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 354,
+   "detail": ".env file: - Restart the dev server after changing `.env` files",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 409,
+   "detail": ".env file: |   |-- Client-side URLs -> EXPO_PUBLIC_ prefix in .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 411,
+   "detail": ".env file: |   \\-- Multiple environments -> .env.development, .env.production",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 464,
+   "detail": ".env file: -> Use `EXPO_PUBLIC_` env vars with .env.development and .env.production files",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 466,
+   "detail": ".env file: -> Client-safe keys: `EXPO_PUBLIC_` in .env. Secret keys: non-prefixed env vars in API routes only",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-router-loaders.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: **Requirements:** Expo SDK 55+, web output mode (`npx expo serve` or `npx expo export --platform web`) set in `app.json` o",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-router-loaders.md",
+   "line": 318,
+   "detail": "npx runs a package from the registry: | **When loader runs** | Every request (live) | At build time (`npx expo export --platform web`) |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14253,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 425,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-router-loaders.md",
+   "bytes": 10194,
+   "kind": "text"
+  },
+  {
+   "file": "references/offline-and-cancellation.md",
+   "bytes": 1468,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1987,
+   "kind": "text"
+  }
+ ]
+}

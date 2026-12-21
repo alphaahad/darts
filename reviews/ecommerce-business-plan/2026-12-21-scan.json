@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\ecommerce-business-plan",
+ "content_sha256": "584a9408ecb01e1c8723050467d4af2f85f9c253489cb717d39182d91fe662f6",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:60",
+   "SKILL.md:62"
+  ],
+  "www.nexscope.ai": [
+   "SKILL.md:16",
+   "SKILL.md:64"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 21,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-business-plan -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2415,
+   "kind": "text"
+  }
+ ]
+}

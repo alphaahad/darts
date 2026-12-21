@@ -1,0 +1,78 @@
+{
+  "id": "obsidian-cli",
+  "name": "Obsidian CLI",
+  "description": "Uses the official Obsidian CLI to work with a running Obsidian vault - read, create, append, search, tasks, properties, tags and backlinks - and to develop plugins and themes (reload, errors, screenshots, DOM and CSS inspection), asking before overwriting notes or running code that changes the vault.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [
+      "engineering/frontend"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/iusztinpaul/ai-research-os-workshop",
+    "path": "plugins/ai-research-os/skills/obsidian-cli",
+    "commit": "dc6660555266239cd36483cf51b5ab39febacf02",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Paul Iusztin",
+      "url": "https://github.com/iusztinpaul",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Paul Iusztin, Towards AI Inc",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "25eb54e0f51a6f95ffa2147fbb3feece14ac0ab524a0b3fc7d2e3bd0cd3d8578",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "the user's Obsidian vault (through the obsidian CLI)"
+      ],
+      "write": [
+        "working-folder",
+        "the user's Obsidian vault (through the obsidian CLI)"
+      ]
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "overwrite an existing note, or run `obsidian eval` code that changes the vault (only after the user explicitly confirms)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/obsidian-cli/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/obsidian-cli/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

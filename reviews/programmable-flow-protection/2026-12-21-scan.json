@@ -1,0 +1,57 @@
+{
+ "folder": "skills/programmable-flow-protection",
+ "content_sha256": "a95509c67822ab52ce5cb2747a317b7b268d44bc28967becd9ccaf7cb082b838",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:14",
+   "SKILL.md:14",
+   "SKILL.md:14",
+   "SKILL.md:15",
+   "SKILL.md:15"
+  ],
+  "github.com": [
+   "SKILL.md:16",
+   "SKILL.md:17",
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 656,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8107,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2739,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2130,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "folder": "skills/design-qa",
+ "content_sha256": "6322c6da3519d91f0bbe9d4916c9b793383631a075dec245b0cc1d9a08a765db",
+ "files": 15,
+ "code_files": 5,
+ "code_lines": 1093,
+ "suggested_min_class": "C",
+ "domains": {
+  "design-system.service.gov.uk": [
+   "references/interaction_states.md:77"
+  ],
+  "developer.apple.com": [
+   "references/rendered_checks_wcag22.md:101"
+  ],
+  "developer.mozilla.org": [
+   "references/generic_ui_defaults.md:93"
+  ],
+  "github.com": [
+   "references/generic_ui_defaults.md:89",
+   "references/generic_ui_defaults.md:94",
+   "references/interaction_states.md:79",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "html.spec.whatwg.org": [
+   "references/rendered_checks_wcag22.md:99"
+  ],
+  "m3.material.io": [
+   "references/interaction_states.md:76"
+  ],
+  "www.nngroup.com": [
+   "references/generic_ui_defaults.md:92",
+   "references/interaction_states.md:74",
+   "references/interaction_states.md:75",
+   "references/interaction_states.md:78"
+  ],
+  "www.refactoringui.com": [
+   "references/generic_ui_defaults.md:91"
+  ],
+  "www.w3.org": [
+   "references/generic_ui_defaults.md:90",
+   "references/interaction_states.md:80",
+   "references/rendered_checks_wcag22.md:95",
+   "references/rendered_checks_wcag22.md:96",
+   "references/rendered_checks_wcag22.md:97"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "assets/capture_snapshot.mjs",
+   "line": 4,
+   "detail": "package install (check pinning): // (npm i -D playwright && npx playwright install chromium). Runs locally against",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "assets/capture_snapshot.mjs",
+   "line": 4,
+   "detail": "npx runs a package from the registry: // (npm i -D playwright && npx playwright install chromium). Runs locally against",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "assets/capture_snapshot.mjs",
+   "line": 24,
+   "detail": "package install (check pinning): console.error('Playwright not found from ' + process.cwd() + '. Run: npm i -D playwright && npx playwright install chromium');",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "assets/capture_snapshot.mjs",
+   "line": 24,
+   "detail": "npx runs a package from the registry: console.error('Playwright not found from ' + process.cwd() + '. Run: npm i -D playwright && npx playwright install chromiu",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5718,
+   "kind": "text"
+  },
+  {
+   "file": "assets/capture_snapshot.mjs",
+   "bytes": 3502,
+   "kind": "code"
+  },
+  {
+   "file": "assets/collect_snapshot.js",
+   "bytes": 10030,
+   "kind": "code"
+  },
+  {
+   "file": "assets/finish_signoff.md",
+   "bytes": 1846,
+   "kind": "text"
+  },
+  {
+   "file": "assets/snapshot.example.json",
+   "bytes": 3397,
+   "kind": "text"
+  },
+  {
+   "file": "assets/states.example.csv",
+   "bytes": 1243,
+   "kind": "text"
+  },
+  {
+   "file": "assets/waivers.example.csv",
+   "bytes": 266,
+   "kind": "text"
+  },
+  {
+   "file": "references/generic_ui_defaults.md",
+   "bytes": 6602,
+   "kind": "text"
+  },
+  {
+   "file": "references/interaction_states.md",
+   "bytes": 6071,
+   "kind": "text"
+  },
+  {
+   "file": "references/rendered_checks_wcag22.md",
+   "bytes": 6951,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/finish_lint.py",
+   "bytes": 18559,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rendered_audit.py",
+   "bytes": 17645,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/state_matrix_checker.py",
+   "bytes": 12317,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1916,
+   "kind": "text"
+  }
+ ]
+}

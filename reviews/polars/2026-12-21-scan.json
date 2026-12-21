@@ -1,0 +1,117 @@
+{
+ "folder": "skills/polars",
+ "content_sha256": "ad0c1a6d3d75fa85225d4e1dab9702c0cb16ecfc255cacda0b849a695757a9b2",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.cloud.google.com": [
+   "references/review.md:45"
+  ],
+  "docs.pola.rs": [
+   "references/review.md:17",
+   "references/review.md:18",
+   "references/review.md:19",
+   "references/review.md:24",
+   "references/review.md:25"
+  ],
+  "fastexcel.toucantoco.dev": [
+   "references/review.md:37"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:14",
+   "references/review.md:12",
+   "source.json:25"
+  ],
+  "pola.rs": [
+   "references/review.md:11"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "package install (check pinning): compatibility: Requires Python 3.10+ for Polars 1.44.2. Install with uv pip install; optional extras enable Excel, database, cl",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "package install (check pinning): uv pip install \"polars==1.44.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": "package install (check pinning): uv pip install \"polars[excel,database,fsspec,pandas,numpy]==1.44.2\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1057,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12794,
+   "kind": "text"
+  },
+  {
+   "file": "references/best_practices.md",
+   "bytes": 16263,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_concepts.md",
+   "bytes": 9722,
+   "kind": "text"
+  },
+  {
+   "file": "references/io_guide.md",
+   "bytes": 16515,
+   "kind": "text"
+  },
+  {
+   "file": "references/operations.md",
+   "bytes": 14652,
+   "kind": "text"
+  },
+  {
+   "file": "references/pandas_migration.md",
+   "bytes": 14247,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 5316,
+   "kind": "text"
+  },
+  {
+   "file": "references/transformations.md",
+   "bytes": 15029,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2027,
+   "kind": "text"
+  }
+ ]
+}

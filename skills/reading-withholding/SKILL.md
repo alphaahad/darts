@@ -6,6 +6,8 @@ description: >
 ---
 > Modified by Darts, 2026-12-19: added a tax-professional boundary section (SAFETY.md R23). Original: https://github.com/kazukinagata/shinkoku (MIT).
 
+*Modified by Darts, 2026-12-21: added a fallback to image reading when the shinkoku CLI is not installed.*
+
 # 源泉徴収票 画像読み取り
 
 源泉徴収票の画像を読み取り、構造化データとして返すスキル。
@@ -17,6 +19,8 @@ description: >
 1. `shinkoku pdf extract-text --file-path <path>` を実行する
 2. 抽出テキストに必要な情報（支払金額・源泉徴収税額等）が含まれていれば、テキストから構造化データを生成する
 3. テキストが不十分（スキャン PDF 等）の場合は `shinkoku pdf to-image --file-path <path> --output-dir <dir>` で PNG に変換し、以下の画像読み取りフローに進む
+
+shinkoku CLI がインストールされていない場合は、画像読み取りに進む。(If the shinkoku CLI is not installed, skip to image reading.)
 
 ## 画像読み取り方法
 

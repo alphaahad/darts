@@ -1,0 +1,108 @@
+{
+ "folder": "skills/local-seo-manager",
+ "content_sha256": "941df5ad9fc2a6beb663dee3d9ce45521409067effe68135cfb8bbd3efa57004",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 900,
+ "suggested_min_class": "C",
+ "domains": {
+  "angi.com": [
+   "scripts/nap_checker.py:319"
+  ],
+  "bbb.org": [
+   "scripts/nap_checker.py:303"
+  ],
+  "facebook.com": [
+   "scripts/nap_checker.py:327"
+  ],
+  "g.co": [
+   "scripts/nap_checker.py:287"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "schema.org": [
+   "references/local-schema-types.md:14",
+   "references/local-schema-types.md:38",
+   "references/local-schema-types.md:44",
+   "references/local-schema-types.md:44",
+   "references/local-schema-types.md:44"
+  ],
+  "search.google.com": [
+   "references/local-schema-types.md:239",
+   "scripts/schema_generator.py:271"
+  ],
+  "smartsolutionappliances.com": [
+   "references/local-schema-types.md:17",
+   "references/local-schema-types.md:20",
+   "references/local-schema-types.md:95",
+   "scripts/nap_checker.py:274",
+   "scripts/schema_generator.py:166"
+  ],
+  "validator.schema.org": [
+   "references/local-schema-types.md:238",
+   "scripts/schema_generator.py:270"
+  ],
+  "www.facebook.com": [
+   "references/local-schema-types.md:62",
+   "scripts/schema_generator.py:190"
+  ],
+  "www.yelp.com": [
+   "references/local-schema-types.md:61",
+   "scripts/schema_generator.py:189"
+  ],
+  "yelp.com": [
+   "scripts/nap_checker.py:295"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13231,
+   "kind": "text"
+  },
+  {
+   "file": "references/local-schema-types.md",
+   "bytes": 8327,
+   "kind": "text"
+  },
+  {
+   "file": "references/local-seo-checklist.md",
+   "bytes": 6312,
+   "kind": "text"
+  },
+  {
+   "file": "references/review-response-templates.md",
+   "bytes": 8696,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/nap_checker.py",
+   "bytes": 13180,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/schema_generator.py",
+   "bytes": 11311,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/service_area_generator.py",
+   "bytes": 12142,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1940,
+   "kind": "text"
+  }
+ ]
+}

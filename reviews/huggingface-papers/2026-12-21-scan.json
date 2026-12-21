@@ -1,0 +1,55 @@
+{
+ "folder": "skills/huggingface-papers",
+ "content_sha256": "d0f57907a7cc397e620c60732a05c9b81ebd4a96afa4de2c91e15d61866e43c1",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:22",
+   "SKILL.md:22",
+   "SKILL.md:34",
+   "SKILL.md:35",
+   "SKILL.md:49"
+  ],
+  "example.com": [
+   "SKILL.md:204"
+  ],
+  "github.com": [
+   "SKILL.md:205",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "huggingface.co": [
+   "SKILL.md:20",
+   "SKILL.md:21",
+   "SKILL.md:32",
+   "SKILL.md:33",
+   "SKILL.md:46"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9586,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2009,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "logfire-infrastructure",
   "name": "Logfire Infrastructure",
-  "description": "Monitor hosts, Docker containers, Kubernetes clusters, database/queue/cache servers, and cloud-provider metrics with Pydantic Logfire \u2014 no application code required. Use this skill whenever the user asks to \"monitor...",
+  "description": "Monitor hosts, Docker containers, Kubernetes clusters, database/queue/cache servers, and cloud-provider metrics with Pydantic Logfire — no application code required. Use this skill whenever the user asks to \"monitor...",
   "categories": {
     "primary": "engineering/devops",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/logfire-infrastructure/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/logfire-infrastructure/2026-12-14-checklist.md",
     "approved": "2026-12-14",

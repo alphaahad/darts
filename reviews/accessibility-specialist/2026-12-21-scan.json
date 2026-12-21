@@ -1,0 +1,41 @@
+{
+ "folder": "skills/accessibility-specialist",
+ "content_sha256": "ed1c87049979d2fab1fad23c3a5583f441541b936adee681f2c8d6fade17df7c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3714,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 289,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2000,
+   "kind": "text"
+  }
+ ]
+}

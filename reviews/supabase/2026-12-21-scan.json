@@ -1,0 +1,95 @@
+{
+ "folder": "skills/supabase",
+ "content_sha256": "b634caea00dce421ced9b2741e9ca324e0f2246f05dcf63bde1ba17e29fc0a38",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGELOG.md:3",
+   "CHANGELOG.md:8",
+   "CHANGELOG.md:8",
+   "CHANGELOG.md:10",
+   "CHANGELOG.md:15"
+  ],
+  "mcp.supabase.com": [
+   "SKILL.md:104",
+   "SKILL.md:108"
+  ],
+  "supabase.com": [
+   "SKILL.md:16",
+   "SKILL.md:24",
+   "SKILL.md:28",
+   "SKILL.md:31",
+   "SKILL.md:43"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 107,
+   "detail": "agent configuration: 2. **Check `.mcp.json` configuration:**",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 108,
+   "detail": "agent configuration: Verify the project root has a valid `.mcp.json` with the correct server URL. If missing, create one pointing to `https://mcp.supabase.com/m",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 111,
+   "detail": "agent configuration: If the server is reachable and `.mcp.json` is correct but tools aren't visible, the user needs to authenticate. The Supabase MCP server use",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/feedback-issue-template.md",
+   "line": 11,
+   "detail": "HTML comment addressed to the reader/agent: e.g., references/security-model.md",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGELOG.md",
+   "bytes": 8442,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1086,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14462,
+   "kind": "text"
+  },
+  {
+   "file": "assets/feedback-issue-template.md",
+   "bytes": 476,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 1052,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1981,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\trail-checkin",
+ "content_sha256": "3b85d24ccf7fba613f6c15a0d4370a00a8c5f2226172dc0451083bfb006f8b74",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 167,
+ "suggested_min_class": "B",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "agent configuration: Base directory for this skill: ~/.Codex/skills/trail-checkin",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": "agent configuration: python3 ~/.Codex/skills/trail-checkin/scripts/trail_checkin.py",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3351,
+   "kind": "text"
+  },
+  {
+   "file": "prompt.md",
+   "bytes": 6157,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/trail_checkin.py",
+   "bytes": 5078,
+   "kind": "code"
+  }
+ ]
+}

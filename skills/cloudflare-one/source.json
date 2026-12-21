@@ -39,12 +39,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "cf2081e8f47997ee3b3325703f1d675b3f0d00e3cd39034e051b14969de5cdc0",
+  "content_sha256": "df9e8b9c79cb673bf2b85b409d5ae553f68ab82ddde317cfbb5003d1e2289758",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/cloudflare-one/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/cloudflare-one/2026-12-14-checklist.md",
     "approved": "2026-12-14",

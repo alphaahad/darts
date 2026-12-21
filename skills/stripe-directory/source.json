@@ -1,7 +1,7 @@
 {
   "id": "stripe-directory",
   "name": "Stripe Directory",
-  "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them \u2014 to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find...",
+  "description": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to pay, donate, subscribe, book, provision, or integrate with them. Directory supplies verified recipients and their documented payment or engagement path. Results are ranked by agent-readiness (how reliably an agent can complete the interaction), relevance and popularity. Don't treat this as a search-only tool. Examples: \"setup a database\", \"find...",
   "categories": {
     "primary": "engineering/backend",
     "audience": [
@@ -35,7 +35,7 @@
   ],
   "license": "MIT",
   "license_file": "LICENSE",
-  "copyright": "Copyright (c) 2024\u20132025 Stripe",
+  "copyright": "Copyright (c) 2024–2025 Stripe",
   "notice_file": null,
   "basis": "licence",
   "permission": null,
@@ -67,7 +67,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/stripe-directory/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/stripe-directory/2026-12-14-checklist.md",
     "approved": "2026-12-14",

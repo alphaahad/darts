@@ -1,0 +1,97 @@
+{
+ "folder": "skills/huggingface-gradio",
+ "content_sha256": "3cbdad1205545ab9d97cccc1135754375dd7efe8ff206abc051e31c159282216",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "references/examples.md:546"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "upload.wikimedia.org": [
+   "references/examples.md:594"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ],
+  "www.gradio.app": [
+   "SKILL.md:21",
+   "SKILL.md:22",
+   "SKILL.md:23",
+   "SKILL.md:24",
+   "SKILL.md:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | `SKILL.md` | Replaced unpinned `pip install \"gradio[mcp]\"` with pinned/pre-installed prerequisite note | SAFETY.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "package install (check pinning): > Modified by Skilling, 2026-12-14: replaced unpinned `pip install \"gradio[mcp]\"` with a pinned/pre-installed requirement note.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 128,
+   "detail": "package install (check pinning): Any Gradio app can also be an MCP server: `demo.launch(mcp_server=True)` (requires `gradio[mcp]` pre-installed at a pinned vers",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 771,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6171,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-signatures.md",
+   "bytes": 16698,
+   "kind": "text"
+  },
+  {
+   "file": "references/event-listeners.md",
+   "bytes": 3941,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 20624,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

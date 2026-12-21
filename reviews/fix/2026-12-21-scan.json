@@ -1,0 +1,79 @@
+{
+ "folder": "skills/fix",
+ "content_sha256": "c107bbe3107836ea53bff40a03abbdeece00bbb19cb97c552f76c578564efa87",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: npx playwright test <file> --reporter=list",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "npx runs a package from the registry: npx playwright test <file> --repeat-each=10 --reporter=list",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "npx runs a package from the registry: npx playwright test --fully-parallel --workers=4 --repeat-each=5",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: npx playwright test <file> --trace=on --retries=0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 93,
+   "detail": "npx runs a package from the registry: npx playwright test <file> --repeat-each=10 --reporter=list",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3121,
+   "kind": "text"
+  },
+  {
+   "file": "flaky-taxonomy.md",
+   "bytes": 3630,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1862,
+   "kind": "text"
+  }
+ ]
+}

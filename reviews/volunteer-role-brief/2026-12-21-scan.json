@@ -1,0 +1,33 @@
+{
+ "folder": "skills/volunteer-role-brief",
+ "content_sha256": "eb2aba0ef34beef8e4e71f7e9faa16e33ce335c0738bb36e5d22a3a4baa02e55",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1926,
+   "kind": "text"
+  }
+ ]
+}

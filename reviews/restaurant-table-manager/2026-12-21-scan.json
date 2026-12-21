@@ -1,0 +1,40 @@
+{
+ "folder": "skills/restaurant-table-manager",
+ "content_sha256": "abea4766d15654c0a281f03f1c4f9bcec00440416f9bceef45d7881b3758309d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:21",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1761,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9961,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1976,
+   "kind": "text"
+  }
+ ]
+}

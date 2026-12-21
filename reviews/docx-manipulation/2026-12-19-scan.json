@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\docx-manipulation",
+ "content_sha256": "9ef3eb00757788d52f4c11718451a145e2965741191a80abefb70e49f21150e6",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.microsoft.com": [
+   "SKILL.md:385"
+  ],
+  "github.com": [
+   "SKILL.md:384"
+  ],
+  "python-docx.readthedocs.io": [
+   "SKILL.md:383"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 378,
+   "detail": "package install (check pinning): pip install python-docx",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1090,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9449,
+   "kind": "text"
+  }
+ ]
+}

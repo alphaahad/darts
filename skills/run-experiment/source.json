@@ -1,0 +1,81 @@
+{
+  "id": "run-experiment",
+  "name": "Run Experiment",
+  "description": "Deploys and runs ML experiments on a local GPU, a remote SSH server, a rented Vast.ai instance or Modal serverless GPUs: environment detection from the project's CLAUDE.md, GPU pre-flight checks, code sync, optional W&B logging, launch in screen sessions, launch verification and cost-aware cleanup with user confirmation.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "education/researchers"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "automate",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+    "path": "skills/run-experiment",
+    "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Yang Ruofeng",
+      "url": "https://github.com/wanshuiyin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 wanshuiyin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "89976bec6393430b69385056d8716d361de87e99c4eba0b63baa6b8ae36336d4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "modal.com",
+      "api.modal.com",
+      "cloud.vast.ai",
+      "console.vast.ai",
+      "api.wandb.ai"
+    ],
+    "credentials": [
+      "WANDB_API_KEY"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "destroy a rented Vast.ai instance (only after the user explicitly confirms)",
+      "commit and push local changes for git code sync (only after the user explicitly confirms)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/run-experiment/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/run-experiment/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

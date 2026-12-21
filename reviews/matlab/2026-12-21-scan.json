@@ -1,0 +1,190 @@
+{
+ "folder": "skills/matlab",
+ "content_sha256": "89c3740e058950ca3a20ddccc3de21fa65999790338e313934f2f2e8f95b4121",
+ "files": 23,
+ "code_files": 8,
+ "code_lines": 2245,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.h5py.org": [
+   "references/data-import-export.md:236"
+  ],
+  "docs.octave.org": [
+   "SKILL.md:295",
+   "references/executing-scripts.md:216",
+   "references/executing-scripts.md:218",
+   "references/executing-scripts.md:219",
+   "references/octave-compatibility.md:206"
+  ],
+  "docs.scipy.org": [
+   "references/data-import-export.md:235"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:16",
+   "source.json:27",
+   "source.json:35"
+  ],
+  "octave.org": [
+   "SKILL.md:294",
+   "references/octave-compatibility.md:204",
+   "references/octave-compatibility.md:205",
+   "references/octave-compatibility.md:212"
+  ],
+  "pypi.org": [
+   "assets/python_compatibility_r2026a.json:25",
+   "references/python-integration.md:255"
+  ],
+  "www.mathworks.com": [
+   "SKILL.md:134",
+   "SKILL.md:289",
+   "SKILL.md:290",
+   "SKILL.md:291",
+   "SKILL.md:292"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "references/data-import-export.md",
+   "line": 137,
+   "detail": "`whos(\"-file\", path)` is useful inside an already approved MATLAB environment,",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/executing-scripts.md",
+   "line": 45,
+   "detail": "persistence location: - requires the target to be in the startup folder or on the MATLAB path.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/python-integration.md",
+   "line": 28,
+   "detail": "package install (check pinning): uv pip install \"matlabengine==26.1.12\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 749,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16103,
+   "kind": "text"
+  },
+  {
+   "file": "assets/project_manifest_template.json",
+   "bytes": 756,
+   "kind": "text"
+  },
+  {
+   "file": "assets/python_compatibility_r2026a.json",
+   "bytes": 813,
+   "kind": "text"
+  },
+  {
+   "file": "assets/reproducibility_manifest_template.json",
+   "bytes": 819,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-import-export.md",
+   "bytes": 9999,
+   "kind": "text"
+  },
+  {
+   "file": "references/executing-scripts.md",
+   "bytes": 10639,
+   "kind": "text"
+  },
+  {
+   "file": "references/graphics-visualization.md",
+   "bytes": 7663,
+   "kind": "text"
+  },
+  {
+   "file": "references/mathematics.md",
+   "bytes": 8784,
+   "kind": "text"
+  },
+  {
+   "file": "references/matrices-arrays.md",
+   "bytes": 8719,
+   "kind": "text"
+  },
+  {
+   "file": "references/octave-compatibility.md",
+   "bytes": 8735,
+   "kind": "text"
+  },
+  {
+   "file": "references/programming.md",
+   "bytes": 11123,
+   "kind": "text"
+  },
+  {
+   "file": "references/python-integration.md",
+   "bytes": 11222,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 9062,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_function_scaffold.py",
+   "bytes": 5120,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/inventory_mat_file.py",
+   "bytes": 12892,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_batch_command.py",
+   "bytes": 10137,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_python_compatibility.py",
+   "bytes": 6742,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/reproducibility_report.py",
+   "bytes": 8199,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/scan_m_code.py",
+   "bytes": 14384,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_project_manifest.py",
+   "bytes": 12603,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2145,
+   "kind": "text"
+  }
+ ]
+}

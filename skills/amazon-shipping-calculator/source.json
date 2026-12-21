@@ -1,0 +1,71 @@
+{
+  "id": "amazon-shipping-calculator",
+  "name": "Amazon Shipping Calculator",
+  "description": "Estimates Amazon FBA and FBM fulfilment costs from your product's size and weight: dimensional weight, size tier, fulfilment and storage fees, removal costs, FBA versus self-fulfilment comparison and packaging changes that lower fees.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "industry/logistics",
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/amazon-skills",
+    "path": "amazon-shipping-calculator",
+    "commit": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d2c91ce92dd1b34c137e80c30878dffded0f22ca8ff166342637fd9b1e263be6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/amazon-shipping-calculator/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/amazon-shipping-calculator/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

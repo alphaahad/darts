@@ -1,0 +1,40 @@
+{
+ "folder": "skills/eli5",
+ "content_sha256": "d50ff8de15fc5cbf7de9550ac717b3d438b14f4ebb0f065919a80c0c62ddf1c4",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 869,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1056,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8312,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1859,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "folder": "skills/energy-auditor-diagnostics",
+ "content_sha256": "37a29beb7ae3c6f7294505cec4ce55e87101f0b65e51d6c253179c4ff7580a13",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "references/playbook.md:3",
+   "references/red-flags.md:1",
+   "references/vocabulary.md:1"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1997,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19007,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 7834,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 6255,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 8260,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2003,
+   "kind": "text"
+  }
+ ]
+}

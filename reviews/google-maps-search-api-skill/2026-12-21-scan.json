@@ -1,0 +1,45 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\google-maps-search-api-skill",
+ "content_sha256": "ee16aa68bbbaf7712a2981ab5c2c223827d16a716a748ecf66046194f40e42fb",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 113,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.browseract.com": [
+   "scripts/google_maps_search_api.py:16"
+  ],
+  "github.com": [
+   "CHANGES.md:9",
+   "scripts/google_maps_search_api.py:1"
+  ],
+  "www.browseract.com": [
+   "SKILL.md:22",
+   "scripts/google_maps_search_api.py:101"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 774,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6267,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/google_maps_search_api.py",
+   "bytes": 4555,
+   "kind": "code"
+  }
+ ]
+}

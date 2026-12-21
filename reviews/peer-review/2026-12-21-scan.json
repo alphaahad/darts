@@ -1,0 +1,291 @@
+{
+ "folder": "skills/peer-review",
+ "content_sha256": "cd60ff7c3a92f82a377f943cb00ee6c466c58f9b6f0391b1eaa03d8349558240",
+ "files": 26,
+ "code_files": 8,
+ "code_lines": 2302,
+ "suggested_min_class": "C",
+ "domains": {
+  "arriveguidelines.org": [
+   "assets/reporting_guidelines.json:23",
+   "assets/source_ledger.csv:18",
+   "references/reporting_standards.md:139"
+  ],
+  "authors.bmj.com": [
+   "assets/source_ledger.csv:31",
+   "references/ethical_review_practice.md:135"
+  ],
+  "database.ich.org": [
+   "assets/source_ledger.csv:24"
+  ],
+  "doi.org": [
+   "SKILL.md:174"
+  ],
+  "example.invalid": [
+   "assets/citation_references_template.csv:2"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "grants.nih.gov": [
+   "assets/source_ledger.csv:23"
+  ],
+  "isac-net.org": [
+   "assets/reporting_guidelines.json:442",
+   "assets/source_ledger.csv:27",
+   "references/reporting_standards.md:215"
+  ],
+  "jamanetwork.com": [
+   "assets/source_ledger.csv:32",
+   "references/ethical_review_practice.md:136"
+  ],
+  "pandoc.org": [
+   "assets/source_ledger.csv:40",
+   "references/tool_reference.md:188"
+  ],
+  "publicationethics.org": [
+   "assets/source_ledger.csv:2",
+   "assets/source_ledger.csv:3",
+   "assets/source_ledger.csv:41",
+   "references/ethical_review_practice.md:5",
+   "references/ethical_review_practice.md:5"
+  ],
+  "resources.equator-network.org": [
+   "assets/source_ledger.csv:14"
+  ],
+  "www.amstat.org": [
+   "assets/source_ledger.csv:22"
+  ],
+  "www.bmj.com": [
+   "assets/source_ledger.csv:8",
+   "assets/source_ledger.csv:9",
+   "assets/source_ledger.csv:11",
+   "assets/source_ledger.csv:16",
+   "references/reporting_standards.md:52"
+  ],
+  "www.care-statement.org": [
+   "assets/reporting_guidelines.json:43",
+   "assets/source_ledger.csv:17",
+   "references/reporting_standards.md:129"
+  ],
+  "www.consort-spirit.org": [
+   "assets/reporting_guidelines.json:84",
+   "assets/reporting_guidelines.json:188",
+   "assets/source_ledger.csv:8",
+   "assets/source_ledger.csv:8",
+   "assets/source_ledger.csv:9"
+  ],
+  "www.equator-network.org": [
+   "assets/reporting_guidelines.json:106",
+   "assets/reporting_guidelines.json:127",
+   "assets/reporting_guidelines.json:167",
+   "assets/reporting_guidelines.json:210",
+   "assets/reporting_guidelines.json:250"
+  ],
+  "www.gensc.org": [
+   "assets/reporting_guidelines.json:485",
+   "assets/source_ledger.csv:29",
+   "references/reporting_standards.md:227"
+  ],
+  "www.icmje.org": [
+   "assets/source_ledger.csv:4",
+   "assets/source_ledger.csv:5"
+  ],
+  "www.ispor.org": [
+   "assets/reporting_guidelines.json:63",
+   "assets/source_ledger.csv:20",
+   "references/reporting_standards.md:160"
+  ],
+  "www.miappe.org": [
+   "assets/reporting_guidelines.json:421",
+   "assets/source_ledger.csv:28",
+   "references/reporting_standards.md:221"
+  ],
+  "www.nature.com": [
+   "assets/reporting_guidelines.json:292",
+   "assets/source_ledger.csv:15",
+   "assets/source_ledger.csv:30",
+   "references/ethical_review_practice.md:134",
+   "references/ethical_review_practice.md:134"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "assets/reporting_guidelines.json:379",
+   "assets/reporting_guidelines.json:463",
+   "assets/source_ledger.csv:25",
+   "references/reporting_standards.md:201"
+  ],
+  "www.prisma-statement.org": [
+   "assets/reporting_guidelines.json:147",
+   "assets/source_ledger.csv:10",
+   "assets/source_ledger.csv:37",
+   "references/reporting_standards.md:75"
+  ],
+  "www.psidev.info": [
+   "assets/reporting_guidelines.json:400",
+   "assets/source_ledger.csv:26",
+   "references/reporting_standards.md:209"
+  ],
+  "www.squire-statement.org": [
+   "assets/reporting_guidelines.json:230",
+   "assets/source_ledger.csv:19",
+   "references/reporting_standards.md:149"
+  ],
+  "www.strobe-statement.org": [
+   "assets/reporting_guidelines.json:315",
+   "assets/source_ledger.csv:12",
+   "references/reporting_standards.md:86"
+  ],
+  "www.tripod-statement.org": [
+   "assets/reporting_guidelines.json:335",
+   "assets/source_ledger.csv:16",
+   "assets/source_ledger.csv:36",
+   "references/reporting_standards.md:118"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": ".env file: - Read broad environment state, `.env` files, API keys, or credentials",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1738,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13241,
+   "kind": "text"
+  },
+  {
+   "file": "assets/citation_references_template.csv",
+   "bytes": 196,
+   "kind": "text"
+  },
+  {
+   "file": "assets/claim_evidence_matrix_template.csv",
+   "bytes": 745,
+   "kind": "text"
+  },
+  {
+   "file": "assets/reporting_checklist_template.csv",
+   "bytes": 968,
+   "kind": "text"
+  },
+  {
+   "file": "assets/reporting_guidelines.json",
+   "bytes": 14452,
+   "kind": "text"
+  },
+  {
+   "file": "assets/review_intake_template.json",
+   "bytes": 1290,
+   "kind": "text"
+  },
+  {
+   "file": "assets/review_scaffold_template.md",
+   "bytes": 3025,
+   "kind": "text"
+  },
+  {
+   "file": "assets/source_ledger.csv",
+   "bytes": 13407,
+   "kind": "text"
+  },
+  {
+   "file": "assets/statistical_reproducibility_template.json",
+   "bytes": 7281,
+   "kind": "text"
+  },
+  {
+   "file": "assets/study_profile_template.json",
+   "bytes": 197,
+   "kind": "text"
+  },
+  {
+   "file": "references/common_issues.md",
+   "bytes": 13999,
+   "kind": "text"
+  },
+  {
+   "file": "references/ethical_review_practice.md",
+   "bytes": 12209,
+   "kind": "text"
+  },
+  {
+   "file": "references/reporting_standards.md",
+   "bytes": 15438,
+   "kind": "text"
+  },
+  {
+   "file": "references/statistical_reproducibility.md",
+   "bytes": 11755,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool_reference.md",
+   "bytes": 9670,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 13896,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/audit_citations.py",
+   "bytes": 7097,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/audit_statistics_reproducibility.py",
+   "bytes": 10455,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_review_scaffold.py",
+   "bytes": 2634,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/lint_review.py",
+   "bytes": 9085,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/select_reporting_guidelines.py",
+   "bytes": 13594,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_claim_evidence.py",
+   "bytes": 7083,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_review_intake.py",
+   "bytes": 14486,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2199,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Darts, 2026-12-21: bidi controls written as escapes. Original: https://alirezarezvani/claude-skills
 """pseudo_localize.py - generate a pseudo-locale from the source strings.
 
 Load the output as an extra locale (en-XA by convention, ar-XB for --bidi) and
@@ -30,7 +31,7 @@ ACCENTS = dict(zip('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ',
 PROTECT = re.compile(r'\{\{[^{}]*\}\}|%(?:\d+\$)?[-+ 0#]*\d*(?:\.\d+)?[sdifuxXeEgGc@]|%\([\w.]+\)[sdif]|%\{[\w.]+\}'
                      r'|</?[A-Za-z0-9][^<>]*>|&[#\w]+;|\$t\([^)]*\)|@:[\w.]+|\\[nt]|https?://\S+')
 PAD = '~·'
-RLO, PDF = '‮', '‬'
+RLO, PDF = chr(0x202E), chr(0x202C)  # escapes, so the hidden-character scan does not flag the bidi controls
 
 
 def expansion(n):

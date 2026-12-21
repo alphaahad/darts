@@ -1,0 +1,88 @@
+{
+ "folder": "skills/pr-review-expert",
+ "content_sha256": "7efa920ff12a25344ea1d70dc8678aa90bdee1165255db59d1167f92afcf1d00",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.linear.app": [
+   "SKILL.md:267"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "your-org.atlassian.net": [
+   "SKILL.md:256"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 206,
+   "detail": "destructive operation: grep -E \"DROP TABLE|DROP COLUMN|ALTER.*NOT NULL|TRUNCATE\" /tmp/pr-$PR.diff",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 215,
+   "detail": ".env file: grep \"^+\" /tmp/pr-$PR.diff | grep -oE \"process\\.env\\.[A-Z_]+\" | sort -u",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 218,
+   "detail": ".env file: grep \"^-\" /tmp/pr-$PR.diff | grep -oE \"process\\.env\\.[A-Z_]+\" | sort -u",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 272,
+   "detail": "browser or OS credential store: > **Security note:** for repeated Jira use, prefer a `~/.netrc` entry",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 274,
+   "detail": "browser or OS credential store: > `chmod 600 ~/.netrc`) and call `curl -s --netrc …` — no secret material in",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 295,
+   "detail": ".env file: - [ ] New env vars documented in .env.example",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13081,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1888,
+   "kind": "text"
+  }
+ ]
+}

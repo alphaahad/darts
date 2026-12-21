@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\db-load-xml",
+ "content_sha256": "23aa57c32d47172a4849f89437c6dd4330d0f01667c6fa2dcac6e3773ab0c777",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 230,
+ "suggested_min_class": "C",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "github.com": [
+   "scripts/db-load-xml.ps1:2"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/db-load-xml.ps1",
+   "line": 228,
+   "detail": "recursive delete: Remove-Item -Path $tempDir -Recurse -Force -ErrorAction SilentlyContinue",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6103,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/db-load-xml.ps1",
+   "bytes": 7015,
+   "kind": "code"
+  }
+ ]
+}

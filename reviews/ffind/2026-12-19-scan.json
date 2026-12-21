@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\rescans\\ffind",
+ "content_sha256": "85621066b33a6a9bb33d81a0986f0b2ed67c5c37fd7b4e9af07ef9e153f1151b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 704,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1080,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3477,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/compliance-tracking",
+ "content_sha256": "ee0f0f6412b9da0e5c6f2408abf8bb1979ed915266eeb072449a75747dcc0fd8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:26",
+   "source.json:34"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 866,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2220,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2146,
+   "kind": "text"
+  }
+ ]
+}

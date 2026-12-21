@@ -1,0 +1,69 @@
+{
+  "id": "governance",
+  "name": "Design System Governance",
+  "description": "Governs how a design system evolves: SemVer levels for token and component changes, the product-candidate-core contribution path, deprecation windows with replacement and migration map, changelog entries and change communication. Runs in guidance-only mode when the full UX/UI Agent Skills kit is not installed.",
+  "categories": {
+    "primary": "product/design",
+    "also": [
+      "design/brand"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/plugin87/ux-ui-agent-skills",
+    "path": ".claude/skills/governance",
+    "commit": "d0ee2fa38edea5eba0b3d3a4a43f6b7e9ab923a6",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Thientan Soparat",
+      "url": "https://github.com/plugin87",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Thientan Soparat",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e1abf8445cf47d077b44d0b37f735fbb89e7ba967670506d24b4de29ba0297b5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/governance/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/governance/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

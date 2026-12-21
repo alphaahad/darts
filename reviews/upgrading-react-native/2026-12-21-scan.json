@@ -1,0 +1,238 @@
+{
+ "folder": "skills/upgrading-react-native",
+ "content_sha256": "62fd7bc8138935346f7982c7e75bca00fa5aa17c1b9cb7db6b04a5af84ab1d07",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/expo-sdk-upgrade.md:65",
+   "references/react.md:41",
+   "references/upgrade-helper-core.md:30"
+  ],
+  "oss.callstack.com": [
+   "references/react.md:42"
+  ],
+  "raw.githubusercontent.com": [
+   "SKILL.md:34",
+   "references/upgrade-helper-core.md:18",
+   "references/upgrade-helper-core.md:19",
+   "references/upgrade-helper-core.md:26",
+   "references/upgrade-helper-core.md:28"
+  ],
+  "react-native-community.github.io": [
+   "references/upgrade-helper-core.md:32",
+   "references/upgrading-dependencies.md:20"
+  ],
+  "reactnative.dev": [
+   "references/upgrading-react-native.md:17"
+  ],
+  "reactnative.directory": [
+   "references/upgrading-dependencies.md:21"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "privilege elevation: | 2026-12-14 | `references/upgrading-react-native.md` | Marked `sudo xcode-select` and `sudo xcodebuild` as manual user-only prerequisites;",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "package install (check pinning): > **Confirmation required:** Ask for explicit user confirmation before curling diffs or jars from `raw.githubusercontent.com` o",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "package install (check pinning): npm install --prefix \"$APP_DIR\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: npx react-native build-android --mode debug --no-packager",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-sdk-upgrade.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: cd \"$APP_DIR\" && npx expo install --fix",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-sdk-upgrade.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: cd \"$APP_DIR\" && npx expo-doctor",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-sdk-upgrade.md",
+   "line": 41,
+   "detail": "npx runs a package from the registry: - `npx expo install --fix` (source of truth for SDK-compatible versions).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-sdk-upgrade.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: - `npx expo-doctor`; resolve blocking issues first.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-sdk-upgrade.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: - `npx expo prebuild --clean` (when applicable).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/expo-sdk-upgrade.md",
+   "line": 53,
+   "detail": "npx runs a package from the registry: - Use `npx expo ...`; do not require global `expo-cli`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/upgrade-helper-core.md",
+   "line": 68,
+   "detail": "package install (check pinning): - Run exactly one install command with the repo's package manager (`npm install`, `yarn install`, `pnpm install`, or `bun insta",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/upgrade-helper-core.md",
+   "line": 69,
+   "detail": "package install (check pinning): - Avoid piecemeal installs such as repeated `npm install <pkg>` unless explicitly requested.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/upgrade-verification.md",
+   "line": 40,
+   "detail": "npx runs a package from the registry: 4. For Expo apps, run `npx expo-doctor` from [expo-sdk-upgrade.md](expo-sdk-upgrade.md).",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/upgrading-react-native.md",
+   "line": 7,
+   "detail": "privilege elevation: > Modified by Skilling, 2026-12-14: marked `sudo xcode-select` and `sudo xcodebuild` as manual user-only prerequisites and removed out-of-f",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/upgrading-react-native.md",
+   "line": 26,
+   "detail": "privilege elevation: - If mismatch is suspected, ask the user to manually run these privileged commands as a user-only prerequisite (do not run `sudo` automatic",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/upgrading-react-native.md",
+   "line": 27,
+   "detail": "privilege elevation: - `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/upgrading-react-native.md",
+   "line": 28,
+   "detail": "privilege elevation: - `sudo xcodebuild -runFirstLaunch`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4801,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 252,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-sdk-upgrade.md",
+   "bytes": 2644,
+   "kind": "text"
+  },
+  {
+   "file": "references/monorepo-singlerepo-targeting.md",
+   "bytes": 1108,
+   "kind": "text"
+  },
+  {
+   "file": "references/react.md",
+   "bytes": 1624,
+   "kind": "text"
+  },
+  {
+   "file": "references/upgrade-helper-core.md",
+   "bytes": 6729,
+   "kind": "text"
+  },
+  {
+   "file": "references/upgrade-verification.md",
+   "bytes": 2539,
+   "kind": "text"
+  },
+  {
+   "file": "references/upgrading-dependencies.md",
+   "bytes": 2285,
+   "kind": "text"
+  },
+  {
+   "file": "references/upgrading-react-native.md",
+   "bytes": 3220,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2307,
+   "kind": "text"
+  }
+ ]
+}

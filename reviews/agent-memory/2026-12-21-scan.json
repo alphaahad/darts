@@ -1,0 +1,242 @@
+{
+ "folder": "skills/agent-memory",
+ "content_sha256": "fcbc9fd5e5cdc80cfd500f45c79fe6b70d8a5b279a1d64000ec677f4ac551c5f",
+ "files": 12,
+ "code_files": 5,
+ "code_lines": 1520,
+ "suggested_min_class": "C",
+ "domains": {
+  "arxiv.org": [
+   "references/tiered_memory_canon.md:69",
+   "references/tiered_memory_canon.md:86"
+  ],
+  "code.claude.com": [
+   "references/hook_capture_discipline.md:138"
+  ],
+  "github.com": [
+   "references/promotion_gate_design.md:156",
+   "references/tiered_memory_canon.md:38",
+   "references/tiered_memory_canon.md:70",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "json-schema.org": [
+   "assets/memory_schema.json:2"
+  ],
+  "raw.githubusercontent.com": [
+   "assets/memory_schema.json:3"
+  ],
+  "www.anthropic.com": [
+   "references/tiered_memory_canon.md:126"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: \"Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a remember",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": "agent configuration: A project's `CLAUDE.md` is a memory system with one tier and no eviction: every",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 82,
+   "detail": "agent configuration: explicit `/cs-memory adopt` touches a `CLAUDE.md`, and it backs both up first.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 95,
+   "detail": "agent configuration: 1. Which line in your `CLAUDE.md` did you last actually read before acting?",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/memory_schema.json",
+   "line": 248,
+   "detail": "agent configuration: \"$comment\": \"Enforces the tier-dependent back-pointer format from DESIGN.md section 3.1.1. This is the one promotion rule with PII conseque",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/tiered_memory_canon.md",
+   "line": 46,
+   "detail": "agent configuration: cannot carry (root `CLAUDE.md`: stdlib only, self-contained packages). One",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/tiered_memory_canon.md",
+   "line": 53,
+   "detail": "agent configuration: 3. **LLM-based extraction.** Root `CLAUDE.md` forbids LLM calls in skill",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/tiered_memory_canon.md",
+   "line": 129,
+   "detail": "agent configuration: persona — it is a second `CLAUDE.md`, which is the problem this skill exists to",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_core.py",
+   "line": 22,
+   "detail": "agent configuration: stdlib only. No LLM calls (root CLAUDE.md anti-pattern).",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_core.py",
+   "line": 65,
+   "detail": "agent configuration: # CLAUDE.md forbids cross-skill dependencies (2.5 applies the same rule to",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_promote.py",
+   "line": 22,
+   "detail": "agent configuration: Nothing is written to CLAUDE.md. Promotions land in .memory/staged/ for an",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_promote.py",
+   "line": 160,
+   "detail": "agent configuration: \"\"\"Write proposals to .memory/staged/ -- never into CLAUDE.md (5.3).\"\"\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_promote.py",
+   "line": 209,
+   "detail": "agent configuration: description=\"Promote L1->L2->L3 on recurrence. Stages proposals; never writes CLAUDE.md.\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/memory_promote.py",
+   "line": 247,
+   "detail": "agent configuration: print(\"\\nNothing was written to CLAUDE.md. Promotions stage for `adopt` (5.3).\")",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/validate_examples.py",
+   "line": 21,
+   "detail": "dynamic eval/exec: # SOURCE TEXT, deliberately not by exec()-ing the doc's fenced block. That",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/validate_examples.py",
+   "line": 340,
+   "detail": "agent configuration: # figure against the live byte count of repo-root CLAUDE.md: that file gets",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/validate_examples.py",
+   "line": 349,
+   "detail": "agent configuration: \"the CLAUDE.md size claim names `wc -c` and cites a byte figure\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 4,
+   "detail": "agent configuration: \"description\": \"Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a rememb",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5755,
+   "kind": "text"
+  },
+  {
+   "file": "assets/memory_schema.json",
+   "bytes": 15947,
+   "kind": "text"
+  },
+  {
+   "file": "references/hook_capture_discipline.md",
+   "bytes": 7128,
+   "kind": "text"
+  },
+  {
+   "file": "references/promotion_gate_design.md",
+   "bytes": 7688,
+   "kind": "text"
+  },
+  {
+   "file": "references/tiered_memory_canon.md",
+   "bytes": 6941,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/memory_core.py",
+   "bytes": 15456,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/memory_extract.py",
+   "bytes": 8577,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/memory_inspect.py",
+   "bytes": 11234,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/memory_promote.py",
+   "bytes": 10521,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_examples.py",
+   "bytes": 23435,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1931,
+   "kind": "text"
+  }
+ ]
+}

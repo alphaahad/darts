@@ -1,0 +1,127 @@
+{
+ "folder": "skills/env-setup-wizard",
+ "content_sha256": "7291c8af4046ef34de084a1e8a600e02b94a56f14586885a9685f2176a6d717f",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "resend.com": [
+   "SKILL.md:63"
+  ],
+  "stripe.com": [
+   "SKILL.md:58"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": ".env file: description: Set up environment variables, .env files, and configuration management. Use when configuring environment variables, creating .env files,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": ".env file: 2. **Create .env structure** with proper organization",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": ".env file: ├── .env                  # Local development (git-ignored)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 23,
+   "detail": ".env file: ├── .env.example          # Template (committed to git)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": ".env file: ├── .env.local            # Local overrides (git-ignored)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 25,
+   "detail": ".env file: ├── .env.development      # Development defaults",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": ".env file: ├── .env.production       # Production defaults",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 32,
+   "detail": ".env file: ## .env.example Template",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 167,
+   "detail": ".env file: .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 168,
+   "detail": ".env file: .env.local",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 169,
+   "detail": ".env file: .env.*.local",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 172,
+   "detail": ".env file: !.env.example",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4185,
+   "kind": "text"
+  }
+ ]
+}

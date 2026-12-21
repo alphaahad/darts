@@ -1,0 +1,43 @@
+{
+ "folder": "skills/video-conform",
+ "content_sha256": "52f3153bfdf93d499ecc71d7768d8a4410c3c0d8d0b8babfa535e8687611815b",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 318,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2960,
+   "kind": "text"
+  },
+  {
+   "file": "references/delivery_specs.md",
+   "bytes": 1925,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/conform.py",
+   "bytes": 16178,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1913,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "folder": "skills/pathml",
+ "content_sha256": "3a09cbce280904b62f5ff6e30b952a6215a7f3223a8cff9596b3992acfde2a63",
+ "files": 16,
+ "code_files": 6,
+ "code_lines": 2128,
+ "suggested_min_class": "C",
+ "domains": {
+  "arxiv.org": [
+   "references/data_management.md:389"
+  ],
+  "docs.openmicroscopy.org": [
+   "references/image_loading.md:333"
+  ],
+  "doi.org": [
+   "SKILL.md:249",
+   "SKILL.md:251",
+   "references/data_management.md:390",
+   "references/graphs.md:350",
+   "references/machine_learning.md:413"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:13",
+   "SKILL.md:245",
+   "SKILL.md:246"
+  ],
+  "huggingface.co": [
+   "SKILL.md:178",
+   "references/machine_learning.md:266",
+   "references/machine_learning.md:268",
+   "references/multiparametric.md:148"
+  ],
+  "onnxruntime.ai": [
+   "references/machine_learning.md:409"
+  ],
+  "openslide.org": [
+   "SKILL.md:143",
+   "references/image_loading.md:331"
+  ],
+  "pathml.readthedocs.io": [
+   "SKILL.md:247",
+   "references/data_management.md:378",
+   "references/data_management.md:380",
+   "references/data_management.md:382",
+   "references/graphs.md:342"
+  ],
+  "proceedings.mlr.press": [
+   "references/graphs.md:352"
+  ],
+  "pypi.org": [
+   "SKILL.md:244"
+  ],
+  "warwick.ac.uk": [
+   "references/data_management.md:206"
+  ],
+  "zenodo.org": [
+   "references/data_management.md:229"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "privilege elevation: | 2026-12-14 | `SKILL.md` | Removed unasked R24 'Citing Scientific Agent Skills' block; removed `sudo` from apt-get prerequisite (R15); add",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": "privilege elevation: > Modified by Skilling, 2026-12-14: removed R24 self-citation block, removed `sudo` from apt-get prerequisite (R15), and added R23 patholog",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 61,
+   "detail": "package install (check pinning): uv pip install \"pathml==3.0.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/multiparametric.md",
+   "line": 188,
+   "detail": "Do not silently install an unpinned DeepCell stack or assume compatibility with",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_common.py",
+   "line": 18,
+   "detail": "package install (check pinning): PINNED_INSTALL = 'uv pip install \"pathml==3.0.8\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1128,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13064,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_management.md",
+   "bytes": 13950,
+   "kind": "text"
+  },
+  {
+   "file": "references/graphs.md",
+   "bytes": 11919,
+   "kind": "text"
+  },
+  {
+   "file": "references/image_loading.md",
+   "bytes": 11924,
+   "kind": "text"
+  },
+  {
+   "file": "references/machine_learning.md",
+   "bytes": 14480,
+   "kind": "text"
+  },
+  {
+   "file": "references/multiparametric.md",
+   "bytes": 14316,
+   "kind": "text"
+  },
+  {
+   "file": "references/preprocessing.md",
+   "bytes": 12636,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 13093,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/image_qc.py",
+   "bytes": 11565,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_inference.py",
+   "bytes": 10003,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_pipeline.py",
+   "bytes": 11596,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/slide_manifest.py",
+   "bytes": 14941,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_spatial_schema.py",
+   "bytes": 17240,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2166,
+   "kind": "text"
+  }
+ ]
+}

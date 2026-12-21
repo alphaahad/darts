@@ -1,0 +1,72 @@
+{
+ "folder": "skills/mageck",
+ "content_sha256": "4eb13837872269ca815fb0e61188bca9ab22332bde962d54c17a6d2a4892ba2a",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 259,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:39",
+   "references/runtime.md:52",
+   "source.json:25"
+  ],
+  "sourceforge.net": [
+   "SKILL.md:37",
+   "SKILL.md:128",
+   "SKILL.md:129",
+   "SKILL.md:130",
+   "SKILL.md:131"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/runtime.md",
+   "line": 14,
+   "detail": "package install (check pinning): uv pip install --python mageck-env/bin/python numpy==1.26.4 scipy==1.13.1 setuptools==84.2.1",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 941,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9330,
+   "kind": "text"
+  },
+  {
+   "file": "references/design.md",
+   "bytes": 3044,
+   "kind": "text"
+  },
+  {
+   "file": "references/runtime.md",
+   "bytes": 3572,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/screen_analysis.py",
+   "bytes": 14327,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2358,
+   "kind": "text"
+  }
+ ]
+}

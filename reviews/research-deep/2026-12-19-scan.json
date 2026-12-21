@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\research-deep",
+ "content_sha256": "50655e8581e0e7dc7bcad698266302b052b304b34415c2a84906df4f52c81a13",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": "agent configuration: python ~/.codex/skills/research/validate_json.py -f {fields_path} -j {output_path}",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 80,
+   "detail": "agent configuration: python ~/.codex/skills/research/validate_json.py -f {project_dir}/fields.yaml -j {project_dir}/results/GitHub_Copilot.json",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3318,
+   "kind": "text"
+  }
+ ]
+}

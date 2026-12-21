@@ -1,0 +1,59 @@
+{
+ "folder": "skills/personal-finance",
+ "content_sha256": "244b6431a026926d6fd43d979b43ed48e4dc192cf074ee2c2e8d4bd8f8a3635b",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "NOTICE:67",
+   "SKILL.md:11",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "openfontlicense.org": [
+   "NOTICE:26"
+  ],
+  "wordnet.princeton.edu": [
+   "NOTICE:53"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.unicode.org": [
+   "NOTICE:42"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1612,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "NOTICE",
+   "bytes": 3641,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5521,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

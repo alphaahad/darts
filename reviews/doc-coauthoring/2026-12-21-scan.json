@@ -1,0 +1,37 @@
+{
+ "folder": "skills/doc-coauthoring",
+ "content_sha256": "970387608c4fa4e1738b8707fe701bbf5bf9916223fd168723bec0689aad7cb9",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "claude.ai": [
+   "SKILL.md:303"
+  ],
+  "github.com": [
+   "LICENSE:2",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 83,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15815,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2118,
+   "kind": "text"
+  }
+ ]
+}

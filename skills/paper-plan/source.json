@@ -1,0 +1,76 @@
+{
+  "id": "paper-plan",
+  "name": "Paper Plan",
+  "description": "Turns research results and review notes into a section-by-section paper outline: a claims-evidence matrix, page budget for the target venue (ICLR, NeurIPS, IEEE and others), figure and citation plans, and an optional cross-review of the outline by a second AI model you configure.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "media/technical-writing",
+      "data/scientist"
+    ],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+    "path": "skills/paper-plan",
+    "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Yang Ruofeng",
+      "url": "https://github.com/wanshuiyin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 wanshuiyin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "90988e1f5a4c35acb5f28b00e6f241ffdc460438e5daf8d800ef64fdbaac074b",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "bash",
+      "python"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "arxiv.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/paper-plan/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/paper-plan/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "folder": "skills/workers-development",
+ "content_sha256": "e1cc3f1eb6bf435648888d898bc76c43a878f0c182e252ef4d1cb4b2ca5024e6",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:12",
+   "SKILL.md:13",
+   "SKILL.md:15",
+   "SKILL.md:15"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 647,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2916,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2721,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2093,
+   "kind": "text"
+  }
+ ]
+}

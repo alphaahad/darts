@@ -1,0 +1,55 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\intellectual-property",
+ "content_sha256": "640f5b97dcdd48697dcd98c2e90186059e7bb6c6b387cb0651a445cd8b15fb94",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "chrisbrockllc.com": [
+   "references/departments.md:14"
+  ],
+  "developer.uspto.gov": [
+   "references/sources.md:39"
+  ],
+  "github.com": [
+   "references/sources.md:21"
+  ],
+  "spdx.org": [
+   "references/sources.md:19"
+  ],
+  "tmep.uspto.gov": [
+   "references/sources.md:29"
+  ],
+  "www.copyright.gov": [
+   "references/sources.md:11"
+  ],
+  "www.uspto.gov": [
+   "references/sources.md:37"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6490,
+   "kind": "text"
+  },
+  {
+   "file": "references/departments.md",
+   "bytes": 918,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 1959,
+   "kind": "text"
+  }
+ ]
+}

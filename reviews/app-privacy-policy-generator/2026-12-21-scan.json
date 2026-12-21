@@ -1,0 +1,81 @@
+{
+ "folder": "skills/app-privacy-policy-generator",
+ "content_sha256": "c9714628fd6faf00026e229672c62293a2e3c3613b8a6f84c7e8c32078724aa6",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "templates.md:17"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:9",
+   "source.json:22",
+   "source.json:30",
+   "templates.md:3"
+  ],
+  "policies.google.com": [
+   "templates.md:119",
+   "templates.md:120"
+  ],
+  "reportaproblem.apple.com": [
+   "templates.md:342"
+  ],
+  "sentry.io": [
+   "templates.md:117"
+  ],
+  "telemetrydeck.com": [
+   "templates.md:116"
+  ],
+  "www.apple.com": [
+   "templates.md:115",
+   "templates.md:430"
+  ],
+  "www.revenuecat.com": [
+   "templates.md:118"
+  ],
+  "yourusername.github.io": [
+   "SKILL.md:260"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "templates.md",
+   "line": 141,
+   "detail": "browser or OS credential store: - Encryption at rest for sensitive data stored on device (Keychain, encrypted Core Data)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2274,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14890,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1967,
+   "kind": "text"
+  },
+  {
+   "file": "templates.md",
+   "bytes": 24958,
+   "kind": "text"
+  }
+ ]
+}

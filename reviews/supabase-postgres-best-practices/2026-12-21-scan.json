@@ -1,0 +1,245 @@
+{
+ "folder": "skills/supabase-postgres-best-practices",
+ "content_sha256": "56a677595f69b5245e2852a8d3cb3b1b3fb2dd6a9376639c506b5f80fb02bb6b",
+ "files": 38,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGELOG.md:3",
+   "CHANGELOG.md:8",
+   "CHANGELOG.md:8",
+   "CHANGELOG.md:9",
+   "CHANGELOG.md:9"
+  ],
+  "supabase.com": [
+   "SKILL.md:61",
+   "SKILL.md:63",
+   "SKILL.md:64",
+   "references/advanced-full-text-search.md:55",
+   "references/conn-limits.md:44"
+  ],
+  "wiki.postgresql.org": [
+   "SKILL.md:62"
+  ],
+  "www.postgresql.org": [
+   "SKILL.md:60",
+   "references/_contributing.md:151",
+   "references/_template.md:34",
+   "references/advanced-jsonb-indexing.md:49",
+   "references/conn-idle-timeout.md:46"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/schema-partitioning.md",
+   "line": 46,
+   "detail": "destructive operation: drop table events_2023_01;  -- Instant vs DELETE taking hours",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/security-privileges.md",
+   "line": 21,
+   "detail": "destructive operation: -- drop table users; cascades to everything",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGELOG.md",
+   "bytes": 5757,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1086,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3295,
+   "kind": "text"
+  },
+  {
+   "file": "references/_contributing.md",
+   "bytes": 4283,
+   "kind": "text"
+  },
+  {
+   "file": "references/_sections.md",
+   "bytes": 1721,
+   "kind": "text"
+  },
+  {
+   "file": "references/_template.md",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced-full-text-search.md",
+   "bytes": 1523,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced-jsonb-indexing.md",
+   "bytes": 1493,
+   "kind": "text"
+  },
+  {
+   "file": "references/conn-idle-timeout.md",
+   "bytes": 1328,
+   "kind": "text"
+  },
+  {
+   "file": "references/conn-limits.md",
+   "bytes": 1369,
+   "kind": "text"
+  },
+  {
+   "file": "references/conn-pooling.md",
+   "bytes": 1423,
+   "kind": "text"
+  },
+  {
+   "file": "references/conn-prepared-statements.md",
+   "bytes": 1575,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-batch-inserts.md",
+   "bytes": 1341,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-n-plus-one.md",
+   "bytes": 1414,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-pagination.md",
+   "bytes": 1408,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-upsert.md",
+   "bytes": 1440,
+   "kind": "text"
+  },
+  {
+   "file": "references/lock-advisory.md",
+   "bytes": 1587,
+   "kind": "text"
+  },
+  {
+   "file": "references/lock-deadlock-prevention.md",
+   "bytes": 1923,
+   "kind": "text"
+  },
+  {
+   "file": "references/lock-short-transactions.md",
+   "bytes": 1400,
+   "kind": "text"
+  },
+  {
+   "file": "references/lock-skip-locked.md",
+   "bytes": 1407,
+   "kind": "text"
+  },
+  {
+   "file": "references/monitor-explain-analyze.md",
+   "bytes": 1486,
+   "kind": "text"
+  },
+  {
+   "file": "references/monitor-pg-stat-statements.md",
+   "bytes": 1473,
+   "kind": "text"
+  },
+  {
+   "file": "references/monitor-vacuum-analyze.md",
+   "bytes": 1561,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-composite-indexes.md",
+   "bytes": 1498,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-covering-indexes.md",
+   "bytes": 1327,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-index-types.md",
+   "bytes": 1569,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-missing-indexes.md",
+   "bytes": 1261,
+   "kind": "text"
+  },
+  {
+   "file": "references/query-partial-indexes.md",
+   "bytes": 1392,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-constraints.md",
+   "bytes": 1960,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-data-types.md",
+   "bytes": 1499,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-foreign-key-indexes.md",
+   "bytes": 1738,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-lowercase-identifiers.md",
+   "bytes": 1783,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-partitioning.md",
+   "bytes": 1603,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-primary-keys.md",
+   "bytes": 1882,
+   "kind": "text"
+  },
+  {
+   "file": "references/security-privileges.md",
+   "bytes": 1620,
+   "kind": "text"
+  },
+  {
+   "file": "references/security-rls-basics.md",
+   "bytes": 1422,
+   "kind": "text"
+  },
+  {
+   "file": "references/security-rls-performance.md",
+   "bytes": 2166,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2048,
+   "kind": "text"
+  }
+ ]
+}

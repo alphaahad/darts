@@ -1,0 +1,41 @@
+{
+ "folder": "skills/adapt-message-for-culture",
+ "content_sha256": "41d4f9bd4df767fede60f10c3166f29f2a46ad557de54d8d5f52786d45d6ba9d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4288,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 309,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1983,
+   "kind": "text"
+  }
+ ]
+}

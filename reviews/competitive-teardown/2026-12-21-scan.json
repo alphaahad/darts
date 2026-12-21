@@ -1,0 +1,62 @@
+{
+ "folder": "skills/competitive-teardown",
+ "content_sha256": "e7f4ef8f081d30b67ef989882fe77a2f3bb50d352b7752a208b9cce66ffc9347",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 299,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "itunes.apple.com": [
+   "SKILL.md:63",
+   "SKILL.md:65"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8415,
+   "kind": "text"
+  },
+  {
+   "file": "references/analysis-templates.md",
+   "bytes": 6877,
+   "kind": "text"
+  },
+  {
+   "file": "references/competitive-analysis-frameworks.md",
+   "bytes": 3393,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-collection-guide.md",
+   "bytes": 5081,
+   "kind": "text"
+  },
+  {
+   "file": "references/scoring-rubric.md",
+   "bytes": 5192,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/competitive_matrix_builder.py",
+   "bytes": 11082,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1949,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\slack-notifications-setup",
+ "content_sha256": "5b6c0835aadd3834471b19d59d129173695a1525e50bd8ba6d945af30d3c6ebc",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.slack.com": [
+   "SKILL.md:35"
+  ],
+  "slack.com": [
+   "SKILL.md:160",
+   "SKILL.md:170",
+   "SKILL.md:180"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10753,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10601,
+   "kind": "text"
+  }
+ ]
+}

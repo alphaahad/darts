@@ -1,0 +1,33 @@
+{
+ "folder": "skills/course-outline-designer",
+ "content_sha256": "5add93729eece0c499dc02ce7e379b5bc438a1cca8807710720ea0b52e972697",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11510,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1884,
+   "kind": "text"
+  }
+ ]
+}

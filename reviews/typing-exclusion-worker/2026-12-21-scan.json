@@ -1,0 +1,37 @@
+{
+ "folder": "skills/typing-exclusion-worker",
+ "content_sha256": "d43930293c737f72939b27f3ce10d4efda92c5086eb8bd86e1e181c68bd7e88e",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3432,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2024,
+   "kind": "text"
+  }
+ ]
+}

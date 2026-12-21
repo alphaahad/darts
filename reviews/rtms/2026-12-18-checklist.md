@@ -52,3 +52,7 @@ Soft hits are all documentation snippets: `npm install` lines are examples a dev
 ## Modifications
 
 Yes - see `CHANGES.md`. Two links to `../../meeting-sdk/linux/meeting-sdk-bot.md` (outside this skill folder) were replaced with plain text in `examples/rtms-bot.md`.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\wjs-auditing-paper-trades",
+ "content_sha256": "4e4d8e9c1cd37c5f6b04f5d774b94a53f7cc5068fa5dc1af7626984176a20573",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 780,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1082,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9141,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2021,
+   "kind": "text"
+  }
+ ]
+}

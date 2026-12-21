@@ -1,0 +1,40 @@
+{
+ "folder": "skills/email-template-builder",
+ "content_sha256": "272dc68aa7119ada6d7033c01e68c179450dbd8ca2826dc4189feb07acbbea55",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fonts.gstatic.com": [
+   "SKILL.md:97"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "yourapp.com": [
+   "SKILL.md:117",
+   "SKILL.md:134"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15842,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1958,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/document-api-endpoint",
+ "content_sha256": "14504d582ac20e6472a926664e8cc300e7927ddba1291863375e81433293a27b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "develop.sentry.dev": [
+   "SKILL.md:8",
+   "SKILL.md:8"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "us.sentry.io": [
+   "SKILL.md:23"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4603,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2204,
+   "kind": "text"
+  }
+ ]
+}

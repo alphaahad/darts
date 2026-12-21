@@ -1,0 +1,60 @@
+{
+ "folder": "skills/context-engine",
+ "content_sha256": "e820a6702a415c5b1cc56d5b2a2078efafad712310c800ca04edfd00d02a5067",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 136,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced ~/.claude/ home-dir paths with project-local .skilling/ paths (R13/R",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/anonymization-protocol.md",
+   "line": 175,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced ~/.claude/ home-dir paths with project-local .skilling/ paths (R13/R",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 221,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4609,
+   "kind": "text"
+  },
+  {
+   "file": "references/anonymization-protocol.md",
+   "bytes": 6056,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1972,
+   "kind": "text"
+  }
+ ]
+}

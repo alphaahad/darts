@@ -1,0 +1,75 @@
+{
+  "id": "shopify-admin-checkout-abandonment-report",
+  "name": "Shopify Checkout Abandonment Report",
+  "description": "Reads a Shopify store's abandoned checkouts for a date range (read-only) and reports them by cart-value bucket and hour of day (UTC), to show when and at what price point shoppers abandon checkout.",
+  "categories": {
+    "primary": "marketing/growth",
+    "also": [
+      "services/retail",
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/conversion-optimization/shopify-admin-checkout-abandonment-report",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "91f2e8b5319bd10a4a67523bb601d917c56753bf111123baf10676771b72a9b7",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-checkout-abandonment-report/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-checkout-abandonment-report/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

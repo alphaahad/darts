@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\wechat-article-writer",
+ "content_sha256": "5098f0526af9f5eaa96c9e2d07298ae94f70c1b04d06b639acf37b4dc5fa1d46",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:6"
+  ],
+  "www.gnu.org": [
+   "LICENSE:579"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 33447,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3046,
+   "kind": "text"
+  }
+ ]
+}

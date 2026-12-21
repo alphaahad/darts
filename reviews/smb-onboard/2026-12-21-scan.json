@@ -1,0 +1,57 @@
+{
+ "folder": "skills/smb-onboard",
+ "content_sha256": "d09b6dbd9659e48523131c2aabed52cd75c40243c3c3965b9452a5b9596c9920",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10842,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/happy-path.md",
+   "bytes": 8383,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5359,
+   "kind": "text"
+  },
+  {
+   "file": "reference/onboard-checklist.md",
+   "bytes": 9761,
+   "kind": "text"
+  },
+  {
+   "file": "reference/website-research.md",
+   "bytes": 3697,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1818,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "folder": "skills/huggingface-hf-jobs",
+ "content_sha256": "95159859f97b45b3e54b75a55f24378a12874751ec60142e61367ba1d9b4e87d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5051,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1998,
+   "kind": "text"
+  }
+ ]
+}

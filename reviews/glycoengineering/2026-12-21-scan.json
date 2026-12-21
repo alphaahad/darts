@@ -1,0 +1,150 @@
+{
+ "folder": "skills/glycoengineering",
+ "content_sha256": "1e4dfb3519fcabb6d9c271337ff69899e095724cea882a533024e4fcd78b630c",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 190,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.glytoucan.org": [
+   "references/glycan_databases.md:13"
+  ],
+  "code.glytoucan.org": [
+   "references/glycan_databases.md:15"
+  ],
+  "code.google.com": [
+   "references/glycan_databases.md:96"
+  ],
+  "doi.org": [
+   "SKILL.md:44",
+   "SKILL.md:132"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:24",
+   "source.json:36"
+  ],
+  "gitlab.mpcdf.mpg.de": [
+   "SKILL.md:129",
+   "references/glycoshield.md:4",
+   "references/glycoshield.md:14",
+   "references/glycoshield.md:127",
+   "references/glycoshield.md:128"
+  ],
+  "glyconnect.expasy.org": [
+   "references/glycan_databases.md:43",
+   "references/glycan_databases.md:50",
+   "references/glycan_databases.md:57",
+   "references/glycan_databases.md:65"
+  ],
+  "glytoucan.org": [
+   "references/glycan_databases.md:9"
+  ],
+  "manual.gromacs.org": [
+   "references/glycoshield.md:88"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "SKILL.md:163",
+   "SKILL.md:165",
+   "SKILL.md:166",
+   "SKILL.md:173",
+   "references/glycan_databases.md:99"
+  ],
+  "purl.jp": [
+   "scripts/glytoucan_lookup.py:20"
+  ],
+  "rdf.glytoucan.org": [
+   "references/glycan_databases.md:32",
+   "references/glycan_databases.md:32",
+   "scripts/glytoucan_lookup.py:23",
+   "scripts/glytoucan_lookup.py:24"
+  ],
+  "services.healthtech.dtu.dk": [
+   "SKILL.md:121",
+   "SKILL.md:122"
+  ],
+  "support.proteinmetrics.com": [
+   "SKILL.md:180"
+  ],
+  "ts.glytoucan.org": [
+   "references/glycan_databases.md:31",
+   "scripts/glytoucan_lookup.py:8"
+  ],
+  "unicarb-dr.glycosmos.org": [
+   "references/glycan_databases.md:95",
+   "references/glycan_databases.md:96"
+  ],
+  "www.cazy.org": [
+   "references/glycan_databases.md:94"
+  ],
+  "www.genome.jp": [
+   "references/glycan_databases.md:93"
+  ],
+  "www.glytoucan.org": [
+   "scripts/glytoucan_lookup.py:21"
+  ],
+  "www.matrixscience.com": [
+   "references/glycan_databases.md:98"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/glycan_databases.md:109"
+  ],
+  "www.proteinmetrics.com": [
+   "references/glycan_databases.md:97"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/glycoshield.md",
+   "line": 18,
+   "detail": "package install (check pinning): uv pip install --python .venv/bin/python -e .",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 947,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12785,
+   "kind": "text"
+  },
+  {
+   "file": "references/glycan_databases.md",
+   "bytes": 8494,
+   "kind": "text"
+  },
+  {
+   "file": "references/glycoshield.md",
+   "bytes": 6641,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/glycoengineering_tools.py",
+   "bytes": 5082,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/glytoucan_lookup.py",
+   "bytes": 2721,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2478,
+   "kind": "text"
+  }
+ ]
+}

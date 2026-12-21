@@ -11,6 +11,8 @@ metadata:
     cliHelp: "gws workflow +meeting-prep --help"
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # workflow +meeting-prep
 
 > **PREREQUISITE:** Read `../gws-shared/SKILL.md` for auth, global flags, and security rules. If missing, run `gws generate-skills` to create it.
@@ -44,5 +46,5 @@ gws workflow +meeting-prep --calendar Work
 
 ## See Also
 
-- [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
-- [gws-workflow](../gws-workflow/SKILL.md) — All cross-service productivity workflows commands
+- gws-shared — Global flags and auth
+- gws-workflow — All cross-service productivity workflows commands

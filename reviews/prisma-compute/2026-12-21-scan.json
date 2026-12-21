@@ -1,0 +1,1089 @@
+{
+ "folder": "skills/prisma-compute",
+ "content_sha256": "d5104b7a1a313243c4de6298cc1c16b4735363c96eacd9a36112517da837f0e1",
+ "files": 14,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.prisma.io": [
+   "SKILL.md:129",
+   "references/automation-rest-api.md:24",
+   "references/automation-rest-api.md:24",
+   "references/automation-rest-api.md:98"
+  ],
+  "github.com": [
+   "references/deploy-on-push.md:101",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "staging.example.com": [
+   "references/ops-services-and-config.md:79"
+  ],
+  "www.npmjs.com": [
+   "references/automation-create-prisma.md:88"
+  ],
+  "www.prisma.io": [
+   "SKILL.md:171",
+   "SKILL.md:171",
+   "SKILL.md:171",
+   "SKILL.md:171",
+   "references/app-composer-setup.md:11"
+  ],
+  "xyz.ewr.prisma.build": [
+   "references/deploy-cli-and-ci.md:72",
+   "references/deploy-cli-and-ci.md:78"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: Verified against `prisma` 8.0.0-rc.21 (published identically as `@prisma/cli`), `@prisma/composer` and `@prisma/composer-p",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: `npx prisma skills sync` copies them into the agent skill directories (`.claude/skills`, `.cursor/skills`, `.agents/skills",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "npx runs a package from the registry: | `@prisma/cli app deploy`, `app build`, `app run` | Your own build script, then `npx prisma deploy module.ts`; `npx prism",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "npx runs a package from the registry: | `init` writing a compute config | `npx prisma init` now writes a `prisma.config.ts` with only a `skills` section, adds `",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "npx runs a package from the registry: | `compute:deploy` script | `npx prisma deploy module.ts`, or the `deploy` script current `create-prisma` generates |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "npx runs a package from the registry: | `app deploy --branch <name>` | `npx prisma deploy module.ts --stage <name>` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: | `agent install`, `agent update`, `agent status` | `npx skills add prisma/skills --skill prisma-compute`; `npx prisma ski",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 78,
+   "detail": "npx runs a package from the registry: - `cli-prisma-8-binary` - Platform and deploy commands exist only in the Prisma 8 CLI. In a Prisma 6 or 7 project, `npx pr",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": "npx runs a package from the registry: - `deploy-build-first` - `deploy` and `dev` do not build. Run the build, then `npx prisma deploy module.ts`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 103,
+   "detail": "npx runs a package from the registry: - `deploy-dev-first` - `npx prisma dev module.ts` runs the whole app locally with no credentials. Verify each local URL be",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": "npx runs a package from the registry: - `deploy-auth` - On a workstation the user runs `npx prisma auth login` (browser). In CI set `PRISMA_SERVICE_TOKEN` and `",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 106,
+   "detail": "npx runs a package from the registry: - `deploy-link-after` - `deploy` finds or creates the project by the root module name (or `--name`) and does not write `.p",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 107,
+   "detail": "npx runs a package from the registry: - `deploy-on-push` - Deploy on push needs both `npx prisma git connect` (interactive) and a workflow running `prisma/cloud",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 123,
+   "detail": "npx runs a package from the registry: - `debug-report-cli-bugs` - Report unresolvable CLI failures with `npx prisma feedback \"<message>\"` without secrets.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 136,
+   "detail": "package install (check pinning): npm install @prisma/composer @prisma/composer-prisma-cloud",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 137,
+   "detail": "package install (check pinning): npm install -D prisma",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 138,
+   "detail": "npx runs a package from the registry: npx prisma skills sync",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 141,
+   "detail": "npx runs a package from the registry: 4. Build, run `npx prisma dev module.ts`, and request each local URL it prints.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 142,
+   "detail": "npx runs a package from the registry: 5. Run `npx prisma auth whoami --json`. If `envelope.result.authenticated` is `false`, ask the user to run `npx prisma aut",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 143,
+   "detail": "npx runs a package from the registry: 6. Deploy a preview with `npm run build && npx prisma deploy module.ts --stage <name> --json`, or production without `--st",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 144,
+   "detail": "npx runs a package from the registry: 7. Request each printed URL, then `npx prisma project link <app-name>` and `npx prisma service list --json` (add `--branch",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 175,
+   "detail": "npx runs a package from the registry: `npx prisma feedback \"<message>\"` sends anonymous feedback to the CLI team with the CLI version, Node.js version, and OS p",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/app-composer-setup.md",
+   "line": 20,
+   "detail": "package install (check pinning): npm install @prisma/composer @prisma/composer-prisma-cloud",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/app-composer-setup.md",
+   "line": 21,
+   "detail": "package install (check pinning): npm install -D prisma",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/app-composer-setup.md",
+   "line": 22,
+   "detail": "npx runs a package from the registry: npx prisma skills sync",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/automation-create-prisma.md",
+   "line": 18,
+   "detail": "npx runs a package from the registry: npx create-prisma@latest --help",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/automation-create-prisma.md",
+   "line": 47,
+   "detail": "npx runs a package from the registry: npx create-prisma@latest my-api --template hono --provider postgres --yes --json --no-deploy",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/automation-create-prisma.md",
+   "line": 55,
+   "detail": "npx runs a package from the registry: - Scripts: `composer:dev` (`prisma dev module.ts`), `composer:deploy` (`prisma deploy module.ts`), `dev:composer` (build, ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/automation-create-prisma.md",
+   "line": 71,
+   "detail": "npx runs a package from the registry: npx create-prisma@latest my-api --template hono --yes --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/automation-create-prisma.md",
+   "line": 79,
+   "detail": "npx runs a package from the registry: npx create-prisma@latest my-api --template hono --provider postgres --yes --json --no-deploy",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/automation-create-prisma.md",
+   "line": 84,
+   "detail": "npx runs a package from the registry: Verify locally, then deploy a stage with `npm run build && npx prisma deploy module.ts --stage preview`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 19,
+   "detail": "npx runs a package from the registry: | Composer app with `prisma` 8.x in `devDependencies` | `npx prisma <command>` (or `bunx prisma`, `pnpm exec prisma`) |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 20,
+   "detail": "npx runs a package from the registry: | No local `prisma`, or a Prisma 6/7 project | `npx @prisma/cli@latest <command>` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 22,
+   "detail": "npx runs a package from the registry: A Prisma 6 or 7 `prisma` binary has no `auth`, `project`, `service`, `branch`, `git`, or `deploy` commands. In Prisma 7, `",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 111,
+   "detail": "npx runs a package from the registry: npx prisma service version rollback api --project my-app --to cpv_123 --confirm cpv_123 --json",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/cli-command-map.md",
+   "line": 119,
+   "detail": ".env file: bunx @prisma/cli@latest app deploy --prod --yes --env .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 120,
+   "detail": "npx runs a package from the registry: npx prisma service delete api --yes",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 129,
+   "detail": "npx runs a package from the registry: npx prisma deploy module.ts --stage feat-search --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli-command-map.md",
+   "line": 130,
+   "detail": "npx runs a package from the registry: npx prisma service delete api --branch feat-search --confirm api --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: npx prisma --version",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 17,
+   "detail": "npx runs a package from the registry: npx prisma auth whoami --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 18,
+   "detail": "npx runs a package from the registry: npx prisma project show --json",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/debug-deploy-failures.md",
+   "line": 21,
+   "detail": ".env file: test -f .env && sed 's/=.*/=<redacted>/' .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 31,
+   "detail": "npx runs a package from the registry: | `Unknown command \"auth\"` or `\"deploy\"`, or `prisma dev` starts a database server | A Prisma 6 or 7 `prisma` binary | Ins",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: | `CLI.CREDENTIALS_REQUIRED` | No session and no service token | Ask the user to run `npx prisma auth login`; in CI set `P",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 47,
+   "detail": "npx runs a package from the registry: | `PROJECT.SETUP_REQUIRED` after a successful deploy | `deploy` does not link the directory | `npx prisma project link <ap",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 69,
+   "detail": "npx runs a package from the registry: | Public URL times out or returns 502 at once | Listener on `localhost`, wrong port, or a crash at boot | Bind `0.0.0.0` o",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 87,
+   "detail": "npx runs a package from the registry: | Green run with `skipped-no-credential` | Repository not connected, no `id-token: write`, or a fork | `npx prisma git con",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 93,
+   "detail": "npx runs a package from the registry: `npx prisma service domain show <hostname> --service <service> --json` prints the state and the DNS record it expects. `SE",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/debug-deploy-failures.md",
+   "line": 106,
+   "detail": "npx runs a package from the registry: npx prisma feedback \"deploy failed with DEPLOY.UNEXPECTED: <first error line>\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: npx prisma deploy module.ts --help",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 17,
+   "detail": "npx runs a package from the registry: npx prisma dev module.ts --help",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 22,
+   "detail": "npx runs a package from the registry: | Run the app locally, no credentials | `npm run build && npx prisma dev module.ts` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: | Deploy a preview | `npm run build && npx prisma deploy module.ts --stage <name>` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: | Deploy production | `npm run build && npx prisma deploy module.ts` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 25,
+   "detail": "npx runs a package from the registry: | Deploy under another app name | `npx prisma deploy module.ts --name <name>` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 26,
+   "detail": "npx runs a package from the registry: | Write the outcome as JSON | `npx prisma deploy module.ts --report deploy-report.json` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 33,
+   "detail": "npx runs a package from the registry: 2. Run `npx prisma dev module.ts` and request each local URL it prints. It runs the same pipeline against local emulators,",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 34,
+   "detail": "npx runs a package from the registry: 3. Check auth: `npx prisma auth whoami --json`. If no one is signed in, ask the user to run `npx prisma auth login`; it op",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 50,
+   "detail": "npx runs a package from the registry: - After the first deploy, link the directory so other commands target the project: `npx prisma project link <app-name>`. O",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 56,
+   "detail": "npx runs a package from the registry: | Workstation | `npx prisma auth login` once; later commands, including an agent's, reuse the stored session |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 88,
+   "detail": "npx runs a package from the registry: npx prisma deploy module.ts --stage \"pr-$PR_NUMBER\" --json --report deploy-report.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 118,
+   "detail": "npx runs a package from the registry: npx prisma deploy module.ts",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 127,
+   "detail": "npx runs a package from the registry: npx prisma dev module.ts            # verify locally, then Ctrl-C",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 128,
+   "detail": "npx runs a package from the registry: npx prisma auth whoami --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 129,
+   "detail": "npx runs a package from the registry: npx prisma deploy module.ts --stage feat-search --json --report deploy-report.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 130,
+   "detail": "npx runs a package from the registry: npx prisma project link my-app",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-cli-and-ci.md",
+   "line": 131,
+   "detail": "npx runs a package from the registry: npx prisma service list --branch feat-search --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-existing-app.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: to 6. Connecting it later (Console, or the interactive `npx prisma git connect`) opens a setup",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-existing-app.md",
+   "line": 117,
+   "detail": "npx runs a package from the registry: `npm run build && npx prisma dev module.mjs`, and make that the `dev` script. It starts a",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-existing-app.md",
+   "line": 121,
+   "detail": "npx runs a package from the registry: and seed with `DATABASE_URL=\"$(npx prisma dev url database)\" npx tsx prisma/seed.ts`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-existing-app.md",
+   "line": 141,
+   "detail": "npx runs a package from the registry: Then ask the user before pushing. After the push, `npx prisma service list --branch",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-on-push.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: npx prisma project link <app-name>          # deploy does not link the directory",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-on-push.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: npx prisma git connect                      # uses the origin remote; needs an interactive terminal",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-on-push.md",
+   "line": 86,
+   "detail": "npx runs a package from the registry: - From a terminal: `npx prisma service list --branch <git-branch> --json`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/deploy-on-push.md",
+   "line": 91,
+   "detail": "npx runs a package from the registry: Running `npx prisma git connect`, pushing, and reporting the app as deployed. The connection alone builds and deploys noth",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 20,
+   "detail": "npx runs a package from the registry: npx prisma service list --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 21,
+   "detail": "npx runs a package from the registry: npx prisma service list --branch feat-search --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 22,
+   "detail": "npx runs a package from the registry: npx prisma service show api --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: npx prisma service open api",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 31,
+   "detail": "npx runs a package from the registry: npx prisma service logs api --tail 200",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 32,
+   "detail": "npx runs a package from the registry: npx prisma service logs api --follow",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 33,
+   "detail": "npx runs a package from the registry: npx prisma service logs api --branch feat-search",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 34,
+   "detail": "npx runs a package from the registry: npx prisma service logs api --version-id cpv_123 --from-start",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: npx prisma service version list api --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 43,
+   "detail": "npx runs a package from the registry: npx prisma service version show cpv_123 --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: npx prisma service version promote cpv_123",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 45,
+   "detail": "npx runs a package from the registry: npx prisma service version rollback api --to cpv_122 --confirm cpv_122",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: npx prisma service version stop cpv_123",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 47,
+   "detail": "npx runs a package from the registry: npx prisma service version start cpv_123",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 48,
+   "detail": "npx runs a package from the registry: npx prisma service version delete cpv_123 --confirm cpv_123",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 60,
+   "detail": "npx runs a package from the registry: npx prisma service domain add shop.example.com --service web",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 61,
+   "detail": "npx runs a package from the registry: npx prisma service domain wait shop.example.com --service web --timeout 15m",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 62,
+   "detail": "npx runs a package from the registry: npx prisma service domain show shop.example.com --service web --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 63,
+   "detail": "npx runs a package from the registry: npx prisma service domain retry shop.example.com --service web",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 64,
+   "detail": "npx runs a package from the registry: npx prisma service domain delete shop.example.com --service web --confirm shop.example.com",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 74,
+   "detail": "npx runs a package from the registry: npx prisma project env list --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 75,
+   "detail": "npx runs a package from the registry: npx prisma project env list --role preview --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 76,
+   "detail": "npx runs a package from the registry: npx prisma project env list --branch feat-search --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 77,
+   "detail": "npx runs a package from the registry: npx prisma project env add STRIPE_KEY --role production        # value read from the shell environment",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 78,
+   "detail": "npx runs a package from the registry: npx prisma project env add --file .env.preview --role preview",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/ops-services-and-config.md",
+   "line": 78,
+   "detail": ".env file: npx prisma project env add --file .env.preview --role preview",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 79,
+   "detail": "npx runs a package from the registry: npx prisma project env add API_BASE_URL=https://staging.example.com --branch staging",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 80,
+   "detail": "npx runs a package from the registry: npx prisma project env update STRIPE_KEY --role production",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 81,
+   "detail": "npx runs a package from the registry: npx prisma project env delete STRIPE_KEY --role preview",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/ops-services-and-config.md",
+   "line": 86,
+   "detail": ".env file: - Values are write-only. `list` shows names and metadata, never values, and nothing pulls them back into a `.env`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 97,
+   "detail": "npx runs a package from the registry: npx prisma postgres list --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 98,
+   "detail": "npx runs a package from the registry: npx prisma postgres list --branch feat-search --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 99,
+   "detail": "npx runs a package from the registry: npx prisma postgres show db_123 --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 100,
+   "detail": "npx runs a package from the registry: npx prisma postgres usage db_123 --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 101,
+   "detail": "npx runs a package from the registry: npx prisma postgres connection create db_123 --name ci",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 102,
+   "detail": "npx runs a package from the registry: npx prisma postgres connection rotate conn_123 --confirm conn_123",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 103,
+   "detail": "npx runs a package from the registry: npx prisma postgres backup list db_123 --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 104,
+   "detail": "npx runs a package from the registry: npx prisma bucket list --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 105,
+   "detail": "npx runs a package from the registry: npx prisma bucket key create bkt_123 --role read",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 113,
+   "detail": "npx runs a package from the registry: npx prisma branch list --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 121,
+   "detail": "npx runs a package from the registry: npx prisma auth whoami --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 122,
+   "detail": "npx runs a package from the registry: npx prisma auth workspace list --json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 123,
+   "detail": "npx runs a package from the registry: npx prisma auth workspace use <workspace-id>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 124,
+   "detail": "npx runs a package from the registry: npx prisma auth workspace logout <workspace-id>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 132,
+   "detail": "npx runs a package from the registry: npx prisma service logs",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/ops-services-and-config.md",
+   "line": 140,
+   "detail": "npx runs a package from the registry: npx prisma service logs api --project my-app --branch feat-search --tail 200 --json",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17584,
+   "kind": "text"
+  },
+  {
+   "file": "references/app-composer-setup.md",
+   "bytes": 8462,
+   "kind": "text"
+  },
+  {
+   "file": "references/app-framework-builds.md",
+   "bytes": 5077,
+   "kind": "text"
+  },
+  {
+   "file": "references/automation-create-prisma.md",
+   "bytes": 4215,
+   "kind": "text"
+  },
+  {
+   "file": "references/automation-rest-api.md",
+   "bytes": 5750,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli-command-map.md",
+   "bytes": 8359,
+   "kind": "text"
+  },
+  {
+   "file": "references/debug-deploy-failures.md",
+   "bytes": 9628,
+   "kind": "text"
+  },
+  {
+   "file": "references/deploy-cli-and-ci.md",
+   "bytes": 7142,
+   "kind": "text"
+  },
+  {
+   "file": "references/deploy-existing-app.md",
+   "bytes": 7426,
+   "kind": "text"
+  },
+  {
+   "file": "references/deploy-on-push.md",
+   "bytes": 4800,
+   "kind": "text"
+  },
+  {
+   "file": "references/ops-services-and-config.md",
+   "bytes": 6891,
+   "kind": "text"
+  },
+  {
+   "file": "references/runtime-requirements.md",
+   "bytes": 5048,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1946,
+   "kind": "text"
+  }
+ ]
+}

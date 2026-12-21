@@ -5,6 +5,8 @@ description: Use when pinning before/after sources and collecting PR or commit c
 
 > Modified by Darts, 2026-12-19: replaced references to files outside this skill with plain descriptions. Original: https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/regression-hunt/skills/prepare-regression
 
+*Modified by Darts, 2026-12-21: Step 2 now uses only local git output and gh output the user provides (no API fetch).*
+
 # Prepare a change
 
 ## When to Use
@@ -25,8 +27,9 @@ The same inputs have a verified preparation record; reuse it.
    rebased series for merged PRs. Ambiguous ranges and missing root baselines block
    preparation.
 2. Freeze commit titles/messages or PR title, body, discussion, reviews and inline
-   comments with URLs and collection time. Paginate APIs; record limits and
-   lifecycle. Locate security/threat-model documents in both states; record paths
+   comments with URLs and collection time, using only local git output and `gh`
+   output the user provides; do not fetch from APIs. Record what was not
+   available. Locate security/threat-model documents in both states; record paths
    or search limitations.
 3. Build a frozen snapshot in a new directory of S0 and S1 with equivalent Git
    commands (checkout, worktree or archive). Preserve dependency/submodule/LFS

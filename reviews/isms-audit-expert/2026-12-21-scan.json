@@ -1,0 +1,58 @@
+{
+ "folder": "skills/isms-audit-expert",
+ "content_sha256": "b6922998275ab8f75d527f8d33ce776bbdfc354d2db3fa50f715a3104333471e",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 279,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7734,
+   "kind": "text"
+  },
+  {
+   "file": "references/cloud-security-audit.md",
+   "bytes": 6515,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso27001-audit-methodology.md",
+   "bytes": 7054,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso27001_audit_playbook.md",
+   "bytes": 9805,
+   "kind": "text"
+  },
+  {
+   "file": "references/security-control-testing.md",
+   "bytes": 7413,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/isms_audit_scheduler.py",
+   "bytes": 9429,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1925,
+   "kind": "text"
+  }
+ ]
+}

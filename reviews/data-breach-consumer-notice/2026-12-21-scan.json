@@ -1,0 +1,45 @@
+{
+ "folder": "skills/data-breach-consumer-notice",
+ "content_sha256": "bc64aef38365ce1c8b70030325062a27c357ec5b69c499365c2eb2ad775ad453",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:17",
+   "SKILL.md:11",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1468,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10765,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7109,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1897,
+   "kind": "text"
+  }
+ ]
+}

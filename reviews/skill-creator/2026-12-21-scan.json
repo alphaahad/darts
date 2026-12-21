@@ -1,0 +1,140 @@
+{
+ "folder": "skills/skill-creator",
+ "content_sha256": "7ee618486b6eadf082c4c197574df44cfc81016ea935e22551ab31f82f5652f7",
+ "files": 20,
+ "code_files": 10,
+ "code_lines": 2351,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdn.sheetjs.com": [
+   "eval-viewer/viewer.html:10"
+  ],
+  "fonts.googleapis.com": [
+   "assets/eval_review.html:7",
+   "assets/eval_review.html:9",
+   "eval-viewer/viewer.html:7",
+   "eval-viewer/viewer.html:9",
+   "scripts/generate_report.py:39"
+  ],
+  "fonts.gstatic.com": [
+   "assets/eval_review.html:8",
+   "eval-viewer/viewer.html:8",
+   "scripts/generate_report.py:40"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:17",
+   "eval-viewer/generate_review.py:2",
+   "scripts/run_eval.py:2",
+   "source.json:23"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 33168,
+   "kind": "text"
+  },
+  {
+   "file": "agents/analyzer.md",
+   "bytes": 10376,
+   "kind": "text"
+  },
+  {
+   "file": "agents/comparator.md",
+   "bytes": 7287,
+   "kind": "text"
+  },
+  {
+   "file": "agents/grader.md",
+   "bytes": 9049,
+   "kind": "text"
+  },
+  {
+   "file": "assets/eval_review.html",
+   "bytes": 7058,
+   "kind": "text"
+  },
+  {
+   "file": "eval-viewer/generate_review.py",
+   "bytes": 15806,
+   "kind": "code"
+  },
+  {
+   "file": "eval-viewer/viewer.html",
+   "bytes": 44998,
+   "kind": "text"
+  },
+  {
+   "file": "references/schemas.md",
+   "bytes": 12061,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 0,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/aggregate_benchmark.py",
+   "bytes": 14386,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_report.py",
+   "bytes": 12847,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/improve_description.py",
+   "bytes": 11116,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/package_skill.py",
+   "bytes": 4234,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/quick_validate.py",
+   "bytes": 3972,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run_eval.py",
+   "bytes": 11716,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run_loop.py",
+   "bytes": 13605,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utils.py",
+   "bytes": 1661,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2153,
+   "kind": "text"
+  }
+ ]
+}

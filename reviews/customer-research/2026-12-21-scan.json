@@ -1,0 +1,59 @@
+{
+ "folder": "skills/customer-research",
+ "content_sha256": "106fb41fcd24154eba68fb83ae0da64a8a767dce58663faa1444f6ecb747c2ef",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/interviews-and-surveys.md:1",
+   "references/source-guides.md:1",
+   "references/source-guides.md:287"
+  ],
+  "www.reddit.com": [
+   "references/source-guides.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1784,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15168,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 12547,
+   "kind": "text"
+  },
+  {
+   "file": "references/interviews-and-surveys.md",
+   "bytes": 9189,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-guides.md",
+   "bytes": 18118,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2233,
+   "kind": "text"
+  }
+ ]
+}

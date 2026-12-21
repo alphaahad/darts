@@ -1,0 +1,46 @@
+{
+ "folder": "skills/lease-decoder",
+ "content_sha256": "ae0857ee6ea1bd4e6c08637fe15a4532eb8b5ff297e525e0b6ef47ed88544f0a",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/worked-example.md:3",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1489,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6011,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 4842,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1926,
+   "kind": "text"
+  }
+ ]
+}

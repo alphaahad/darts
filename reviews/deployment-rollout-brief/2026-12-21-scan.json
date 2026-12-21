@@ -1,0 +1,33 @@
+{
+ "folder": "skills/deployment-rollout-brief",
+ "content_sha256": "87aa7a2b19066d7266b90669f27a1157d8b2a096917aebc4c01a87dd4fe400bc",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8195,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1894,
+   "kind": "text"
+  }
+ ]
+}

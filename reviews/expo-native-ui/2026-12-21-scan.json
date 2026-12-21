@@ -1,0 +1,115 @@
+{
+ "folder": "skills/expo-native-ui",
+ "content_sha256": "c1b355187e3d020d7c33a5ad00daf9b9368430338cbca2c0b945a40a679af9fc",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.apple.com": [
+   "references/icons.md:223"
+  ],
+  "example.com": [
+   "references/media.md:138"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/webgpu-three.md:1",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "stream.nightride.fm": [
+   "references/media.md:86"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/webgpu-three.md",
+   "line": 24,
+   "detail": "package install (check pinning): npm install react-native-wgpu@^0.4.1 three@0.172.0 @react-three/fiber@^9.4.0 wgpu-matrix@^3.0.2 @types/three@0.172.0 --legacy-p",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/webgpu-three.md",
+   "line": 489,
+   "detail": "package install (check pinning): **Problem:** npm install fails with ERESOLVE",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/webgpu-three.md",
+   "line": 494,
+   "detail": "package install (check pinning): npm install <packages> --legacy-peer-deps",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 836,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13455,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 412,
+   "kind": "text"
+  },
+  {
+   "file": "references/controls.md",
+   "bytes": 5249,
+   "kind": "text"
+  },
+  {
+   "file": "references/gradients.md",
+   "bytes": 2823,
+   "kind": "text"
+  },
+  {
+   "file": "references/icons.md",
+   "bytes": 6081,
+   "kind": "text"
+  },
+  {
+   "file": "references/media.md",
+   "bytes": 6422,
+   "kind": "text"
+  },
+  {
+   "file": "references/storage.md",
+   "bytes": 3056,
+   "kind": "text"
+  },
+  {
+   "file": "references/visual-effects.md",
+   "bytes": 5399,
+   "kind": "text"
+  },
+  {
+   "file": "references/webgpu-three.md",
+   "bytes": 15091,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2052,
+   "kind": "text"
+  }
+ ]
+}

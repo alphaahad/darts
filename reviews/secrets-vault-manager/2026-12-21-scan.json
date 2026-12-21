@@ -1,0 +1,99 @@
+{
+ "folder": "skills/secrets-vault-manager",
+ "content_sha256": "28587635e27f214a0a43ee5c4931ccc93e91bf9833b526ca4fce4b2c1f017a47",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 950,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "vault-1.internal": [
+   "references/vault_patterns.md:63",
+   "references/vault_patterns.md:64"
+  ],
+  "vault-2.internal": [
+   "references/vault_patterns.md:50"
+  ],
+  "vault-3.internal": [
+   "references/vault_patterns.md:53"
+  ],
+  "vault.example.com": [
+   "SKILL.md:76",
+   "SKILL.md:361",
+   "SKILL.md:364",
+   "scripts/vault_config_generator.py:166"
+  ],
+  "vault.internal": [
+   "references/vault_patterns.md:304"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": ".env file: **Distinct from env-secrets-manager** which handles local `.env` file hygiene and leak detection. This skill operates at the infrastructure layer — V",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 399,
+   "detail": ".env file: - **env-secrets-manager** — Local `.env` file hygiene, leak detection, drift awareness",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15297,
+   "kind": "text"
+  },
+  {
+   "file": "references/cloud_secret_stores.md",
+   "bytes": 11820,
+   "kind": "text"
+  },
+  {
+   "file": "references/emergency_procedures.md",
+   "bytes": 10219,
+   "kind": "text"
+  },
+  {
+   "file": "references/vault_patterns.md",
+   "bytes": 10838,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/audit_log_analyzer.py",
+   "bytes": 14545,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rotation_planner.py",
+   "bytes": 9381,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/vault_config_generator.py",
+   "bytes": 10719,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2020,
+   "kind": "text"
+  }
+ ]
+}

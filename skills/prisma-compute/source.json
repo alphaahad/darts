@@ -45,31 +45,37 @@
     "verified-creator"
   ],
   "content_sha256": "d5104b7a1a313243c4de6298cc1c16b4735363c96eacd9a36112517da837f0e1",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.prisma.io"
+    ],
+    "credentials": [
+      "PRISMA_SERVICE_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "deploy or delete Prisma apps (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/prisma-compute/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/prisma-compute/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

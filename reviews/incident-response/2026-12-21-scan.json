@@ -1,0 +1,46 @@
+{
+ "folder": "skills/incident-response",
+ "content_sha256": "b4f7f8433fb8b9dd6a0a74c0c38ac09cf9b635fbc545666920aa5671a69e596c",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 791,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.hhs.gov": [
+   "references/regulatory-deadlines.md:83"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15682,
+   "kind": "text"
+  },
+  {
+   "file": "references/regulatory-deadlines.md",
+   "bytes": 7672,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/incident_triage.py",
+   "bytes": 29111,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2011,
+   "kind": "text"
+  }
+ ]
+}

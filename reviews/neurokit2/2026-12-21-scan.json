@@ -1,0 +1,189 @@
+{
+ "folder": "skills/neurokit2",
+ "content_sha256": "9782fe4bdc8fd9836e2889601f569185e2277c0aa86ab26190f96c510ecf8f0b",
+ "files": 23,
+ "code_files": 7,
+ "code_lines": 2449,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "SKILL.md:339",
+   "SKILL.md:340",
+   "SKILL.md:341",
+   "SKILL.md:343",
+   "references/bio_module.md:249"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:338",
+   "references/bio_module.md:248",
+   "references/complexity.md:208"
+  ],
+  "neuropsychology.github.io": [
+   "SKILL.md:336",
+   "SKILL.md:337",
+   "references/bio_module.md:246",
+   "references/bio_module.md:247",
+   "references/complexity.md:207"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/ppg.md:195"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "references/emg.md:167",
+   "references/hrv.md:213"
+  ],
+  "pypi.org": [
+   "SKILL.md:335"
+  ],
+  "sprweb.org": [
+   "SKILL.md:342",
+   "references/epochs_events.md:204"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 56,
+   "detail": "package install (check pinning): uv pip install \"neurokit2==0.2.13\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 307,
+   "detail": "dynamic eval/exec: No example or helper uses Python `eval()` or `exec()`. NeuroKit2 names such as",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_common.py",
+   "line": 19,
+   "detail": "package install (check pinning): PINNED_INSTALL = 'uv pip install \"neurokit2==0.2.13\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 974,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15674,
+   "kind": "text"
+  },
+  {
+   "file": "references/bio_module.md",
+   "bytes": 8454,
+   "kind": "text"
+  },
+  {
+   "file": "references/complexity.md",
+   "bytes": 7663,
+   "kind": "text"
+  },
+  {
+   "file": "references/ecg_cardiac.md",
+   "bytes": 7358,
+   "kind": "text"
+  },
+  {
+   "file": "references/eda.md",
+   "bytes": 8234,
+   "kind": "text"
+  },
+  {
+   "file": "references/eeg.md",
+   "bytes": 7513,
+   "kind": "text"
+  },
+  {
+   "file": "references/emg.md",
+   "bytes": 7102,
+   "kind": "text"
+  },
+  {
+   "file": "references/eog.md",
+   "bytes": 5448,
+   "kind": "text"
+  },
+  {
+   "file": "references/epochs_events.md",
+   "bytes": 7690,
+   "kind": "text"
+  },
+  {
+   "file": "references/hrv.md",
+   "bytes": 9481,
+   "kind": "text"
+  },
+  {
+   "file": "references/ppg.md",
+   "bytes": 7499,
+   "kind": "text"
+  },
+  {
+   "file": "references/rsp.md",
+   "bytes": 7109,
+   "kind": "text"
+  },
+  {
+   "file": "references/signal_processing.md",
+   "bytes": 7263,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 19525,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ecg_hrv_pipeline.py",
+   "bytes": 12164,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/eda_pipeline.py",
+   "bytes": 10877,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_synthetic.py",
+   "bytes": 7805,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/inspect_signal.py",
+   "bytes": 13881,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_epochs.py",
+   "bytes": 10916,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_multimodal.py",
+   "bytes": 14669,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2241,
+   "kind": "text"
+  }
+ ]
+}

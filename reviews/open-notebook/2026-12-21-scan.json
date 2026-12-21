@@ -1,0 +1,94 @@
+{
+ "folder": "skills/open-notebook",
+ "content_sha256": "6f67c6cd0fc30b5fc65d5c6723dc15ea67525f5464e2784741f6ec8e80361464",
+ "files": 12,
+ "code_files": 4,
+ "code_lines": 354,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:21",
+   "SKILL.md:33",
+   "references/api_reference.md:5",
+   "references/api_reference.md:6"
+  ],
+  "raw.githubusercontent.com": [
+   "SKILL.md:49",
+   "references/configuration.md:19"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/configuration.md",
+   "line": 147,
+   "detail": ".env file: separate API/worker processes. In the upstream checkout, after configuring `.env`:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 978,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10876,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 19603,
+   "kind": "text"
+  },
+  {
+   "file": "references/architecture.md",
+   "bytes": 5135,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 9619,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 8608,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 1581,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/chat_interaction.py",
+   "bytes": 3689,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/notebook_management.py",
+   "bytes": 2763,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/source_ingestion.py",
+   "bytes": 6292,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2552,
+   "kind": "text"
+  }
+ ]
+}

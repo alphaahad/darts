@@ -1,0 +1,199 @@
+{
+ "folder": "skills/docker-development",
+ "content_sha256": "11a41948ab1c3e147a1f325109360666acf995f667036c50e7e4b75caa9bdcfd",
+ "files": 7,
+ "code_files": 2,
+ "code_lines": 802,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:345",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 125,
+   "detail": ".env file: ├── Never commit .env files (add to .gitignore)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 138,
+   "detail": ".env file: - Generate .env.example with all required variables documented",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 292,
+   "detail": "package install (check pinning): RUN pip install --no-cache-dir --prefix=/install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 331,
+   "detail": ".env file: - **No .dockerignore** → Create one. At minimum: `.git`, `node_modules`, `__pycache__`, `.env`.",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 337,
+   "detail": "recursive delete: - **apt-get without cleanup in same layer** → `rm -rf /var/lib/apt/lists/*` in the same RUN.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/compose-patterns.md",
+   "line": 16,
+   "detail": ".env file: - .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/compose-patterns.md",
+   "line": 40,
+   "detail": ".env file: - .env.db",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/compose-patterns.md",
+   "line": 237,
+   "detail": ".env file: ### .env.example (committed to repo)",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/dockerfile-best-practices.md",
+   "line": 13,
+   "detail": "recursive delete: RUN rm -rf /var/lib/apt/lists/*",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/dockerfile-best-practices.md",
+   "line": 18,
+   "detail": "recursive delete: rm -rf /var/lib/apt/lists/*",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/dockerfile-best-practices.md",
+   "line": 36,
+   "detail": ".env file: .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/dockerfile-best-practices.md",
+   "line": 37,
+   "detail": ".env file: .env.*",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/dockerfile-best-practices.md",
+   "line": 171,
+   "detail": "package install (check pinning): pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/dockerfile_analyzer.py",
+   "line": 47,
+   "detail": "recursive delete: \"fix\": \"Add && rm -rf /var/lib/apt/lists/* in the same RUN instruction\",",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/dockerfile_analyzer.py",
+   "line": 102,
+   "detail": "package install (check pinning): \"message\": \"pip install without --no-cache-dir — retains pip cache in layer\",  # noqa: SEC-AUDITOR (lint message or demo Docker",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/dockerfile_analyzer.py",
+   "line": 103,
+   "detail": "package install (check pinning): \"fix\": \"Use: pip install --no-cache-dir -r requirements.txt\",  # noqa: SEC-AUDITOR (lint message or demo Dockerfile text; nothi",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/dockerfile_analyzer.py",
+   "line": 110,
+   "detail": "package install (check pinning): \"message\": \"npm install includes devDependencies — use npm ci --omit=dev for production\",  # noqa: SEC-AUDITOR (lint message or",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/dockerfile_analyzer.py",
+   "line": 178,
+   "detail": "package install (check pinning): RUN pip install -r requirements.txt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12361,
+   "kind": "text"
+  },
+  {
+   "file": "references/compose-patterns.md",
+   "bytes": 6159,
+   "kind": "text"
+  },
+  {
+   "file": "references/dockerfile-best-practices.md",
+   "bytes": 5478,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/compose_validator.py",
+   "bytes": 13896,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dockerfile_analyzer.py",
+   "bytes": 14617,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2031,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\chief-strategy-officer",
+ "content_sha256": "44e759b122c904d0152f13983d626fc40684325e2a38fe2732b970d8d8dd42a6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "chrisbrockllc.com": [
+   "references/departments.md:112"
+  ],
+  "www.ftc.gov": [
+   "references/sources.md:11",
+   "references/sources.md:19"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6717,
+   "kind": "text"
+  },
+  {
+   "file": "references/departments.md",
+   "bytes": 5036,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 1428,
+   "kind": "text"
+  }
+ ]
+}

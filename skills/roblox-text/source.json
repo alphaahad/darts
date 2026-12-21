@@ -1,0 +1,69 @@
+{
+  "id": "roblox-text",
+  "name": "Roblox Text",
+  "description": "Symptom-to-fix checklist for player-facing text in Roblox games: TextChatService chat, text filtering, player-written text such as signs and pet names, chat commands, platform-integrated chat, and localization and translation traps, with current limits.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [
+      "media/translation"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/tabooharmony/roblox-brain",
+    "path": "skills/gameplay/roblox-text",
+    "commit": "df19f2545ec5eae64022cf22754b0ee29d6b6aa9",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "TabooHarmony",
+      "url": "https://github.com/tabooharmony",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 TabooHarmony",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "dd0b3c81b5a95cad44da3eaa0faae1e0d2276deab22999b353cace456252d29c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/roblox-text/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/roblox-text/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

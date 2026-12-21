@@ -1,0 +1,56 @@
+{
+ "folder": "skills/alirezarezvani-cold-email",
+ "content_sha256": "8227847be9ee774c968a4ea145ed7d4bb5a8551224a5983d32c166c82ea550be",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 517,
+ "suggested_min_class": "C",
+ "domains": {
+  "calendly.com": [
+   "scripts/email_sequence_analyzer.py:401"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14620,
+   "kind": "text"
+  },
+  {
+   "file": "references/deliverability-guide.md",
+   "bytes": 9392,
+   "kind": "text"
+  },
+  {
+   "file": "references/follow-up-playbook.md",
+   "bytes": 9513,
+   "kind": "text"
+  },
+  {
+   "file": "references/frameworks.md",
+   "bytes": 9426,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/email_sequence_analyzer.py",
+   "bytes": 20161,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2019,
+   "kind": "text"
+  }
+ ]
+}

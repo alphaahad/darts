@@ -5,6 +5,8 @@ metadata:
   version: 1.1.0
 ---
 
+*Modified by Darts, 2026-12-21: removed the "Publishing with BlackTwist" section; output is plain text only.*
+
 # Caption Writer
 
 ## When to Use
@@ -348,15 +350,9 @@ If the user hasn't provided examples, ask: "Want me to mirror a specific caption
 
 ---
 
-## Publishing with BlackTwist
+## Output
 
-When the BlackTwist MCP tools are available, offer to publish or schedule the caption directly with the visual:
-
-> "Want me to schedule this for [platform]? I can queue it for your next available slot or pick a specific time."
-
-Use `create_post` to publish; pass the caption, platform, and asset reference. Confirm visual platform support in the BlackTwist registry before promising scheduling.
-
-When MCP tools are not available, output the caption as formatted plain text ready to copy-paste, and note any platform-specific actions required (e.g., "Add this to the Pinterest pin description field," "Paste hashtags into the first comment on Instagram if you prefer them off-caption," "Update your link in bio before publishing").
+Output the caption as formatted plain text ready to copy-paste, and note any platform-specific actions required (e.g., "Add this to the Pinterest pin description field," "Paste hashtags into the first comment on Instagram if you prefer them off-caption," "Update your link in bio before publishing").
 
 ---
 

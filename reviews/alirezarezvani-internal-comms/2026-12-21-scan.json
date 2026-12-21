@@ -1,0 +1,80 @@
+{
+ "folder": "skills/alirezarezvani-internal-comms",
+ "content_sha256": "aff029ecec7c575106a5d7a789a290da114fc19fc6445d605564ae3a14a142cf",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 962,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "joshbersin.com": [
+   "references/internal_comms_canon.md:65"
+  ],
+  "www.edelman.com": [
+   "references/internal_comms_canon.md:17"
+  ],
+  "www.gallup.com": [
+   "references/internal_comms_canon.md:31"
+  ],
+  "www.iabc.com": [
+   "references/internal_comms_canon.md:94"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13380,
+   "kind": "text"
+  },
+  {
+   "file": "assets/comms_brief_template.md",
+   "bytes": 7425,
+   "kind": "text"
+  },
+  {
+   "file": "references/announcement_anti_patterns.md",
+   "bytes": 8428,
+   "kind": "text"
+  },
+  {
+   "file": "references/change_management_canon.md",
+   "bytes": 7589,
+   "kind": "text"
+  },
+  {
+   "file": "references/internal_comms_canon.md",
+   "bytes": 7729,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/change_announcement_builder.py",
+   "bytes": 15070,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/comms_calendar_builder.py",
+   "bytes": 11548,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/comms_template_filler.py",
+   "bytes": 13431,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1964,
+   "kind": "text"
+  }
+ ]
+}

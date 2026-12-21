@@ -1,0 +1,109 @@
+{
+ "folder": "skills/cf-cli",
+ "content_sha256": "5e169341bdab3b344d0ff783119f2cb4a75d00f2af4b33c669beafe0a6d25d15",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:14",
+   "SKILL.md:20",
+   "SKILL.md:21",
+   "SKILL.md:22",
+   "SKILL.md:23"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "viteplus.dev": [
+   "SKILL.md:86"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | `SKILL.md` | Required pre-installed pinned `cf` or explicit user confirmation before `npm install --global cf@<p",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `SKILL.md` | Required pre-installed pinned `cf` or explicit user confirmation before `npm install --global ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "agent configuration: | 2026-12-14 | `SKILL.md` | Required explicit user confirmation before editing user-level `AGENTS.md`, `CLAUDE.md`, or equivalent | SAFETY.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "agent configuration: > Modified by Skilling, 2026-12-14: required pre-installed pinned `cf`/`wrangler` or explicit user confirmation before global install, and ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 37,
+   "detail": "package install (check pinning): # npm install --global cf@<pinned-version>   # installs two equivalent commands: `cf` and `cloudflare`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "agent configuration: Only after explicit user confirmation, you may add this to the user-level `AGENTS.md`, `CLAUDE.md`, or equivalent:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1197,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8104,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2695,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2103,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "folder": "skills/code-simplification",
+ "content_sha256": "7a28db18cb8d4e73c3d9abb071f265de30b54bfa97c09c41678414812b2eea5d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:8",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 49,
+   "detail": "agent configuration: 1. Read CLAUDE.md / project conventions",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 328,
+   "detail": "agent configuration: - [ ] Simplified code follows project conventions (checked against CLAUDE.md or equivalent)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13719,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2086,
+   "kind": "text"
+  }
+ ]
+}

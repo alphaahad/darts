@@ -1,0 +1,80 @@
+{
+ "folder": "skills/context-engineering",
+ "content_sha256": "14eb2f8e0241057f1ec000ab5bf75344203556324feb1d3022885744e025fffb",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cli.github.com": [
+   "references/shared/agent-first-clis.md:56"
+  ],
+  "git-scm.com": [
+   "references/shared/agent-first-clis.md:48",
+   "references/shared/agent-first-clis.md:48"
+  ],
+  "github.com": [
+   "references/shared/agent-first-clis.md:40",
+   "references/shared/agent-first-clis.md:40",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "agent configuration: │  1. Rules Files (CLAUDE.md, etc.)   │ ← Always loaded, project-wide",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "agent configuration: **CLAUDE.md** (for Claude Code):",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "npx runs a package from the registry: - Type check: `npx tsc --noEmit`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": ".env file: - Never commit .env files or secrets",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15734,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/agent-first-clis.md",
+   "bytes": 4812,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1979,
+   "kind": "text"
+  }
+ ]
+}

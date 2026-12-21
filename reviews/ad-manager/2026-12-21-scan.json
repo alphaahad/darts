@@ -1,0 +1,62 @@
+{
+ "folder": "skills/ad-manager",
+ "content_sha256": "9fa515f3614b212c4bda0d702dcedad1cd8006a0d4e2e07c659c3c076e078911",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9941,
+   "kind": "text"
+  },
+  {
+   "file": "reference/ad_copy.md",
+   "bytes": 4914,
+   "kind": "text"
+  },
+  {
+   "file": "reference/change_playbook.md",
+   "bytes": 5556,
+   "kind": "text"
+  },
+  {
+   "file": "reference/data_sources.md",
+   "bytes": 5078,
+   "kind": "text"
+  },
+  {
+   "file": "reference/diagnostics.md",
+   "bytes": 4733,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 6062,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1815,
+   "kind": "text"
+  }
+ ]
+}

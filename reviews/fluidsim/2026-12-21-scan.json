@@ -1,0 +1,169 @@
+{
+ "folder": "skills/fluidsim",
+ "content_sha256": "ba41f19a9e33dcc1d880eea8287778a9a4533b1a03d217de6eb08df8c0623b56",
+ "files": 20,
+ "code_files": 10,
+ "code_lines": 3585,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.h5py.org": [
+   "references/output_analysis.md:323",
+   "references/output_analysis.md:324"
+  ],
+  "doi.org": [
+   "SKILL.md:300",
+   "SKILL.md:301",
+   "references/advanced_features.md:347",
+   "references/advanced_features.md:349",
+   "references/installation.md:272"
+  ],
+  "fluidfft.readthedocs.io": [
+   "SKILL.md:299",
+   "references/advanced_features.md:345",
+   "references/advanced_features.md:346",
+   "references/installation.md:266",
+   "references/installation.md:267"
+  ],
+  "fluidsim.readthedocs.io": [
+   "SKILL.md:239",
+   "SKILL.md:296",
+   "SKILL.md:297",
+   "references/advanced_features.md:342",
+   "references/advanced_features.md:343"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:298",
+   "references/advanced_features.md:340",
+   "references/advanced_features.md:341"
+  ],
+  "pypi.org": [
+   "SKILL.md:295",
+   "references/installation.md:256",
+   "references/installation.md:268",
+   "references/installation.md:270"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 72,
+   "detail": "package install (check pinning): uv pip install \"fluidsim[fft]==0.9.0\" \"fluidfft==0.4.5\" \"pyFFTW==0.15.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 53,
+   "detail": "package install (check pinning): uv pip install \"fluidsim[fft]==0.9.0\" \"fluidfft==0.4.5\" \"pyFFTW==0.15.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 885,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13617,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced_features.md",
+   "bytes": 12156,
+   "kind": "text"
+  },
+  {
+   "file": "references/installation.md",
+   "bytes": 10728,
+   "kind": "text"
+  },
+  {
+   "file": "references/output_analysis.md",
+   "bytes": 11653,
+   "kind": "text"
+  },
+  {
+   "file": "references/parameters.md",
+   "bytes": 11041,
+   "kind": "text"
+  },
+  {
+   "file": "references/simulation_workflow.md",
+   "bytes": 13007,
+   "kind": "text"
+  },
+  {
+   "file": "references/solvers.md",
+   "bytes": 8520,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 75,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 16203,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_profiles.py",
+   "bytes": 12904,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_schema.py",
+   "bytes": 32401,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/budget_summary.py",
+   "bytes": 14956,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/grid_resource_estimator.py",
+   "bytes": 9995,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/output_inventory.py",
+   "bytes": 11551,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/restart_compatibility.py",
+   "bytes": 20425,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/simulation_dry_run.py",
+   "bytes": 10614,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/solver_config_validator.py",
+   "bytes": 2177,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2246,
+   "kind": "text"
+  }
+ ]
+}

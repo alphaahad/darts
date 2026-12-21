@@ -1,0 +1,33 @@
+{
+ "folder": "skills/site-survey-notes-organiser",
+ "content_sha256": "abdb70fe5d7b4c90bc522b42470270a1b5db40c7d4c931420b909c051eb29171",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7519,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1881,
+   "kind": "text"
+  }
+ ]
+}

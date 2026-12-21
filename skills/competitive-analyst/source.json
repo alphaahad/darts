@@ -1,0 +1,70 @@
+{
+  "id": "competitive-analyst",
+  "name": "Competitive Analyst",
+  "description": "Light, general-purpose prompt for competitor analysis: feature matrices, pricing comparisons, positioning maps and SWOT analysis, with a brief working approach and output guidelines.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "product/analyst",
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/inbharatai/claude-skills",
+    "path": "skills/competitive-analyst",
+    "commit": "02077f8b2c05946a71fa087dee6d614c0b4e4e0d",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "InBharat.ai",
+      "url": "https://github.com/inbharatai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 InBharat AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8d774c9523bac8cf4ab5f07c620c05ddf36b4cf9fe0a11d676f49acdee8cd017",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/competitive-analyst/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/competitive-analyst/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

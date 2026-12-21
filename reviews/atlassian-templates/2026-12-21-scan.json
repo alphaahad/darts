@@ -1,0 +1,57 @@
+{
+ "folder": "skills/atlassian-templates",
+ "content_sha256": "5df1e7f671d6aaea3e8c08307c226c46dff6ef44a3489a2cafcfae931de55abe",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 418,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 156,
+   "detail": "agent configuration: **Primary Tool**: Atlassian Remote MCP server (bundled `.mcp.json`, server key `atlassian`). Tools surface as `mcp__atlassian__<toolName>` ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12519,
+   "kind": "text"
+  },
+  {
+   "file": "references/governance-framework.md",
+   "bytes": 9134,
+   "kind": "text"
+  },
+  {
+   "file": "references/template-design-patterns.md",
+   "bytes": 6773,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/template_scaffolder.py",
+   "bytes": 17393,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1890,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "folder": "skills/experimental-design",
+ "content_sha256": "e546475fc65d64be43566a6f3b727d23641064b119389192d6b7f19e183a4e88",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 455,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.rpact.org": [
+   "references/sequential_and_adaptive.md:59"
+  ],
+  "eda.nc3rs.org.uk": [
+   "references/design_types.md:135"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:50",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "keaven.github.io": [
+   "references/sequential_and_adaptive.md:55"
+  ],
+  "pydoe.github.io": [
+   "SKILL.md:51",
+   "references/factorial_and_doe.md:94"
+  ],
+  "www.consort-spirit.org": [
+   "references/randomization_and_blocking.md:100"
+  ],
+  "www.fda.gov": [
+   "references/randomization_and_blocking.md:71",
+   "references/sequential_and_adaptive.md:38"
+  ],
+  "www.itl.nist.gov": [
+   "SKILL.md:174",
+   "references/factorial_and_doe.md:116"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "package install (check pinning): uv pip install --python .venv-design/bin/python \"numpy==2.5.3\" \"pandas==3.0.6\" \"pydoe==1.5.0\" \"scipy==1.18.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2058,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16427,
+   "kind": "text"
+  },
+  {
+   "file": "references/design_types.md",
+   "bytes": 7972,
+   "kind": "text"
+  },
+  {
+   "file": "references/factorial_and_doe.md",
+   "bytes": 9069,
+   "kind": "text"
+  },
+  {
+   "file": "references/randomization_and_blocking.md",
+   "bytes": 7831,
+   "kind": "text"
+  },
+  {
+   "file": "references/sequential_and_adaptive.md",
+   "bytes": 6530,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/doe_designs.py",
+   "bytes": 9575,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/randomization.py",
+   "bytes": 9592,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2439,
+   "kind": "text"
+  }
+ ]
+}

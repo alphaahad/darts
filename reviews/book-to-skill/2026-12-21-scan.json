@@ -1,0 +1,326 @@
+{
+ "folder": "skills/book-to-skill",
+ "content_sha256": "54951ac6966df2165dda043a65c11aba48fbc096c5a219934dfb75cbadde24a9",
+ "files": 30,
+ "code_files": 19,
+ "code_lines": 3947,
+ "suggested_min_class": "C",
+ "domains": {
+  "alirezarezvani.com": [
+   "scripts/skill_plugin_emitter.py:513",
+   "scripts/skill_plugin_emitter.py:559"
+  ],
+  "calibre-ebook.com": [
+   "scripts/book_to_skill/dependencies.py:85"
+  ],
+  "github.com": [
+   "SKILL.md:228",
+   "scripts/skill_plugin_emitter.py:514",
+   "scripts/skill_plugin_emitter.py:561",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "schemas.openxmlformats.org": [
+   "scripts/book_to_skill/parsers/docx.py:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/chapter_template.md",
+   "line": 3,
+   "detail": "HTML comment addressed to the reader/agent: Budget (Step 7):            reference        study\r\n        BOOK_TYPE=text      800–1,200        1,0",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/chapter_template.md",
+   "line": 79,
+   "detail": "HTML comment addressed to the reader/agent: The links are the navigation. A chapter with no Connects To is an island, and the\r\n     agent will o",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/cheatsheet_template.md",
+   "line": 3,
+   "detail": "HTML comment addressed to the reader/agent: BUDGET: under 1,200 tokens. One printed page you keep beside you while working.\r\nThe constraint is t",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/cheatsheet_template.md",
+   "line": 17,
+   "detail": "HTML comment addressed to the reader/agent: Highest priority. The if/then logic the author applies, stated so it can be used without\r\n     re-re",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/cheatsheet_template.md",
+   "line": 57,
+   "detail": "HTML comment addressed to the reader/agent: Fast heuristics for recognizing a situation: \"if you see X, you are probably in Y.\"\r\n     This is re",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/master_skill_template.md",
+   "line": 6,
+   "detail": "HTML comment addressed to the reader/agent: HARD BUDGET: under 4,000 tokens.\r\n\r\nCompaction truncates from the END. The end of this file is the C",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/master_skill_template.md",
+   "line": 61,
+   "detail": "HTML comment addressed to the reader/agent: Alphabetical. Major terms and frameworks → the chapters that cover them. This is how\r\n     the agent",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/book_skill_validator.py",
+   "line": 137,
+   "detail": ".env file: r\"(?:\\.env\\b|\\bbase64\\b|\\bsecrets?\\b|\\bcredentials?\\b|\\bapi[_ -]?keys?\\b)\", re.IGNORECASE)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/dependencies.py",
+   "line": 7,
+   "detail": "package install (check pinning): agent session that is an unattended `pip install` triggered by reading a file.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/dependencies.py",
+   "line": 164,
+   "detail": "package install (check pinning): print(f\"  install for better quality: {sys.executable} -m pip install {' '.join(packages)}\")  # noqa: SEC-AUDITOR (prints the i",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/dependencies.py",
+   "line": 304,
+   "detail": "package install (check pinning): print(f\"  {sys.executable} -m pip install {' '.join(missing_pip_packages)}\")  # noqa: SEC-AUDITOR (prints the install command f",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/parsers/docx.py",
+   "line": 101,
+   "detail": "package install (check pinning): \"  pip3 install python-docx\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/utils.py",
+   "line": 477,
+   "detail": "package install (check pinning): \"  pip3 install ebooklib beautifulsoup4\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/utils.py",
+   "line": 521,
+   "detail": "package install (check pinning): \"  pip3 install pypdf\\n\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/book_to_skill/utils.py",
+   "line": 522,
+   "detail": "package install (check pinning): \"  pip3 install pdfminer.six\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/skill_plugin_emitter.py",
+   "line": 108,
+   "detail": "recursive delete: ``--force`` reaches a ``shutil.rmtree``, so every assumption behind that call",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/skill_plugin_emitter.py",
+   "line": 450,
+   "detail": "recursive delete: shutil.rmtree(package_root)  # noqa: SEC-AUDITOR (replaces the output package only with --force; guarded above)",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/skill_plugin_emitter.py",
+   "line": 467,
+   "detail": "recursive delete: shutil.rmtree(package_root)  # noqa: SEC-AUDITOR (replaces the output package only with --force; guarded above)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11735,
+   "kind": "text"
+  },
+  {
+   "file": "assets/chapter_template.md",
+   "bytes": 2962,
+   "kind": "text"
+  },
+  {
+   "file": "assets/cheatsheet_template.md",
+   "bytes": 2604,
+   "kind": "text"
+  },
+  {
+   "file": "assets/master_skill_template.md",
+   "bytes": 3265,
+   "kind": "text"
+  },
+  {
+   "file": "references/conversion_workflow.md",
+   "bytes": 17478,
+   "kind": "text"
+  },
+  {
+   "file": "references/document_extraction_pipeline.md",
+   "bytes": 9836,
+   "kind": "text"
+  },
+  {
+   "file": "references/knowledge_extraction_canon.md",
+   "bytes": 7748,
+   "kind": "text"
+  },
+  {
+   "file": "references/progressive_disclosure_budgets.md",
+   "bytes": 8616,
+   "kind": "text"
+  },
+  {
+   "file": "references/rights_and_provenance.md",
+   "bytes": 8415,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/book_skill_validator.py",
+   "bytes": 26123,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/__init__.py",
+   "bytes": 964,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/config.py",
+   "bytes": 3058,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/dependencies.py",
+   "bytes": 11812,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/exceptions.py",
+   "bytes": 119,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/__init__.py",
+   "bytes": 19,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/calibre.py",
+   "bytes": 1523,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/docx.py",
+   "bytes": 4186,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/epub.py",
+   "bytes": 6351,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/html_text.py",
+   "bytes": 4559,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/pdf.py",
+   "bytes": 5202,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/rtf.py",
+   "bytes": 5970,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/parsers/text.py",
+   "bytes": 1239,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/sanitize.py",
+   "bytes": 3824,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/utils.py",
+   "bytes": 26355,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/book_to_skill/zip_safety.py",
+   "bytes": 5726,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/extract_document.py",
+   "bytes": 18028,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_plugin_emitter.py",
+   "bytes": 28729,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/token_budget_estimator.py",
+   "bytes": 16875,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1993,
+   "kind": "text"
+  }
+ ]
+}

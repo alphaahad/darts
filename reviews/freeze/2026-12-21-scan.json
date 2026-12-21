@@ -1,0 +1,38 @@
+{
+ "folder": "skills/freeze",
+ "content_sha256": "f262db0ab7dcb946786ea294c5d70f804ac52d7b50c330efb18ca7b0dea3edf7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 187,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3840,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1671,
+   "kind": "text"
+  }
+ ]
+}

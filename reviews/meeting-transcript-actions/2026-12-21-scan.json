@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\meeting-transcript-actions",
+ "content_sha256": "4031bdaffbbbabc7f33436ba0d27eee181c199ec180ecd1032ad2ce0e2046bfc",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "agent configuration: Codex, CLAUDE.md for Claude Code). The written policy must state who may create,",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6202,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 143,
+   "kind": "text"
+  }
+ ]
+}

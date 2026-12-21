@@ -1,0 +1,42 @@
+{
+ "folder": "skills/business-operations-skills",
+ "content_sha256": "a09ff390a9e42167d3b868dcbfe3c3f425e39bac45ccb430be685a272734d1b8",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 138,
+   "detail": "- ❌ Auto-approve a vendor or process change — surface findings; the human decides",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8813,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1962,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "folder": "skills/md-slides",
+ "content_sha256": "dcc803c7c6755931d4a1209fc28d61efa0b2e3dc4e90bcf921996635ea3a6c60",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1001,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "assets/md_slides_template.html:19",
+   "scripts/deck_html_renderer.py:490",
+   "scripts/deck_html_renderer.py:491",
+   "scripts/deck_html_renderer.py:492"
+  ],
+  "fonts.googleapis.com": [
+   "assets/md_slides_template.html:16",
+   "scripts/deck_html_renderer.py:84",
+   "scripts/deck_html_renderer.py:501"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6057,
+   "kind": "text"
+  },
+  {
+   "file": "assets/md_slides_template.html",
+   "bytes": 5053,
+   "kind": "text"
+  },
+  {
+   "file": "references/keyboard_nav_patterns.md",
+   "bytes": 4787,
+   "kind": "text"
+  },
+  {
+   "file": "references/presentation_ux.md",
+   "bytes": 5259,
+   "kind": "text"
+  },
+  {
+   "file": "references/single_file_deck_conventions.md",
+   "bytes": 5293,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/deck_html_renderer.py",
+   "bytes": 21456,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/presenter_notes_parser.py",
+   "bytes": 4112,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/slide_splitter.py",
+   "bytes": 10412,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1942,
+   "kind": "text"
+  }
+ ]
+}

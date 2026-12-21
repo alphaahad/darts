@@ -1,7 +1,7 @@
 {
   "id": "hf-cloud-serving-image-selection",
   "name": "Serving Image Selection",
-  "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen \u2014 including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep L...",
+  "description": "Pick the right serving container for a SageMaker model deployment and find its current image URI. Use this skill whenever about to deploy a model to a SageMaker endpoint and an image URI needs to be chosen — including when the user says \"deploy this LLM\", \"host this HuggingFace model\", \"serve this fine-tuned model\", \"deploy this embedding model\", \"host a reranker\", \"serve a sentence-transformers model\", or when about to hardcode any container URI in deployment code. HuggingFace-curated Deep L...",
   "categories": {
     "primary": "engineering/ml-ai",
     "audience": [
@@ -89,7 +89,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/hf-cloud-serving-image-selection/2026-12-21-scan.json",
     "sandbox_report": "reviews/hf-cloud-serving-image-selection/2026-12-14-sandbox-report.md",
     "checklist": "reviews/hf-cloud-serving-image-selection/2026-12-14-checklist.md",
     "approved": "2026-12-14",

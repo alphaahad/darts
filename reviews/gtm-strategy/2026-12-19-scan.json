@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\gtm-strategy",
+ "content_sha256": "d02168d87a1050cb2e6e0ef8113bf11460005a3b52be1a2417846607a7bdce85",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.productcompass.pm": [
+   "SKILL.md:90",
+   "SKILL.md:91",
+   "SKILL.md:92",
+   "SKILL.md:93",
+   "SKILL.md:94"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4224,
+   "kind": "text"
+  }
+ ]
+}

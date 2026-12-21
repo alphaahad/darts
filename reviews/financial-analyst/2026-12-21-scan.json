@@ -1,0 +1,102 @@
+{
+ "folder": "skills/financial-analyst",
+ "content_sha256": "90f003942a74ebc5e8e22a52e73cb93e37864517f0c6765d120012beded290f1",
+ "files": 17,
+ "code_files": 4,
+ "code_lines": 1899,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 379,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7456,
+   "kind": "text"
+  },
+  {
+   "file": "assets/dcf_analysis_template.md",
+   "bytes": 6114,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 5420,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forecast_report_template.md",
+   "bytes": 5366,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_financial_data.json",
+   "bytes": 6656,
+   "kind": "text"
+  },
+  {
+   "file": "assets/variance_report_template.md",
+   "bytes": 3985,
+   "kind": "text"
+  },
+  {
+   "file": "references/financial-ratios-guide.md",
+   "bytes": 9588,
+   "kind": "text"
+  },
+  {
+   "file": "references/forecasting-best-practices.md",
+   "bytes": 10291,
+   "kind": "text"
+  },
+  {
+   "file": "references/industry-adaptations.md",
+   "bytes": 3017,
+   "kind": "text"
+  },
+  {
+   "file": "references/valuation-methodology.md",
+   "bytes": 8168,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/budget_variance_analyzer.py",
+   "bytes": 15977,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dcf_valuation.py",
+   "bytes": 18238,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/forecast_builder.py",
+   "bytes": 20711,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ratio_calculator.py",
+   "bytes": 17587,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1794,
+   "kind": "text"
+  }
+ ]
+}

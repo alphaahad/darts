@@ -1,0 +1,43 @@
+{
+ "folder": "skills/alirezarezvani-content-strategy",
+ "content_sha256": "3a2e66a2f51648ae356d9b8c1a7198c2a76856fe0b9dbf8c1232f22502e575fc",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 243,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6978,
+   "kind": "text"
+  },
+  {
+   "file": "references/content-strategy-reference.md",
+   "bytes": 9027,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/topic_cluster_mapper.py",
+   "bytes": 8440,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2044,
+   "kind": "text"
+  }
+ ]
+}

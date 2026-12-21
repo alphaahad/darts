@@ -5,9 +5,10 @@ description: Integrate with GitHub — Actions, Apps, webhooks, Octokit, and rep
 category: Integrations & Automation
 platforms: [claude-code, api]
 version: 1.0.0
-author: Claude Code
 tags: [github-integration]
 ---
+
+*Modified by Darts, 2026-12-21: removed the `author: Claude Code` frontmatter line and the collection footer.*
 
 # GitHub Integration
 
@@ -61,7 +62,3 @@ Required: typescript, octokit
 ## Platforms
 
 Available on: claude-code, api
-
----
-
-*Part of the [claude-skills](https://github.com/inbharatai/claude-skills) collection — 183+ skills for Claude.*

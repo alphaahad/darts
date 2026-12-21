@@ -1,0 +1,71 @@
+{
+  "id": "product-description-generator",
+  "name": "Product Description Generator",
+  "description": "Writes or improves e-commerce listings (title, bullets, description, tags/backend keywords) for Amazon, eBay, Walmart, Shopify, Etsy, TikTok Shop, Lazada and Shopee, using keyword research from competitor pages the user names, keyword scoring and the FABE copy framework, with a gap analysis for existing listings.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "services/retail",
+      "marketing/seo"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "product-description-generator",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7cdb617345bcb0030e737c5146d123c3ce207b131f994235dc206b381a442f02",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/product-description-generator/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/product-description-generator/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

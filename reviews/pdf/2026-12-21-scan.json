@@ -1,0 +1,95 @@
+{
+ "folder": "skills/pdf",
+ "content_sha256": "8bc4e2bd3b8a8b23933aad44b8818f8a26271e34eb4302c104b9a67b8050f6ff",
+ "files": 14,
+ "code_files": 8,
+ "code_lines": 588,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "REFERENCE.md:1",
+   "SKILL.md:7",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2237,
+   "kind": "text"
+  },
+  {
+   "file": "FORMS.md",
+   "bytes": 11857,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "REFERENCE.md",
+   "bytes": 17005,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9060,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_bounding_boxes.py",
+   "bytes": 2774,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_fillable_fields.py",
+   "bytes": 268,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/convert_pdf_to_images.py",
+   "bytes": 1008,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/create_validation_image.py",
+   "bytes": 1258,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/extract_form_field_info.py",
+   "bytes": 4300,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/extract_form_structure.py",
+   "bytes": 3945,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fill_fillable_fields.py",
+   "bytes": 3819,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fill_pdf_form_with_annotations.py",
+   "bytes": 3235,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1946,
+   "kind": "text"
+  }
+ ]
+}

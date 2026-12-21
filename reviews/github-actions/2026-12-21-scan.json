@@ -1,0 +1,108 @@
+{
+ "folder": "skills/github-actions",
+ "content_sha256": "adf549992c4dd57e80c76376143816ee77abed93ef49c4a67db977f7c9dd1716",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.github.com": [
+   "references/gha-workflow-and-downloads.md:269",
+   "references/gha-workflow-and-downloads.md:275"
+  ],
+  "github.com": [
+   "SKILL.md:47",
+   "SKILL.md:48",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gha-android-composite-action.md",
+   "line": 78,
+   "detail": "npx runs a package from the registry: CONFIG_JSON=\"$(npx react-native config)\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gha-ios-composite-action.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: - Need RN CLI project discovery without Rock (`npx react-native config`).",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gha-ios-composite-action.md",
+   "line": 102,
+   "detail": "npx runs a package from the registry: CONFIG_JSON=\"$(npx react-native config)\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gha-workflow-and-downloads.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: - Confirm `npx react-native config` resolves valid `project.ios.sourceDir` and `project.android.sourceDir`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gha-workflow-and-downloads.md",
+   "line": 122,
+   "detail": "npx runs a package from the registry: IOS_SOURCE_DIR=\"$(npx react-native config | node -e \"const fs=require('fs');const j=JSON.parse(fs.readFileSync(0,'utf8'));",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/gha-workflow-and-downloads.md",
+   "line": 235,
+   "detail": "npx runs a package from the registry: - Run `pod install` from `ios/` or from `project.ios.sourceDir` resolved via `npx react-native config`.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2864,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 273,
+   "kind": "text"
+  },
+  {
+   "file": "references/gha-android-composite-action.md",
+   "bytes": 5537,
+   "kind": "text"
+  },
+  {
+   "file": "references/gha-ios-composite-action.md",
+   "bytes": 7818,
+   "kind": "text"
+  },
+  {
+   "file": "references/gha-workflow-and-downloads.md",
+   "bytes": 10265,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1958,
+   "kind": "text"
+  }
+ ]
+}

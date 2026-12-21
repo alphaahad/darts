@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\using-offensive-claude",
+ "content_sha256": "58cdf9b4a3bf2a31784d0ffa785905e390506c822a60ee42d4baa11c21865920",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 25,
+   "detail": "agent configuration: 1. **User's explicit instructions** (CLAUDE.md, direct requests) \u2014 highest.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 87,
+   "detail": "agent configuration: plugin, the repo `CLAUDE.md` is not in your context; this section carries the contract regardless.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5931,
+   "kind": "text"
+  }
+ ]
+}

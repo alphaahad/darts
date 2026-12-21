@@ -1,0 +1,70 @@
+{
+  "id": "album-dashboard",
+  "name": "Album Dashboard",
+  "description": "Shows a progress dashboard for an AI-music album project: completion per phase from concept to release, ASCII progress bars, a track status table, blocking items, takes awaiting a decision, and the next action, using the bitwize-music MCP server.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [
+      "business/project-management"
+    ],
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/album-dashboard",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "efcee3de7bcfdfaccc45759054e4671de57db88fb17806ef8b38ab6f503a3d1c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/album-dashboard/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/album-dashboard/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

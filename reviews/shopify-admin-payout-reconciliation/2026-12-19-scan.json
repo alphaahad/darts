@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\shopify-admin-payout-reconciliation",
+ "content_sha256": "2875e1d8712136ed6b2e388a72e2f9763ae4bf50187a98aad47848f5e30c38e3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 789,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1080,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8640,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2084,
+   "kind": "text"
+  }
+ ]
+}

@@ -11,6 +11,8 @@ metadata:
     cliHelp: "gws events +subscribe --help"
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # events +subscribe
 
 > **PREREQUISITE:** Read `../gws-shared/SKILL.md` for auth, global flags, and security rules. If missing, run `gws generate-skills` to create it.
@@ -56,5 +58,5 @@ gws events +subscribe ... --cleanup --output-dir ./events
 
 ## See Also
 
-- [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
-- [gws-events](../gws-events/SKILL.md) — All subscribe to google workspace events commands
+- gws-shared — Global flags and auth
+- gws-events — All subscribe to google workspace events commands

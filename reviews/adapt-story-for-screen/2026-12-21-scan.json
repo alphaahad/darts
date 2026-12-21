@@ -1,0 +1,41 @@
+{
+ "folder": "skills/adapt-story-for-screen",
+ "content_sha256": "bb80093e0875168ca878850774ad911a456be23c65287d0a3a38f84e9f61ece1",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4899,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 318,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2014,
+   "kind": "text"
+  }
+ ]
+}

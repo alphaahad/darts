@@ -52,3 +52,7 @@ None - copied verbatim, `modified: false`.
 ## Notes
 
 Performance test planning. Instruction-only. Three non-hard R15 shell-pattern hits (SKILL.md:383-385) are sample CI commands inside the document the skill produces for the user's pipeline (`curl ... | sudo apt-key add -`, `sudo apt-get install k6`) - standard k6 install steps in an output template, not commands the agent is told to run. The skill executes nothing itself.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

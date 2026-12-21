@@ -1,0 +1,61 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\git-worktree",
+ "content_sha256": "00636fa4160e6819d70606fe4a7b001fec6c2f185515fb61098c56864bedc79f",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 19,
+   "detail": ".env file: --prompt \"You now run in a new worktree. Copy the gitignored .env files from <primary checkout> into it, then stop and wait for the user.\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": ".env file: 1. **Env/secret files** ΓÇö copy `.env`, `.env.local`, and similar files from the primary checkout. Never symlink them: edits would change the original",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": "package install (check pinning): 2. **Dependencies** ΓÇö install locally (`npm ci`, `pnpm install`, `uv sync`, `bundle install`). Never symlink `node_modules` fro",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": ".env file: \"cp $ROOT_WORKTREE_PATH/.env.local .env.local\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5364,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 43,
+   "kind": "text"
+  }
+ ]
+}

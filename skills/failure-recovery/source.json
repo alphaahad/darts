@@ -1,0 +1,68 @@
+{
+  "id": "failure-recovery",
+  "name": "Agent Failure Recovery",
+  "description": "Designs how a multi-agent AI system recovers when something fails: failure types, retry, fallback, escalation, graceful degradation and compensation, what the user sees, and the design artefacts to produce.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/ai-design-skills",
+    "path": "claude-plugin/design-agent-orchestration/skills/failure-recovery",
+    "commit": "f41b650435b62dec6d5b1dc3598ac4679f8b7ae7",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "75c5d8842e848bc88289752b1128b9fac964b4eb1a471219cdd082204cc8eb04",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/failure-recovery/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/failure-recovery/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

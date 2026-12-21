@@ -1,0 +1,67 @@
+{
+ "folder": "skills/confluence-expert",
+ "content_sha256": "09b25d62fb92f56214ae924e7ee45efd17c4d2711867f25e9f9afb7f110bf50f",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 974,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 12,
+   "detail": "agent configuration: **Primary Tool**: Atlassian Remote MCP server (bundled `.mcp.json`, server key `atlassian`). Tools are camelCase and surface as `mcp__atlas",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12535,
+   "kind": "text"
+  },
+  {
+   "file": "references/macro-cheat-sheet.md",
+   "bytes": 7494,
+   "kind": "text"
+  },
+  {
+   "file": "references/space-architecture-patterns.md",
+   "bytes": 7939,
+   "kind": "text"
+  },
+  {
+   "file": "references/templates.md",
+   "bytes": 15519,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/content_audit_analyzer.py",
+   "bytes": 15482,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/space_structure_generator.py",
+   "bytes": 19391,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1994,
+   "kind": "text"
+  }
+ ]
+}

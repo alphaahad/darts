@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\dark-gritty-mood",
+ "content_sha256": "e8da07345747e5f6ae97c3819ea74dd0f961283779ffb1cc009031eacc8366b8",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:6"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 567,
+   "kind": "text"
+  },
+  {
+   "file": "references/gritty-materials.md",
+   "bytes": 125,
+   "kind": "text"
+  }
+ ]
+}

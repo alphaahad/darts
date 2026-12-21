@@ -1,0 +1,71 @@
+{
+  "id": "messaging-the-human",
+  "name": "Messaging the Human (OpenRig)",
+  "description": "Operates OpenRig's human gateway with the `rig` CLI: find the registered person and their policy, write a short phone-readable brief, send decisions or updates as queue items with optional buttons and urgent alerts, block work on the ask, verify delivery honestly, thread follow-ups and close asks - without treating a reply as consent.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mvschwarz/openrig",
+    "path": "packages/daemon/assets/plugins/openrig-core/skills/messaging-the-human",
+    "commit": "08516bc754890bf2eb87d6ea7f3de7384303d5ed",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Mike Schwarz",
+      "url": "https://github.com/mvschwarz",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cd835a9f872b2e2018ae189f751b4d43771878189a6af3a68941da3c99c0f0ac",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "slack.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/messaging-the-human/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/messaging-the-human/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

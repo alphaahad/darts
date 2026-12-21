@@ -1,0 +1,78 @@
+{
+ "folder": "skills/ap-processor",
+ "content_sha256": "5c24c6961e678af0c1e39d3607efa20780a98060bb65a3cd40f7125c39ea556f",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:20",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "reference/gotchas.md",
+   "line": 64,
+   "detail": "**Why it matters:** Recurrence tells you the account code. It tells you nothing about whether the amount is right this month. Rate increases arrive inside recur",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 891,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15689,
+   "kind": "text"
+  },
+  {
+   "file": "reference/coding_rules.md",
+   "bytes": 3863,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 4221,
+   "kind": "text"
+  },
+  {
+   "file": "reference/intake_and_extraction.md",
+   "bytes": 4290,
+   "kind": "text"
+  },
+  {
+   "file": "reference/matching_and_exceptions.md",
+   "bytes": 3447,
+   "kind": "text"
+  },
+  {
+   "file": "reference/payment_run.md",
+   "bytes": 3317,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2356,
+   "kind": "text"
+  }
+ ]
+}

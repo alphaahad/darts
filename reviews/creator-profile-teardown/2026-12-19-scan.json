@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\creator-profile-teardown",
+ "content_sha256": "efcd2397cda925c366495ce7da182b5b377a0efca17e2ee5fa3811d166a5e2f9",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:10"
+  ],
+  "scrapecreators.com": [
+   "SKILL.md:9",
+   "SKILL.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2200,
+   "kind": "text"
+  }
+ ]
+}

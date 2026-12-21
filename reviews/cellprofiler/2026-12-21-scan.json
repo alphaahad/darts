@@ -1,0 +1,85 @@
+{
+ "folder": "skills/cellprofiler",
+ "content_sha256": "1e18175f0cd1415e20757c2af36bb888c56ce436849d00b53efd2cce430e1ddc",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 216,
+ "suggested_min_class": "C",
+ "domains": {
+  "cellprofiler-manual.s3.amazonaws.com": [
+   "SKILL.md:112",
+   "SKILL.md:113",
+   "references/runtime-and-qc.md:109",
+   "references/runtime-and-qc.md:111",
+   "references/runtime-and-qc.md:112"
+  ],
+  "cellprofiler.org": [
+   "SKILL.md:111",
+   "SKILL.md:114",
+   "references/runtime-and-qc.md:102"
+  ],
+  "github.com": [
+   "references/runtime-and-qc.md:37",
+   "references/runtime-and-qc.md:105",
+   "references/runtime-and-qc.md:107",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "hub.docker.com": [
+   "references/runtime-and-qc.md:104"
+  ],
+  "pypi.org": [
+   "SKILL.md:114",
+   "references/runtime-and-qc.md:103"
+  ],
+  "www.cellprofiler.org": [
+   "assets/nuclei.cppipe:1"
+  ],
+  "www.cgohlke.com": [
+   "references/runtime-and-qc.md:114"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/nuclei.cppipe",
+   "line": 0,
+   "detail": "unrecognised file type '.cppipe'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7821,
+   "kind": "text"
+  },
+  {
+   "file": "assets/nuclei.cppipe",
+   "bytes": 5779,
+   "kind": "other"
+  },
+  {
+   "file": "references/runtime-and-qc.md",
+   "bytes": 7818,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/nuclei_assay.py",
+   "bytes": 11499,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2055,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "folder": "skills/remember",
+ "content_sha256": "b047eafe7f8f9284af9490012de3178ab13d26239cd6e65c7de52b7b2e5d2159",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 3,
+   "detail": "agent configuration: - Replaced `$HOME/.claude/projects/.../memory` with project-local `./.memory` and removed `~/.claude/CLAUDE.md` reference in `SKILL.md` (R1",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "agent configuration: | Project convention not in CLAUDE.md | \"We use barrel exports in src/components/\" |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": "agent configuration: <!-- Modified for Skilling: replaced $HOME/.claude/ and ~/.claude/CLAUDE.md references with project-local ./.memory (R13/R14). -->",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 72,
+   "detail": "agent configuration: 💡 This sounds like it could be a CLAUDE.md rule rather than a memory entry.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 90,
+   "detail": "agent configuration: - **Enforced rules**: Use `/si:promote` to write directly to project `./CLAUDE.md` (with user confirmation)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 99,
+   "detail": "agent configuration: - If you're remembering the same thing twice, promote it to CLAUDE.md",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced $HOME/.claude/ and ~/.claude/CLAUDE.md references with project-local",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 158,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3476,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1983,
+   "kind": "text"
+  }
+ ]
+}

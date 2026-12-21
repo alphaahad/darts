@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\output-mode",
+ "content_sha256": "2a9795795b88d2514902b888e6a855cfd6c86dda89bff9b698a36d3919894bcd",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "agent configuration: - Per-project: change this rule's `output-mode:` value in the project's `CLAUDE.md`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2333,
+   "kind": "text"
+  }
+ ]
+}

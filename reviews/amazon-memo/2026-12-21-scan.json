@@ -1,0 +1,113 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\amazon-memo",
+ "content_sha256": "f2ff1f70d9879ad13853ff83995011c81c0775c042236aa897731e5d628f6596",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "automattic.com": [
+   "references/sources.md:33"
+  ],
+  "aws.amazon.com": [
+   "references/sources.md:16",
+   "references/sources.md:17",
+   "references/sources.md:21"
+  ],
+  "basecamp.com": [
+   "references/sources.md:31",
+   "references/sources.md:31"
+  ],
+  "handbook.gitlab.com": [
+   "references/sources.md:30"
+  ],
+  "jobs.netflix.com": [
+   "references/sources.md:35"
+  ],
+  "p2guides.wordpress.com": [
+   "references/sources.md:33"
+  ],
+  "specialprojects.automattic.com": [
+   "references/sources.md:34"
+  ],
+  "workingbackwards.com": [
+   "references/sources.md:19",
+   "references/sources.md:20"
+  ],
+  "www.aboutamazon.com": [
+   "references/sources.md:14",
+   "references/sources.md:15",
+   "references/sources.md:18"
+  ],
+  "www.coinbase.com": [
+   "references/sources.md:32"
+  ],
+  "www.jobs.netflix.com": [
+   "references/sources.md:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1867,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7543,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 7635,
+   "kind": "text"
+  },
+  {
+   "file": "references/forms-and-length.md",
+   "bytes": 5676,
+   "kind": "text"
+  },
+  {
+   "file": "references/readability-review.md",
+   "bytes": 3567,
+   "kind": "text"
+  },
+  {
+   "file": "references/review-practices.md",
+   "bytes": 2388,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 7316,
+   "kind": "text"
+  },
+  {
+   "file": "references/synthetic-examples.md",
+   "bytes": 4146,
+   "kind": "text"
+  },
+  {
+   "file": "templates/decision-narrative.md",
+   "bytes": 1598,
+   "kind": "text"
+  },
+  {
+   "file": "templates/pr-faq.md",
+   "bytes": 2002,
+   "kind": "text"
+  },
+  {
+   "file": "templates/short-brief.md",
+   "bytes": 849,
+   "kind": "text"
+  }
+ ]
+}

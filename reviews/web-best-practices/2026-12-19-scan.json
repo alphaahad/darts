@@ -1,0 +1,69 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\rescans\\web-best-practices",
+ "content_sha256": "4580c49097c1b69867d18467acc21a4d55ba528f4dd2bef5198be69ebfc910ce",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:51",
+   "SKILL.md:65"
+  ],
+  "cdn.example.com": [
+   "SKILL.md:25",
+   "SKILL.md:29"
+  ],
+  "developer.mozilla.org": [
+   "SKILL.md:619"
+  ],
+  "example.com": [
+   "SKILL.md:24",
+   "SKILL.md:28"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10"
+  ],
+  "maps.example.com": [
+   "SKILL.md:569"
+  ],
+  "observatory.mozilla.org": [
+   "SKILL.md:615"
+  ],
+  "owasp.org": [
+   "SKILL.md:620"
+  ],
+  "securityheaders.com": [
+   "SKILL.md:612"
+  ],
+  "trusted-cdn.com": [
+   "SKILL.md:48"
+  ],
+  "trusted.com": [
+   "SKILL.md:62"
+  ],
+  "validator.w3.org": [
+   "SKILL.md:613"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 657,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1526,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13221,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/embedded-peripheral-matrix",
+ "content_sha256": "79501f22f37e6e7c32e00004067be3cc5a2d9342462133474790cdd0d3ce1231",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7269,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1905,
+   "kind": "text"
+  }
+ ]
+}

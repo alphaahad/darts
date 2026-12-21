@@ -1,0 +1,53 @@
+{
+ "folder": "skills/folklore-variant-evidence",
+ "content_sha256": "1abbf293ea0a69514853bbe8fbe002401c21d20da6e2c141636cb48658e338b9",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.helena.bio": [
+   "SKILL.md:25",
+   "SKILL.md:37",
+   "references/mcp-contract.md:11",
+   "references/mcp-contract.md:29"
+  ],
+  "folklore.helena.bio": [
+   "SKILL.md:10",
+   "SKILL.md:264",
+   "SKILL.md:265",
+   "references/mcp-contract.md:182"
+  ],
+  "github.com": [
+   "SKILL.md:11",
+   "SKILL.md:29",
+   "SKILL.md:175",
+   "SKILL.md:266",
+   "references/mcp-contract.md:183"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13809,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp-contract.md",
+   "bytes": 11245,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2164,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "folder": "skills/mcp-server-builder",
+ "content_sha256": "0f27cbba17642b2904d28e3ac7f9bc47dea4b216f3778a5db49beb277e8521be",
+ "files": 11,
+ "code_files": 2,
+ "code_lines": 470,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 43,
+   "detail": "agent configuration: cp -R engineering/mcp-server-builder ~/.codex/skills/mcp-server-builder",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1290,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3920,
+   "kind": "text"
+  },
+  {
+   "file": "references/openapi-extraction-guide.md",
+   "bytes": 901,
+   "kind": "text"
+  },
+  {
+   "file": "references/production-hardening-guide.md",
+   "bytes": 3077,
+   "kind": "text"
+  },
+  {
+   "file": "references/python-server-template.md",
+   "bytes": 632,
+   "kind": "text"
+  },
+  {
+   "file": "references/typescript-server-template.md",
+   "bytes": 365,
+   "kind": "text"
+  },
+  {
+   "file": "references/validation-checklist.md",
+   "bytes": 1368,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/mcp_validator.py",
+   "bytes": 5806,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/openapi_to_mcp.py",
+   "bytes": 9826,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1935,
+   "kind": "text"
+  }
+ ]
+}

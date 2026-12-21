@@ -1,0 +1,33 @@
+{
+ "folder": "skills/homework-help-for-parents",
+ "content_sha256": "92179ae75aa7563fe47329fb96717f7e294008c34859b25b602fc3516e43dd27",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3803,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2146,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "folder": "skills/advertising-promotions-manager",
+ "content_sha256": "6f535c9904256eed2e3735c3071f4893a9c322833cf0b40623c704cb9fd5cf4a",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13290,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 4672,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 5186,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 7144,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2186,
+   "kind": "text"
+  }
+ ]
+}

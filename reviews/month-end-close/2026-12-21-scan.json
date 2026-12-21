@@ -1,0 +1,122 @@
+{
+ "folder": "skills/month-end-close",
+ "content_sha256": "254582dcf9b82656b1926ac91ef23e828516c33a6dda6e028dd8bc2c145e04a3",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 737,
+ "suggested_min_class": "C",
+ "domains": {
+  "aaahq.org": [
+   "references/close_calendar_and_benchmarks.md:81",
+   "references/reconciliation_standards.md:82",
+   "references/reconciliation_standards.md:83"
+  ],
+  "blog.workday.com": [
+   "references/close_calendar_and_benchmarks.md:77"
+  ],
+  "corporatefinanceinstitute.com": [
+   "references/flux_analysis_and_materiality.md:72"
+  ],
+  "en.wikipedia.org": [
+   "references/flux_analysis_and_materiality.md:70"
+  ],
+  "finance.vanderbilt.edu": [
+   "references/reconciliation_standards.md:79"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "pcaobus.org": [
+   "references/close_calendar_and_benchmarks.md:82",
+   "references/flux_analysis_and_materiality.md:67",
+   "references/flux_analysis_and_materiality.md:68",
+   "references/flux_analysis_and_materiality.md:69",
+   "references/reconciliation_standards.md:80"
+  ],
+  "www.apqc.org": [
+   "references/close_calendar_and_benchmarks.md:78",
+   "references/close_calendar_and_benchmarks.md:80"
+  ],
+  "www.numeric.io": [
+   "references/close_calendar_and_benchmarks.md:79"
+  ],
+  "www.venasolutions.com": [
+   "references/flux_analysis_and_materiality.md:71"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5730,
+   "kind": "text"
+  },
+  {
+   "file": "assets/bank_statement.example.csv",
+   "bytes": 219,
+   "kind": "text"
+  },
+  {
+   "file": "assets/close_plan.example.json",
+   "bytes": 2173,
+   "kind": "text"
+  },
+  {
+   "file": "assets/flux_input.example.csv",
+   "bytes": 662,
+   "kind": "text"
+  },
+  {
+   "file": "assets/gl_cash.example.csv",
+   "bytes": 315,
+   "kind": "text"
+  },
+  {
+   "file": "assets/reconciliation_signoff.md",
+   "bytes": 1304,
+   "kind": "text"
+  },
+  {
+   "file": "references/close_calendar_and_benchmarks.md",
+   "bytes": 4536,
+   "kind": "text"
+  },
+  {
+   "file": "references/flux_analysis_and_materiality.md",
+   "bytes": 4178,
+   "kind": "text"
+  },
+  {
+   "file": "references/reconciliation_standards.md",
+   "bytes": 4388,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/close_calendar_planner.py",
+   "bytes": 11475,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/flux_analyzer.py",
+   "bytes": 9343,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/reconciliation_matcher.py",
+   "bytes": 17285,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1942,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\check-links",
+ "content_sha256": "5b25d4a83bbfcda3dd68563188af1fd447b039e37abdbb5160b60c4ba4f7461a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "LICENSE:23"
+  ],
+  "polyformproject.org": [
+   "LICENSE:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 4605,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 553,
+   "kind": "text"
+  }
+ ]
+}

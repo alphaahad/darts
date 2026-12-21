@@ -4,6 +4,8 @@ description: "Use when calling callable functions (httpsCallable), passing data 
 license: MIT
 ---
 
+*Modified by Darts, 2026-12-21: replaced `flutter pub add cloud_functions` with adding a pinned version in pubspec.yaml with the user's OK.*
+
 # Firebase Cloud Functions Skill
 
 This skill defines how to correctly call Firebase Cloud Functions from Flutter applications.
@@ -22,9 +24,7 @@ Use this skill when:
 
 ## 1. Setup and Configuration
 
-```
-flutter pub add cloud_functions
-```
+Add `cloud_functions` at a pinned version in `pubspec.yaml`, with the user's OK.
 
 ```dart
 import 'package:cloud_functions/cloud_functions.dart';

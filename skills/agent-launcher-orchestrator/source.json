@@ -40,31 +40,39 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "ec5941815b16470d26c5daca76e8117162c8f7b0e051d6ab78be26ace4eaa61d",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "python"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.anthropic.com"
+    ],
+    "credentials": [
+      "ANTHROPIC_API_KEY"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "create, update, schedule or delete managed agents (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/agent-launcher-orchestrator/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/agent-launcher-orchestrator/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

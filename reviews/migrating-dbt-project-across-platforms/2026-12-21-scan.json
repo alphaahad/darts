@@ -1,0 +1,74 @@
+{
+ "folder": "skills/migrating-dbt-project-across-platforms",
+ "content_sha256": "d694fba62b42d5477ef185ae80618cf0fb7a501eebc52eae5aec6028a197accb",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.getdbt.com": [
+   "SKILL.md:223",
+   "references/installing-dbt-fusion.md:23"
+  ],
+  "github.com": [
+   "references/installing-dbt-fusion.md:5",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 110,
+   "detail": "recursive delete: rm -rf target/",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 219,
+   "detail": "recursive delete: - **Clear the target cache when switching platforms.** Run `rm -rf target/` before compiling against a new platform. Fusion caches warehouse s",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16005,
+   "kind": "text"
+  },
+  {
+   "file": "references/generating-unit-tests.md",
+   "bytes": 7139,
+   "kind": "text"
+  },
+  {
+   "file": "references/installing-dbt-fusion.md",
+   "bytes": 1670,
+   "kind": "text"
+  },
+  {
+   "file": "references/switching-targets.md",
+   "bytes": 4719,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2105,
+   "kind": "text"
+  }
+ ]
+}

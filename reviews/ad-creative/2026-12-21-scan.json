@@ -1,0 +1,221 @@
+{
+ "folder": "skills/ad-creative",
+ "content_sha256": "1cb71be9a07d34b6409f74b6345c6f5e7d408824e62aea24ee23752070fea39a",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "ai.google.dev": [
+   "references/generative-tools.md:35",
+   "references/generative-tools.md:51",
+   "references/generative-tools.md:146"
+  ],
+  "api.elevenlabs.io": [
+   "references/generative-tools.md:286"
+  ],
+  "aws.amazon.com": [
+   "references/generative-tools.md:398"
+  ],
+  "cartesia.ai": [
+   "references/generative-tools.md:331"
+  ],
+  "cloud.google.com": [
+   "references/generative-tools.md:131",
+   "references/generative-tools.md:146",
+   "references/generative-tools.md:397"
+  ],
+  "developer.ideogram.ai": [
+   "references/generative-tools.md:106"
+  ],
+  "docs.bfl.ai": [
+   "references/generative-tools.md:61",
+   "references/generative-tools.md:82"
+  ],
+  "docs.cartesia.ai": [
+   "references/generative-tools.md:345"
+  ],
+  "docs.dev.runwayml.com": [
+   "references/generative-tools.md:178",
+   "references/generative-tools.md:190"
+  ],
+  "elevenlabs.io": [
+   "references/generative-tools.md:270",
+   "references/generative-tools.md:296",
+   "references/generative-tools.md:298"
+  ],
+  "fish.audio": [
+   "references/generative-tools.md:395"
+  ],
+  "github.com": [
+   "SKILL.md:440",
+   "SKILL.md:444",
+   "SKILL.md:445",
+   "SKILL.md:446",
+   "SKILL.md:447"
+  ],
+  "higgsfield.ai": [
+   "references/generative-tools.md:221"
+  ],
+  "hyperframes.heygen.com": [
+   "references/generative-tools.md:446"
+  ],
+  "ideogram.ai": [
+   "references/generative-tools.md:92",
+   "references/generative-tools.md:106"
+  ],
+  "kling.ai": [
+   "references/generative-tools.md:168"
+  ],
+  "murf.ai": [
+   "references/generative-tools.md:396"
+  ],
+  "platform.openai.com": [
+   "references/generative-tools.md:114",
+   "references/generative-tools.md:308",
+   "references/generative-tools.md:321"
+  ],
+  "replicate.com": [
+   "references/generative-tools.md:82"
+  ],
+  "seed.bytedance.com": [
+   "references/generative-tools.md:212"
+  ],
+  "support.google.com": [
+   "references/platform-specs.md:53"
+  ],
+  "voicebox.sh": [
+   "references/generative-tools.md:379"
+  ],
+  "www.remotion.dev": [
+   "references/generative-tools.md:446"
+  ],
+  "www.resemble.ai": [
+   "references/generative-tools.md:393"
+  ],
+  "www.wellsaid.io": [
+   "references/generative-tools.md:394"
+  ],
+  "x.com": [
+   "references/imessage-video-ads.md:7",
+   "references/motion-video-ads.md:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/creative-review-template.html",
+   "line": 2,
+   "detail": "HTML comment addressed to the reader/agent: Creative Review Page — a shareable ad-creative approval artifact.\n\n  HOW TO USE (agents): replace th",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/generative-tools.md",
+   "line": 522,
+   "detail": "npx runs a package from the registry: npx create-video@latest",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/generative-tools.md",
+   "line": 525,
+   "detail": "npx runs a package from the registry: npx remotion render src/index.ts MyComposition out/video.mp4",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/generative-tools.md",
+   "line": 528,
+   "detail": "npx runs a package from the registry: npx remotion render src/index.ts MyComposition --props='{\"data\": [...]}'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 27691,
+   "kind": "text"
+  },
+  {
+   "file": "assets/creative-review-template.html",
+   "bytes": 26092,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 29078,
+   "kind": "text"
+  },
+  {
+   "file": "references/awareness-headlines.md",
+   "bytes": 6765,
+   "kind": "text"
+  },
+  {
+   "file": "references/creative-review-page.md",
+   "bytes": 9602,
+   "kind": "text"
+  },
+  {
+   "file": "references/creative-roadmap.md",
+   "bytes": 9010,
+   "kind": "text"
+  },
+  {
+   "file": "references/generative-tools.md",
+   "bytes": 26886,
+   "kind": "text"
+  },
+  {
+   "file": "references/hook-system.md",
+   "bytes": 10030,
+   "kind": "text"
+  },
+  {
+   "file": "references/imessage-video-ads.md",
+   "bytes": 19922,
+   "kind": "text"
+  },
+  {
+   "file": "references/meta-creative-formats.md",
+   "bytes": 10938,
+   "kind": "text"
+  },
+  {
+   "file": "references/motion-video-ads.md",
+   "bytes": 11790,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-specs.md",
+   "bytes": 6845,
+   "kind": "text"
+  },
+  {
+   "file": "references/short-form-video-specs.md",
+   "bytes": 19389,
+   "kind": "text"
+  },
+  {
+   "file": "references/static-ad-templates.md",
+   "bytes": 37143,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2084,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "folder": "skills/ai-act-readiness",
+ "content_sha256": "5625cc142f5234116fdb16dca69e4e01975c1c7aa278d59b0be16bbe626ede80",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 90,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8049,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1711,
+   "kind": "text"
+  }
+ ]
+}

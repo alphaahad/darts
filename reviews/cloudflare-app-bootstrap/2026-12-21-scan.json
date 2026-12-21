@@ -1,0 +1,55 @@
+{
+ "folder": "skills/cloudflare-app-bootstrap",
+ "content_sha256": "ffe90400f1b74c932d871c52526c84fb9de750a56adb12b1645fce6993fa1995",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:20",
+   "SKILL.md:23",
+   "SKILL.md:27",
+   "SKILL.md:29",
+   "SKILL.md:29"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 652,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6200,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2118,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\db-load-git",
+ "content_sha256": "dd9806b20e1b33995d3c7b1be455951185e345faf15e63b1a7f4392ef4e85f3e",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 352,
+ "suggested_min_class": "C",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "github.com": [
+   "scripts/db-load-git.ps1:2"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/db-load-git.ps1",
+   "line": 350,
+   "detail": "recursive delete: Remove-Item -Path $tempDir -Recurse -Force -ErrorAction SilentlyContinue",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6612,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/db-load-git.ps1",
+   "bytes": 10923,
+   "kind": "code"
+  }
+ ]
+}

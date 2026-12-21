@@ -1,0 +1,93 @@
+{
+ "folder": "skills/expo-module",
+ "content_sha256": "6bd2dcfb52cca18980db2a4a7a4e0d3b21a4ced5ab55e06341c2545626b80c3e",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "references/config-plugin.md:1",
+   "references/create-expo-module.md:1",
+   "source.json:19",
+   "source.json:27"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `references/config-plugin.md`, `references/create-expo-module.md` | Replaced `npx --yes @expo/agent-cli@lat",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/create-expo-module.md",
+   "line": 1,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-14: replaced `npx create-expo-module@latest` with `npx --no create-expo-module` (requires ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 860,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6839,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 371,
+   "kind": "text"
+  },
+  {
+   "file": "references/config-plugin.md",
+   "bytes": 2333,
+   "kind": "text"
+  },
+  {
+   "file": "references/create-expo-module.md",
+   "bytes": 10395,
+   "kind": "text"
+  },
+  {
+   "file": "references/lifecycle.md",
+   "bytes": 3890,
+   "kind": "text"
+  },
+  {
+   "file": "references/module-config.md",
+   "bytes": 1810,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-module.md",
+   "bytes": 6155,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-view.md",
+   "bytes": 3761,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2153,
+   "kind": "text"
+  }
+ ]
+}

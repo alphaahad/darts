@@ -1,7 +1,7 @@
 {
   "id": "nextflow-development",
   "name": "Nextflow Development",
-  "description": "Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when analyzing RNA-seq, WGS/WES, or ATAC-seq data\u2014either local FASTQs or public datasets from GEO/SRA. Triggers on nf-core, Nextflow, FASTQ analysis, variant calling, gene expression, differential expression, GEO r",
+  "description": "Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when analyzing RNA-seq, WGS/WES, or ATAC-seq data—either local FASTQs or public datasets from GEO/SRA. Triggers on nf-core, Nextflow, FASTQ analysis, variant calling, gene expression, differential expression, GEO r",
   "categories": {
     "primary": "health/life-sciences",
     "also": [
@@ -78,7 +78,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/nextflow-development/2026-12-21-scan.json",
     "sandbox_report": "reviews/nextflow-development/2026-12-14-sandbox-report.md",
     "checklist": "reviews/nextflow-development/2026-12-13-checklist.md",
     "approved": "2026-12-14",

@@ -1,7 +1,7 @@
 {
   "id": "report-pack",
   "name": "Report Pack",
-  "description": "Delivers the owner's custom recurring report pack on a set cadence \u2014 runs the saved report definition from report-builder, wraps it in a business-pulse snapshot so the numbers have context, and hands over one chat...",
+  "description": "Delivers the owner's custom recurring report pack on a set cadence — runs the saved report definition from report-builder, wraps it in a business-pulse snapshot so the numbers have context, and hands over one chat...",
   "categories": {
     "primary": "business/small-business",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/report-pack/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/report-pack/2026-12-14-checklist.md",
     "approved": "2026-12-14",

@@ -1,0 +1,70 @@
+{
+ "folder": "skills/emails",
+ "content_sha256": "3b037a164e69766779fd6a052d718fc48fd829e907c383a1aa98f3ec850a8327",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "SKILL.md:358",
+   "SKILL.md:362",
+   "SKILL.md:363"
+  ],
+  "support.google.com": [
+   "SKILL.md:350",
+   "SKILL.md:352"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1964,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16449,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 7471,
+   "kind": "text"
+  },
+  {
+   "file": "references/copy-guidelines.md",
+   "bytes": 2429,
+   "kind": "text"
+  },
+  {
+   "file": "references/email-types.md",
+   "bytes": 14579,
+   "kind": "text"
+  },
+  {
+   "file": "references/price-change-sequence.md",
+   "bytes": 5072,
+   "kind": "text"
+  },
+  {
+   "file": "references/sequence-templates.md",
+   "bytes": 3909,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1878,
+   "kind": "text"
+  }
+ ]
+}

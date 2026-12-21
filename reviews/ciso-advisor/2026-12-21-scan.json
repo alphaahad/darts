@@ -1,0 +1,72 @@
+{
+ "folder": "skills/ciso-advisor",
+ "content_sha256": "0a4e49272aca23f23a70055f9ab920bf649a61543d28fc654385b5ef6bd74f74",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1491,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "references/incident_response.md",
+   "line": 299,
+   "detail": "- Pre-approved IR firms on your policy (using an approved firm can expedite claims)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 326,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7574,
+   "kind": "text"
+  },
+  {
+   "file": "references/compliance_roadmap.md",
+   "bytes": 16997,
+   "kind": "text"
+  },
+  {
+   "file": "references/incident_response.md",
+   "bytes": 16773,
+   "kind": "text"
+  },
+  {
+   "file": "references/security_strategy.md",
+   "bytes": 12400,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/compliance_tracker.py",
+   "bytes": 32211,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/risk_quantifier.py",
+   "bytes": 29491,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1994,
+   "kind": "text"
+  }
+ ]
+}

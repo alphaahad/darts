@@ -1,0 +1,78 @@
+{
+ "folder": "skills/iterate-pr",
+ "content_sha256": "1f8fcefb93f0ad7438f504c92dbec0abb899d9ce6f3e46b2038a4ad914b32bce",
+ "files": 10,
+ "code_files": 4,
+ "code_lines": 1135,
+ "suggested_min_class": "C",
+ "domains": {
+  "develop.sentry.dev": [
+   "scripts/fetch_pr_feedback.py:15",
+   "scripts/fetch_pr_feedback.py:189"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 864,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6008,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 5449,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 298,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/fetch_pr_checks.py",
+   "bytes": 10206,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fetch_pr_feedback.py",
+   "bytes": 15217,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/monitor_pr_checks.py",
+   "bytes": 6906,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/reply_to_thread.py",
+   "bytes": 4758,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2269,
+   "kind": "text"
+  }
+ ]
+}

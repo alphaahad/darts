@@ -1,0 +1,69 @@
+{
+  "id": "cowork-data-room-builder",
+  "name": "Cowork Data Room Builder",
+  "description": "Prepares your own data room for a fundraise, acquisition or bank diligence: builds the request checklist for your deal stage, sweeps your folders for matching documents, writes a gap report, copies (never moves) files into a numbered structure with an index, and flags red-flag documents for counsel. Preparation support, not legal or securities advice.",
+  "categories": {
+    "primary": "business/founder",
+    "also": [],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "check",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "cowork-data-room-builder",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "47b888fc6cd3da424bda86f2c7237c909fc2e63e7bff2915f08781c6985bc154",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cowork-data-room-builder/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cowork-data-room-builder/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

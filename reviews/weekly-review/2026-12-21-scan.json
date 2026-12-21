@@ -1,0 +1,73 @@
+{
+ "folder": "skills/weekly-review",
+ "content_sha256": "e9b12a837db69b8e531a8657b1d56e2515f6ffb3099232ed6050bf8459faff02",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 608,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5912,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_weekly_review.md",
+   "bytes": 4260,
+   "kind": "text"
+  },
+  {
+   "file": "assets/weekly_review_checklist.md",
+   "bytes": 2562,
+   "kind": "text"
+  },
+  {
+   "file": "references/gtd_weekly_review_canon.md",
+   "bytes": 6479,
+   "kind": "text"
+  },
+  {
+   "file": "references/open_loop_psychology.md",
+   "bytes": 6280,
+   "kind": "text"
+  },
+  {
+   "file": "references/review_cadence_design.md",
+   "bytes": 6497,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/commitment_auditor.py",
+   "bytes": 7655,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/open_loop_scanner.py",
+   "bytes": 8018,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/weekly_review_gate.py",
+   "bytes": 9688,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1933,
+   "kind": "text"
+  }
+ ]
+}

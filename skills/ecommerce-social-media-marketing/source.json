@@ -1,0 +1,71 @@
+{
+  "id": "ecommerce-social-media-marketing",
+  "name": "E-commerce Social Media Marketing",
+  "description": "Social media marketing strategy for e-commerce brands: platform prioritisation, content pillars and 30-day calendar, Instagram/TikTok social commerce setup, community management, influencer tiers, KPIs, ad structure, budget split and crisis protocol, delivered as a structured strategy document.",
+  "categories": {
+    "primary": "marketing/social",
+    "also": [
+      "services/retail",
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nexscope-ai/ecommerce-skills",
+    "path": "ecommerce-social-media-marketing",
+    "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Nexscope",
+      "url": "https://github.com/nexscope-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Nexscope AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "d10a62f1a4fce921286c54cb7658240c1babe0413e3f3741acbccd1e4874bde4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ecommerce-social-media-marketing/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ecommerce-social-media-marketing/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

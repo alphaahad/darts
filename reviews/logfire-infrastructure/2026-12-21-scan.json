@@ -1,0 +1,45 @@
+{
+ "folder": "skills/logfire-infrastructure",
+ "content_sha256": "d039ee8451b1b8d496c77287541b0154f026992d062e2bf7cd77c12d1de71391",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:20",
+   "references/collector/host-and-infra-metrics.md:37",
+   "references/collector/host-and-infra-metrics.md:40",
+   "references/collector/host-and-infra-metrics.md:84",
+   "references/collector/host-and-infra-metrics.md:257"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7537,
+   "kind": "text"
+  },
+  {
+   "file": "references/collector/host-and-infra-metrics.md",
+   "bytes": 15325,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2033,
+   "kind": "text"
+  }
+ ]
+}

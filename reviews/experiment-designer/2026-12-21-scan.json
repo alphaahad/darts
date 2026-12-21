@@ -1,0 +1,48 @@
+{
+ "folder": "skills/experiment-designer",
+ "content_sha256": "bf0d431dc5e4c4b7eaa2dfc1b9e2a6264376fb4d2c27151fca0aa068d73a77c9",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 100,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3230,
+   "kind": "text"
+  },
+  {
+   "file": "references/experiment-playbook.md",
+   "bytes": 2004,
+   "kind": "text"
+  },
+  {
+   "file": "references/statistics-reference.md",
+   "bytes": 1602,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/sample_size_calculator.py",
+   "bytes": 3124,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1897,
+   "kind": "text"
+  }
+ ]
+}

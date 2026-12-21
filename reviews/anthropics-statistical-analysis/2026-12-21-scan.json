@@ -1,0 +1,37 @@
+{
+ "folder": "skills/anthropics-statistical-analysis",
+ "content_sha256": "f21d00cf13701fa3abddb1aafdf1b96a4a25ac648d6d7c5311855244c8727a7b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10679,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2060,
+   "kind": "text"
+  }
+ ]
+}

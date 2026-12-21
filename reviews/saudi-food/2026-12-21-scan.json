@@ -1,0 +1,53 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\saudi-food",
+ "content_sha256": "1843771d9da2cf2ceccd31f098c6ccd65d5fdc9e8e32ca90189f8fecdec5c867",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.foodics.com": [
+   "SKILL.md:32",
+   "SKILL.md:41",
+   "SKILL.md:49",
+   "SKILL.md:57"
+  ],
+  "api.hungerstation.com": [
+   "SKILL.md:74"
+  ],
+  "console.foodics.com": [
+   "SKILL.md:25",
+   "SKILL.md:120"
+  ],
+  "dash.foodics.com": [
+   "SKILL.md:27",
+   "SKILL.md:121"
+  ],
+  "developer.hungerstation.com": [
+   "SKILL.md:70",
+   "SKILL.md:122"
+  ],
+  "docs.careemnow.com": [
+   "SKILL.md:96",
+   "SKILL.md:124"
+  ],
+  "integration-portal.jahez.net": [
+   "SKILL.md:87",
+   "SKILL.md:123"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3902,
+   "kind": "text"
+  }
+ ]
+}

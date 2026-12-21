@@ -1,0 +1,38 @@
+{
+ "folder": "skills/onboard",
+ "content_sha256": "7b1b995550746c14bab981dc84fe48b699b5eb1caf883a4ddef86fdbbf2a834f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 188,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5196,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1707,
+   "kind": "text"
+  }
+ ]
+}

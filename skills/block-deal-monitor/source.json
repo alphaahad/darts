@@ -1,0 +1,70 @@
+{
+  "id": "block-deal-monitor",
+  "name": "A-Share Block Deal Monitor",
+  "description": "Tracks and interprets China A-share block trades (discount/premium, buyers and sellers, size, repetition) to judge possible accumulation or distribution, short-term selling pressure and absorption, and produces a watch-list and risk rules. Works from data the user supplies; output is information, not investment advice. Written in Chinese.",
+  "categories": {
+    "primary": "finance/investment-research",
+    "also": [
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/yuping322/finskills",
+    "path": "China-market/block-deal-monitor",
+    "commit": "dcce68f4bfae8f8f41af61383b7ea0fb2d63a2a5",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "yuping322",
+      "url": "https://github.com/yuping322",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2025 FinoGeeks Technology Ltd",
+  "notice_file": "LICENSE.txt",
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "0084128b8a5d6d664618b45215197301ce4f8e09cce40d52d2addfc99472bb68",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/block-deal-monitor/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/block-deal-monitor/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "folder": "skills/expo-overview",
+ "content_sha256": "44d0a64478f85a57f61c3d9a677ee429998ccf7717fdd55be17d16828cf81802",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:101",
+   "SKILL.md:102"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": "npx runs a package from the registry: where you would run `npx expo <command>`, including commands shown in other skills. Run",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 115,
+   "detail": "package install (check pinning): `npm`/`yarn`/`pnpm add`, so versions stay compatible with the project's SDK. It runs",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 110,
+   "detail": "HTML comment addressed to the reader/agent: BEGIN EXPO AGENT CLI MANAGED BLOCK",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 804,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11241,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 654,
+   "kind": "text"
+  },
+  {
+   "file": "references/launch-without-dev-menu.md",
+   "bytes": 1513,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2037,
+   "kind": "text"
+  }
+ ]
+}

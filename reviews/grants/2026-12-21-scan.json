@@ -1,0 +1,104 @@
+{
+ "folder": "skills/grants",
+ "content_sha256": "a1da404f4f6f65857489db76caa6128f41b002509f704301356182d48bd53802",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 623,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.reporter.nih.gov": [
+   "SKILL.md:128",
+   "SKILL.md:148",
+   "references/reporter_post_patterns.md:13",
+   "references/reporter_post_patterns.md:24",
+   "references/reporter_post_patterns.md:54"
+  ],
+  "consensus.app": [
+   "SKILL.md:216",
+   "references/docx_9_sections.md:169",
+   "references/docx_9_sections.md:236",
+   "scripts/citation_tracker.py:25"
+  ],
+  "curl.se": [
+   "references/reporter_post_patterns.md:190"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "grants.nih.gov": [
+   "SKILL.md:175",
+   "SKILL.md:217",
+   "references/docx_9_sections.md:77",
+   "references/docx_9_sections.md:246",
+   "references/nih_mechanism_matching.md:151"
+  ],
+  "reporter.nih.gov": [
+   "SKILL.md:218",
+   "references/docx_9_sections.md:241",
+   "references/nih_mechanism_matching.md:157"
+  ],
+  "www.nhlbi.nih.gov": [
+   "references/docx_9_sections.md:139"
+  ],
+  "www.nih.gov": [
+   "SKILL.md:224",
+   "references/nih_mechanism_matching.md:138",
+   "scripts/mechanism_matcher.py:157"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 418,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14369,
+   "kind": "text"
+  },
+  {
+   "file": "references/docx_9_sections.md",
+   "bytes": 11247,
+   "kind": "text"
+  },
+  {
+   "file": "references/nih_mechanism_matching.md",
+   "bytes": 8670,
+   "kind": "text"
+  },
+  {
+   "file": "references/reporter_post_patterns.md",
+   "bytes": 7846,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 12883,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fiscal_year_calculator.py",
+   "bytes": 3609,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/mechanism_matcher.py",
+   "bytes": 12295,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2007,
+   "kind": "text"
+  }
+ ]
+}

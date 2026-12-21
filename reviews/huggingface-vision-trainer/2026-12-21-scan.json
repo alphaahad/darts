@@ -1,0 +1,170 @@
+{
+ "folder": "skills/huggingface-vision-trainer",
+ "content_sha256": "e77fad149ccca4b0d5c306e0b3ed70dea90649896025077988a743ffaf41dec8",
+ "files": 15,
+ "code_files": 5,
+ "code_lines": 2509,
+ "suggested_min_class": "C",
+ "domains": {
+  "albumentations.ai": [
+   "references/object_detection_training_notebook.md:120",
+   "references/object_detection_training_notebook.md:210"
+  ],
+  "colab.research.google.com": [
+   "references/image_classification_training_notebook.md:222"
+  ],
+  "datasets-server.huggingface.co": [
+   "scripts/dataset_inspector.py:57",
+   "scripts/dataset_inspector.py:63"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/reliability_principles.md:40",
+   "scripts/image_classification_training.py:15",
+   "scripts/object_detection_training.py:15"
+  ],
+  "hf.co": [
+   "SKILL.md:43",
+   "SKILL.md:43",
+   "SKILL.md:43"
+  ],
+  "huggingface.co": [
+   "SKILL.md:189",
+   "SKILL.md:318",
+   "SKILL.md:584",
+   "SKILL.md:585",
+   "SKILL.md:586"
+  ],
+  "images.pexels.com": [
+   "references/object_detection_training_notebook.md:645"
+  ],
+  "pytorch.org": [
+   "references/image_classification_training_notebook.md:96"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/finetune_sam2_trainer.md",
+   "line": 7,
+   "detail": "package install (check pinning): !pip install -q transformers datasets monai trackio",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/image_classification_training_notebook.md",
+   "line": 26,
+   "detail": "package install (check pinning): pip install transformers datasets evaluate accelerate pillow torchvision scikit-learn trackio",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/object_detection_training_notebook.md",
+   "line": 32,
+   "detail": "package install (check pinning): pip install -q datasets transformers accelerate timm trackio",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/object_detection_training_notebook.md",
+   "line": 33,
+   "detail": "package install (check pinning): pip install -q -U albumentations>=1.4.5 torchmetrics pycocotools",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/object_detection_training.py",
+   "line": 56,
+   "detail": "package install (check pinning): require_version(\"datasets>=2.0.0\", \"To fix: pip install -r examples/pytorch/object-detection/requirements.txt\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1081,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 31185,
+   "kind": "text"
+  },
+  {
+   "file": "references/finetune_sam2_trainer.md",
+   "bytes": 6686,
+   "kind": "text"
+  },
+  {
+   "file": "references/hub_saving.md",
+   "bytes": 17567,
+   "kind": "text"
+  },
+  {
+   "file": "references/image_classification_training_notebook.md",
+   "bytes": 11354,
+   "kind": "text"
+  },
+  {
+   "file": "references/object_detection_training_notebook.md",
+   "bytes": 30617,
+   "kind": "text"
+  },
+  {
+   "file": "references/reliability_principles.md",
+   "bytes": 9797,
+   "kind": "text"
+  },
+  {
+   "file": "references/timm_trainer.md",
+   "bytes": 3637,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/dataset_inspector.py",
+   "bytes": 32665,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/estimate_cost.py",
+   "bytes": 7617,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/image_classification_training.py",
+   "bytes": 14075,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/object_detection_training.py",
+   "bytes": 28372,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sam_segmentation_training.py",
+   "bytes": 14615,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 3185,
+   "kind": "text"
+  }
+ ]
+}

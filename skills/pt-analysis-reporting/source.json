@@ -1,0 +1,70 @@
+{
+  "id": "pt-analysis-reporting",
+  "name": "Pen Test Analysis and Reporting",
+  "description": "Turns authorised penetration-test evidence into a report: consolidating and de-duplicating findings, an executive summary in business-risk terms, reproducible technical findings, a prioritised remediation roadmap with owners and retest steps, and final quality checks.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "media/technical-writing"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/santosomar/ethical-hacking-agent-skills",
+    "path": "skills/pt-analysis-reporting",
+    "commit": "9976e8181f363624eff7ecae671a91e3cf35259b",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Omar Santos",
+      "url": "https://github.com/santosomar",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "26504391354e091c94efcf97be9b1c0af2296a2bd2f8ed7967541e8eb37f13b5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pt-analysis-reporting/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pt-analysis-reporting/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

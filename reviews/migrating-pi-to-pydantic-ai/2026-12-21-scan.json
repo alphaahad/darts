@@ -1,0 +1,58 @@
+{
+ "folder": "skills/migrating-pi-to-pydantic-ai",
+ "content_sha256": "0e06b70a21decca512c2fa853619bfd5a96d99b45fa8b21a4dceab7aaa93d296",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9"
+  ],
+  "pydantic.dev": [
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8546,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 354,
+   "kind": "text"
+  },
+  {
+   "file": "references/RESEARCH-AND-MAPPING.md",
+   "bytes": 12427,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 7332,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2041,
+   "kind": "text"
+  }
+ ]
+}

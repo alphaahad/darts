@@ -1,0 +1,58 @@
+{
+ "folder": "skills/alirezarezvani-copy-editing",
+ "content_sha256": "471aecbb0bcdc7f2c7857848fb129fadcf41e9fb9b7a66c4f0d704ec035f8c9f",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 570,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9685,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-detection-patterns.md",
+   "bytes": 4123,
+   "kind": "text"
+  },
+  {
+   "file": "references/plain-english-alternatives.md",
+   "bytes": 8522,
+   "kind": "text"
+  },
+  {
+   "file": "references/sweeps-detail.md",
+   "bytes": 8856,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ai_content_detector.py",
+   "bytes": 11052,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/readability_scorer.py",
+   "bytes": 10810,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2029,
+   "kind": "text"
+  }
+ ]
+}

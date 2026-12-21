@@ -1,0 +1,168 @@
+{
+ "folder": "skills/mcp-oauth-triage",
+ "content_sha256": "22c782a9e9f16024e5439b04f45e4a35257fd5ed73f2f2b6765373ded591175e",
+ "files": 19,
+ "code_files": 2,
+ "code_lines": 666,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "assets/fixtures/clean_record.json:4",
+   "expected_outputs/verdicts.json:45"
+  ],
+  "api.other.example.com": [
+   "assets/fixtures/binding_record.json:4",
+   "references/failure-classes.md:111"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "issuer.one": [
+   "assets/fixtures/binding_record.json:6"
+  ],
+  "issuer.two": [
+   "expected_outputs/verdicts.json:47"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/fixtures/clean_events.jsonl",
+   "line": 0,
+   "detail": "unrecognised file type '.jsonl'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/fixtures/negative_cache_events.jsonl",
+   "line": 0,
+   "detail": "unrecognised file type '.jsonl'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/fixtures/rotation_events.jsonl",
+   "line": 0,
+   "detail": "unrecognised file type '.jsonl'",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/failure-classes.md",
+   "line": 146,
+   "detail": "browser or OS credential store: organization policy record, a keychain item separate from the credential, or a row in a database that",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/verification-recipes.md",
+   "line": 68,
+   "detail": "download piped to interpreter: curl -s \"$SURFACE/.well-known/oauth-protected-resource\" | python3 -m json.tool",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 4017,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14830,
+   "kind": "text"
+  },
+  {
+   "file": "assets/fixtures/binding_record.json",
+   "bytes": 227,
+   "kind": "text"
+  },
+  {
+   "file": "assets/fixtures/clean_events.jsonl",
+   "bytes": 177,
+   "kind": "other"
+  },
+  {
+   "file": "assets/fixtures/clean_record.json",
+   "bytes": 245,
+   "kind": "text"
+  },
+  {
+   "file": "assets/fixtures/envelope_record.json",
+   "bytes": 187,
+   "kind": "text"
+  },
+  {
+   "file": "assets/fixtures/expiry_record.json",
+   "bytes": 128,
+   "kind": "text"
+  },
+  {
+   "file": "assets/fixtures/negative_cache_events.jsonl",
+   "bytes": 142,
+   "kind": "other"
+  },
+  {
+   "file": "assets/fixtures/negative_cache_record.json",
+   "bytes": 133,
+   "kind": "text"
+  },
+  {
+   "file": "assets/fixtures/rotation_events.jsonl",
+   "bytes": 304,
+   "kind": "other"
+  },
+  {
+   "file": "assets/fixtures/rotation_record.json",
+   "bytes": 113,
+   "kind": "text"
+  },
+  {
+   "file": "examples/rotation-clobber-walkthrough.md",
+   "bytes": 5038,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/verdicts.json",
+   "bytes": 1399,
+   "kind": "text"
+  },
+  {
+   "file": "references/failure-classes.md",
+   "bytes": 7472,
+   "kind": "text"
+  },
+  {
+   "file": "references/verification-recipes.md",
+   "bytes": 3939,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/oauth_triage.py",
+   "bytes": 20806,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run_fixtures.py",
+   "bytes": 5462,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1927,
+   "kind": "text"
+  }
+ ]
+}

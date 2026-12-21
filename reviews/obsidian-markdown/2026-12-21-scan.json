@@ -1,0 +1,65 @@
+{
+ "folder": "skills/obsidian-markdown",
+ "content_sha256": "566197c8b0216ab2807202b5e4b323375ba2b742e1cbccf1075469bba0a1682e",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "references/EMBEDS.md:22",
+   "references/EMBEDS.md:23"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "help.obsidian.md": [
+   "SKILL.md:198",
+   "SKILL.md:199",
+   "SKILL.md:200",
+   "SKILL.md:201",
+   "SKILL.md:202"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 549,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1077,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6120,
+   "kind": "text"
+  },
+  {
+   "file": "references/CALLOUTS.md",
+   "bytes": 1238,
+   "kind": "text"
+  },
+  {
+   "file": "references/EMBEDS.md",
+   "bytes": 861,
+   "kind": "text"
+  },
+  {
+   "file": "references/PROPERTIES.md",
+   "bytes": 1461,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2076,
+   "kind": "text"
+  }
+ ]
+}

@@ -3,6 +3,8 @@ name: brainstorm-ideas-existing
 description: "Brainstorm product ideas for an existing product using multi-perspective ideation from PM, Designer, and Engineer viewpoints. Use when generating new feature ideas, brainstorming solutions for an identified opportunity, or ideating with a product trio."
 ---
 
+*Modified by Darts, 2026-12-21: removed the paid video course (Masterclass) link.*
+
 ## Brainstorm Product Ideas (Existing Product)
 
 Multi-perspective ideation for continuous product discovery. Generates ideas from PM, Designer, and Engineer viewpoints, then prioritizes the best five.
@@ -51,4 +53,3 @@ If the output is substantial, save it as a markdown document in the user's works
 - [Product Trio: Beyond the Obvious](https://www.productcompass.pm/p/product-trio)
 - [The Extended Opportunity Solution Tree](https://www.productcompass.pm/p/the-extended-opportunity-solution-tree)
 - [Product Model First Principles: Product Discovery, Product Delivery, and Product Culture In Depth](https://www.productcompass.pm/p/product-model-first-principles-discovery-deliver)
-- [Continuous Product Discovery Masterclass (CPDM)](https://www.productcompass.pm/p/cpdm) (video course)

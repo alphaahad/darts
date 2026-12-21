@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\etsy-competitor-analysis",
+ "content_sha256": "e41c15a8f4bb86a63db2405e6c4b0631a76e8f6701d6ed33303a1c4bf9959edc",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.nexscope.ai": [
+   "SKILL.md:52",
+   "SKILL.md:56"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/eCommerce-Skills --skill etsy-competitor-analysis -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1757,
+   "kind": "text"
+  }
+ ]
+}

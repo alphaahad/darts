@@ -1,0 +1,38 @@
+{
+ "folder": "skills/using-agent-skills",
+ "content_sha256": "e92bc532421bd2cf3f50508cf885727a0976f26f371e8ce5e0aa1fb168405786",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10647,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/definition-of-done.md",
+   "bytes": 3798,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1982,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folder": "skills/flight-delay-compensation",
+ "content_sha256": "20f4172fac3e73092210b01f28d1e3a9d100660312e3532c8964d5e933863957",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1478,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6935,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1953,
+   "kind": "text"
+  }
+ ]
+}

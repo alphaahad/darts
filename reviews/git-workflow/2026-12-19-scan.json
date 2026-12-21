@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\git-workflow",
+ "content_sha256": "c2a73aee8e70260093c366a3b7f351a7350970f98ad560d918bb829f0be76278",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "claude.com": [
+   "SKILL.md:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 128,
+   "detail": ".env file: .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 129,
+   "detail": ".env file: .env.local",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3843,
+   "kind": "text"
+  }
+ ]
+}

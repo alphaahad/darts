@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\design-screen",
+ "content_sha256": "06c34da11c55e1444e6b6648e95a382c80a47a026b89f7d24ce312538586fee3",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "npx runs a package from the registry: the design-system library. Install it with `npx ux-ui-agent-skills@3.1.1 init`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: or as the Claude Code plugin. `npx skills@1.7.6 add` copies the skill folder and",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8051,
+   "kind": "text"
+  }
+ ]
+}

@@ -40,10 +40,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "b9f357e89ff14aaf2e8514aedbf803efc0c530382f11d398974fc2784196c418",
+  "content_sha256": "d1f52eba98763e756b29592ad4e8807307eafadab6f0172181178f17347f69a8",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -59,13 +59,13 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/paper-figure/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/paper-figure/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

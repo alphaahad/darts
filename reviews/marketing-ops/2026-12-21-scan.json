@@ -1,0 +1,38 @@
+{
+ "folder": "skills/marketing-ops",
+ "content_sha256": "9c3f985797363dfcd3d29e75b6cef92956f590ddc4a79072f607372e2c8ad28a",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 156,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11476,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/campaign_tracker.py",
+   "bytes": 7180,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1912,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "folder": "skills/arquiteto-de-empresa",
+ "content_sha256": "978a446f2f9284ed3fe1e8c578f57d0c10346ad1c2991e608822bbc18f2ad2f5",
+ "files": 17,
+ "code_files": 3,
+ "code_lines": 571,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.google.com": [
+   "references/okf_conformance.md:30"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "spec.commonmark.org": [
+   "references/okf_conformance.md:87"
+  ],
+  "yaml.org": [
+   "references/okf_conformance.md:88"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6087,
+   "kind": "text"
+  },
+  {
+   "file": "assets/exemplo-bundle/00-fundacao/identidade.md",
+   "bytes": 811,
+   "kind": "text"
+  },
+  {
+   "file": "assets/exemplo-bundle/00-fundacao/index.md",
+   "bytes": 344,
+   "kind": "text"
+  },
+  {
+   "file": "assets/exemplo-bundle/00-fundacao/problema-solucao.md",
+   "bytes": 769,
+   "kind": "text"
+  },
+  {
+   "file": "assets/exemplo-bundle/index.md",
+   "bytes": 880,
+   "kind": "text"
+  },
+  {
+   "file": "assets/exemplo-bundle/log.md",
+   "bytes": 477,
+   "kind": "text"
+  },
+  {
+   "file": "assets/frontmatter_template.md",
+   "bytes": 553,
+   "kind": "text"
+  },
+  {
+   "file": "assets/index_template.md",
+   "bytes": 462,
+   "kind": "text"
+  },
+  {
+   "file": "assets/log_template.md",
+   "bytes": 373,
+   "kind": "text"
+  },
+  {
+   "file": "references/okf_conformance.md",
+   "bytes": 5260,
+   "kind": "text"
+  },
+  {
+   "file": "references/phase_playbook.md",
+   "bytes": 6503,
+   "kind": "text"
+  },
+  {
+   "file": "references/type_vocabulary.md",
+   "bytes": 4174,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/index_generator.py",
+   "bytes": 6400,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/okf_linter.py",
+   "bytes": 7897,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/scaffold_bundle.py",
+   "bytes": 7799,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1960,
+   "kind": "text"
+  }
+ ]
+}

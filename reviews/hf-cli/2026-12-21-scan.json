@@ -1,0 +1,75 @@
+{
+ "folder": "skills/hf-cli",
+ "content_sha256": "24f1279496648b05c71f79b776c8cc83a1a699449ced2b5fae361b7af5652725",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "SKILL.md:99",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "huggingface.co": [
+   "SKILL.md:9",
+   "SKILL.md:47",
+   "SKILL.md:47"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "download piped to shell: | 2026-12-14 | `SKILL.md` | Replaced `curl | bash` installer with package-manager install (`huggingface_hub[cli]==2.7.0`) and official ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 7,
+   "detail": "download piped to shell: > Modified by Skilling, 2026-12-14: replaced `curl | bash` installer with package-manager install and official docs link. Original: htt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 9,
+   "detail": "package install (check pinning): Generated with `huggingface_hub v2.7.0`. `hf` replaces the deprecated `huggingface-cli`. Install via a package manager (`pip in",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 774,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9993,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2174,
+   "kind": "text"
+  }
+ ]
+}

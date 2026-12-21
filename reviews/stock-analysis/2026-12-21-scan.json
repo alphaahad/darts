@@ -1,0 +1,390 @@
+{
+ "folder": "skills/stock-analysis",
+ "content_sha256": "a81855952f2ad7d3aec4d221625e29f82491bfc604b1972ffd7c967b61e33657",
+ "files": 63,
+ "code_files": 5,
+ "code_lines": 8451,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 4,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/05-returns-and-dupont.md",
+   "line": 349,
+   "detail": "1. **Strip non-recurring items** from NOPAT: restructuring, litigation settlements, disposal gains and losses, impairments, insurance recoveries, translation ef",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/19-ipo-mode.md",
+   "line": 118,
+   "detail": "Deliver an assessment of **business quality** and **whether the band is defensible against listed peers**, with the assumptions the price requires. Do not tell ",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/sectors/holdco-assetmgr.md",
+   "line": 58,
+   "detail": "HTML comment addressed to the reader/agent: auditor:ignore-line — false positive: holdco LTV/double-leverage metric definitions; no credential o",
+   "hard": false
+  },
+  {
+   "rule": "R10",
+   "check": "inventory",
+   "file": "scripts/ratios.py",
+   "line": 0,
+   "detail": "2690 lines in one code file (limit 1,500)",
+   "hard": true
+  },
+  {
+   "rule": "R10",
+   "check": "inventory",
+   "file": "scripts/score.py",
+   "line": 0,
+   "detail": "2072 lines in one code file (limit 1,500)",
+   "hard": true
+  },
+  {
+   "rule": "R10",
+   "check": "inventory",
+   "file": "scripts/verify_data.py",
+   "line": 0,
+   "detail": "1663 lines in one code file (limit 1,500)",
+   "hard": true
+  },
+  {
+   "rule": "R10",
+   "check": "inventory",
+   "file": "*",
+   "line": 0,
+   "detail": "8451 lines of code in total (limit 5,000)",
+   "hard": true
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 33786,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 13639,
+   "kind": "text"
+  },
+  {
+   "file": "evals/fixtures/synthetic-ar-excerpt.md",
+   "bytes": 5981,
+   "kind": "text"
+  },
+  {
+   "file": "evals/fixtures/synthetic-drhp-excerpt.md",
+   "bytes": 3515,
+   "kind": "text"
+  },
+  {
+   "file": "examples/README.md",
+   "bytes": 1977,
+   "kind": "text"
+  },
+  {
+   "file": "examples/forensic-analysis-example.md",
+   "bytes": 9115,
+   "kind": "text"
+  },
+  {
+   "file": "examples/standard-analysis-example.md",
+   "bytes": 16158,
+   "kind": "text"
+  },
+  {
+   "file": "references/01-data-sourcing.md",
+   "bytes": 39705,
+   "kind": "text"
+  },
+  {
+   "file": "references/02-core-factors.md",
+   "bytes": 50903,
+   "kind": "text"
+  },
+  {
+   "file": "references/03-earnings-quality.md",
+   "bytes": 41481,
+   "kind": "text"
+  },
+  {
+   "file": "references/04-balance-sheet-and-cashflow.md",
+   "bytes": 58461,
+   "kind": "text"
+  },
+  {
+   "file": "references/05-returns-and-dupont.md",
+   "bytes": 51430,
+   "kind": "text"
+  },
+  {
+   "file": "references/06-valuation.md",
+   "bytes": 55371,
+   "kind": "text"
+  },
+  {
+   "file": "references/07-forensic-red-flags.md",
+   "bytes": 59295,
+   "kind": "text"
+  },
+  {
+   "file": "references/08-governance.md",
+   "bytes": 69071,
+   "kind": "text"
+  },
+  {
+   "file": "references/09-risk-and-macro.md",
+   "bytes": 54400,
+   "kind": "text"
+  },
+  {
+   "file": "references/10-peer-set.md",
+   "bytes": 46853,
+   "kind": "text"
+  },
+  {
+   "file": "references/11-scoring-rubric.md",
+   "bytes": 38047,
+   "kind": "text"
+  },
+  {
+   "file": "references/12-report-template.md",
+   "bytes": 27689,
+   "kind": "text"
+  },
+  {
+   "file": "references/13-situations.md",
+   "bytes": 62638,
+   "kind": "text"
+  },
+  {
+   "file": "references/14-accounting-comparability.md",
+   "bytes": 50243,
+   "kind": "text"
+  },
+  {
+   "file": "references/15-document-diligence.md",
+   "bytes": 78544,
+   "kind": "text"
+  },
+  {
+   "file": "references/16-market-mechanics-and-tax.md",
+   "bytes": 50191,
+   "kind": "text"
+  },
+  {
+   "file": "references/17-process-and-epistemics.md",
+   "bytes": 61560,
+   "kind": "text"
+  },
+  {
+   "file": "references/18-forensic-mode.md",
+   "bytes": 17047,
+   "kind": "text"
+  },
+  {
+   "file": "references/19-ipo-mode.md",
+   "bytes": 16150,
+   "kind": "text"
+  },
+  {
+   "file": "references/20-challenge-pass.md",
+   "bytes": 14556,
+   "kind": "text"
+  },
+  {
+   "file": "references/21-data-integrity-tools.md",
+   "bytes": 7487,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/_index.md",
+   "bytes": 69780,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/auto.md",
+   "bytes": 48792,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/aviation-hotels.md",
+   "bytes": 50641,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/banks.md",
+   "bytes": 39713,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/biotech-clinical.md",
+   "bytes": 49209,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/chemicals-cement.md",
+   "bytes": 47580,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/exchanges-payments.md",
+   "bytes": 42363,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/fmcg-consumer.md",
+   "bytes": 36792,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/holdco-assetmgr.md",
+   "bytes": 42568,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/infra-capitalgoods.md",
+   "bytes": 44209,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/insurance-brokers-services.md",
+   "bytes": 51247,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/insurance.md",
+   "bytes": 39091,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/it-saas.md",
+   "bytes": 45564,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/metals-mining.md",
+   "bytes": 50775,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/mortgage-reit-specialty-finance.md",
+   "bytes": 44772,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/nbfc.md",
+   "bytes": 41442,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/oil-gas.md",
+   "bytes": 44731,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/people-businesses.md",
+   "bytes": 47554,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/pharma-healthcare.md",
+   "bytes": 41825,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/rail-freight.md",
+   "bytes": 68056,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/realestate-reit.md",
+   "bytes": 45622,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/retail-ecommerce.md",
+   "bytes": 49698,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/semiconductors.md",
+   "bytes": 44414,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/shipping-logistics.md",
+   "bytes": 48478,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/telecom-media.md",
+   "bytes": 44356,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/utilities-power.md",
+   "bytes": 46133,
+   "kind": "text"
+  },
+  {
+   "file": "references/sectors/waste-environmental.md",
+   "bytes": 47794,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/benchmarks.json",
+   "bytes": 206924,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/lint_report.py",
+   "bytes": 50099,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ratios.py",
+   "bytes": 133109,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/score.py",
+   "bytes": 101199,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/valuation.py",
+   "bytes": 40462,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/verify_data.py",
+   "bytes": 75939,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1912,
+   "kind": "text"
+  }
+ ]
+}

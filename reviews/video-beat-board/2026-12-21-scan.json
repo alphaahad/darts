@@ -1,0 +1,43 @@
+{
+ "folder": "skills/video-beat-board",
+ "content_sha256": "404292108e1cbfa9ca1ba78bda1d54a602c9c54ea3e13ea2b9cbbf32aff9e374",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 206,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3331,
+   "kind": "text"
+  },
+  {
+   "file": "references/beat_timing.md",
+   "bytes": 1992,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/beat_board.py",
+   "bytes": 10125,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1929,
+   "kind": "text"
+  }
+ ]
+}

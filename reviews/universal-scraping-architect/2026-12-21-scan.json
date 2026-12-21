@@ -1,0 +1,138 @@
+{
+ "folder": "skills/universal-scraping-architect",
+ "content_sha256": "05386123b5abf1c5703ab466e8e09ca6ac2c80f0b3289d72d0e8e8d61a5ffa2a",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 552,
+ "suggested_min_class": "C",
+ "domains": {
+  "aws.amazon.com": [
+   "references/firecrawl-technical-guide.md:46"
+  ],
+  "datatracker.ietf.org": [
+   "references/scraping-ethics-security.md:43"
+  ],
+  "developer.mozilla.org": [
+   "references/local-extraction-patterns.md:45"
+  ],
+  "developers.cloudflare.com": [
+   "references/firecrawl-technical-guide.md:44"
+  ],
+  "docs.firecrawl.dev": [
+   "references/firecrawl-technical-guide.md:41"
+  ],
+  "docs.python.org": [
+   "references/scraping-ethics-security.md:48"
+  ],
+  "example.com": [
+   "references/firecrawl-technical-guide.md:15",
+   "references/scraping-ethics-security.md:13",
+   "scripts/firecrawl_example.py:33",
+   "scripts/local_bs4_example.py:44"
+  ],
+  "github.com": [
+   "references/firecrawl-technical-guide.md:42",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "html.spec.whatwg.org": [
+   "references/local-extraction-patterns.md:44"
+  ],
+  "json-schema.org": [
+   "references/firecrawl-technical-guide.md:45"
+  ],
+  "learn.microsoft.com": [
+   "references/firecrawl-technical-guide.md:43"
+  ],
+  "owasp.org": [
+   "references/scraping-ethics-security.md:44"
+  ],
+  "pandas.pydata.org": [
+   "references/local-extraction-patterns.md:42",
+   "references/local-extraction-patterns.md:46"
+  ],
+  "requests.readthedocs.io": [
+   "references/local-extraction-patterns.md:43"
+  ],
+  "www.cloudflare.com": [
+   "references/scraping-ethics-security.md:47"
+  ],
+  "www.crummy.com": [
+   "references/local-extraction-patterns.md:41"
+  ],
+  "www.ethicalwebscraping.org": [
+   "references/scraping-ethics-security.md:45"
+  ],
+  "www.lexology.com": [
+   "references/scraping-ethics-security.md:46"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/local_bs4_example.py",
+   "line": 17,
+   "detail": "package install (check pinning): pip install -r requirements.txt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 123,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5176,
+   "kind": "text"
+  },
+  {
+   "file": "references/firecrawl-technical-guide.md",
+   "bytes": 2855,
+   "kind": "text"
+  },
+  {
+   "file": "references/local-extraction-patterns.md",
+   "bytes": 2617,
+   "kind": "text"
+  },
+  {
+   "file": "references/scraping-ethics-security.md",
+   "bytes": 2621,
+   "kind": "text"
+  },
+  {
+   "file": "requirements.txt",
+   "bytes": 395,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/firecrawl_example.py",
+   "bytes": 8049,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/local_bs4_example.py",
+   "bytes": 10523,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_extraction.py",
+   "bytes": 1383,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2155,
+   "kind": "text"
+  }
+ ]
+}

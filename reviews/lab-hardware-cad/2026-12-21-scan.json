@@ -1,0 +1,178 @@
+{
+ "folder": "skills/lab-hardware-cad",
+ "content_sha256": "31df2167e91bddd7cf3a5a6a9cb9fa08918bd7ca3dcae0edda63f9eaf71700a9",
+ "files": 16,
+ "code_files": 4,
+ "code_lines": 1894,
+ "suggested_min_class": "C",
+ "domains": {
+  "arxiv.org": [
+   "references/microfluidics.md:163"
+  ],
+  "build123d.readthedocs.io": [
+   "references/build123d-patterns.md:371",
+   "references/build123d-patterns.md:373",
+   "references/build123d-patterns.md:374"
+  ],
+  "documents.thermofisher.com": [
+   "references/fabrication-limits.md:169"
+  ],
+  "formlabs.com": [
+   "references/fabrication-limits.md:167",
+   "references/microfluidics.md:164"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "references/build123d-patterns.md:377",
+   "scripts/_common.py:1",
+   "scripts/snapshot.py:2"
+  ],
+  "nc3rs.org.uk": [
+   "references/behavior-rigs.md:138"
+  ],
+  "occt3d.com": [
+   "references/build123d-patterns.md:376"
+  ],
+  "shop.brand.de": [
+   "references/labware-adapters.md:203"
+  ],
+  "www.hellma.com": [
+   "assets/standards.json:103",
+   "references/labware-adapters.md:202"
+  ],
+  "www.idex-hs.com": [
+   "references/microfluidics.md:162"
+  ],
+  "www.iso.org": [
+   "references/labware-adapters.md:204",
+   "references/microfluidics.md:160"
+  ],
+  "www.slas.org": [
+   "assets/standards.json:11",
+   "assets/standards.json:30",
+   "assets/standards.json:44",
+   "assets/standards.json:58",
+   "assets/standards.json:73"
+  ],
+  "www.thermofisher.com": [
+   "references/fabrication-limits.md:168"
+  ],
+  "www.thorlabs.com": [
+   "assets/standards.json:122",
+   "assets/standards.json:140",
+   "assets/standards.json:157",
+   "assets/standards.json:171",
+   "references/optomechanics.md:144"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "package install (check pinning): uv pip install --python .venv-labcad/bin/python \"build123d==0.13.0\" \"matplotlib==3.9.2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/_common.py",
+   "line": 84,
+   "detail": "package install (check pinning): '  uv pip install --python .venv-labcad/bin/python \"build123d==0.13.0\" \"matplotlib==3.9.2\"'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/snapshot.py",
+   "line": 52,
+   "detail": "package install (check pinning): '  uv pip install --python .venv-labcad/bin/python \"matplotlib==3.9.2\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 926,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 22512,
+   "kind": "text"
+  },
+  {
+   "file": "assets/standards.json",
+   "bytes": 17423,
+   "kind": "text"
+  },
+  {
+   "file": "references/behavior-rigs.md",
+   "bytes": 7908,
+   "kind": "text"
+  },
+  {
+   "file": "references/build123d-patterns.md",
+   "bytes": 18612,
+   "kind": "text"
+  },
+  {
+   "file": "references/fabrication-limits.md",
+   "bytes": 9424,
+   "kind": "text"
+  },
+  {
+   "file": "references/labware-adapters.md",
+   "bytes": 11071,
+   "kind": "text"
+  },
+  {
+   "file": "references/microfluidics.md",
+   "bytes": 9882,
+   "kind": "text"
+  },
+  {
+   "file": "references/optomechanics.md",
+   "bytes": 7554,
+   "kind": "text"
+  },
+  {
+   "file": "references/validation.md",
+   "bytes": 6957,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 28707,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check.py",
+   "bytes": 29194,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/gen.py",
+   "bytes": 10996,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/snapshot.py",
+   "bytes": 11402,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2473,
+   "kind": "text"
+  }
+ ]
+}

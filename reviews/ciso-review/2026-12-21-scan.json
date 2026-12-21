@@ -1,0 +1,33 @@
+{
+ "folder": "skills/ciso-review",
+ "content_sha256": "66cabf4a60de03ae2ab572ddc85cbce8c9ad88f848f96779ed7c63863812977d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3358,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1812,
+   "kind": "text"
+  }
+ ]
+}

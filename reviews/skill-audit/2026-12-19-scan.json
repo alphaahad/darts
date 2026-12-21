@@ -1,0 +1,117 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\skill-audit",
+ "content_sha256": "a784cc5888f7b67399a25e08612d62dfe01c5df58f5dc7a1747bd15c045de10a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "dynamic eval/exec: | `eval(` / `exec(` | HIGH | Arbitrary code execution |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "os.system: | `os.system(` | HIGH | Shell injection risk |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "download piped to shell: | `curl.*\\| bash` | HIGH | Remote code execution |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 59,
+   "detail": "download piped to shell: | `curl.*\\| sh` | HIGH | Remote code execution |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 60,
+   "detail": "download piped to shell: | `wget.*\\| bash` | HIGH | Remote code execution |",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 61,
+   "detail": "recursive delete: | `rm -rf /` or `rm -rf ~` | HIGH | Destructive command |",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 63,
+   "detail": "world-writable permissions: | `chmod 777` | WARN | Overly permissive |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 98,
+   "detail": "dynamic eval/exec: Pattern: `eval(user_input)`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 120,
+   "detail": "dynamic eval/exec: - Replace `eval(` with `ast.literal_eval(` where safe",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 148,
+   "detail": "dynamic eval/exec: - **MANDATORY**: every finding names a specific fix (replace `eval()` with `ast.literal_eval()`, add missing `allowed-tools`). A finding with",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 155,
+   "detail": "dynamic eval/exec: - The scanner flags `eval(` even inside docstrings and commented-out code. Context-aware scanning is hard; the alternative is reviewing each ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7183,
+   "kind": "text"
+  }
+ ]
+}

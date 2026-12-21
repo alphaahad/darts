@@ -54,7 +54,9 @@
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "rewrite git history / force-push PR branch (only after user agrees to the plan)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

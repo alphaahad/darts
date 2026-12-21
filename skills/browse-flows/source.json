@@ -1,0 +1,73 @@
+{
+  "id": "browse-flows",
+  "name": "Browse Power Automate Flows",
+  "description": "Lists your Power Automate environments and flows through the FlowAgent MCP tools, shows them in a table (state, trigger, actions, last modified) and offers next steps such as viewing a flow or its run history.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/power-automate/skills/browse-flows",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "75dfb2789abc33da49f03ff2ec22ea3f10757b5db1feaef0de541da9ad24367c",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "make.powerautomate.com"
+    ],
+    "credentials": [
+      "POWER_AUTOMATE_MICROSOFT_SIGNIN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/browse-flows/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/browse-flows/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

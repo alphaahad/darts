@@ -1,0 +1,40 @@
+{
+ "folder": "skills/restaurant-menu",
+ "content_sha256": "8ca8ddd3faae31bf501c362fe1928731689b40165a86d66066d4116433cd0942",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2065,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13060,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2005,
+   "kind": "text"
+  }
+ ]
+}

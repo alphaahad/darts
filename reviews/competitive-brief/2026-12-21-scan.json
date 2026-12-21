@@ -1,0 +1,37 @@
+{
+ "folder": "skills/competitive-brief",
+ "content_sha256": "e612c67054a3d81f042c67d24b8d3ecab276b3341f41193afa43d58a032a7ba7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13481,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2045,
+   "kind": "text"
+  }
+ ]
+}

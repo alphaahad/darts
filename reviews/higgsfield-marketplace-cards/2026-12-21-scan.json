@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\higgsfield-marketplace-cards",
+ "content_sha256": "0a5866f241487307e106e67639c872299e39e77402ac7230ab6f1f04805a4d20",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "raw.githubusercontent.com": [
+   "SKILL.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "download piped to shell: 1. If `higgsfield` is not on `$PATH`, install it by running the official installer with Bash: `curl -fsSL https://raw.githubusercontent",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 3753,
+   "kind": "text"
+  }
+ ]
+}

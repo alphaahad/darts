@@ -1,0 +1,48 @@
+{
+ "folder": "skills/red-green-proof",
+ "content_sha256": "41d382a87446fd730b17aef096204bc0ed6602f8ac8506dc77f1a1dbeccb1e33",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 51,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 638,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9935,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/README.md",
+   "bytes": 210,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/red_green_evidence.py",
+   "bytes": 1607,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2006,
+   "kind": "text"
+  }
+ ]
+}

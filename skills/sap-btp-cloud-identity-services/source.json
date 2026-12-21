@@ -1,0 +1,71 @@
+{
+  "id": "sap-btp-cloud-identity-services",
+  "name": "SAP BTP Cloud Identity Services",
+  "description": "Reference for SAP Cloud Identity Services on BTP: Identity Authentication (OIDC/SAML apps, corporate IdP federation, conditional auth), Identity Provisioning, Authorization Management (DCL policies), XSUAA-to-IAS migration and token/trust troubleshooting.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "learn",
+      "build"
+    ],
+    "tools": [
+      "claude",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/sap-skills",
+    "path": "plugins/sap-btp-cloud-identity-services/skills/sap-btp-cloud-identity-services",
+    "commit": "652a861d3ed422b71f01c8805f9ec03b14017cd8",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "GPL-3.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "41cdc5186a0b748c147234e43d61a9017337de9a820f32e3df86b980d03e2352",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sap-btp-cloud-identity-services/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sap-btp-cloud-identity-services/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

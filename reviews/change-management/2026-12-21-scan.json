@@ -1,0 +1,38 @@
+{
+ "folder": "skills/change-management",
+ "content_sha256": "79a06c8ef0c069a8b54b8d950330be29fcb2d58ef78507cfe60f204b8d51f2f1",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11411,
+   "kind": "text"
+  },
+  {
+   "file": "references/change-playbook.md",
+   "bytes": 12433,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1877,
+   "kind": "text"
+  }
+ ]
+}

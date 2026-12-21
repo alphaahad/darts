@@ -1,0 +1,64 @@
+{
+ "folder": "skills/artifacts",
+ "content_sha256": "16f98d7b38947db7a56c1ae13c36dce9cc1041229003c1873fbf158c562604cc",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:14",
+   "SKILL.md:14",
+   "SKILL.md:14",
+   "SKILL.md:15",
+   "SKILL.md:15"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "npx runs a package from the registry: Run `npx wrangler types` after adding the Artifacts binding, then read the `Artifacts`, `ArtifactsRepo`, and `ArtifactsErr",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 637,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7709,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2701,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2003,
+   "kind": "text"
+  }
+ ]
+}

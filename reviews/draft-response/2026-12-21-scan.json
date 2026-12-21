@@ -1,0 +1,44 @@
+{
+ "folder": "skills/draft-response",
+ "content_sha256": "28196eebf18c4416e0920179b5fb53e0f653d444e064619e5593944302233295",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1300,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15442,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

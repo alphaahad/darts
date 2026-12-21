@@ -1,0 +1,37 @@
+{
+ "folder": "skills/hf-cloud-sagemaker-deployment-planner",
+ "content_sha256": "79cf09467669b96fa2881cc295ea98d1c03247b8f6f2f2c89c5cb0d653881de5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8710,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2122,
+   "kind": "text"
+  }
+ ]
+}

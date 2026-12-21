@@ -1,0 +1,63 @@
+{
+ "folder": "skills/coo-advisor",
+ "content_sha256": "62ba7bebf6ba0abbc63a1c322272225813a563cfcb68718e324b98d5efeda4cb",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 2191,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 202,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6424,
+   "kind": "text"
+  },
+  {
+   "file": "references/ops_cadence.md",
+   "bytes": 19455,
+   "kind": "text"
+  },
+  {
+   "file": "references/process_frameworks.md",
+   "bytes": 20536,
+   "kind": "text"
+  },
+  {
+   "file": "references/scaling_playbook.md",
+   "bytes": 24513,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/okr_tracker.py",
+   "bytes": 45060,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ops_efficiency_analyzer.py",
+   "bytes": 42048,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1945,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "folder": "skills/youtube-full",
+ "content_sha256": "b631246d5b627f68103ebc66547db248fad66cfd32a8af464ce70834bfcd1b12",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   ".claude-plugin/authoring-notes.json:2",
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "SKILL.md:11"
+  ],
+  "www.youtube.com": [
+   "SKILL.md:61",
+   "SKILL.md:67",
+   "SKILL.md:75",
+   "SKILL.md:89"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "package install (check pinning): pip install yt-dlp youtube-transcript-api",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 128,
+   "detail": "package install (check pinning): | yt-dlp extractor error | YouTube changed its site | `pip install -U yt-dlp` and retry once |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": ".claude-plugin/authoring-notes.json",
+   "bytes": 193,
+   "kind": "text"
+  },
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 683,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7006,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1922,
+   "kind": "text"
+  }
+ ]
+}

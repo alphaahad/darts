@@ -8,3 +8,7 @@
 - **Fixes applied:**
   - Pin eas-cli, agent-device, @expo/agent-cli, and @swmansion/argent versions or require pre-installed CLIs instead of @latest/unpinned npm install -g (R11)
 - **Scanner:** `hard_failures: 0`, `findings: 23` (soft notes only)
+
+## Re-grade, 2026-12-21
+
+Re-graded to **Class C** under the 2026-12-21 rule (the agent changes remote state, publishes, or acts with the user's login/credentials through its own tools). Set to `awaiting-sign-off`: Class C needs a sandbox report with network monitoring and a second review before approval.

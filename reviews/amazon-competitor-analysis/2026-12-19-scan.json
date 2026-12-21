@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\amazon-competitor-analysis",
+ "content_sha256": "42b058cca57ab58e5b15b5f98d9ced31b1dbd53fa95161b007b2d29832165053",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.nexscope.ai": [
+   "SKILL.md:121",
+   "SKILL.md:129",
+   "SKILL.md:151"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/Amazon-Skills --skill amazon-competitor-analysis -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5022,
+   "kind": "text"
+  }
+ ]
+}

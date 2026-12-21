@@ -1,0 +1,38 @@
+{
+ "folder": "skills/gdpr-audit-prep",
+ "content_sha256": "278cddacc4392462ff14d1b0c34659efad65bd90c994a58c3407b223f994ff59",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 89,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7298,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1691,
+   "kind": "text"
+  }
+ ]
+}

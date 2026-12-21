@@ -13,6 +13,8 @@ tags: [financial-model]
 
 > **Modified by Darts, 2026-12-19:** added a professional-boundary section (SAFETY.md R23, regulated finance market). Original: https://github.com/inbharatai/claude-skills/tree/02077f8b2c05946a71fa087dee6d614c0b4e4e0d/skills/financial-model
 
+*Modified by Darts, 2026-12-21: removed the "Part of the claude-skills collection" footer.*
+
 ## Overview
 
 Build financial models — P&L projections, cash flow forecasts, unit economics, DCF valuations, and scenario analysis.
@@ -67,7 +69,3 @@ Required: python, excel
 ## Platforms
 
 Available on: claude.ai, claude-code, api
-
----
-
-*Part of the [claude-skills](https://github.com/inbharatai/claude-skills) collection — 183+ skills for Claude.*

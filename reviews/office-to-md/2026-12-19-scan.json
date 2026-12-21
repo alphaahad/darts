@@ -1,0 +1,85 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\office-to-md",
+ "content_sha256": "9a5c17b813b2186e7bfcb7de0a07ef2670b468698f44188184826f2d1fd19640",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:49",
+   "SKILL.md:542",
+   "SKILL.md:544",
+   "source.json:24"
+  ],
+  "pypi.org": [
+   "SKILL.md:543"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 124,
+   "detail": "package install (check pinning): pip install markitdown",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 530,
+   "detail": "package install (check pinning): pip install markitdown",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 533,
+   "detail": "package install (check pinning): pip install markitdown[all]",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 536,
+   "detail": "package install (check pinning): pip install markitdown[images]  # Image OCR",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 537,
+   "detail": "package install (check pinning): pip install markitdown[audio]   # Audio transcription",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 723,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1090,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13224,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1893,
+   "kind": "text"
+  }
+ ]
+}

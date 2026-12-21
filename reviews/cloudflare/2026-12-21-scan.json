@@ -1,0 +1,717 @@
+{
+ "folder": "skills/cloudflare",
+ "content_sha256": "f1b1da0616cd1fd3d128e4afd6c683f91fc0848b5dcb4e9e2a5807490f5a44cc",
+ "files": 133,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:10",
+   "SKILL.md:10",
+   "SKILL.md:17",
+   "SKILL.md:20",
+   "SKILL.md:31"
+  ],
+  "flueframework.com": [
+   "SKILL.md:78",
+   "SKILL.md:78",
+   "SKILL.md:78"
+  ],
+  "github.com": [
+   "SKILL.md:121",
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "pptr.dev": [
+   "references/browser-rendering/gotchas.md:10",
+   "references/browser-rendering/gotchas.md:11"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.cloudflare.com": [
+   "SKILL.md:156"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": "npx runs a package from the registry: The product guidance below, and the documentation it links to, applies with either CLI. Many documentation pages show only",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 638,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 33551,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-gateway/README.md",
+   "bytes": 2016,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-gateway/configuration.md",
+   "bytes": 2292,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-gateway/dynamic-routing.md",
+   "bytes": 1916,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-gateway/features.md",
+   "bytes": 2663,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-gateway/sdk-integration.md",
+   "bytes": 2312,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-gateway/troubleshooting.md",
+   "bytes": 2537,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-search/README.md",
+   "bytes": 1894,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-search/api.md",
+   "bytes": 1300,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-search/configuration.md",
+   "bytes": 1871,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-search/gotchas.md",
+   "bytes": 1677,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-search/patterns.md",
+   "bytes": 1763,
+   "kind": "text"
+  },
+  {
+   "file": "references/bindings/README.md",
+   "bytes": 1368,
+   "kind": "text"
+  },
+  {
+   "file": "references/bindings/api.md",
+   "bytes": 2442,
+   "kind": "text"
+  },
+  {
+   "file": "references/bindings/configuration.md",
+   "bytes": 2574,
+   "kind": "text"
+  },
+  {
+   "file": "references/bindings/gotchas.md",
+   "bytes": 3073,
+   "kind": "text"
+  },
+  {
+   "file": "references/bindings/patterns.md",
+   "bytes": 2462,
+   "kind": "text"
+  },
+  {
+   "file": "references/browser-rendering/README.md",
+   "bytes": 1288,
+   "kind": "text"
+  },
+  {
+   "file": "references/browser-rendering/api.md",
+   "bytes": 1220,
+   "kind": "text"
+  },
+  {
+   "file": "references/browser-rendering/configuration.md",
+   "bytes": 1337,
+   "kind": "text"
+  },
+  {
+   "file": "references/browser-rendering/gotchas.md",
+   "bytes": 1941,
+   "kind": "text"
+  },
+  {
+   "file": "references/browser-rendering/patterns.md",
+   "bytes": 1540,
+   "kind": "text"
+  },
+  {
+   "file": "references/containers/README.md",
+   "bytes": 1948,
+   "kind": "text"
+  },
+  {
+   "file": "references/containers/api.md",
+   "bytes": 1601,
+   "kind": "text"
+  },
+  {
+   "file": "references/containers/configuration.md",
+   "bytes": 1879,
+   "kind": "text"
+  },
+  {
+   "file": "references/containers/gotchas.md",
+   "bytes": 2482,
+   "kind": "text"
+  },
+  {
+   "file": "references/containers/patterns.md",
+   "bytes": 2613,
+   "kind": "text"
+  },
+  {
+   "file": "references/cron-triggers/README.md",
+   "bytes": 1566,
+   "kind": "text"
+  },
+  {
+   "file": "references/cron-triggers/api.md",
+   "bytes": 1734,
+   "kind": "text"
+  },
+  {
+   "file": "references/cron-triggers/configuration.md",
+   "bytes": 1721,
+   "kind": "text"
+  },
+  {
+   "file": "references/cron-triggers/gotchas.md",
+   "bytes": 2416,
+   "kind": "text"
+  },
+  {
+   "file": "references/cron-triggers/patterns.md",
+   "bytes": 2028,
+   "kind": "text"
+  },
+  {
+   "file": "references/d1/README.md",
+   "bytes": 1448,
+   "kind": "text"
+  },
+  {
+   "file": "references/d1/api.md",
+   "bytes": 2004,
+   "kind": "text"
+  },
+  {
+   "file": "references/d1/configuration.md",
+   "bytes": 2004,
+   "kind": "text"
+  },
+  {
+   "file": "references/d1/gotchas.md",
+   "bytes": 2626,
+   "kind": "text"
+  },
+  {
+   "file": "references/d1/patterns.md",
+   "bytes": 2455,
+   "kind": "text"
+  },
+  {
+   "file": "references/hyperdrive/README.md",
+   "bytes": 2521,
+   "kind": "text"
+  },
+  {
+   "file": "references/hyperdrive/api.md",
+   "bytes": 3229,
+   "kind": "text"
+  },
+  {
+   "file": "references/hyperdrive/configuration.md",
+   "bytes": 4116,
+   "kind": "text"
+  },
+  {
+   "file": "references/hyperdrive/gotchas.md",
+   "bytes": 3621,
+   "kind": "text"
+  },
+  {
+   "file": "references/hyperdrive/patterns.md",
+   "bytes": 2816,
+   "kind": "text"
+  },
+  {
+   "file": "references/images/README.md",
+   "bytes": 995,
+   "kind": "text"
+  },
+  {
+   "file": "references/images/api.md",
+   "bytes": 1640,
+   "kind": "text"
+  },
+  {
+   "file": "references/images/configuration.md",
+   "bytes": 2160,
+   "kind": "text"
+  },
+  {
+   "file": "references/images/gotchas.md",
+   "bytes": 2296,
+   "kind": "text"
+  },
+  {
+   "file": "references/images/patterns.md",
+   "bytes": 1901,
+   "kind": "text"
+  },
+  {
+   "file": "references/kv/README.md",
+   "bytes": 1551,
+   "kind": "text"
+  },
+  {
+   "file": "references/kv/api.md",
+   "bytes": 1810,
+   "kind": "text"
+  },
+  {
+   "file": "references/kv/configuration.md",
+   "bytes": 1748,
+   "kind": "text"
+  },
+  {
+   "file": "references/kv/gotchas.md",
+   "bytes": 2506,
+   "kind": "text"
+  },
+  {
+   "file": "references/kv/patterns.md",
+   "bytes": 2953,
+   "kind": "text"
+  },
+  {
+   "file": "references/miniflare/README.md",
+   "bytes": 1637,
+   "kind": "text"
+  },
+  {
+   "file": "references/miniflare/api.md",
+   "bytes": 1888,
+   "kind": "text"
+  },
+  {
+   "file": "references/miniflare/configuration.md",
+   "bytes": 2213,
+   "kind": "text"
+  },
+  {
+   "file": "references/miniflare/gotchas.md",
+   "bytes": 2408,
+   "kind": "text"
+  },
+  {
+   "file": "references/miniflare/patterns.md",
+   "bytes": 2316,
+   "kind": "text"
+  },
+  {
+   "file": "references/observability/README.md",
+   "bytes": 2592,
+   "kind": "text"
+  },
+  {
+   "file": "references/observability/api.md",
+   "bytes": 2284,
+   "kind": "text"
+  },
+  {
+   "file": "references/observability/configuration.md",
+   "bytes": 2540,
+   "kind": "text"
+  },
+  {
+   "file": "references/observability/gotchas.md",
+   "bytes": 3850,
+   "kind": "text"
+  },
+  {
+   "file": "references/observability/patterns.md",
+   "bytes": 3114,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages-functions/README.md",
+   "bytes": 1339,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages-functions/api.md",
+   "bytes": 1167,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages-functions/configuration.md",
+   "bytes": 1300,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages-functions/gotchas.md",
+   "bytes": 1694,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages-functions/patterns.md",
+   "bytes": 1436,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages/README.md",
+   "bytes": 1554,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages/api.md",
+   "bytes": 1117,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages/configuration.md",
+   "bytes": 1586,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages/gotchas.md",
+   "bytes": 1741,
+   "kind": "text"
+  },
+  {
+   "file": "references/pages/patterns.md",
+   "bytes": 1262,
+   "kind": "text"
+  },
+  {
+   "file": "references/queues/README.md",
+   "bytes": 1886,
+   "kind": "text"
+  },
+  {
+   "file": "references/queues/api.md",
+   "bytes": 1817,
+   "kind": "text"
+  },
+  {
+   "file": "references/queues/configuration.md",
+   "bytes": 2424,
+   "kind": "text"
+  },
+  {
+   "file": "references/queues/gotchas.md",
+   "bytes": 2866,
+   "kind": "text"
+  },
+  {
+   "file": "references/queues/patterns.md",
+   "bytes": 2724,
+   "kind": "text"
+  },
+  {
+   "file": "references/r2/README.md",
+   "bytes": 1731,
+   "kind": "text"
+  },
+  {
+   "file": "references/r2/api.md",
+   "bytes": 1764,
+   "kind": "text"
+  },
+  {
+   "file": "references/r2/configuration.md",
+   "bytes": 2266,
+   "kind": "text"
+  },
+  {
+   "file": "references/r2/gotchas.md",
+   "bytes": 3431,
+   "kind": "text"
+  },
+  {
+   "file": "references/r2/patterns.md",
+   "bytes": 2304,
+   "kind": "text"
+  },
+  {
+   "file": "references/secrets-store/README.md",
+   "bytes": 1873,
+   "kind": "text"
+  },
+  {
+   "file": "references/secrets-store/api.md",
+   "bytes": 1936,
+   "kind": "text"
+  },
+  {
+   "file": "references/secrets-store/configuration.md",
+   "bytes": 2485,
+   "kind": "text"
+  },
+  {
+   "file": "references/secrets-store/gotchas.md",
+   "bytes": 2869,
+   "kind": "text"
+  },
+  {
+   "file": "references/secrets-store/patterns.md",
+   "bytes": 3112,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2703,
+   "kind": "text"
+  },
+  {
+   "file": "references/static-assets/README.md",
+   "bytes": 1750,
+   "kind": "text"
+  },
+  {
+   "file": "references/static-assets/api.md",
+   "bytes": 1757,
+   "kind": "text"
+  },
+  {
+   "file": "references/static-assets/configuration.md",
+   "bytes": 2208,
+   "kind": "text"
+  },
+  {
+   "file": "references/static-assets/gotchas.md",
+   "bytes": 2791,
+   "kind": "text"
+  },
+  {
+   "file": "references/static-assets/patterns.md",
+   "bytes": 2268,
+   "kind": "text"
+  },
+  {
+   "file": "references/stream/README.md",
+   "bytes": 1840,
+   "kind": "text"
+  },
+  {
+   "file": "references/stream/api-live.md",
+   "bytes": 2176,
+   "kind": "text"
+  },
+  {
+   "file": "references/stream/api.md",
+   "bytes": 2502,
+   "kind": "text"
+  },
+  {
+   "file": "references/stream/configuration.md",
+   "bytes": 2058,
+   "kind": "text"
+  },
+  {
+   "file": "references/stream/gotchas.md",
+   "bytes": 2356,
+   "kind": "text"
+  },
+  {
+   "file": "references/stream/patterns.md",
+   "bytes": 2345,
+   "kind": "text"
+  },
+  {
+   "file": "references/tail-workers/README.md",
+   "bytes": 1487,
+   "kind": "text"
+  },
+  {
+   "file": "references/tail-workers/api.md",
+   "bytes": 1401,
+   "kind": "text"
+  },
+  {
+   "file": "references/tail-workers/configuration.md",
+   "bytes": 1484,
+   "kind": "text"
+  },
+  {
+   "file": "references/tail-workers/gotchas.md",
+   "bytes": 1617,
+   "kind": "text"
+  },
+  {
+   "file": "references/tail-workers/patterns.md",
+   "bytes": 1579,
+   "kind": "text"
+  },
+  {
+   "file": "references/tunnel/README.md",
+   "bytes": 1567,
+   "kind": "text"
+  },
+  {
+   "file": "references/tunnel/api.md",
+   "bytes": 1374,
+   "kind": "text"
+  },
+  {
+   "file": "references/tunnel/configuration.md",
+   "bytes": 1383,
+   "kind": "text"
+  },
+  {
+   "file": "references/tunnel/gotchas.md",
+   "bytes": 1587,
+   "kind": "text"
+  },
+  {
+   "file": "references/tunnel/networking.md",
+   "bytes": 1518,
+   "kind": "text"
+  },
+  {
+   "file": "references/tunnel/patterns.md",
+   "bytes": 1528,
+   "kind": "text"
+  },
+  {
+   "file": "references/vectorize/README.md",
+   "bytes": 2123,
+   "kind": "text"
+  },
+  {
+   "file": "references/vectorize/api.md",
+   "bytes": 2189,
+   "kind": "text"
+  },
+  {
+   "file": "references/vectorize/configuration.md",
+   "bytes": 2125,
+   "kind": "text"
+  },
+  {
+   "file": "references/vectorize/gotchas.md",
+   "bytes": 2469,
+   "kind": "text"
+  },
+  {
+   "file": "references/vectorize/patterns.md",
+   "bytes": 2723,
+   "kind": "text"
+  },
+  {
+   "file": "references/waf/README.md",
+   "bytes": 1646,
+   "kind": "text"
+  },
+  {
+   "file": "references/waf/api.md",
+   "bytes": 2031,
+   "kind": "text"
+  },
+  {
+   "file": "references/waf/configuration.md",
+   "bytes": 1984,
+   "kind": "text"
+  },
+  {
+   "file": "references/waf/gotchas.md",
+   "bytes": 2414,
+   "kind": "text"
+  },
+  {
+   "file": "references/waf/patterns.md",
+   "bytes": 1961,
+   "kind": "text"
+  },
+  {
+   "file": "references/workers-ai/README.md",
+   "bytes": 1907,
+   "kind": "text"
+  },
+  {
+   "file": "references/workers-ai/api.md",
+   "bytes": 1321,
+   "kind": "text"
+  },
+  {
+   "file": "references/workers-ai/configuration.md",
+   "bytes": 1640,
+   "kind": "text"
+  },
+  {
+   "file": "references/workers-ai/gotchas.md",
+   "bytes": 1964,
+   "kind": "text"
+  },
+  {
+   "file": "references/workers-ai/patterns.md",
+   "bytes": 1738,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows/README.md",
+   "bytes": 1896,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows/api.md",
+   "bytes": 1866,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows/configuration.md",
+   "bytes": 2051,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows/gotchas.md",
+   "bytes": 2905,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows/patterns.md",
+   "bytes": 2750,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2051,
+   "kind": "text"
+  }
+ ]
+}

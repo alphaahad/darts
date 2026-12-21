@@ -1,0 +1,185 @@
+{
+ "folder": "skills/gtars",
+ "content_sha256": "bce87dce2ccc7c5b158248daad8c0db6eb4b0254f38c35886a739d584e33cf06",
+ "files": 18,
+ "code_files": 8,
+ "code_lines": 2183,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.bedbase.org": [
+   "SKILL.md:251",
+   "references/refget.md:308"
+  ],
+  "crates.io": [
+   "SKILL.md:29",
+   "SKILL.md:30",
+   "SKILL.md:33",
+   "references/cli.md:363",
+   "references/refget.md:374"
+  ],
+  "docs.bedbase.org": [
+   "references/cli.md:368",
+   "references/cli.md:369",
+   "references/coverage.md:220",
+   "references/overlap.md:225",
+   "references/python-api.md:288"
+  ],
+  "docs.rs": [
+   "references/overlap.md:119"
+  ],
+  "ga4gh.github.io": [
+   "references/refget.md:380",
+   "references/refget.md:381"
+  ],
+  "genome.ucsc.edu": [
+   "references/coverage.md:224",
+   "references/coverage.md:225"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:37",
+   "SKILL.md:183",
+   "references/cli.md:364"
+  ],
+  "pypi.org": [
+   "SKILL.md:26",
+   "references/python-api.md:283"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "package install (check pinning): uv pip install --dry-run --python .venv-gtars/bin/python \"gtars==0.10.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 65,
+   "detail": "package install (check pinning): uv pip install --python .venv-gtars/bin/python \"gtars==0.10.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 73,
+   "detail": "package install (check pinning): cargo install gtars-cli --version 0.10.0 --locked",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli.md",
+   "line": 14,
+   "detail": "package install (check pinning): cargo install gtars-cli --version 0.10.0 --locked",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cli.md",
+   "line": 32,
+   "detail": "package install (check pinning): cargo install gtars-cli --version 0.10.0 --locked \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 910,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14950,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli.md",
+   "bytes": 12651,
+   "kind": "text"
+  },
+  {
+   "file": "references/coverage.md",
+   "bytes": 8102,
+   "kind": "text"
+  },
+  {
+   "file": "references/overlap.md",
+   "bytes": 8115,
+   "kind": "text"
+  },
+  {
+   "file": "references/python-api.md",
+   "bytes": 10533,
+   "kind": "text"
+  },
+  {
+   "file": "references/refget.md",
+   "bytes": 14921,
+   "kind": "text"
+  },
+  {
+   "file": "references/tokenizers.md",
+   "bytes": 9210,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 58,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 16170,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/artifact_inspector.py",
+   "bytes": 11177,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/bed_validator.py",
+   "bytes": 5615,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/coverage_preflight.py",
+   "bytes": 8744,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/execution_plan.py",
+   "bytes": 13411,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/refget_digest_plan.py",
+   "bytes": 11236,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tokenizer_manifest.py",
+   "bytes": 8798,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2106,
+   "kind": "text"
+  }
+ ]
+}

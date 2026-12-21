@@ -1,7 +1,7 @@
 {
   "id": "signature-request",
   "name": "Signature Request",
-  "description": "Prepare and route a document for e-signature \u2014 run a pre-signature checklist, configure signing order, and send for execution. Use when a contract is finalized and ready to sign, when verifying entity names, exhibits, and signature blocks before sending, or when setting up an envelope with sequential or parallel signers.",
+  "description": "Prepare and route a document for e-signature — run a pre-signature checklist, configure signing order, and send for execution. Use when a contract is finalized and ready to sign, when verifying entity names, exhibits, and signature blocks before sending, or when setting up an envelope with sequential or parallel signers.",
   "categories": {
     "primary": "legal/contracts",
     "also": [
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/signature-request/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/signature-request/2026-12-14-checklist.md",
     "approved": "2026-12-14",

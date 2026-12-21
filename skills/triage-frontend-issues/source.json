@@ -45,31 +45,35 @@
     "verified-creator"
   ],
   "content_sha256": "63690e4b2a5bfcfbb6aa7f969bffa524b182fa37ca8f4d6da35d75481d27722d",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "sentry.io"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "archive or update Sentry issues via MCP (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/triage-frontend-issues/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/triage-frontend-issues/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

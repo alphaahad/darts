@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\childhood",
+ "content_sha256": "1a80edc9cde7dab074a99c056f48d0bc220cf449c83e830fc6cb829f527d3dd4",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11358,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7510,
+   "kind": "text"
+  }
+ ]
+}

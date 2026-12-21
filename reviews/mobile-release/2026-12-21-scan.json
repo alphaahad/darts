@@ -1,0 +1,77 @@
+{
+ "folder": "skills/mobile-release",
+ "content_sha256": "6569b6609e62f92a3e0bb4f002dc2933d3ba13c3a982814cc6f90bac3b1b151a",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 979,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "schemas.android.com": [
+   "scripts/android_release_check.py:46",
+   "scripts/android_release_check.py:94"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5856,
+   "kind": "text"
+  },
+  {
+   "file": "assets/release_checklist.md",
+   "bytes": 1021,
+   "kind": "text"
+  },
+  {
+   "file": "assets/rollout.example.csv",
+   "bytes": 168,
+   "kind": "text"
+  },
+  {
+   "file": "references/ios_submission_rules.md",
+   "bytes": 4379,
+   "kind": "text"
+  },
+  {
+   "file": "references/play_release_rules.md",
+   "bytes": 3488,
+   "kind": "text"
+  },
+  {
+   "file": "references/staged_rollout_gates.md",
+   "bytes": 3951,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/android_release_check.py",
+   "bytes": 18924,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ios_privacy_manifest_check.py",
+   "bytes": 19248,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rollout_gate.py",
+   "bytes": 13023,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2005,
+   "kind": "text"
+  }
+ ]
+}

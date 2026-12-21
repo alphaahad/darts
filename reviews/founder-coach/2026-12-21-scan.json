@@ -1,0 +1,43 @@
+{
+ "folder": "skills/founder-coach",
+ "content_sha256": "d44cccdfdac8b0ea03b284afe986be815c158d2a5d70bacca0f5139e805f9f90",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14119,
+   "kind": "text"
+  },
+  {
+   "file": "references/founder-toolkit.md",
+   "bytes": 9702,
+   "kind": "text"
+  },
+  {
+   "file": "references/leadership-growth.md",
+   "bytes": 8844,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1879,
+   "kind": "text"
+  }
+ ]
+}

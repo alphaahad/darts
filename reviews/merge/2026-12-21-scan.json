@@ -1,0 +1,33 @@
+{
+ "folder": "skills/merge",
+ "content_sha256": "e15c096ee7674a1abd5da820db873a4721528ba7c97f9a627d24f4f35955562b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2393,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1763,
+   "kind": "text"
+  }
+ ]
+}

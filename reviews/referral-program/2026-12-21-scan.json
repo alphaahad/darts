@@ -1,0 +1,48 @@
+{
+ "folder": "skills/referral-program",
+ "content_sha256": "24670e1f419495236e5fe4f0986a9f2afd67226255bb268a215388314f8b7d3a",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 420,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13913,
+   "kind": "text"
+  },
+  {
+   "file": "references/measurement-framework.md",
+   "bytes": 8213,
+   "kind": "text"
+  },
+  {
+   "file": "references/program-mechanics.md",
+   "bytes": 9520,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/referral_roi_calculator.py",
+   "bytes": 17586,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1908,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "folder": "skills/passive-deal-screener",
+ "content_sha256": "93d7af780aae4411bd00ec4f693d2f52bb9d1874edb44fa0a3f0e67921b1da83",
+ "files": 23,
+ "code_files": 2,
+ "code_lines": 871,
+ "suggested_min_class": "C",
+ "domains": {
+  "fred.stlouisfed.org": [
+   "references/data/README.md:21",
+   "references/data/fred-10yr-snapshot.md:7"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10119,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 20241,
+   "kind": "text"
+  },
+  {
+   "file": "examples/README.md",
+   "bytes": 1521,
+   "kind": "text"
+  },
+  {
+   "file": "examples/equity-syndication/input.md",
+   "bytes": 748,
+   "kind": "text"
+  },
+  {
+   "file": "examples/equity-syndication/output.md",
+   "bytes": 25861,
+   "kind": "text"
+  },
+  {
+   "file": "examples/hard-money-fund/input.md",
+   "bytes": 621,
+   "kind": "text"
+  },
+  {
+   "file": "examples/hard-money-fund/output.md",
+   "bytes": 16550,
+   "kind": "text"
+  },
+  {
+   "file": "examples/private-credit-fund/input.md",
+   "bytes": 689,
+   "kind": "text"
+  },
+  {
+   "file": "examples/private-credit-fund/output.md",
+   "bytes": 17594,
+   "kind": "text"
+  },
+  {
+   "file": "references/01-asset-class-norms.md",
+   "bytes": 13323,
+   "kind": "text"
+  },
+  {
+   "file": "references/02-fee-stack-library.md",
+   "bytes": 17611,
+   "kind": "text"
+  },
+  {
+   "file": "references/03-red-flag-library.md",
+   "bytes": 18881,
+   "kind": "text"
+  },
+  {
+   "file": "references/04-question-bank.md",
+   "bytes": 17076,
+   "kind": "text"
+  },
+  {
+   "file": "references/05-benchmark-returns.md",
+   "bytes": 16077,
+   "kind": "text"
+  },
+  {
+   "file": "references/data/README.md",
+   "bytes": 3340,
+   "kind": "text"
+  },
+  {
+   "file": "references/data/etf-comparators-snapshot.md",
+   "bytes": 7562,
+   "kind": "text"
+  },
+  {
+   "file": "references/data/fred-10yr-snapshot.md",
+   "bytes": 2711,
+   "kind": "text"
+  },
+  {
+   "file": "references/data/ncreif-npi-snapshot.md",
+   "bytes": 3256,
+   "kind": "text"
+  },
+  {
+   "file": "references/data/preqin-vintage-note.md",
+   "bytes": 3526,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/benchmark_comparator.py",
+   "bytes": 20925,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fee_drag_calculator.py",
+   "bytes": 19358,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1946,
+   "kind": "text"
+  }
+ ]
+}

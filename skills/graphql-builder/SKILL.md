@@ -5,9 +5,10 @@ description: Design and implement GraphQL schemas — types, queries, mutations,
 category: Development
 platforms: [claude-code, api]
 version: 1.0.0
-author: Claude Code
 tags: [graphql-builder]
 ---
+
+*Modified by Darts, 2026-12-21: removed the `author: Claude Code` frontmatter line and the collection footer.*
 
 # GraphQL Builder
 
@@ -61,7 +62,3 @@ Required: graphql, apollo, hasura
 ## Platforms
 
 Available on: claude-code, api
-
----
-
-*Part of the [claude-skills](https://github.com/inbharatai/claude-skills) collection — 183+ skills for Claude.*

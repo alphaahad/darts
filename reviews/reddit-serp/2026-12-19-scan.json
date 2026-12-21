@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\reddit-serp",
+ "content_sha256": "ad07d37d160beff1ca0cac5b91368e2d8f02998e328fe1680c05a58062886e46",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "aiseotracker.com": [
+   "SKILL.md:37",
+   "SKILL.md:169",
+   "SKILL.md:169"
+  ],
+  "il.ly": [
+   "SKILL.md:6"
+  ],
+  "www.reddit.com": [
+   "SKILL.md:57",
+   "SKILL.md:142"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9819,
+   "kind": "text"
+  }
+ ]
+}

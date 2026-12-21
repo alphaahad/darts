@@ -1,0 +1,33 @@
+{
+ "folder": "skills/coverage",
+ "content_sha256": "58bc6e04b27b86954d532ade2362dc877f9b4f16dd74b7da226cacef7f4b60ea",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2796,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1858,
+   "kind": "text"
+  }
+ ]
+}

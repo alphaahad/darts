@@ -1,0 +1,57 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\golang-naming",
+ "content_sha256": "c57b635959a4cf288a04b4cb7175ac4d761c79c96c29f0b81546689b380aea0c",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:12"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12548,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 28703,
+   "kind": "text"
+  },
+  {
+   "file": "references/functions-methods.md",
+   "bytes": 4318,
+   "kind": "text"
+  },
+  {
+   "file": "references/identifiers.md",
+   "bytes": 5577,
+   "kind": "text"
+  },
+  {
+   "file": "references/packages-files.md",
+   "bytes": 3049,
+   "kind": "text"
+  },
+  {
+   "file": "references/testing.md",
+   "bytes": 1263,
+   "kind": "text"
+  },
+  {
+   "file": "references/types-errors.md",
+   "bytes": 4656,
+   "kind": "text"
+  }
+ ]
+}

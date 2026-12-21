@@ -5,6 +5,8 @@ disable-model-invocation: true
 triggers: [user, model]
 ---
 
+*Modified by Darts, 2026-12-21: step 1 now copies env/secret files only with the user's confirmation.*
+
 # Git Worktrees for Parallel Agents
 
 ## In Cloudroom (`$ROOM_THREAD_ID` is set)
@@ -61,7 +63,7 @@ In Cursor, use the Agents Window or `/worktree <task>`. `/apply-worktree` applie
 
 A fresh worktree contains tracked files only. Bootstrap it before task work:
 
-1. **Env/secret files** — copy `.env`, `.env.local`, and similar files from the primary checkout. Never symlink them: edits would change the originals.
+1. **Env/secret files** - with the user's confirmation, copy `.env`, `.env.local`, and similar files from the primary checkout. Never symlink them: edits would change the originals.
 2. **Dependencies** — install locally (`npm ci`, `pnpm install`, `uv sync`, `bundle install`). Never symlink `node_modules` from the primary checkout: bundlers such as Next.js/Turbopack reject paths outside the worktree. If it is a symlink, remove it with `rm -f node_modules` and install normally.
 3. **Databases and services** — choose shared or per-worktree state. For shared services, pin their identity to avoid duplicate instances and port conflicts. For shared Docker Compose services, pin the project name, for example with a top-level `name:`; otherwise each worktree's folder name creates a separate project. Copy or re-seed per-worktree state such as SQLite files.
 4. **Ports** — run dev/test servers and debuggers one at a time, or configure separate ports per worktree.

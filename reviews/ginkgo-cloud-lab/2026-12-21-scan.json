@@ -1,0 +1,142 @@
+{
+ "folder": "skills/ginkgo-cloud-lab",
+ "content_sha256": "1c4ea2fe7ea767a1991c1331b86e45f7893a0e31256f64455cbdc57f86331aa1",
+ "files": 22,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cloud.ginkgo.bio": [
+   "SKILL.md:18",
+   "SKILL.md:101",
+   "SKILL.md:108",
+   "SKILL.md:114",
+   "SKILL.md:118"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "www.ginkgo.bio": [
+   "SKILL.md:118",
+   "SKILL.md:124",
+   "SKILL.md:137"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1029,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11442,
+   "kind": "text"
+  },
+  {
+   "file": "references/cell-free-protein-expression-hibit.md",
+   "bytes": 2554,
+   "kind": "text"
+  },
+  {
+   "file": "references/cell-free-protein-expression-optimization.md",
+   "bytes": 3107,
+   "kind": "text"
+  },
+  {
+   "file": "references/cell-free-protein-expression-validation.md",
+   "bytes": 2398,
+   "kind": "text"
+  },
+  {
+   "file": "references/cfps-expression-purification-quantification.md",
+   "bytes": 2958,
+   "kind": "text"
+  },
+  {
+   "file": "references/cfps-strep-purification-thermal-shift.md",
+   "bytes": 3149,
+   "kind": "text"
+  },
+  {
+   "file": "references/cfps-strep-tag-purification-a280.md",
+   "bytes": 2515,
+   "kind": "text"
+  },
+  {
+   "file": "references/echo-ms-cfps-detection.md",
+   "bytes": 2299,
+   "kind": "text"
+  },
+  {
+   "file": "references/echo-ms-method-onboarding.md",
+   "bytes": 2882,
+   "kind": "text"
+  },
+  {
+   "file": "references/ecoli-expression-purification-quantification.md",
+   "bytes": 2730,
+   "kind": "text"
+  },
+  {
+   "file": "references/ecoli-minibinder-expression-histag-a280.md",
+   "bytes": 2841,
+   "kind": "text"
+  },
+  {
+   "file": "references/ecoli-protein-expression-hibit.md",
+   "bytes": 2476,
+   "kind": "text"
+  },
+  {
+   "file": "references/ecoli-protein-expression-histag-a280.md",
+   "bytes": 2466,
+   "kind": "text"
+  },
+  {
+   "file": "references/fluorescent-pixel-art-generation.md",
+   "bytes": 3381,
+   "kind": "text"
+  },
+  {
+   "file": "references/ivt-rna-synthesis-qpcr.md",
+   "bytes": 2904,
+   "kind": "text"
+  },
+  {
+   "file": "references/minibinder-strep-tag-a280.md",
+   "bytes": 2277,
+   "kind": "text"
+  },
+  {
+   "file": "references/pichia-protein-expression-labchip.md",
+   "bytes": 2535,
+   "kind": "text"
+  },
+  {
+   "file": "references/plate-reader-assay-onboarding.md",
+   "bytes": 1405,
+   "kind": "text"
+  },
+  {
+   "file": "references/spr-target-onboarding.md",
+   "bytes": 2950,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2437,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "folder": "skills/acoustical-engineer",
+ "content_sha256": "bdbcf897fda99bb46a3380c6aafb2e5f0cc0aa40a598a52c543641ad37b3b0f9",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13884,
+   "kind": "text"
+  },
+  {
+   "file": "references/artifacts.md",
+   "bytes": 5911,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 6465,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 8618,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2160,
+   "kind": "text"
+  }
+ ]
+}

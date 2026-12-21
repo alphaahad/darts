@@ -1,0 +1,103 @@
+{
+ "folder": "skills/litreview",
+ "content_sha256": "24913341ecd71d4f787ae3f6bfa026f5ffe0b62a98bfd96bf2ef3eeafdcebd4d",
+ "files": 11,
+ "code_files": 4,
+ "code_lines": 895,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.openalex.org": [
+   "SKILL.md:40",
+   "scripts/free_search.py:11",
+   "scripts/free_search.py:33"
+  ],
+  "consensus.app": [
+   "scripts/cross_search_aggregator.py:61",
+   "scripts/cross_search_aggregator.py:62",
+   "scripts/cross_search_aggregator.py:63",
+   "scripts/cross_search_aggregator.py:70",
+   "scripts/cross_search_aggregator.py:71"
+  ],
+  "en.wikipedia.org": [
+   "references/framework_selection.md:162"
+  ],
+  "eutils.ncbi.nlm.nih.gov": [
+   "SKILL.md:31",
+   "SKILL.md:33",
+   "scripts/free_search.py:8",
+   "scripts/free_search.py:31",
+   "scripts/free_search.py:32"
+  ],
+  "github.com": [
+   "scripts/free_search.py:37",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "SKILL.md:36",
+   "references/docx_8_sections.md:49",
+   "references/docx_8_sections.md:215",
+   "scripts/citation_tracker.py:31",
+   "scripts/free_search.py:89"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 421,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17986,
+   "kind": "text"
+  },
+  {
+   "file": "references/docx_8_sections.md",
+   "bytes": 12459,
+   "kind": "text"
+  },
+  {
+   "file": "references/framework_selection.md",
+   "bytes": 9409,
+   "kind": "text"
+  },
+  {
+   "file": "references/search_budget_allocation.md",
+   "bytes": 10516,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 11238,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cross_search_aggregator.py",
+   "bytes": 10149,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/framework_recommender.py",
+   "bytes": 9403,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/free_search.py",
+   "bytes": 7286,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2041,
+   "kind": "text"
+  }
+ ]
+}

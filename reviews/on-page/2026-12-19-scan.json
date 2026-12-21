@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\on-page",
+ "content_sha256": "ddb2d23c1cbed5289bc305739c57ed8d686f5469bdf61ec19896670d136b5f4e",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "il.ly": [
+   "SKILL.md:7"
+  ],
+  "linkdr.com": [
+   "SKILL.md:49"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6739,
+   "kind": "text"
+  }
+ ]
+}

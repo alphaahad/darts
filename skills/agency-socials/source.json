@@ -1,0 +1,78 @@
+{
+  "id": "agency-socials",
+  "name": "AGENCY Community Social Assets",
+  "description": "Generates covers and social assets (lu.ma event covers, YouTube thumbnails, Telegram images) for AGENCY Community events from a fixed design system: colours, Geist/JetBrains Mono/EB Garamond type, framed grid layout and desaturated speaker photos, rendered from HTML to PNG with a Playwright script.",
+  "categories": {
+    "primary": "design/graphic",
+    "also": [
+      "marketing/social",
+      "public/community"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/glebis/claude-skills",
+    "path": "agency-socials",
+    "commit": "6445d5845e6e15394cf9e37a9568555b0ebe9f74",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Gleb Kalinin",
+      "url": "https://github.com/glebis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-2026 Gleb Kalinin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ea2e22be4a925fe6c64dee92adef7f5b9ea66494d4f93c3fc38f0d57a8d7872a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "node",
+      "osascript"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": [
+        "~/Desktop"
+      ]
+    },
+    "network": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "cdn.jsdelivr.net"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/agency-socials/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/agency-socials/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

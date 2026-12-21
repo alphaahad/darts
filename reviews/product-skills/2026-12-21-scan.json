@@ -1,0 +1,128 @@
+{
+ "folder": "skills/product-skills",
+ "content_sha256": "4528b942b92a04b5c2633e1c5465676c928444bfccc4bbe3ffd58d95eab0d44c",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 552,
+ "suggested_min_class": "C",
+ "domains": {
+  "amplitude.com": [
+   "references/product_operating_model.md:58"
+  ],
+  "arxiv.org": [
+   "references/ai_product_evals.md:61"
+  ],
+  "framework.scaledagile.com": [
+   "references/product_operating_model.md:63"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "jchyip.medium.com": [
+   "references/product_operating_model.md:67"
+  ],
+  "jobstobedone.org": [
+   "references/continuous_discovery_canon.md:65"
+  ],
+  "openviewpartners.com": [
+   "references/product_operating_model.md:61"
+  ],
+  "posthog.com": [
+   "references/product_operating_model.md:69"
+  ],
+  "productled.com": [
+   "references/product_operating_model.md:60"
+  ],
+  "www.anthropic.com": [
+   "references/ai_product_evals.md:63"
+  ],
+  "www.braintrust.dev": [
+   "references/ai_product_evals.md:58"
+  ],
+  "www.lennysnewsletter.com": [
+   "references/ai_product_evals.md:57"
+  ],
+  "www.news.aakashg.com": [
+   "references/ai_product_evals.md:59"
+  ],
+  "www.nngroup.com": [
+   "references/continuous_discovery_canon.md:68"
+  ],
+  "www.producttalk.org": [
+   "references/continuous_discovery_canon.md:62",
+   "references/continuous_discovery_canon.md:71"
+  ],
+  "www.svpg.com": [
+   "references/product_operating_model.md:56"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 169,
+   "detail": "dynamic eval/exec: - ❌ Ship an AI feature whose PRD has no eval (golden set + rubric)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10010,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_discovery_log.json",
+   "bytes": 985,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_ost.json",
+   "bytes": 1010,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai_product_evals.md",
+   "bytes": 3778,
+   "kind": "text"
+  },
+  {
+   "file": "references/continuous_discovery_canon.md",
+   "bytes": 4057,
+   "kind": "text"
+  },
+  {
+   "file": "references/product_operating_model.md",
+   "bytes": 4025,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/discovery_cadence_tracker.py",
+   "bytes": 8159,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ost_linter.py",
+   "bytes": 7428,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/product_goal_router.py",
+   "bytes": 8950,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1906,
+   "kind": "text"
+  }
+ ]
+}

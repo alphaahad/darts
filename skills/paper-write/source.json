@@ -1,0 +1,74 @@
+{
+  "id": "paper-write",
+  "name": "Paper Write",
+  "description": "Drafts an ML or IEEE conference paper in LaTeX section by section from a paper plan and narrative report: venue templates, math macros, figures, verified BibTeX from DBLP or CrossRef, a five-pass writing quality check, a cross-model review through a local claude-review MCP bridge, and final compile checks.",
+  "categories": {
+    "primary": "education/researchers",
+    "also": [
+      "media/technical-writing"
+    ],
+    "audience": [
+      "specialist",
+      "students"
+    ],
+    "level": "advanced",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wanshuiyin/auto-claude-code-research-in-sleep",
+    "path": "skills/skills-codex-claude-review/paper-write",
+    "commit": "cc50a8d9471dc39dbda1c6487ffcb65deeda3e96",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Yang Ruofeng",
+      "url": "https://github.com/wanshuiyin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 wanshuiyin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "48777d0f6570bfc9a3eb3473105a6b86777c35f55a71baa2864407fd4aaac7b9",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "dblp.org",
+      "doi.org"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "delete stale section files in paper/ (after backup and user confirmation)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/paper-write/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/paper-write/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

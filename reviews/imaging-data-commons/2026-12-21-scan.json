@@ -1,0 +1,282 @@
+{
+ "folder": "skills/imaging-data-commons",
+ "content_sha256": "f1a2af7fc21976b61c3cf6220fb7a52745e516a123df5d6c5dfae31c32c5495b",
+ "files": 18,
+ "code_files": 1,
+ "code_lines": 138,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.github.com": [
+   "scripts/check_version.py:124"
+  ],
+  "api.imaging.datacommons.cancer.gov": [
+   "SKILL.md:72",
+   "SKILL.md:93",
+   "SKILL.md:220",
+   "SKILL.md:226",
+   "references/licensing_and_citation.md:110"
+  ],
+  "boto3.amazonaws.com": [
+   "references/cloud_storage_guide.md:335"
+  ],
+  "cloud.google.com": [
+   "references/bigquery_guide.md:712",
+   "references/cloud_storage_guide.md:338",
+   "references/cloud_storage_guide.md:339",
+   "references/cloud_storage_guide.md:340"
+  ],
+  "code.claude.com": [
+   "references/mcp_guide.md:164",
+   "references/mcp_guide.md:165"
+  ],
+  "datastudio.google.com": [
+   "references/clinical_data_guide.md:326"
+  ],
+  "dicom.nema.org": [
+   "references/bigquery_guide.md:666",
+   "references/bigquery_guide.md:667",
+   "references/index_tables_guide.md:166"
+  ],
+  "dicomweb-client.readthedocs.io": [
+   "references/dicomweb_guide.md:422"
+  ],
+  "discourse.canceridc.dev": [
+   "SKILL.md:500"
+  ],
+  "docs.aws.amazon.com": [
+   "references/cloud_storage_guide.md:334"
+  ],
+  "docs.cloud.google.com": [
+   "references/bigquery_guide.md:13",
+   "references/bigquery_guide.md:731",
+   "references/bigquery_guide.md:883",
+   "references/bigquery_guide.md:884",
+   "references/dicomweb_guide.md:41"
+  ],
+  "docs.gdc.cancer.gov": [
+   "references/digital_pathology_guide.md:102"
+  ],
+  "doi.org": [
+   "SKILL.md:502",
+   "references/licensing_and_citation.md:208"
+  ],
+  "gdc.cancer.gov": [
+   "references/digital_pathology_guide.md:102"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:16",
+   "SKILL.md:48",
+   "SKILL.md:210"
+  ],
+  "healthcare.googleapis.com": [
+   "references/dicomweb_guide.md:36"
+  ],
+  "highdicom.readthedocs.io": [
+   "references/digital_pathology_guide.md:285"
+  ],
+  "idc-index.readthedocs.io": [
+   "SKILL.md:501",
+   "references/cli_guide.md:297",
+   "references/clinical_data_guide.md:327",
+   "references/index_tables_guide.md:7",
+   "references/index_tables_guide.md:202"
+  ],
+  "idc-open-metadata.s3.amazonaws.com": [
+   "references/parquet_access_guide.md:214"
+  ],
+  "learn.canceridc.dev": [
+   "SKILL.md:499",
+   "references/clinical_data_guide.md:325",
+   "references/cloud_storage_guide.md:326",
+   "references/cloud_storage_guide.md:327",
+   "references/cloud_storage_guide.md:328"
+  ],
+  "modelcontextprotocol.io": [
+   "references/mcp_guide.md:3"
+  ],
+  "portal.imaging.datacommons.cancer.gov": [
+   "SKILL.md:213",
+   "SKILL.md:498",
+   "references/cli_guide.md:298",
+   "references/licensing_and_citation.md:232",
+   "references/parquet_access_guide.md:226"
+  ],
+  "proxy.imaging.datacommons.cancer.gov": [
+   "references/dicomweb_guide.md:22",
+   "references/dicomweb_guide.md:199",
+   "references/dicomweb_guide.md:221",
+   "references/dicomweb_guide.md:246",
+   "references/dicomweb_guide.md:271"
+  ],
+  "pydicom.github.io": [
+   "SKILL.md:491"
+  ],
+  "pypi.org": [
+   "scripts/check_version.py:119"
+  ],
+  "qupath.github.io": [
+   "references/digital_pathology_guide.md:401"
+  ],
+  "registry.opendata.aws": [
+   "references/cloud_storage_guide.md:332"
+  ],
+  "storage.googleapis.com": [
+   "references/parquet_access_guide.md:24",
+   "references/parquet_access_guide.md:65",
+   "references/parquet_access_guide.md:96",
+   "references/parquet_access_guide.md:147",
+   "references/parquet_access_guide.md:193"
+  ],
+  "viewer.imaging.datacommons.cancer.gov": [
+   "references/bigquery_guide.md:656"
+  ],
+  "web.archive.org": [
+   "references/bigquery_guide.md:670"
+  ],
+  "www.dicomstandard.org": [
+   "references/dicomweb_guide.md:421"
+  ],
+  "www.gehealthcare.com": [
+   "references/bigquery_guide.md:661"
+  ],
+  "www.googleapis.com": [
+   "references/dicomweb_guide.md:354"
+  ],
+  "www.kaggle.com": [
+   "references/bigquery_guide.md:885"
+  ],
+  "www.siemens-healthineers.com": [
+   "references/bigquery_guide.md:662",
+   "references/bigquery_guide.md:663"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp_guide.md",
+   "line": 181,
+   "detail": "agent configuration: configuration (`~/.claude.json`, `.mcp.json`). It reports \"No MCP servers configured\" for a",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/check_version.py",
+   "line": 65,
+   "detail": "package install (check pinning): `--python` for the same reason — otherwise `uv pip install` targets the active",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/check_version.py",
+   "line": 75,
+   "detail": "package install (check pinning): commands = [f\"{interpreter} -m pip install {flag}{requirement}\"]",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/check_version.py",
+   "line": 77,
+   "detail": "package install (check pinning): commands.insert(0, f\"uv pip install --python {interpreter} {flag}{requirement}\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 967,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 32424,
+   "kind": "text"
+  },
+  {
+   "file": "references/bigquery_guide.md",
+   "bytes": 37183,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli_guide.md",
+   "bytes": 9835,
+   "kind": "text"
+  },
+  {
+   "file": "references/clinical_data_guide.md",
+   "bytes": 12745,
+   "kind": "text"
+  },
+  {
+   "file": "references/cloud_storage_guide.md",
+   "bytes": 14929,
+   "kind": "text"
+  },
+  {
+   "file": "references/dicomweb_guide.md",
+   "bytes": 16930,
+   "kind": "text"
+  },
+  {
+   "file": "references/digital_pathology_guide.md",
+   "bytes": 16069,
+   "kind": "text"
+  },
+  {
+   "file": "references/index_tables_guide.md",
+   "bytes": 12587,
+   "kind": "text"
+  },
+  {
+   "file": "references/licensing_and_citation.md",
+   "bytes": 10503,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp_guide.md",
+   "bytes": 9823,
+   "kind": "text"
+  },
+  {
+   "file": "references/parquet_access_guide.md",
+   "bytes": 10253,
+   "kind": "text"
+  },
+  {
+   "file": "references/rest_api_guide.md",
+   "bytes": 34772,
+   "kind": "text"
+  },
+  {
+   "file": "references/sql_patterns.md",
+   "bytes": 17766,
+   "kind": "text"
+  },
+  {
+   "file": "references/use_cases.md",
+   "bytes": 8997,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_version.py",
+   "bytes": 5818,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2587,
+   "kind": "text"
+  }
+ ]
+}

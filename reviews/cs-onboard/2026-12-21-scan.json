@@ -1,0 +1,57 @@
+{
+ "folder": "skills/cs-onboard",
+ "content_sha256": "f1db0bd9a46dfbb82b7b4873fa4c776c71c7ca09496e19846de6d453f61c5c23",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 110,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced ~/.claude/ home-dir paths with project-local .skilling/ paths (R13/R",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 217,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4873,
+   "kind": "text"
+  },
+  {
+   "file": "references/interview-guide.md",
+   "bytes": 7920,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1932,
+   "kind": "text"
+  },
+  {
+   "file": "templates/company-context-template.md",
+   "bytes": 3244,
+   "kind": "text"
+  }
+ ]
+}

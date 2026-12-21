@@ -1,0 +1,89 @@
+{
+  "id": "saudi-pay",
+  "name": "Saudi Payment Gateways",
+  "description": "Arabic guide to integrating Saudi payment gateways (Moyasar, Tap, HyperPay, PayTabs, Tabby, Tamara and STC Pay via partners) with test-mode curl examples for creating and checking payments. Each request that creates a payment needs the user's explicit approval and test keys only.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moshe-ship/hurmoz",
+    "path": "saudi-pay",
+    "commit": "e053ba8a324984b326710769151d4ae155e40041",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Musa",
+      "url": "https://github.com/moshe-ship",
+      "role": "author"
+    },
+    {
+      "name": "Mousa Abu Mazin",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Musa the Carpenter",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ebe389a0ad598c45047d20c420835a36308ea5181f733dd3e0150d3c1f650f17",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "api.moyasar.com",
+      "api.tap.company",
+      "eu-test.oppwa.com",
+      "secure.paytabs.sa",
+      "api.tabby.sa",
+      "api.tamara.co"
+    ],
+    "credentials": [
+      "MOYASAR_API_KEY",
+      "TAP_SECRET_KEY",
+      "HYPERPAY_TOKEN",
+      "PAYTABS_SERVER_KEY",
+      "TABBY_API_KEY",
+      "TAMARA_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "create a payment, charge or checkout session on a gateway (test keys only; explicit user approval of each request)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/saudi-pay/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/saudi-pay/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

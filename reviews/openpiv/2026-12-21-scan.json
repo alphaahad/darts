@@ -1,0 +1,95 @@
+{
+ "folder": "skills/openpiv",
+ "content_sha256": "8d2e8557e66f5424653aebf9a3dcebf486b87c7f5a8130a8a23c94f2fa679f75",
+ "files": 9,
+ "code_files": 4,
+ "code_lines": 500,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "references/advanced_algorithms.md:271",
+   "references/advanced_algorithms.md:273",
+   "references/advanced_algorithms.md:274"
+  ],
+  "openpiv.readthedocs.io": [
+   "SKILL.md:356",
+   "references/advanced_algorithms.md:272"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | `SKILL.md` | Removed unpinned `uv pip install openpiv` examples in favor of pinned `openpiv==0.26.1` and added m",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 5,
+   "detail": "package install (check pinning): compatibility: Requires Python 3.10+ with openpiv installed (uv pip install \"openpiv==0.26.1\"). numpy, scipy, scikit-image, and",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "package install (check pinning): uv pip install \"openpiv==0.26.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 928,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19802,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced_algorithms.md",
+   "bytes": 15479,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 30,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/analyze.py",
+   "bytes": 6421,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run_example.py",
+   "bytes": 2953,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/runner.py",
+   "bytes": 10574,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2235,
+   "kind": "text"
+  }
+ ]
+}

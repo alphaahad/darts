@@ -1,0 +1,46 @@
+{
+ "folder": "skills/medication-therapy-review",
+ "content_sha256": "a341cf1095b6386e66ddd55c857219ef840046b7b18f0bed5fbbac3a5a47a88f",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/worked-example.md:3",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1525,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7249,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-example.md",
+   "bytes": 5905,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "shopify-admin-promo-code-bulk-generator",
+  "name": "Shopify Promo Code Bulk Generator",
+  "description": "Bulk-creates unique Shopify discount codes for campaigns, giveaways or partner distributions - each code its own DiscountCodeBasic, single-use by default, with a shared prefix, value, usage limit and validity window - and writes a CSV of the codes. Dry-run by default; asks for explicit confirmation before creating codes.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "services/retail",
+      "sales/partnerships"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "create"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/marketing/shopify-admin-promo-code-bulk-generator",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "46a2c629e0ec331f79e2ab3d8c1828f477d44491c286420800ef845996e3c31a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "creates live discount codes in the store via discountCodeBasicCreate (dry-run by default; explicit user confirmation required before mutations)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-promo-code-bulk-generator/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-promo-code-bulk-generator/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/reader-advisory-conversation",
+ "content_sha256": "723d440830ed6cc3d93ac9d5595b0b65c39273f446ad9e83a137fe43c727c31b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9799,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1883,
+   "kind": "text"
+  }
+ ]
+}

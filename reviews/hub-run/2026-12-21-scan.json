@@ -1,0 +1,33 @@
+{
+ "folder": "skills/hub-run",
+ "content_sha256": "247aa06960cb0d232a12d5a42f3bb3ae07113f48e05b0df71d1ca4415ed38a97",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3854,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1795,
+   "kind": "text"
+  }
+ ]
+}

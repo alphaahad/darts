@@ -1,0 +1,42 @@
+{
+ "folder": "skills/self-eval",
+ "content_sha256": "5626861f3c2d0c9be33aa2a5bc605d2f34488de9d9e6211748bee1455b9ec255",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 123,
+   "detail": "dynamic eval/exec: |                        | Poor Exec (1) | Adequate Exec (2) | Strong Exec (3) |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8570,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1871,
+   "kind": "text"
+  }
+ ]
+}

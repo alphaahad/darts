@@ -1,0 +1,57 @@
+{
+ "folder": "skills/creating-mermaid-dbt-dag",
+ "content_sha256": "843ab7a811446ed4025120c31ad30dd38b2e988292e452ed222ba1d635645fe3",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4040,
+   "kind": "text"
+  },
+  {
+   "file": "references/parsing-code-directly.md",
+   "bytes": 3300,
+   "kind": "text"
+  },
+  {
+   "file": "references/using-get-lineage-dev.md",
+   "bytes": 1557,
+   "kind": "text"
+  },
+  {
+   "file": "references/using-get-lineage.md",
+   "bytes": 4208,
+   "kind": "text"
+  },
+  {
+   "file": "references/using-manifest-json.md",
+   "bytes": 2234,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2082,
+   "kind": "text"
+  }
+ ]
+}

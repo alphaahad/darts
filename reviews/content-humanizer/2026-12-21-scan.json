@@ -1,0 +1,48 @@
+{
+ "folder": "skills/content-humanizer",
+ "content_sha256": "9c2e4e22da8260e576f4f127c3add83fb275e57ab5aff028b79d19571eaba144",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 513,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14823,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-tells-checklist.md",
+   "bytes": 7668,
+   "kind": "text"
+  },
+  {
+   "file": "references/voice-techniques.md",
+   "bytes": 9092,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/humanizer_scorer.py",
+   "bytes": 18439,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1921,
+   "kind": "text"
+  }
+ ]
+}

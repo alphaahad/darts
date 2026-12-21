@@ -1,0 +1,28 @@
+{
+ "folder": "skills/scienceworld-object-selector",
+ "content_sha256": "3d316ec3abe328d534672e13c2a9e92942c9ba3b60de10163ff6f20930068aeb",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1063,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2974,
+   "kind": "text"
+  },
+  {
+   "file": "references/object_properties.md",
+   "bytes": 1526,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "folder": "skills/expo-mascot",
+ "content_sha256": "e4fd3cdc3a80a998d52ed93a84b804e40fd1556df5d1f2f520cdb07f128dd4b7",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "references/add-to-expo-screen.md:10"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "rive.app": [
+   "references/add-to-expo-screen.md:5",
+   "references/add-to-expo-screen.md:10",
+   "references/bind-rive-outfit.md:34",
+   "references/bind-rive-outfit.md:44",
+   "references/bind-rive-outfit.md:81"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/add-mascot-idle-motion.md",
+   "line": 24,
+   "detail": "recursive delete: trap 'rm -rf -- \"$capture_dir\"' EXIT",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4347,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 226,
+   "kind": "text"
+  },
+  {
+   "file": "references/add-mascot-idle-motion.md",
+   "bytes": 4474,
+   "kind": "text"
+  },
+  {
+   "file": "references/add-to-expo-screen.md",
+   "bytes": 1664,
+   "kind": "text"
+  },
+  {
+   "file": "references/bind-rive-outfit.md",
+   "bytes": 8468,
+   "kind": "text"
+  },
+  {
+   "file": "references/create-base-image.md",
+   "bytes": 1458,
+   "kind": "text"
+  },
+  {
+   "file": "references/create-outfit-image.md",
+   "bytes": 3332,
+   "kind": "text"
+  },
+  {
+   "file": "references/mascot-image-sheet.md",
+   "bytes": 1323,
+   "kind": "text"
+  },
+  {
+   "file": "references/set-up-rive-project.md",
+   "bytes": 5337,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1991,
+   "kind": "text"
+  }
+ ]
+}

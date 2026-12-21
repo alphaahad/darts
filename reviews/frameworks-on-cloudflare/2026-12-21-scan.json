@@ -1,0 +1,76 @@
+{
+ "folder": "skills/frameworks-on-cloudflare",
+ "content_sha256": "cf1b159413135e7a4d9a35976f6614d83d3fba14b8a505c45b94954e6b652e71",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:8",
+   "SKILL.md:18",
+   "SKILL.md:24",
+   "SKILL.md:25",
+   "SKILL.md:26"
+  ],
+  "docs.astro.build": [
+   "SKILL.md:28"
+  ],
+  "github.com": [
+   "SKILL.md:24",
+   "SKILL.md:25",
+   "SKILL.md:27",
+   "references/skill-feedback.md:27",
+   "source.json:23"
+  ],
+  "hono.dev": [
+   "SKILL.md:27"
+  ],
+  "nuxt.com": [
+   "SKILL.md:29"
+  ],
+  "svelte.dev": [
+   "SKILL.md:26",
+   "SKILL.md:26"
+  ],
+  "tanstack.com": [
+   "SKILL.md:24"
+  ],
+  "ui.nuxt.com": [
+   "SKILL.md:29"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 652,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6067,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2120,
+   "kind": "text"
+  }
+ ]
+}

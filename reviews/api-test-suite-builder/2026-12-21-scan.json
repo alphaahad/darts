@@ -1,0 +1,38 @@
+{
+ "folder": "skills/api-test-suite-builder",
+ "content_sha256": "79252ed26f5a845b41ca41e7acfcd5d4365e0babbd1d7b77498f5edbfaccc408",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6541,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-test-files.md",
+   "bytes": 17250,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1917,
+   "kind": "text"
+  }
+ ]
+}

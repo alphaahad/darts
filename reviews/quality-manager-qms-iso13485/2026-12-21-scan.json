@@ -1,0 +1,48 @@
+{
+ "folder": "skills/quality-manager-qms-iso13485",
+ "content_sha256": "043ca40ccc98eca1c34aa05abd9ed90292d864c22889b181a2ff48c5fd8b23b1",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 886,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17979,
+   "kind": "text"
+  },
+  {
+   "file": "references/iso13485-clause-requirements.md",
+   "bytes": 24418,
+   "kind": "text"
+  },
+  {
+   "file": "references/qms-process-templates.md",
+   "bytes": 20827,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/qms_audit_checklist.py",
+   "bytes": 31071,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "apple-reminders",
+  "name": "Apple Reminders (Minis)",
+  "description": "Manages native Apple Reminders on iPhone through the Minis on-device command: briefings, capture from text, meetings and photos, recurrence, location triggers, rescheduling, completion and explicit deletion, with strict read-back verification and honest limits.",
+  "categories": {
+    "primary": "everyday/organising",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "organise",
+      "plan"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/openminis/minisskills",
+    "path": "apple-reminders",
+    "commit": "a582ae4d07f719e93ccf21e7258645b72642415b",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "openminis",
+      "url": "https://github.com/openminis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 OpenMinis",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ea6053bfa9b1f1157efc47b7c5b5af0f4ca1c1dbd868f44ffe19edbe8672cf85",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "/var/minis/attachments"
+      ],
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "delete a reminder (only after the user explicitly chooses deletion; a deletion record is captured first, one item at a time)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/apple-reminders/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/apple-reminders/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

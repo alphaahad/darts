@@ -1,0 +1,63 @@
+{
+ "folder": "skills/cro-advisor",
+ "content_sha256": "cde16ca19e8a400402f50cd3a78283024973e2f136babff204e22e4bd272c549",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1333,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 194,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8826,
+   "kind": "text"
+  },
+  {
+   "file": "references/nrr_playbook.md",
+   "bytes": 15884,
+   "kind": "text"
+  },
+  {
+   "file": "references/pricing_strategy.md",
+   "bytes": 15651,
+   "kind": "text"
+  },
+  {
+   "file": "references/sales_playbook.md",
+   "bytes": 17306,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/churn_analyzer.py",
+   "bytes": 31010,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/revenue_forecast_model.py",
+   "bytes": 23427,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1923,
+   "kind": "text"
+  }
+ ]
+}

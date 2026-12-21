@@ -1,0 +1,96 @@
+{
+ "folder": "skills/pricing-strategist",
+ "content_sha256": "77c887f42c5576670bb3f9de2f01aec3405eb572900b375c63d1735706a77b29",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 830,
+ "suggested_min_class": "C",
+ "domains": {
+  "conjointly.com": [
+   "references/van_westendorp_methodology.md:97"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "openviewpartners.com": [
+   "references/packaging_anti_patterns.md:92"
+  ],
+  "tomtunguz.com": [
+   "references/packaging_anti_patterns.md:111",
+   "references/saas_pricing_canon.md:81"
+  ],
+  "www.bvp.com": [
+   "references/packaging_anti_patterns.md:97",
+   "references/saas_pricing_canon.md:95"
+  ],
+  "www.decisionanalyst.com": [
+   "references/van_westendorp_methodology.md:114"
+  ],
+  "www.forentrepreneurs.com": [
+   "references/saas_pricing_canon.md:77"
+  ],
+  "www.growthunhinged.com": [
+   "references/packaging_anti_patterns.md:102",
+   "references/saas_pricing_canon.md:108"
+  ],
+  "www.paddle.com": [
+   "references/packaging_anti_patterns.md:83",
+   "references/saas_pricing_canon.md:86"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9277,
+   "kind": "text"
+  },
+  {
+   "file": "assets/pricing_brief_template.md",
+   "bytes": 3512,
+   "kind": "text"
+  },
+  {
+   "file": "references/packaging_anti_patterns.md",
+   "bytes": 6279,
+   "kind": "text"
+  },
+  {
+   "file": "references/saas_pricing_canon.md",
+   "bytes": 5336,
+   "kind": "text"
+  },
+  {
+   "file": "references/van_westendorp_methodology.md",
+   "bytes": 6709,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/packaging_designer.py",
+   "bytes": 12238,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pricing_model_picker.py",
+   "bytes": 11699,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/wtp_analyzer.py",
+   "bytes": 10757,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1932,
+   "kind": "text"
+  }
+ ]
+}

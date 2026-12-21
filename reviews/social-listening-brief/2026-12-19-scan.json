@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\social-listening-brief",
+ "content_sha256": "72f774a928ac6cb8d5113340b1664fdb4f6eed322722ddf5c8e67408991eca0b",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:10"
+  ],
+  "scrapecreators.com": [
+   "SKILL.md:9",
+   "SKILL.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2583,
+   "kind": "text"
+  }
+ ]
+}

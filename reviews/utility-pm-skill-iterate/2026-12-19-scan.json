@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\utility-pm-skill-iterate",
+ "content_sha256": "acf520d624478de4464ca18f61328c4e6dde2c9887c852b819a2f9d749cb8fb2",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:183"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "HISTORY.md",
+   "bytes": 2806,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10712,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12818,
+   "kind": "text"
+  },
+  {
+   "file": "evals/trigger-fixtures.json",
+   "bytes": 5320,
+   "kind": "text"
+  },
+  {
+   "file": "references/EXAMPLE.md",
+   "bytes": 5877,
+   "kind": "text"
+  },
+  {
+   "file": "references/TEMPLATE.md",
+   "bytes": 836,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "folder": "skills/payroll-prep",
+ "content_sha256": "b28f2659fed87479696349d8cc59e8eab3baac000633a8adc0d88bb16155712d",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16429,
+   "kind": "text"
+  },
+  {
+   "file": "reference/anomaly_rules.md",
+   "bytes": 5312,
+   "kind": "text"
+  },
+  {
+   "file": "reference/books_sync.md",
+   "bytes": 3296,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 4852,
+   "kind": "text"
+  },
+  {
+   "file": "reference/run_sheet_format.md",
+   "bytes": 3268,
+   "kind": "text"
+  },
+  {
+   "file": "reference/timesheet_intake.md",
+   "bytes": 6422,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1817,
+   "kind": "text"
+  }
+ ]
+}

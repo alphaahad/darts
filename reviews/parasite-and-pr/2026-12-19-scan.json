@@ -1,0 +1,74 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\parasite-and-pr",
+ "content_sha256": "ee712633d90c564505dd111c91c95f1a3a759b72575c44b17f6988b3ca1c6b28",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "aiseotracker.com": [
+   "SKILL.md:84",
+   "SKILL.md:84"
+  ],
+  "blueprinthost.io": [
+   "SKILL.md:204"
+  ],
+  "cloudrun-enterprise.com": [
+   "SKILL.md:216"
+  ],
+  "deployfast.dev": [
+   "SKILL.md:26",
+   "SKILL.md:26",
+   "SKILL.md:58",
+   "SKILL.md:97",
+   "SKILL.md:99"
+  ],
+  "edgevm.io": [
+   "SKILL.md:210"
+  ],
+  "il.ly": [
+   "SKILL.md:6"
+  ],
+  "linkdr.com": [
+   "SKILL.md:85",
+   "SKILL.md:85"
+  ],
+  "stackcanvas.dev": [
+   "SKILL.md:198"
+  ],
+  "webhookguard.com": [
+   "SKILL.md:62"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 148,
+   "detail": "package install (check pinning): - **`pnpm install --frozen-lockfile` + build:** 21.1s vs. 12.8s",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 160,
+   "detail": "package install (check pinning): RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --frozen-lockfile",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16457,
+   "kind": "text"
+  }
+ ]
+}

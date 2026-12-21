@@ -1,0 +1,76 @@
+{
+  "id": "shopify-admin-order-hold-and-release",
+  "name": "Shopify Order Hold and Release",
+  "description": "Places or releases fulfilment holds on open Shopify orders in batch - by order IDs or a search filter, with a reason, optional notes and an optional expiry - previewing affected orders and asking for explicit confirmation before any change.",
+  "categories": {
+    "primary": "industry/logistics",
+    "also": [
+      "services/retail",
+      "business/operations"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "automate",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/fulfillment-ops/shopify-admin-order-hold-and-release",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "4e91df328634afbfe697559d1757ff95f822dcfec64fa2f3768694a4800a3af4",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "place or release fulfilment holds on live orders (only after the user explicitly confirms the previewed list)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-order-hold-and-release/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-order-hold-and-release/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,341 @@
+{
+ "folder": "skills/agent-harness",
+ "content_sha256": "0afde353f8b9453f8c3162132c6f300adf7cc07e85f0459ae7c6fc8d3d366e2d",
+ "files": 33,
+ "code_files": 3,
+ "code_lines": 934,
+ "suggested_min_class": "C",
+ "domains": {
+  "agents.md": [
+   "references/domain_harness_design.md:9"
+  ],
+  "arxiv.org": [
+   "references/verification_discipline.md:16",
+   "references/verification_discipline.md:33",
+   "references/verification_discipline.md:35"
+  ],
+  "claude.com": [
+   "references/agentic_loop_canon.md:18"
+  ],
+  "cognition.com": [
+   "references/agentic_loop_canon.md:44"
+  ],
+  "ghuntley.com": [
+   "references/agentic_loop_canon.md:37"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "json-schema.org": [
+   "assets/harness_manifest.schema.json:2"
+  ],
+  "langchain-ai.github.io": [
+   "references/domain_harness_design.md:23"
+  ],
+  "modelcontextprotocol.io": [
+   "references/domain_harness_design.md:19"
+  ],
+  "openai.github.io": [
+   "references/domain_harness_design.md:27"
+  ],
+  "sre.google": [
+   "references/verification_discipline.md:49"
+  ],
+  "www.anthropic.com": [
+   "references/agentic_loop_canon.md:10",
+   "references/agentic_loop_canon.md:24",
+   "references/agentic_loop_canon.md:30",
+   "references/agentic_loop_canon.md:50",
+   "references/domain_harness_design.md:15"
+  ],
+  "www.jasonwei.net": [
+   "references/verification_discipline.md:9"
+  ],
+  "www.swebench.com": [
+   "references/verification_discipline.md:21"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 59,
+   "detail": "agent configuration: skill that configures or inspects Claude Code itself: settings, hooks, CLAUDE.md and",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/claude-code.json",
+   "line": 77,
+   "detail": "agent configuration: \"description\": \"Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when t",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/claude-code.json",
+   "line": 105,
+   "detail": "agent configuration: \"description\": \"Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its topic ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/claude-code.json",
+   "line": 119,
+   "detail": "agent configuration: \"description\": \"Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a rememb",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/claude-code.json",
+   "line": 578,
+   "detail": "agent configuration: \"description\": \"Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. Use whene",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/claude-code.json",
+   "line": 770,
+   "detail": "agent configuration: \"description\": \"Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream'",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "assets/harnesses/commercial.json",
+   "line": 243,
+   "detail": "\"description\": \"Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics. Scores it with deal_score",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/engineering-team.json",
+   "line": 334,
+   "detail": "agent configuration: \"description\": \"Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when t",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/engineering-team.json",
+   "line": 362,
+   "detail": "agent configuration: \"description\": \"Curate the agent's own memory into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its topic file",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/engineering.json",
+   "line": 89,
+   "detail": "agent configuration: \"description\": \"Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a rememb",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/engineering.json",
+   "line": 890,
+   "detail": "agent configuration: \"description\": \"Use when rolling Claude Code out to a team or reviewing a rollout: shared or managed settings, MCP and plugin approval, lay",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/engineering.json",
+   "line": 2017,
+   "detail": "agent configuration: \"description\": \"Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream'",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/harnesses/engineering.json",
+   "line": 2506,
+   "detail": "agent configuration: \"description\": \"Use when rolling Claude Code out to a team or reviewing a rollout: shared or managed settings, MCP and plugin approval, lay",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "assets/harnesses/engineering.json",
+   "line": 2734,
+   "detail": ".env file: \"description\": \"Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo against leake",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8494,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harness_manifest.schema.json",
+   "bytes": 3401,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/agent-launcher.json",
+   "bytes": 15178,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/business-growth.json",
+   "bytes": 7956,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/business-operations.json",
+   "bytes": 17001,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/c-level-advisor.json",
+   "bytes": 59527,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/c-level-agents.json",
+   "bytes": 11097,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/chrome.json",
+   "bytes": 14276,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/claude-code.json",
+   "bytes": 40094,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/commercial.json",
+   "bytes": 19178,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/compliance-os.json",
+   "bytes": 6739,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/engineering-team.json",
+   "bytes": 79601,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/engineering.json",
+   "bytes": 160761,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/finance.json",
+   "bytes": 16492,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/loop-library.json",
+   "bytes": 1368,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/markdown-html.json",
+   "bytes": 13176,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/marketing-skill.json",
+   "bytes": 60278,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/marketing.json",
+   "bytes": 18236,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/product-team.json",
+   "bytes": 22624,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/productivity.json",
+   "bytes": 31884,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/project-management.json",
+   "bytes": 13596,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/ra-qm-team.json",
+   "bytes": 31815,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/research-ops.json",
+   "bytes": 27827,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/research.json",
+   "bytes": 21065,
+   "kind": "text"
+  },
+  {
+   "file": "assets/harnesses/spreadsheet.json",
+   "bytes": 29957,
+   "kind": "text"
+  },
+  {
+   "file": "references/agentic_loop_canon.md",
+   "bytes": 6295,
+   "kind": "text"
+  },
+  {
+   "file": "references/domain_harness_design.md",
+   "bytes": 6994,
+   "kind": "text"
+  },
+  {
+   "file": "references/verification_discipline.md",
+   "bytes": 6406,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/goal_compiler.py",
+   "bytes": 8469,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/harness_manifest_builder.py",
+   "bytes": 12227,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/loop_controller.py",
+   "bytes": 16895,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1996,
+   "kind": "text"
+  }
+ ]
+}

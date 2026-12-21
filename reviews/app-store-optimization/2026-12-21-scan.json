@@ -1,0 +1,113 @@
+{
+ "folder": "skills/app-store-optimization",
+ "content_sha256": "d9412a76876c2b3e575db368344b0468a3f359f832b9d5df355ec73b92cd700f",
+ "files": 19,
+ "code_files": 8,
+ "code_lines": 4749,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "HOW_TO_USE.md",
+   "bytes": 10533,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 15347,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17151,
+   "kind": "text"
+  },
+  {
+   "file": "assets/aso-audit-template.md",
+   "bytes": 5138,
+   "kind": "text"
+  },
+  {
+   "file": "expected_output.json",
+   "bytes": 5630,
+   "kind": "text"
+  },
+  {
+   "file": "references/aso-best-practices.md",
+   "bytes": 12891,
+   "kind": "text"
+  },
+  {
+   "file": "references/keyword-research-guide.md",
+   "bytes": 12325,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-requirements.md",
+   "bytes": 9897,
+   "kind": "text"
+  },
+  {
+   "file": "sample_input.json",
+   "bytes": 753,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ab_test_planner.py",
+   "bytes": 23519,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/aso_scorer.py",
+   "bytes": 19448,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/competitor_analyzer.py",
+   "bytes": 21917,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/keyword_analyzer.py",
+   "bytes": 13514,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/launch_checklist.py",
+   "bytes": 29688,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/localization_helper.py",
+   "bytes": 22730,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/metadata_optimizer.py",
+   "bytes": 21405,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/review_analyzer.py",
+   "bytes": 26275,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1955,
+   "kind": "text"
+  }
+ ]
+}

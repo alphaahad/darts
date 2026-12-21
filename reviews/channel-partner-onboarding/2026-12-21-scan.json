@@ -1,0 +1,33 @@
+{
+ "folder": "skills/channel-partner-onboarding",
+ "content_sha256": "100e05be46ef2498e42074c3e46ef977c14c41093f02672cd9f9989bbf19edb6",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8662,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1940,
+   "kind": "text"
+  }
+ ]
+}

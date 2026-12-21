@@ -1,0 +1,63 @@
+{
+ "folder": "skills/executive-mentor",
+ "content_sha256": "fd5fb6e7dcf3458054dcaa33c94e7123d6e91ca0a6dabdad330298a1599dde7c",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1058,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 199,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7433,
+   "kind": "text"
+  },
+  {
+   "file": "references/board_dynamics.md",
+   "bytes": 11784,
+   "kind": "text"
+  },
+  {
+   "file": "references/crisis_playbook.md",
+   "bytes": 13766,
+   "kind": "text"
+  },
+  {
+   "file": "references/hard_things.md",
+   "bytes": 12506,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/decision_matrix_scorer.py",
+   "bytes": 18614,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/stakeholder_mapper.py",
+   "bytes": 21216,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2040,
+   "kind": "text"
+  }
+ ]
+}

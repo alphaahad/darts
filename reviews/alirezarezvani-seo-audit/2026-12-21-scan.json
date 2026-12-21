@@ -1,0 +1,69 @@
+{
+ "folder": "skills/alirezarezvani-seo-audit",
+ "content_sha256": "2a60f6a0087bd2b5678d07647ce8f7745e5d3297ee325639a13f500288491208",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 616,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "mailchimp.com": [
+   "scripts/seo_checker.py:282"
+  ],
+  "unbounce.com": [
+   "scripts/seo_checker.py:289"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7584,
+   "kind": "text"
+  },
+  {
+   "file": "references/cwv-thresholds.md",
+   "bytes": 1798,
+   "kind": "text"
+  },
+  {
+   "file": "references/eeat-framework.md",
+   "bytes": 2951,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-types.md",
+   "bytes": 2623,
+   "kind": "text"
+  },
+  {
+   "file": "references/seo-audit-reference.md",
+   "bytes": 6276,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/seo_checker.py",
+   "bytes": 13847,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/seo_health_scorer.py",
+   "bytes": 11600,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1980,
+   "kind": "text"
+  }
+ ]
+}

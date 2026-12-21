@@ -1,0 +1,100 @@
+{
+ "folder": "skills/benchling-integration",
+ "content_sha256": "d9f19a68c5d942dc3ed7a35613d8edc2627511569479b133d54440dde9dcb63c",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "benchling.com": [
+   "SKILL.md:179",
+   "SKILL.md:180",
+   "references/api_endpoints.md:3",
+   "references/authentication.md:140",
+   "references/eventbridge.md:12"
+  ],
+  "docs.benchling.com": [
+   "SKILL.md:50",
+   "SKILL.md:51",
+   "references/api_endpoints.md:13",
+   "references/api_endpoints.md:271",
+   "references/api_endpoints.md:281"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:40",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "your-tenant.benchling.com": [
+   "references/eventbridge.md:20",
+   "references/eventbridge.md:61"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 82,
+   "detail": "package install (check pinning): uv pip install \"benchling-sdk==1.25.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sdk_reference.md",
+   "line": 4,
+   "detail": "package install (check pinning): `>=3.9,<4`. Install with `uv pip install \"benchling-sdk==1.25.0\"`.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1087,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8221,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_endpoints.md",
+   "bytes": 13946,
+   "kind": "text"
+  },
+  {
+   "file": "references/authentication.md",
+   "bytes": 6425,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_capabilities.md",
+   "bytes": 5073,
+   "kind": "text"
+  },
+  {
+   "file": "references/eventbridge.md",
+   "bytes": 10098,
+   "kind": "text"
+  },
+  {
+   "file": "references/sdk_reference.md",
+   "bytes": 12366,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2042,
+   "kind": "text"
+  }
+ ]
+}

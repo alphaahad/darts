@@ -1,0 +1,38 @@
+{
+ "folder": "skills/social-media-manager",
+ "content_sha256": "4895613bc3c4452da02010d07cba501fc9d3ac7c176f1aea563bdf2279a3af31",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 399,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9535,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/social_calendar_generator.py",
+   "bytes": 15424,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1926,
+   "kind": "text"
+  }
+ ]
+}

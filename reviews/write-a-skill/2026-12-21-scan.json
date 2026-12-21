@@ -1,0 +1,82 @@
+{
+ "folder": "skills/write-a-skill",
+ "content_sha256": "52fbf0c9f40cff9ab403ba489781d7c969473ba30f3c1a54f549948a7830ad80",
+ "files": 11,
+ "code_files": 4,
+ "code_lines": 832,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.claude.com": [
+   "references/companion_tooling.md:62",
+   "references/description_design_patterns.md:133",
+   "references/progressive_disclosure_principles.md:83",
+   "references/quality_gates_for_skills.md:154"
+  ],
+  "github.com": [
+   "SKILL.md:6",
+   "SKILL.md:15",
+   "references/companion_tooling.md:55",
+   "references/companion_tooling.md:61",
+   "references/description_design_patterns.md:132"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5739,
+   "kind": "text"
+  },
+  {
+   "file": "references/companion_tooling.md",
+   "bytes": 4152,
+   "kind": "text"
+  },
+  {
+   "file": "references/description_design_patterns.md",
+   "bytes": 6166,
+   "kind": "text"
+  },
+  {
+   "file": "references/progressive_disclosure_principles.md",
+   "bytes": 5663,
+   "kind": "text"
+  },
+  {
+   "file": "references/quality_gates_for_skills.md",
+   "bytes": 9476,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_skill_frontmatter.py",
+   "bytes": 4877,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_description_validator.py",
+   "bytes": 8138,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_review_checklist_runner.py",
+   "bytes": 8725,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_structure_validator.py",
+   "bytes": 10199,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1943,
+   "kind": "text"
+  }
+ ]
+}

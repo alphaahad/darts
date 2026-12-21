@@ -1,0 +1,108 @@
+{
+ "folder": "skills/interview-system-designer",
+ "content_sha256": "71a00ed2a263f3f464c92e2a9cfd8d448bf620abf49bfebcc7e337e0fbf7e415",
+ "files": 18,
+ "code_files": 4,
+ "code_lines": 3407,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 11973,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2096,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_interview_results.json",
+   "bytes": 11002,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_role_definitions.json",
+   "bytes": 5149,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/product_manager_senior_questions.json",
+   "bytes": 23915,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/product_manager_senior_questions.txt",
+   "bytes": 7049,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/senior_software_engineer_senior_interview_loop.json",
+   "bytes": 12451,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/senior_software_engineer_senior_interview_loop.txt",
+   "bytes": 4403,
+   "kind": "text"
+  },
+  {
+   "file": "hiring_calibrator.py",
+   "bytes": 63393,
+   "kind": "code"
+  },
+  {
+   "file": "loop_designer.py",
+   "bytes": 46632,
+   "kind": "code"
+  },
+  {
+   "file": "question_bank_generator.py",
+   "bytes": 53632,
+   "kind": "code"
+  },
+  {
+   "file": "references/bias_mitigation_checklist.md",
+   "bytes": 16119,
+   "kind": "text"
+  },
+  {
+   "file": "references/competency_matrix_templates.md",
+   "bytes": 16770,
+   "kind": "text"
+  },
+  {
+   "file": "references/debrief_facilitation_guide.md",
+   "bytes": 15458,
+   "kind": "text"
+  },
+  {
+   "file": "references/interview-frameworks.md",
+   "bytes": 1430,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/interview_planner.py",
+   "bytes": 4831,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1924,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "folder": "skills/roast",
+ "content_sha256": "ba6fb771d7c1e22233ee0eeec712848066e77f19515b3e803d8abb155f4c1e6e",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 593,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1738,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10694,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_roast_verdict.md",
+   "bytes": 4044,
+   "kind": "text"
+  },
+  {
+   "file": "assets/roast_brief_worksheet.md",
+   "bytes": 1582,
+   "kind": "text"
+  },
+  {
+   "file": "references/adversarial_panel_canon.md",
+   "bytes": 5752,
+   "kind": "text"
+  },
+  {
+   "file": "references/cheapest_test_canon.md",
+   "bytes": 4535,
+   "kind": "text"
+  },
+  {
+   "file": "references/verdict_synthesis_method.md",
+   "bytes": 5428,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/brief_builder.py",
+   "bytes": 5776,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cheapest_test_designer.py",
+   "bytes": 8607,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/verdict_synthesizer.py",
+   "bytes": 10168,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1897,
+   "kind": "text"
+  }
+ ]
+}

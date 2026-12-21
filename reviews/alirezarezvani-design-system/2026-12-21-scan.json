@@ -1,0 +1,93 @@
+{
+ "folder": "skills/alirezarezvani-design-system",
+ "content_sha256": "2aa2bb01bf6def41ca7e26a888d74917332adf7be79c0353551f9ca0789a2118",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 730,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "assets/design_system_schema.json:3",
+   "source.json:17"
+  ],
+  "json-schema.org": [
+   "assets/design_system_schema.json:2"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 86,
+   "detail": "agent configuration: 5. **Save to global or per-project?** Recommended: global by default (consistent across your work); use `--scope project` only when this re",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 156,
+   "detail": "agent configuration: - research-ops onboarding pattern: `research-ops/CLAUDE.md` §8",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 439,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11139,
+   "kind": "text"
+  },
+  {
+   "file": "assets/design_system_schema.json",
+   "bytes": 4798,
+   "kind": "text"
+  },
+  {
+   "file": "references/design_token_canon.md",
+   "bytes": 4399,
+   "kind": "text"
+  },
+  {
+   "file": "references/typography_pairing.md",
+   "bytes": 5361,
+   "kind": "text"
+  },
+  {
+   "file": "references/wcag_accessibility.md",
+   "bytes": 4419,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/brand_palette_validator.py",
+   "bytes": 12657,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config_loader.py",
+   "bytes": 4960,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/onboard.py",
+   "bytes": 10339,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1881,
+   "kind": "text"
+  }
+ ]
+}

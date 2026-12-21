@@ -1,0 +1,51 @@
+{
+ "folder": "skills/bgpt-paper-search",
+ "content_sha256": "e6c1627e279399f002d11025acc934e7963fbf8ceafdc02b555fc71313c6fe1a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "bgpt.pro": [
+   "SKILL.md:9",
+   "SKILL.md:32",
+   "SKILL.md:33",
+   "SKILL.md:44",
+   "SKILL.md:54"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:15",
+   "SKILL.md:58",
+   "SKILL.md:155",
+   "source.json:24"
+  ],
+  "registry.npmjs.org": [
+   "SKILL.md:154"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 793,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8410,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2215,
+   "kind": "text"
+  }
+ ]
+}

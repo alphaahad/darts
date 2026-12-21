@@ -1,0 +1,224 @@
+{
+ "folder": "skills/logfire-instrumentation",
+ "content_sha256": "89594d35fbd5add4ae6e813a2621929386282cf6d47494d6ba106ad2a787c34a",
+ "files": 18,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/javascript/node-runtime.md:76",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "logfire-api.pydantic.dev": [
+   "references/javascript/cloudflare-and-deno.md:81",
+   "references/javascript/installation-and-env.md:44",
+   "references/javascript/installation-and-env.md:50",
+   "references/javascript/installation-and-env.md:57",
+   "references/javascript/installation-and-env.md:58"
+  ],
+  "logfire-eu.pydantic.dev": [
+   "references/auth.md:26"
+  ],
+  "logfire-us.pydantic.dev": [
+   "references/auth.md:25"
+  ],
+  "logfire.example.com": [
+   "references/auth.md:28"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:8",
+   "SKILL.md:11",
+   "SKILL.md:86",
+   "SKILL.md:107",
+   "SKILL.md:142"
+  ],
+  "pypi.org": [
+   "references/auth.md:16"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/cloudflare-and-deno.md",
+   "line": 10,
+   "detail": "package install (check pinning): npm install @pydantic/logfire-cf-workers logfire",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/cloudflare-and-deno.md",
+   "line": 37,
+   "detail": "npx runs a package from the registry: npx wrangler secret put LOGFIRE_TOKEN",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/javascript/installation-and-env.md",
+   "line": 68,
+   "detail": ".env file: - Update `.env.example` or documented env templates with placeholder values, not real tokens.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/nextjs.md",
+   "line": 10,
+   "detail": "package install (check pinning): npm install @vercel/otel logfire",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/javascript/nextjs.md",
+   "line": 25,
+   "detail": ".env file: Set server-only env vars in `.env.local`, deployment secrets, or the hosting dashboard:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/node-runtime.md",
+   "line": 10,
+   "detail": "package install (check pinning): npm install @pydantic/logfire-node@0.26.0 @opentelemetry/auto-instrumentations-node@0.81.2 @opentelemetry/instrumentation@0.223",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/project-detection.md",
+   "line": 12,
+   "detail": "package install (check pinning): - `pnpm-lock.yaml`: `pnpm add`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/project-detection.md",
+   "line": 13,
+   "detail": "package install (check pinning): - `yarn.lock`: `yarn add`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/project-detection.md",
+   "line": 15,
+   "detail": "package install (check pinning): - `package-lock.json`: `npm install`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/javascript/project-detection.md",
+   "line": 16,
+   "detail": "package install (check pinning): - no lockfile: preserve the scripts' existing manager when obvious, otherwise use `npm install`",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/rust/patterns.md",
+   "line": 52,
+   "detail": "`.finish()` only to disable the hook.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11616,
+   "kind": "text"
+  },
+  {
+   "file": "references/auth.md",
+   "bytes": 13017,
+   "kind": "text"
+  },
+  {
+   "file": "references/coverage-map.md",
+   "bytes": 3064,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/ai-sdk.md",
+   "bytes": 4957,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/cloudflare-and-deno.md",
+   "bytes": 3180,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/frameworks.md",
+   "bytes": 1962,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/installation-and-env.md",
+   "bytes": 4128,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/nextjs.md",
+   "bytes": 3475,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/node-runtime.md",
+   "bytes": 4371,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/patterns.md",
+   "bytes": 5262,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/project-detection.md",
+   "bytes": 3103,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/react-browser.md",
+   "bytes": 921,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript/verification-troubleshooting.md",
+   "bytes": 3559,
+   "kind": "text"
+  },
+  {
+   "file": "references/python/integrations.md",
+   "bytes": 5568,
+   "kind": "text"
+  },
+  {
+   "file": "references/python/logging-patterns.md",
+   "bytes": 3881,
+   "kind": "text"
+  },
+  {
+   "file": "references/rust/patterns.md",
+   "bytes": 2967,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2063,
+   "kind": "text"
+  }
+ ]
+}

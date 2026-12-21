@@ -1,0 +1,69 @@
+{
+  "id": "nw-diverge",
+  "name": "nWave Diverge",
+  "description": "Part of the nWave method: before choosing a solution, generates 3 to 5 genuinely different design directions using jobs-to-be-done analysis, competitive research, structured brainstorming (SCAMPER) and a weighted taste evaluation, then records the validated job and a recommendation with a dissenting option.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "product/design"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nwave-ai/nwave",
+    "path": "nWave/skills/nw-diverge",
+    "commit": "1b94bacdc998051679bfb1b26d44f5298be0b7cf",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "nWave.ai",
+      "url": "https://github.com/nwave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alessandro Di Gioia & Michele Brissoni",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "af076079e72794d1dd313b42ef0ff1e830cb5918bd7fa76a35ecd55ab19f152b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/nw-diverge/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/nw-diverge/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

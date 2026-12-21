@@ -1,0 +1,40 @@
+{
+ "folder": "skills/toolbox-talk-generator",
+ "content_sha256": "e8c18e3531282ad2007ffc39f0a5c90d276bd9533556cdbcfa4485bd1a6489d5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1649,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1079,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8478,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1952,
+   "kind": "text"
+  }
+ ]
+}

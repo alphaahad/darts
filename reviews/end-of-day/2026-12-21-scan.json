@@ -1,0 +1,37 @@
+{
+ "folder": "skills/end-of-day",
+ "content_sha256": "0c75beb6a0dd4134cca58445bdb6167dc0b871a4ae7eebea1c2a4d702124a9a2",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11151,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1976,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "folder": "skills/handoff",
+ "content_sha256": "1749f0fc8b58518bd3135c1ff6fca2dfb11ab42b3893b32499f8ee868671480e",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 646,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.claude.com": [
+   "references/companion_tooling.md:51",
+   "references/handoff_structure.md:162",
+   "references/next_session_skill_matching.md:116"
+  ],
+  "github.com": [
+   "SKILL.md:7",
+   "SKILL.md:16",
+   "references/companion_tooling.md:44",
+   "references/companion_tooling.md:50",
+   "references/deduplication_discipline.md:101"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3087,
+   "kind": "text"
+  },
+  {
+   "file": "references/companion_tooling.md",
+   "bytes": 3147,
+   "kind": "text"
+  },
+  {
+   "file": "references/deduplication_discipline.md",
+   "bytes": 6637,
+   "kind": "text"
+  },
+  {
+   "file": "references/handoff_structure.md",
+   "bytes": 6223,
+   "kind": "text"
+  },
+  {
+   "file": "references/next_session_skill_matching.md",
+   "bytes": 6389,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/artifact_deduplicator.py",
+   "bytes": 8901,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/handoff_template_generator.py",
+   "bytes": 8307,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_recommender.py",
+   "bytes": 8522,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1899,
+   "kind": "text"
+  }
+ ]
+}

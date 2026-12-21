@@ -1,0 +1,189 @@
+{
+ "folder": "skills/cirq",
+ "content_sha256": "72465286f40482c7d4cfd78f6594d05d068491b52f5913412b4e7a8bf6f6d7aa",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.ionq.co": [
+   "references/hardware.md:103"
+  ],
+  "api.pasqal.cloud": [
+   "references/hardware.md:248"
+  ],
+  "arnica.aqt.eu": [
+   "references/hardware.md:187",
+   "references/hardware.md:271",
+   "references/review.md:58"
+  ],
+  "docs.ionq.com": [
+   "references/hardware.md:269",
+   "references/hardware.md:269",
+   "references/hardware.md:269",
+   "references/review.md:57",
+   "references/review.md:57"
+  ],
+  "docs.pasqal.com": [
+   "references/hardware.md:272",
+   "references/review.md:60"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:341",
+   "SKILL.md:343",
+   "references/building.md:1"
+  ],
+  "learn.microsoft.com": [
+   "references/hardware.md:270",
+   "references/review.md:59"
+  ],
+  "pypi.org": [
+   "references/hardware.md:270",
+   "references/hardware.md:270",
+   "references/review.md:51",
+   "references/review.md:59",
+   "references/review.md:59"
+  ],
+  "quantumai.google": [
+   "SKILL.md:172",
+   "SKILL.md:338",
+   "SKILL.md:339",
+   "SKILL.md:340",
+   "SKILL.md:342"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "package install (check pinning): uv pip install \"cirq-core==1.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "package install (check pinning): uv pip install \"ply==3.11\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "package install (check pinning): uv pip install \"cirq-google==1.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): uv pip install \"cirq-ionq==1.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "package install (check pinning): uv pip install \"cirq-aqt==1.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 51,
+   "detail": "package install (check pinning): uv pip install \"cirq-pasqal==1.7.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": "package install (check pinning): uv pip install \"qdk[azure,cirq]==1.32.3\" \"azure-quantum==3.13.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/building.md",
+   "line": 251,
+   "detail": "package install (check pinning): The import parser requires `ply` (`uv pip install \"ply==3.11\"`). Export/import supports",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/hardware.md",
+   "line": 153,
+   "detail": "package install (check pinning): uv pip install --python .venv-azure-cirq/bin/python \"qdk[azure,cirq]==1.32.3\" \"azure-quantum==3.13.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1003,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13740,
+   "kind": "text"
+  },
+  {
+   "file": "references/building.md",
+   "bytes": 7780,
+   "kind": "text"
+  },
+  {
+   "file": "references/experiments.md",
+   "bytes": 10490,
+   "kind": "text"
+  },
+  {
+   "file": "references/hardware.md",
+   "bytes": 13246,
+   "kind": "text"
+  },
+  {
+   "file": "references/noise.md",
+   "bytes": 10817,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6040,
+   "kind": "text"
+  },
+  {
+   "file": "references/simulation.md",
+   "bytes": 7680,
+   "kind": "text"
+  },
+  {
+   "file": "references/transformation.md",
+   "bytes": 6389,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2470,
+   "kind": "text"
+  }
+ ]
+}

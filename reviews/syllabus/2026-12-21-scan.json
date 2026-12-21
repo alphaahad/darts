@@ -1,0 +1,109 @@
+{
+ "folder": "skills/syllabus",
+ "content_sha256": "c7a7e317f0a720c95cef33b0e5b441ab51e058a9b23bdccce099863e0fc0166e",
+ "files": 11,
+ "code_files": 4,
+ "code_lines": 1015,
+ "suggested_min_class": "C",
+ "domains": {
+  "consensus.app": [
+   "scripts/generate_reading_list.js:168"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 273,
+   "detail": "package install (check pinning): | `docx` package not installed | Script attempts `npm install`; if still failing, fail with clear message |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/bundled_script_pattern.md",
+   "line": 123,
+   "detail": "agent configuration: Cross-skill dependencies break the per-skill self-contained discipline (per CLAUDE.md anti-patterns). Even though it would save duplication",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/bundled_script_pattern.md",
+   "line": 140,
+   "detail": "agent configuration: 2. **CLAUDE.md anti-pattern: \"Don't add features beyond what the task requires.\"** The bundled script honors this — it does ONE thing (DOCX",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/generate_reading_list.js",
+   "line": 47,
+   "detail": "package install (check pinning): console.error('error: cannot find `docx` npm package. Install with: npm install docx');  // noqa: SEC-AUDITOR (install hint sho",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 420,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12166,
+   "kind": "text"
+  },
+  {
+   "file": "references/applied_domain_weaving.md",
+   "bytes": 8380,
+   "kind": "text"
+  },
+  {
+   "file": "references/audience_calibration.md",
+   "bytes": 10407,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundled_script_pattern.md",
+   "bytes": 7430,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 9068,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/discussion_question_validator.py",
+   "bytes": 9062,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_reading_list.js",
+   "bytes": 14289,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/topic_grouper.py",
+   "bytes": 7323,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2017,
+   "kind": "text"
+  }
+ ]
+}

@@ -6,6 +6,8 @@ applies-to: [claude, gemini, cursor, copilot, any]
 version: 1.0.0
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 ## Overview
 
 Random code changes in response to errors are not debugging — they're noise generation. This skill enforces a systematic, hypothesis-driven approach: understand the problem, form a hypothesis, test it, confirm the root cause, then fix.
@@ -97,5 +99,5 @@ AI agents often cycle through random fixes until something "works." This skill p
 
 ## References
 
-- [test-driven-development skill](../test-driven-development/SKILL.md)
-- [observability skill](../observability/SKILL.md)
+- test-driven-development skill
+- observability skill

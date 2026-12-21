@@ -1,0 +1,67 @@
+{
+ "folder": "skills/ceo-advisor",
+ "content_sha256": "71c113ad5b9fee423451d13023a66a196a3961adae5b739e00d0c0bb27e42d99",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 1060,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/executive_decision_framework.md",
+   "line": 86,
+   "detail": "├─ Yes → Essential (Auto-approve if <$X)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8161,
+   "kind": "text"
+  },
+  {
+   "file": "references/board_governance_investor_relations.md",
+   "bytes": 12260,
+   "kind": "text"
+  },
+  {
+   "file": "references/executive_decision_framework.md",
+   "bytes": 11587,
+   "kind": "text"
+  },
+  {
+   "file": "references/leadership_organizational_culture.md",
+   "bytes": 15385,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/financial_scenario_analyzer.py",
+   "bytes": 18144,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/strategy_analyzer.py",
+   "bytes": 23961,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

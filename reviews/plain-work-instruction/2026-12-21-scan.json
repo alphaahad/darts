@@ -1,0 +1,38 @@
+{
+ "folder": "skills/plain-work-instruction",
+ "content_sha256": "ff9a8081e78d13486084182c738c8640311a2e9fcda2b3b3dc87e765b8798f59",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:26",
+   "source.json:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5655,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout.md",
+   "bytes": 2013,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2050,
+   "kind": "text"
+  }
+ ]
+}

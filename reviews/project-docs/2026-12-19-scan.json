@@ -1,0 +1,60 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\project-docs",
+ "content_sha256": "b571478d7007397e769fa2e7f8f74232eb49d3fd1352d598705f3a791fca1af9",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:128"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 186,
+   "detail": "npx runs a package from the registry: - Generate: `npx drizzle-kit generate`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 187,
+   "detail": "npx runs a package from the registry: - Apply local: `npx wrangler d1 migrations apply DB --local`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 188,
+   "detail": "npx runs a package from the registry: - Apply remote: `npx wrangler d1 migrations apply DB --remote`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 200,
+   "detail": "agent configuration: 5. **Don't duplicate CLAUDE.md** \u2014 if architecture info is already in CLAUDE.md, either move it to ARCHITECTURE.md or reference it",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6372,
+   "kind": "text"
+  }
+ ]
+}

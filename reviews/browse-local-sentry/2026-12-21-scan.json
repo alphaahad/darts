@@ -1,0 +1,101 @@
+{
+ "folder": "skills/browse-local-sentry",
+ "content_sha256": "2b42b759c2dcef11a87178217a44c06d91d6e2367830a545147752ce038a25d0",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "chromewebstore.google.com": [
+   "references/troubleshooting.md:67"
+  ],
+  "dev.getsentry.net": [
+   "SKILL.md:11",
+   "SKILL.md:43"
+  ],
+  "github.com": [
+   "references/troubleshooting.md:30",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "browser or OS credential store: `/usr/bin/curl`, which reads the keychain). If it fails, see **Certificate**.",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SOURCES.md",
+   "line": 13,
+   "detail": "privilege elevation: | Sentry Cookie Sync 1.6.1 extension source | Copies sentry.io `session`, `su`, `staff`, `sc`, and `sudo` cookies to `dev.getsentry.net`, o",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SOURCES.md",
+   "line": 26,
+   "detail": "browser or OS credential store: - Adopted: run Step 2 outside shell sandboxes, which hide the keychain from curl",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 45,
+   "detail": "npx runs a package from the registry: | Claude Code | `claude mcp remove chrome-devtools` (any scope; ignore \"not found\"), then `claude mcp add chrome-devtools ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: | Codex | `codex mcp add chrome-devtools -- npx chrome-devtools-mcp@1.12.0 --autoConnect` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3109,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCES.md",
+   "bytes": 5646,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 2637,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 5379,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1897,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "folder": "skills/matchms",
+ "content_sha256": "594cef94f93df21b0df82cff02929703138ff8986576d17f18472d15b274ce0d",
+ "files": 11,
+ "code_files": 1,
+ "code_lines": 624,
+ "suggested_min_class": "C",
+ "domains": {
+  "ccms-ucsd.github.io": [
+   "references/sources.md:132"
+  ],
+  "docs.pubchempy.org": [
+   "references/sources.md:140"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/migration.md:1",
+   "references/sources.md:11",
+   "references/sources.md:13"
+  ],
+  "joss.theoj.org": [
+   "references/sources.md:70"
+  ],
+  "matchms.github.io": [
+   "references/sources.md:56",
+   "references/sources.md:57",
+   "references/sources.md:58"
+  ],
+  "matchms.readthedocs.io": [
+   "references/filtering.md:5",
+   "references/importing_exporting.md:5",
+   "references/importing_exporting.md:7",
+   "references/similarity.md:5",
+   "references/sources.md:41"
+  ],
+  "metabolomics-usi.gnps2.org": [
+   "references/importing_exporting.md:129",
+   "references/importing_exporting.md:135",
+   "references/sources.md:133"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/sources.md:77",
+   "references/sources.md:84"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "references/sources.md:80"
+  ],
+  "pypi.org": [
+   "references/sources.md:9"
+  ],
+  "www.pnas.org": [
+   "references/sources.md:74"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-14 | `references/migration.md` | Removed unpinned `uv pip install matchms[chemistry]` example in favor of pinned `\"ma",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): uv pip install \"matchms==0.33.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migration.md",
+   "line": 308,
+   "detail": "package install (check pinning): uv pip install \"matchms==0.33.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/library_search.py",
+   "line": 61,
+   "detail": "package install (check pinning): 'uv pip install \"matchms==0.33.1\"'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 922,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12374,
+   "kind": "text"
+  },
+  {
+   "file": "references/filtering.md",
+   "bytes": 12518,
+   "kind": "text"
+  },
+  {
+   "file": "references/importing_exporting.md",
+   "bytes": 11183,
+   "kind": "text"
+  },
+  {
+   "file": "references/migration.md",
+   "bytes": 9210,
+   "kind": "text"
+  },
+  {
+   "file": "references/similarity.md",
+   "bytes": 14528,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 10021,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 14744,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/library_search.py",
+   "bytes": 21714,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2257,
+   "kind": "text"
+  }
+ ]
+}

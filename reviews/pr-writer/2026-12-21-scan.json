@@ -1,0 +1,90 @@
+{
+ "folder": "skills/pr-writer",
+ "content_sha256": "d86124ae58bab0798f44d12825a37113d1527c8751f82c23d799fca443e5a2a9",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "EVAL.md:3",
+   "SKILL.md:6",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `EVAL.md` | Replaced unpinned `npx @netlify/axis` with `npx --no @netlify/axis` requiring pre-installed pin",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 3,
+   "detail": "npx runs a package from the registry: > Modified by Skilling, 2026-12-14: replaced unpinned `npx @netlify/axis` with `npx --no @netlify/axis` requiring pre-inst",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "EVAL.md",
+   "line": 9,
+   "detail": "package install (check pinning): Prerequisite: install `@netlify/axis` at a pinned version in your project (`npm install --save-dev --save-exact @netlify/axis@<",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 932,
+   "kind": "text"
+  },
+  {
+   "file": "EVAL.md",
+   "bytes": 2146,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5917,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 12707,
+   "kind": "text"
+  },
+  {
+   "file": "evals/axis.config.json",
+   "bytes": 339,
+   "kind": "text"
+  },
+  {
+   "file": "evals/scenarios/concise-docs-pr.json",
+   "bytes": 1805,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1922,
+   "kind": "text"
+  }
+ ]
+}

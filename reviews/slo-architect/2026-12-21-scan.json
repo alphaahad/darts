@@ -1,0 +1,81 @@
+{
+ "folder": "skills/slo-architect",
+ "content_sha256": "354db6d06e5ae16ab5e21af10b68a0b1b44a18ba3d9571abd933ea503fe22b61",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 489,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "sre.google": [
+   "scripts/error_budget_calculator.py:15"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10942,
+   "kind": "text"
+  },
+  {
+   "file": "assets/error_budget_policy.md",
+   "bytes": 2720,
+   "kind": "text"
+  },
+  {
+   "file": "assets/slo_template.yaml",
+   "bytes": 2356,
+   "kind": "text"
+  },
+  {
+   "file": "references/composition.md",
+   "bytes": 5451,
+   "kind": "text"
+  },
+  {
+   "file": "references/error_budget.md",
+   "bytes": 5413,
+   "kind": "text"
+  },
+  {
+   "file": "references/sli_design.md",
+   "bytes": 5626,
+   "kind": "text"
+  },
+  {
+   "file": "references/slo_principles.md",
+   "bytes": 5471,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/error_budget_calculator.py",
+   "bytes": 5764,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/slo_designer.py",
+   "bytes": 6838,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/slo_review.py",
+   "bytes": 5854,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1982,
+   "kind": "text"
+  }
+ ]
+}

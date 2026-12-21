@@ -1,0 +1,87 @@
+{
+ "folder": "skills/logfire-codex-connection",
+ "content_sha256": "153c3f6a4be144155ce3b3f657b9ef091a70f4e8f00ff5f3564a236ce1b0267b",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/mcp.md:3",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "logfire-eu.pydantic.dev": [
+   "references/mcp.md:33"
+  ],
+  "logfire-us.pydantic.dev": [
+   "references/mcp.md:5"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/connect.md",
+   "line": 34,
+   "detail": "same helper plus `--install`; Python 3 and uv are required. Do not silently install",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp.md",
+   "line": 58,
+   "detail": "agent configuration: Note: `codex_mcp_policy.py` lives at the upstream plugin root outside this standalone skill folder and is not bundled here. After consent, ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp.md",
+   "line": 62,
+   "detail": "agent configuration: `plugins.<installed-plugin-id>.mcp_servers.logfire.enabled`; it does not edit or",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1055,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2290,
+   "kind": "text"
+  },
+  {
+   "file": "references/connect.md",
+   "bytes": 4259,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp.md",
+   "bytes": 5055,
+   "kind": "text"
+  },
+  {
+   "file": "references/status.md",
+   "bytes": 2590,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2009,
+   "kind": "text"
+  }
+ ]
+}

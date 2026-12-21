@@ -1,0 +1,96 @@
+{
+ "folder": "skills/fictiv",
+ "content_sha256": "decf3da80ab9ef082ab8a414fdfe4ca67f0484dede7d41fa85cadde4715f4d09",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 488,
+ "suggested_min_class": "C",
+ "domains": {
+  "app.fictiv.com": [
+   "SKILL.md:14",
+   "SKILL.md:70",
+   "references/quoting.md:66",
+   "references/quoting.md:189",
+   "references/ui-map.md:21"
+  ],
+  "atlas.fictiv.com": [
+   "references/capabilities.md:268",
+   "references/ui-map.md:33"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.fictiv.com": [
+   "SKILL.md:105",
+   "references/capabilities.md:39",
+   "references/capabilities.md:39",
+   "references/capabilities.md:86",
+   "references/capabilities.md:93"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14418,
+   "kind": "text"
+  },
+  {
+   "file": "references/capabilities.md",
+   "bytes": 19950,
+   "kind": "text"
+  },
+  {
+   "file": "references/checkout-and-payment.md",
+   "bytes": 10681,
+   "kind": "text"
+  },
+  {
+   "file": "references/orders-library-teams.md",
+   "bytes": 11386,
+   "kind": "text"
+  },
+  {
+   "file": "references/quoting.md",
+   "bytes": 17676,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 13171,
+   "kind": "text"
+  },
+  {
+   "file": "references/ui-map.md",
+   "bytes": 19393,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_cad_file.py",
+   "bytes": 13587,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/list_dropdown_options.js",
+   "bytes": 2126,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/quote_state.js",
+   "bytes": 9011,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2085,
+   "kind": "text"
+  }
+ ]
+}

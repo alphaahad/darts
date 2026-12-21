@@ -1,7 +1,7 @@
 {
   "id": "logfire-instrumentation",
   "name": "Logfire Instrumentation",
-  "description": "Add Pydantic Logfire observability to application code \u2014 traces, logs, metrics, and AI/agent spans. Use when the user asks to add or configure Logfire, observability, tracing, logging, or monitoring; maximize useful...",
+  "description": "Add Pydantic Logfire observability to application code — traces, logs, metrics, and AI/agent spans. Use when the user asks to add or configure Logfire, observability, tracing, logging, or monitoring; maximize useful...",
   "categories": {
     "primary": "engineering/devops",
     "also": [
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/logfire-instrumentation/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/logfire-instrumentation/2026-12-14-checklist.md",
     "approved": "2026-12-14",

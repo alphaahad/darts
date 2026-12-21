@@ -1,0 +1,53 @@
+{
+ "folder": "skills/expo-migrate-module",
+ "content_sha256": "1f094a84f1590794f4cba9c0ea5b973e00824244f0a0b2eac53bee91ed55d886",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13202,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 310,
+   "kind": "text"
+  },
+  {
+   "file": "references/compatibility.md",
+   "bytes": 20616,
+   "kind": "text"
+  },
+  {
+   "file": "references/example.md",
+   "bytes": 8161,
+   "kind": "text"
+  },
+  {
+   "file": "references/migration-map.md",
+   "bytes": 25957,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2005,
+   "kind": "text"
+  }
+ ]
+}

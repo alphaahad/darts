@@ -4,6 +4,8 @@ description: This skill should be used when the user asks about "Cloudflare Work
 license: MIT
 ---
 
+*Modified by Darts, 2026-12-21: removed the reference to the separate `dependency-upgrade` skill and the "When to Load References" section (reference files not included).*
+
 # Bun Cloudflare Workers
 
 Build and deploy Cloudflare Workers using Bun for development.
@@ -32,8 +34,6 @@ Scaffolding tools like `bunx create-cloudflare` download and execute remote code
 - **Block post-install scripts** — Bun disables them by default; allow specific packages via `trustedDependencies` in `package.json`
 - **Cooldown period** — Configure `minimumReleaseAge` in `bunfig.toml` to wait 7 days for new versions
 - **Audit before installing** — Run `socket package score npm <pkg>` or use `socket npm install <pkg>` to check packages
-
-Load the `dependency-upgrade` skill for full security configuration including Socket CLI integration, cooldown setup, lockfile validation, and CI enforcement.
 
 ## Project Setup
 
@@ -396,15 +396,3 @@ Workers support Web APIs, NOT Bun-specific APIs:
 | URL | bun:ffi |
 | crypto | fs |
 | TextEncoder | child_process |
-
-## When to Load References
-
-Load `references/bindings.md` when:
-- Advanced KV/D1/R2 patterns
-- Queue workers
-- Service bindings
-
-Load `references/performance.md` when:
-- Bundle optimization
-- Cold start reduction
-- Caching strategies

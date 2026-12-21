@@ -1,0 +1,145 @@
+{
+ "folder": "skills/agents-md",
+ "content_sha256": "05e1a7e54c0a24f827c47cdb5984e934939b433d6ac62799c45947b1f9e02c46",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "agents.md": [
+   "SOURCES.md:19"
+  ],
+  "agentskills.io": [
+   "SOURCES.md:21"
+  ],
+  "developers.openai.com": [
+   "SOURCES.md:20"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files. Use when asked to create AGENTS.md, update AG",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "agent configuration: - If a Claude-compatible entrypoint is required, symlink `CLAUDE.md` to `AGENTS.md`.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "agent configuration: - Do not maintain divergent `AGENTS.md` and `CLAUDE.md` copies.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": "package install (check pinning): - Use **pnpm**: `pnpm install`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SOURCES.md",
+   "line": 33,
+   "detail": "agent configuration: 3. Keep `CLAUDE.md` as a compatibility symlink when needed.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SOURCES.md",
+   "line": 54,
+   "detail": "agent configuration: | CLAUDE.md compatibility | complete | existing skill behavior, local repo convention |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SPEC.md",
+   "line": 15,
+   "detail": "agent configuration: - `CLAUDE.md` compatibility symlinks when needed.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SPEC.md",
+   "line": 30,
+   "detail": "agent configuration: - Should trigger for: create AGENTS.md, update AGENTS.md, maintain agent docs, set up CLAUDE.md, document repo agent conventions, reduce ag",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SPEC.md",
+   "line": 41,
+   "detail": "agent configuration: - Use a `CLAUDE.md` symlink only for compatibility; avoid divergent copies.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SPEC.md",
+   "line": 70,
+   "detail": "agent configuration: - Trigger QA: verify create/update/CLAUDE.md requests trigger this skill, while generic docs and skill-authoring tasks do not.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 4,
+   "detail": "agent configuration: \"description\": \"Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files. Use when asked to create AGENTS.md, update",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3283,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCES.md",
+   "bytes": 4375,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 4245,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1977,
+   "kind": "text"
+  }
+ ]
+}

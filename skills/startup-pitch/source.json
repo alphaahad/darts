@@ -1,0 +1,70 @@
+{
+  "id": "startup-pitch",
+  "name": "Startup Pitch",
+  "description": "Builds investor-ready pitch material: intake, two waves of investor-audience, comparable-narrative, competitive-framing and why-now research, then 10/5/2/1-minute scripts, a cold investor email, Q&A appendix, slide outline, a verification pass, a scoring rubric and optional investor roleplay, under an explicit honesty protocol.",
+  "categories": {
+    "primary": "business/founder",
+    "also": [
+      "marketing/pr-comms"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/ferdinandobons/startup-skill",
+    "path": "startup-pitch",
+    "commit": "a5f97c317b93caedbb49d28f20e9ec283b2ec087",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Ferdinando Bonsegna",
+      "url": "https://github.com/ferdinandobons",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Ferdinando Bons",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e03812a551e263c9c4064b245d6001883310f6e185e9e5048d0bf8bce99562f3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/startup-pitch/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/startup-pitch/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

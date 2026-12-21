@@ -1,0 +1,33 @@
+{
+ "folder": "skills/newsletter-issue-planner",
+ "content_sha256": "b033b670376f100aa5056e5c12df9ca89ad9d606291290988d412466d1820882",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6795,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1931,
+   "kind": "text"
+  }
+ ]
+}

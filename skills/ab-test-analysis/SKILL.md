@@ -3,6 +3,8 @@ name: ab-test-analysis
 description: "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations. Use when evaluating experiment results, checking if a test reached significance, interpreting split test data, or deciding whether to ship a variant."
 ---
 
+*Modified by Darts, 2026-12-21: removed the "Further Reading" newsletter links.*
+
 ## A/B Test Analysis
 
 Evaluate A/B test results with statistical rigor and translate findings into clear product decisions.
@@ -73,10 +75,3 @@ If the user provides data files (CSV, Excel, or analytics exports), read and ana
 
 Think step by step. Save as markdown. Generate Python scripts for calculations if raw data is provided.
 
----
-
-### Further Reading
-
-- [A/B Testing 101 + Examples](https://www.productcompass.pm/p/ab-testing-101-for-pms)
-- [Testing Product Ideas: The Ultimate Validation Experiments Library](https://www.productcompass.pm/p/the-ultimate-experiments-library)
-- [Are You Tracking the Right Metrics?](https://www.productcompass.pm/p/are-you-tracking-the-right-metrics)

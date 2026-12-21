@@ -1,0 +1,97 @@
+{
+ "folder": "skills/workers-best-practices",
+ "content_sha256": "b743446fe386ca12709a8c7b93465873411ab84452749a9bf375eb508ae5f47e",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.cloudflare.com": [
+   "references/runtime-patterns.md:96",
+   "references/runtime-patterns.md:107"
+  ],
+  "api.example.com": [
+   "references/configuration.md:72",
+   "references/runtime-patterns.md:22",
+   "references/runtime-patterns.md:30",
+   "references/runtime-patterns.md:30",
+   "references/runtime-patterns.md:53"
+  ],
+  "developers.cloudflare.com": [
+   "SKILL.md:20",
+   "SKILL.md:20",
+   "SKILL.md:28",
+   "SKILL.md:28",
+   "SKILL.md:63"
+  ],
+  "github.com": [
+   "references/runtime-patterns.md:62",
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "my-other-worker.example.com": [
+   "references/runtime-patterns.md:142"
+  ],
+  "oxc.rs": [
+   "references/runtime-patterns.md:223"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/configuration.md",
+   "line": 67,
+   "detail": ".env file: **Check**: no string literals that look like API keys, tokens, or credentials. Verify `.env` is in `.gitignore` for local dev.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 650,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6305,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 6867,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-apis.md",
+   "bytes": 3927,
+   "kind": "text"
+  },
+  {
+   "file": "references/runtime-patterns.md",
+   "bytes": 14412,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2727,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2014,
+   "kind": "text"
+  }
+ ]
+}

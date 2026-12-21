@@ -1,0 +1,82 @@
+{
+ "folder": "skills/gcp-cloud-architect",
+ "content_sha256": "ede0bab7d9c6fd2621932f8504a033557bb2dea288dc28e14950b9b6192deb78",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 2105,
+ "suggested_min_class": "C",
+ "domains": {
+  "cloud.google.com": [
+   "SKILL.md:86"
+  ],
+  "console.cloud.google.com": [
+   "scripts/deployment_manager.py:154",
+   "scripts/deployment_manager.py:155"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "inventory-service.run.app": [
+   "references/service_selection.md:447"
+  ],
+  "my-app-api-xyz.a.run.app": [
+   "references/service_selection.md:404"
+  ],
+  "orders-service.run.app": [
+   "references/service_selection.md:425"
+  ],
+  "shipping-service.run.app": [
+   "references/service_selection.md:439"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13296,
+   "kind": "text"
+  },
+  {
+   "file": "references/architecture_patterns.md",
+   "bytes": 18496,
+   "kind": "text"
+  },
+  {
+   "file": "references/best_practices.md",
+   "bytes": 13160,
+   "kind": "text"
+  },
+  {
+   "file": "references/service_selection.md",
+   "bytes": 14600,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/architecture_designer.py",
+   "bytes": 35647,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cost_optimizer.py",
+   "bytes": 20649,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/deployment_manager.py",
+   "bytes": 24756,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2019,
+   "kind": "text"
+  }
+ ]
+}

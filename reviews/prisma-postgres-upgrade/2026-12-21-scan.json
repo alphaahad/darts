@@ -1,0 +1,128 @@
+{
+ "folder": "skills/prisma-postgres-upgrade",
+ "content_sha256": "45ccc40697319db718f7af4b0a29432c069b7cef38f6a36b37933fd3db7ff53c",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.prisma.io": [
+   "SKILL.md:24",
+   "SKILL.md:43",
+   "references/adopt-schema-and-migrations.md:78",
+   "references/client-api-mapping.md:54",
+   "references/client-api-mapping.md:89"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 60,
+   "detail": "npx runs a package from the registry: | 2 | Write the Prisma 8 `prisma.config.ts`, then `npx prisma skills sync` | `adopt-schema-and-migrations` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 94,
+   "detail": "npx runs a package from the registry: - Sign every other existing database (staging, production) with `npx prisma db sign`. The agent",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/adopt-schema-and-migrations.md",
+   "line": 33,
+   "detail": "npx runs a package from the registry: Then run `npx prisma skills sync`. Deploying on Compute later adds a `composer` section to the same",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/adopt-schema-and-migrations.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: - **Sign the existing database, then plan the baseline:** `npx prisma contract emit`,",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/adopt-schema-and-migrations.md",
+   "line": 47,
+   "detail": "npx runs a package from the registry: `npx prisma db sign`, `npx prisma migration plan`. The first plan on a signed database writes",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/adopt-schema-and-migrations.md",
+   "line": 66,
+   "detail": "npx runs a package from the registry: npx prisma7 migrate dev",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/adopt-schema-and-migrations.md",
+   "line": 72,
+   "detail": "npx runs a package from the registry: npx prisma contract emit && npx prisma db sign && npx prisma migration plan",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/client-api-mapping.md",
+   "line": 77,
+   "detail": "HTML comment addressed to the reader/agent: an .ejs view tsc never checks: undefined after the rewrite",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/verify-upgrade-checklist.md",
+   "line": 39,
+   "detail": "npx runs a package from the registry: `npx prisma db verify` against the signed database. Start the app with its own start command",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6693,
+   "kind": "text"
+  },
+  {
+   "file": "references/adopt-schema-and-migrations.md",
+   "bytes": 3700,
+   "kind": "text"
+  },
+  {
+   "file": "references/client-api-mapping.md",
+   "bytes": 4530,
+   "kind": "text"
+  },
+  {
+   "file": "references/verify-upgrade-checklist.md",
+   "bytes": 2731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

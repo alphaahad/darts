@@ -3,6 +3,8 @@ name: jlcpcb
 description: JLCPCB PCB fabrication and assembly — BOM/CPL generation, basic vs extended parts, assembly constraints, design rules, ordering workflow. Use with KiCad for JLCPCB manufacturing. Use this skill when the user mentions JLCPCB, wants to order PCBs or assembled boards, needs prototype bare PCBs and stencils, wants to know JLCPCB design rules and capabilities, or is asking about PCB manufacturing costs or turnaround times. For gerber/CPL export, stencil ordering, and BOM management, see the `bom` skill.
 ---
 
+*Modified by Darts, 2026-12-21: replaced the steps that run the bom skill's translator script (not included) with a plain description pointing to the `bom` skill.*
+
 # JLCPCB — PCB Fabrication & Assembly
 
 JLCPCB is a PCB fabrication and assembly service based in Shenzhen, China. It is a sister company to LCSC Electronics (common ownership) — they share the same parts library.
@@ -168,49 +170,33 @@ To fix rotation issues:
 ### Translating Altium / KiCad BOM and CPL files
 
 For boards exported from Altium (or other tools) whose BOM/CPL formats
-don't match JLCPCB's expected columns, the `bom` skill ships
-`translate_bom_pnp.py` to convert them. `<bom-skill-path>` is the installed bom skill directory. Two subcommands:
+don't match JLCPCB's expected columns, the files need converting first;
+the separate `bom` skill (not included here) covers this. The target formats:
 
-```bash
-# BOM: KiCad/Altium CSV → JLCPCB BOM CSV (Comment, Designator, Footprint,
-#                                         LCSC Part #, MPN, Manufacturer,
-#                                         Quantity, Notes), DNP rows left out, R1-R4 expanded.
-#                                         LCSC Part # is carried from the input's LCSC / JLCPCB
-#                                         column when it has one; otherwise empty: fill it before upload.
-python3 <bom-skill-path>/scripts/translate_bom_pnp.py bom input_bom.csv -o jlc_bom.csv
-
-# CPL: input CPL → JLCPCB Pick-and-Place CSV (Designator, Mid X, Mid Y,
-#                                              Layer, Rotation), with mil→mm
-#                                              and TopLayer/BottomLayer
-#                                              normalization
-python3 <bom-skill-path>/scripts/translate_bom_pnp.py pnp input_cpl.csv -o jlc_cpl.csv --units <in|mm>
-# (--units must name the unit the file was exported in: a KiCad position CSV
-#  has no unit marker and kicad-cli exports inches unless told --units mm)
-```
+- **BOM:** JLCPCB BOM CSV (Comment, Designator, Footprint, LCSC Part #, MPN,
+  Manufacturer, Quantity, Notes), DNP rows left out, ranges like R1-R4
+  expanded. LCSC Part # comes from the input's LCSC / JLCPCB column when it
+  has one; otherwise fill it before upload.
+- **CPL:** JLCPCB Pick-and-Place CSV (Designator, Mid X, Mid Y, Layer,
+  Rotation), in mm, with TopLayer/BottomLayer normalized. Check which unit
+  the file was exported in: a KiCad position CSV has no unit marker and
+  kicad-cli exports inches unless told `--units mm`.
 
 #### The 3-step PCBA upload workflow (avoids rejection)
 
 JLCPCB's PCBA web upload rejects orders when the CPL contains designators
 that aren't in the BOM (mechanical holes, fiducials, test points, etc.
-that appear in the CPL output but aren't assembly components). The
-translator's `--bom` filter mode solves this:
+that appear in the CPL output but aren't assembly components). To avoid
+this:
 
-1. **Translate the BOM first** — produces the JLCPCB-format BOM and
-   establishes the authoritative designator set:
-   ```bash
-   python3 <bom-skill-path>/scripts/translate_bom_pnp.py bom input_bom.csv -o jlc_bom.csv
-   ```
+1. **Convert the BOM first** — produces the JLCPCB-format BOM and
+   establishes the authoritative designator set.
 
-2. **Translate the CPL with `--bom` filter** — intersects CPL designators
-   with BOM designators, dropping orphans:
-   ```bash
-   python3 <bom-skill-path>/scripts/translate_bom_pnp.py pnp input_cpl.csv -o jlc_cpl.csv --units <in|mm> --bom jlc_bom.csv
-   ```
-   The returned `filtered_orphans` count plus `filtered_orphan_samples`
-   list lets the operator confirm which CPL rows were dropped — sanity-
-   check this list before uploading. Common orphans (mounting holes,
-   fiducials, test points) are expected; anything else may indicate a
-   BOM/PCB mismatch worth investigating.
+2. **Filter the CPL against the BOM** — keep only CPL designators that
+   are also in the BOM, dropping orphans. List which CPL rows were
+   dropped so the user can sanity-check them before uploading. Common
+   orphans (mounting holes, fiducials, test points) are expected;
+   anything else may indicate a BOM/PCB mismatch worth investigating.
 
 3. **Tabulate consigned-parts cost separately** — JLCPCB's quote does
    not auto-itemize consigned (user-supplied) part costs. Build a quote
@@ -220,8 +206,8 @@ translator's `--bom` filter mode solves this:
    understates true unit cost by the consigned-parts amount.
 
 This workflow is documented because JLCPCB's web upload UX silently
-rejects orphan-designator CPLs with an unhelpful error; the parity
-check via `--bom` is the single highest-value step in shipping a
+rejects orphan-designator CPLs with an unhelpful error; the BOM/CPL
+parity check is the single highest-value step in shipping a
 clean PCBA order.
 
 ## Tips

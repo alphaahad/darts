@@ -1,0 +1,116 @@
+{
+ "folder": "skills/deepchem",
+ "content_sha256": "1a23db850b34e218c55197775292f95db7c54b1d2ee73d71b0feb0405a23b012",
+ "files": 13,
+ "code_files": 4,
+ "code_lines": 893,
+ "suggested_min_class": "C",
+ "domains": {
+  "deepchem.readthedocs.io": [
+   "SKILL.md:91",
+   "SKILL.md:92",
+   "references/api_reference.md:128",
+   "references/api_reference.md:129",
+   "references/api_reference.md:130"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/api_reference.md:132",
+   "references/api_reference.md:133",
+   "references/api_reference.md:134"
+  ],
+  "huggingface.co": [
+   "references/review.md:84",
+   "references/review.md:85",
+   "references/review.md:86",
+   "references/review.md:87",
+   "references/workflows.md:60"
+  ],
+  "pypi.org": [
+   "references/api_reference.md:127",
+   "references/review.md:79"
+  ],
+  "www.dgl.ai": [
+   "references/review.md:69"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": "package install (check pinning): uv pip install --python .venv-deepchem/bin/python \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 789,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8567,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 8592,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_capabilities.md",
+   "bytes": 3758,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 5412,
+   "kind": "text"
+  },
+  {
+   "file": "references/typical_workflows.md",
+   "bytes": 3233,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 7343,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 6593,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/graph_neural_network.py",
+   "bytes": 9903,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/predict_solubility.py",
+   "bytes": 7166,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/transfer_learning.py",
+   "bytes": 11380,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2339,
+   "kind": "text"
+  }
+ ]
+}

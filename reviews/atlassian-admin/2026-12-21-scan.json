@@ -1,0 +1,62 @@
+{
+ "folder": "skills/atlassian-admin",
+ "content_sha256": "5ef0eaef5e45ac53331a52706134f42c7197311eb183ec19e6371a14847e7450",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 469,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 219,
+   "detail": "agent configuration: **Admin operations are NOT available via the Atlassian Remote MCP server** (bundled `.mcp.json`, server key `atlassian`). The canonical too",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13272,
+   "kind": "text"
+  },
+  {
+   "file": "assets/permission_scheme_template.json",
+   "bytes": 5981,
+   "kind": "text"
+  },
+  {
+   "file": "references/security-hardening-guide.md",
+   "bytes": 8105,
+   "kind": "text"
+  },
+  {
+   "file": "references/user-provisioning-checklist.md",
+   "bytes": 7232,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/permission_audit_tool.py",
+   "bytes": 17049,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1897,
+   "kind": "text"
+  }
+ ]
+}

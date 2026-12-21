@@ -1,0 +1,1116 @@
+{
+ "folder": "skills/database-lookup",
+ "content_sha256": "a493209395b93ba05d63021467479028c60f3c7358ff08e4b696fd48126d0e85",
+ "files": 86,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "alphafold.ebi.ac.uk": [
+   "references/alphafold.md:5",
+   "references/alphafold.md:23",
+   "references/alphafold.md:24",
+   "references/alphafold.md:25",
+   "references/alphafold.md:26"
+  ],
+  "api.bls.gov": [
+   "references/bls.md:6",
+   "references/bls.md:9",
+   "references/bls.md:57",
+   "references/bls.md:68"
+  ],
+  "api.census.gov": [
+   "SKILL.md:133",
+   "references/census.md:8",
+   "references/census.md:12",
+   "references/census.md:27",
+   "references/census.md:65"
+  ],
+  "api.clinpgx.org": [
+   "references/clinpgx.md:3",
+   "references/clinpgx.md:5",
+   "references/clinpgx.md:6"
+  ],
+  "api.clue.io": [
+   "references/lincs-l1000.md:8",
+   "references/lincs-l1000.md:36",
+   "references/lincs-l1000.md:39",
+   "references/lincs-l1000.md:42"
+  ],
+  "api.datacommons.org": [
+   "references/datacommons.md:6",
+   "references/datacommons.md:35",
+   "references/datacommons.md:46",
+   "references/datacommons.md:61",
+   "references/datacommons.md:66"
+  ],
+  "api.developers.addgene.org": [
+   "references/addgene.md:5",
+   "references/addgene.md:28"
+  ],
+  "api.drugbank.com": [
+   "references/drugbank.md:7",
+   "references/drugbank.md:20",
+   "references/drugbank.md:27"
+  ],
+  "api.fda.gov": [
+   "references/fda.md:5"
+  ],
+  "api.fiscaldata.treasury.gov": [
+   "references/treasury.md:8",
+   "references/treasury.md:57",
+   "references/treasury.md:105",
+   "references/treasury.md:119",
+   "references/treasury.md:133"
+  ],
+  "api.gdc.cancer.gov": [
+   "references/tcga-gdc.md:5",
+   "references/tcga-gdc.md:43",
+   "references/tcga-gdc.md:46",
+   "references/tcga-gdc.md:51"
+  ],
+  "api.geneontology.org": [
+   "references/gene-ontology.md:5",
+   "references/gene-ontology.md:5",
+   "references/gene-ontology.md:20",
+   "references/gene-ontology.md:24",
+   "references/gene-ontology.md:30"
+  ],
+  "api.genome.ucsc.edu": [
+   "references/ucsc-genome.md:8",
+   "references/ucsc-genome.md:75",
+   "references/ucsc-genome.md:80"
+  ],
+  "api.materialsproject.org": [
+   "references/materials-project.md:6",
+   "references/materials-project.md:22"
+  ],
+  "api.monarchinitiative.org": [
+   "references/monarch.md:5",
+   "references/monarch.md:33",
+   "references/monarch.md:36",
+   "references/monarch.md:39"
+  ],
+  "api.nasa.gov": [
+   "SKILL.md:127",
+   "references/nasa.md:6",
+   "references/nasa.md:12",
+   "references/nasa.md:56",
+   "references/nasa.md:86"
+  ],
+  "api.ncbi.nlm.nih.gov": [
+   "references/clinvar.md:6",
+   "references/clinvar.md:48",
+   "references/dbsnp.md:9",
+   "references/dbsnp.md:68",
+   "references/dbsnp.md:102"
+  ],
+  "api.omim.org": [
+   "references/omim.md:5",
+   "references/omim.md:23",
+   "references/omim.md:27",
+   "references/omim.md:33",
+   "references/omim.md:39"
+  ],
+  "api.openweathermap.org": [
+   "references/openweathermap.md:5",
+   "references/openweathermap.md:44",
+   "references/openweathermap.md:99",
+   "references/openweathermap.md:150",
+   "references/openweathermap.md:156"
+  ],
+  "api.platform.opentargets.org": [
+   "SKILL.md:99",
+   "references/opentargets.md:7",
+   "references/opentargets.md:14",
+   "references/opentargets.md:26",
+   "references/opentargets.md:362"
+  ],
+  "api.stlouisfed.org": [
+   "references/federal-reserve.md:6",
+   "references/federal-reserve.md:29",
+   "references/federal-reserve.md:52",
+   "references/federal-reserve.md:72",
+   "references/federal-reserve.md:81"
+  ],
+  "api.uspto.gov": [
+   "references/uspto.md:61"
+  ],
+  "api.waterdata.usgs.gov": [
+   "references/usgs.md:9"
+  ],
+  "api.worldbank.org": [
+   "references/worldbank.md:6",
+   "references/worldbank.md:32",
+   "references/worldbank.md:37",
+   "references/worldbank.md:46",
+   "references/worldbank.md:55"
+  ],
+  "apikeys.datacommons.org": [
+   "SKILL.md:125",
+   "references/datacommons.md:11"
+  ],
+  "apps.bea.gov": [
+   "SKILL.md:120",
+   "references/bea.md:8",
+   "references/bea.md:12",
+   "references/bea.md:39",
+   "references/bea.md:79"
+  ],
+  "aqs.epa.gov": [
+   "references/epa.md:33",
+   "references/epa.md:36",
+   "references/epa.md:42"
+  ],
+  "bindingdb.org": [
+   "references/bindingdb.md:5",
+   "references/bindingdb.md:6",
+   "references/bindingdb.md:28",
+   "references/bindingdb.md:36",
+   "references/bindingdb.md:41"
+  ],
+  "cancer.sanger.ac.uk": [
+   "references/cosmic.md:3",
+   "references/cosmic.md:5"
+  ],
+  "clinicaltrials.gov": [
+   "references/clinicaltrials.md:5",
+   "references/clinicaltrials.md:93",
+   "references/clinicaltrials.md:99",
+   "references/clinicaltrials.md:102"
+  ],
+  "clue.io": [
+   "SKILL.md:136",
+   "references/lincs-l1000.md:67"
+  ],
+  "dailymed.nlm.nih.gov": [
+   "references/dailymed.md:5",
+   "references/dailymed.md:33",
+   "references/dailymed.md:36",
+   "references/dailymed.md:39",
+   "references/dailymed.md:42"
+  ],
+  "data-api.ecb.europa.eu": [
+   "references/ecb.md:8",
+   "references/ecb.md:67",
+   "references/ecb.md:73",
+   "references/ecb.md:79",
+   "references/ecb.md:98"
+  ],
+  "data.bls.gov": [
+   "SKILL.md:121",
+   "references/bls.md:13",
+   "references/bls.md:118",
+   "references/bls.md:234"
+  ],
+  "data.ecb.europa.eu": [
+   "references/ecb.md:26"
+  ],
+  "data.epa.gov": [
+   "references/epa.md:3",
+   "references/epa.md:11"
+  ],
+  "data.rcsb.org": [
+   "references/pdb.md:4",
+   "references/pdb.md:6",
+   "references/pdb.md:19",
+   "references/pdb.md:23",
+   "references/pdb.md:29"
+  ],
+  "data.sdss.org": [
+   "references/sdss.md:117"
+  ],
+  "data.sec.gov": [
+   "references/sec-edgar.md:7",
+   "references/sec-edgar.md:9",
+   "references/sec-edgar.md:73",
+   "references/sec-edgar.md:78",
+   "references/sec-edgar.md:113"
+  ],
+  "data.uspto.gov": [
+   "SKILL.md:124",
+   "references/uspto.md:20",
+   "references/uspto.md:22",
+   "references/uspto.md:26",
+   "references/uspto.md:27"
+  ],
+  "developers.addgene.org": [
+   "SKILL.md:135",
+   "references/addgene.md:40"
+  ],
+  "docs.cbioportal.org": [
+   "references/cbioportal.md:193"
+  ],
+  "docs.datacommons.org": [
+   "references/datacommons.md:206",
+   "references/datacommons.md:206"
+  ],
+  "docs.developers.addgene.org": [
+   "references/addgene.md:39"
+  ],
+  "docs.drugbank.com": [
+   "references/drugbank.md:6",
+   "references/drugbank.md:27"
+  ],
+  "docs.materialsproject.org": [
+   "references/materials-project.md:118"
+  ],
+  "docs.myvariant.info": [
+   "references/myvariant.md:4",
+   "references/myvariant.md:5"
+  ],
+  "download.bls.gov": [
+   "references/bls.md:235"
+  ],
+  "downloads.thebiogrid.org": [
+   "references/biogrid.md:108"
+  ],
+  "earthquake.usgs.gov": [
+   "references/usgs.md:15",
+   "references/usgs.md:58",
+   "references/usgs.md:67",
+   "references/usgs.md:82",
+   "references/usgs.md:83"
+  ],
+  "ec.europa.eu": [
+   "references/eurostat.md:8",
+   "references/eurostat.md:13",
+   "references/eurostat.md:50",
+   "references/eurostat.md:55",
+   "references/eurostat.md:60"
+  ],
+  "europepmc.org": [
+   "references/ena.md:288"
+  ],
+  "eutils.ncbi.nlm.nih.gov": [
+   "references/clinvar.md:4",
+   "references/clinvar.md:21",
+   "references/clinvar.md:25",
+   "references/clinvar.md:31",
+   "references/clinvar.md:35"
+  ],
+  "exoplanetarchive.ipac.caltech.edu": [
+   "references/nasa-exoplanet-archive.md:6",
+   "references/nasa-exoplanet-archive.md:28",
+   "references/nasa-exoplanet-archive.md:33",
+   "references/nasa-exoplanet-archive.md:38",
+   "references/nasa-exoplanet-archive.md:43"
+  ],
+  "files.rcsb.org": [
+   "references/pdb.md:7",
+   "references/pdb.md:98",
+   "references/pdb.md:99"
+  ],
+  "fiscaldata.treasury.gov": [
+   "references/treasury.md:208"
+  ],
+  "fred.stlouisfed.org": [
+   "SKILL.md:119",
+   "references/federal-reserve.md:11",
+   "references/fred.md:12"
+  ],
+  "ftp.ncbi.nlm.nih.gov": [
+   "references/clinvar.md:123",
+   "references/dbsnp.md:119"
+  ],
+  "ghoapi.azureedge.net": [
+   "references/who.md:8",
+   "references/who.md:33",
+   "references/who.md:68",
+   "references/who.md:110",
+   "references/who.md:115"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/rummageo.md:4",
+   "references/rummageo.md:5",
+   "references/uspto.md:1"
+  ],
+  "gnomad.broadinstitute.org": [
+   "SKILL.md:100",
+   "references/gnomad.md:8",
+   "references/gnomad.md:19"
+  ],
+  "golr.geneontology.org": [
+   "references/gene-ontology.md:6"
+  ],
+  "grch37.rest.ensembl.org": [
+   "references/ensembl.md:17"
+  ],
+  "gtexportal.org": [
+   "references/gtex.md:8",
+   "references/gtex.md:138"
+  ],
+  "home.openweathermap.org": [
+   "references/openweathermap.md:9"
+  ],
+  "home.treasury.gov": [
+   "references/treasury.md:51"
+  ],
+  "jaspar.elixir.no": [
+   "references/jaspar.md:5",
+   "references/jaspar.md:34",
+   "references/jaspar.md:37",
+   "references/jaspar.md:40",
+   "references/jaspar.md:47"
+  ],
+  "materialsproject.org": [
+   "SKILL.md:126",
+   "references/materials-project.md:11"
+  ],
+  "myvariant.info": [
+   "references/myvariant.md:3"
+  ],
+  "omim.org": [
+   "SKILL.md:130",
+   "references/omim.md:9",
+   "references/omim.md:48"
+  ],
+  "ontology.jax.org": [
+   "references/hpo.md:3",
+   "references/hpo.md:20",
+   "references/hpo.md:25",
+   "references/hpo.md:26"
+  ],
+  "open.fda.gov": [
+   "SKILL.md:123",
+   "references/fda.md:9"
+  ],
+  "openweathermap.org": [
+   "SKILL.md:129",
+   "references/openweathermap.md:14",
+   "references/openweathermap.md:186",
+   "references/openweathermap.md:247",
+   "references/openweathermap.md:266"
+  ],
+  "physics.nist.gov": [
+   "references/nist.md:11",
+   "references/nist.md:18",
+   "references/nist.md:24",
+   "references/nist.md:30",
+   "references/nist.md:40"
+  ],
+  "platform-docs.opentargets.org": [
+   "references/opentargets.md:362"
+  ],
+  "platform.opentargets.org": [
+   "references/opentargets.md:360"
+  ],
+  "pubchem.ncbi.nlm.nih.gov": [
+   "references/pubchem.md:6",
+   "references/pubchem.md:150"
+  ],
+  "purl.obolibrary.org": [
+   "references/chebi.md:69"
+  ],
+  "reactome.org": [
+   "references/reactome.md:6"
+  ],
+  "regulomedb.org": [
+   "references/regulomedb.md:8",
+   "references/regulomedb.md:9"
+  ],
+  "rest.ensembl.org": [
+   "references/ensembl.md:6",
+   "references/ensembl.md:11",
+   "references/ensembl.md:49",
+   "references/ensembl.md:50",
+   "references/ensembl.md:90"
+  ],
+  "rest.kegg.jp": [
+   "references/kegg.md:5",
+   "references/kegg.md:47",
+   "references/kegg.md:50",
+   "references/kegg.md:53",
+   "references/kegg.md:56"
+  ],
+  "rest.uniprot.org": [
+   "SKILL.md:170",
+   "references/uniprot.md:6",
+   "references/uniprot.md:40",
+   "references/uniprot.md:45",
+   "references/uniprot.md:50"
+  ],
+  "rummageo.com": [
+   "SKILL.md:101",
+   "references/rummageo.md:3",
+   "references/rummageo.md:11"
+  ],
+  "schlotterer.notion.site": [
+   "references/nasa.md:36"
+  ],
+  "science.nasa.gov": [
+   "references/nasa.md:22",
+   "references/nasa.md:23",
+   "references/nasa.md:24"
+  ],
+  "search.patentsview.org": [
+   "references/uspto.md:8",
+   "references/uspto.md:53"
+  ],
+  "search.rcsb.org": [
+   "references/pdb.md:5",
+   "references/pdb.md:45"
+  ],
+  "service.azul.data.humancellatlas.org": [
+   "references/hca.md:5",
+   "references/hca.md:29",
+   "references/hca.md:32",
+   "references/hca.md:38"
+  ],
+  "simbad.cds.unistra.fr": [
+   "references/simbad.md:9",
+   "references/simbad.md:14",
+   "references/simbad.md:19",
+   "references/simbad.md:20",
+   "references/simbad.md:53"
+  ],
+  "skyserver.sdss.org": [
+   "references/sdss.md:6",
+   "references/sdss.md:30",
+   "references/sdss.md:64",
+   "references/sdss.md:110",
+   "references/sdss.md:132"
+  ],
+  "string-db.org": [
+   "references/string.md:6",
+   "references/string.md:39",
+   "references/string.md:73",
+   "references/string.md:117",
+   "references/string.md:135"
+  ],
+  "support.disgenet.com": [
+   "references/disgenet.md:19"
+  ],
+  "tsdr.uspto.gov": [
+   "references/uspto.md:71"
+  ],
+  "tsdrapi.uspto.gov": [
+   "references/uspto.md:72"
+  ],
+  "waterservices.usgs.gov": [
+   "references/usgs.md:11",
+   "references/usgs.md:140",
+   "references/usgs.md:177",
+   "references/usgs.md:227",
+   "references/usgs.md:238"
+  ],
+  "webbook.nist.gov": [
+   "references/nist.md:78",
+   "references/nist.md:85",
+   "references/nist.md:90",
+   "references/nist.md:95",
+   "references/nist.md:100"
+  ],
+  "webservice.thebiogrid.org": [
+   "SKILL.md:131",
+   "references/biogrid.md:5",
+   "references/biogrid.md:9",
+   "references/biogrid.md:22",
+   "references/biogrid.md:26"
+  ],
+  "wiki.thebiogrid.org": [
+   "references/biogrid.md:111"
+  ],
+  "www.alphavantage.co": [
+   "SKILL.md:132",
+   "references/alphavantage.md:8",
+   "references/alphavantage.md:14",
+   "references/alphavantage.md:42",
+   "references/alphavantage.md:99"
+  ],
+  "www.bindingdb.org": [
+   "references/bindingdb.md:84",
+   "references/bindingdb.md:86"
+  ],
+  "www.brenda-enzymes.org": [
+   "references/brenda.md:7",
+   "references/brenda.md:11",
+   "references/brenda.md:52",
+   "references/brenda.md:78"
+  ],
+  "www.cbioportal.org": [
+   "references/cbioportal.md:5",
+   "references/cbioportal.md:41",
+   "references/cbioportal.md:42",
+   "references/cbioportal.md:67",
+   "references/cbioportal.md:83"
+  ],
+  "www.census.gov": [
+   "references/datacommons.md:159"
+  ],
+  "www.crystallography.net": [
+   "references/cod.md:6",
+   "references/cod.md:87",
+   "references/cod.md:95"
+  ],
+  "www.disgenet.com": [
+   "SKILL.md:134",
+   "references/disgenet.md:3",
+   "references/disgenet.md:4",
+   "references/disgenet.md:7"
+  ],
+  "www.ebi.ac.uk": [
+   "references/chebi.md:4",
+   "references/chebi.md:5",
+   "references/chebi.md:22",
+   "references/chebi.md:26",
+   "references/chebi.md:32"
+  ],
+  "www.encodeproject.org": [
+   "references/encode.md:5",
+   "references/encode.md:34",
+   "references/encode.md:37",
+   "references/encode.md:40"
+  ],
+  "www.epa.gov": [
+   "references/epa.md:4"
+  ],
+  "www.kegg.jp": [
+   "references/kegg.md:80"
+  ],
+  "www.metabolomicsworkbench.org": [
+   "references/metabolomics-workbench.md:5",
+   "references/metabolomics-workbench.md:74",
+   "references/metabolomics-workbench.md:77",
+   "references/metabolomics-workbench.md:80",
+   "references/metabolomics-workbench.md:83"
+  ],
+  "www.mousemine.org": [
+   "references/mousemine.md:5",
+   "references/mousemine.md:24",
+   "references/mousemine.md:27"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "SKILL.md:122",
+   "references/clinvar.md:5",
+   "references/clinvar.md:9",
+   "references/clinvar.md:56",
+   "references/geo.md:8"
+  ],
+  "www.ncdc.noaa.gov": [
+   "SKILL.md:128",
+   "references/noaa.md:5",
+   "references/noaa.md:9",
+   "references/noaa.md:48",
+   "references/noaa.md:91"
+  ],
+  "www.ncei.noaa.gov": [
+   "references/noaa.md:201"
+  ],
+  "www.proteinatlas.org": [
+   "references/human-protein-atlas.md:5",
+   "references/human-protein-atlas.md:22",
+   "references/human-protein-atlas.md:25",
+   "references/human-protein-atlas.md:45"
+  ],
+  "www.sec.gov": [
+   "references/sec-edgar.md:8",
+   "references/sec-edgar.md:30",
+   "references/sec-edgar.md:34",
+   "references/sec-edgar.md:51",
+   "references/sec-edgar.md:54"
+  ],
+  "www.uspto.gov": [
+   "references/uspto.md:21"
+  ],
+  "www.who.int": [
+   "references/who.md:283"
+  ],
+  "zinc.docking.org": [
+   "references/zinc.md:6"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md` | Declared Class C external API domains in compatibility; removed .env file reading instructions in favor of environment va",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": ".env file: | 2026-12-14 | `references/uspto.md` | Removed .env loading instruction in favor of USPTO_ODP_API_KEY environment variable only | SAFETY.md R13 | not",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: declared Class C external API domains in compatibility, removed .env file reading instructions in favor of enviro",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 111,
+   "detail": ".env file: 3. **Read only the named environment variable** — check only the exact environment variable required for the selected database; never read `.env` fil",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 138,
+   "detail": "Approval, entitlement and cost vary by provider; a website account may not grant API access. Some APIs work without keys but have lower rate limits. Prefer a ke",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 160,
+   "detail": ".env file: **Step 2 — Proceed without when allowed.** If the environment variable is not set, do not read `.env` files on disk; proceed without the key when pos",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/uspto.md",
+   "line": 1,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: removed .env file loading reference in favor of environment variable USPTO_ODP_API_KEY only (R13). Original: http",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1031,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 27706,
+   "kind": "text"
+  },
+  {
+   "file": "references/addgene.md",
+   "bytes": 1818,
+   "kind": "text"
+  },
+  {
+   "file": "references/alphafold.md",
+   "bytes": 3056,
+   "kind": "text"
+  },
+  {
+   "file": "references/alphavantage.md",
+   "bytes": 8386,
+   "kind": "text"
+  },
+  {
+   "file": "references/bea.md",
+   "bytes": 15025,
+   "kind": "text"
+  },
+  {
+   "file": "references/bindingdb.md",
+   "bytes": 3083,
+   "kind": "text"
+  },
+  {
+   "file": "references/biogrid.md",
+   "bytes": 3996,
+   "kind": "text"
+  },
+  {
+   "file": "references/bls.md",
+   "bytes": 9519,
+   "kind": "text"
+  },
+  {
+   "file": "references/brenda.md",
+   "bytes": 3003,
+   "kind": "text"
+  },
+  {
+   "file": "references/cbioportal.md",
+   "bytes": 7790,
+   "kind": "text"
+  },
+  {
+   "file": "references/census.md",
+   "bytes": 9447,
+   "kind": "text"
+  },
+  {
+   "file": "references/chebi.md",
+   "bytes": 3704,
+   "kind": "text"
+  },
+  {
+   "file": "references/chembl.md",
+   "bytes": 2800,
+   "kind": "text"
+  },
+  {
+   "file": "references/clinicaltrials.md",
+   "bytes": 3540,
+   "kind": "text"
+  },
+  {
+   "file": "references/clinpgx.md",
+   "bytes": 1556,
+   "kind": "text"
+  },
+  {
+   "file": "references/clinvar.md",
+   "bytes": 4355,
+   "kind": "text"
+  },
+  {
+   "file": "references/cod.md",
+   "bytes": 3199,
+   "kind": "text"
+  },
+  {
+   "file": "references/cosmic.md",
+   "bytes": 1392,
+   "kind": "text"
+  },
+  {
+   "file": "references/dailymed.md",
+   "bytes": 1870,
+   "kind": "text"
+  },
+  {
+   "file": "references/database_selection_guide.md",
+   "bytes": 10445,
+   "kind": "text"
+  },
+  {
+   "file": "references/datacommons.md",
+   "bytes": 7351,
+   "kind": "text"
+  },
+  {
+   "file": "references/dbsnp.md",
+   "bytes": 3676,
+   "kind": "text"
+  },
+  {
+   "file": "references/disgenet.md",
+   "bytes": 1425,
+   "kind": "text"
+  },
+  {
+   "file": "references/drugbank.md",
+   "bytes": 1394,
+   "kind": "text"
+  },
+  {
+   "file": "references/ecb.md",
+   "bytes": 5465,
+   "kind": "text"
+  },
+  {
+   "file": "references/emdb.md",
+   "bytes": 1126,
+   "kind": "text"
+  },
+  {
+   "file": "references/ena.md",
+   "bytes": 10498,
+   "kind": "text"
+  },
+  {
+   "file": "references/encode.md",
+   "bytes": 1850,
+   "kind": "text"
+  },
+  {
+   "file": "references/ensembl.md",
+   "bytes": 14889,
+   "kind": "text"
+  },
+  {
+   "file": "references/epa.md",
+   "bytes": 1945,
+   "kind": "text"
+  },
+  {
+   "file": "references/eurostat.md",
+   "bytes": 7704,
+   "kind": "text"
+  },
+  {
+   "file": "references/fda.md",
+   "bytes": 2213,
+   "kind": "text"
+  },
+  {
+   "file": "references/federal-reserve.md",
+   "bytes": 7097,
+   "kind": "text"
+  },
+  {
+   "file": "references/fred.md",
+   "bytes": 10467,
+   "kind": "text"
+  },
+  {
+   "file": "references/gene-ontology.md",
+   "bytes": 4656,
+   "kind": "text"
+  },
+  {
+   "file": "references/geo.md",
+   "bytes": 3999,
+   "kind": "text"
+  },
+  {
+   "file": "references/gnomad.md",
+   "bytes": 3668,
+   "kind": "text"
+  },
+  {
+   "file": "references/gtex.md",
+   "bytes": 4302,
+   "kind": "text"
+  },
+  {
+   "file": "references/gwas-catalog.md",
+   "bytes": 1692,
+   "kind": "text"
+  },
+  {
+   "file": "references/hca.md",
+   "bytes": 1434,
+   "kind": "text"
+  },
+  {
+   "file": "references/hpo.md",
+   "bytes": 1256,
+   "kind": "text"
+  },
+  {
+   "file": "references/human-protein-atlas.md",
+   "bytes": 1278,
+   "kind": "text"
+  },
+  {
+   "file": "references/interpro.md",
+   "bytes": 3616,
+   "kind": "text"
+  },
+  {
+   "file": "references/jaspar.md",
+   "bytes": 1525,
+   "kind": "text"
+  },
+  {
+   "file": "references/kegg.md",
+   "bytes": 2672,
+   "kind": "text"
+  },
+  {
+   "file": "references/lincs-l1000.md",
+   "bytes": 2258,
+   "kind": "text"
+  },
+  {
+   "file": "references/materials-project.md",
+   "bytes": 5033,
+   "kind": "text"
+  },
+  {
+   "file": "references/metabolomics-workbench.md",
+   "bytes": 4033,
+   "kind": "text"
+  },
+  {
+   "file": "references/monarch.md",
+   "bytes": 1561,
+   "kind": "text"
+  },
+  {
+   "file": "references/mousemine.md",
+   "bytes": 1612,
+   "kind": "text"
+  },
+  {
+   "file": "references/myvariant.md",
+   "bytes": 1368,
+   "kind": "text"
+  },
+  {
+   "file": "references/nasa-exoplanet-archive.md",
+   "bytes": 4497,
+   "kind": "text"
+  },
+  {
+   "file": "references/nasa.md",
+   "bytes": 3198,
+   "kind": "text"
+  },
+  {
+   "file": "references/ncbi-gene.md",
+   "bytes": 1764,
+   "kind": "text"
+  },
+  {
+   "file": "references/ncbi-protein.md",
+   "bytes": 3405,
+   "kind": "text"
+  },
+  {
+   "file": "references/ncbi-taxonomy.md",
+   "bytes": 3861,
+   "kind": "text"
+  },
+  {
+   "file": "references/nist.md",
+   "bytes": 3790,
+   "kind": "text"
+  },
+  {
+   "file": "references/noaa.md",
+   "bytes": 6915,
+   "kind": "text"
+  },
+  {
+   "file": "references/omim.md",
+   "bytes": 3626,
+   "kind": "text"
+  },
+  {
+   "file": "references/opentargets.md",
+   "bytes": 7538,
+   "kind": "text"
+  },
+  {
+   "file": "references/openweathermap.md",
+   "bytes": 8624,
+   "kind": "text"
+  },
+  {
+   "file": "references/pdb.md",
+   "bytes": 3368,
+   "kind": "text"
+  },
+  {
+   "file": "references/pride.md",
+   "bytes": 1469,
+   "kind": "text"
+  },
+  {
+   "file": "references/pubchem.md",
+   "bytes": 3641,
+   "kind": "text"
+  },
+  {
+   "file": "references/quickgo.md",
+   "bytes": 1585,
+   "kind": "text"
+  },
+  {
+   "file": "references/reactome.md",
+   "bytes": 3105,
+   "kind": "text"
+  },
+  {
+   "file": "references/regulomedb.md",
+   "bytes": 2158,
+   "kind": "text"
+  },
+  {
+   "file": "references/retrieval-contract.md",
+   "bytes": 7538,
+   "kind": "text"
+  },
+  {
+   "file": "references/rummageo.md",
+   "bytes": 1390,
+   "kind": "text"
+  },
+  {
+   "file": "references/sdss.md",
+   "bytes": 4590,
+   "kind": "text"
+  },
+  {
+   "file": "references/sec-edgar.md",
+   "bytes": 8771,
+   "kind": "text"
+  },
+  {
+   "file": "references/simbad.md",
+   "bytes": 13033,
+   "kind": "text"
+  },
+  {
+   "file": "references/sra.md",
+   "bytes": 4734,
+   "kind": "text"
+  },
+  {
+   "file": "references/string.md",
+   "bytes": 8190,
+   "kind": "text"
+  },
+  {
+   "file": "references/tcga-gdc.md",
+   "bytes": 2056,
+   "kind": "text"
+  },
+  {
+   "file": "references/treasury.md",
+   "bytes": 7546,
+   "kind": "text"
+  },
+  {
+   "file": "references/ucsc-genome.md",
+   "bytes": 3536,
+   "kind": "text"
+  },
+  {
+   "file": "references/uniprot.md",
+   "bytes": 7567,
+   "kind": "text"
+  },
+  {
+   "file": "references/usgs.md",
+   "bytes": 10402,
+   "kind": "text"
+  },
+  {
+   "file": "references/uspto.md",
+   "bytes": 5127,
+   "kind": "text"
+  },
+  {
+   "file": "references/who.md",
+   "bytes": 9173,
+   "kind": "text"
+  },
+  {
+   "file": "references/worldbank.md",
+   "bytes": 7370,
+   "kind": "text"
+  },
+  {
+   "file": "references/zinc.md",
+   "bytes": 6038,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2922,
+   "kind": "text"
+  }
+ ]
+}

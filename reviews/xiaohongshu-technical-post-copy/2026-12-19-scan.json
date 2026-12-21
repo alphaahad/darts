@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\xiaohongshu-technical-post-copy",
+ "content_sha256": "7ce66ce4f29eead48f4f6c3bfac9e3f91d7d7c6c19947e635f4c8334700c6eee",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:6"
+  ],
+  "www.gnu.org": [
+   "LICENSE:579"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 33447,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2271,
+   "kind": "text"
+  }
+ ]
+}

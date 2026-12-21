@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\alfworld-receptacle-operator",
+ "content_sha256": "3bfdc2c5468befff4965ca685249cc6fd5dc5e9f66d40ee7d8a87083a5f9eb36",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1063,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2183,
+   "kind": "text"
+  },
+  {
+   "file": "references/state_diagrams.md",
+   "bytes": 71,
+   "kind": "text"
+  }
+ ]
+}

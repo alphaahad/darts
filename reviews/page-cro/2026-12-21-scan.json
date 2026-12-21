@@ -1,0 +1,41 @@
+{
+ "folder": "skills/page-cro",
+ "content_sha256": "48bceb0086e88e837d628e1f9c6e0160f2414b0987d99db20c2502d555e22b25",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 427,
+ "suggested_min_class": "C",
+ "domains": {
+  "example.com": [
+   "scripts/conversion_audit.py:6"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9545,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/conversion_audit.py",
+   "bytes": 15308,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1868,
+   "kind": "text"
+  }
+ ]
+}

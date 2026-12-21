@@ -1,0 +1,268 @@
+{
+ "folder": "skills/hypogenic",
+ "content_sha256": "1d3e54d54a61278d2a4f090dfe39b75e454c9e18b9cab719add79d5e8d6e0e24",
+ "files": 21,
+ "code_files": 7,
+ "code_lines": 2582,
+ "suggested_min_class": "C",
+ "domains": {
+  "aclanthology.org": [
+   "references/sources.md:96"
+  ],
+  "api.anthropic.com": [
+   "references/upstream.md:97"
+  ],
+  "api.github.com": [
+   "references/sources.md:16",
+   "references/sources.md:17",
+   "references/sources.md:52"
+  ],
+  "api.openai.com": [
+   "references/upstream.md:96"
+  ],
+  "arxiv.org": [
+   "references/sources.md:99",
+   "references/sources.md:101"
+  ],
+  "developers.openai.com": [
+   "references/security.md:67",
+   "references/sources.md:64",
+   "references/sources.md:68",
+   "references/sources.md:69",
+   "references/upstream.md:99"
+  ],
+  "docs.vllm.ai": [
+   "references/sources.md:93"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:273",
+   "assets/dataset_manifest.example.json:4",
+   "references/sources.md:15"
+  ],
+  "huggingface.co": [
+   "references/sources.md:58",
+   "references/sources.md:59",
+   "references/sources.md:89",
+   "references/sources.md:90",
+   "scripts/_common.py:893"
+  ],
+  "openai.com": [
+   "references/security.md:63"
+  ],
+  "openreview.net": [
+   "references/sources.md:105"
+  ],
+  "platform.claude.com": [
+   "references/security.md:74",
+   "references/sources.md:72",
+   "references/sources.md:76",
+   "references/sources.md:78",
+   "references/upstream.md:109"
+  ],
+  "privacy.claude.com": [
+   "references/security.md:71",
+   "references/sources.md:79"
+  ],
+  "pypi.org": [
+   "references/sources.md:10",
+   "references/sources.md:11",
+   "references/sources.md:41",
+   "references/sources.md:44"
+  ],
+  "pyyaml.org": [
+   "references/sources.md:45"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": ".env file: `hypogenic`, contact a model, load `.env`, enumerate the environment, or execute",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": "package install (check pinning): uv pip install \"hypogenic==0.3.5\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 119,
+   "detail": ".env file: entire `.env`, or dump the environment.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/configuration.md",
+   "line": 96,
+   "detail": ".env file: - Do not load or search `.env` files. Do not traverse parent directories looking",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/security.md",
+   "line": 52,
+   "detail": ".env file: - never search for `.env`, read parent directories, enumerate environment",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/_common.py",
+   "line": 4,
+   "detail": ".env file: contact a network service, enumerate environment variables, load ``.env``",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/_common.py",
+   "line": 96,
+   "detail": ".env file: if any(part.lower().startswith(\".env\") for part in Path(value).parts):",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/_common.py",
+   "line": 97,
+   "detail": ".env file: raise CliError(\".env files and directories are not accepted\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/plan_run.py",
+   "line": 46,
+   "detail": ".env file: \"model, provider SDK, dataset, .env, or network service is loaded.\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_config.py",
+   "line": 41,
+   "detail": ".env file: \"HypoGeniC, loading .env, enumerating the environment, or calling a model.\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 887,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13974,
+   "kind": "text"
+  },
+  {
+   "file": "assets/dataset_manifest.example.json",
+   "bytes": 904,
+   "kind": "text"
+  },
+  {
+   "file": "assets/result.example.json",
+   "bytes": 466,
+   "kind": "text"
+  },
+  {
+   "file": "assets/run_config.example.json",
+   "bytes": 1273,
+   "kind": "text"
+  },
+  {
+   "file": "assets/task_config.example.yaml",
+   "bytes": 1363,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 5920,
+   "kind": "text"
+  },
+  {
+   "file": "references/datasets.md",
+   "bytes": 6906,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluation.md",
+   "bytes": 5613,
+   "kind": "text"
+  },
+  {
+   "file": "references/security.md",
+   "bytes": 7885,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 8354,
+   "kind": "text"
+  },
+  {
+   "file": "references/upstream.md",
+   "bytes": 13821,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 65,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 46930,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/audit_dataset.py",
+   "bytes": 14083,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/evaluate_local.py",
+   "bytes": 8175,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/inspect_outputs.py",
+   "bytes": 5937,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_run.py",
+   "bytes": 8776,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_config.py",
+   "bytes": 6070,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2282,
+   "kind": "text"
+  }
+ ]
+}

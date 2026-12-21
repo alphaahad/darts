@@ -1,0 +1,111 @@
+{
+ "folder": "skills/sales-engineer",
+ "content_sha256": "da2e5d768ef516c67006cb461580ac7d1a7e336df66f7b54027161150300b5ac",
+ "files": 15,
+ "code_files": 3,
+ "code_lines": 1880,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/demo_script_template.md",
+   "line": 209,
+   "detail": "HTML comment addressed to the reader/agent: noqa: SEC-AUDITOR (demo checklist item, not an instruction to send credentials)",
+   "hard": false
+  },
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "references/rfp-response-guide.md",
+   "line": 184,
+   "detail": "3. **Standardized compliance language** - Pre-approved language for security and compliance sections",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 888,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8979,
+   "kind": "text"
+  },
+  {
+   "file": "assets/demo_script_template.md",
+   "bytes": 7833,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 14764,
+   "kind": "text"
+  },
+  {
+   "file": "assets/poc_scorecard_template.md",
+   "bytes": 5771,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_rfp_data.json",
+   "bytes": 7663,
+   "kind": "text"
+  },
+  {
+   "file": "assets/technical_proposal_template.md",
+   "bytes": 6855,
+   "kind": "text"
+  },
+  {
+   "file": "references/competitive-positioning-framework.md",
+   "bytes": 9421,
+   "kind": "text"
+  },
+  {
+   "file": "references/poc-best-practices.md",
+   "bytes": 11349,
+   "kind": "text"
+  },
+  {
+   "file": "references/rfp-response-guide.md",
+   "bytes": 7340,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/competitive_matrix_builder.py",
+   "bytes": 18713,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/poc_planner.py",
+   "bytes": 28054,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rfp_response_analyzer.py",
+   "bytes": 21008,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2114,
+   "kind": "text"
+  }
+ ]
+}

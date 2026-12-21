@@ -1,0 +1,94 @@
+{
+ "folder": "skills/expo-web-to-native",
+ "content_sha256": "b893515da0b1f5cf2d1d3fbce3943c520dbef22ed10b388281ce8b240993f06a",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "expo.dev": [
+   "SKILL.md:9",
+   "SKILL.md:82"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "references/verify-on-device.md:1",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | `references/verify-on-device.md` | Replaced `npx --yes @expo/agent-cli@latest` with `npx --no @expo/agent-cli` a",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/verify-on-device.md",
+   "line": 18,
+   "detail": "package install (check pinning): # npm i -g agent-browser@<pinned-version> && agent-browser install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/verify-on-device.md",
+   "line": 19,
+   "detail": "package install (check pinning): # npm i -g @swmansion/argent@<pinned-version>",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 841,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10649,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 410,
+   "kind": "text"
+  },
+  {
+   "file": "references/false-friends.md",
+   "bytes": 10235,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-patterns.md",
+   "bytes": 4437,
+   "kind": "text"
+  },
+  {
+   "file": "references/run-as-goal.md",
+   "bytes": 3757,
+   "kind": "text"
+  },
+  {
+   "file": "references/verify-on-device.md",
+   "bytes": 4919,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2202,
+   "kind": "text"
+  }
+ ]
+}

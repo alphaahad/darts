@@ -1,7 +1,7 @@
 {
   "id": "pay-the-bills",
   "name": "Pay The Bills",
-  "description": "Works the bill pile from the AP inbox all the way to a staged payment run \u2014 reads and codes every bill, then checks the cash position before a dollar is committed, then stages the run for one-click approval and keeps...",
+  "description": "Works the bill pile from the AP inbox all the way to a staged payment run — reads and codes every bill, then checks the cash position before a dollar is committed, then stages the run for one-click approval and keeps...",
   "categories": {
     "primary": "business/small-business",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/pay-the-bills/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/pay-the-bills/2026-12-14-checklist.md",
     "approved": "2026-12-14",

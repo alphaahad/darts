@@ -1,0 +1,177 @@
+{
+ "folder": "skills/medical-device-software",
+ "content_sha256": "1fb2593ef10eca5063a55fc819c20b65631b8d013e41fb7b1a5d8848c1697dba",
+ "files": 16,
+ "code_files": 4,
+ "code_lines": 1127,
+ "suggested_min_class": "C",
+ "domains": {
+  "alcohen.com": [
+   "references/lifecycle_requirements_by_class.md:84",
+   "references/soup_and_traceability.md:87"
+  ],
+  "blog.johner-institute.com": [
+   "references/classification_and_documentation_levels.md:155",
+   "references/lifecycle_requirements_by_class.md:86"
+  ],
+  "bsigroup.com": [
+   "references/classification_and_documentation_levels.md:162",
+   "references/lifecycle_requirements_by_class.md:89",
+   "references/secure_lifecycle_81001_5_1.md:98",
+   "references/soup_and_traceability.md:89"
+  ],
+  "bugreports.qt.io": [
+   "assets/soup_register.example.csv:4",
+   "scripts/soup_register_check.py:67"
+  ],
+  "cdn.standards.iteh.ai": [
+   "references/lifecycle_requirements_by_class.md:88",
+   "references/secure_lifecycle_81001_5_1.md:92"
+  ],
+  "fda.gov": [
+   "references/classification_and_documentation_levels.md:157",
+   "references/soup_and_traceability.md:92"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "health.ec.europa.eu": [
+   "references/secure_lifecycle_81001_5_1.md:96"
+  ],
+  "openssl-library.org": [
+   "assets/soup_register.example.csv:2",
+   "scripts/soup_register_check.py:65"
+  ],
+  "quickbirdmedical.com": [
+   "references/classification_and_documentation_levels.md:163"
+  ],
+  "simq.de": [
+   "references/classification_and_documentation_levels.md:156",
+   "references/lifecycle_requirements_by_class.md:85",
+   "references/soup_and_traceability.md:88"
+  ],
+  "single-market-economy.ec.europa.eu": [
+   "references/classification_and_documentation_levels.md:161"
+  ],
+  "standards.iteh.ai": [
+   "references/secure_lifecycle_81001_5_1.md:93",
+   "references/secure_lifecycle_81001_5_1.md:93"
+  ],
+  "webstore.ansi.org": [
+   "references/classification_and_documentation_levels.md:154",
+   "references/lifecycle_requirements_by_class.md:83",
+   "references/soup_and_traceability.md:86"
+  ],
+  "www.accessdata.fda.gov": [
+   "references/classification_and_documentation_levels.md:160",
+   "references/lifecycle_requirements_by_class.md:87",
+   "references/secure_lifecycle_81001_5_1.md:94"
+  ],
+  "www.en-standard.eu": [
+   "references/secure_lifecycle_81001_5_1.md:93",
+   "references/soup_and_traceability.md:91"
+  ],
+  "www.govinfo.gov": [
+   "references/classification_and_documentation_levels.md:159"
+  ],
+  "www.hhs.gov": [
+   "references/classification_and_documentation_levels.md:159",
+   "references/secure_lifecycle_81001_5_1.md:97",
+   "references/soup_and_traceability.md:93"
+  ],
+  "www.law.cornell.edu": [
+   "references/classification_and_documentation_levels.md:158",
+   "references/secure_lifecycle_81001_5_1.md:95",
+   "references/soup_and_traceability.md:90"
+  ],
+  "www.sqlite.org": [
+   "assets/soup_register.example.csv:3",
+   "scripts/soup_register_check.py:66"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6772,
+   "kind": "text"
+  },
+  {
+   "file": "assets/lifecycle_assessment.example.csv",
+   "bytes": 3370,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sbom.example.cdx.json",
+   "bytes": 349,
+   "kind": "text"
+  },
+  {
+   "file": "assets/software_inventory.example.csv",
+   "bytes": 638,
+   "kind": "text"
+  },
+  {
+   "file": "assets/soup_register.example.csv",
+   "bytes": 725,
+   "kind": "text"
+  },
+  {
+   "file": "assets/trace_matrix.example.csv",
+   "bytes": 329,
+   "kind": "text"
+  },
+  {
+   "file": "references/classification_and_documentation_levels.md",
+   "bytes": 11444,
+   "kind": "text"
+  },
+  {
+   "file": "references/lifecycle_requirements_by_class.md",
+   "bytes": 5941,
+   "kind": "text"
+  },
+  {
+   "file": "references/secure_lifecycle_81001_5_1.md",
+   "bytes": 8103,
+   "kind": "text"
+  },
+  {
+   "file": "references/soup_and_traceability.md",
+   "bytes": 5975,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/lifecycle_gap_check.py",
+   "bytes": 20564,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/software_safety_classifier.py",
+   "bytes": 17119,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/soup_register_check.py",
+   "bytes": 13456,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/trace_matrix_check.py",
+   "bytes": 8876,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1985,
+   "kind": "text"
+  }
+ ]
+}

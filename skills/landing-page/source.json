@@ -1,0 +1,69 @@
+{
+  "id": "landing-page",
+  "name": "Landing Page Copy",
+  "description": "Writes landing page copy section by section, from hero to final call to action, with problem, solution, how it works, social-proof slots, optional pricing, FAQ and SEO metadata. Uses placeholders instead of inventing numbers or testimonials.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "business/founder"
+    ],
+    "audience": [
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/emotixco/claude-skills-founder",
+    "path": "plugin/skills/landing-page",
+    "commit": "638a68f6e8b1c5900e76ee76181e048e36384aea",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Emotix",
+      "url": "https://github.com/emotixco",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Emotix",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "8248a8966cec09198a781e10fdedd015b763446f4eb45846c15114c031fc1e57",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/landing-page/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/landing-page/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

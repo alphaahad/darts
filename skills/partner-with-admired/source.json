@@ -1,0 +1,71 @@
+{
+  "id": "partner-with-admired",
+  "name": "Partner With People You Admire",
+  "description": "A decision lens distilled from Warren Buffett's shareholder letters (1983, 1987): work only with people you like and admire, and test trust by whether managers 'eat their own cooking'. Use when choosing a business partner, judging a management team, or weighing a higher return against a worse relationship. Written in Chinese.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "sales/partnerships",
+      "business/founder"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/kangarooking/buffett-letters-skill",
+    "path": "partner-with-admired",
+    "commit": "5b1fbe1d93f155fcf4acf236841bf8e1b5951c91",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "kangarooking",
+      "url": "https://github.com/kangarooking",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c04b2d35e393d15aa11f6e27e2fc9e0a591ebab3461710ec9c6b6e93ba7fe6bf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/partner-with-admired/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/partner-with-admired/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

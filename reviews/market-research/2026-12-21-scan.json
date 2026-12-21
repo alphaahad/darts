@@ -1,0 +1,88 @@
+{
+ "folder": "skills/market-research",
+ "content_sha256": "5e358f5866804c5939c4d3c28e4e45d920c6e0d9c185d04b844ec4d10f05c3cd",
+ "files": 14,
+ "code_files": 6,
+ "code_lines": 794,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 260,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10004,
+   "kind": "text"
+  },
+  {
+   "file": "assets/market_research_brief_template.md",
+   "bytes": 1674,
+   "kind": "text"
+  },
+  {
+   "file": "references/market_sizing_canon.md",
+   "bytes": 2686,
+   "kind": "text"
+  },
+  {
+   "file": "references/segmentation_and_ci.md",
+   "bytes": 2931,
+   "kind": "text"
+  },
+  {
+   "file": "references/survey_methodology.md",
+   "bytes": 2670,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ar_evaluator.py",
+   "bytes": 2793,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config_loader.py",
+   "bytes": 4027,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/market_sizer.py",
+   "bytes": 6651,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/onboard.py",
+   "bytes": 4273,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sample_size_planner.py",
+   "bytes": 7018,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/segmentation_scorer.py",
+   "bytes": 5401,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1896,
+   "kind": "text"
+  }
+ ]
+}

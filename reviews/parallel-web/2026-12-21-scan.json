@@ -1,0 +1,125 @@
+{
+ "folder": "skills/parallel-web",
+ "content_sha256": "5c7e2345f82e16d9714df964b9d2fef431f6b8a2a1dfff366261dab35cc00afc",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.parallel.ai": [
+   "references/api-contracts.md:12"
+  ],
+  "arxiv.org": [
+   "references/web-extract.md:47"
+  ],
+  "company.com": [
+   "references/web-extract.md:16"
+  ],
+  "docs.parallel.ai": [
+   "SKILL.md:77",
+   "references/api-contracts.md:22",
+   "references/api-contracts.md:52",
+   "references/api-contracts.md:55",
+   "references/api-contracts.md:57"
+  ],
+  "example.com": [
+   "references/monitor.md:34",
+   "references/web-extract.md:10",
+   "references/web-extract.md:24"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:18",
+   "references/api-contracts.md:19",
+   "references/api-contracts.md:20",
+   "references/api-contracts.md:21"
+  ],
+  "platform.parallel.ai": [
+   "SKILL.md:113"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md` | Added explicit confirmation gate for recurring monitors, removed unpinned `uv tool upgrade` and `.env` inspection mention",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: added explicit confirmation gate for recurring monitors (R21), removed unpinned uv tool upgrade (R11) and .env in",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 113,
+   "detail": ".env file: `login` now uses device OAuth by default; `--no-browser` prints the authorization link and code without opening a browser. Login can provision a data",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1062,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8226,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-contracts.md",
+   "bytes": 7800,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-enrichment.md",
+   "bytes": 4466,
+   "kind": "text"
+  },
+  {
+   "file": "references/deep-research.md",
+   "bytes": 4033,
+   "kind": "text"
+  },
+  {
+   "file": "references/findall.md",
+   "bytes": 3177,
+   "kind": "text"
+  },
+  {
+   "file": "references/monitor.md",
+   "bytes": 4126,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-extract.md",
+   "bytes": 3059,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-search.md",
+   "bytes": 5297,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2473,
+   "kind": "text"
+  }
+ ]
+}

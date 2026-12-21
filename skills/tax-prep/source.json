@@ -1,7 +1,7 @@
 {
   "id": "tax-prep",
   "name": "Tax Prep",
-  "description": "Prepares tax materials as a two-link chain \u2014 month-end-prep confirms the books are closed and reconciled first, then tax-season-organizer calculates the quarterly estimated payment or builds the year-end 1099-NEC...",
+  "description": "Prepares tax materials as a two-link chain — month-end-prep confirms the books are closed and reconciled first, then tax-season-organizer calculates the quarterly estimated payment or builds the year-end 1099-NEC...",
   "categories": {
     "primary": "finance/tax",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/tax-prep/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/tax-prep/2026-12-14-checklist.md",
     "approved": "2026-12-14",

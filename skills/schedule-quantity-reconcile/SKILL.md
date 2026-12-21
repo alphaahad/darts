@@ -7,14 +7,16 @@ allowed-tools:
   - Bash
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # /as:schedule-quantity-reconcile — Reconcile sourced quantities
 
-Before acting, read the [host contract](../../docs/host-harness-contract.md) and
+Before acting, read the host contract and
 [declaration](host-contract.json) (`skill:schedule-quantity-reconcile`), using its profiles from the
-[catalog](../../corpus/host-contracts.json). No source or write access is implied.
+catalog. No source or write access is implied.
 
 <!-- architecture-studio:harness-compatibility -->
-Use the [host adapter](../../docs/host-adapters.md) and available native tools or ordinary task-specific scripts. Operation names identify semantic procedures, not installed functions. No Arch Studio runner, package installation or executable reconstruction is required. Existing exact authorization persists; ask only for material missing information or permission.
+Use the host adapter and available native tools or ordinary task-specific scripts. Operation names identify semantic procedures, not installed functions. No Arch Studio runner, package installation or executable reconstruction is required. Ask only for material missing information or permission.
 
 Input: two source-identified quantity snapshots and explicit building/floor/phase/revision scope.
 Output: a read-only comparison, not an authoritative merged schedule. Project instructions apply
@@ -23,7 +25,7 @@ when bound to a project; one-off comparison does not initialize or adopt records
 1. Read both actual inputs and preserve hashes/locators. Drawing extraction belongs to
    `/as:drawing-quantity-extract`. Do not compare a whole-campus inventory against one floor as though
    their denominators match. Missing scope or unit evidence remains unresolved.
-2. Read [native evidence procedures](../../tools/transformers/evidence-contracts.md). Prepare exact tag/scope/unit
+2. Read native evidence procedures. Prepare exact tag/scope/unit
    keys and preserve every contributing source row. Explicitly resolve aliases or unit conversions
    using source evidence before comparison; no fuzzy match or automatic phase/room synonym.
 3. Apply `schedule_reconcile.compare` with native computation under its evidence procedure. Duplicate
@@ -39,7 +41,7 @@ when bound to a project; one-off comparison does not initialize or adopt records
    explain a split but does not authorize changing labels or records. Preserve competing values;
    distinguish a proposed correction from an approved one. Product identity/spec discrepancies route
    to `/as:product-audit`; do not enlarge this skill into a general product audit.
-5. Return matched, conflicting, missing and unknown groups. Report [check results](../../docs/completion-reporting.md#check-results)
+5. Return matched, conflicting, missing and unknown groups. Report check results
    for both questions: do the sources agree, and do the quantities meet the brief? A conflict
    fails the first. A match at a quantity the brief does not ask for fails the second. Unknown groups are not checked. A missing row
    fails only when that source was inspected for the full scope; otherwise it is not checked. An empty
@@ -50,4 +52,4 @@ when bound to a project; one-off comparison does not initialize or adopt records
 
 ## Current document placement
 
-Save only authorized derived outputs and verify their actual content, source hashes and complete requested scope. Inline answers and one-off files need no project setup or adoption. For a requested registered project report, resolve confirmed coordinates using the receive-owned native `documents.resolve/register` semantics in the [workspace model](../../docs/workspace-model.md), including its complete document/register mutation sequence. Find existing records with `documents.query`; never guess a folder. This conditional handoff does not authorize schedule or library changes.
+Save only authorized derived outputs and verify their actual content, source hashes and complete requested scope. Inline answers and one-off files need no project setup or adoption. For a requested registered project report, resolve confirmed coordinates using the receive-owned native `documents.resolve/register` semantics in the workspace model, including its complete document/register mutation sequence. Find existing records with `documents.query`; never guess a folder. This conditional handoff does not authorize schedule or library changes.

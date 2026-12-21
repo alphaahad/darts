@@ -1,0 +1,43 @@
+{
+ "folder": "skills/agent-workflow-designer",
+ "content_sha256": "938dcf4ef04aa4bb887345b2eb934efea6e6610a6a03c127af6923f7819a05e9",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 113,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2664,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-patterns.md",
+   "bytes": 1600,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/workflow_scaffolder.py",
+   "bytes": 3478,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1947,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\requirements-writer",
+ "content_sha256": "701ef16d51061179a8cbff566a4e3db1a8755781b5804497132bf3c7d86b6e84",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10763,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4328,
+   "kind": "text"
+  }
+ ]
+}

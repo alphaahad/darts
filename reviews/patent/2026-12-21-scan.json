@@ -1,0 +1,97 @@
+{
+ "folder": "skills/patent",
+ "content_sha256": "31db09ffd750124701fe8fc04060591151ada3869689a739a56cf97bdabe17e3",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 765,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.api.lens.org": [
+   "references/sub_use_case_routing.md:252"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "patents.google.com": [
+   "SKILL.md:120",
+   "SKILL.md:214"
+  ],
+  "patents.uspto.gov": [
+   "SKILL.md:216"
+  ],
+  "patentscope.wipo.int": [
+   "references/cpc_classification_canon.md:148"
+  ],
+  "ppubs.uspto.gov": [
+   "SKILL.md:122"
+  ],
+  "worldwide.espacenet.com": [
+   "SKILL.md:121",
+   "SKILL.md:215"
+  ],
+  "www.cooperativepatentclassification.org": [
+   "references/cpc_classification_canon.md:142"
+  ],
+  "www.lens.org": [
+   "SKILL.md:123"
+  ],
+  "www.wipo.int": [
+   "references/cpc_classification_canon.md:144"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 418,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16120,
+   "kind": "text"
+  },
+  {
+   "file": "references/cpc_classification_canon.md",
+   "bytes": 8820,
+   "kind": "text"
+  },
+  {
+   "file": "references/legal_disclaimer_discipline.md",
+   "bytes": 8159,
+   "kind": "text"
+  },
+  {
+   "file": "references/sub_use_case_routing.md",
+   "bytes": 11269,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 10350,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/family_resolver.py",
+   "bytes": 10197,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sub_use_case_router.py",
+   "bytes": 11660,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2008,
+   "kind": "text"
+  }
+ ]
+}

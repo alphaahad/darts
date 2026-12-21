@@ -1,0 +1,52 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\perf-astro",
+ "content_sha256": "ddfbdb20effdf98ec24cee8fc95b6236de7d67b2ef0e0391954664b0730a9ec2",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fonts.googleapis.com": [
+   "SKILL.md:95",
+   "SKILL.md:99",
+   "SKILL.md:104"
+  ],
+  "fonts.gstatic.com": [
+   "SKILL.md:96"
+  ],
+  "your-site.com": [
+   "SKILL.md:135"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": "package install (check pinning): npm install astro-critters @playform/compress",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 135,
+   "detail": "npx runs a package from the registry: npx lighthouse https://your-site.com --preset=perf --form-factor=mobile",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1526,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3691,
+   "kind": "text"
+  }
+ ]
+}

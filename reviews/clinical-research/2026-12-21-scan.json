@@ -1,0 +1,88 @@
+{
+ "folder": "skills/clinical-research",
+ "content_sha256": "4027e0a1727999d039b5073dafb9470962a46b9f2ad0e67fe436298814dfe2fa",
+ "files": 14,
+ "code_files": 6,
+ "code_lines": 965,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 262,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10776,
+   "kind": "text"
+  },
+  {
+   "file": "assets/protocol_synopsis_template.md",
+   "bytes": 2007,
+   "kind": "text"
+  },
+  {
+   "file": "references/endpoint_and_power.md",
+   "bytes": 3147,
+   "kind": "text"
+  },
+  {
+   "file": "references/study_design_canon.md",
+   "bytes": 3114,
+   "kind": "text"
+  },
+  {
+   "file": "references/trial_operations.md",
+   "bytes": 2990,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ar_evaluator.py",
+   "bytes": 2844,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config_loader.py",
+   "bytes": 4323,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/endpoint_selector.py",
+   "bytes": 6966,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/onboard.py",
+   "bytes": 5788,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/phase_gate_scorer.py",
+   "bytes": 9624,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sample_size_estimator.py",
+   "bytes": 8944,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1939,
+   "kind": "text"
+  }
+ ]
+}

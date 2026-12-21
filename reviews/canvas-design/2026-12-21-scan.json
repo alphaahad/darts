@@ -1,0 +1,481 @@
+{
+ "folder": "skills/canvas-design",
+ "content_sha256": "bbfcdab7ec00d727ef81afc8998638675ff6cf4b626def02816d987b3b44a4e9",
+ "files": 84,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "canvas-fonts/BigShoulders-OFL.txt:1",
+   "canvas-fonts/Boldonse-OFL.txt:1",
+   "canvas-fonts/BricolageGrotesque-OFL.txt:1"
+  ],
+  "openfontlicense.org": [
+   "canvas-fonts/ArsenalSC-OFL.txt:5",
+   "canvas-fonts/BigShoulders-OFL.txt:5",
+   "canvas-fonts/Boldonse-OFL.txt:5",
+   "canvas-fonts/BricolageGrotesque-OFL.txt:5",
+   "canvas-fonts/CrimsonPro-OFL.txt:5"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ],
+  "www.github.com": [
+   "canvas-fonts/DMMono-OFL.txt:1",
+   "canvas-fonts/Tektur-OFL.txt:1"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "CHANGES.md",
+   "line": 16,
+   "detail": "| 2026-12-12 | `SKILL.md` | Added a line after the fonts paragraph: render with a local script using libraries already installed (for example Python with Pillow",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 16,
+   "detail": "package install (check pinning): | 2026-12-12 | `SKILL.md` | Added a line after the fonts paragraph: render with a local script using libraries already installe",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 114,
+   "detail": "Render the canvas with a local script using libraries already installed (for example Python with Pillow or reportlab). Do not install packages or download anyth",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2608,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12536,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/ArsenalSC-OFL.txt",
+   "bytes": 4373,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/ArsenalSC-Regular.ttf",
+   "bytes": 165848,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/BigShoulders-Bold.ttf",
+   "bytes": 94528,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/BigShoulders-OFL.txt",
+   "bytes": 4397,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/BigShoulders-Regular.ttf",
+   "bytes": 94396,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Boldonse-OFL.txt",
+   "bytes": 4390,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Boldonse-Regular.ttf",
+   "bytes": 77168,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/BricolageGrotesque-Bold.ttf",
+   "bytes": 90952,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/BricolageGrotesque-OFL.txt",
+   "bytes": 4403,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/BricolageGrotesque-Regular.ttf",
+   "bytes": 90920,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/CrimsonPro-Bold.ttf",
+   "bytes": 107352,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/CrimsonPro-Italic.ttf",
+   "bytes": 108828,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/CrimsonPro-OFL.txt",
+   "bytes": 4394,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/CrimsonPro-Regular.ttf",
+   "bytes": 106696,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/DMMono-OFL.txt",
+   "bytes": 4392,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/DMMono-Regular.ttf",
+   "bytes": 48852,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/EricaOne-OFL.txt",
+   "bytes": 4410,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/EricaOne-Regular.ttf",
+   "bytes": 24872,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/GeistMono-Bold.ttf",
+   "bytes": 78304,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/GeistMono-OFL.txt",
+   "bytes": 4388,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/GeistMono-Regular.ttf",
+   "bytes": 78232,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Gloock-OFL.txt",
+   "bytes": 4381,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Gloock-Regular.ttf",
+   "bytes": 95156,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexMono-Bold.ttf",
+   "bytes": 136008,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexMono-OFL.txt",
+   "bytes": 4363,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexMono-Regular.ttf",
+   "bytes": 133796,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexSerif-Bold.ttf",
+   "bytes": 161000,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+   "bytes": 169840,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexSerif-Italic.ttf",
+   "bytes": 170004,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexSerif-OFL.txt",
+   "bytes": 4363,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/IBMPlexSerif-Regular.ttf",
+   "bytes": 160380,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/InstrumentSans-Bold.ttf",
+   "bytes": 68084,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+   "bytes": 70004,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/InstrumentSans-Italic.ttf",
+   "bytes": 69900,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/InstrumentSans-OFL.txt",
+   "bytes": 4403,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/InstrumentSans-Regular.ttf",
+   "bytes": 68028,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Italiana-OFL.txt",
+   "bytes": 4394,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Italiana-Regular.ttf",
+   "bytes": 27184,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/JetBrainsMono-Bold.ttf",
+   "bytes": 114828,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/JetBrainsMono-OFL.txt",
+   "bytes": 4399,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/JetBrainsMono-Regular.ttf",
+   "bytes": 114904,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Jura-Light.ttf",
+   "bytes": 154308,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Jura-Medium.ttf",
+   "bytes": 154488,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Jura-OFL.txt",
+   "bytes": 4380,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/LibreBaskerville-OFL.txt",
+   "bytes": 4449,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/LibreBaskerville-Regular.ttf",
+   "bytes": 147584,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Lora-Bold.ttf",
+   "bytes": 133828,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Lora-BoldItalic.ttf",
+   "bytes": 140332,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Lora-Italic.ttf",
+   "bytes": 139328,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Lora-OFL.txt",
+   "bytes": 4423,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Lora-Regular.ttf",
+   "bytes": 133888,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/NationalPark-Bold.ttf",
+   "bytes": 79208,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/NationalPark-OFL.txt",
+   "bytes": 4399,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/NationalPark-Regular.ttf",
+   "bytes": 76424,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/NothingYouCouldDo-OFL.txt",
+   "bytes": 4363,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+   "bytes": 32020,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Outfit-Bold.ttf",
+   "bytes": 55392,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Outfit-OFL.txt",
+   "bytes": 4389,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Outfit-Regular.ttf",
+   "bytes": 54912,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/PixelifySans-Medium.ttf",
+   "bytes": 51072,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/PixelifySans-OFL.txt",
+   "bytes": 4395,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/PoiretOne-OFL.txt",
+   "bytes": 4366,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/PoiretOne-Regular.ttf",
+   "bytes": 45244,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/RedHatMono-Bold.ttf",
+   "bytes": 34420,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/RedHatMono-OFL.txt",
+   "bytes": 4394,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/RedHatMono-Regular.ttf",
+   "bytes": 34488,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Silkscreen-OFL.txt",
+   "bytes": 4394,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Silkscreen-Regular.ttf",
+   "bytes": 31960,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/SmoochSans-Medium.ttf",
+   "bytes": 59704,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/SmoochSans-OFL.txt",
+   "bytes": 4396,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Tektur-Medium.ttf",
+   "bytes": 76248,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/Tektur-OFL.txt",
+   "bytes": 4385,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/Tektur-Regular.ttf",
+   "bytes": 75604,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/WorkSans-Bold.ttf",
+   "bytes": 191304,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/WorkSans-BoldItalic.ttf",
+   "bytes": 175772,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/WorkSans-Italic.ttf",
+   "bytes": 174280,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/WorkSans-OFL.txt",
+   "bytes": 4397,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/WorkSans-Regular.ttf",
+   "bytes": 188916,
+   "kind": "asset"
+  },
+  {
+   "file": "canvas-fonts/YoungSerif-OFL.txt",
+   "bytes": 4398,
+   "kind": "text"
+  },
+  {
+   "file": "canvas-fonts/YoungSerif-Regular.ttf",
+   "bytes": 105136,
+   "kind": "asset"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1851,
+   "kind": "text"
+  }
+ ]
+}

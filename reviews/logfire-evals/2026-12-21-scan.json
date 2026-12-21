@@ -1,0 +1,81 @@
+{
+ "folder": "skills/logfire-evals",
+ "content_sha256": "dd4f527ee90bf4ec880b453c08c7824e5e6fa34b3dae50b86f2f6454545296f7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "logfire-us.pydantic.dev": [
+   "SKILL.md:21"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:36",
+   "SKILL.md:48"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "dynamic eval/exec: description: Run offline Python (`pydantic_evals`) or Node.js (`logfire/evals`) evaluations and review them in Logfire. Also redirect existin",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "dynamic eval/exec: Cheap check, before anything else: does this repo already have an existing Braintrust suite — actual `Eval(...)` calls or `from braintrust im",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": "dynamic eval/exec: Keep the existing `Eval()` code (Python `braintrust>=0.30.1` / TypeScript `braintrust>=3.24.0`) and redirect its next run to Logfire by chang",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 129,
+   "detail": "package install (check pinning): Add `logfire` and `@pydantic/logfire-node` with the manager selected by the existing lockfile: `pnpm add`, `yarn add`, `bun add",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 4,
+   "detail": "dynamic eval/exec: \"description\": \"Run offline Python (`pydantic_evals`) or Node.js (`logfire/evals`) evaluations and review them in Logfire. Also redirect exis",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16030,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1980,
+   "kind": "text"
+  }
+ ]
+}

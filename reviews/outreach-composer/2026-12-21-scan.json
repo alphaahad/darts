@@ -1,0 +1,57 @@
+{
+ "folder": "skills/outreach-composer",
+ "content_sha256": "07fae038ea99acf1322147ff75a2ddc586ef8c789da6fe2e86d240756752754a",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10603,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 6086,
+   "kind": "text"
+  },
+  {
+   "file": "reference/output_template.md",
+   "bytes": 4274,
+   "kind": "text"
+  },
+  {
+   "file": "reference/sequence_patterns.md",
+   "bytes": 4472,
+   "kind": "text"
+  },
+  {
+   "file": "reference/slop_test.md",
+   "bytes": 5657,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1834,
+   "kind": "text"
+  }
+ ]
+}

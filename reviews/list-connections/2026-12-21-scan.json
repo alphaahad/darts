@@ -1,0 +1,36 @@
+{
+ "folder": "skills/list-connections",
+ "content_sha256": "e7e9d735a7b3f89fb7f268b4b145bcba634fb3e94553e5b245d2ff79bad2030c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:9"
+  ],
+  "make.powerapps.com": [
+   "SKILL.md:48"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 721,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3389,
+   "kind": "text"
+  }
+ ]
+}

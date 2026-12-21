@@ -6,17 +6,13 @@ allowed-tools: Read, Edit, Write, Grep, Glob, Bash, LSP, TaskCreate, TaskUpdate,
 model: sonnet
 ---
 
-**📋 Shared Instructions: [shared-instructions.md](../../shared/shared-instructions.md)** - Cross-cutting concerns.
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references, the shared-instructions.md line and the "Check Memory Bank" section; noted that the other /add-* skills come from upstream power-platform-skills*
 
 # Add Data Source
 
 Router skill that understands the user's goal and connects them to the right data source -- without requiring them to know Power Platform terminology.
 
 ## Workflow
-
-### Check Memory Bank
-
-Check for `memory-bank.md` per [shared-instructions.md](../../shared/shared-instructions.md).
 
 ### Understand the Goal
 
@@ -28,7 +24,7 @@ Check for `memory-bank.md` per [shared-instructions.md](../../shared/shared-inst
 
 ### Route to the Right Skill
 
-Map the user's goal to the appropriate skill:
+Map the user's goal to the appropriate skill. The other /add-* skills below are not included here; they need the upstream power-platform-skills collection installed.
 
 | User's goal | Best approach | Invoke |
 |-------------|---------------|--------|

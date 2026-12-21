@@ -13,6 +13,8 @@ tags: [compliance-checker]
 
 > Modified by Darts, 2026-12-19: added the "Advisory Boundary" section (professional-advice wording, SAFETY.md R23). Original: https://github.com/inbharatai/claude-skills/tree/02077f8b2c05946a71fa087dee6d614c0b4e4e0d/skills/compliance-checker
 
+*Modified by Darts, 2026-12-21: removed the "Part of the claude-skills collection" footer.*
+
 ## Overview
 
 Check compliance with standards — ISO 27001, SOC 2, PCI-DSS, HIPAA, and NIST frameworks.
@@ -72,7 +74,3 @@ Required: none
 ## Platforms
 
 Available on: claude.ai, api
-
----
-
-*Part of the [claude-skills](https://github.com/inbharatai/claude-skills) collection — 183+ skills for Claude.*

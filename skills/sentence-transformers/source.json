@@ -40,10 +40,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "86d6a171fca236f39bd9d1a1db395d2332400e830748ec7c7e4e5cddbc943713",
+  "content_sha256": "06322e1625920d31701a26e98552df3c908e03625ef40a51309158050789792f",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -53,7 +53,9 @@
     },
     "network": [],
     "credentials": [],
-    "installs_packages": [],
+    "installs_packages": [
+      "sentence-transformers==5.7.0"
+    ],
     "persistent_changes": false,
     "destructive_actions": []
   },

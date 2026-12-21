@@ -1,0 +1,73 @@
+{
+ "folder": "skills/md-review",
+ "content_sha256": "e48f081bf387c59a4d0bad4bcbb90a9649fe266e206cade2f0f5626af6722f23",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1118,
+ "suggested_min_class": "C",
+ "domains": {
+  "fonts.googleapis.com": [
+   "assets/md_review_template.html:15",
+   "scripts/review_html_renderer.py:112",
+   "scripts/review_html_renderer.py:524"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6142,
+   "kind": "text"
+  },
+  {
+   "file": "assets/md_review_template.html",
+   "bytes": 4763,
+   "kind": "text"
+  },
+  {
+   "file": "references/diff_rendering_canon.md",
+   "bytes": 5227,
+   "kind": "text"
+  },
+  {
+   "file": "references/pr_annotation_ux.md",
+   "bytes": 5561,
+   "kind": "text"
+  },
+  {
+   "file": "references/severity_coding.md",
+   "bytes": 5126,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/annotation_extractor.py",
+   "bytes": 7969,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/diff_parser.py",
+   "bytes": 10437,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/review_html_renderer.py",
+   "bytes": 22818,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1968,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "folder": "skills/pw",
+ "content_sha256": "ea671ecf4d4e8814990219398313c3bf16b436f0994b104bb87d1ceea458cdab",
+ "files": 65,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "your-instance.testrail.io": [
+   "SKILL.md:110"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "npx runs a package from the registry: - After `/pw:fix` — re-run the full suite locally (`npx playwright test`) to confirm the fix doesn't introduce regressions",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "npx runs a package from the registry: npx playwright test tests/auth/login.spec.ts --headed",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": "agent configuration: > are no longer declared in the plugin's `.mcp.json` (they failed to connect for",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": "package install (check pinning): > enable the server manually (`cd integrations/<name>-mcp && npm install`, then",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 106,
+   "detail": "agent configuration: > register it in your own user/project MCP config). See `CLAUDE.md` → Integrations.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/flaky-tests.md",
+   "line": 7,
+   "detail": "npx runs a package from the registry: npx playwright test tests/checkout.spec.ts --repeat-each=10",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/flaky-tests.md",
+   "line": 10,
+   "detail": "npx runs a package from the registry: npx playwright test tests/checkout.spec.ts --grep \"adds item\" --workers=1",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/flaky-tests.md",
+   "line": 13,
+   "detail": "npx runs a package from the registry: npx playwright test tests/checkout.spec.ts --trace=on --retries=0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "reference/flaky-tests.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: npx playwright test --fully-parallel --workers=4 --repeat-each=5",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "templates/accessibility/color-contrast.md",
+   "line": 7,
+   "detail": "package install (check pinning): - axe-playwright installed: `npm i -D @axe-core/playwright`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "templates/auth/mfa.md",
+   "line": 17,
+   "detail": "package install (check pinning): import { authenticator } from 'otplib'; // npm i otplib",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5733,
+   "kind": "text"
+  },
+  {
+   "file": "reference/assertions.md",
+   "bytes": 2355,
+   "kind": "text"
+  },
+  {
+   "file": "reference/common-pitfalls.md",
+   "bytes": 3360,
+   "kind": "text"
+  },
+  {
+   "file": "reference/fixtures.md",
+   "bytes": 3337,
+   "kind": "text"
+  },
+  {
+   "file": "reference/flaky-tests.md",
+   "bytes": 1599,
+   "kind": "text"
+  },
+  {
+   "file": "reference/golden-rules.md",
+   "bytes": 918,
+   "kind": "text"
+  },
+  {
+   "file": "reference/locators.md",
+   "bytes": 2182,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1894,
+   "kind": "text"
+  },
+  {
+   "file": "templates/README.md",
+   "bytes": 5087,
+   "kind": "text"
+  },
+  {
+   "file": "templates/accessibility/color-contrast.md",
+   "bytes": 5776,
+   "kind": "text"
+  },
+  {
+   "file": "templates/accessibility/keyboard-navigation.md",
+   "bytes": 5481,
+   "kind": "text"
+  },
+  {
+   "file": "templates/accessibility/screen-reader.md",
+   "bytes": 5855,
+   "kind": "text"
+  },
+  {
+   "file": "templates/api/auth-headers.md",
+   "bytes": 4946,
+   "kind": "text"
+  },
+  {
+   "file": "templates/api/error-responses.md",
+   "bytes": 5649,
+   "kind": "text"
+  },
+  {
+   "file": "templates/api/graphql.md",
+   "bytes": 6177,
+   "kind": "text"
+  },
+  {
+   "file": "templates/api/rate-limiting.md",
+   "bytes": 5765,
+   "kind": "text"
+  },
+  {
+   "file": "templates/api/rest-crud.md",
+   "bytes": 5302,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/login.md",
+   "bytes": 4819,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/logout.md",
+   "bytes": 4346,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/mfa.md",
+   "bytes": 5398,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/password-reset.md",
+   "bytes": 6000,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/rbac.md",
+   "bytes": 4967,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/remember-me.md",
+   "bytes": 5905,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/session-timeout.md",
+   "bytes": 4545,
+   "kind": "text"
+  },
+  {
+   "file": "templates/auth/sso.md",
+   "bytes": 4743,
+   "kind": "text"
+  },
+  {
+   "file": "templates/checkout/add-to-cart.md",
+   "bytes": 4359,
+   "kind": "text"
+  },
+  {
+   "file": "templates/checkout/apply-coupon.md",
+   "bytes": 5239,
+   "kind": "text"
+  },
+  {
+   "file": "templates/checkout/order-confirm.md",
+   "bytes": 4262,
+   "kind": "text"
+  },
+  {
+   "file": "templates/checkout/order-history.md",
+   "bytes": 4805,
+   "kind": "text"
+  },
+  {
+   "file": "templates/checkout/payment.md",
+   "bytes": 5711,
+   "kind": "text"
+  },
+  {
+   "file": "templates/checkout/update-quantity.md",
+   "bytes": 5053,
+   "kind": "text"
+  },
+  {
+   "file": "templates/crud/bulk-operations.md",
+   "bytes": 5500,
+   "kind": "text"
+  },
+  {
+   "file": "templates/crud/create.md",
+   "bytes": 4969,
+   "kind": "text"
+  },
+  {
+   "file": "templates/crud/delete.md",
+   "bytes": 5301,
+   "kind": "text"
+  },
+  {
+   "file": "templates/crud/read.md",
+   "bytes": 4789,
+   "kind": "text"
+  },
+  {
+   "file": "templates/crud/soft-delete.md",
+   "bytes": 4921,
+   "kind": "text"
+  },
+  {
+   "file": "templates/crud/update.md",
+   "bytes": 5872,
+   "kind": "text"
+  },
+  {
+   "file": "templates/dashboard/chart-rendering.md",
+   "bytes": 5180,
+   "kind": "text"
+  },
+  {
+   "file": "templates/dashboard/data-loading.md",
+   "bytes": 5121,
+   "kind": "text"
+  },
+  {
+   "file": "templates/dashboard/date-range-filter.md",
+   "bytes": 5739,
+   "kind": "text"
+  },
+  {
+   "file": "templates/dashboard/export.md",
+   "bytes": 5950,
+   "kind": "text"
+  },
+  {
+   "file": "templates/dashboard/realtime-updates.md",
+   "bytes": 5397,
+   "kind": "text"
+  },
+  {
+   "file": "templates/forms/autosave.md",
+   "bytes": 5587,
+   "kind": "text"
+  },
+  {
+   "file": "templates/forms/conditional-fields.md",
+   "bytes": 5880,
+   "kind": "text"
+  },
+  {
+   "file": "templates/forms/file-upload.md",
+   "bytes": 5440,
+   "kind": "text"
+  },
+  {
+   "file": "templates/forms/multi-step.md",
+   "bytes": 5731,
+   "kind": "text"
+  },
+  {
+   "file": "templates/forms/single-step.md",
+   "bytes": 5066,
+   "kind": "text"
+  },
+  {
+   "file": "templates/forms/validation.md",
+   "bytes": 6041,
+   "kind": "text"
+  },
+  {
+   "file": "templates/notifications/in-app.md",
+   "bytes": 5067,
+   "kind": "text"
+  },
+  {
+   "file": "templates/notifications/notification-center.md",
+   "bytes": 4958,
+   "kind": "text"
+  },
+  {
+   "file": "templates/notifications/toast-messages.md",
+   "bytes": 5508,
+   "kind": "text"
+  },
+  {
+   "file": "templates/onboarding/email-verification.md",
+   "bytes": 5232,
+   "kind": "text"
+  },
+  {
+   "file": "templates/onboarding/first-time-setup.md",
+   "bytes": 5509,
+   "kind": "text"
+  },
+  {
+   "file": "templates/onboarding/registration.md",
+   "bytes": 5988,
+   "kind": "text"
+  },
+  {
+   "file": "templates/onboarding/welcome-tour.md",
+   "bytes": 5069,
+   "kind": "text"
+  },
+  {
+   "file": "templates/search/basic-search.md",
+   "bytes": 4648,
+   "kind": "text"
+  },
+  {
+   "file": "templates/search/empty-state.md",
+   "bytes": 4766,
+   "kind": "text"
+  },
+  {
+   "file": "templates/search/filters.md",
+   "bytes": 5301,
+   "kind": "text"
+  },
+  {
+   "file": "templates/search/pagination.md",
+   "bytes": 4667,
+   "kind": "text"
+  },
+  {
+   "file": "templates/search/sorting.md",
+   "bytes": 5390,
+   "kind": "text"
+  },
+  {
+   "file": "templates/settings/account-delete.md",
+   "bytes": 6018,
+   "kind": "text"
+  },
+  {
+   "file": "templates/settings/notification-prefs.md",
+   "bytes": 5460,
+   "kind": "text"
+  },
+  {
+   "file": "templates/settings/password-change.md",
+   "bytes": 7246,
+   "kind": "text"
+  },
+  {
+   "file": "templates/settings/profile-update.md",
+   "bytes": 5472,
+   "kind": "text"
+  }
+ ]
+}

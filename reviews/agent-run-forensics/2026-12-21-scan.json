@@ -1,0 +1,163 @@
+{
+ "folder": "skills/agent-run-forensics",
+ "content_sha256": "0636d6239990a46a6165b3e2f2211dbb3c542e3fa0aebabda354da28da321b5d",
+ "files": 12,
+ "code_files": 4,
+ "code_lines": 1502,
+ "suggested_min_class": "C",
+ "domains": {
+  "code.claude.com": [
+   "references/trace_sources.md:55",
+   "references/trace_sources.md:56",
+   "references/trace_sources.md:57",
+   "references/trace_sources.md:58"
+  ],
+  "docs.pytest.org": [
+   "references/claim_verification.md:58"
+  ],
+  "github.com": [
+   "references/trace_sources.md:59",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "jsonlines.org": [
+   "references/trace_sources.md:60"
+  ],
+  "metr.org": [
+   "references/claim_verification.md:62"
+  ],
+  "opentelemetry.io": [
+   "references/trace_sources.md:61"
+  ],
+  "pubs.opengroup.org": [
+   "references/claim_verification.md:56"
+  ],
+  "www.anthropic.com": [
+   "references/claim_verification.md:59"
+  ],
+  "www.gnu.org": [
+   "references/claim_verification.md:57"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 9,
+   "detail": "dynamic eval/exec: distinct_from: \"zero-hallucination-coder (facts about code not yet read; this is facts about work already done); self-eval (scores the qualit",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/trace_sources.md",
+   "line": 13,
+   "detail": "agent configuration: | Codex CLI | `~/.codex/sessions/YYYY/MM/DD/rollout-*.jsonl` | `session_meta`, `response_item` (`message`, `function_call`, `function_call_",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/trace_sources.md",
+   "line": 59,
+   "detail": "agent configuration: 5. OpenAI Codex CLI repository (session rollouts under `~/.codex/sessions`). https://github.com/openai/codex 🟡",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/trace_core.py",
+   "line": 9,
+   "detail": "agent configuration: Codex CLI     ~/.codex/sessions/**/rollout-*.jsonl           (best effort)",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "scripts/trace_core.py",
+   "line": 269,
+   "detail": "privilege elevation: while words and (re.match(r\"^[A-Za-z_][A-Za-z0-9_]*=\", words[0]) or words[0] in (\"sudo\", \"command\", \"time\", \"env\")):  # noqa: SEC-AUDITOR (",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/trace_finder.py",
+   "line": 12,
+   "detail": "agent configuration: ~/.codex/sessions/**/rollout-*.jsonl  Codex CLI (CODEX_HOME respected)",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/trace_finder.py",
+   "line": 22,
+   "detail": "recursive delete: trace_finder.py --grep \"rm -rf\" --all-repos --since 1w",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5433,
+   "kind": "text"
+  },
+  {
+   "file": "assets/claims_example.txt",
+   "bytes": 217,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forensic_answer_template.md",
+   "bytes": 771,
+   "kind": "text"
+  },
+  {
+   "file": "references/claim_verification.md",
+   "bytes": 3504,
+   "kind": "text"
+  },
+  {
+   "file": "references/recorded_vs_inferred.md",
+   "bytes": 4068,
+   "kind": "text"
+  },
+  {
+   "file": "references/trace_sources.md",
+   "bytes": 3988,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/claim_checker.py",
+   "bytes": 10667,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/trace_core.py",
+   "bytes": 36694,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/trace_finder.py",
+   "bytes": 7472,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/trace_timeline.py",
+   "bytes": 14904,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1961,
+   "kind": "text"
+  }
+ ]
+}

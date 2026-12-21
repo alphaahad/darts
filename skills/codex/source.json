@@ -1,0 +1,78 @@
+{
+  "id": "codex",
+  "name": "Codex CLI Runner",
+  "description": "Runs OpenAI's Codex CLI (`codex exec`, `codex exec resume --last`) for code analysis, refactoring or edits: picks a sandbox mode (read-only by default), asks before high-impact flags, summarises the output and offers to resume the session.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/fullstack"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "automate"
+    ],
+    "tools": [
+      "claude",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/glebis/claude-skills",
+    "path": "codex",
+    "commit": "6445d5845e6e15394cf9e37a9568555b0ebe9f74",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Gleb Kalinin",
+      "url": "https://github.com/glebis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-2026 Gleb Kalinin",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "def054dd91cab8ed2e29246893327a74622f9b2fc6901f7ac16c8272061d54f7",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": [
+      "codex"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "api.openai.com",
+      "chatgpt.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "Codex edits files in the working folder in workspace-write / --full-auto mode, only after the user agrees"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/codex/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/codex/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

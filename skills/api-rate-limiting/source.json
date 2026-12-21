@@ -1,0 +1,68 @@
+{
+  "id": "api-rate-limiting",
+  "name": "API Rate Limiting",
+  "description": "Implements API rate limiting with token bucket, sliding window and fixed window algorithms, Express middleware, standard rate-limit response headers and tiered limits, with Redis for distributed limits. Use when securing public APIs or preventing abuse.",
+  "categories": {
+    "primary": "engineering/backend",
+    "also": [
+      "engineering/security"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/secondsky/claude-skills",
+    "path": "plugins/api-rate-limiting/skills/api-rate-limiting",
+    "commit": "2f4f79f84d87bb52fa492874e2584be67ad04196",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Eddie",
+      "url": "https://github.com/secondsky",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude Skills Maintainers",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5b0ec9c7b4df3016cd14935618ab352afb671e2753e4923aee72b53977cf2d47",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/api-rate-limiting/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/api-rate-limiting/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

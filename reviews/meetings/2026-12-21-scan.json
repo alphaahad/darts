@@ -1,0 +1,73 @@
+{
+ "folder": "skills/meetings",
+ "content_sha256": "ce61696ca7af67215d977c609b2a6a24833fdc1de9b2a443687e8e62df788af8",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 625,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6100,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_agenda.md",
+   "bytes": 3437,
+   "kind": "text"
+  },
+  {
+   "file": "assets/meeting_gate_worksheet.md",
+   "bytes": 3259,
+   "kind": "text"
+  },
+  {
+   "file": "references/action_item_discipline.md",
+   "bytes": 5766,
+   "kind": "text"
+  },
+  {
+   "file": "references/agenda_discipline.md",
+   "bytes": 6484,
+   "kind": "text"
+  },
+  {
+   "file": "references/meeting_cost_canon.md",
+   "bytes": 6447,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/action_item_extractor.py",
+   "bytes": 10049,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/agenda_builder.py",
+   "bytes": 9087,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/meeting_cost_calculator.py",
+   "bytes": 8145,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1916,
+   "kind": "text"
+  }
+ ]
+}

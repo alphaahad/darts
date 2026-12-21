@@ -1,0 +1,74 @@
+{
+  "id": "nw-at-completeness-check",
+  "name": "Acceptance Completeness Check",
+  "description": "Reviews one candidate acceptance-test oracle against the declared delivery obligations: every obligation must have a falsifiable observation and every observation must trace to an obligation. Returns APPROVE, NEEDS_REVISION or INDETERMINATE. Part of the nWave delivery method.",
+  "categories": {
+    "primary": "engineering/qa",
+    "also": [],
+    "audience": [
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nwave-ai/nwave",
+    "path": "nWave/skills/nw-at-completeness-check",
+    "commit": "1b94bacdc998051679bfb1b26d44f5298be0b7cf",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "nWave.ai",
+      "url": "https://github.com/nwave-ai",
+      "role": "author"
+    },
+    {
+      "name": "Alessandro Di Gioia",
+      "role": "co-author"
+    },
+    {
+      "name": "Michele Brissoni",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alessandro Di Gioia & Michele Brissoni",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "50eb7e93b6f5ce3d767c0d41b671db8e890697b9fa0ba25fd0c66c46e988eb13",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/nw-at-completeness-check/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/nw-at-completeness-check/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

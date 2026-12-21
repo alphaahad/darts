@@ -1,0 +1,79 @@
+{
+ "folder": "skills/accessibility-pass",
+ "content_sha256": "f891063bc69cf4eea5b3850afed9dd1c176bf2130afe084a3d8680121f04b4e4",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 589,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "metadata.json:7",
+   "source.json:24",
+   "source.json:32",
+   "source.json:37"
+  ],
+  "support.microsoft.com": [
+   "README.md:51"
+  ],
+  "www.w3.org": [
+   "README.md:52"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/a11y_check.py",
+   "line": 535,
+   "detail": "package install (check pinning): \"python-pptx is required for .pptx files. Install it with: python -m pip install python-pptx\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/a11y_check.py",
+   "line": 539,
+   "detail": "package install (check pinning): \"python-docx is required for .docx files. Install it with: python -m pip install python-docx\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 805,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 2675,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5294,
+   "kind": "text"
+  },
+  {
+   "file": "metadata.json",
+   "bytes": 581,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/a11y_check.py",
+   "bytes": 24389,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2324,
+   "kind": "text"
+  }
+ ]
+}

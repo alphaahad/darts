@@ -1,0 +1,88 @@
+{
+ "folder": "skills/pulse",
+ "content_sha256": "3f4dda0dfc4b99164aebfed8c7e7aeda22a052a2ebc4c9d1079d52c3886c7ce7",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 868,
+ "suggested_min_class": "C",
+ "domains": {
+  "aws.amazon.com": [
+   "references/parallel_execution_discipline.md:148",
+   "references/research_pack_conventions.md:89"
+  ],
+  "datatracker.ietf.org": [
+   "references/parallel_execution_discipline.md:146"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "leanpub.com": [
+   "references/cross_platform_synthesis.md:181"
+  ],
+  "reddit.com": [
+   "scripts/citation_tracker.py:30"
+  ],
+  "sre.google": [
+   "references/parallel_execution_discipline.md:144",
+   "references/research_pack_conventions.md:83"
+  ],
+  "x.com": [
+   "scripts/citation_tracker.py:212"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 594,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14777,
+   "kind": "text"
+  },
+  {
+   "file": "references/cross_platform_synthesis.md",
+   "bytes": 9239,
+   "kind": "text"
+  },
+  {
+   "file": "references/parallel_execution_discipline.md",
+   "bytes": 8757,
+   "kind": "text"
+  },
+  {
+   "file": "references/research_pack_conventions.md",
+   "bytes": 8759,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 22828,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/time_window_calculator.py",
+   "bytes": 5168,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/topic_slug_generator.py",
+   "bytes": 5220,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1974,
+   "kind": "text"
+  }
+ ]
+}

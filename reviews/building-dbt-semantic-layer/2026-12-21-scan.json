@@ -1,0 +1,64 @@
+{
+ "folder": "skills/building-dbt-semantic-layer",
+ "content_sha256": "cfd7ff01ef031ff4b2d6a19c4e0a2176e2de87b1522b8d98c43788fc2e403397",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.getdbt.com": [
+   "SKILL.md:45",
+   "references/best-practices.md:3",
+   "references/time-spine.md:233",
+   "references/time-spine.md:234"
+  ],
+  "github.com": [
+   "SKILL.md:206",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11111,
+   "kind": "text"
+  },
+  {
+   "file": "references/best-practices.md",
+   "bytes": 3552,
+   "kind": "text"
+  },
+  {
+   "file": "references/latest-spec.md",
+   "bytes": 13006,
+   "kind": "text"
+  },
+  {
+   "file": "references/legacy-spec.md",
+   "bytes": 15291,
+   "kind": "text"
+  },
+  {
+   "file": "references/time-spine.md",
+   "bytes": 5780,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2071,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "folder": "skills/matplotlib",
+ "content_sha256": "64c3d5c352bddf2d5d036b23a412ece7a660cdc6e73b7cbcd72c67c4926d5e40",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 841,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:5",
+   "SKILL.md:13",
+   "source.json:26",
+   "source.json:34"
+  ],
+  "matplotlib.org": [
+   "SKILL.md:53",
+   "SKILL.md:60",
+   "SKILL.md:268",
+   "SKILL.md:318",
+   "SKILL.md:417"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 905,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16440,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 12289,
+   "kind": "text"
+  },
+  {
+   "file": "references/common_issues.md",
+   "bytes": 15751,
+   "kind": "text"
+  },
+  {
+   "file": "references/plot_types.md",
+   "bytes": 15361,
+   "kind": "text"
+  },
+  {
+   "file": "references/styling_guide.md",
+   "bytes": 16701,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/plot_template.py",
+   "bytes": 13091,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/style_configurator.py",
+   "bytes": 14638,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2358,
+   "kind": "text"
+  }
+ ]
+}

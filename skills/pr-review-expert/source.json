@@ -40,31 +40,37 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "7efa920ff12a25344ea1d70dc8678aa90bdee1165255db59d1167f92afcf1d00",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.github.com",
+      "api.linear.app",
+      "your-org.atlassian.net"
+    ],
+    "credentials": [
+      "JIRA_API_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": []
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/pr-review-expert/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/pr-review-expert/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

@@ -1,0 +1,49 @@
+{
+ "folder": "skills/fetching-dbt-docs",
+ "content_sha256": "e68832f23195c7d08667cf0ce11c8a245fe7bf61a7ceed9645d4cda71fc25d86",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 188,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.getdbt.com": [
+   "SKILL.md:19",
+   "SKILL.md:19",
+   "SKILL.md:20",
+   "SKILL.md:20",
+   "SKILL.md:27"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3111,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/search-dbt-docs.sh",
+   "bytes": 4649,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2188,
+   "kind": "text"
+  }
+ ]
+}

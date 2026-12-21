@@ -1,0 +1,69 @@
+{
+  "id": "employee-handbook-builder",
+  "name": "Employee Handbook Builder",
+  "description": "Builds or modernises an employee handbook for a small business with no HR team: interviews the owner on actual practice, drafts every core policy in plain English, flags state-specific rules as [STATE CHECK] items for counsel, removes unenforced policies, and delivers the handbook, acknowledgment form, summary and an attorney-review punch list.",
+  "categories": {
+    "primary": "people/hr-ops",
+    "also": [
+      "business/small-business"
+    ],
+    "audience": [
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "employee-handbook-builder",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "36c8aa9392ccb4ca4083919e2a6579b860915a20aa7b49c23d7ab932127dd7ab",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/employee-handbook-builder/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/employee-handbook-builder/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/grant-report-narrative",
+ "content_sha256": "8c06c2509e98bb5bf79ebedea11575340fe72a3adaecdd3603dc5ab39a87c30b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10090,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1912,
+   "kind": "text"
+  }
+ ]
+}

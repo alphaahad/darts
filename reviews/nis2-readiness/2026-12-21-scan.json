@@ -1,0 +1,111 @@
+{
+ "folder": "skills/nis2-readiness",
+ "content_sha256": "1a10eff2298463a0ffcd971e64cb88d4d936b9aade8022c330f0e19ec5de4307",
+ "files": 15,
+ "code_files": 4,
+ "code_lines": 1176,
+ "suggested_min_class": "C",
+ "domains": {
+  "digital-strategy.ec.europa.eu": [
+   "references/scope_and_registration.md:94"
+  ],
+  "eur-lex.europa.eu": [
+   "references/article21_measures.md:56",
+   "references/article21_measures.md:57",
+   "references/incident_reporting_article23.md:90",
+   "references/incident_reporting_article23.md:91",
+   "references/incident_reporting_article23.md:92"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.bsi.bund.de": [
+   "references/article21_measures.md:61",
+   "references/scope_and_registration.md:93"
+  ],
+  "www.enisa.europa.eu": [
+   "references/article21_measures.md:58",
+   "references/incident_reporting_article23.md:96"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6213,
+   "kind": "text"
+  },
+  {
+   "file": "assets/assessment.example.csv",
+   "bytes": 952,
+   "kind": "text"
+  },
+  {
+   "file": "assets/entities.example.csv",
+   "bytes": 532,
+   "kind": "text"
+  },
+  {
+   "file": "assets/incident_runbook.md",
+   "bytes": 1525,
+   "kind": "text"
+  },
+  {
+   "file": "assets/incidents.example.csv",
+   "bytes": 1319,
+   "kind": "text"
+  },
+  {
+   "file": "assets/profile.example.json",
+   "bytes": 507,
+   "kind": "text"
+  },
+  {
+   "file": "references/article21_measures.md",
+   "bytes": 3848,
+   "kind": "text"
+  },
+  {
+   "file": "references/incident_reporting_article23.md",
+   "bytes": 6555,
+   "kind": "text"
+  },
+  {
+   "file": "references/scope_and_registration.md",
+   "bytes": 7190,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/art21_gap_check.py",
+   "bytes": 12281,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/eu_cyber_regime_router.py",
+   "bytes": 17125,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/nis2_incident_clock.py",
+   "bytes": 20049,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/nis2_scope_classifier.py",
+   "bytes": 20387,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1936,
+   "kind": "text"
+  }
+ ]
+}

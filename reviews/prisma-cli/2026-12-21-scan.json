@@ -1,0 +1,206 @@
+{
+ "folder": "skills/prisma-cli",
+ "content_sha256": "772e6a3e2f2ffb2f2759f46d6ac9c88f471765997a7e64341083b1efaae8a856",
+ "files": 23,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/agent-safety.md:27",
+   "references/complete.md:22",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.prisma.io": [
+   "references/mcp.md:38",
+   "references/mcp.md:39",
+   "references/migrate-resolve.md:56",
+   "references/migrate-resolve.md:57"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/db-execute.md",
+   "line": 41,
+   "detail": "destructive operation: echo \"TRUNCATE TABLE User;\" | prisma db execute --stdin",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/init.md",
+   "line": 23,
+   "detail": ".env file: - `.env` - Environment variables (DATABASE_URL)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/init.md",
+   "line": 24,
+   "detail": ".env file: - `.gitignore` - Ensures `.env` is ignored and appends the generated client path",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/init.md",
+   "line": 134,
+   "detail": ".env file: 1. Configure `DATABASE_URL` in `.env` (and let `prisma.config.ts` read it)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrate-deploy.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: run: npx prisma migrate deploy",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrate-deploy.md",
+   "line": 55,
+   "detail": "npx runs a package from the registry: CMD npx prisma migrate deploy && node dist/index.js",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/migrate-reset.md",
+   "line": 26,
+   "detail": "| `--force` / `-f` | Skip confirmation prompt |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/validate.md",
+   "line": 45,
+   "detail": "npx runs a package from the registry: run: npx prisma validate",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8110,
+   "kind": "text"
+  },
+  {
+   "file": "references/agent-safety.md",
+   "bytes": 1111,
+   "kind": "text"
+  },
+  {
+   "file": "references/complete.md",
+   "bytes": 674,
+   "kind": "text"
+  },
+  {
+   "file": "references/db-execute.md",
+   "bytes": 1914,
+   "kind": "text"
+  },
+  {
+   "file": "references/db-pull.md",
+   "bytes": 3759,
+   "kind": "text"
+  },
+  {
+   "file": "references/db-push.md",
+   "bytes": 3140,
+   "kind": "text"
+  },
+  {
+   "file": "references/db-seed.md",
+   "bytes": 3511,
+   "kind": "text"
+  },
+  {
+   "file": "references/debug.md",
+   "bytes": 1108,
+   "kind": "text"
+  },
+  {
+   "file": "references/dev.md",
+   "bytes": 2819,
+   "kind": "text"
+  },
+  {
+   "file": "references/format.md",
+   "bytes": 1109,
+   "kind": "text"
+  },
+  {
+   "file": "references/generate.md",
+   "bytes": 3681,
+   "kind": "text"
+  },
+  {
+   "file": "references/init.md",
+   "bytes": 3384,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp.md",
+   "bytes": 1286,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrate-deploy.md",
+   "bytes": 2763,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrate-dev.md",
+   "bytes": 3281,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrate-diff.md",
+   "bytes": 2177,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrate-reset.md",
+   "bytes": 1812,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrate-resolve.md",
+   "bytes": 1725,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrate-status.md",
+   "bytes": 1585,
+   "kind": "text"
+  },
+  {
+   "file": "references/studio.md",
+   "bytes": 2805,
+   "kind": "text"
+  },
+  {
+   "file": "references/validate.md",
+   "bytes": 936,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1940,
+   "kind": "text"
+  }
+ ]
+}

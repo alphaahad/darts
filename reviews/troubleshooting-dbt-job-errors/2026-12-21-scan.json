@@ -1,0 +1,45 @@
+{
+ "folder": "skills/troubleshooting-dbt-job-errors",
+ "content_sha256": "988e94428730666658296653257b2837e5dfc03daea8c4d8ee74a32268fa0bcb",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cloud.getdbt.com": [
+   "SKILL.md:113"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11591,
+   "kind": "text"
+  },
+  {
+   "file": "references/investigation-template.md",
+   "bytes": 948,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2093,
+   "kind": "text"
+  }
+ ]
+}

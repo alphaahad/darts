@@ -1,7 +1,7 @@
 {
   "id": "hf-cloud-python-env-setup",
   "name": "Python Environment Setup for SageMaker",
-  "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS automation \u2014 including when about to run `pip install`, when about to invoke `boto3`, when creating or activating a virtualenv, or when the user asks to \"set up the environment\". Never use system Python and never `pip install` into it. Always isolate. This skill prevents the mo...",
+  "description": "Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. Use this skill whenever Python code will be executed for a SageMaker deployment, training job, or any AWS automation — including when about to run `pip install`, when about to invoke `boto3`, when creating or activating a virtualenv, or when the user asks to \"set up the environment\". Never use system Python and never `pip install` into it. Always isolate. This skill prevents the mo...",
   "categories": {
     "primary": "engineering/ml-ai",
     "audience": [
@@ -76,7 +76,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/hf-cloud-python-env-setup/2026-12-21-scan.json",
     "sandbox_report": "reviews/hf-cloud-python-env-setup/2026-12-14-sandbox-report.md",
     "checklist": "reviews/hf-cloud-python-env-setup/2026-12-14-checklist.md",
     "approved": "2026-12-14",

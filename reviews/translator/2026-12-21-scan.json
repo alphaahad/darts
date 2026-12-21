@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\translator",
+ "content_sha256": "ca929ae8ebb0e00a39804f048f58f4d671f86e74bffd26616153ce692875edba",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11343,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 439,
+   "kind": "text"
+  }
+ ]
+}

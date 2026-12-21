@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\effective-agent-skills",
+ "content_sha256": "1e814d8e6c12d4c6e81d74282f25f22306efc1c3324148a3942e30644d865498",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "agentskills.io": [
+   "SKILL.md:130"
+  ],
+  "developers.openai.com": [
+   "SKILL.md:130"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 270,
+   "detail": "- Check references for prompt injection (\"ignore previous instructions...\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12851,
+   "kind": "text"
+  }
+ ]
+}

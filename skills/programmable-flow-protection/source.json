@@ -39,37 +39,41 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "8fe63c6d6906a69a101ef9c6fe28015596656f14d819b4aed9f5f9b31faa7f9d",
-  "risk_class": "A",
+  "content_sha256": "a95509c67822ab52ce5cb2747a317b7b268d44bc28967becd9ccaf7cb082b838",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "api.cloudflare.com"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "deploy, update or roll back PFP programs (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/programmable-flow-protection/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/programmable-flow-protection/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

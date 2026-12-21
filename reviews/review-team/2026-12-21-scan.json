@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\review-team",
+ "content_sha256": "d7c18345ff05903528ac57fde11c136ac94cd26135ce063e1ae3aa4186b20437",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": "agent configuration: 1. The project's `CLAUDE.md` or equivalent conventions doc",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10763,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8857,
+   "kind": "text"
+  }
+ ]
+}

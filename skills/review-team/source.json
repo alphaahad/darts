@@ -1,0 +1,69 @@
+{
+  "id": "review-team",
+  "name": "Review Team",
+  "description": "Code review discipline for a reviewer agent in an OpenRig review pod: review only on an explicit assignment or authored boundary, read context first, ground findings in source, rate severity separately from merge-blocking, write findings to disk, and run an independent multi-reviewer deep review only when selected.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "also": [
+      "engineering/eng-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mvschwarz/openrig",
+    "path": "packages/daemon/specs/agents/shared/skills/pods/review-team",
+    "commit": "08516bc754890bf2eb87d6ea7f3de7384303d5ed",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Mike Schwarz",
+      "url": "https://github.com/mvschwarz",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Mike Schwarz",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d7c18345ff05903528ac57fde11c136ac94cd26135ce063e1ae3aa4186b20437",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/review-team/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/review-team/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

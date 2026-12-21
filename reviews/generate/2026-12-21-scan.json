@@ -1,0 +1,47 @@
+{
+ "folder": "skills/generate",
+ "content_sha256": "8be981e6b85e82c4f6515322ca7daa30ec84fc2b71e36fec3c006cab70bd84e6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 127,
+   "detail": "npx runs a package from the registry: npx playwright test <generated-file> --reporter=list",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4618,
+   "kind": "text"
+  },
+  {
+   "file": "patterns.md",
+   "bytes": 6011,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1872,
+   "kind": "text"
+  }
+ ]
+}

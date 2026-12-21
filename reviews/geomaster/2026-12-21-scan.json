@@ -1,0 +1,444 @@
+{
+ "folder": "skills/geomaster",
+ "content_sha256": "fab8a705803fba6143d78ebd0ed2cae78d4ad92263a4f216e68b61451748a512",
+ "files": 21,
+ "code_files": 1,
+ "code_lines": 153,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.mapbox.com": [
+   "references/data-sources.md:132"
+  ],
+  "api.openweathermap.org": [
+   "references/data-sources.md:133"
+  ],
+  "cds.climate.copernicus.eu": [
+   "references/data-sources.md:18",
+   "references/data-sources.md:75",
+   "references/data-sources.md:93",
+   "references/review.md:34",
+   "references/scientific-domains.md:113"
+  ],
+  "corteva.github.io": [
+   "references/big-data.md:159",
+   "references/review.md:37"
+  ],
+  "dask-geopandas.readthedocs.io": [
+   "references/big-data.md:158",
+   "references/review.md:37"
+  ],
+  "data.humdata.org": [
+   "references/data-sources.md:19"
+  ],
+  "dataspace.copernicus.eu": [
+   "references/data-sources.md:10"
+  ],
+  "developers.google.com": [
+   "references/data-sources.md:135",
+   "references/remote-sensing.md:195",
+   "references/remote-sensing.md:196",
+   "references/remote-sensing.md:197",
+   "references/remote-sensing.md:199"
+  ],
+  "doc.esri.com": [
+   "references/gis-software.md:325",
+   "references/gis-software.md:325",
+   "references/review.md:40"
+  ],
+  "docs.geotools.org": [
+   "references/programming-languages.md:420"
+  ],
+  "docs.mapbox.com": [
+   "references/data-sources.md:136",
+   "references/review.md:35"
+  ],
+  "docs.planet.com": [
+   "references/data-sources.md:12"
+  ],
+  "docs.pytorch.org": [
+   "references/big-data.md:163",
+   "references/machine-learning.md:387",
+   "references/review.md:39"
+  ],
+  "docs.qgis.org": [
+   "references/gis-software.md:325",
+   "references/review.md:40"
+  ],
+  "docs.rapids.ai": [
+   "references/big-data.md:162",
+   "references/review.md:39"
+  ],
+  "docs.rs": [
+   "references/programming-languages.md:422",
+   "references/review.md:41"
+  ],
+  "docs.scipy.org": [
+   "references/code-examples.md:151",
+   "references/review.md:38",
+   "references/specialized-topics.md:330"
+  ],
+  "docs.xarray.dev": [
+   "references/big-data.md:165",
+   "references/review.md:37"
+  ],
+  "documentation.dataspace.copernicus.eu": [
+   "references/data-sources.md:14",
+   "references/data-sources.md:67",
+   "references/review.md:31"
+  ],
+  "earth-search.aws.element84.com": [
+   "references/data-sources.md:31",
+   "references/data-sources.md:42"
+  ],
+  "earthexplorer.usgs.gov": [
+   "references/data-sources.md:11"
+  ],
+  "element84.com": [
+   "references/data-sources.md:68",
+   "references/review.md:31"
+  ],
+  "epsg.org": [
+   "references/coordinate-systems.md:366"
+  ],
+  "esa-worldcover.org": [
+   "references/data-sources.md:17"
+  ],
+  "gadm.org": [
+   "references/data-sources.md:19"
+  ],
+  "gdal.org": [
+   "references/advanced-gis.md:34",
+   "references/big-data.md:164",
+   "references/review.md:30",
+   "references/review.md:30"
+  ],
+  "geopandas.org": [
+   "references/core-libraries.md:277",
+   "references/review.md:29"
+  ],
+  "geostat-framework.readthedocs.io": [
+   "references/review.md:38",
+   "references/scientific-domains.md:114",
+   "references/specialized-topics.md:330"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/data-sources.md:70",
+   "references/data-sources.md:161",
+   "references/review.md:32"
+  ],
+  "gmao.gsfc.nasa.gov": [
+   "references/data-sources.md:18"
+  ],
+  "grass.osgeo.org": [
+   "references/gis-software.md:325",
+   "references/review.md:40",
+   "references/scientific-domains.md:78",
+   "references/scientific-domains.md:116"
+  ],
+  "jra.kishou.go.jp": [
+   "references/data-sources.md:18"
+  ],
+  "juliaearth.github.io": [
+   "references/programming-languages.md:419",
+   "references/review.md:41"
+  ],
+  "lpdaac.usgs.gov": [
+   "references/data-sources.md:17"
+  ],
+  "maps.googleapis.com": [
+   "references/data-sources.md:131"
+  ],
+  "mercantile.readthedocs.io": [
+   "references/code-examples.md:153"
+  ],
+  "movingpandas.readthedocs.io": [
+   "references/advanced-gis.md:60",
+   "references/review.md:38"
+  ],
+  "networkx.org": [
+   "references/industry-applications.md:125",
+   "references/specialized-topics.md:330"
+  ],
+  "odc-stac.readthedocs.io": [
+   "references/big-data.md:160",
+   "references/remote-sensing.md:198",
+   "references/review.md:37"
+  ],
+  "openweathermap.org": [
+   "references/data-sources.md:137",
+   "references/review.md:35"
+  ],
+  "operations.osmfoundation.org": [
+   "references/data-sources.md:120",
+   "references/programming-languages.md:424",
+   "references/review.md:36",
+   "references/review.md:36"
+  ],
+  "osmnx.readthedocs.io": [
+   "references/advanced-gis.md:131",
+   "references/data-sources.md:118",
+   "references/industry-applications.md:124",
+   "references/review.md:36"
+  ],
+  "overpass-api.de": [
+   "references/data-sources.md:107"
+  ],
+  "pkg.go.dev": [
+   "references/programming-languages.md:421",
+   "references/review.md:41"
+  ],
+  "planetarycomputer.microsoft.com": [
+   "SKILL.md:144",
+   "references/data-sources.md:32"
+  ],
+  "proj.org": [
+   "references/coordinate-systems.md:367"
+  ],
+  "py6s.readthedocs.io": [
+   "references/remote-sensing.md:200"
+  ],
+  "pyproj4.github.io": [
+   "references/code-examples.md:149",
+   "references/coordinate-systems.md:368",
+   "references/core-libraries.md:277",
+   "references/review.md:29"
+  ],
+  "pysal.org": [
+   "references/advanced-gis.md:130"
+  ],
+  "pystac-client.readthedocs.io": [
+   "references/data-sources.md:69",
+   "references/review.md:31"
+  ],
+  "pytorch-geometric.readthedocs.io": [
+   "references/machine-learning.md:389"
+  ],
+  "r-spatial.github.io": [
+   "references/programming-languages.md:416",
+   "references/review.md:41"
+  ],
+  "rasterio.readthedocs.io": [
+   "references/big-data.md:161",
+   "references/code-examples.md:150",
+   "references/core-libraries.md:277",
+   "references/industry-applications.md:123",
+   "references/review.md:29"
+  ],
+  "rspatial.github.io": [
+   "references/programming-languages.md:417",
+   "references/review.md:41"
+  ],
+  "saga-gis.sourceforge.io": [
+   "references/gis-software.md:325",
+   "references/review.md:40"
+  ],
+  "scikit-image.org": [
+   "references/code-examples.md:152",
+   "references/industry-applications.md:126"
+  ],
+  "scikit-learn.org": [
+   "references/machine-learning.md:385",
+   "references/review.md:39",
+   "references/specialized-topics.md:330"
+  ],
+  "shap.readthedocs.io": [
+   "references/machine-learning.md:386",
+   "references/review.md:39"
+  ],
+  "shapely.readthedocs.io": [
+   "references/advanced-gis.md:129"
+  ],
+  "stac.dataspace.copernicus.eu": [
+   "references/data-sources.md:30"
+  ],
+  "tile.openstreetmap.org": [
+   "references/programming-languages.md:214"
+  ],
+  "torchgeo.readthedocs.io": [
+   "references/machine-learning.md:388"
+  ],
+  "turfjs.org": [
+   "references/code-examples.md:154",
+   "references/programming-languages.md:423",
+   "references/review.md:41"
+  ],
+  "wiki.openstreetmap.org": [
+   "references/data-sources.md:119",
+   "references/review.md:35"
+  ],
+  "www.eorc.jaxa.jp": [
+   "references/data-sources.md:15"
+  ],
+  "www.hydrosheds.org": [
+   "references/data-sources.md:19"
+  ],
+  "www.mrlc.gov": [
+   "references/data-sources.md:17"
+  ],
+  "www.naturalearthdata.com": [
+   "references/data-sources.md:19"
+  ],
+  "www.pgc.umn.edu": [
+   "references/data-sources.md:16"
+  ],
+  "www.worldpop.org": [
+   "references/data-sources.md:19"
+  ],
+  "yeesian.com": [
+   "references/programming-languages.md:418",
+   "references/review.md:41"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "package install (check pinning): uv pip install geopandas==1.2.0 rasterio==1.5.2 shapely==2.1.2 pyproj==3.8.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 32,
+   "detail": "package install (check pinning): uv pip install rioxarray==0.23.0 xarray==2026.9.0 'dask[array]==2026.9.0' scikit-learn==1.9.1",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "package install (check pinning): uv pip install pystac-client==0.9.0 planetary-computer==1.0.0 odc-stac==0.3.11",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/programming-languages.md",
+   "line": 170,
+   "detail": "package install (check pinning): // npm install @turf/turf",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 23,
+   "detail": "package install (check pinning): QGIS/ArcPy/GRASS need their application environment; `pip install` is not a substitute",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 937,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 489,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10881,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced-gis.md",
+   "bytes": 7291,
+   "kind": "text"
+  },
+  {
+   "file": "references/big-data.md",
+   "bytes": 7910,
+   "kind": "text"
+  },
+  {
+   "file": "references/code-examples.md",
+   "bytes": 7225,
+   "kind": "text"
+  },
+  {
+   "file": "references/coordinate-systems.md",
+   "bytes": 9865,
+   "kind": "text"
+  },
+  {
+   "file": "references/core-libraries.md",
+   "bytes": 8025,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-sources.md",
+   "bytes": 10065,
+   "kind": "text"
+  },
+  {
+   "file": "references/gis-software.md",
+   "bytes": 9978,
+   "kind": "text"
+  },
+  {
+   "file": "references/industry-applications.md",
+   "bytes": 6757,
+   "kind": "text"
+  },
+  {
+   "file": "references/machine-learning.md",
+   "bytes": 13411,
+   "kind": "text"
+  },
+  {
+   "file": "references/programming-languages.md",
+   "bytes": 12446,
+   "kind": "text"
+  },
+  {
+   "file": "references/remote-sensing.md",
+   "bytes": 10246,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6826,
+   "kind": "text"
+  },
+  {
+   "file": "references/scientific-domains.md",
+   "bytes": 6709,
+   "kind": "text"
+  },
+  {
+   "file": "references/specialized-topics.md",
+   "bytes": 11063,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 6669,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/raster_workflows.py",
+   "bytes": 8164,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2764,
+   "kind": "text"
+  }
+ ]
+}

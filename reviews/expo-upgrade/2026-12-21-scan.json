@@ -1,0 +1,155 @@
+{
+ "folder": "skills/expo-upgrade",
+ "content_sha256": "860c0def272b9ae5894e58089f2ee09a8e2094eecf47504dc94a9013fee4c79b",
+ "files": 15,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:85",
+   "SKILL.md:137",
+   "references/expo-av-to-audio.md:132",
+   "references/expo-av-to-video.md:160",
+   "references/native-tabs.md:124"
+  ],
+  "example.com": [
+   "references/expo-av-to-video.md:24",
+   "references/expo-av-to-video.md:39"
+  ],
+  "exp.host": [
+   "SKILL.md:26"
+  ],
+  "expo.dev": [
+   "SKILL.md:84",
+   "SKILL.md:141"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/new-architecture.md:1",
+   "references/react-compiler.md:1",
+   "references/react-navigation-to-expo-router.md:1"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-14 | `SKILL.md`, `references/new-architecture.md`, `references/react-compiler.md`, `references/react-navigation-",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "recursive delete: | 2026-12-14 | `SKILL.md` | Required explicit user confirmation before running `rm -rf node_modules .expo` | SAFETY.md R16 | not yet |",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 7,
+   "detail": "recursive delete: > Modified by Skilling, 2026-12-14: replaced `npx --yes @expo/agent-cli@latest` with `npx --no @expo/agent-cli` (requires pre-installed pinned",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "recursive delete: rm -rf node_modules .expo",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 57,
+   "detail": "recursive delete: \"rm -rf node_modules .expo (requires explicit user confirmation)\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1044,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9147,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 377,
+   "kind": "text"
+  },
+  {
+   "file": "references/calendar.md",
+   "bytes": 7175,
+   "kind": "text"
+  },
+  {
+   "file": "references/contacts.md",
+   "bytes": 5014,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-av-to-audio.md",
+   "bytes": 3815,
+   "kind": "text"
+  },
+  {
+   "file": "references/expo-av-to-video.md",
+   "bytes": 4422,
+   "kind": "text"
+  },
+  {
+   "file": "references/media-library.md",
+   "bytes": 4667,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-tabs.md",
+   "bytes": 3644,
+   "kind": "text"
+  },
+  {
+   "file": "references/new-architecture.md",
+   "bytes": 2577,
+   "kind": "text"
+  },
+  {
+   "file": "references/react-19.md",
+   "bytes": 1954,
+   "kind": "text"
+  },
+  {
+   "file": "references/react-compiler.md",
+   "bytes": 1960,
+   "kind": "text"
+  },
+  {
+   "file": "references/react-navigation-to-expo-router.md",
+   "bytes": 4675,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1853,
+   "kind": "text"
+  }
+ ]
+}

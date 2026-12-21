@@ -1,0 +1,89 @@
+{
+ "folder": "skills/logfire-frontend",
+ "content_sha256": "8d21b6b137bc40e9767c7ff88fbc9f035e2d8b52433e0ecfc50f43f3ce1c5de9",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "nextjs.org": [
+   "references/setup.md:92"
+  ],
+  "pydantic.dev": [
+   "references/capture-profiles.md:124",
+   "references/capture-profiles.md:126",
+   "references/setup.md:23",
+   "references/setup.md:128",
+   "references/setup.md:158"
+  ],
+  "react.dev": [
+   "references/setup.md:93"
+  ],
+  "www.npmjs.com": [
+   "references/capture-profiles.md:125"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/capture-profiles.md",
+   "line": 24,
+   "detail": "package install (check pinning): npm install @opentelemetry/api",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup.md",
+   "line": 9,
+   "detail": "package install (check pinning): npm install @pydantic/logfire-browser",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup.md",
+   "line": 11,
+   "detail": "package install (check pinning): npm install @pydantic/logfire-session-replay",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4296,
+   "kind": "text"
+  },
+  {
+   "file": "references/capture-profiles.md",
+   "bytes": 6043,
+   "kind": "text"
+  },
+  {
+   "file": "references/setup.md",
+   "bytes": 9701,
+   "kind": "text"
+  },
+  {
+   "file": "references/verification.md",
+   "bytes": 5577,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1999,
+   "kind": "text"
+  }
+ ]
+}

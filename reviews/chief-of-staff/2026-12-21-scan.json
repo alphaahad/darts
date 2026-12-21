@@ -1,0 +1,43 @@
+{
+ "folder": "skills/chief-of-staff",
+ "content_sha256": "aef831f6ec197e13a8f210f4364aeef092efd70834fe0e2aeeb2bba9a0be3eaa",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6688,
+   "kind": "text"
+  },
+  {
+   "file": "references/routing-matrix.md",
+   "bytes": 12333,
+   "kind": "text"
+  },
+  {
+   "file": "references/synthesis-framework.md",
+   "bytes": 8088,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1914,
+   "kind": "text"
+  }
+ ]
+}

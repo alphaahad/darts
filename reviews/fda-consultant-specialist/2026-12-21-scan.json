@@ -1,0 +1,83 @@
+{
+ "folder": "skills/fda-consultant-specialist",
+ "content_sha256": "41befa3ad5e6eabe04a97bedb47c2dcd74cc06eaca2bf5e129bcdfa73317777b",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 1779,
+ "suggested_min_class": "C",
+ "domains": {
+  "cyclonedx.org": [
+   "references/device_cybersecurity_guidance.md:432"
+  ],
+  "github.com": [
+   "source.json:17"
+  ],
+  "www.accessdata.fda.gov": [
+   "references/fda_submission_guide.md:46"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 347,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12662,
+   "kind": "text"
+  },
+  {
+   "file": "references/device_cybersecurity_guidance.md",
+   "bytes": 19037,
+   "kind": "text"
+  },
+  {
+   "file": "references/fda_capa_requirements.md",
+   "bytes": 23133,
+   "kind": "text"
+  },
+  {
+   "file": "references/fda_submission_guide.md",
+   "bytes": 12193,
+   "kind": "text"
+  },
+  {
+   "file": "references/hipaa_compliance_framework.md",
+   "bytes": 19975,
+   "kind": "text"
+  },
+  {
+   "file": "references/qsr_compliance_requirements.md",
+   "bytes": 22615,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/fda_submission_tracker.py",
+   "bytes": 20149,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/hipaa_risk_assessment.py",
+   "bytes": 23810,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/qsr_compliance_checker.py",
+   "bytes": 27855,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1891,
+   "kind": "text"
+  }
+ ]
+}

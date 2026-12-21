@@ -1,0 +1,69 @@
+{
+ "folder": "skills/churn-prevention",
+ "content_sha256": "4164cdac6fedd5dae91152ed64100a10f478b1e0372772d7711e243eea0b8c3f",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "app.example.test": [
+   "evals/evals.json:120"
+  ],
+  "developer.paddle.com": [
+   "references/dunning-playbook.md:328",
+   "references/dunning-playbook.md:328"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "SKILL.md:382",
+   "SKILL.md:403",
+   "references/cancel-flow-patterns.md:1"
+  ],
+  "stripe.com": [
+   "references/dunning-playbook.md:420"
+  ],
+  "support.gainsight.com": [
+   "SKILL.md:244"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2602,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 21421,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 9636,
+   "kind": "text"
+  },
+  {
+   "file": "references/cancel-flow-patterns.md",
+   "bytes": 11622,
+   "kind": "text"
+  },
+  {
+   "file": "references/dunning-playbook.md",
+   "bytes": 14292,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1885,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "folder": "skills/configuring-dbt-mcp-server",
+ "content_sha256": "eab9a48ed41669c67736a9e5d69a21acb784df254fb0c8073b205178073966c9",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cloud.getdbt.com": [
+   "SKILL.md:190",
+   "references/finding-credentials.md:50",
+   "references/finding-credentials.md:60",
+   "references/finding-credentials.md:70"
+  ],
+  "docs.astral.sh": [
+   "SKILL.md:77",
+   "references/troubleshooting.md:45"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ],
+  "your-subdomain.us1.dbt.com": [
+   "SKILL.md:129"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 98,
+   "detail": ".env file: - When using `.env` files, ensure they are added to `.gitignore` to prevent accidental commits",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 159,
+   "detail": ".env file: ### Local Server - Using .env File",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 166,
+   "detail": ".env file: \"args\": [\"--env-file\", \"/path/to/.env\", \"dbt-mcp\"]",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 172,
+   "detail": ".env file: **.env file contents:**",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 238,
+   "detail": "agent configuration: This adds the server to `.mcp.json` in your project root.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 243,
+   "detail": "agent configuration: Edit `~/.claude.json` (user scope) or create `.mcp.json` (project scope) in your project root:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 246,
+   "detail": "agent configuration: - `.mcp.json`: Project-specific, can be committed to version control for team sharing. If using token auth, use environment variable refere",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 248,
+   "detail": "agent configuration: For project-specific dbt setups, use `.mcp.json` so your team shares the same configuration.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 289,
+   "detail": ".env file: **Recommended: Use .env file**",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 290,
+   "detail": ".env file: 1. Create a .env file in your project root directory and add minimum environment variables for the CLI tools:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 297,
+   "detail": ".env file: uvx --env-file .env dbt-mcp",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 39,
+   "detail": "npx runs a package from the registry: | Using npm/npx instead of uvx | The package is `dbt-mcp` via `uvx`, not npm |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10766,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 886,
+   "kind": "text"
+  },
+  {
+   "file": "references/finding-credentials.md",
+   "bytes": 2839,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 1478,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2072,
+   "kind": "text"
+  }
+ ]
+}

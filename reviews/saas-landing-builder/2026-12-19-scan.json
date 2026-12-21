@@ -1,0 +1,53 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\saas-landing-builder",
+ "content_sha256": "c493b56819d46d9f1266aaead97cdcd4b88f1d6f0b655aac54d8bb7220549c93",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 631,
+ "suggested_min_class": "C",
+ "domains": {
+  "example.com": [
+   "SKILL.md:75",
+   "scripts/page_structure_analyzer.py:13",
+   "scripts/page_structure_analyzer.py:606"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/page_structure_analyzer.py",
+   "line": 32,
+   "detail": "package install (check pinning): print(\"Install with: pip install requests beautifulsoup4\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8713,
+   "kind": "text"
+  },
+  {
+   "file": "references/copy-frameworks.md",
+   "bytes": 8960,
+   "kind": "text"
+  },
+  {
+   "file": "references/landing-page-anatomy.md",
+   "bytes": 11298,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/page_structure_analyzer.py",
+   "bytes": 22308,
+   "kind": "code"
+  }
+ ]
+}

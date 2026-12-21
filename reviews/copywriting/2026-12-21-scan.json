@@ -1,0 +1,86 @@
+{
+ "folder": "skills/copywriting",
+ "content_sha256": "e6a8f158e16a3201edf5540dc1c4c0990ea7d7d1b9ada6687fdf9ac839cec01d",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "aclanthology.org": [
+   "references/ai-tells.md:302"
+  ],
+  "arxiv.org": [
+   "references/ai-tells.md:301",
+   "references/ai-tells.md:303"
+  ],
+  "en.wikipedia.org": [
+   "references/ai-tells.md:300"
+  ],
+  "eqbench.com": [
+   "references/ai-tells.md:303"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:77",
+   "SKILL.md:378",
+   "references/ai-tells.md:307",
+   "source.json:24"
+  ],
+  "robotsatemyhomework.substack.com": [
+   "references/ai-tells.md:308"
+  ],
+  "tropes.fyi": [
+   "references/ai-tells.md:304"
+  ],
+  "www.blakestockton.com": [
+   "references/ai-tells.md:306"
+  ],
+  "www.ignorance.ai": [
+   "references/ai-tells.md:305"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 654,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18615,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 12995,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-tells.md",
+   "bytes": 21032,
+   "kind": "text"
+  },
+  {
+   "file": "references/copy-frameworks.md",
+   "bytes": 14399,
+   "kind": "text"
+  },
+  {
+   "file": "references/natural-transitions.md",
+   "bytes": 5561,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2451,
+   "kind": "text"
+  }
+ ]
+}

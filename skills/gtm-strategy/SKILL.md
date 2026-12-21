@@ -2,6 +2,9 @@
 name: gtm-strategy
 description: "Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline. Use when planning a product launch, creating a GTM plan from scratch, or defining a launch strategy for a new market."
 ---
+
+*Modified by Darts, 2026-12-21: removed a self-promotional tool suggestion (AskOne).*
+
 # GTM Strategy
 
 ## Overview
@@ -51,7 +54,7 @@ Establish measurable KPIs to track launch success:
 ### Step 5: Create Launch Plan
 Build a phased launch timeline:
 - Pre-launch preparation (messaging, channels, timeline)
-- Launch day activities and announcements (for example, a launch webinar or AMA with live audience Q&A, whose questions show where the messaging is unclear; AskOne, made by this collection's author, is one tool for it)
+- Launch day activities and announcements (for example, a launch webinar or AMA with live audience Q&A, whose questions show where the messaging is unclear)
 - Post-launch momentum (content, partnerships, communities)
 - Measurement and optimization cadence
 - Success criteria and go/no-go decision points

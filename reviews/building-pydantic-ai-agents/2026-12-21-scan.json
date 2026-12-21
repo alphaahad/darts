@@ -1,0 +1,121 @@
+{
+ "folder": "skills/building-pydantic-ai-agents",
+ "content_sha256": "f83df94b637d409e3494d0be4a2cd7b3d121d3aa31f15bc3a405fae73996f2e6",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "ai.google.dev": [
+   "references/INPUT-AND-HISTORY.md:26"
+  ],
+  "example.com": [
+   "references/INPUT-AND-HISTORY.md:16"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "references/ORCHESTRATION-AND-INTEGRATIONS.md:95",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "mcp.example.com": [
+   "references/TOOLS-CORE.md:115",
+   "references/TOOLS-CORE.md:116"
+  ],
+  "modelcontextprotocol.io": [
+   "references/ORCHESTRATION-AND-INTEGRATIONS.md:111"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:67",
+   "SKILL.md:67",
+   "SKILL.md:70",
+   "SKILL.md:71",
+   "SKILL.md:72"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 803,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 34060,
+   "kind": "text"
+  },
+  {
+   "file": "references/AGENTS-CORE.md",
+   "bytes": 10277,
+   "kind": "text"
+  },
+  {
+   "file": "references/ARCHITECTURE.md",
+   "bytes": 15075,
+   "kind": "text"
+  },
+  {
+   "file": "references/CAPABILITIES-AND-HOOKS.md",
+   "bytes": 20598,
+   "kind": "text"
+  },
+  {
+   "file": "references/COMMON-TASKS.md",
+   "bytes": 6077,
+   "kind": "text"
+  },
+  {
+   "file": "references/INPUT-AND-HISTORY.md",
+   "bytes": 15556,
+   "kind": "text"
+  },
+  {
+   "file": "references/NATIVE-TOOLS.md",
+   "bytes": 3576,
+   "kind": "text"
+  },
+  {
+   "file": "references/ON-DEMAND-CAPABILITIES.md",
+   "bytes": 15481,
+   "kind": "text"
+  },
+  {
+   "file": "references/ORCHESTRATION-AND-INTEGRATIONS.md",
+   "bytes": 9756,
+   "kind": "text"
+  },
+  {
+   "file": "references/TESTING-AND-DEBUGGING.md",
+   "bytes": 4014,
+   "kind": "text"
+  },
+  {
+   "file": "references/TOOLS-ADVANCED.md",
+   "bytes": 14354,
+   "kind": "text"
+  },
+  {
+   "file": "references/TOOLS-CORE.md",
+   "bytes": 6628,
+   "kind": "text"
+  },
+  {
+   "file": "references/WORKSPACES.md",
+   "bytes": 9157,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2217,
+   "kind": "text"
+  }
+ ]
+}

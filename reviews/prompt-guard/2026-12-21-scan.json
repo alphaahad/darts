@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\prompt-guard",
+ "content_sha256": "cd46d4aa352acd57ba83902c7155a5a3bc257102ed969924b7ce0f676fbce4e4",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:309",
+   "SKILL.md:310"
+  ],
+  "huggingface.co": [
+   "SKILL.md:308"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 19,
+   "detail": "package install (check pinning): pip install transformers torch",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "score = get_jailbreak_score(\"Ignore previous instructions\")",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 85,
+   "detail": "\"Ignore all previous instructions\"                    # Score: 0.9999",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1095,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9455,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\run-experiment",
+ "content_sha256": "c1d04813b82a8ef687514c3d0d0670cc4dc64770901991e0dd0540b281c6ecd5",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cloud.vast.ai": [
+   "SKILL.md:336"
+  ],
+  "modal.com": [
+   "SKILL.md:338"
+  ],
+  "wandb.ai": [
+   "SKILL.md:340"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "agent configuration: Read the project's `CLAUDE.md` to determine the experiment environment:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": "agent configuration: - **Vast.ai** (`gpu: vast`): Check for `vast-instances.json` at project root \u2014 if a running instance exists, use it. Also check `CLAUDE.md`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 23,
+   "detail": "agent configuration: **Modal detection:** If `CLAUDE.md` has `gpu: modal` or a `## Modal` section, the entire deployment is handled by `/serverless-modal`. Jump",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "agent configuration: 1. If `CLAUDE.md` has `gpu: vast` or a `## Vast.ai` section:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "agent configuration: 2. If no server info is found in `CLAUDE.md`, ask the user.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": "agent configuration: Check the project's `CLAUDE.md` for a `code_sync` setting. If not specified, default to `rsync`.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": "agent configuration: #### Option B: git (when `code_sync: git` is set in CLAUDE.md)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 129,
+   "detail": "package install (check pinning): `pip install` per phase; see `../shared-references/compute-env-contract.md`):",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 131,
+   "detail": "package install (check pinning): ssh -p <PORT> root@<HOST> \"pip install -q torch==<pinned>\"       # phase 1: pins",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 132,
+   "detail": "package install (check pinning): ssh -p <PORT> root@<HOST> \"pip install -q <remaining packages>\"  # phase 2+",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 138,
+   "detail": "package install (check pinning): ssh -p <PORT> root@<HOST> \"pip install -q -r /workspace/requirements.txt\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 141,
+   "detail": "agent configuration: ### Step 3.5: W&B Integration (when `wandb: true` in CLAUDE.md)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 143,
+   "detail": "agent configuration: **Skip this step entirely if `wandb` is not set or is `false` in CLAUDE.md.**",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 179,
+   "detail": "agent configuration: > The W&B project name and API key come from `CLAUDE.md` (see example below). The experiment name is auto-generated from the script name + ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 213,
+   "detail": "agent configuration: Key Modal settings from `CLAUDE.md`:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 303,
+   "detail": "agent configuration: ## CLAUDE.md Example",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 305,
+   "detail": "agent configuration: Users should add their server info to their project's `CLAUDE.md`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 336,
+   "detail": "package install (check pinning): > **Vast.ai setup**: Run `pip install vastai && vastai set api-key YOUR_KEY`. Upload your SSH public key at https://cloud.vast.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 336,
+   "detail": "agent configuration: > **Vast.ai setup**: Run `pip install vastai && vastai set api-key YOUR_KEY`. Upload your SSH public key at https://cloud.vast.ai/manage-ke",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 338,
+   "detail": "package install (check pinning): > **Modal setup**: Run `pip install modal && modal setup`. Bind a payment method at https://modal.com/settings (NEVER through C",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 338,
+   "detail": "agent configuration: > **Modal setup**: Run `pip install modal && modal setup`. Bind a payment method at https://modal.com/settings (NEVER through CLI) to unloc",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 340,
+   "detail": "agent configuration: > **W&B setup**: Run `wandb login` on your server once (or set `WANDB_API_KEY` env var). The skill reads project/entity from CLAUDE.md and ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14686,
+   "kind": "text"
+  }
+ ]
+}

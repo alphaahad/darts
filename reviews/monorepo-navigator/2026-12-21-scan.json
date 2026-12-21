@@ -1,0 +1,198 @@
+{
+ "folder": "skills/monorepo-navigator",
+ "content_sha256": "3e17d3f9250c6e0e5e576f9f05b664200abbbe1e4f91c98472f07775a9b15752",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 168,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "references/monorepo-tooling-reference.md:329",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "registry.npmjs.org": [
+   "references/monorepo-tooling-reference.md:500"
+  ],
+  "turbo.build": [
+   "references/monorepo-tooling-reference.md:9"
+  ],
+  "vercel.com": [
+   "references/monorepo-tooling-reference.md:71"
+  ],
+  "your-cache-server.internal": [
+   "references/monorepo-tooling-reference.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "agent configuration: - **Claude Code config** — workspace-aware CLAUDE.md with per-package instructions",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 84,
+   "detail": "agent configuration: | CLAUDE.md too generic — Claude modifies wrong package | Add explicit \"When working on X, only touch files in apps/X\" rules per package CL",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 90,
+   "detail": "agent configuration: 1. **Root CLAUDE.md defines the map** — document every package, its purpose, and dependency rules",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 91,
+   "detail": "agent configuration: 2. **Per-package CLAUDE.md defines the rules** — what's allowed, what's forbidden, testing commands",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 90,
+   "detail": "npx runs a package from the registry: npx create-nx-workspace@latest my-monorepo",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 164,
+   "detail": "package install (check pinning): pnpm install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 179,
+   "detail": "package install (check pinning): pnpm add -D typescript -w",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 264,
+   "detail": "agent configuration: ## Claude Code Configuration (Workspace-Aware CLAUDE.md)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 266,
+   "detail": "agent configuration: Place a root CLAUDE.md + per-package CLAUDE.md files:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 269,
+   "detail": "agent configuration: # /CLAUDE.md — Root (applies to all packages)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 282,
+   "detail": "package install (check pinning): - Never run `npm install` or `yarn` — pnpm only",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 295,
+   "detail": "agent configuration: # /packages/ui/CLAUDE.md — Package-specific",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 349,
+   "detail": "package install (check pinning): pnpm add -D turbo -w",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 389,
+   "detail": "package install (check pinning): - run: pnpm install --frozen-lockfile",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 428,
+   "detail": "package install (check pinning): - pnpm install --frozen-lockfile",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 460,
+   "detail": "package install (check pinning): pnpm add -D @changesets/cli -w",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/monorepo-tooling-reference.md",
+   "line": 502,
+   "detail": "package install (check pinning): - run: pnpm install --frozen-lockfile",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4814,
+   "kind": "text"
+  },
+  {
+   "file": "references/monorepo-patterns.md",
+   "bytes": 1048,
+   "kind": "text"
+  },
+  {
+   "file": "references/monorepo-tooling-reference.md",
+   "bytes": 12515,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/monorepo_analyzer.py",
+   "bytes": 5729,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1983,
+   "kind": "text"
+  }
+ ]
+}

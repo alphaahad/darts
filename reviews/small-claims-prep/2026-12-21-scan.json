@@ -1,0 +1,40 @@
+{
+ "folder": "skills/small-claims-prep",
+ "content_sha256": "b3fa7c18ec0ad1e25b135b413ec9cf14c41e9c16469015abdcb12551427ee690",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1364,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6296,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1923,
+   "kind": "text"
+  }
+ ]
+}

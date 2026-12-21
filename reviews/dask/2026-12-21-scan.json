@@ -1,0 +1,155 @@
+{
+ "folder": "skills/dask",
+ "content_sha256": "88ab966ce30320f68271885ac6a161dfbefdf79c8e392e96f7bf413b35e47ef6",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "distributed.dask.org": [
+   "references/review.md:104",
+   "references/review.md:104",
+   "references/review.md:104"
+  ],
+  "docs.dask.org": [
+   "SKILL.md:26",
+   "references/review.md:96",
+   "references/review.md:97",
+   "references/review.md:97",
+   "references/review.md:97"
+  ],
+  "docs.scipy.org": [
+   "references/review.md:99"
+  ],
+  "docs.xarray.dev": [
+   "references/review.md:106"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/dataframes.md:1",
+   "source.json:26",
+   "source.json:34"
+  ],
+  "jobqueue.dask.org": [
+   "references/review.md:105"
+  ],
+  "kubernetes.dask.org": [
+   "references/review.md:105"
+  ],
+  "ml.dask.org": [
+   "references/review.md:106"
+  ],
+  "pypi.org": [
+   "references/review.md:96"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "package install (check pinning): uv pip install \"dask[array,dataframe]==2026.8.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "package install (check pinning): uv pip install \"dask[complete]==2026.8.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "package install (check pinning): uv pip install \"s3fs==2026.8.0\"    # s3:// paths",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 46,
+   "detail": "package install (check pinning): uv pip install \"gcsfs==2026.8.0\"   # gs:// paths",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/dataframes.md",
+   "line": 64,
+   "detail": "package install (check pinning): # Remote Parquet (requires s3fs: uv pip install \"s3fs==2026.8.0\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/schedulers.md",
+   "line": 373,
+   "detail": ".env file: Upstream also supports `DASK_*` environment variables (for example `DASK_SCHEDULER_ADDRESS` when connecting to an existing cluster). Set only the spe",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 881,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17299,
+   "kind": "text"
+  },
+  {
+   "file": "references/arrays.md",
+   "bytes": 14350,
+   "kind": "text"
+  },
+  {
+   "file": "references/bags.md",
+   "bytes": 12173,
+   "kind": "text"
+  },
+  {
+   "file": "references/best-practices.md",
+   "bytes": 8378,
+   "kind": "text"
+  },
+  {
+   "file": "references/dataframes.md",
+   "bytes": 11115,
+   "kind": "text"
+  },
+  {
+   "file": "references/futures.md",
+   "bytes": 13969,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 8761,
+   "kind": "text"
+  },
+  {
+   "file": "references/schedulers.md",
+   "bytes": 13728,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2317,
+   "kind": "text"
+  }
+ ]
+}

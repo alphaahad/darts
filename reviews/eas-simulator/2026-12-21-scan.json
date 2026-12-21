@@ -1,0 +1,283 @@
+{
+ "folder": "skills/eas-simulator",
+ "content_sha256": "e39d1d1a395a4317e309b7b0bccc8b99c2e9320fa1cbfd8902aeccc2089baded",
+ "files": 14,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "expo.dev": [
+   "SKILL.md:11",
+   "SKILL.md:57",
+   "SKILL.md:57",
+   "references/run-your-app.md:130",
+   "references/run-your-app.md:133"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "references/commands.md:1",
+   "references/controllers.md:1",
+   "references/controllers.md:81"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | Skill files | Pin eas-cli, agent-device, @expo/agent-cli, and @swmansion/argent versions or require pre-installe",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 37,
+   "detail": ".env file: - **`.env.eas-simulator`** is written/managed by eas-cli (not this skill): it holds the session id (`EAS_SIMULATOR_SESSION_ID`) + the daemon URL/**to",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 71,
+   "detail": ".env file: # 1. Start a session (boots the remote sim + agent-device daemon; writes .env.eas-simulator).",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": ".env file: printf '# managed by eas-cli\\n' > .env.eas-simulator   # clear only after resolving any live session",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 90,
+   "detail": ".env file: printf '# managed by eas-cli\\n' > .env.eas-simulator",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 163,
+   "detail": ".env file: - **cwd** — you're in the intended Expo project dir (a misdirected `start`/`exec` sessions the *wrong app* + drops a stray `.env.eas-simulator`; `pwd",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 169,
+   "detail": ".env file: 2. **`exec` is a wrapper, not a driver.** `simulator:exec` loads `.env.eas-simulator` and spawns the command you pass; the device verbs come from the",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 181,
+   "detail": ".env file: printf '# managed by eas-cli\\n' > .env.eas-simulator   # clear the stale session id so it isn't reused",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/commands.md",
+   "line": 20,
+   "detail": ".env file: | `npx --no eas-cli simulator:start --platform ios\\|android --name \"<description>\" [flags]` | Create a session; boot the sim + selected interface; wr",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/commands.md",
+   "line": 21,
+   "detail": ".env file: | `npx --no eas-cli simulator:exec <cmd> [args…]` | Load `.env.eas-simulator`, then run `<cmd>` with that env. The bridge to the controller. |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/controllers.md",
+   "line": 16,
+   "detail": ".env file: Start with `--type appium`, then run the user's Appium client through `simulator:exec`; the wrapper loads `APPIUM_URL` and JSON-encoded `APPIUM_CAPS`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/controllers.md",
+   "line": 28,
+   "detail": ".env file: agent-device is a thin **client** talking to a **daemon** (the daemon runs on the VM in a session). `npx --no eas-cli simulator:exec` sets `AGENT_DEV",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/controllers.md",
+   "line": 130,
+   "detail": "package install (check pinning): npm install -g @swmansion/argent@<version>  # or use pre-installed argent",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/controllers.md",
+   "line": 133,
+   "detail": ".env file: Then run `argent init --yes` to register the Argent MCP server. Link the session credentials with `argent link` — the recommended path. `simulator:ex",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/controllers.md",
+   "line": 141,
+   "detail": ".env file: **Sandboxed shells** (Claude Code, some CI environments) can't write to `~/.argent/` so `argent link` won't work there. Instead, make the MCP client ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/controllers.md",
+   "line": 154,
+   "detail": ".env file: The client must start the server inside the Expo project, where `simulator:exec` finds `.env.eas-simulator`. After you start a new session, restart t",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/run-your-app.md",
+   "line": 18,
+   "detail": ".env file: printf '# managed by eas-cli\\n' > .env.eas-simulator",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/run-your-app.md",
+   "line": 20,
+   "detail": ".env file: # Start (the default --out-config-type dotenv writes .env.eas-simulator). It boots the sim + agent-device daemon.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/run-your-app.md",
+   "line": 28,
+   "detail": ".env file: `start`'s own poll is unreliable, so confirm liveness with a bounded loop (boot is ~90s–15min). `get`/`exec`/`stop` default to the session in `.env.e",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/run-your-app.md",
+   "line": 40,
+   "detail": ".env file: If you need the id explicitly, it's `EAS_SIMULATOR_SESSION_ID` in `.env.eas-simulator`. `start` also prints a `webPreviewUrl` (browser preview on iOS",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 31,
+   "detail": ".env file: | Screenshot looks plausible but the session/UI is wrong (e.g. Safari, an iPhone shot when you booted an iPad, or \"incompatible Expo Go SDK\") | agent",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 33,
+   "detail": ".env file: | New session's id shows as the *previous* one; \"Overwriting previous simulator session (id: …)\" | `.env.eas-simulator` names an earlier session | In",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/troubleshooting.md",
+   "line": 34,
+   "detail": ".env file: | No `.env.eas-simulator` written after `start` | `--out-config-type env` was selected, or the CLI reported a file-write failure | Use the default `-",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 840,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 24491,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 368,
+   "kind": "text"
+  },
+  {
+   "file": "references/commands.md",
+   "bytes": 3715,
+   "kind": "text"
+  },
+  {
+   "file": "references/controllers.md",
+   "bytes": 17020,
+   "kind": "text"
+  },
+  {
+   "file": "references/devices.md",
+   "bytes": 1809,
+   "kind": "text"
+  },
+  {
+   "file": "references/logs-and-crashes.md",
+   "bytes": 12033,
+   "kind": "text"
+  },
+  {
+   "file": "references/network-requests.md",
+   "bytes": 5271,
+   "kind": "text"
+  },
+  {
+   "file": "references/run-your-app.md",
+   "bytes": 20960,
+   "kind": "text"
+  },
+  {
+   "file": "references/session-names.md",
+   "bytes": 2464,
+   "kind": "text"
+  },
+  {
+   "file": "references/simulator-actions.md",
+   "bytes": 3275,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 16710,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2237,
+   "kind": "text"
+  }
+ ]
+}

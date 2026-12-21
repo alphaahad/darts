@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\medplum-rules",
+ "content_sha256": "585ab20ace1a0f3ae1274e92e398e8dd5f0ab70448cbc29d6481b7cfa7c0f38d",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "SKILL.md:265"
+  ],
+  "hl7.org": [
+   "SKILL.md:33",
+   "SKILL.md:40",
+   "SKILL.md:122"
+  ],
+  "loinc.org": [
+   "SKILL.md:33"
+  ],
+  "snomed.info": [
+   "SKILL.md:33"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17034,
+   "kind": "text"
+  }
+ ]
+}

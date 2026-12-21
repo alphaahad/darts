@@ -1,0 +1,72 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\update-installed-skills",
+ "content_sha256": "1aaf7b211827de3047251492f8743e0df2ca937872afed99c87177526af493ec",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 17,
+   "detail": "npx runs a package from the registry: - Check what is currently installed before updating: `npx ai-agent-skills list --installed`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills list --installed --format json --fields name",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 32,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills check",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills sync <skill-name> --dry-run",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills sync <skill-name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills sync --all --dry-run",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1570,
+   "kind": "text"
+  }
+ ]
+}

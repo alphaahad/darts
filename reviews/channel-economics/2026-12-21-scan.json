@@ -1,0 +1,68 @@
+{
+ "folder": "skills/channel-economics",
+ "content_sha256": "fe070833e9e0f878ab89540687dcea16a0ea17fe90770976a03352b9c8b936eb",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 826,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13062,
+   "kind": "text"
+  },
+  {
+   "file": "assets/channel_data_template.md",
+   "bytes": 8237,
+   "kind": "text"
+  },
+  {
+   "file": "references/channel_anti_patterns.md",
+   "bytes": 7973,
+   "kind": "text"
+  },
+  {
+   "file": "references/channel_economics_canon.md",
+   "bytes": 5854,
+   "kind": "text"
+  },
+  {
+   "file": "references/cost_to_serve_canon.md",
+   "bytes": 6799,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/channel_mix_optimizer.py",
+   "bytes": 12345,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/channel_roi_analyzer.py",
+   "bytes": 9738,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cost_to_serve_calculator.py",
+   "bytes": 8164,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1933,
+   "kind": "text"
+  }
+ ]
+}

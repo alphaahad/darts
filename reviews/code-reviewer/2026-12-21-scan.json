@@ -1,0 +1,300 @@
+{
+ "folder": "skills/code-reviewer",
+ "content_sha256": "d532452681774a653924df13c8323cfb365b2350f4f7daae98cd8107ec7cb0d5",
+ "files": 33,
+ "code_files": 5,
+ "code_lines": 2171,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example": [
+   "assets/sample_csharp_clean.cs:66",
+   "assets/sample_csharp_smells.cs:47"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 19,
+   "detail": "package install (check pinning): All three scripts are stdlib-only — no `pip install` required.",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_c_clean.c",
+   "line": 0,
+   "detail": "unrecognised file type '.c'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_c_smells.c",
+   "line": 0,
+   "detail": "unrecognised file type '.c'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_csharp_clean.cs",
+   "line": 0,
+   "detail": "unrecognised file type '.cs'",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_csharp_smells.cs",
+   "line": 0,
+   "detail": "unrecognised file type '.cs'",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "languages/kotlin.md",
+   "line": 34,
+   "detail": "browser or OS credential store: - Flag credentials stored in `SharedPreferences` — require `EncryptedSharedPreferences` or Keychain",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/php.md",
+   "line": 18,
+   "detail": "dynamic eval/exec: - `eval()` anywhere — almost always a security issue",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/php.md",
+   "line": 40,
+   "detail": "dynamic eval/exec: - Flag `eval()` — remote code execution risk; no legitimate use in application code",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/python.md",
+   "line": 16,
+   "detail": "dynamic eval/exec: - `eval()` / `exec()` with any user-controlled input",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/python.md",
+   "line": 34,
+   "detail": "dynamic eval/exec: - Flag `eval()` / `exec()` with any user-controlled input",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/ruby.md",
+   "line": 36,
+   "detail": "dynamic eval/exec: - Flag `system()` / `exec()` / backtick calls with user-controlled input — shell injection",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "languages/swift.md",
+   "line": 32,
+   "detail": "browser or OS credential store: - Flag credentials stored in `UserDefaults` — require Keychain",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/typescript.md",
+   "line": 18,
+   "detail": "dynamic eval/exec: - `eval()` with any dynamic or user-controlled input",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "languages/typescript.md",
+   "line": 38,
+   "detail": "dynamic eval/exec: - Flag `eval()` / `new Function()` with dynamic input",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 4975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7015,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_c_clean.c",
+   "bytes": 1567,
+   "kind": "other"
+  },
+  {
+   "file": "assets/sample_c_smells.c",
+   "bytes": 1629,
+   "kind": "other"
+  },
+  {
+   "file": "assets/sample_csharp_clean.cs",
+   "bytes": 3754,
+   "kind": "other"
+  },
+  {
+   "file": "assets/sample_csharp_smells.cs",
+   "bytes": 2835,
+   "kind": "other"
+  },
+  {
+   "file": "assets/sample_java_clean.java",
+   "bytes": 2021,
+   "kind": "code"
+  },
+  {
+   "file": "assets/sample_java_smells.java",
+   "bytes": 2085,
+   "kind": "code"
+  },
+  {
+   "file": "expected_outputs/sample_c_clean_quality.json",
+   "bytes": 1410,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_c_smells_quality.json",
+   "bytes": 4383,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_csharp_clean_quality.json",
+   "bytes": 2961,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_csharp_smells_quality.json",
+   "bytes": 3810,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_java_clean_quality.json",
+   "bytes": 1052,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_java_smells_quality.json",
+   "bytes": 2183,
+   "kind": "text"
+  },
+  {
+   "file": "languages/c.md",
+   "bytes": 4739,
+   "kind": "text"
+  },
+  {
+   "file": "languages/cpp.md",
+   "bytes": 4705,
+   "kind": "text"
+  },
+  {
+   "file": "languages/csharp.md",
+   "bytes": 4047,
+   "kind": "text"
+  },
+  {
+   "file": "languages/dart.md",
+   "bytes": 5093,
+   "kind": "text"
+  },
+  {
+   "file": "languages/go.md",
+   "bytes": 3780,
+   "kind": "text"
+  },
+  {
+   "file": "languages/java.md",
+   "bytes": 4474,
+   "kind": "text"
+  },
+  {
+   "file": "languages/kotlin.md",
+   "bytes": 3533,
+   "kind": "text"
+  },
+  {
+   "file": "languages/php.md",
+   "bytes": 5173,
+   "kind": "text"
+  },
+  {
+   "file": "languages/python.md",
+   "bytes": 3485,
+   "kind": "text"
+  },
+  {
+   "file": "languages/ruby.md",
+   "bytes": 4687,
+   "kind": "text"
+  },
+  {
+   "file": "languages/rust.md",
+   "bytes": 4597,
+   "kind": "text"
+  },
+  {
+   "file": "languages/swift.md",
+   "bytes": 3341,
+   "kind": "text"
+  },
+  {
+   "file": "languages/typescript.md",
+   "bytes": 4030,
+   "kind": "text"
+  },
+  {
+   "file": "rules/universal.md",
+   "bytes": 2186,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/code_quality_checker.py",
+   "bytes": 37738,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pr_analyzer.py",
+   "bytes": 16691,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/review_report_generator.py",
+   "bytes": 17991,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

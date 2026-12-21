@@ -1,0 +1,60 @@
+{
+ "folder": "skills/django-access-review",
+ "content_sha256": "bd6fe501434107bb823d98548732ec02af46f735e9d586de42ae49adcb187cbd",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cheatsheetseries.owasp.org": [
+   "SKILL.md:10"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10609,
+   "kind": "text"
+  },
+  {
+   "file": "references/django-orm.md",
+   "bytes": 1857,
+   "kind": "text"
+  },
+  {
+   "file": "references/django-views.md",
+   "bytes": 1876,
+   "kind": "text"
+  },
+  {
+   "file": "references/drf-permissions.md",
+   "bytes": 2114,
+   "kind": "text"
+  },
+  {
+   "file": "references/tenant-isolation.md",
+   "bytes": 1632,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2015,
+   "kind": "text"
+  }
+ ]
+}

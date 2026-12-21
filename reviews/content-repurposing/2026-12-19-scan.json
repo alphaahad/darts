@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\content-repurposing",
+ "content_sha256": "4a770a2a8942ea15ae54b8c3b72f90323c0669ae9a01c820f08365c59a74e350",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:10"
+  ],
+  "scrapecreators.com": [
+   "SKILL.md:9",
+   "SKILL.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2253,
+   "kind": "text"
+  }
+ ]
+}

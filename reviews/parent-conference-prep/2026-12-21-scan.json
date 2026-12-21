@@ -1,0 +1,40 @@
+{
+ "folder": "skills/parent-conference-prep",
+ "content_sha256": "41e77f8110a435c838ad030cc31985e77e97859570c9468c9f8dc571d917739f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1215,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3891,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1954,
+   "kind": "text"
+  }
+ ]
+}

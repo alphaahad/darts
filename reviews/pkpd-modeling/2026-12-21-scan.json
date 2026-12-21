@@ -1,0 +1,271 @@
+{
+ "folder": "skills/pkpd-modeling",
+ "content_sha256": "97094d168fe236a6177b513630d4d3ee741fbf601d649a8ded87ae395a3c35f3",
+ "files": 31,
+ "code_files": 11,
+ "code_lines": 4815,
+ "suggested_min_class": "C",
+ "domains": {
+  "cran.r-project.org": [
+   "references/bioequivalence.md:42",
+   "references/software-ecosystem.md:55",
+   "references/source-ledger.md:25",
+   "references/source-ledger.md:41"
+  ],
+  "database.ich.org": [
+   "references/regulatory-guidance.md:12"
+  ],
+  "docs.scipy.org": [
+   "references/source-ledger.md:23",
+   "references/source-ledger.md:24",
+   "references/structural-models.md:50",
+   "references/structural-models.md:64"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:13",
+   "references/pbpk.md:16",
+   "references/pbpk.md:17"
+  ],
+  "nlmixr2.github.io": [
+   "references/software-ecosystem.md:56",
+   "references/source-ledger.md:26"
+  ],
+  "numpy.org": [
+   "references/nca-conventions.md:22",
+   "references/source-ledger.md:22"
+  ],
+  "onlinehelp.certara.com": [
+   "references/nca-conventions.md:31",
+   "references/source-ledger.md:43"
+  ],
+  "pharmpy.github.io": [
+   "references/pd-and-exposure-response.md:52",
+   "references/population-pk.md:58",
+   "references/software-ecosystem.md:18",
+   "references/software-ecosystem.md:41",
+   "references/source-ledger.md:18"
+  ],
+  "www.ema.europa.eu": [
+   "references/bioequivalence.md:34",
+   "references/pbpk.md:46",
+   "references/regulatory-guidance.md:9",
+   "references/regulatory-guidance.md:10",
+   "references/regulatory-guidance.md:11"
+  ],
+  "www.fda.gov": [
+   "references/bioequivalence.md:28",
+   "references/ddi-and-qt.md:53",
+   "references/pbpk.md:45",
+   "references/pd-and-exposure-response.md:30",
+   "references/population-pk.md:43"
+  ],
+  "www.iconplc.com": [
+   "references/dataset-standards.md:27",
+   "references/software-ecosystem.md:58",
+   "references/source-ledger.md:29",
+   "references/structural-models.md:69"
+  ],
+  "www.idsociety.org": [
+   "references/antimicrobial-and-tdm.md:14",
+   "references/source-ledger.md:45"
+  ],
+  "www.pmda.go.jp": [
+   "references/ddi-and-qt.md:5",
+   "references/source-ledger.md:36"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/bioequivalence.py",
+   "line": 38,
+   "detail": "package install (check pinning): raise SystemExit(\"bioequivalence.py needs scipy: uv pip install scipy==1.18.1\") from exc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/exposure_response.py",
+   "line": 45,
+   "detail": "package install (check pinning): raise SystemExit(\"exposure_response.py needs scipy: uv pip install scipy==1.18.1\") from exc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/fit_compartmental.py",
+   "line": 50,
+   "detail": "package install (check pinning): raise SystemExit(\"fit_compartmental.py needs scipy: uv pip install scipy==1.18.1\") from exc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/tdm_bayes.py",
+   "line": 28,
+   "detail": "package install (check pinning): raise SystemExit(\"tdm_bayes.py needs scipy: uv pip install scipy==1.18.1\") from exc",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1289,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17491,
+   "kind": "text"
+  },
+  {
+   "file": "assets/nca-reporting-checklist.md",
+   "bytes": 3644,
+   "kind": "text"
+  },
+  {
+   "file": "assets/popk-analysis-plan.md",
+   "bytes": 5276,
+   "kind": "text"
+  },
+  {
+   "file": "references/antimicrobial-and-tdm.md",
+   "bytes": 3226,
+   "kind": "text"
+  },
+  {
+   "file": "references/bioequivalence.md",
+   "bytes": 3342,
+   "kind": "text"
+  },
+  {
+   "file": "references/dataset-standards.md",
+   "bytes": 3379,
+   "kind": "text"
+  },
+  {
+   "file": "references/ddi-and-qt.md",
+   "bytes": 3107,
+   "kind": "text"
+  },
+  {
+   "file": "references/nca-conventions.md",
+   "bytes": 3375,
+   "kind": "text"
+  },
+  {
+   "file": "references/pbpk.md",
+   "bytes": 3593,
+   "kind": "text"
+  },
+  {
+   "file": "references/pd-and-exposure-response.md",
+   "bytes": 3345,
+   "kind": "text"
+  },
+  {
+   "file": "references/population-pk.md",
+   "bytes": 3671,
+   "kind": "text"
+  },
+  {
+   "file": "references/regulatory-guidance.md",
+   "bytes": 3853,
+   "kind": "text"
+  },
+  {
+   "file": "references/software-ecosystem.md",
+   "bytes": 4028,
+   "kind": "text"
+  },
+  {
+   "file": "references/source-ledger.md",
+   "bytes": 4382,
+   "kind": "text"
+  },
+  {
+   "file": "references/special-populations.md",
+   "bytes": 3166,
+   "kind": "text"
+  },
+  {
+   "file": "references/structural-models.md",
+   "bytes": 4374,
+   "kind": "text"
+  },
+  {
+   "file": "references/tmdd-and-biologics.md",
+   "bytes": 3447,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 12324,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_models.py",
+   "bytes": 28679,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/allometry_and_fih.py",
+   "bytes": 17166,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/bioequivalence.py",
+   "bytes": 18702,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_popk_dataset.py",
+   "bytes": 18556,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ddi_static.py",
+   "bytes": 19273,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/exposure_response.py",
+   "bytes": 16867,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fit_compartmental.py",
+   "bytes": 23380,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/nca.py",
+   "bytes": 25524,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/simulate_regimen.py",
+   "bytes": 17974,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tdm_bayes.py",
+   "bytes": 13830,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2421,
+   "kind": "text"
+  }
+ ]
+}

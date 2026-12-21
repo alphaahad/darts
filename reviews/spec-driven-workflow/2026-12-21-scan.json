@@ -1,0 +1,80 @@
+{
+ "folder": "skills/spec-driven-workflow",
+ "content_sha256": "a86a5facb3fa558f98160660a250d60b75ecfd2805f09cce21ad87da57625a32",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1254,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "www.ietf.org": [
+   "references/spec_format_guide.md:98"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/acceptance_criteria_patterns.md",
+   "line": 226,
+   "detail": "destructive operation: When the user GETs /api/resources?q=\"; DROP TABLE resources;--",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 286,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16005,
+   "kind": "text"
+  },
+  {
+   "file": "references/acceptance_criteria_patterns.md",
+   "bytes": 15775,
+   "kind": "text"
+  },
+  {
+   "file": "references/bounded_autonomy_rules.md",
+   "bytes": 11880,
+   "kind": "text"
+  },
+  {
+   "file": "references/spec_format_guide.md",
+   "bytes": 19658,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/spec_generator.py",
+   "bytes": 11185,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/spec_validator.py",
+   "bytes": 17944,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/test_extractor.py",
+   "bytes": 15745,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

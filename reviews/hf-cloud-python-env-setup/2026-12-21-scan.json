@@ -1,0 +1,139 @@
+{
+ "folder": "skills/hf-cloud-python-env-setup",
+ "content_sha256": "fabc66916e75c24c84caad26d11879c33554f9ab8cdc3f70ff24adb5ab57730f",
+ "files": 7,
+ "code_files": 2,
+ "code_lines": 172,
+ "suggested_min_class": "C",
+ "domains": {
+  "aws.github.io": [
+   "SKILL.md:23"
+  ],
+  "docs.astral.sh": [
+   "scripts/setup_env.py:89"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "SKILL.md:25",
+   "requirements.txt:1",
+   "scripts/setup_env.py:2"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "package install (check pinning): description: 'Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3. ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 32,
+   "detail": "package install (check pinning): If you use the SDK, install a pinned version into the isolated env after user confirmation (`.venv/bin/python -m pip install \"s",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 50,
+   "detail": "package install (check pinning): uv pip install --python .venv/bin/python -r requirements.txt   # Windows: .venv\\Scripts\\python.exe",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": "package install (check pinning): .venv/bin/python -m pip install -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 80,
+   "detail": "package install (check pinning): **Mysterious `pip install` resolution errors**",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 83,
+   "detail": "package install (check pinning): **`pip install` succeeded but the script says \"module not found\"**",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 84,
+   "detail": "package install (check pinning): You installed into a different interpreter than the one running the script. Always invoke Python explicitly: `.venv/bin/python ",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/setup_env.py",
+   "line": 100,
+   "detail": "recursive delete: shutil.rmtree(venv_dir)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 4,
+   "detail": "package install (check pinning): \"description\": \"Set up an isolated Python environment for SageMaker / AWS work, with the right Python version and current boto3",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 913,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7430,
+   "kind": "text"
+  },
+  {
+   "file": "requirements.txt",
+   "bytes": 1028,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_versions.py",
+   "bytes": 769,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/setup_env.py",
+   "bytes": 5348,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2611,
+   "kind": "text"
+  }
+ ]
+}

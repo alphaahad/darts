@@ -1,0 +1,53 @@
+{
+ "folder": "skills/logfire-coding-agents",
+ "content_sha256": "211edc0b88cf69b2254ba2bfde6615fd938044379eb076bfc096058c3dc7d409",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2925,
+   "kind": "text"
+  },
+  {
+   "file": "references/application-gateway.md",
+   "bytes": 1718,
+   "kind": "text"
+  },
+  {
+   "file": "references/connection.md",
+   "bytes": 3947,
+   "kind": "text"
+  },
+  {
+   "file": "references/gateway.md",
+   "bytes": 4668,
+   "kind": "text"
+  },
+  {
+   "file": "references/telemetry.md",
+   "bytes": 4989,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2014,
+   "kind": "text"
+  }
+ ]
+}

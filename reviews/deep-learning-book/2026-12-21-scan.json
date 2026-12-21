@@ -1,0 +1,219 @@
+{
+ "folder": "skills/deep-learning-book",
+ "content_sha256": "86abdadcf99f228a64e321c78aeca5d2b2a962f2cacb8559bbd32906ef38f1f7",
+ "files": 37,
+ "code_files": 4,
+ "code_lines": 1477,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.deeplearningbook.org": [
+   "SKILL.md:16",
+   "chapters/ch01-introduction.md:3",
+   "chapters/ch02-linear-algebra.md:3",
+   "chapters/ch03-probability-information-theory.md:3",
+   "chapters/ch04-numerical-computation.md:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/capacity_planner.py",
+   "line": 269,
+   "detail": "dynamic eval/exec: \"train time but not at eval (dropout, augmentation). Fix the \"  # noqa: SEC-AUDITOR (the word eval in advice text)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11290,
+   "kind": "text"
+  },
+  {
+   "file": "assets/chapter_worksheet.md",
+   "bytes": 2410,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_layer_spec.json",
+   "bytes": 1283,
+   "kind": "text"
+  },
+  {
+   "file": "assets/study_log_template.md",
+   "bytes": 2120,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch01-introduction.md",
+   "bytes": 3235,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch02-linear-algebra.md",
+   "bytes": 3235,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch03-probability-information-theory.md",
+   "bytes": 3771,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch04-numerical-computation.md",
+   "bytes": 3170,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch05-machine-learning-basics.md",
+   "bytes": 3676,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch06-deep-feedforward-networks.md",
+   "bytes": 3328,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch07-regularization.md",
+   "bytes": 3710,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch08-optimization.md",
+   "bytes": 3627,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch09-convolutional-networks.md",
+   "bytes": 3551,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch10-sequence-modeling.md",
+   "bytes": 3697,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch11-practical-methodology.md",
+   "bytes": 3340,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch12-applications.md",
+   "bytes": 3184,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch13-linear-factor-models.md",
+   "bytes": 3267,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch14-autoencoders.md",
+   "bytes": 3432,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch15-representation-learning.md",
+   "bytes": 3603,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch16-structured-probabilistic-models.md",
+   "bytes": 3336,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch17-monte-carlo-methods.md",
+   "bytes": 3084,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch18-partition-function.md",
+   "bytes": 3629,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch19-approximate-inference.md",
+   "bytes": 3426,
+   "kind": "text"
+  },
+  {
+   "file": "chapters/ch20-deep-generative-models.md",
+   "bytes": 3826,
+   "kind": "text"
+  },
+  {
+   "file": "cheatsheet.md",
+   "bytes": 3323,
+   "kind": "text"
+  },
+  {
+   "file": "glossary.md",
+   "bytes": 6090,
+   "kind": "text"
+  },
+  {
+   "file": "patterns.md",
+   "bytes": 4895,
+   "kind": "text"
+  },
+  {
+   "file": "references/book_to_2026_delta.md",
+   "bytes": 6637,
+   "kind": "text"
+  },
+  {
+   "file": "references/prerequisite_map.md",
+   "bytes": 5100,
+   "kind": "text"
+  },
+  {
+   "file": "references/rights_and_use.md",
+   "bytes": 4623,
+   "kind": "text"
+  },
+  {
+   "file": "references/study_method_canon.md",
+   "bytes": 5572,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/capacity_planner.py",
+   "bytes": 15026,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/model_arithmetic.py",
+   "bytes": 17702,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/reading_path_planner.py",
+   "bytes": 20584,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/training_diagnostics.py",
+   "bytes": 14760,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2031,
+   "kind": "text"
+  }
+ ]
+}

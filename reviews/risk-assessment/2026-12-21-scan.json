@@ -1,0 +1,37 @@
+{
+ "folder": "skills/risk-assessment",
+ "content_sha256": "5267549d880dc115f2a75336323b97f9d06253a7cceab8ddf2e79ff0c51310d7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1670,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2065,
+   "kind": "text"
+  }
+ ]
+}

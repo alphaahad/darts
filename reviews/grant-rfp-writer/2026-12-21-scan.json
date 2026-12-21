@@ -1,0 +1,62 @@
+{
+ "folder": "skills/grant-rfp-writer",
+ "content_sha256": "51f2cf5a309bb89deb316b75a3868bee3b77f392475c1554410dd890e9fb1a57",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13620,
+   "kind": "text"
+  },
+  {
+   "file": "reference/drafting.md",
+   "bytes": 6393,
+   "kind": "text"
+  },
+  {
+   "file": "reference/go_no_go.md",
+   "bytes": 6265,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 6597,
+   "kind": "text"
+  },
+  {
+   "file": "reference/opportunity_sources.md",
+   "bytes": 4543,
+   "kind": "text"
+  },
+  {
+   "file": "reference/org_profile.md",
+   "bytes": 4269,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1869,
+   "kind": "text"
+  }
+ ]
+}

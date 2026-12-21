@@ -3,6 +3,8 @@ name: research-deep
 description: Read research outline, launch independent agent for each item for deep research. Disable task output.
 ---
 
+*Modified by Darts, 2026-12-21: replaced the external validate_json.py step with a check that the JSON covers every field in fields.yaml.*
+
 # Research Deep - Deep Research
 
 ## Trigger
@@ -50,9 +52,8 @@ Read {fields_path} to get all field definitions
 {output_path}
 
 ## Validation
-After completing JSON output, run validation script to ensure complete field coverage:
-python ~/.codex/skills/research/validate_json.py -f {fields_path} -j {output_path}
-Task is complete only after validation passes.
+After completing JSON output, check the JSON covers every field in fields.yaml.
+Task is complete only after this check passes.
 """
 ```
 
@@ -76,9 +77,8 @@ Read {project_dir}/fields.yaml to get all field definitions
 {project_dir}/results/GitHub_Copilot.json
 
 ## Validation
-After completing JSON output, run validation script to ensure complete field coverage:
-python ~/.codex/skills/research/validate_json.py -f {project_dir}/fields.yaml -j {project_dir}/results/GitHub_Copilot.json
-Task is complete only after validation passes.
+After completing JSON output, check the JSON covers every field in fields.yaml.
+Task is complete only after this check passes.
 ```
 
 ### Step 4: Wait and Monitor

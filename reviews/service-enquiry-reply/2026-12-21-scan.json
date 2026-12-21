@@ -1,0 +1,33 @@
+{
+ "folder": "skills/service-enquiry-reply",
+ "content_sha256": "2d9e8805bc56e53795f224837a1996a6789e8b88d0fcdf0d7f47b92646489e57",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3852,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1965,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\retention-diagnostic-advisor",
+ "content_sha256": "008aa09e77642f8a530a0bc135bc81a3c269e248aef298d856a8b37f0a9c176f",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:276",
+   "SKILL.md:278",
+   "SKILL.md:280"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 20850,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13702,
+   "kind": "text"
+  }
+ ]
+}

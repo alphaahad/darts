@@ -1,0 +1,73 @@
+{
+ "folder": "skills/marine-carbonate-chemistry",
+ "content_sha256": "2c1ff846c0a7360945ed3728a7513d38fbf8d2055e8a47c4c9ed13e81931a8aa",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 222,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "SKILL.md:152",
+   "references/chemistry-decisions.md:100"
+  ],
+  "github.com": [
+   "SKILL.md:151",
+   "references/input-and-results.md:78",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "mvdh.xyz": [
+   "SKILL.md:18"
+  ],
+  "pyco2sys.readthedocs.io": [
+   "SKILL.md:148",
+   "SKILL.md:149",
+   "SKILL.md:150",
+   "references/chemistry-decisions.md:13",
+   "references/chemistry-decisions.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 67,
+   "detail": "package install (check pinning): uv pip install --python .venv/bin/python \"PyCO2SYS==1.8.3.4\" \"numpy==2.5.3\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9707,
+   "kind": "text"
+  },
+  {
+   "file": "references/chemistry-decisions.md",
+   "bytes": 6621,
+   "kind": "text"
+  },
+  {
+   "file": "references/input-and-results.md",
+   "bytes": 4905,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/solve_carbonate.py",
+   "bytes": 12412,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2209,
+   "kind": "text"
+  }
+ ]
+}

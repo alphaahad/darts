@@ -1,0 +1,48 @@
+{
+ "folder": "skills/roadmap-communicator",
+ "content_sha256": "2fd6ed8d74c9b3fe9845b26ced6283526db5187cd9acc3c23229654a2840453e",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 151,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2681,
+   "kind": "text"
+  },
+  {
+   "file": "references/communication-templates.md",
+   "bytes": 1024,
+   "kind": "text"
+  },
+  {
+   "file": "references/roadmap-templates.md",
+   "bytes": 1108,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/changelog_generator.py",
+   "bytes": 5174,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1876,
+   "kind": "text"
+  }
+ ]
+}

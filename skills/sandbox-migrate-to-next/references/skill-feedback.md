@@ -1,3 +1,5 @@
+> Modified by Darts, 2026-12-21: the user creates feedback issues themselves; removed the `gh issue create` step.
+
 # Skill feedback
 
 GitHub issues are public: anyone can read an issue once it is posted. Never include sensitive information, and never post an issue until the user has seen the exact title and body and approved it.
@@ -22,9 +24,9 @@ The issue is drafted from the conversation, so remove the following before draft
 
 3. **Review with the user** – Show the user the exact title and body, then ask a yes/no question, such as "Post this as a public issue on cloudflare/skills?" Submit only after the user answers yes. If they ask for changes, apply them and ask again. If they answer no, do not post. Agreeing to send feedback in step 1 is not approval of the text.
 
-4. **Submit** – Create a GitHub issue on the `cloudflare/skills` repository with the approved draft as the body, for example with `gh issue create --repo cloudflare/skills`. The title must follow this format: `skill-feedback: sandbox-migrate-to-next: <summary of the problem>`.
+4. **Hand over the link** – Give the user the approved title and body, and tell them to create the issue themselves at <https://github.com/cloudflare/skills/issues/new>. Do not open the issue for them.
 
-5. **Share the result** – Share the issue URL with the user after submission. If submission fails, give the user the approved title and body, and this link to create the issue manually: <https://github.com/cloudflare/skills/issues/new>
+5. **Confirm** – Check with the user that the issue was created and answer any follow-up questions.
 
 ## Issue body
 

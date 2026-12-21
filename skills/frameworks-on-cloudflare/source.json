@@ -39,37 +39,41 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "0bee1d1e978f217031aec0d711c76ca57af5c5343d2e7f2aef4008eedf239539",
-  "risk_class": "A",
+  "content_sha256": "cf1b159413135e7a4d9a35976f6614d83d3fba14b8a505c45b94954e6b652e71",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "api.cloudflare.com"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "deploy to Cloudflare Workers (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/frameworks-on-cloudflare/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/frameworks-on-cloudflare/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

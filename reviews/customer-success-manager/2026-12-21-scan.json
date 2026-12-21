@@ -1,0 +1,99 @@
+{
+ "folder": "skills/customer-success-manager",
+ "content_sha256": "0e762a41b7fb93ce1a2c742a8adf6acb7a3345b25c822c50981b5f8b000198d7",
+ "files": 16,
+ "code_files": 3,
+ "code_lines": 1411,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 920,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8873,
+   "kind": "text"
+  },
+  {
+   "file": "assets/executive_business_review_template.md",
+   "bytes": 6951,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 4280,
+   "kind": "text"
+  },
+  {
+   "file": "assets/onboarding_checklist_template.md",
+   "bytes": 7353,
+   "kind": "text"
+  },
+  {
+   "file": "assets/qbr_template.md",
+   "bytes": 4711,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_customer_data.json",
+   "bytes": 9231,
+   "kind": "text"
+  },
+  {
+   "file": "assets/success_plan_template.md",
+   "bytes": 5889,
+   "kind": "text"
+  },
+  {
+   "file": "references/cs-metrics-benchmarks.md",
+   "bytes": 9116,
+   "kind": "text"
+  },
+  {
+   "file": "references/cs-playbooks.md",
+   "bytes": 10656,
+   "kind": "text"
+  },
+  {
+   "file": "references/health-scoring-framework.md",
+   "bytes": 8540,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/churn_risk_analyzer.py",
+   "bytes": 20593,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/expansion_opportunity_scorer.py",
+   "bytes": 16714,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/health_score_calculator.py",
+   "bytes": 19146,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2116,
+   "kind": "text"
+  }
+ ]
+}

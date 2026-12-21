@@ -1,0 +1,66 @@
+{
+ "folder": "skills/root-cause-analysis",
+ "content_sha256": "390f645ebc2338742d4516bf1e07efce8aeaf7f5dead5087f4b4a604e8c98498",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "references/the-5-whys-technique.md:3",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1769,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1065,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3037,
+   "kind": "text"
+  },
+  {
+   "file": "references/follow-up-prevention.md",
+   "bytes": 962,
+   "kind": "text"
+  },
+  {
+   "file": "references/rca-report-template.md",
+   "bytes": 1576,
+   "kind": "text"
+  },
+  {
+   "file": "references/root-cause-analysis-techniques.md",
+   "bytes": 831,
+   "kind": "text"
+  },
+  {
+   "file": "references/systematic-rca-process.md",
+   "bytes": 1196,
+   "kind": "text"
+  },
+  {
+   "file": "references/the-5-whys-technique.md",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1928,
+   "kind": "text"
+  }
+ ]
+}

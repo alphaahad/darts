@@ -1,0 +1,157 @@
+{
+ "folder": "skills/aeo",
+ "content_sha256": "c979a599f61e733d4eb33db9e19f89f64091f9f9a2258663440d4b08ca6ec033",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 1002,
+ "suggested_min_class": "C",
+ "domains": {
+  "ai.google.dev": [
+   "references/llm_citation_patterns.md:156"
+  ],
+  "alirezarezvani.com": [
+   ".claude-plugin/plugin.json:7"
+  ],
+  "developers.google.com": [
+   "references/aeo_eeat_canon.md:156"
+  ],
+  "docs.anthropic.com": [
+   "references/aeo_eeat_canon.md:166",
+   "references/llm_citation_patterns.md:154"
+  ],
+  "docs.mistral.ai": [
+   "references/llm_citation_patterns.md:158"
+  ],
+  "example.com": [
+   "SKILL.md:91",
+   "SKILL.md:99",
+   "SKILL.md:104",
+   "SKILL.md:130",
+   "scripts/aeo_audit.py:17"
+  ],
+  "github.com": [
+   ".claude-plugin/authoring-notes.json:3",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "SKILL.md:225",
+   "source.json:17"
+  ],
+  "platform.openai.com": [
+   "references/aeo_eeat_canon.md:168",
+   "references/llm_citation_patterns.md:152"
+  ],
+  "schema.org": [
+   "references/aeo_eeat_canon.md:162",
+   "references/extractable_content_patterns.md:80",
+   "references/extractable_content_patterns.md:155",
+   "scripts/aeo_optimizer.py:59",
+   "scripts/aeo_optimizer.py:77"
+  ],
+  "searchengineland.com": [
+   "references/aeo_eeat_canon.md:170",
+   "references/llm_citation_patterns.md:160"
+  ],
+  "twitter.com": [
+   "references/aeo_vs_seo.md:158"
+  ],
+  "www.perplexity.ai": [
+   "references/llm_citation_patterns.md:150"
+  ],
+  "x.com": [
+   "scripts/citation_tracker.py:17",
+   "scripts/citation_tracker.py:19",
+   "scripts/citation_tracker.py:20"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 189,
+   "detail": "package install (check pinning): - **stdlib-only** for all 3 scripts — no `pip install` required",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/aeo_audit.py",
+   "line": 36,
+   "detail": "agent configuration: # Industry-specific thresholds (from aeo-box success_patterns.py + CLAUDE.md)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": ".claude-plugin/authoring-notes.json",
+   "bytes": 661,
+   "kind": "text"
+  },
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 1286,
+   "kind": "text"
+  },
+  {
+   "file": "CHANGES.md",
+   "bytes": 338,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10784,
+   "kind": "text"
+  },
+  {
+   "file": "references/aeo_eeat_canon.md",
+   "bytes": 9888,
+   "kind": "text"
+  },
+  {
+   "file": "references/aeo_vs_seo.md",
+   "bytes": 8913,
+   "kind": "text"
+  },
+  {
+   "file": "references/bot_access_and_monitoring.md",
+   "bytes": 6976,
+   "kind": "text"
+  },
+  {
+   "file": "references/extractable_content_patterns.md",
+   "bytes": 10750,
+   "kind": "text"
+  },
+  {
+   "file": "references/llm_citation_patterns.md",
+   "bytes": 8793,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/aeo_audit.py",
+   "bytes": 18004,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/aeo_optimizer.py",
+   "bytes": 11422,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 13045,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1793,
+   "kind": "text"
+  }
+ ]
+}

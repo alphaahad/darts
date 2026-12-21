@@ -1,0 +1,69 @@
+{
+  "id": "derive-metric",
+  "name": "Derive Metric",
+  "description": "Resolves a missing process-mining metric in Power Platform Process Intelligence without saving definitions: native output first, then an enabled saved metric, an exact local scalar, or a validated ephemeral formula (three validation attempts), reporting the definition, units and validation state.",
+  "categories": {
+    "primary": "data/analyst",
+    "also": [
+      "business/operations"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/process-intelligence/skills/derive-metric",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "7179efebc6f713446065d42b34cdee7ed9ba52cd6a1a4ce05268322e5a983baf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/derive-metric/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/derive-metric/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

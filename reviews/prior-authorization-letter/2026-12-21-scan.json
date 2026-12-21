@@ -1,0 +1,40 @@
+{
+ "folder": "skills/prior-authorization-letter",
+ "content_sha256": "2c9c9c1251d2322d45ab2c5e7f11423f934b45d119742cca1424cb1bcc2fcdec",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1053,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5635,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1953,
+   "kind": "text"
+  }
+ ]
+}

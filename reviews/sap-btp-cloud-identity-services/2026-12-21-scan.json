@@ -1,0 +1,110 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\sap-btp-cloud-identity-services",
+ "content_sha256": "41cdc5186a0b748c147234e43d61a9017337de9a820f32e3df86b980d03e2352",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "blog.adesso-bc.com": [
+   "references/xsuaa-to-ias-migration.md:29"
+  ],
+  "cap.cloud.sap": [
+   "SKILL.md:15",
+   "SKILL.md:167",
+   "references/app-integration-patterns.md:3",
+   "references/app-integration-patterns.md:116",
+   "references/authorization-management.md:146"
+  ],
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "github.com": [
+   "SKILL.md:13",
+   "SKILL.md:168",
+   "references/app-integration-patterns.md:3",
+   "references/app-integration-patterns.md:229",
+   "references/identity-authentication.md:3"
+  ],
+  "help.sap.com": [
+   "SKILL.md:12",
+   "SKILL.md:14",
+   "SKILL.md:161",
+   "SKILL.md:162",
+   "SKILL.md:163"
+  ],
+  "myapp.cfapps.eu10.hana.ondemand.com": [
+   "references/identity-authentication.md:35",
+   "references/identity-authentication.md:36",
+   "references/troubleshooting.md:118",
+   "references/troubleshooting.md:119",
+   "references/xsuaa-to-ias-migration.md:74"
+  ],
+  "pages.community.sap.com": [
+   "references/xsuaa-to-ias-migration.md:3",
+   "references/xsuaa-to-ias-migration.md:29"
+  ],
+  "sap-ai-skills.com": [
+   "SKILL.md:9"
+  ],
+  "www.gnu.org": [
+   "LICENSE:648",
+   "LICENSE:667",
+   "LICENSE:674"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 35149,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1748,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11561,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 294,
+   "kind": "text"
+  },
+  {
+   "file": "references/app-integration-patterns.md",
+   "bytes": 6817,
+   "kind": "text"
+  },
+  {
+   "file": "references/authorization-management.md",
+   "bytes": 6345,
+   "kind": "text"
+  },
+  {
+   "file": "references/identity-authentication.md",
+   "bytes": 6673,
+   "kind": "text"
+  },
+  {
+   "file": "references/identity-provisioning.md",
+   "bytes": 6272,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 7811,
+   "kind": "text"
+  },
+  {
+   "file": "references/xsuaa-to-ias-migration.md",
+   "bytes": 6525,
+   "kind": "text"
+  }
+ ]
+}

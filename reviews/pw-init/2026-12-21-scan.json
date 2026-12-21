@@ -1,0 +1,87 @@
+{
+ "folder": "skills/pw-init",
+ "content_sha256": "efc8d75a8a019bbf8813161e2495351e366d2a628bf5aae5eb9d66b2dfb393ea",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "package install (check pinning): npm install -D @playwright/test@1.50.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "npx runs a package from the registry: npx playwright install --with-deps chromium",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 146,
+   "detail": "npx runs a package from the registry: run: npx playwright install --with-deps",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 148,
+   "detail": "npx runs a package from the registry: run: npx playwright test",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 187,
+   "detail": "npx runs a package from the registry: npx playwright test",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 199,
+   "detail": "npx runs a package from the registry: - How to run: `npx playwright test` or `npm run test:e2e`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 121,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4918,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1895,
+   "kind": "text"
+  }
+ ]
+}

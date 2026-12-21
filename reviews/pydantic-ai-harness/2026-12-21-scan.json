@@ -1,0 +1,170 @@
+{
+ "folder": "skills/pydantic-ai-harness",
+ "content_sha256": "504e5b53825a6172d418bedb3449b99eedf3b66b496b1ecaf5d18f2b243e761a",
+ "files": 13,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "references/CODE-MODE.md:179"
+  ],
+  "api.stackone.com": [
+   "references/HOSTED-INTEGRATIONS.md:208"
+  ],
+  "evil.test": [
+   "references/RESEARCH-AND-BROWSING.md:302"
+  ],
+  "github.com": [
+   "references/CODING-AND-WORKSPACES.md:319",
+   "references/RUNTIME-AND-EXTENSION.md:276",
+   "references/RUNTIME-AND-EXTENSION.md:319",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:283",
+   "references/CODE-MODE.md:256",
+   "references/CODE-MODE.md:257",
+   "references/CODE-MODE.md:258",
+   "references/CODING-AND-WORKSPACES.md:105"
+  ],
+  "raw.githubusercontent.com": [
+   "references/KNOWLEDGE-AND-MEMORY.md:294"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/CODING-AND-WORKSPACES.md",
+   "line": 99,
+   "detail": ".env file: - File tools stay in the working directory with `.git`, `.env*`, keys, and `secrets*` read-only; `shell`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/CODING-AND-WORKSPACES.md",
+   "line": 173,
+   "detail": ".env file: - Passing `read_only_patterns` **replaces** the defaults (`**/.git/*`, `**/.env`, `**/.env.*`, `*.pem`,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/CODING-AND-WORKSPACES.md",
+   "line": 341,
+   "detail": "SSH keys: so keys, ports and jump hosts come from `~/.ssh/config` and `ssh-agent`. No extra, no SDK.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/CODING-AND-WORKSPACES.md",
+   "line": 368,
+   "detail": "persistence location: - A working dir containing `~` (SSH's default) gets `~/.ssh`, `~/.pam_environment`, `~/.bashrc`,",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/CODING-AND-WORKSPACES.md",
+   "line": 399,
+   "detail": "agent configuration: Loads `CLAUDE.md`/`AGENTS.md` into static instructions at run start and exposes",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/DELEGATION-AND-PLANNING.md",
+   "line": 131,
+   "detail": "agent configuration: and Codex-style `*.toml` under `.agents/agents/`, `.claude/agents/`, and `.codex/agents/` (in that",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/RUNTIME-AND-EXTENSION.md",
+   "line": 535,
+   "detail": "package install (check pinning): `safeoutputs_add_comment` tool). Install extra dependencies with a workflow `steps:` `pip install --user`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/TESTING-AND-DEBUGGING.md",
+   "line": 317,
+   "detail": "package install (check pinning): the install command, e.g. `pydantic-monty is required for CodeMode. Install it with: pip install",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 20598,
+   "kind": "text"
+  },
+  {
+   "file": "references/CODE-MODE.md",
+   "bytes": 13972,
+   "kind": "text"
+  },
+  {
+   "file": "references/CODING-AND-WORKSPACES.md",
+   "bytes": 26451,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONTEXT-MANAGEMENT.md",
+   "bytes": 17320,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONTROL-AND-SAFETY.md",
+   "bytes": 28770,
+   "kind": "text"
+  },
+  {
+   "file": "references/DELEGATION-AND-PLANNING.md",
+   "bytes": 17199,
+   "kind": "text"
+  },
+  {
+   "file": "references/HOSTED-INTEGRATIONS.md",
+   "bytes": 13986,
+   "kind": "text"
+  },
+  {
+   "file": "references/KNOWLEDGE-AND-MEMORY.md",
+   "bytes": 14872,
+   "kind": "text"
+  },
+  {
+   "file": "references/RESEARCH-AND-BROWSING.md",
+   "bytes": 16787,
+   "kind": "text"
+  },
+  {
+   "file": "references/RUNTIME-AND-EXTENSION.md",
+   "bytes": 29434,
+   "kind": "text"
+  },
+  {
+   "file": "references/TESTING-AND-DEBUGGING.md",
+   "bytes": 16740,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2027,
+   "kind": "text"
+  }
+ ]
+}

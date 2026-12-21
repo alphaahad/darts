@@ -34,3 +34,7 @@ SKILL.md: replaced links to files outside this skill folder with plain text. CHA
 ## Notes
 
 All 22 files read in full (the nested client-view/ and component-view/ copies were verified byte-identical to the standalone copies). Domains are documentation, CDN and sample repositories for the user's integration. The Apache LICENSE carries a non-standard trailing text fragment (lines 205-212) with no instruction or code; kept verbatim because licence files travel unchanged.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

@@ -1,0 +1,64 @@
+{
+ "folder": "skills/review-loop",
+ "content_sha256": "25288f9d58f79188d7fe23a7f7816fac9a788609ed807be2cbe20bd20456e466",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 123,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": "agent configuration: | Bar | Everything the user named (accuracy, tone, simplicity, plain English, test coverage, \"not confident\") plus their CLAUDE.md and rele",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 101,
+   "detail": "agent configuration: Bar: <the bar verbatim, plus the CLAUDE.md rules and memories that apply, pasted in>",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16723,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 2644,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/chat_transcript.py",
+   "bytes": 4459,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1985,
+   "kind": "text"
+  }
+ ]
+}

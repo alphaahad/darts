@@ -1,0 +1,53 @@
+{
+ "folder": "skills/quality-manager-qmr",
+ "content_sha256": "43d9aba40c1c714e5249b3c12dbd6e3af6415de1df98f36f2cdc0b18cae4db72",
+ "files": 7,
+ "code_files": 2,
+ "code_lines": 1061,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19040,
+   "kind": "text"
+  },
+  {
+   "file": "references/management-review-guide.md",
+   "bytes": 10674,
+   "kind": "text"
+  },
+  {
+   "file": "references/quality-kpi-framework.md",
+   "bytes": 12082,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/management_review_tracker.py",
+   "bytes": 20072,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/quality_effectiveness_monitor.py",
+   "bytes": 19778,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1935,
+   "kind": "text"
+  }
+ ]
+}

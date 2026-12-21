@@ -1,0 +1,63 @@
+{
+ "folder": "skills/using-dbt-state",
+ "content_sha256": "43e71151bf261cb466560379022ddf3fb2d4cd83f18095f1212abe99edc229ec",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "app.state.dbt.com": [
+   "SKILL.md:24"
+  ],
+  "docs.getdbt.com": [
+   "SKILL.md:35"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ],
+  "www.getdbt.com": [
+   "SKILL.md:75"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 23,
+   "detail": "package install (check pinning): | \"dbt Core users can't use it\" | They can. dbt Core **1.7–1.11** require `pip install dbt-state`. It's **baked into dbt Core 1",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": "package install (check pinning): | Install | `pip install dbt-state` required | Built in | Built in |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11190,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2026,
+   "kind": "text"
+  }
+ ]
+}

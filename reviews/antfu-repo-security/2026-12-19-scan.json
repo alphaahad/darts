@@ -1,0 +1,62 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\antfu-repo-security",
+ "content_sha256": "86b6b5d334935bc616180e530eb37db4d82fdf1a175d0d163fb8035fa7dec539",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "blog.gitguardian.com": [
+   "SKILL.md:175"
+  ],
+  "docs.github.com": [
+   "SKILL.md:176",
+   "SKILL.md:177",
+   "SKILL.md:178"
+  ],
+  "docs.npmjs.com": [
+   "SKILL.md:172"
+  ],
+  "github.com": [
+   "LICENSE.md:3"
+  ],
+  "labs.boostsecurity.io": [
+   "SKILL.md:173"
+  ],
+  "www.githubhardening.com": [
+   "SKILL.md:179"
+  ],
+  "www.skills.sh": [
+   "SKILL.md:180",
+   "SKILL.md:181",
+   "SKILL.md:182",
+   "SKILL.md:183"
+  ],
+  "www.wiz.io": [
+   "SKILL.md:174"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "package install (check pinning): - **Package-manager hardening:** Verify explicit frozen installs in CI (`pnpm install --frozen-lockfile`, `npm ci`), dependency",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1102,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18660,
+   "kind": "text"
+  }
+ ]
+}

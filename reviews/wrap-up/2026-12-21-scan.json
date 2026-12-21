@@ -1,0 +1,73 @@
+{
+ "folder": "skills/wrap-up",
+ "content_sha256": "98460ff30aafdfd75f369464fc62f3fec83c75ad37826d7a890c3cba11026f79",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 299,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "platform.claude.com": [
+   "scripts/overview_page.py:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/primitives_inventory.py",
+   "line": 31,
+   "detail": "agent configuration: \"mcp_servers\": [s.get(\"name\", s.get(\"url\", \"?\")) for s in agent.get(\"mcp_servers\", [])],",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/primitives_inventory.py",
+   "line": 59,
+   "detail": "agent configuration: + (f\"  mcp={a['mcp_servers']}\" if a['mcp_servers'] else \"\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 864,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2725,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/overview_page.py",
+   "bytes": 4720,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/primitives_inventory.py",
+   "bytes": 4164,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/upgrade_suggester.py",
+   "bytes": 4083,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1896,
+   "kind": "text"
+  }
+ ]
+}

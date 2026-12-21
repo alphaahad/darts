@@ -1,0 +1,56 @@
+{
+ "folder": "skills/construction-manager-judgment",
+ "content_sha256": "4d37ea123ae46d68e8a9a625491dbc54fab242f987e5e5eef419b89d62809e0e",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "references/artifacts.md:3",
+   "references/vocabulary.md:3",
+   "source.json:21"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1363,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13370,
+   "kind": "text"
+  },
+  {
+   "file": "references/artifacts.md",
+   "bytes": 2879,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 4809,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 6476,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "folder": "skills/grade-iterate",
+ "content_sha256": "958442cd92b2ccc0ddd7dfc58baec262647fbc55d4c5b1e3987107d87dca8405",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 303,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1021,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3649,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/eval_scaffold.py",
+   "bytes": 3962,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/outcome_builder.py",
+   "bytes": 3837,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/verdict_reader.py",
+   "bytes": 4392,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1919,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "folder": "skills/helm-chart-builder",
+ "content_sha256": "ac133189116d96b0951e21bf8042a349bfb26251f18f109f9a1ad449cdcc59bb",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 984,
+ "suggested_min_class": "C",
+ "domains": {
+  "charts.bitnami.com": [
+   "references/chart-patterns.md:379",
+   "references/chart-patterns.md:383",
+   "references/chart-patterns.md:387"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "json-schema.org": [
+   "references/values-design.md:363"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 224,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15712,
+   "kind": "text"
+  },
+  {
+   "file": "references/chart-patterns.md",
+   "bytes": 12253,
+   "kind": "text"
+  },
+  {
+   "file": "references/values-design.md",
+   "bytes": 10198,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/chart_analyzer.py",
+   "bytes": 20564,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/values_validator.py",
+   "bytes": 14966,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1849,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "karpathy-practice-environments",
+  "name": "Karpathy Practice Environments",
+  "description": "Designs practice environments and evaluation gyms where AI agents try tasks, get scored and improve: exposition, worked examples, practice problems with automatic grading, curricula and scoring rubrics. Based on Andrej Karpathy's posts on LLM textbooks and RL environments.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "education/instructional-design"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/learnprompt/andrej-karpathy-skills",
+    "path": "karpathy-practice-environments",
+    "commit": "9e46dec18990f53edae7cbd6ddae1981fd477255",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "卡尔的AI沃茨",
+      "url": "https://github.com/learnprompt",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 LearnPrompt",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "6644cbd058ff1f72ddc03ddddba8648be7c14c7b4f198399a48316cd9a9ce0c5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/karpathy-practice-environments/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/karpathy-practice-environments/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

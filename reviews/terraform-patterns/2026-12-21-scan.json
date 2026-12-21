@@ -1,0 +1,80 @@
+{
+ "folder": "skills/terraform-patterns",
+ "content_sha256": "af19fe22f384eda9ad272444387b7c65262ffcd5c0fba07bab701e129acbdf3a",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1038,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 252,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: removed Installation section with unpinned git clone, ~/.claude/skills/ copy,",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/patterns-catalog.md",
+   "line": 189,
+   "detail": "- run: terraform apply -auto-approve",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 173,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11265,
+   "kind": "text"
+  },
+  {
+   "file": "references/module-patterns.md",
+   "bytes": 10309,
+   "kind": "text"
+  },
+  {
+   "file": "references/patterns-catalog.md",
+   "bytes": 12238,
+   "kind": "text"
+  },
+  {
+   "file": "references/state-management.md",
+   "bytes": 12649,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/tf_module_analyzer.py",
+   "bytes": 14456,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tf_security_scanner.py",
+   "bytes": 19100,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1992,
+   "kind": "text"
+  }
+ ]
+}

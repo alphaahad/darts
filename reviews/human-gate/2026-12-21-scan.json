@@ -1,0 +1,130 @@
+{
+ "folder": "skills/human-gate",
+ "content_sha256": "a2a52477f56ce02f67c9993a5e402181c0852cecae0920539c22819bfc01f03f",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 2004,
+ "suggested_min_class": "C",
+ "domains": {
+  "conventionalcomments.org": [
+   "references/feedback_batching.md:159"
+  ],
+  "github.com": [
+   "SKILL.md:99",
+   "assets/batch.v1.schema.json:3",
+   "references/feedback_batching.md:163",
+   "references/review_loop_discipline.md:167",
+   "source.json:20"
+  ],
+  "google.github.io": [
+   "references/feedback_batching.md:158",
+   "references/human_in_the_loop_canon.md:65",
+   "references/human_in_the_loop_canon.md:132"
+  ],
+  "img.example.com": [
+   "scripts/review_page_builder.py:81",
+   "scripts/review_page_builder.py:784"
+  ],
+  "json-schema.org": [
+   "assets/batch.v1.schema.json:2"
+  ],
+  "web.hypothes.is": [
+   "references/feedback_batching.md:156"
+  ],
+  "www.anthropic.com": [
+   "references/review_loop_discipline.md:158"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": "npx runs a package from the registry: is opt-in, asked-first, and always pinned (`npx -y human-review@0.6.0`) — unpinned `npx -y`",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "assets/example_review_sidecar.md",
+   "line": 44,
+   "detail": "HTML comment addressed to the reader/agent: Sign-off, when you are ready, is an explicit item:\r\n\r\n      ## APPROVE\r\n      Blocker resolved, Acme",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/feedback_batching.md",
+   "line": 126,
+   "detail": "generates it — so the next build silently deletes the human's edit.",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/human_gate.py",
+   "line": 635,
+   "detail": "recursive delete: shutil.rmtree(work, ignore_errors=True)  # noqa: SEC-AUDITOR (deletes only its own state file or mkdtemp dir; guarded above)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6030,
+   "kind": "text"
+  },
+  {
+   "file": "assets/batch.v1.schema.json",
+   "bytes": 3629,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_review_sidecar.md",
+   "bytes": 1999,
+   "kind": "text"
+  },
+  {
+   "file": "references/feedback_batching.md",
+   "bytes": 8011,
+   "kind": "text"
+  },
+  {
+   "file": "references/human_in_the_loop_canon.md",
+   "bytes": 6826,
+   "kind": "text"
+  },
+  {
+   "file": "references/review_loop_discipline.md",
+   "bytes": 8449,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/feedback_parser.py",
+   "bytes": 17202,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/human_gate.py",
+   "bytes": 25345,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/review_page_builder.py",
+   "bytes": 35331,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1919,
+   "kind": "text"
+  }
+ ]
+}

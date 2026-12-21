@@ -1,0 +1,58 @@
+{
+ "folder": "skills/product-strategist",
+ "content_sha256": "3c42c8204b2d6e4016acb1e66e25ce0e26e170bcac312438a694336d56643f75",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 592,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7253,
+   "kind": "text"
+  },
+  {
+   "file": "assets/okr_template.md",
+   "bytes": 3937,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples/sample_growth_okrs.json",
+   "bytes": 10654,
+   "kind": "text"
+  },
+  {
+   "file": "references/okr_framework.md",
+   "bytes": 10551,
+   "kind": "text"
+  },
+  {
+   "file": "references/strategy_types.md",
+   "bytes": 12234,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/okr_cascade_generator.py",
+   "bytes": 23328,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1916,
+   "kind": "text"
+  }
+ ]
+}

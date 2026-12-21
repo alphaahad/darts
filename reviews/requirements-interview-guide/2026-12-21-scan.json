@@ -1,0 +1,33 @@
+{
+ "folder": "skills/requirements-interview-guide",
+ "content_sha256": "0e4fa6298823f2b1eae85a649143137aefe3bb242a116a25371d9b295ab7f2bd",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6711,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1903,
+   "kind": "text"
+  }
+ ]
+}

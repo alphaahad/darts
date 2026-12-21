@@ -1,0 +1,43 @@
+{
+ "folder": "skills/alirezarezvani-email-sequence",
+ "content_sha256": "d751fda17cbf9b363684d3cd3ef51a54216e4ed4c38a15ea420cc2ae6b9f90e9",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 354,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5900,
+   "kind": "text"
+  },
+  {
+   "file": "references/email-sequence-playbook.md",
+   "bytes": 5029,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/sequence_analyzer.py",
+   "bytes": 14090,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2026,
+   "kind": "text"
+  }
+ ]
+}

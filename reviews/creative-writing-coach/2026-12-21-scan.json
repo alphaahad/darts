@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\creative-writing-coach",
+ "content_sha256": "31e07c32ac789419e8aa25cd79777813c65e5f1a973253d6d124ed9e3cb85212",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10782,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 972,
+   "kind": "text"
+  }
+ ]
+}

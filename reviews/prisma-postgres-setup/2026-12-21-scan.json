@@ -1,0 +1,164 @@
+{
+ "folder": "skills/prisma-postgres-setup",
+ "content_sha256": "6c0037145e85c279d5f52b0d525a762bfc49fc71df8555839db07dcf873e6664",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.prisma.io": [
+   "references/operations.md:9",
+   "references/provisioning.md:12",
+   "references/provisioning.md:12"
+  ],
+  "console.prisma.io": [
+   "references/operations.md:7",
+   "references/provisioning.md:9"
+  ],
+  "github.com": [
+   "SKILL.md:42",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "v0.app": [
+   "references/vercel-marketplace.md:90",
+   "references/vercel-marketplace.md:90"
+  ],
+  "vercel.com": [
+   "references/vercel-marketplace.md:90",
+   "references/vercel-marketplace.md:90",
+   "references/vercel-marketplace.md:90",
+   "references/vercel-marketplace.md:90"
+  ],
+  "www.prisma.io": [
+   "references/operations.md:20",
+   "references/provisioning.md:32",
+   "references/provisioning.md:43",
+   "references/vercel-marketplace.md:90",
+   "references/vercel-marketplace.md:90"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "npx runs a package from the registry: description: Obtain or reuse a Prisma Postgres database and connect an application. Use when the user needs a database and",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "npx runs a package from the registry: | No database yet and no provider named        | Offer `npx create-db@latest` for a working database now with no account (",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "npx runs a package from the registry: | Deploying or sharing an app with no hosted database | Offer `npx create-db@latest` (no account, no card) and set its con",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": ".env file: Application processes and CLI commands may load different environment files. For example, a framework may load `.env.development.local` while a shell",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/provisioning.md",
+   "line": 10,
+   "detail": "npx runs a package from the registry: - **Platform CLI:** inspect the current command help before mutation. The Platform commands ship in the Prisma 8 CLI (`pri",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/provisioning.md",
+   "line": 37,
+   "detail": "npx runs a package from the registry: npx create-db@latest create --help",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/provisioning.md",
+   "line": 38,
+   "detail": "npx runs a package from the registry: npx create-db@latest regions --help",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/vercel-marketplace.md",
+   "line": 7,
+   "detail": "npx runs a package from the registry: If the project deploys to Vercel (a `vercel.json` file or `.vercel/` directory, or the user says so) and this agent does n",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/vercel-marketplace.md",
+   "line": 26,
+   "detail": ".env file: - By default the command connects the resource to the linked project's `production`, `preview` and `development` environments, then runs `vercel env ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/vercel-marketplace.md",
+   "line": 47,
+   "detail": ".env file: - If `.env.local` has `DATABASE_URL_POOLED` but the Development environment doesn't (`vercel env ls development | grep -qw DATABASE_URL_POOLED` fails",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/vercel-marketplace.md",
+   "line": 76,
+   "detail": ".env file: | A Prisma CLI command reports `DATABASE_URL` missing, but the app runs                    | The command does not load `.env.local`                  ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5115,
+   "kind": "text"
+  },
+  {
+   "file": "references/operations.md",
+   "bytes": 1751,
+   "kind": "text"
+  },
+  {
+   "file": "references/provisioning.md",
+   "bytes": 4923,
+   "kind": "text"
+  },
+  {
+   "file": "references/vercel-marketplace.md",
+   "bytes": 11723,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1988,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\project-bootstrapper",
+ "content_sha256": "717c064bd87bc84cbad68b6374bdbda2b1ad21761b23845db69f2a2ad99bf15c",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:63"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": ".env file: - Environment variable templates (.env.example)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 9663,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4249,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folder": "skills/logfire-setup",
+ "content_sha256": "452b755c88ba07fe8243eca02ed96dcaa4280b2e5b415580969d4a2da772cf3c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:18",
+   "SKILL.md:29",
+   "SKILL.md:30",
+   "SKILL.md:31",
+   "SKILL.md:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4887,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2019,
+   "kind": "text"
+  }
+ ]
+}

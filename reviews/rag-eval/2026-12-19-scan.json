@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\rag-eval",
+ "content_sha256": "11b4a82008ed8a7ea0f8ce58a38864bc6b6227e2680a8f47bec7957e9a5d55aa",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 171,
+ "suggested_min_class": "B",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6150,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/session_ingest.py",
+   "bytes": 5915,
+   "kind": "code"
+  }
+ ]
+}

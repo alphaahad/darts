@@ -1,0 +1,80 @@
+{
+ "folder": "skills/informed-patient",
+ "content_sha256": "12f0d0388a6599b3c104ac0e7ffa3c8ef45d7c6229bf0990c94d0e7a3645d2f3",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/literature-search-strategy.md:3",
+   "references/output-template.md:3",
+   "source.json:22"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 296,
+   "detail": "**When a user resists considering alternatives:** If the user pushes back on competing hypotheses and their diagnosis is unconfirmed, note it once — \"I'll keep ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3287,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 18656,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 39044,
+   "kind": "text"
+  },
+  {
+   "file": "references/classification-criteria.md",
+   "bytes": 19318,
+   "kind": "text"
+  },
+  {
+   "file": "references/evidence-hierarchy.md",
+   "bytes": 11667,
+   "kind": "text"
+  },
+  {
+   "file": "references/literature-search-strategy.md",
+   "bytes": 5496,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-template.md",
+   "bytes": 6570,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 9138,
+   "kind": "text"
+  },
+  {
+   "file": "references/symptom-inventory-methodology.md",
+   "bytes": 13768,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2239,
+   "kind": "text"
+  }
+ ]
+}

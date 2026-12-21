@@ -1,0 +1,38 @@
+{
+ "folder": "skills/post-mortem",
+ "content_sha256": "82c7359a4bc3bc802d9019745641eb4997a91377977615f4661a6c1fe25c8100",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 192,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4149,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1734,
+   "kind": "text"
+  }
+ ]
+}

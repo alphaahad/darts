@@ -1,0 +1,46 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\rescans\\find-docs",
+ "content_sha256": "643ba2b89b612fd132d62f4c06fb10b7512e1f342d3b51cc6e3901b342acc770",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:20"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 29,
+   "detail": "package install (check pinning): npm install -g ctx7@0.13.6",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 686,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11355,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8110,
+   "kind": "text"
+  }
+ ]
+}

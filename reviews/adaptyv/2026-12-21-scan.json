@@ -1,0 +1,76 @@
+{
+ "folder": "skills/adaptyv",
+ "content_sha256": "f1e44043658953bce215af3fe9684d6c2df47827e0141c62dfacf3e713d6add0",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "devs.adaptyvbio.com": [
+   "SKILL.md:20",
+   "SKILL.md:28",
+   "SKILL.md:40",
+   "SKILL.md:75",
+   "SKILL.md:153"
+  ],
+  "docs.adaptyvbio.com": [
+   "references/api-endpoints.md:7"
+  ],
+  "foundry.adaptyvbio.com": [
+   "SKILL.md:31"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:53",
+   "references/api-endpoints.md:3",
+   "references/api-endpoints.md:8"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": ".env file: project `.env`, explicitly call `python-dotenv.load_dotenv()` before SDK setup;",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": "package install (check pinning): uv pip install \"git+https://github.com/adaptyvbio/adaptyv-sdk.git@cdf207819ed5a58e0c127453626d2bce125c8064\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1153,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13243,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-endpoints.md",
+   "bytes": 21034,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2226,
+   "kind": "text"
+  }
+ ]
+}

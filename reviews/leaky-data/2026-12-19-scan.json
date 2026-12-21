@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\leaky-data",
+ "content_sha256": "c35327ceae6a21a3baeb9d5a5e00b93b49fe9c279b01c2fac66750fdad1f9ae2",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11356,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1370,
+   "kind": "text"
+  }
+ ]
+}

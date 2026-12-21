@@ -7,19 +7,13 @@ metadata:
     category: ecommerce
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional lines, the install command and the "Other Skills" section; Step 3 now points to Capabilities.*
+
 # Market Gap Analysis 🎯
 
 Identify underserved market gaps and unmet customer needs in e-commerce. Analyzes competitor blind spots, review pain points, search demand without adequate supply, and emerging customer segments.
 
 **Supported platforms:** Amazon, Shopify, WooCommerce, Walmart, TikTok Shop, Etsy, eBay, BigCommerce.
-
-Built by [Nexscope](https://www.nexscope.ai/?co-from=skill) — your AI assistant for smarter e-commerce decisions.
-
-## Install
-
-```bash
-npx skills add nexscope-ai/eCommerce-Skills --skill market-gap-analysis -g
-```
 
 ## Usage
 
@@ -42,7 +36,7 @@ Find market gaps in the home office furniture category on Amazon. What are custo
 
 **Step 2:** Ask one follow-up with all remaining questions using multiple-choice format. Allow shorthand answers (e.g., "1b 2c 3a").
 
-**Step 3:** Research and analyze using the frameworks and methodology below.
+**Step 3:** Research and analyze using the analyses listed under Capabilities.
 
 **Step 4:** Deliver structured, actionable output with specific recommendations, not vague advice.
 
@@ -53,11 +47,3 @@ Find market gaps in the home office furniture category on Amazon. What are custo
 - Provide prioritized action items
 - Mark estimates with ⚠️ when based on incomplete data
 - End with concrete next steps
-
-## Other Skills
-
-More e-commerce skills: [nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)
-
-Amazon-specific skills: [nexscope-ai/Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)
-
-Built by [Nexscope](https://www.nexscope.ai/?co-from=skill) — your AI assistant for smarter e-commerce decisions.

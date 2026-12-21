@@ -1,0 +1,867 @@
+{
+ "folder": "skills/react-native-best-practices",
+ "content_sha256": "ed44c3c7e52ad2d1e6268543b63de9e9f5053f8643fb0fb8536fec3e5d44e362",
+ "files": 46,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "bundlephobia.com": [
+   "references/bundle-library-size.md:15",
+   "references/bundle-library-size.md:40",
+   "references/bundle-library-size.md:104"
+  ],
+  "cs.android.com": [
+   "references/native-android-16kb-alignment.md:36"
+  ],
+  "developer.android.com": [
+   "references/native-android-16kb-alignment.md:20",
+   "references/native-android-16kb-alignment.md:71",
+   "references/native-android-16kb-alignment.md:108"
+  ],
+  "docs.expo.dev": [
+   "references/bundle-hermes-mmap.md:152"
+  ],
+  "github.com": [
+   "POWER.md:102",
+   "SKILL.md:80",
+   "references/js-bottomsheet.md:58",
+   "references/js-profile-react.md:37",
+   "references/js-react-compiler.md:121"
+  ],
+  "pkg-size.dev": [
+   "references/bundle-library-size.md:66"
+  ],
+  "playground.react.dev": [
+   "references/js-react-compiler.md:194"
+  ],
+  "react.dev": [
+   "references/js-react-compiler.md:38"
+  ],
+  "shopify.github.io": [
+   "references/js-lists-flatlist-flashlist.md:50"
+  ],
+  "ui.perfetto.dev": [
+   "references/native-profiling.md:115"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "POWER.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: - Verify with: `npx expo --version` and `npx react-native --version`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "POWER.md",
+   "line": 121,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "POWER.md",
+   "line": 128,
+   "detail": "npx runs a package from the registry: npx source-map-explorer output.js --no-border-checks",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 92,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 99,
+   "detail": "npx runs a package from the registry: npx source-map-explorer output.js --no-border-checks",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 108,
+   "detail": "npx runs a package from the registry: npx react-native bundle --entry-file index.js --bundle-output output.js \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 21,
+   "detail": "npx runs a package from the registry: npx source-map-explorer output.js --no-border-checks",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 24,
+   "detail": "npx runs a package from the registry: EXPO_UNSTABLE_ATLAS=true npx expo export --platform ios && npx expo-atlas",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 56,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 68,
+   "detail": "npx runs a package from the registry: npx expo export --platform ios --source-maps --output-dir dist",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 76,
+   "detail": "npx runs a package from the registry: npx source-map-explorer output.js --no-border-checks",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 107,
+   "detail": "npx runs a package from the registry: EXPO_UNSTABLE_ATLAS=true npx expo start --no-dev",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 110,
+   "detail": "npx runs a package from the registry: EXPO_UNSTABLE_ATLAS=true npx expo export",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 116,
+   "detail": "npx runs a package from the registry: npx expo-atlas",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 141,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 149,
+   "detail": "npx runs a package from the registry: npx bundle-stats --html --json stats.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 168,
+   "detail": "npx runs a package from the registry: RSDOCTOR=true npx react-native start",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 212,
+   "detail": "npx runs a package from the registry: npx react-native bundle ... --bundle-output baseline.js --sourcemap-output baseline.js.map",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 215,
+   "detail": "npx runs a package from the registry: npx react-native bundle ... --bundle-output current.js --sourcemap-output current.js.map",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 223,
+   "detail": "npx runs a package from the registry: npx bundle-stats compare baseline-stats.json current-stats.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 232,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 239,
+   "detail": "npx runs a package from the registry: npx source-map-explorer ios-bundle.js --no-border-checks",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 242,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 249,
+   "detail": "npx runs a package from the registry: npx source-map-explorer android-bundle.js --no-border-checks",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 256,
+   "detail": "npx runs a package from the registry: EXPO_UNSTABLE_ATLAS=true npx expo export --platform ios",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-analyze-js.md",
+   "line": 257,
+   "detail": "npx runs a package from the registry: npx expo-atlas",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-barrel-exports.md",
+   "line": 100,
+   "detail": "package install (check pinning): npm install -D eslint-plugin-no-barrel-files",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/bundle-barrel-exports.md",
+   "line": 138,
+   "detail": ".env file: # .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-barrel-exports.md",
+   "line": 146,
+   "detail": "package install (check pinning): npm install @rnx-kit/metro-serializer-esbuild",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-hermes-mmap.md",
+   "line": 152,
+   "detail": "npx runs a package from the registry: For Expo projects, run `npx expo prebuild` first to generate `android/` folder, then apply the `build.gradle` changes. Add",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-library-size.md",
+   "line": 18,
+   "detail": "npx runs a package from the registry: npx bundle-phobia-cli <package-name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-library-size.md",
+   "line": 135,
+   "detail": "npx runs a package from the registry: npx bundle-phobia-cli <package-name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-native-assets.md",
+   "line": 101,
+   "detail": "npx runs a package from the registry: npx react-native run-ios --mode Release",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-native-assets.md",
+   "line": 107,
+   "detail": "npx runs a package from the registry: npx react-native bundle \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-native-assets.md",
+   "line": 162,
+   "detail": "npx runs a package from the registry: npx sharp-cli input.jpg -o output.jpg --quality 80",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/bundle-tree-shaking.md",
+   "line": 14,
+   "detail": ".env file: # .env (Expo SDK 52+)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/bundle-tree-shaking.md",
+   "line": 75,
+   "detail": ".env file: Create/edit `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/bundle-tree-shaking.md",
+   "line": 87,
+   "detail": "package install (check pinning): npm install @rnx-kit/metro-serializer-esbuild",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-animations-reanimated.md",
+   "line": 40,
+   "detail": "package install (check pinning): npm install react-native-reanimated react-native-worklets",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-atomic-state.md",
+   "line": 40,
+   "detail": "package install (check pinning): npm install jotai",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-atomic-state.md",
+   "line": 42,
+   "detail": "package install (check pinning): npm install zustand",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-bottomsheet.md",
+   "line": 65,
+   "detail": "package install (check pinning): npm install @gorhom/bottom-sheet@^5 react-native-reanimated@^3 react-native-gesture-handler",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-bottomsheet.md",
+   "line": 318,
+   "detail": "package install (check pinning): npm install @lodev09/react-native-true-sheet",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-lists-flatlist-flashlist.md",
+   "line": 131,
+   "detail": "package install (check pinning): npm install @shopify/flash-list",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-measure-fps.md",
+   "line": 101,
+   "detail": "npx runs a package from the registry: npx react-native start --reset-cache",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-measure-fps.md",
+   "line": 108,
+   "detail": "npx runs a package from the registry: npx expo start --no-dev --minify",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-profile-react.md",
+   "line": 64,
+   "detail": "package install (check pinning): npm install @callstack/inspector",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-profile-react.md",
+   "line": 65,
+   "detail": "npx runs a package from the registry: npx inspector start",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 48,
+   "detail": "npx runs a package from the registry: npx react-compiler-healthcheck@latest",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 61,
+   "detail": "npx runs a package from the registry: npx expo install babel-plugin-react-compiler@beta",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 64,
+   "detail": "npx runs a package from the registry: npx expo install babel-plugin-react-compiler@beta react-compiler-runtime@beta",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 82,
+   "detail": "package install (check pinning): npm install -D babel-plugin-react-compiler@latest",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 88,
+   "detail": "package install (check pinning): npm install react-compiler-runtime@latest",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 131,
+   "detail": "npx runs a package from the registry: **Expo** (create `babel.config.js` with `npx expo customize babel.config.js`):",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/js-react-compiler.md",
+   "line": 256,
+   "detail": "npx runs a package from the registry: - **Not running healthcheck**: Always run `npx react-compiler-healthcheck@latest` before enabling",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-measure-tti.md",
+   "line": 14,
+   "detail": "package install (check pinning): npm install react-native-performance",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 45,
+   "detail": "package install (check pinning): # Install pods after npm install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 86,
+   "detail": "npx runs a package from the registry: npx react-native start                 # Start Metro",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 87,
+   "detail": "npx runs a package from the registry: npx react-native run-ios               # Run on iOS",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 88,
+   "detail": "npx runs a package from the registry: npx react-native run-android           # Run on Android",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 91,
+   "detail": "npx runs a package from the registry: npx expo start                         # Start Metro (Expo)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 92,
+   "detail": "npx runs a package from the registry: npx expo run:ios                       # Run on iOS (dev client)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 93,
+   "detail": "npx runs a package from the registry: npx expo run:android                   # Run on Android (dev client)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 94,
+   "detail": "npx runs a package from the registry: npx expo prebuild                      # Generate native projects",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-platform-setup.md",
+   "line": 105,
+   "detail": "npx runs a package from the registry: | Metro cache issues | `npx react-native start --reset-cache` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-profiling.md",
+   "line": 125,
+   "detail": "npx runs a package from the registry: - Run `npx expo prebuild` to generate native projects, then profile as bare React Native",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-sdks-over-polyfills.md",
+   "line": 98,
+   "detail": "package install (check pinning): npm install react-native-quick-crypto",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-sdks-over-polyfills.md",
+   "line": 119,
+   "detail": "package install (check pinning): npm install @react-navigation/native-stack react-native-screens",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-sdks-over-polyfills.md",
+   "line": 147,
+   "detail": "package install (check pinning): npm install @bottom-tabs/react-navigation react-native-bottom-tabs",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-turbo-modules.md",
+   "line": 48,
+   "detail": "npx runs a package from the registry: npx create-react-native-library@latest my-library",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-turbo-modules.md",
+   "line": 56,
+   "detail": "npx runs a package from the registry: npx create-react-native-library@latest awesome-library",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/native-turbo-modules.md",
+   "line": 69,
+   "detail": "npx runs a package from the registry: npx create-react-native-library@latest awesome-library --local",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "POWER.md",
+   "bytes": 8484,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12586,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 231,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-analyze-app.md",
+   "bytes": 5669,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-analyze-js.md",
+   "bytes": 7293,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-barrel-exports.md",
+   "bytes": 5656,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-code-splitting.md",
+   "bytes": 7800,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-hermes-mmap.md",
+   "bytes": 4300,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-library-size.md",
+   "bytes": 4314,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-native-assets.md",
+   "bytes": 5249,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-r8-android.md",
+   "bytes": 5587,
+   "kind": "text"
+  },
+  {
+   "file": "references/bundle-tree-shaking.md",
+   "bytes": 5905,
+   "kind": "text"
+  },
+  {
+   "file": "references/images/bundle-treemap-source-map-explorer.png",
+   "bytes": 667493,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/controlled-textinput-pingpong.png",
+   "bytes": 127223,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/devtools-flamegraph.png",
+   "bytes": 520655,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/emerge-xray-ios.png",
+   "bytes": 439669,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/expo-atlas-treemap.png",
+   "bytes": 618904,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/flashlight-flatlist-vs-flashlist.png",
+   "bytes": 313215,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/fps-drop-graph.png",
+   "bytes": 152493,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/memory-heap-snapshot.png",
+   "bytes": 308032,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/tti-warm-start-diagram.png",
+   "bytes": 127254,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/view-hierarchy-flattening.png",
+   "bytes": 2587021,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/xcode-instruments-templates.png",
+   "bytes": 408360,
+   "kind": "asset"
+  },
+  {
+   "file": "references/images/xcode-thread-view.png",
+   "bytes": 178440,
+   "kind": "asset"
+  },
+  {
+   "file": "references/js-animations-reanimated.md",
+   "bytes": 8288,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-atomic-state.md",
+   "bytes": 5457,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-bottomsheet.md",
+   "bytes": 12538,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-concurrent-react.md",
+   "bytes": 6890,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-lists-flatlist-flashlist.md",
+   "bytes": 6221,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-measure-fps.md",
+   "bytes": 5484,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-memory-leaks.md",
+   "bytes": 5469,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-profile-react.md",
+   "bytes": 6009,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-react-compiler.md",
+   "bytes": 7633,
+   "kind": "text"
+  },
+  {
+   "file": "references/js-uncontrolled-components.md",
+   "bytes": 5711,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-android-16kb-alignment.md",
+   "bytes": 3875,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-measure-tti.md",
+   "bytes": 6748,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-memory-leaks.md",
+   "bytes": 5833,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-memory-patterns.md",
+   "bytes": 6226,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-platform-setup.md",
+   "bytes": 3898,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-profiling.md",
+   "bytes": 4498,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-sdks-over-polyfills.md",
+   "bytes": 6471,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-threading-model.md",
+   "bytes": 7112,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-turbo-modules.md",
+   "bytes": 5860,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-view-flattening.md",
+   "bytes": 5416,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2007,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\gws-setup",
+ "content_sha256": "65e8df24ba7a19841160971a849001768076702a8d0bd995e8712070f0aefce6",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "accounts.google.com": [
+   "SKILL.md:122",
+   "SKILL.md:161"
+  ],
+  "console.cloud.google.com": [
+   "SKILL.md:49",
+   "SKILL.md:55",
+   "SKILL.md:74",
+   "SKILL.md:86",
+   "SKILL.md:99"
+  ],
+  "oauth2.googleapis.com": [
+   "SKILL.md:123"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "package install (check pinning): npm install -g @googleworkspace/cli",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 184,
+   "detail": "npx runs a package from the registry: npx skills add googleworkspace/cli -g --agent claude-code --all",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9190,
+   "kind": "text"
+  }
+ ]
+}

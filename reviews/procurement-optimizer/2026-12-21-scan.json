@@ -1,0 +1,80 @@
+{
+ "folder": "skills/procurement-optimizer",
+ "content_sha256": "985c747555171834c944d69070cc3ea4d5b686267ab1379473142140dd128e51",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1088,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.unspsc.org": [
+   "references/spend_management_canon.md:65"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/purchasing_cycle_analyzer.py",
+   "line": 190,
+   "detail": "lines.append(\"- **Long Request→Approval:** approval routing, parallel review, raise auto-approve threshold for low-risk categories.\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14017,
+   "kind": "text"
+  },
+  {
+   "file": "assets/spend_intake_template.md",
+   "bytes": 5524,
+   "kind": "text"
+  },
+  {
+   "file": "references/procurement_anti_patterns.md",
+   "bytes": 10977,
+   "kind": "text"
+  },
+  {
+   "file": "references/saas_management_canon.md",
+   "bytes": 6845,
+   "kind": "text"
+  },
+  {
+   "file": "references/spend_management_canon.md",
+   "bytes": 6857,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/purchasing_cycle_analyzer.py",
+   "bytes": 11221,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/spend_categorizer.py",
+   "bytes": 16433,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/supplier_consolidation.py",
+   "bytes": 16747,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1961,
+   "kind": "text"
+  }
+ ]
+}

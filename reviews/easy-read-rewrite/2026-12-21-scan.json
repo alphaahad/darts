@@ -1,0 +1,33 @@
+{
+ "folder": "skills/easy-read-rewrite",
+ "content_sha256": "e6bff0c2dd54168703b9a203c55bd91659c4025670f7a81b1ce4cabe8ed0841d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:27",
+   "source.json:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3852,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2135,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\ecommerce-social-media-marketing",
+ "content_sha256": "12d12a4bc558f9e541d857a2307220b37663987684d6a75a1db6f0f9a7d0ed76",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.nexscope.ai": [
+   "SKILL.md:351",
+   "SKILL.md:359",
+   "SKILL.md:381"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-social-media-marketing -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19304,
+   "kind": "text"
+  }
+ ]
+}

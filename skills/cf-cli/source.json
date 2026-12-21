@@ -1,7 +1,7 @@
 {
   "id": "cf-cli",
   "name": "Cloudflare CLI (cf)",
-  "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal \u2014 sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 \u2014 and for choosing between cf and Wrangler in a project.",
+  "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project.",
   "categories": {
     "primary": "engineering/devops",
     "audience": [
@@ -44,34 +44,38 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "9cda09e5c7114fe45ef088d8fd7dda66cf7ef8d7fa48fd86d4dee5f97e14cbb1",
-  "risk_class": "A",
+  "content_sha256": "5e169341bdab3b344d0ff783119f2cb4a75d00f2af4b33c669beafe0a6d25d15",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "api.cloudflare.com"
+    ],
     "credentials": [
       "CLOUDFLARE_API_TOKEN"
     ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "run mutating Cloudflare API commands (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/cf-cli/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/cf-cli/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

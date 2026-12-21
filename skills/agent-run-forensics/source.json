@@ -40,9 +40,11 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "0636d6239990a46a6165b3e2f2211dbb3c542e3fa0aebabda354da28da321b5d",
-  "risk_class": "A",
+  "risk_class": "B",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "python"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
@@ -55,16 +57,16 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/agent-run-forensics/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/agent-run-forensics/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

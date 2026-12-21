@@ -1,0 +1,33 @@
+{
+ "folder": "skills/stress-toolkit-planner",
+ "content_sha256": "6dfd0bfb14c8a66975e5d115821f7392e760b6dbd4dd9c19f6b61cff9b017459",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6490,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1924,
+   "kind": "text"
+  }
+ ]
+}

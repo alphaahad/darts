@@ -1,0 +1,71 @@
+{
+  "id": "scienceworld-circuit-builder",
+  "name": "ScienceWorld Circuit Builder",
+  "description": "Guides an AI agent in the ScienceWorld text simulator to wire a battery, wires and a light bulb into a series circuit around a target object, then sort the object by whether the bulb lights. Simulator commands only, not real-world electrical work.",
+  "categories": {
+    "primary": "science-eng/electrical",
+    "also": [
+      "engineering/ml-ai",
+      "education/students"
+    ],
+    "audience": [
+      "students",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "automate",
+      "plan"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/zjunlp/skillnet",
+    "path": "experiments/src/skills/scienceworld/scienceworld-circuit-builder",
+    "commit": "edfbda23ac2108b59579300d050218558d20f6a6",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "ZJUNLP",
+      "url": "https://github.com/zjunlp",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ZJUNLP",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ccf488c97c415984c88e38332863d472db2070b58c1f68e6d4efb119a010989b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/scienceworld-circuit-builder/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/scienceworld-circuit-builder/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "folder": "skills/code-to-prd",
+ "content_sha256": "6933cfb3cfdbf9de3e78baed881a7fc37dd825cf45345fea3ad5a6323cff7f3a",
+ "files": 12,
+ "code_files": 2,
+ "code_lines": 1167,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:496",
+   "SKILL.md:496",
+   "SKILL.md:496",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 483,
+   "detail": "package install (check pinning): Both scripts are **stdlib-only** — no pip install needed.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/framework-patterns.md",
+   "line": 91,
+   "detail": ".env file: | Config | `ConfigModule`, `.env` files, `config/` directory |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19667,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-analysis.json",
+   "bytes": 3007,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample-enum-dictionary.md",
+   "bytes": 754,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample-page-user-list.md",
+   "bytes": 3124,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample-prd-readme.md",
+   "bytes": 1748,
+   "kind": "text"
+  },
+  {
+   "file": "references/framework-patterns.md",
+   "bytes": 7985,
+   "kind": "text"
+  },
+  {
+   "file": "references/prd-quality-checklist.md",
+   "bytes": 3073,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/.gitignore",
+   "bytes": 6,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/codebase_analyzer.py",
+   "bytes": 26931,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/prd_scaffolder.py",
+   "bytes": 15424,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1923,
+   "kind": "text"
+  }
+ ]
+}

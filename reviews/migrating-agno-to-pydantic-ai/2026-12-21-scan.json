@@ -1,0 +1,62 @@
+{
+ "folder": "skills/migrating-agno-to-pydantic-ai",
+ "content_sha256": "105314f83499ad04f025026b28cc9f074eeb39dd624deb78cc1c0222ea2cb01d",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.agno.com": [
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "pydantic.dev": [
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7236,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 297,
+   "kind": "text"
+  },
+  {
+   "file": "references/RESEARCH-AND-MAPPING.md",
+   "bytes": 9394,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 6005,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2048,
+   "kind": "text"
+  }
+ ]
+}

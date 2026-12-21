@@ -1,0 +1,113 @@
+{
+ "folder": "skills/molecular-dynamics",
+ "content_sha256": "df10d8ab79b9623d687a23104c9bbcb485aa05e50516f9ef4fd1608d09f9f1e1",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "ambermd.org": [
+   "SKILL.md:477"
+  ],
+  "charmm-gui.org": [
+   "SKILL.md:476"
+  ],
+  "docs.mdanalysis.org": [
+   "SKILL.md:473",
+   "references/mdanalysis_analysis.md:253",
+   "references/mdanalysis_analysis.md:254",
+   "references/mdanalysis_analysis.md:255",
+   "references/mdanalysis_analysis.md:256"
+  ],
+  "docs.openforcefield.org": [
+   "references/system_preparation.md:83",
+   "references/system_preparation.md:84",
+   "references/system_preparation.md:86"
+  ],
+  "docs.openmm.org": [
+   "references/system_preparation.md:77",
+   "references/system_preparation.md:78",
+   "references/system_preparation.md:79",
+   "references/system_preparation.md:80"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/system_preparation.md:81",
+   "references/system_preparation.md:82",
+   "references/system_preparation.md:85"
+  ],
+  "manual.gromacs.org": [
+   "SKILL.md:474"
+  ],
+  "mdanalysis.org": [
+   "SKILL.md:21"
+  ],
+  "openmm.org": [
+   "SKILL.md:20",
+   "SKILL.md:472"
+  ],
+  "www.ks.uiuc.edu": [
+   "SKILL.md:475"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-14 | `SKILL.md` | Pinned `matplotlib==3.9.2` and `pandas==2.2.3` in `uv pip install` command | SAFETY.md R11 | not ye",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "package install (check pinning): uv pip install --python .venv-md/bin/python \"openmm==8.6.1\" \"MDAnalysis==2.10.0\" \"matplotlib==3.9.2\" \"pandas==2.2.3\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/system_preparation.md",
+   "line": 47,
+   "detail": "package install (check pinning): not declare the complete dependency stack; a bare pip install is insufficient.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 741,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19708,
+   "kind": "text"
+  },
+  {
+   "file": "references/mdanalysis_analysis.md",
+   "bytes": 9653,
+   "kind": "text"
+  },
+  {
+   "file": "references/system_preparation.md",
+   "bytes": 4975,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2296,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "folder": "skills/comp-analysis",
+ "content_sha256": "24e5c5c7b4b787bf975e43274abf48bab9ba2e18b98422c03dba17d03db5416a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3355,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2043,
+   "kind": "text"
+  }
+ ]
+}

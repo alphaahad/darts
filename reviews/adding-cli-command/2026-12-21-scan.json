@@ -1,0 +1,27 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\adding-cli-command",
+ "content_sha256": "f68524559788c6b6e2634b322a6fa6fbd6d133c57ee3ec520c421fec2e379819",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 94,
+   "detail": "force: Annotated[bool, typer.Option(\"--force\", \"-f\", help=\"skip confirmation\")] = False,",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 3704,
+   "kind": "text"
+  }
+ ]
+}

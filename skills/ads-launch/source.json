@@ -1,0 +1,71 @@
+{
+  "id": "ads-launch",
+  "name": "Paid Ads Campaign Launch",
+  "description": "Drafts a paid-ad campaign launch and a validated mutation plan (objects, before/after state, blast radius, rollback, audit) and applies it only through enabled, tested adapters after explicit owner approval of that exact plan. Defaults to draft; permanent deletion is not supported.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "product/program"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/agricidaniel/claude-ads",
+    "path": "plugins/paid-ads/skills/ads-launch",
+    "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Agrici Daniel",
+      "url": "https://github.com/agricidaniel",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Daniel Agrici (AgriciDaniel)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a32fe89b9faa78e99b511a8a6e2a73c3b6881231159f22bc1fb54583df4c7b61",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "apply an approved campaign change to a live ad account (only after explicit owner approval of that exact plan)"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ads-launch/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ads-launch/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\skill-builder",
+ "content_sha256": "fc848d68b4ee688186c9e0b6c845cfbdf5638d23440445a792e0040e9a38ba4e",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "package install (check pinning): 1. Install the package: `pip install \"skill-seekers[mcp]\"`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "agent configuration: - Installed as the Skill Seekers plugin? Nothing to do \u2014 the plugin's bundled `.mcp.json` starts the server automatically (it still needs s",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 84,
+   "detail": "package install (check pinning): The same pipeline is available from the command line (requires `pip install skill-seekers`). Run it with the Bash tool:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4447,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/hospitality-guest-arrival-prep",
+ "content_sha256": "87c781da6e155240db98207abd222517ee014e0492412ca4304c450f8821a2aa",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7573,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1908,
+   "kind": "text"
+  }
+ ]
+}

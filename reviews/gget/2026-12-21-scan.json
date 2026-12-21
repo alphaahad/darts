@@ -1,0 +1,158 @@
+{
+ "folder": "skills/gget",
+ "content_sha256": "a6566898e2d8ee599549d03b1e4c05f076226f9fbca3a382cdfbb51e014a8c43",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 649,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.platform.opentargets.org": [
+   "references/database_info.md:45"
+  ],
+  "bgee.org": [
+   "references/database_info.md:44"
+  ],
+  "blast.ncbi.nlm.nih.gov": [
+   "references/database_info.md:20",
+   "references/database_info.md:20"
+  ],
+  "cancer.sanger.ac.uk": [
+   "references/database_info.md:69"
+  ],
+  "doi.org": [
+   "SKILL.md:172",
+   "references/database_info.md:117"
+  ],
+  "eightcubedb.onrender.com": [
+   "references/database_info.md:86"
+  ],
+  "g2p.broadinstitute.org": [
+   "references/database_info.md:19"
+  ],
+  "genome.ucsc.edu": [
+   "references/database_info.md:21"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "SKILL.md:105",
+   "SKILL.md:171",
+   "references/database_info.md:3"
+  ],
+  "maayanlab.cloud": [
+   "references/database_info.md:39",
+   "references/database_info.md:40",
+   "references/database_info.md:42"
+  ],
+  "rest.ensembl.org": [
+   "references/database_info.md:29"
+  ],
+  "scverse.org": [
+   "SKILL.md:170",
+   "references/database_info.md:4",
+   "references/database_info.md:60",
+   "references/database_info.md:63",
+   "references/module_catalog.md:281"
+  ],
+  "www.cbioportal.org": [
+   "references/database_info.md:46"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "package install (check pinning): uv pip install \"gget==0.30.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 129,
+   "detail": "package install (check pinning): - Pin the reviewed version for reproducible environments: `uv pip install \"gget==0.30.8\"`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/database_info.md",
+   "line": 14,
+   "detail": "download piped to interpreter: | `ref` | Reads Ensembl directory listings under `ftp.ensembl.org/pub/` and `ftp.ensemblgenomes.org/pub/`; returns release/file m",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/module_catalog.md",
+   "line": 742,
+   "detail": "package install (check pinning): As of gget 0.29.2, `gget setup` tries `uv pip install` first for Python dependencies and falls back to plain `pip install` if u",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 899,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11016,
+   "kind": "text"
+  },
+  {
+   "file": "references/common_workflows.md",
+   "bytes": 2602,
+   "kind": "text"
+  },
+  {
+   "file": "references/database_info.md",
+   "bytes": 13758,
+   "kind": "text"
+  },
+  {
+   "file": "references/module_catalog.md",
+   "bytes": 27440,
+   "kind": "text"
+  },
+  {
+   "file": "references/module_reference.md",
+   "bytes": 24882,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 10032,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/batch_sequence_analysis.py",
+   "bytes": 6920,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/enrichment_pipeline.py",
+   "bytes": 8163,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/gene_analysis.py",
+   "bytes": 7803,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2498,
+   "kind": "text"
+  }
+ ]
+}

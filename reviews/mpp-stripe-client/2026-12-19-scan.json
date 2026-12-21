@@ -1,0 +1,64 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\mpp-stripe-client",
+ "content_sha256": "308de9da70223d1839906dfa4aae1442f820a9ff1f77e369bfe2c5352ec8a09c",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "package install (check pinning): npm install",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 40,
+   "detail": "agent configuration: \u26d4 **PRE-BUILD CHECK**: Before producing output, re-read the relevant workflow section above and re-read any checklists or verification gate",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 57,
+   "detail": "npx runs a package from the registry: && SERVER_URL=\"<target-url>\" STRIPE_SECRET_KEY=\"<key>\" npx tsx cli.ts",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 60,
+   "detail": "npx runs a package from the registry: Do **not** use `npm run cli` \u2014 it reads `.env` which overrides inline variables with localhost defaults. Always invoke `np",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 60,
+   "detail": ".env file: Do **not** use `npm run cli` \u2014 it reads `.env` which overrides inline variables with localhost defaults. Always invoke `npx tsx cli.ts` directly with",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3162,
+   "kind": "text"
+  }
+ ]
+}

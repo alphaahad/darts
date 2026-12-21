@@ -1,0 +1,33 @@
+{
+ "folder": "skills/copyright-takedown-prep",
+ "content_sha256": "96d8260565cf8fb2cb3fcdf1cd2528cdb9bbd1469fe91f50cfb4d840b4f78ab7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8306,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1976,
+   "kind": "text"
+  }
+ ]
+}

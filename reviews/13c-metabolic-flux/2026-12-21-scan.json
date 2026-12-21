@@ -1,0 +1,131 @@
+{
+ "folder": "skills/13c-metabolic-flux",
+ "content_sha256": "a9e127eb154a36a70ecb62594aa6e75cb527ba6c860b023e2f220a75346a702a",
+ "files": 18,
+ "code_files": 3,
+ "code_lines": 692,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.scipy.org": [
+   "references/inference.md:142",
+   "references/inference.md:143"
+  ],
+  "doi.org": [
+   "SKILL.md:214",
+   "SKILL.md:215"
+  ],
+  "fumiomatsuda.github.io": [
+   "SKILL.md:213"
+  ],
+  "github.com": [
+   "SKILL.md:213",
+   "assets/requirements.txt:1",
+   "references/inference.md:128",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "package install (check pinning): uv pip install --python .venv-mfa/bin/python -r \"$SKILL_DIR/assets/requirements.txt\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12711,
+   "kind": "text"
+  },
+  {
+   "file": "assets/branch-fluxes.json",
+   "bytes": 69,
+   "kind": "text"
+  },
+  {
+   "file": "assets/branch-identifiable.json",
+   "bytes": 823,
+   "kind": "text"
+  },
+  {
+   "file": "assets/branch-model.json",
+   "bytes": 2103,
+   "kind": "text"
+  },
+  {
+   "file": "assets/branch-unresolved.json",
+   "bytes": 978,
+   "kind": "text"
+  },
+  {
+   "file": "assets/mfapy-license.txt",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "assets/requirements.txt",
+   "bytes": 136,
+   "kind": "text"
+  },
+  {
+   "file": "assets/tca-fluxes.json",
+   "bytes": 114,
+   "kind": "text"
+  },
+  {
+   "file": "assets/tca-model.json",
+   "bytes": 4215,
+   "kind": "text"
+  },
+  {
+   "file": "assets/tca-reference-mdv.json",
+   "bytes": 2468,
+   "kind": "text"
+  },
+  {
+   "file": "assets/tca-tracer.json",
+   "bytes": 570,
+   "kind": "text"
+  },
+  {
+   "file": "references/inference.md",
+   "bytes": 10088,
+   "kind": "text"
+  },
+  {
+   "file": "references/input-contract.md",
+   "bytes": 8189,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_mfa_fit.py",
+   "bytes": 13635,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_mfa_model.py",
+   "bytes": 20941,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/mfa.py",
+   "bytes": 4396,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2218,
+   "kind": "text"
+  }
+ ]
+}

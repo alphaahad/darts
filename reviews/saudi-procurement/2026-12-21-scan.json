@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\saudi-procurement",
+ "content_sha256": "cb1f8aa313f429b072775d9eab65cf9f2be07bd83a3cb2b46b5f35d626e99cfb",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "apiportal.etimad.sa": [
+   "SKILL.md:23",
+   "SKILL.md:33",
+   "SKILL.md:43",
+   "SKILL.md:69"
+  ],
+  "etimad.sa": [
+   "SKILL.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2669,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "shopify-admin-discount-roi-calculator",
+  "name": "Shopify Discount ROI Calculator",
+  "description": "Read-only Shopify Admin analysis that scores every discount code and automatic discount: revenue, discount cost, discounted vs baseline AOV, new-customer share, gross ROI and cannibalisation risk, written to a CSV report.",
+  "categories": {
+    "primary": "services/retail",
+    "also": [
+      "marketing/performance",
+      "data/analyst"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude",
+      "gemini",
+      "codex"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/40rty-ai/shopify-admin-skills",
+    "path": "skills/conversion-optimization/shopify-admin-discount-roi-calculator",
+    "commit": "3862ed1e7b026c3a9d018bbfc34cac361f077782",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "40RTY.ai",
+      "url": "https://github.com/40rty-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 40RTY-ai & Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ef0435bdb9de3f62b55a4b5e42d63e6276cdb0fd1f3b1bc83ba559dc4674ad8a",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "myshopify.com",
+      "shopify.com"
+    ],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/shopify-admin-discount-roi-calculator/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/shopify-admin-discount-roi-calculator/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

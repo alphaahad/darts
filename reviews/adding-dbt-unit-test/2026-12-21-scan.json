@@ -1,0 +1,102 @@
+{
+ "folder": "skills/adding-dbt-unit-test",
+ "content_sha256": "c9ae079d9938d773daa5f9e3cf296fc3dc66e2e735d3dce177e15b105e6af2d1",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18625,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 4769,
+   "kind": "text"
+  },
+  {
+   "file": "references/spec.md",
+   "bytes": 1728,
+   "kind": "text"
+  },
+  {
+   "file": "references/special-cases-ephemeral-dependency.md",
+   "bytes": 449,
+   "kind": "text"
+  },
+  {
+   "file": "references/special-cases-incremental-model.md",
+   "bytes": 2730,
+   "kind": "text"
+  },
+  {
+   "file": "references/special-cases-special-case-overrides.md",
+   "bytes": 1994,
+   "kind": "text"
+  },
+  {
+   "file": "references/special-cases-versioned-model.md",
+   "bytes": 938,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-bigquery-caveats.md",
+   "bytes": 152,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-bigquery-data-types.md",
+   "bytes": 1212,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-postgres-data-types.md",
+   "bytes": 775,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-redshift-caveats.md",
+   "bytes": 763,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-redshift-data-types.md",
+   "bytes": 717,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-snowflake-data-types.md",
+   "bytes": 850,
+   "kind": "text"
+  },
+  {
+   "file": "references/warehouse-spark-data-types.md",
+   "bytes": 688,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2022,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "folder": "skills/eas-observe",
+ "content_sha256": "d2c5a26a43824f66126f40fb725e26069609eaa51f059357288765a5a25ecde7",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:14",
+   "SKILL.md:28",
+   "SKILL.md:29",
+   "SKILL.md:30",
+   "SKILL.md:31"
+  ],
+  "expo.dev": [
+   "SKILL.md:10",
+   "references/setup.md:25",
+   "references/setup.md:214"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/library-integrations.md:1",
+   "references/queries.md:1",
+   "references/setup.md:1"
+  ],
+  "your-endpoint.com": [
+   "references/setup.md:548"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 791,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6504,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 496,
+   "kind": "text"
+  },
+  {
+   "file": "references/library-integrations.md",
+   "bytes": 7348,
+   "kind": "text"
+  },
+  {
+   "file": "references/metrics.md",
+   "bytes": 8853,
+   "kind": "text"
+  },
+  {
+   "file": "references/queries.md",
+   "bytes": 28630,
+   "kind": "text"
+  },
+  {
+   "file": "references/setup.md",
+   "bytes": 32887,
+   "kind": "text"
+  },
+  {
+   "file": "references/third-party.md",
+   "bytes": 4802,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2237,
+   "kind": "text"
+  }
+ ]
+}

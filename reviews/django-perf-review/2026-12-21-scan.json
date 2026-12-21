@@ -1,0 +1,33 @@
+{
+ "folder": "skills/django-perf-review",
+ "content_sha256": "72622bf069606236ef19706e4b8f816a3cd6736968e5c5af8e832fe0f348e5a5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 106,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11822,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1927,
+   "kind": "text"
+  }
+ ]
+}

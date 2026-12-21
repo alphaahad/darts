@@ -1,0 +1,43 @@
+{
+ "folder": "skills/competitive-intel",
+ "content_sha256": "bb02d2289e5e9be468aa64b0c74d7b4d50f6c60b313c97016d332b523989e5b0",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8324,
+   "kind": "text"
+  },
+  {
+   "file": "references/ci-playbook.md",
+   "bytes": 10215,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1885,
+   "kind": "text"
+  },
+  {
+   "file": "templates/battlecard-template.md",
+   "bytes": 3688,
+   "kind": "text"
+  }
+ ]
+}

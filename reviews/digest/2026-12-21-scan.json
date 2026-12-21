@@ -1,0 +1,46 @@
+{
+ "folder": "skills/digest",
+ "content_sha256": "e3abea5f9a09b66a25a5fb9de444bc7ec556ddaaf0385f8bf8193f62bdddc88c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 172,
+   "detail": "agent configuration: - If the user has a memory system (CLAUDE.md), use it to decode people names and project references",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5760,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2008,
+   "kind": "text"
+  }
+ ]
+}

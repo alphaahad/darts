@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\google-shopping-optimization",
+ "content_sha256": "98222721454584a641a65e63554cb26883d5d54cc93788a081df89de695a1948",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:60",
+   "SKILL.md:62"
+  ],
+  "www.nexscope.ai": [
+   "SKILL.md:16",
+   "SKILL.md:64"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 21,
+   "detail": "npx runs a package from the registry: npx skills add nexscope-ai/eCommerce-Skills --skill google-shopping-optimization -g",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2411,
+   "kind": "text"
+  }
+ ]
+}

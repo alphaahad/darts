@@ -1,0 +1,33 @@
+{
+ "folder": "skills/ar-run",
+ "content_sha256": "87066c7b8399a3486e0527519a4dc2bee44ab7262224c5ebf028826ed4ece8dd",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2546,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1788,
+   "kind": "text"
+  }
+ ]
+}

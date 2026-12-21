@@ -1,0 +1,155 @@
+{
+ "folder": "skills/saas-scaffolder",
+ "content_sha256": "926e0ca9745b219164eaddc98e935c890c42ac1e10a438a742eb62ca37002889",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 445,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 82,
+   "detail": ".env file: ├── .env.example",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 217,
+   "detail": ".env file: # .env.example",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 241,
+   "detail": ".env file: - [ ] 5. `.env.example` created with all required variables",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 115,
+   "detail": ".env file: \"app/core/config.py\": \"from pydantic_settings import BaseSettings\\n\\nclass Settings(BaseSettings):\\n    PROJECT_NAME: str = 'API'\\n    DATABASE_URL: ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 153,
+   "detail": ".env file: cp .env.example .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 159,
+   "detail": "package install (check pinning): {'npm install && npm run dev' if stack in ('nextjs', 'express') else 'pip install -r requirements.txt && uvicorn app.main:app -",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 175,
+   "detail": ".env file: ├── .env.example",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 187,
+   "detail": ".env file: \"\"\"Generate .env.example file.\"\"\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 231,
+   "detail": ".env file: \"env_file\": [\".env\"],",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 283,
+   "detail": ".env file: - .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 343,
+   "detail": "package install (check pinning): RUN pip install --no-cache-dir -r requirements.txt",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/project_bootstrapper.py",
+   "line": 389,
+   "detail": ".env file: all_files[\".env.example\"] = generate_env_example(config)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11347,
+   "kind": "text"
+  },
+  {
+   "file": "references/architecture-patterns.md",
+   "bytes": 6909,
+   "kind": "text"
+  },
+  {
+   "file": "references/auth-billing-guide.md",
+   "bytes": 7339,
+   "kind": "text"
+  },
+  {
+   "file": "references/saas-architecture-patterns.md",
+   "bytes": 2864,
+   "kind": "text"
+  },
+  {
+   "file": "references/tech-stack-comparison.md",
+   "bytes": 9306,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/project_bootstrapper.py",
+   "bytes": 14873,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

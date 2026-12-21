@@ -1,0 +1,33 @@
+{
+ "folder": "skills/hobby-supplies-organiser",
+ "content_sha256": "331a7bfc70d4883f554b417fd9385f09a745c9e0120e5a75d6948d2e4d06bac8",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9160,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1902,
+   "kind": "text"
+  }
+ ]
+}

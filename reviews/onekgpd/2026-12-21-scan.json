@@ -1,0 +1,93 @@
+{
+ "folder": "skills/onekgpd",
+ "content_sha256": "9ddb48ef4ec7b0337c7caa33f83a71c5ee1b9ba89afc723e8c9c89e5a1f8e8cd",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1329,
+ "suggested_min_class": "C",
+ "domains": {
+  "dnaerys.org": [
+   "SKILL.md:435"
+  ],
+  "docs.astral.sh": [
+   "SKILL.md:93"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:23",
+   "references/annotation_vocabularies.md:5",
+   "references/onekgpd_commands.md:347",
+   "references/onekgpd_commands.md:348"
+  ],
+  "pypi.org": [
+   "references/onekgpd_commands.md:346"
+  ],
+  "www.internationalgenome.org": [
+   "SKILL.md:96",
+   "SKILL.md:182",
+   "SKILL.md:434"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "SKILL.md:245",
+   "references/onekgpd_commands.md:356"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 97,
+   "detail": ".env file: 3.  **Access constraints**: There is no API key, no `.env` file, and no",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 938,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23793,
+   "kind": "text"
+  },
+  {
+   "file": "assets/kgpe.json",
+   "bytes": 1085290,
+   "kind": "text"
+  },
+  {
+   "file": "references/annotation_vocabularies.md",
+   "bytes": 4969,
+   "kind": "text"
+  },
+  {
+   "file": "references/onekgpd_commands.md",
+   "bytes": 18521,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/onekgpd_api.py",
+   "bytes": 33428,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/onekgpd_meta.py",
+   "bytes": 19874,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2386,
+   "kind": "text"
+  }
+ ]
+}

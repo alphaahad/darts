@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\auto-review-loop",
+ "content_sha256": "8479f5b40fad72cc0e5bd26febdeaa4d663cd768521cbc2b05fcdea39f6414b6",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dblp.org": [
+   "SKILL.md:1057",
+   "SKILL.md:1057"
+  ],
+  "doi.org": [
+   "SKILL.md:1057"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 530,
+   "detail": "dynamic eval/exec: ##### Nightmare \u2014 Codex Exec (GPT reads repo directly)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 76745,
+   "kind": "text"
+  }
+ ]
+}

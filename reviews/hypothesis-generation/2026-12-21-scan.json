@@ -1,0 +1,293 @@
+{
+ "folder": "skills/hypothesis-generation",
+ "content_sha256": "48017638ca2c2e6305dd603b0c0b2a0e69c9f01177527997cc056929d783e52e",
+ "files": 30,
+ "code_files": 8,
+ "code_lines": 3402,
+ "suggested_min_class": "C",
+ "domains": {
+  "arriveguidelines.org": [
+   "assets/source_ledger.csv:30"
+  ],
+  "beta.nih.gov": [
+   "assets/source_ledger.csv:3"
+  ],
+  "books.google.com": [
+   "assets/source_ledger.csv:6"
+  ],
+  "database.ich.org": [
+   "assets/source_ledger.csv:14"
+  ],
+  "docs.python.org": [
+   "assets/source_ledger.csv:42",
+   "assets/source_ledger.csv:43"
+  ],
+  "example.invalid": [
+   "assets/evidence_ledger_template.csv:2"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:25",
+   "source.json:33"
+  ],
+  "grants.nih.gov": [
+   "assets/source_ledger.csv:2",
+   "assets/source_ledger.csv:21",
+   "assets/source_ledger.csv:29",
+   "assets/source_ledger.csv:36",
+   "assets/source_ledger.csv:40"
+  ],
+  "help.osf.io": [
+   "assets/source_ledger.csv:10",
+   "references/preregistration_and_open_science.md:132"
+  ],
+  "info.arxiv.org": [
+   "references/source_ledger.md:115"
+  ],
+  "miguelhernan.org": [
+   "assets/source_ledger.csv:15"
+  ],
+  "osp.od.nih.gov": [
+   "assets/source_ledger.csv:31",
+   "assets/source_ledger.csv:32",
+   "references/ethics_safety_and_ai.md:102"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "assets/source_ledger.csv:7",
+   "assets/source_ledger.csv:16"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "assets/source_ledger.csv:17"
+  ],
+  "unesdoc.unesco.org": [
+   "assets/source_ledger.csv:25"
+  ],
+  "www.acpjournals.org": [
+   "assets/source_ledger.csv:5"
+  ],
+  "www.amstat.org": [
+   "assets/source_ledger.csv:18"
+  ],
+  "www.aspr.gov": [
+   "assets/source_ledger.csv:37"
+  ],
+  "www.bmj.com": [
+   "assets/source_ledger.csv:12",
+   "assets/source_ledger.csv:13"
+  ],
+  "www.cdc.gov": [
+   "assets/source_ledger.csv:33"
+  ],
+  "www.cochrane.org": [
+   "assets/source_ledger.csv:4"
+  ],
+  "www.cos.io": [
+   "SKILL.md:210",
+   "assets/source_ledger.csv:9",
+   "assets/source_ledger.csv:11",
+   "assets/source_ledger.csv:38",
+   "references/preregistration_and_open_science.md:179"
+  ],
+  "www.hhs.gov": [
+   "assets/source_ledger.csv:26",
+   "assets/source_ledger.csv:27"
+  ],
+  "www.nationalacademies.org": [
+   "assets/source_ledger.csv:19"
+  ],
+  "www.nist.gov": [
+   "assets/source_ledger.csv:22"
+  ],
+  "www.science.org": [
+   "assets/source_ledger.csv:8",
+   "assets/source_ledger.csv:20",
+   "assets/source_ledger.csv:23"
+  ],
+  "www.unesco.org": [
+   "assets/source_ledger.csv:24"
+  ],
+  "www.whitehouse.gov": [
+   "assets/source_ledger.csv:35",
+   "assets/source_ledger.csv:39",
+   "references/ethics_safety_and_ai.md:100"
+  ],
+  "www.who.int": [
+   "assets/source_ledger.csv:34"
+  ],
+  "www.wma.net": [
+   "assets/source_ledger.csv:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/security_validation.md",
+   "line": 16,
+   "detail": ".env file: - credential transmission and local `.env` loading;",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/security_validation.md",
+   "line": 30,
+   "detail": ".env file: - Removed credential declarations, environment access, `.env` loading, subprocesses, HTTP requests, external models, image generation, mandatory figu",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 911,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16219,
+   "kind": "text"
+  },
+  {
+   "file": "assets/evidence_ledger_template.csv",
+   "bytes": 583,
+   "kind": "text"
+  },
+  {
+   "file": "assets/falsification_controls_template.json",
+   "bytes": 5996,
+   "kind": "text"
+  },
+  {
+   "file": "assets/hypothesis_record_template.json",
+   "bytes": 14099,
+   "kind": "text"
+  },
+  {
+   "file": "assets/operationalization_template.json",
+   "bytes": 2264,
+   "kind": "text"
+  },
+  {
+   "file": "assets/prediction_rival_matrix_template.csv",
+   "bytes": 1641,
+   "kind": "text"
+  },
+  {
+   "file": "assets/preregistration_scaffold_template.md",
+   "bytes": 5239,
+   "kind": "text"
+  },
+  {
+   "file": "assets/search_boundary_template.json",
+   "bytes": 1137,
+   "kind": "text"
+  },
+  {
+   "file": "assets/source_ledger.csv",
+   "bytes": 15206,
+   "kind": "text"
+  },
+  {
+   "file": "references/causal_inference_and_claims.md",
+   "bytes": 8183,
+   "kind": "text"
+  },
+  {
+   "file": "references/concepts_and_workflow.md",
+   "bytes": 7514,
+   "kind": "text"
+  },
+  {
+   "file": "references/ethics_safety_and_ai.md",
+   "bytes": 10723,
+   "kind": "text"
+  },
+  {
+   "file": "references/experimental_design_patterns.md",
+   "bytes": 10066,
+   "kind": "text"
+  },
+  {
+   "file": "references/hypothesis_quality_criteria.md",
+   "bytes": 8238,
+   "kind": "text"
+  },
+  {
+   "file": "references/literature_search_strategies.md",
+   "bytes": 8254,
+   "kind": "text"
+  },
+  {
+   "file": "references/preregistration_and_open_science.md",
+   "bytes": 7961,
+   "kind": "text"
+  },
+  {
+   "file": "references/security_validation.md",
+   "bytes": 4276,
+   "kind": "text"
+  },
+  {
+   "file": "references/source_ledger.md",
+   "bytes": 10133,
+   "kind": "text"
+  },
+  {
+   "file": "references/tool_reference.md",
+   "bytes": 8645,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 15753,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/audit_evidence_ledger.py",
+   "bytes": 12406,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_falsification_controls.py",
+   "bytes": 16932,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_operationalization.py",
+   "bytes": 8323,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_preregistration_scaffold.py",
+   "bytes": 14670,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/lint_causal_claims.py",
+   "bytes": 6998,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_hypothesis_schema.py",
+   "bytes": 40033,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_prediction_matrix.py",
+   "bytes": 10101,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2291,
+   "kind": "text"
+  }
+ ]
+}

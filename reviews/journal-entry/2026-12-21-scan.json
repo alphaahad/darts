@@ -1,0 +1,37 @@
+{
+ "folder": "skills/journal-entry",
+ "content_sha256": "1d0cf93d9bcd0b4bbd0a68315bf4f8153346f5bbcf4ec56740807382ea5bb429",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5275,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2004,
+   "kind": "text"
+  }
+ ]
+}

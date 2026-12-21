@@ -1,0 +1,86 @@
+{
+ "folder": "skills/api-design-reviewer",
+ "content_sha256": "5b6e7a65c820f301dcf16f15215bf0eb21960372d36658bd4883df6837537f6c",
+ "files": 8,
+ "code_files": 3,
+ "code_lines": 3746,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "scripts/api_linter.py:843"
+  ],
+  "example.com": [
+   "references/rest_design_rules.md:357"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "httpstatuses.com": [
+   "references/rest_design_rules.md:487"
+  ],
+  "swagger.io": [
+   "references/rest_design_rules.md:485"
+  ],
+  "tools.ietf.org": [
+   "references/rest_design_rules.md:483",
+   "references/rest_design_rules.md:484"
+  ],
+  "www.restapitutorial.com": [
+   "references/rest_design_rules.md:486"
+  ]
+ },
+ "hard_failures": 1,
+ "findings": [
+  {
+   "rule": "R10",
+   "check": "inventory",
+   "file": "scripts/api_scorecard.py",
+   "line": 0,
+   "detail": "1670 lines in one code file (limit 1,500)",
+   "hard": true
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13511,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_antipatterns.md",
+   "bytes": 14386,
+   "kind": "text"
+  },
+  {
+   "file": "references/rest_design_rules.md",
+   "bytes": 10930,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/api_linter.py",
+   "bytes": 41223,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/api_scorecard.py",
+   "bytes": 68046,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/breaking_change_detector.py",
+   "bytes": 50578,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1933,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\messaging-the-human",
+ "content_sha256": "cd835a9f872b2e2018ae189f751b4d43771878189a6af3a68941da3c99c0f0ac",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10763,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14637,
+   "kind": "text"
+  }
+ ]
+}

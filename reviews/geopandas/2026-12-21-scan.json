@@ -1,0 +1,144 @@
+{
+ "folder": "skills/geopandas",
+ "content_sha256": "3f766c78e1b27d9a5af95606183980677a2551cbac773070a866abda18c82338",
+ "files": 17,
+ "code_files": 7,
+ "code_lines": 2116,
+ "suggested_min_class": "C",
+ "domains": {
+  "geopandas.org": [
+   "SKILL.md:164",
+   "SKILL.md:282",
+   "SKILL.md:284",
+   "references/crs-management.md:229",
+   "references/crs-management.md:230"
+  ],
+  "geoparquet.org": [
+   "references/crs-management.md:236",
+   "references/data-io.md:347"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:283",
+   "SKILL.md:285",
+   "references/crs-management.md:238"
+  ],
+  "pyogrio.readthedocs.io": [
+   "references/data-io.md:345",
+   "references/data-io.md:346"
+  ],
+  "pypi.org": [
+   "SKILL.md:281"
+  ],
+  "pyproj4.github.io": [
+   "references/crs-management.md:232",
+   "references/crs-management.md:233",
+   "references/crs-management.md:234",
+   "references/crs-management.md:235"
+  ],
+  "shapely.readthedocs.io": [
+   "references/geometric-operations.md:264",
+   "references/geometric-operations.md:265",
+   "references/geometric-operations.md:266"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "package install (check pinning): uv pip install \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 887,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14969,
+   "kind": "text"
+  },
+  {
+   "file": "references/crs-management.md",
+   "bytes": 9519,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-io.md",
+   "bytes": 14306,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-structures.md",
+   "bytes": 7818,
+   "kind": "text"
+  },
+  {
+   "file": "references/geometric-operations.md",
+   "bytes": 10308,
+   "kind": "text"
+  },
+  {
+   "file": "references/spatial-analysis.md",
+   "bytes": 10355,
+   "kind": "text"
+  },
+  {
+   "file": "references/visualization.md",
+   "bytes": 10046,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 22652,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/crs_reprojection_plan.py",
+   "bytes": 8341,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/export_plan.py",
+   "bytes": 11454,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/geometry_validity_report.py",
+   "bytes": 7663,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sensitive_coordinates_checklist.py",
+   "bytes": 9210,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/spatial_join_audit.py",
+   "bytes": 13629,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/vector_inventory.py",
+   "bytes": 4628,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2069,
+   "kind": "text"
+  }
+ ]
+}

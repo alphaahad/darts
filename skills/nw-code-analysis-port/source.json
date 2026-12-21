@@ -1,7 +1,7 @@
 {
   "id": "nw-code-analysis-port",
   "name": "NW Code Analysis Port",
-  "description": "Resolves structural code facts - callers, reads, never-wired symbols, file atoms - through the vendor-neutral code-fact CLI with bundled AST and text-search adapters, always reporting which provider answered and at what confidence instead of silently falling back to grep.",
+  "description": "Resolves structural code facts - callers, reads, never-wired symbols, file atoms - through the vendor-neutral code-fact CLI with bundled AST and text-search adapters, always reporting which provider answered and at what confidence instead of silently falling back to grep. Requires the nWave code-fact CLI, installed separately (not included).",
   "categories": {
     "primary": "engineering/code-review",
     "also": [

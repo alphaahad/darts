@@ -1,0 +1,72 @@
+{
+ "folder": "skills/security-model",
+ "content_sha256": "ce1fccfbc86157806768c8ddf99fb4cd3d4c1a560717fd3eff6dc764b5980b4d",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 623,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.github.com": [
+   "SOURCES.md:9"
+  ],
+  "github.com": [
+   "SKILL.md:10",
+   "SOURCES.md:7",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18592,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCES.md",
+   "bytes": 7460,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 6536,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 300,
+   "kind": "text"
+  },
+  {
+   "file": "references/consuming-policy.md",
+   "bytes": 2849,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/resolve_security_model.py",
+   "bytes": 18088,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/selftest_resolve_security_model.py",
+   "bytes": 10416,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2089,
+   "kind": "text"
+  }
+ ]
+}

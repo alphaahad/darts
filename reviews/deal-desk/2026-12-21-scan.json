@@ -1,0 +1,143 @@
+{
+ "folder": "skills/deal-desk",
+ "content_sha256": "b1ba9f1cce3a1e25d160a493d557c22b6f43ae215bbd2d937a5b5bda511f87fb",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 939,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "openviewpartners.com": [
+   "references/deal_desk_canon.md:53",
+   "references/discount_economics.md:75"
+  ],
+  "tomtunguz.com": [
+   "references/discount_economics.md:74"
+  ],
+  "winningbydesign.com": [
+   "references/deal_desk_canon.md:50"
+  ],
+  "www.bvp.com": [
+   "references/discount_economics.md:73"
+  ],
+  "www.forentrepreneurs.com": [
+   "references/discount_economics.md:72"
+  ],
+  "www.gc100.co.uk": [
+   "references/contract_landmines.md:135"
+  ],
+  "www.insightpartners.com": [
+   "references/discount_economics.md:78"
+  ],
+  "www.key.com": [
+   "references/discount_economics.md:76"
+  ],
+  "www.saastr.com": [
+   "references/deal_desk_canon.md:49"
+  ],
+  "www.worldcc.com": [
+   "references/contract_landmines.md:132"
+  ],
+  "www.ycombinator.com": [
+   "references/contract_landmines.md:129"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "description: \"Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics. Scores it with deal_scorer.",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "Per-deal review and discount-approval routing. Scores deal margin + risk, routes discount approval to the right human, redlines T&Cs against commercial policy. ",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/deal_desk_canon.md",
+   "line": 20,
+   "detail": "1. **Never auto-approve.** Even green deals get a named approver. The skill outputs *who must sign*, not *the deal is fine*.",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/deal_scorer.py",
+   "line": 4,
+   "detail": "Stdlib-only. NEVER auto-approves. Output is always a numeric breakdown plus a verdict",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/deal_scorer.py",
+   "line": 311,
+   "detail": "\"This skill does NOT auto-approve. The approver chain below is who must sign.\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10992,
+   "kind": "text"
+  },
+  {
+   "file": "assets/deal_intake_template.md",
+   "bytes": 5095,
+   "kind": "text"
+  },
+  {
+   "file": "references/contract_landmines.md",
+   "bytes": 9366,
+   "kind": "text"
+  },
+  {
+   "file": "references/deal_desk_canon.md",
+   "bytes": 5320,
+   "kind": "text"
+  },
+  {
+   "file": "references/discount_economics.md",
+   "bytes": 6300,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/deal_scorer.py",
+   "bytes": 14199,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/discount_approval_router.py",
+   "bytes": 9419,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/terms_redliner.py",
+   "bytes": 11866,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1903,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "folder": "skills/seo-ai-visibility",
+ "content_sha256": "50b114dad237378bff63cad98185a273fa0b865cc818da35c559f68f82281571",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "okonkwomechanical.com": [
+   "reference/ai_visibility.md:53",
+   "reference/ai_visibility.md:99",
+   "reference/ai_visibility.md:100",
+   "reference/ai_visibility.md:101"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11217,
+   "kind": "text"
+  },
+  {
+   "file": "reference/ai_visibility.md",
+   "bytes": 7285,
+   "kind": "text"
+  },
+  {
+   "file": "reference/audit_checklist.md",
+   "bytes": 5670,
+   "kind": "text"
+  },
+  {
+   "file": "reference/catalog_refresh.md",
+   "bytes": 5801,
+   "kind": "text"
+  },
+  {
+   "file": "reference/content_rewrite.md",
+   "bytes": 4992,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 6574,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1836,
+   "kind": "text"
+  }
+ ]
+}

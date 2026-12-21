@@ -1,0 +1,166 @@
+{
+ "folder": "skills/incident-commander",
+ "content_sha256": "0939665103b3367bf517d9b0280c5d710ba1e5f80ae02544aa31cb257e969567",
+ "files": 25,
+ "code_files": 3,
+ "code_lines": 3559,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "meet.example.com": [
+   "references/incident-response-framework.md:164"
+  ],
+  "status.example.com": [
+   "references/incident-response-framework.md:164"
+  ]
+ },
+ "hard_failures": 1,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 201,
+   "detail": "download piped to interpreter: curl -s \"monitoring-api/events\" | python scripts/timeline_reconstructor.py --format text",
+   "hard": false
+  },
+  {
+   "rule": "R10",
+   "check": "inventory",
+   "file": "scripts/pir_generator.py",
+   "line": 0,
+   "detail": "1638 lines in one code file (limit 1,500)",
+   "hard": true
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 7792,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16322,
+   "kind": "text"
+  },
+  {
+   "file": "assets/incident_report_template.md",
+   "bytes": 4820,
+   "kind": "text"
+  },
+  {
+   "file": "assets/runbook_template.md",
+   "bytes": 9998,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_incident_classification.json",
+   "bytes": 623,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_incident_data.json",
+   "bytes": 11509,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_incident_pir_data.json",
+   "bytes": 3326,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_timeline_events.json",
+   "bytes": 8028,
+   "kind": "text"
+  },
+  {
+   "file": "assets/simple_incident.json",
+   "bytes": 166,
+   "kind": "text"
+  },
+  {
+   "file": "assets/simple_timeline_events.json",
+   "bytes": 763,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/incident_classification_text_output.txt",
+   "bytes": 1600,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/pir_markdown_output.md",
+   "bytes": 3389,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/simple_incident_classification.txt",
+   "bytes": 1416,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/timeline_reconstruction_text_output.txt",
+   "bytes": 3344,
+   "kind": "text"
+  },
+  {
+   "file": "references/communication_templates.md",
+   "bytes": 15518,
+   "kind": "text"
+  },
+  {
+   "file": "references/incident-response-framework.md",
+   "bytes": 26514,
+   "kind": "text"
+  },
+  {
+   "file": "references/incident_severity_matrix.md",
+   "bytes": 9243,
+   "kind": "text"
+  },
+  {
+   "file": "references/rca_frameworks_guide.md",
+   "bytes": 16202,
+   "kind": "text"
+  },
+  {
+   "file": "references/reference-information.md",
+   "bytes": 7106,
+   "kind": "text"
+  },
+  {
+   "file": "references/sla-management-guide.md",
+   "bytes": 24103,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/incident_classifier.py",
+   "bytes": 35802,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pir_generator.py",
+   "bytes": 71203,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/timeline_reconstructor.py",
+   "bytes": 41235,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1947,
+   "kind": "text"
+  }
+ ]
+}

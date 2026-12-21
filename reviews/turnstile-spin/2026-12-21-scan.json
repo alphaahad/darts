@@ -1,0 +1,170 @@
+{
+ "folder": "skills/turnstile-spin",
+ "content_sha256": "287aaba23d8dc204488bcb300beffa97f58448b4ed7e5d483b52eeea8ba7ffe7",
+ "files": 16,
+ "code_files": 3,
+ "code_lines": 543,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.cloudflare.com": [
+   "scripts/auth-probe.sh:180",
+   "scripts/auth-probe.sh:241",
+   "scripts/validate.sh:84",
+   "scripts/widget-create.sh:67"
+  ],
+  "challenges.cloudflare.com": [
+   "SKILL.md:103",
+   "SKILL.md:259",
+   "SKILL.md:293",
+   "SKILL.md:315",
+   "SKILL.md:318"
+  ],
+  "dash.cloudflare.com": [
+   "SKILL.md:54"
+  ],
+  "developers.cloudflare.com": [
+   "README.md:7",
+   "README.md:7",
+   "README.md:32",
+   "README.md:34",
+   "SKILL.md:14"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "README.md:1",
+   "README.md:33",
+   "SKILL.md:6",
+   "references/skill-feedback.md:27"
+  ],
+  "hcaptcha.com": [
+   "SKILL.md:312"
+  ],
+  "js.hcaptcha.com": [
+   "SKILL.md:312"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.google.com": [
+   "SKILL.md:311"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 129,
+   "detail": ".env file: Set `TURNSTILE_HOSTNAMES` to the deployment-specific frontend hostnames. A production value must not include `localhost` or `127.0.0.1`. Write the se",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 142,
+   "detail": "privilege elevation: - Do not use `sudo` or install global packages without asking.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/astro.md",
+   "line": 32,
+   "detail": ".env file: In your `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/sveltekit.md",
+   "line": 109,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 972,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 3046,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 28736,
+   "kind": "text"
+  },
+  {
+   "file": "references/astro.md",
+   "bytes": 6128,
+   "kind": "text"
+  },
+  {
+   "file": "references/hugo.md",
+   "bytes": 3966,
+   "kind": "text"
+  },
+  {
+   "file": "references/nextjs-app.md",
+   "bytes": 7904,
+   "kind": "text"
+  },
+  {
+   "file": "references/nextjs-pages.md",
+   "bytes": 2819,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2840,
+   "kind": "text"
+  },
+  {
+   "file": "references/sveltekit.md",
+   "bytes": 5704,
+   "kind": "text"
+  },
+  {
+   "file": "references/vanilla-html.md",
+   "bytes": 5913,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/auth-probe.sh",
+   "bytes": 11555,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate.sh",
+   "bytes": 4575,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/widget-create.sh",
+   "bytes": 4270,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2228,
+   "kind": "text"
+  },
+  {
+   "file": "tests/validation.md",
+   "bytes": 2806,
+   "kind": "text"
+  }
+ ]
+}

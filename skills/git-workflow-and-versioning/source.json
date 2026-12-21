@@ -42,32 +42,36 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "a7e9bf497ff062706f6b677662be83d309006cf67767a31c9ca4528d172b5141",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "none"
     },
-    "network": [],
+    "network": [
+      "github.com"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "git push tags or branches (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "Gemini 4 Hydrogen (AI second review, independent)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/git-workflow-and-versioning/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/git-workflow-and-versioning/2026-12-13-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

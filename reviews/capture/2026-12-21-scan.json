@@ -1,0 +1,63 @@
+{
+ "folder": "skills/capture",
+ "content_sha256": "9162a648f64269fb750a74e14dc6b25db0ff3a1165e06cb66975afb8e3edc30f",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 558,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10619,
+   "kind": "text"
+  },
+  {
+   "file": "references/complexity_matching.md",
+   "bytes": 7881,
+   "kind": "text"
+  },
+  {
+   "file": "references/voice_preservation.md",
+   "bytes": 4600,
+   "kind": "text"
+  },
+  {
+   "file": "references/workspace_detection.md",
+   "bytes": 5043,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/complexity_estimator.py",
+   "bytes": 7306,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dump_classifier.py",
+   "bytes": 5894,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/workspace_inventory.py",
+   "bytes": 7991,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1905,
+   "kind": "text"
+  }
+ ]
+}

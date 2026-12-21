@@ -1,0 +1,56 @@
+{
+ "folder": "skills/restaurant-line-cook-service",
+ "content_sha256": "a8844699cbdbcb111098bcf911d7b6dd1eaab446e3b9e54b54230d4fec4139fa",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "references/playbook.md:1",
+   "references/vocabulary.md:1",
+   "source.json:21"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1329,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12230,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 5796,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 6236,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 7570,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1953,
+   "kind": "text"
+  }
+ ]
+}

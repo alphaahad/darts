@@ -1,0 +1,53 @@
+{
+ "folder": "skills/create-verification-skill",
+ "content_sha256": "550729e03780c0fe8942dba81f3d4975e4bc371243518559de8da9d3b161ecee",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6816,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 110,
+   "kind": "text"
+  },
+  {
+   "file": "references/feature-map-example/README.md",
+   "bytes": 2601,
+   "kind": "text"
+  },
+  {
+   "file": "references/feature-map-example/create-note.md",
+   "bytes": 2926,
+   "kind": "text"
+  },
+  {
+   "file": "references/feature-map-example/search.md",
+   "bytes": 3478,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2081,
+   "kind": "text"
+  }
+ ]
+}

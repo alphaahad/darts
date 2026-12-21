@@ -1,0 +1,69 @@
+{
+ "folder": "skills/fable-goal",
+ "content_sha256": "99bcf317b422602c65ad9a17b7a65eacbad541353064e7a1996ad1f9019269d0",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 169,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.claude.com": [
+   "references/goal_prompt_patterns.md:70"
+  ],
+  "github.com": [
+   "SKILL.md:79",
+   "references/goal_prompt_patterns.md:67",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.anthropic.com": [
+   "references/goal_prompt_patterns.md:68",
+   "references/goal_prompt_patterns.md:69"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": "agent configuration: **Brand profile (optional).** If the user keeps one — a `brand.md` in this folder, or `~/.claude/CLAUDE.md` / `~/.claude/brand-profile.md` ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 24,
+   "detail": "agent configuration: People think in fragments, especially over voice-to-text. Interpret intent over literal words (\"Quad MD\" means CLAUDE.md, \"Netlefi\" means N",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9299,
+   "kind": "text"
+  },
+  {
+   "file": "references/goal_prompt_patterns.md",
+   "bytes": 8979,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/goal_prompt_self_check.py",
+   "bytes": 6692,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1913,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "folder": "skills/cold-email",
+ "content_sha256": "641001d8bfb0f908e398716035c0774d8b64e3d792de5f06129231dc4e0aaaa7",
+ "files": 18,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "SKILL.md:276",
+   "SKILL.md:280",
+   "SKILL.md:280"
+  ],
+  "support.google.com": [
+   "SKILL.md:59"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2877,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 21726,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 14922,
+   "kind": "text"
+  },
+  {
+   "file": "references/benchmarks.md",
+   "bytes": 6848,
+   "kind": "text"
+  },
+  {
+   "file": "references/deliverability.md",
+   "bytes": 9555,
+   "kind": "text"
+  },
+  {
+   "file": "references/experiment-design.md",
+   "bytes": 7356,
+   "kind": "text"
+  },
+  {
+   "file": "references/follow-up-sequences.md",
+   "bytes": 4489,
+   "kind": "text"
+  },
+  {
+   "file": "references/frameworks.md",
+   "bytes": 5778,
+   "kind": "text"
+  },
+  {
+   "file": "references/linkedin-outreach.md",
+   "bytes": 6135,
+   "kind": "text"
+  },
+  {
+   "file": "references/multichannel-cadence.md",
+   "bytes": 5481,
+   "kind": "text"
+  },
+  {
+   "file": "references/outbound-plays.md",
+   "bytes": 6113,
+   "kind": "text"
+  },
+  {
+   "file": "references/personalization.md",
+   "bytes": 5578,
+   "kind": "text"
+  },
+  {
+   "file": "references/readout-and-sample-size.md",
+   "bytes": 7443,
+   "kind": "text"
+  },
+  {
+   "file": "references/reply-handling.md",
+   "bytes": 6492,
+   "kind": "text"
+  },
+  {
+   "file": "references/sending-ops.md",
+   "bytes": 6910,
+   "kind": "text"
+  },
+  {
+   "file": "references/subject-lines.md",
+   "bytes": 3015,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2045,
+   "kind": "text"
+  }
+ ]
+}

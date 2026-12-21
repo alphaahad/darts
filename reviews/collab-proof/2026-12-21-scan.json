@@ -1,0 +1,93 @@
+{
+ "folder": "skills/collab-proof",
+ "content_sha256": "a09a2eb3659e0a74c32780a3e685fab7929b583bf3cfe8a17ae6cf46f327c508",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "adr.github.io": [
+   "references/session-documentation-patterns.md:10"
+  ],
+  "claudefa.st": [
+   "references/ai-collaboration-evidence.md:23"
+  ],
+  "code.claude.com": [
+   "references/session-documentation-patterns.md:66"
+  ],
+  "cognitect.com": [
+   "references/ai-collaboration-evidence.md:19"
+  ],
+  "git-scm.com": [
+   "references/developer-portfolio-proof.md:68",
+   "references/tamper-evident-proof.md:26",
+   "references/tamper-evident-proof.md:26",
+   "references/tamper-evident-proof.md:44",
+   "references/tamper-evident-proof.md:57"
+  ],
+  "github.com": [
+   "references/ai-collaboration-evidence.md:27",
+   "references/session-documentation-patterns.md:10",
+   "references/session-documentation-patterns.md:17",
+   "references/session-documentation-patterns.md:17",
+   "references/session-documentation-patterns.md:24"
+  ],
+  "news.ycombinator.com": [
+   "references/developer-portfolio-proof.md:57"
+  ],
+  "stackoverflow.com": [
+   "references/tamper-evident-proof.md:65"
+  ],
+  "tandamconnect.com": [
+   "references/developer-portfolio-proof.md:33"
+  ],
+  "techncv.com": [
+   "references/developer-portfolio-proof.md:13"
+  ],
+  "thenewstack.io": [
+   "references/session-documentation-patterns.md:50"
+  ],
+  "www.artech.com": [
+   "references/ai-collaboration-evidence.md:15"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15517,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai-collaboration-evidence.md",
+   "bytes": 3028,
+   "kind": "text"
+  },
+  {
+   "file": "references/developer-portfolio-proof.md",
+   "bytes": 3379,
+   "kind": "text"
+  },
+  {
+   "file": "references/session-documentation-patterns.md",
+   "bytes": 3798,
+   "kind": "text"
+  },
+  {
+   "file": "references/tamper-evident-proof.md",
+   "bytes": 3478,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1884,
+   "kind": "text"
+  }
+ ]
+}

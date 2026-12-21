@@ -1,0 +1,49 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\product-description-generator",
+ "content_sha256": "7cdb617345bcb0030e737c5146d123c3ce207b131f994235dc206b381a442f02",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "amazon.com": [
+   "SKILL.md:51"
+  ],
+  "github.com": [
+   "CHANGES.md:3",
+   "SKILL.md:7"
+  ],
+  "mystore.com": [
+   "SKILL.md:50"
+  ],
+  "walmart.com": [
+   "SKILL.md:51"
+  ],
+  "www.ebay.co.uk": [
+   "SKILL.md:39",
+   "SKILL.md:39"
+  ],
+  "www.etsy.com": [
+   "SKILL.md:176"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 397,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12553,
+   "kind": "text"
+  }
+ ]
+}

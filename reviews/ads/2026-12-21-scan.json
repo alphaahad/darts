@@ -1,0 +1,158 @@
+{
+ "folder": "skills/ads",
+ "content_sha256": "6a701e6f4a143ab0c56907d53f37ce2a9fb4aa6452e55d423c8ae16eb8ff1b59",
+ "files": 21,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "chartmogul.com": [
+   "references/payback-period.md:18"
+  ],
+  "developers.facebook.com": [
+   "references/meta-andromeda-playbook.md:90",
+   "references/meta-andromeda-playbook.md:90",
+   "references/meta-andromeda-playbook.md:92"
+  ],
+  "developers.google.com": [
+   "references/google-ads-audit-checklist.md:79"
+  ],
+  "github.com": [
+   "SKILL.md:458",
+   "SKILL.md:462",
+   "SKILL.md:463",
+   "SKILL.md:464",
+   "SKILL.md:465"
+  ],
+  "help.openai.com": [
+   "references/chatgpt-ads.md:9",
+   "references/chatgpt-ads.md:13",
+   "references/chatgpt-ads.md:14",
+   "references/chatgpt-ads.md:15",
+   "references/chatgpt-ads.md:16"
+  ],
+  "ppc.land": [
+   "references/meta-andromeda-playbook.md:85"
+  ],
+  "support.google.com": [
+   "references/google-ads-audit-checklist.md:79",
+   "references/google-ads-audit-checklist.md:80"
+  ],
+  "www.facebook.com": [
+   "SKILL.md:324",
+   "evals/evals.json:131",
+   "references/meta-andromeda-playbook.md:83",
+   "references/meta-andromeda-playbook.md:85",
+   "references/meta-andromeda-playbook.md:85"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 31533,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 27158,
+   "kind": "text"
+  },
+  {
+   "file": "references/abm-playbook.md",
+   "bytes": 8100,
+   "kind": "text"
+  },
+  {
+   "file": "references/ad-copy-templates.md",
+   "bytes": 4821,
+   "kind": "text"
+  },
+  {
+   "file": "references/audience-targeting.md",
+   "bytes": 6067,
+   "kind": "text"
+  },
+  {
+   "file": "references/audit-guardrails.md",
+   "bytes": 8158,
+   "kind": "text"
+  },
+  {
+   "file": "references/b2b-paid-playbook.md",
+   "bytes": 7951,
+   "kind": "text"
+  },
+  {
+   "file": "references/chatgpt-ads.md",
+   "bytes": 5885,
+   "kind": "text"
+  },
+  {
+   "file": "references/creative-research-automation.md",
+   "bytes": 10459,
+   "kind": "text"
+  },
+  {
+   "file": "references/google-ads-audit-checklist.md",
+   "bytes": 14698,
+   "kind": "text"
+  },
+  {
+   "file": "references/google-search-playbook.md",
+   "bytes": 10873,
+   "kind": "text"
+  },
+  {
+   "file": "references/linkedin-b2b-playbook.md",
+   "bytes": 9222,
+   "kind": "text"
+  },
+  {
+   "file": "references/meta-andromeda-playbook.md",
+   "bytes": 12839,
+   "kind": "text"
+  },
+  {
+   "file": "references/meta-decision-system.md",
+   "bytes": 15625,
+   "kind": "text"
+  },
+  {
+   "file": "references/operating-check.md",
+   "bytes": 7746,
+   "kind": "text"
+  },
+  {
+   "file": "references/payback-period.md",
+   "bytes": 6920,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-setup-checklists.md",
+   "bytes": 7774,
+   "kind": "text"
+  },
+  {
+   "file": "references/reading-google-ads-data.md",
+   "bytes": 8750,
+   "kind": "text"
+  },
+  {
+   "file": "references/rsa-output-spec.md",
+   "bytes": 3689,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2025,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/design-critique",
+ "content_sha256": "52a696baca2434f7f9b4ace520507c64d1d3b77e56c67e34606b67dbe701c6dc",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1038,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4372,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1921,
+   "kind": "text"
+  }
+ ]
+}

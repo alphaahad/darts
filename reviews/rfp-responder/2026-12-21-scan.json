@@ -1,0 +1,72 @@
+{
+ "folder": "skills/rfp-responder",
+ "content_sha256": "c8ddaf0bd567d7177c0a057f7ee4d71c70068fccc377128d0b483b7b89eb56de",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 845,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "trust.example.com": [
+   "assets/rfp_intake_template.md:71",
+   "scripts/response_drafter.py:90"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12591,
+   "kind": "text"
+  },
+  {
+   "file": "assets/rfp_intake_template.md",
+   "bytes": 4733,
+   "kind": "text"
+  },
+  {
+   "file": "references/rfp_anti_patterns.md",
+   "bytes": 9156,
+   "kind": "text"
+  },
+  {
+   "file": "references/rfp_strategy_canon.md",
+   "bytes": 5935,
+   "kind": "text"
+  },
+  {
+   "file": "references/shipley_method_canon.md",
+   "bytes": 5822,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/response_drafter.py",
+   "bytes": 12781,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rfp_parser.py",
+   "bytes": 11032,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/winrate_predictor.py",
+   "bytes": 9367,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1919,
+   "kind": "text"
+  }
+ ]
+}

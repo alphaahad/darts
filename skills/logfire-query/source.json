@@ -1,7 +1,7 @@
 {
   "id": "logfire-query",
   "name": "Logfire Query",
-  "description": "Query and analyze Logfire telemetry data \u2014 traces, logs, spans, metrics, summaries, and SQL results. Use this skill when the user asks to \"query logfire\", \"search traces\", \"find logs\", \"query data\", \"search spans\",...",
+  "description": "Query and analyze Logfire telemetry data — traces, logs, spans, metrics, summaries, and SQL results. Use this skill when the user asks to \"query logfire\", \"search traces\", \"find logs\", \"query data\", \"search spans\",...",
   "categories": {
     "primary": "engineering/devops",
     "also": [
@@ -45,31 +45,36 @@
     "verified-creator"
   ],
   "content_sha256": "e56ff7bc31c4000cfc9193d26d240aee4185783ef785c98f82e08d7e5f0bd19a",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "logfire-us.pydantic.dev",
+      "logfire-eu.pydantic.dev"
+    ],
+    "credentials": [
+      "LOGFIRE_READ_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": []
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/logfire-query/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/logfire-query/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

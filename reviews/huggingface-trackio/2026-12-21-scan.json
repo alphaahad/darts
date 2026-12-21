@@ -1,0 +1,96 @@
+{
+ "folder": "skills/huggingface-trackio",
+ "content_sha256": "c7609c50c3399f5cc62ab6806342b47d7ab0d189ec5a7cd1b2a04e79dd312e6e",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "references/logging_metrics.md:1",
+   "references/logging_metrics.md:7",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "hooks.slack.com": [
+   "references/alerts.md:16",
+   "references/alerts.md:35",
+   "references/alerts.md:46"
+  ],
+  "huggingface.co": [
+   "references/logging_metrics.md:8"
+  ],
+  "username-trackio.hf.space": [
+   "references/logging_metrics.md:204"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-14 | Skill files | pin `pip install trackio==<version>` in references/logging_metrics.md | SAFETY.md / CREDITS.md | n",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/logging_metrics.md",
+   "line": 13,
+   "detail": "package install (check pinning): pip install trackio==0.47.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/logging_metrics.md",
+   "line": 15,
+   "detail": "package install (check pinning): uv pip install trackio==0.47.0",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 867,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5245,
+   "kind": "text"
+  },
+  {
+   "file": "references/alerts.md",
+   "bytes": 6146,
+   "kind": "text"
+  },
+  {
+   "file": "references/logging_metrics.md",
+   "bytes": 6035,
+   "kind": "text"
+  },
+  {
+   "file": "references/retrieving_metrics.md",
+   "bytes": 8958,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2070,
+   "kind": "text"
+  }
+ ]
+}

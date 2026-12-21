@@ -1,0 +1,33 @@
+{
+ "folder": "skills/amazon-shipping-calculator",
+ "content_sha256": "d2c91ce92dd1b34c137e80c30878dffded0f22ca8ff166342637fd9b1e263be6",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1139,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16367,
+   "kind": "text"
+  }
+ ]
+}

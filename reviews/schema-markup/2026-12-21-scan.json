@@ -1,0 +1,100 @@
+{
+ "folder": "skills/schema-markup",
+ "content_sha256": "7d10d3b3b2b9289bdb83db20f56eadcb6e916dfee1644d3ebc0f869e7cc5fc62",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 442,
+ "suggested_min_class": "C",
+ "domains": {
+  "example.com": [
+   "SKILL.md:139",
+   "references/schema-types-guide.md:231",
+   "references/schema-types-guide.md:257"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "growthlab.com": [
+   "scripts/schema_validator.py:327",
+   "scripts/schema_validator.py:369",
+   "scripts/schema_validator.py:375"
+  ],
+  "schema.org": [
+   "SKILL.md:136",
+   "references/implementation-patterns.md:11",
+   "references/implementation-patterns.md:53",
+   "references/implementation-patterns.md:108",
+   "references/implementation-patterns.md:147"
+  ],
+  "search.google.com": [
+   "SKILL.md:170",
+   "scripts/schema_validator.py:297"
+  ],
+  "twitter.com": [
+   "references/implementation-patterns.md:209"
+  ],
+  "validator.schema.org": [
+   "SKILL.md:175",
+   "scripts/schema_validator.py:298"
+  ],
+  "www.crunchbase.com": [
+   "references/implementation-patterns.md:211"
+  ],
+  "www.facebook.com": [
+   "references/implementation-patterns.md:210"
+  ],
+  "www.linkedin.com": [
+   "references/implementation-patterns.md:25",
+   "references/implementation-patterns.md:208"
+  ],
+  "www.wikidata.org": [
+   "references/implementation-patterns.md:212",
+   "references/schema-types-guide.md:148"
+  ],
+  "www.youtube.com": [
+   "references/implementation-patterns.md:318"
+  ],
+  "yourdomain.com": [
+   "references/implementation-patterns.md:17",
+   "references/implementation-patterns.md:24",
+   "references/implementation-patterns.md:32",
+   "references/implementation-patterns.md:39",
+   "references/implementation-patterns.md:42"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11593,
+   "kind": "text"
+  },
+  {
+   "file": "references/implementation-patterns.md",
+   "bytes": 10132,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-types-guide.md",
+   "bytes": 10977,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/schema_validator.py",
+   "bytes": 16165,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1925,
+   "kind": "text"
+  }
+ ]
+}

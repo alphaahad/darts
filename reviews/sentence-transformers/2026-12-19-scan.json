@@ -1,0 +1,49 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\sentence-transformers",
+ "content_sha256": "86d6a171fca236f39bd9d1a1db395d2332400e830748ec7c7e4e5cddbc943713",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:250"
+  ],
+  "huggingface.co": [
+   "SKILL.md:251",
+   "references/models.md:122"
+  ],
+  "www.sbert.net": [
+   "SKILL.md:252",
+   "references/models.md:123"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "package install (check pinning): pip install sentence-transformers",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1095,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6327,
+   "kind": "text"
+  },
+  {
+   "file": "references/models.md",
+   "bytes": 2925,
+   "kind": "text"
+  }
+ ]
+}

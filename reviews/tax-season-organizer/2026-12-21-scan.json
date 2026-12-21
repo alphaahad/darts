@@ -1,0 +1,70 @@
+{
+ "folder": "skills/tax-season-organizer",
+ "content_sha256": "b1a8916e1bbe1289feca166bdf2a0591368b5b065a8ef8989ea2de826d33efb1",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.irs.gov": [
+   "reference/examples/year-end-1099.md:85"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14798,
+   "kind": "text"
+  },
+  {
+   "file": "reference/calculation-assumptions.md",
+   "bytes": 7310,
+   "kind": "text"
+  },
+  {
+   "file": "reference/connector-queries.md",
+   "bytes": 12245,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/quarterly-estimate.md",
+   "bytes": 3007,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/year-end-1099.md",
+   "bytes": 4642,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 3346,
+   "kind": "text"
+  },
+  {
+   "file": "reference/output-formats.md",
+   "bytes": 3173,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1850,
+   "kind": "text"
+  }
+ ]
+}

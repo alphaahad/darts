@@ -1,0 +1,71 @@
+{
+  "id": "testimonial-collector",
+  "name": "Testimonial Collector",
+  "description": "Gathers, scores and formats client testimonials: ask templates, a four-part quality score, client-approved draft-on-behalf rules, short, medium and long formats, a self-critique with an ethics check against invented claims, follow-up wording and placement advice.",
+  "categories": {
+    "primary": "marketing/content",
+    "also": [
+      "sales/success",
+      "business/small-business"
+    ],
+    "audience": [
+      "freelancers",
+      "small-business",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "testimonial-collector",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "379f1c37b1785105bf2dcdc9d479cc330ed47c726dd5a162e6557ee551218194",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/testimonial-collector/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/testimonial-collector/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

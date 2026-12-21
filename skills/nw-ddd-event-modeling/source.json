@@ -1,0 +1,69 @@
+{
+  "id": "nw-ddd-event-modeling",
+  "name": "Event Modeling (DDD)",
+  "description": "Facilitation guide for Event Modeling: brainstorm domain events on a timeline, add commands, read models, screens, automations and external systems, write Given/When/Then specifications, and cut the model into vertical slices.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "also": [
+      "product/pm"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/nwave-ai/nwave",
+    "path": "nWave/skills/nw-ddd-event-modeling",
+    "commit": "1b94bacdc998051679bfb1b26d44f5298be0b7cf",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "nWave.ai",
+      "url": "https://github.com/nwave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alessandro Di Gioia & Michele Brissoni",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e2404a62699e59d7ae647b59d6de64c6a4b2b681316455ca517a55ac1cef3d76",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/nw-ddd-event-modeling/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/nw-ddd-event-modeling/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

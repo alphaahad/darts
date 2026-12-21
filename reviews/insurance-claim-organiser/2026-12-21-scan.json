@@ -1,0 +1,33 @@
+{
+ "folder": "skills/insurance-claim-organiser",
+ "content_sha256": "fe6712adc44b91eabdd6988179b6fd1bb7b1c85c4f97112ec85f0fa9fbc53a76",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4721,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2123,
+   "kind": "text"
+  }
+ ]
+}

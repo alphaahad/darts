@@ -10,9 +10,11 @@ metadata:
   version: 1.0.0
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # /coauthor-brief — Collaborator Handoff Brief
 
-Produce a single Markdown brief a co-author (or your future self on another machine) can read in a few minutes to know **what changed, where each artifact stands, what's blocked, and how to run the pipeline locally** — including restricted-data access steps a new collaborator needs. [`meta-governance.md`](../../rules/meta-governance.md) covers the *memory* side of cross-machine work (what syncs via git, what stays in gitignored native auto memory); this skill covers the *human* side: the per-person, per-session handoff.
+Produce a single Markdown brief a co-author (or your future self on another machine) can read in a few minutes to know **what changed, where each artifact stands, what's blocked, and how to run the pipeline locally** — including restricted-data access steps a new collaborator needs. `meta-governance.md` covers the *memory* side of cross-machine work (what syncs via git, what stays in gitignored native auto memory); this skill covers the *human* side: the per-person, per-session handoff.
 
 **Core principle:** `/checkpoint` is for *you* resuming; `/coauthor-brief` is for *someone else* starting. The first answers "where am I?"; the second answers "what do I need to know to take over a piece of this?"
 
@@ -25,9 +27,9 @@ Produce a single Markdown brief a co-author (or your future self on another mach
 
 ## When NOT to use
 
-- For *your own* resume-point — use [`/checkpoint`](../checkpoint/SKILL.md).
-- For distilling a noisy session before auto-compact — use [`/compress-session`](../compress-session/SKILL.md).
-- For the commit message itself — that goes through [`/commit`](../commit/SKILL.md).
+- For *your own* resume-point — use `/checkpoint`.
+- For distilling a noisy session before auto-compact — use `/compress-session`.
+- For the commit message itself — that goes through `/commit`.
 
 ## Phases
 
@@ -46,10 +48,10 @@ Echo the resolved window back before gathering ("Brief covers changes since `<ta
 Read-only collection. Skip any source that doesn't apply (R-only, Stata-only, no slides) rather than fabricating.
 
 1. **Git delta** — `git log --oneline --since=<point>` (or `<tag>..HEAD`), `git diff --stat <point>..HEAD`, `git branch --show-current`, and `git log --all --oneline -15` to see co-authors' parallel branches. Group commits by area (manuscript / analysis / slides / infra).
-2. **Reproducibility status** — if a passport exists at `quality_reports/passports/<slug>.yaml`, read the PASS / FAIL / EXPLAINED / STALE / UNVERIFIED roll-up ([`audit-reproducibility`](../audit-reproducibility/SKILL.md), [`replication-protocol.md`](../../rules/replication-protocol.md)). Note whether the analysis is replication-ready or has open FAILs.
+2. **Reproducibility status** — if a passport exists at `quality_reports/passports/<slug>.yaml`, read the PASS / FAIL / EXPLAINED / STALE / UNVERIFIED roll-up (`audit-reproducibility`, `replication-protocol.md`). Note whether the analysis is replication-ready or has open FAILs.
 3. **Open plan items** — most recent `quality_reports/plans/*.md` (status + any "Open questions" / "Next" lines) and the latest `quality_reports/session_logs/*.md` blockers.
-4. **Environment / lockfiles** — locate the env capture a collaborator needs: `renv.lock` (R), `requirements.txt` / `environment.yml` / `uv.lock` (Python), a Stata `version` line + `.do` `ssc install` list, or whatever [`/capture-environment`](../capture-environment/SKILL.md) wrote. Record the exact restore command.
-5. **Restricted-data steps** *(skip if `--no-data-section`)* — if the repo touches confidential/restricted data, read [`confidential-data.md`](../../rules/confidential-data.md) and summarize the access path a new collaborator needs (DUA / IRB approval, secure-enclave or openICPSR-restricted credentials, where the data lives, what is git-ignored vs committed). **Never copy actual restricted values, paths to live extracts, or credentials into the brief** — describe the *process to obtain access*, not the data.
+4. **Environment / lockfiles** — locate the env capture a collaborator needs: `renv.lock` (R), `requirements.txt` / `environment.yml` / `uv.lock` (Python), a Stata `version` line + `.do` `ssc install` list, or whatever `/capture-environment` wrote. Record the exact restore command.
+5. **Restricted-data steps** *(skip if `--no-data-section`)* — if the repo touches confidential/restricted data, read `confidential-data.md` and summarize the access path a new collaborator needs (DUA / IRB approval, secure-enclave or openICPSR-restricted credentials, where the data lives, what is git-ignored vs committed). **Never copy actual restricted values, paths to live extracts, or credentials into the brief** — describe the *process to obtain access*, not the data.
 
 ### Phase 2 — Write the brief
 
@@ -135,15 +137,15 @@ A single Markdown handoff doc at `quality_reports/handoffs/YYYY-MM-DD_coauthor-b
 
 ## Cross-references
 
-- [`.claude/rules/meta-governance.md`](../../rules/meta-governance.md) — the cross-machine memory model (what syncs, what stays local) this brief operationalizes for *people*.
-- [`.claude/skills/capture-environment/SKILL.md`](../capture-environment/SKILL.md) — produces the lockfiles the "Reproduce locally" section points at.
-- [`.claude/skills/checkpoint/SKILL.md`](../checkpoint/SKILL.md) — the *self*-resume companion (this skill is the *other-person* handoff).
-- [`.claude/skills/compress-session/SKILL.md`](../compress-session/SKILL.md) — distil a noisy session before compaction (orthogonal; run before briefing if context is fat).
-- [`.claude/rules/confidential-data.md`](../../rules/confidential-data.md) — restricted-data handling; the data section summarizes its access steps without exposing data.
+- `.claude/rules/meta-governance.md` — the cross-machine memory model (what syncs, what stays local) this brief operationalizes for *people*.
+- `.claude/skills/capture-environment/SKILL.md` — produces the lockfiles the "Reproduce locally" section points at.
+- `.claude/skills/checkpoint/SKILL.md` — the *self*-resume companion (this skill is the *other-person* handoff).
+- `.claude/skills/compress-session/SKILL.md` — distil a noisy session before compaction (orthogonal; run before briefing if context is fat).
+- `.claude/rules/confidential-data.md` — restricted-data handling; the data section summarizes its access steps without exposing data.
 
 ## What this skill does NOT do
 
-- **Push, PR, or merge.** It writes a doc. Branch, commit and PR are [`/commit`](../commit/SKILL.md)'s job; a merge is the user's call.
-- **Run the pipeline or audit numbers.** It *reports* passport status if one exists; it does not re-run analysis or re-verify claims — that's [`/audit-reproducibility`](../audit-reproducibility/SKILL.md).
-- **Capture the environment.** It locates and links existing lockfiles; generating them is [`/capture-environment`](../capture-environment/SKILL.md).
+- **Push, PR, or merge.** It writes a doc. Branch, commit and PR are `/commit`'s job; a merge is the user's call.
+- **Run the pipeline or audit numbers.** It *reports* passport status if one exists; it does not re-run analysis or re-verify claims — that's `/audit-reproducibility`.
+- **Capture the environment.** It locates and links existing lockfiles; generating them is `/capture-environment`.
 - **Expose restricted data.** It describes the *access process* only — never copies confidential values, live data paths, or credentials into a brief that may be emailed or committed.

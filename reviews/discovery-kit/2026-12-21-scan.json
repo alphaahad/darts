@@ -1,0 +1,40 @@
+{
+ "folder": "skills/discovery-kit",
+ "content_sha256": "e46ee5d0dc259944e371f424aefe13dd970490a9ec6aa6acbf7311be4025bfb8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 805,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9939,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2047,
+   "kind": "text"
+  }
+ ]
+}

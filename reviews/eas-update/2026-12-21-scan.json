@@ -1,0 +1,55 @@
+{
+ "folder": "skills/eas-update",
+ "content_sha256": "c06ee8e6c6b71971ff79ee87b3820a89438ed21100b8b81bf148cf910a724cb7",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:42",
+   "SKILL.md:69",
+   "SKILL.md:96",
+   "SKILL.md:124",
+   "SKILL.md:130"
+  ],
+  "expo.dev": [
+   "SKILL.md:11"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 789,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11041,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 363,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2216,
+   "kind": "text"
+  }
+ ]
+}

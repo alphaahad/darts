@@ -1,0 +1,44 @@
+{
+ "folder": "skills/performance-review",
+ "content_sha256": "ccb7f0beada317938a8a5cb44b11f21d14e7ec6224676591f3877bdac1a60cbb",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1700,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6058,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1889,
+   "kind": "text"
+  }
+ ]
+}

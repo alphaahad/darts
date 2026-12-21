@@ -45,31 +45,36 @@
     "verified-creator"
   ],
   "content_sha256": "ea5e4cb2a2ebbc9037ffa3e04fb920a18de1d43ae829cabc589f6e374c372a60",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "api.expo.dev",
+      "expo.dev"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "deploy to EAS Hosting and manage environment secrets (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/eas-hosting/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/eas-hosting/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

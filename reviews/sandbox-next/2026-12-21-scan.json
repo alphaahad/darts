@@ -1,0 +1,67 @@
+{
+ "folder": "skills/sandbox-next",
+ "content_sha256": "a7fbcd6ad53ccee122cadf9bf1308297afbcff642a6e5ab5732031e9c9bb9a7b",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:8",
+   "SKILL.md:27",
+   "SKILL.md:31",
+   "SKILL.md:70",
+   "SKILL.md:71"
+  ],
+  "github.com": [
+   "SKILL.md:31",
+   "SKILL.md:83",
+   "references/examples.md:5",
+   "references/skill-feedback.md:27",
+   "source.json:23"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 640,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7017,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-quick-ref.md",
+   "bytes": 2331,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 540,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2707,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

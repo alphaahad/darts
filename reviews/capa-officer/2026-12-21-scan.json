@@ -1,0 +1,53 @@
+{
+ "folder": "skills/capa-officer",
+ "content_sha256": "88da436fee64c8757a411e6aacd8e683e2bf0a0984578396be8dd71b451609e2",
+ "files": 7,
+ "code_files": 2,
+ "code_lines": 1124,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16469,
+   "kind": "text"
+  },
+  {
+   "file": "references/effectiveness-verification-guide.md",
+   "bytes": 14073,
+   "kind": "text"
+  },
+  {
+   "file": "references/rca-methodologies.md",
+   "bytes": 16263,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/capa_tracker.py",
+   "bytes": 21624,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/root_cause_analyzer.py",
+   "bytes": 18298,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "folder": "skills/cpo-advisor",
+ "content_sha256": "cfea02c8490b89a143e059a23797e0043cd00814db96ee85e27621b3f084e594",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1178,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 182,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9067,
+   "kind": "text"
+  },
+  {
+   "file": "references/pmf_playbook.md",
+   "bytes": 12184,
+   "kind": "text"
+  },
+  {
+   "file": "references/product_org_design.md",
+   "bytes": 15432,
+   "kind": "text"
+  },
+  {
+   "file": "references/product_strategy.md",
+   "bytes": 17320,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/pmf_scorer.py",
+   "bytes": 25187,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/portfolio_analyzer.py",
+   "bytes": 22133,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1939,
+   "kind": "text"
+  }
+ ]
+}

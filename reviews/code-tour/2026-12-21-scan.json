@@ -1,0 +1,39 @@
+{
+ "folder": "skills/code-tour",
+ "content_sha256": "fb9c6c735074f1fe36c698a4dac020927da4911d26d8d8c538e5ffd04b845095",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "aka.ms": [
+   "SKILL.md:58"
+  ],
+  "github.com": [
+   "SKILL.md:8",
+   "SKILL.md:139",
+   "SKILL.md:140",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6359,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1914,
+   "kind": "text"
+  }
+ ]
+}

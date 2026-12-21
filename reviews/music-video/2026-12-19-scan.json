@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\music-video",
+ "content_sha256": "da6d9170d3a08318519339e26147b31177beec2562aea0f30464bdcd587e5933",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "creativecommons.org": [
+   "LICENSE:116"
+  ],
+  "suno.com": [
+   "SKILL.md:217"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 6556,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19626,
+   "kind": "text"
+  }
+ ]
+}

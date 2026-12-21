@@ -1,0 +1,68 @@
+{
+ "folder": "skills/paid-ads",
+ "content_sha256": "a29229af11d3bdd8e100b30e51fdfd1b8b69aa9866435dcbb916a106095fba9d",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 575,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13505,
+   "kind": "text"
+  },
+  {
+   "file": "references/ad-copy-templates.md",
+   "bytes": 4646,
+   "kind": "text"
+  },
+  {
+   "file": "references/audience-targeting.md",
+   "bytes": 5950,
+   "kind": "text"
+  },
+  {
+   "file": "references/copy-frameworks.md",
+   "bytes": 3860,
+   "kind": "text"
+  },
+  {
+   "file": "references/platform-setup-checklists.md",
+   "bytes": 7212,
+   "kind": "text"
+  },
+  {
+   "file": "references/scoring-system.md",
+   "bytes": 3997,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ad_health_scorer.py",
+   "bytes": 11897,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/roas_calculator.py",
+   "bytes": 11312,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1901,
+   "kind": "text"
+  }
+ ]
+}

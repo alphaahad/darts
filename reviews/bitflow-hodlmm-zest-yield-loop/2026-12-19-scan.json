@@ -1,0 +1,58 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\bitflow-hodlmm-zest-yield-loop",
+ "content_sha256": "9f4d9b9405e2482430d9d68032f2cad115521b87d48dfa28348f446b5444f42e",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 1231,
+ "suggested_min_class": "C",
+ "domains": {
+  "aibtc.com": [
+   "bitflow-hodlmm-zest-yield-loop.ts:139",
+   "bitflow-hodlmm-zest-yield-loop.ts:145"
+  ],
+  "api.mainnet.hiro.so": [
+   "bitflow-hodlmm-zest-yield-loop.ts:110"
+  ],
+  "bff.bitflowapis.finance": [
+   "bitflow-hodlmm-zest-yield-loop.ts:111"
+  ],
+  "github.com": [
+   "SKILL.md:124",
+   "bitflow-hodlmm-zest-yield-loop.ts:127",
+   "bitflow-hodlmm-zest-yield-loop.ts:133"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "package.json",
+   "line": 4,
+   "detail": "npx runs a package from the registry: \"description\": \"Dependencies for the bitflow-hodlmm-zest-yield-loop skill when its folder is installed on its own (npx ski",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "AGENT.md",
+   "bytes": 2765,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7292,
+   "kind": "text"
+  },
+  {
+   "file": "bitflow-hodlmm-zest-yield-loop.ts",
+   "bytes": 54192,
+   "kind": "code"
+  },
+  {
+   "file": "package.json",
+   "bytes": 332,
+   "kind": "text"
+  }
+ ]
+}

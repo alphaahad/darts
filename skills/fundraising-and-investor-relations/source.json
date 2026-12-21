@@ -1,0 +1,70 @@
+{
+  "id": "fundraising-and-investor-relations",
+  "name": "Fundraising and Investor Relations",
+  "description": "Plans a capital raise and the investor relationship after it: sizing the raise from milestones, what liquidation preference, anti-dilution, board control and option-pool terms really cost, running a competitive process, diligence-ready data rooms, and investor and board reporting that surfaces bad news early.",
+  "categories": {
+    "primary": "business/founder",
+    "also": [
+      "finance/fpa"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/cbrock84/headcount",
+    "path": "plugins/executive/skills/fundraising-and-investor-relations",
+    "commit": "c2566d47fdf7392ca24cc7fb4aee4a7197a0d0e8",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Chris Brock",
+      "url": "https://github.com/cbrock84",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Chris Brock",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3c4d5e0dc4b2fed0a47307df90d6e7dab71af02ee028596c912b5e092733a0e0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fundraising-and-investor-relations/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fundraising-and-investor-relations/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

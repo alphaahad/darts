@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\paper-write",
+ "content_sha256": "27e30748566f219a3dce1e316b2a231b5ffc32b7af8c8085a6dbfb8b7f59fb63",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dblp.org": [
+   "SKILL.md:252",
+   "SKILL.md:255"
+  ],
+  "doi.org": [
+   "SKILL.md:261"
+  ],
+  "github.com": [
+   "SKILL.md:481",
+   "SKILL.md:488",
+   "SKILL.md:496",
+   "SKILL.md:496",
+   "SKILL.md:496"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 27669,
+   "kind": "text"
+  }
+ ]
+}

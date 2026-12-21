@@ -1,0 +1,132 @@
+{
+ "folder": "skills/a11y-audit",
+ "content_sha256": "0c75939fc6f1b433b875b617faf4faabbdd9a2740399406719d46e2b2f55768e",
+ "files": 18,
+ "code_files": 3,
+ "code_lines": 1239,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:210",
+   "SKILL.md:211",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.w3.org": [
+   "SKILL.md:208",
+   "SKILL.md:209",
+   "scripts/contrast_checker.py:113"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/ci-cd-integration.md",
+   "line": 111,
+   "detail": "persistence location: # .git/hooks/pre-commit",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/framework-a11y-patterns.md",
+   "line": 264,
+   "detail": "HTML comment addressed to the reader/agent: Heading levels don't skip (h1 → h2 → h3, never h1 → h3)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9907,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample-component.tsx",
+   "bytes": 1314,
+   "kind": "code"
+  },
+  {
+   "file": "expected_outputs/sample-contrast-output.txt",
+   "bytes": 852,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample-scan-output.json",
+   "bytes": 932,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample-scan-report.md",
+   "bytes": 2276,
+   "kind": "text"
+  },
+  {
+   "file": "references/aria-patterns.md",
+   "bytes": 6257,
+   "kind": "text"
+  },
+  {
+   "file": "references/audit-report-template.md",
+   "bytes": 1326,
+   "kind": "text"
+  },
+  {
+   "file": "references/ci-cd-integration.md",
+   "bytes": 3473,
+   "kind": "text"
+  },
+  {
+   "file": "references/color-contrast-guide.md",
+   "bytes": 2604,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples-by-framework.md",
+   "bytes": 8471,
+   "kind": "text"
+  },
+  {
+   "file": "references/framework-a11y-patterns.md",
+   "bytes": 15077,
+   "kind": "text"
+  },
+  {
+   "file": "references/testing-checklist.md",
+   "bytes": 1831,
+   "kind": "text"
+  },
+  {
+   "file": "references/wcag-22-new-criteria.md",
+   "bytes": 2280,
+   "kind": "text"
+  },
+  {
+   "file": "references/wcag-quick-ref.md",
+   "bytes": 6641,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/a11y_scanner.py",
+   "bytes": 30334,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/contrast_checker.py",
+   "bytes": 17085,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1977,
+   "kind": "text"
+  }
+ ]
+}

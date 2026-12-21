@@ -1,0 +1,81 @@
+{
+ "folder": "skills/chaos-engineering",
+ "content_sha256": "73228a91c40e99052522c27123c95880caea1e8db46b1d592e68d3beb7fe323e",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 393,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "my.dashboards": [
+   "references/tooling_landscape.md:59"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10530,
+   "kind": "text"
+  },
+  {
+   "file": "assets/experiment_template.md",
+   "bytes": 2486,
+   "kind": "text"
+  },
+  {
+   "file": "assets/postmortem_template.md",
+   "bytes": 1601,
+   "kind": "text"
+  },
+  {
+   "file": "references/attack_taxonomy.md",
+   "bytes": 6061,
+   "kind": "text"
+  },
+  {
+   "file": "references/chaos_principles.md",
+   "bytes": 5592,
+   "kind": "text"
+  },
+  {
+   "file": "references/experiment_design.md",
+   "bytes": 5899,
+   "kind": "text"
+  },
+  {
+   "file": "references/tooling_landscape.md",
+   "bytes": 6466,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/blast_radius_calculator.py",
+   "bytes": 5143,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/experiment_designer.py",
+   "bytes": 6612,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/experiment_postmortem.py",
+   "bytes": 5331,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2007,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "folder": "skills/autoresearch-agent",
+ "content_sha256": "41c7ae0a143da15e81139947e9439ce6eb0a92ecaeb0e85fb6df9a5ad1bf9d45",
+ "files": 8,
+ "code_files": 3,
+ "code_lines": 1056,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:16",
+   "SKILL.md:287",
+   "references/experiment-domains.md:78",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12614,
+   "kind": "text"
+  },
+  {
+   "file": "references/experiment-domains.md",
+   "bytes": 6927,
+   "kind": "text"
+  },
+  {
+   "file": "references/program-template.md",
+   "bytes": 4989,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/log_results.py",
+   "bytes": 15720,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run_experiment.py",
+   "bytes": 10101,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/setup_experiment.py",
+   "bytes": 14724,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2028,
+   "kind": "text"
+  }
+ ]
+}

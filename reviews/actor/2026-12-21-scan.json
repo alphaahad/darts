@@ -1,0 +1,48 @@
+{
+ "folder": "skills/actor",
+ "content_sha256": "dd5c38329a778d998f23334a24045b55644616381a79d846df4a3333e7949422",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14019,
+   "kind": "text"
+  },
+  {
+   "file": "references/playbook.md",
+   "bytes": 3958,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 4471,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 6348,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2071,
+   "kind": "text"
+  }
+ ]
+}

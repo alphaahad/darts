@@ -1,0 +1,75 @@
+{
+ "folder": "skills/invoice-chase",
+ "content_sha256": "2ad95c76ee9cc82b1bae97337963d2fc481b50e08132463190a3caf2ddccac9e",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:16",
+   "reference/gotchas.md:1",
+   "reference/shared-rules.md:3",
+   "reference/tone-matching.md:3"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3839,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13278,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/firm-reminder.md",
+   "bytes": 875,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/gentle-reminder.md",
+   "bytes": 829,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5694,
+   "kind": "text"
+  },
+  {
+   "file": "reference/shared-rules.md",
+   "bytes": 5383,
+   "kind": "text"
+  },
+  {
+   "file": "reference/tone-matching.md",
+   "bytes": 2168,
+   "kind": "text"
+  },
+  {
+   "file": "reference/v2_sources.md",
+   "bytes": 6187,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2442,
+   "kind": "text"
+  }
+ ]
+}

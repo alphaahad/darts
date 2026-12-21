@@ -1,0 +1,52 @@
+{
+ "folder": "skills/co-marketing",
+ "content_sha256": "28405f75d48cd12c6732e77fba671755f534fe90e95d6fe329dde5fda40d2ff5",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.apple.com": [
+   "references/partnership-types.md:86"
+  ],
+  "github.com": [
+   "SKILL.md:295",
+   "SKILL.md:299",
+   "SKILL.md:300",
+   "SKILL.md:301",
+   "source.json:23"
+  ],
+  "www.hubspot.com": [
+   "references/partnership-types.md:87"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11935,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 8934,
+   "kind": "text"
+  },
+  {
+   "file": "references/partnership-types.md",
+   "bytes": 8111,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2085,
+   "kind": "text"
+  }
+ ]
+}

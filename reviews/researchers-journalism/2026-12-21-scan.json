@@ -1,0 +1,90 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\researchers-journalism",
+ "content_sha256": "977d0e1c55c823faf61568c876d9a4a4dfb46fb23653b7f23bb4d252d89ea434",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "apnews.com": [
+   "SKILL.md:112"
+  ],
+  "archive.today": [
+   "SOURCE_EXTRACTION.md:114"
+  ],
+  "arstechnica.com": [
+   "SKILL.md:118"
+  ],
+  "creativecommons.org": [
+   "LICENSE:116"
+  ],
+  "darknetdiaries.com": [
+   "SKILL.md:127"
+  ],
+  "theintercept.com": [
+   "SKILL.md:91"
+  ],
+  "thisiscriminal.com": [
+   "SKILL.md:125"
+  ],
+  "web.archive.org": [
+   "SOURCE_EXTRACTION.md:113"
+  ],
+  "www.afp.com": [
+   "SKILL.md:114"
+  ],
+  "www.bellingcat.com": [
+   "SKILL.md:95"
+  ],
+  "www.ft.com": [
+   "SKILL.md:108"
+  ],
+  "www.icij.org": [
+   "SKILL.md:99"
+  ],
+  "www.nytimes.com": [
+   "SKILL.md:105"
+  ],
+  "www.propublica.org": [
+   "SKILL.md:83"
+  ],
+  "www.reuters.com": [
+   "SKILL.md:87",
+   "SKILL.md:113"
+  ],
+  "www.theverge.com": [
+   "SKILL.md:120"
+  ],
+  "www.vice.com": [
+   "SKILL.md:121"
+  ],
+  "www.washingtonpost.com": [
+   "SKILL.md:107"
+  ],
+  "www.wired.com": [
+   "SKILL.md:119"
+  ],
+  "www.wsj.com": [
+   "SKILL.md:106"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 6556,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9124,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCE_EXTRACTION.md",
+   "bytes": 4420,
+   "kind": "text"
+  }
+ ]
+}

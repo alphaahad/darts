@@ -1,0 +1,38 @@
+{
+ "folder": "skills/marketing-ideas",
+ "content_sha256": "1332db21d5bdb35d8d0cd15563106d569c5f5dfdf6cb089e16568bad1aa74582",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7956,
+   "kind": "text"
+  },
+  {
+   "file": "references/ideas-by-category.md",
+   "bytes": 15029,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1870,
+   "kind": "text"
+  }
+ ]
+}

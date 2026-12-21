@@ -1,0 +1,136 @@
+{
+ "folder": "skills/epic-design",
+ "content_sha256": "56b8350edc0b7334724fefb0f8618a26d849ed76fc0eda6016c7c18dc1cbabac",
+ "files": 14,
+ "code_files": 2,
+ "code_lines": 434,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "SKILL.md:317",
+   "references/inter-section-effects.md:382",
+   "references/motion-system.md:24",
+   "references/motion-system.md:26",
+   "references/motion-system.md:28"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "package install (check pinning): > **Optional runtime dependency:** `pip install Pillow` — required for image analysis, not for `--help`.",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 205,
+   "detail": "HTML comment addressed to the reader/agent: DEPTH LAYERS — always 3+ layers minimum",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/accessibility.md",
+   "line": 212,
+   "detail": "HTML comment addressed to the reader/agent: Always first element in body",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/motion-system.md",
+   "line": 519,
+   "detail": "HTML comment addressed to the reader/agent: Wrapper and product must be separate elements",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/inspect-assets.py",
+   "line": 28,
+   "detail": "package install (check pinning): print(\"Error: Pillow not installed. Install with: pip install Pillow\")  # noqa: SEC-AUDITOR (install hint shown to the user; th",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16188,
+   "kind": "text"
+  },
+  {
+   "file": "references/accessibility.md",
+   "bytes": 11604,
+   "kind": "text"
+  },
+  {
+   "file": "references/asset-pipeline.md",
+   "bytes": 4762,
+   "kind": "text"
+  },
+  {
+   "file": "references/depth-system.md",
+   "bytes": 11830,
+   "kind": "text"
+  },
+  {
+   "file": "references/directional-reveals.md",
+   "bytes": 13305,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 12197,
+   "kind": "text"
+  },
+  {
+   "file": "references/inter-section-effects.md",
+   "bytes": 14288,
+   "kind": "text"
+  },
+  {
+   "file": "references/motion-system.md",
+   "bytes": 14793,
+   "kind": "text"
+  },
+  {
+   "file": "references/performance.md",
+   "bytes": 7593,
+   "kind": "text"
+  },
+  {
+   "file": "references/text-animations.md",
+   "bytes": 18532,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/inspect-assets.py",
+   "bytes": 9637,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate-layers.js",
+   "bytes": 5444,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1982,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "folder": "skills/latchbio-integration",
+ "content_sha256": "ac13bfc056c68c0c46142a61918dc6dc0e728d6ce84a746c64f7b530fe09c99a",
+ "files": 14,
+ "code_files": 1,
+ "code_lines": 292,
+ "suggested_min_class": "C",
+ "domains": {
+  "console.latch.bio": [
+   "SKILL.md:239",
+   "references/verified-workflows.md:162"
+  ],
+  "example.org": [
+   "references/ui-and-automation.md:27"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:237",
+   "SKILL.md:238",
+   "references/data-management.md:265"
+  ],
+  "mcp.latch.bio": [
+   "references/latch-mcp.md:6",
+   "references/latch-mcp.md:33",
+   "references/latch-mcp.md:45",
+   "references/latch-mcp.md:53"
+  ],
+  "pypi.org": [
+   "SKILL.md:236"
+  ],
+  "wiki.latch.bio": [
+   "SKILL.md:233",
+   "SKILL.md:234",
+   "SKILL.md:235",
+   "references/data-management.md:260",
+   "references/data-management.md:261"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 74,
+   "detail": "package install (check pinning): uv pip install \"latch==2.77.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/nextflow-snakemake.md",
+   "line": 19,
+   "detail": "package install (check pinning): uv pip install \"latch==2.77.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/nextflow-snakemake.md",
+   "line": 147,
+   "detail": "package install (check pinning): uv pip install \"latch[snakemake]==2.77.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/nextflow-snakemake.md",
+   "line": 183,
+   "detail": "package install (check pinning): uv pip install \"latch==2.62.1a2\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/registry.md",
+   "line": 92,
+   "detail": "package install (check pinning): uv pip install \"latch[pandas]==2.77.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 941,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9935,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-management.md",
+   "bytes": 8266,
+   "kind": "text"
+  },
+  {
+   "file": "references/latch-mcp.md",
+   "bytes": 4866,
+   "kind": "text"
+  },
+  {
+   "file": "references/nextflow-snakemake.md",
+   "bytes": 8822,
+   "kind": "text"
+  },
+  {
+   "file": "references/operations-and-debugging.md",
+   "bytes": 10793,
+   "kind": "text"
+  },
+  {
+   "file": "references/registry.md",
+   "bytes": 7946,
+   "kind": "text"
+  },
+  {
+   "file": "references/resource-configuration.md",
+   "bytes": 8187,
+   "kind": "text"
+  },
+  {
+   "file": "references/ui-and-automation.md",
+   "bytes": 10286,
+   "kind": "text"
+  },
+  {
+   "file": "references/verified-workflows.md",
+   "bytes": 6857,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow-creation.md",
+   "bytes": 9541,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/inspect_latch_sdk.py",
+   "bytes": 9500,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2399,
+   "kind": "text"
+  }
+ ]
+}

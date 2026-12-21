@@ -1,0 +1,54 @@
+{
+ "folder": "skills/team-communications",
+ "content_sha256": "8ffe72a521386c27164cfa131c8c2da712c2d5a4edfe0a6bba73c4497babffcf",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:8",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4014,
+   "kind": "text"
+  },
+  {
+   "file": "references/3p-updates.md",
+   "bytes": 3320,
+   "kind": "text"
+  },
+  {
+   "file": "references/company-newsletter.md",
+   "bytes": 3360,
+   "kind": "text"
+  },
+  {
+   "file": "references/faq-answers.md",
+   "bytes": 2395,
+   "kind": "text"
+  },
+  {
+   "file": "references/general-comms.md",
+   "bytes": 617,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1932,
+   "kind": "text"
+  }
+ ]
+}

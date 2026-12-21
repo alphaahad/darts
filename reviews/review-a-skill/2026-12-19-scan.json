@@ -1,0 +1,106 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\review-a-skill",
+ "content_sha256": "68572c7142c8dc7398fd8e29f21ab7c33f55cbc312b37790d4c20fe0098d7555",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-19 | `SKILL.md` | Pinned every `npx ai-agent-skills` command to `ai-agent-skills@4.3.2` | SAFETY.md R11: no unpi",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 10,
+   "detail": "npx runs a package from the registry: > **Modified by Darts, 2026-12-19:** pinned every `npx ai-agent-skills` command to `ai-agent-skills@4.3.2` (SAFETY.md R11:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 preview <skill-name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 info <skill-name> --format json --fields name,description,tags,collections,dependencies",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 validate <skill-name>",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 curate <skill-name> --notes \"Reviewed: solid patterns\" --verify --dry-run",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 49,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 curate <skill-name> --notes \"Reviewed: solid patterns\" --verify",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 curate <skill-name> --remove --dry-run",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 56,
+   "detail": "npx runs a package from the registry: npx ai-agent-skills@4.3.2 curate <skill-name> --remove --yes",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 657,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2710,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\okx-verifiable-dex-token",
+ "content_sha256": "6c67e9a0df4ab1c727859e1644621213d106ea867daaef047ded88fd752051fa",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "web3.okx.com": [
+   "SKILL.md:52",
+   "SKILL.md:95",
+   "SKILL.md:132"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1542,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6859,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 371,
+   "kind": "text"
+  }
+ ]
+}

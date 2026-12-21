@@ -36,10 +36,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "00636fa4160e6819d70606fe4a7b001fec6c2f185515fb61098c56864bedc79f",
+  "content_sha256": "7550e00cb4613c93dcc26bddcd1c9dfabfce85eb7d95ffc4701e1f71a1afcb49",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -48,7 +48,10 @@
         "working-folder",
         "the repository's primary checkout (git metadata, and .env files copied into a worktree on request)"
       ],
-      "write": "working-folder"
+      "write": [
+        "working-folder",
+        "sibling git worktree folders created for parallel tasks"
+      ]
     },
     "network": [],
     "credentials": [],

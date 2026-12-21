@@ -1,0 +1,42 @@
+{
+ "folder": "skills/hub-init",
+ "content_sha256": "e76d03c6a6a5347e24f563734dfe852ff5b6551ae8ec10d7f7d0174ad3b21e75",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 17,
+   "detail": "dynamic eval/exec: /hub-init --task \"Refactor auth\" --agents 2                  # No eval (LLM judge mode)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2855,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1790,
+   "kind": "text"
+  }
+ ]
+}

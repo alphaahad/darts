@@ -1,7 +1,7 @@
 {
   "id": "working-with-dbt-mesh",
   "name": "Working With Dbt Mesh",
-  "description": "Use when changing a dbt model in a way that could break its consumers \u2014 renaming, removing, or retyping a column, or changing a model that downstream models, exposures, dashboards, or BI tools depend on \u2014 to judge...",
+  "description": "Use when changing a dbt model in a way that could break its consumers — renaming, removing, or retyping a column, or changing a model that downstream models, exposures, dashboards, or BI tools depend on — to judge...",
   "categories": {
     "primary": "engineering/data-eng",
     "also": [
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/working-with-dbt-mesh/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/working-with-dbt-mesh/2026-12-14-checklist.md",
     "approved": "2026-12-14",

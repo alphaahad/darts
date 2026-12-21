@@ -1,0 +1,311 @@
+{
+ "folder": "skills/nextflow-development",
+ "content_sha256": "f9976196bf18cffde47352537937530f7c4edbda90a860b029947dbb007d9560",
+ "files": 24,
+ "code_files": 10,
+ "code_lines": 4076,
+ "suggested_min_class": "C",
+ "domains": {
+  "docker.com": [
+   "references/installation.md:32"
+  ],
+  "docs.aws.amazon.com": [
+   "scripts/manage_genomes.py:298"
+  ],
+  "docs.docker.com": [
+   "SKILL.md:69",
+   "references/installation.md:29",
+   "references/installation.md:84",
+   "scripts/check_environment.py:55"
+  ],
+  "eutils.ncbi.nlm.nih.gov": [
+   "scripts/utils/ncbi_utils.py:58",
+   "scripts/utils/ncbi_utils.py:100",
+   "scripts/utils/ncbi_utils.py:117",
+   "scripts/utils/ncbi_utils.py:157",
+   "scripts/utils/ncbi_utils.py:173"
+  ],
+  "ftp.ncbi.nlm.nih.gov": [
+   "scripts/utils/ncbi_utils.py:59"
+  ],
+  "get.nextflow.io": [
+   "CHANGES.md:11"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:19",
+   "SKILL.md:6",
+   "SKILL.md:286",
+   "SKILL.md:292"
+  ],
+  "hub.docker.com": [
+   "scripts/check_environment.py:320"
+  ],
+  "nf-co.re": [
+   "SKILL.md:290",
+   "references/pipelines/atacseq.md:5",
+   "references/pipelines/atacseq.md:136",
+   "references/pipelines/atacseq.md:137",
+   "references/pipelines/atacseq.md:138"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:3",
+   "LICENSE.txt:195"
+  ],
+  "www.ebi.ac.uk": [
+   "scripts/utils/ncbi_utils.py:60",
+   "scripts/utils/ncbi_utils.py:315"
+  ],
+  "www.nextflow.io": [
+   "SKILL.md:77",
+   "SKILL.md:291",
+   "references/installation.md:15",
+   "scripts/check_environment.py:121"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "download piped to shell: | 2026-12-13 | `SKILL.md`, `references/installation.md`, `scripts/check_environment.py` | Replaced `curl -s https://get.nextflow.io \\| ",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "privilege elevation: | 2026-12-13 | `SKILL.md`, `references/installation.md`, `scripts/check_environment.py` | Replaced `curl -s https://get.nextflow.io \\| bash",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-13 | `references/installation.md`, `scripts/manage_genomes.py` | Replaced unpinned `pip install awscli` / `pip instal",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 6,
+   "detail": "privilege elevation: > Modified by Skilling, 2026-12-13: replaced curl-to-bash and sudo commands with user-run prerequisites. Original: https://github.com/anthr",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/geo-sra-acquisition.md",
+   "line": 415,
+   "detail": "package install (check pinning): pip install requests pyyaml",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 1,
+   "detail": "package install (check pinning): > Modified by Skilling, 2026-12-13: replaced curl-to-bash, sudo, and unpinned pip install with user-run prerequisites. Original",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 1,
+   "detail": "privilege elevation: > Modified by Skilling, 2026-12-13: replaced curl-to-bash, sudo, and unpinned pip install with user-run prerequisites. Original: https://gi",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 52,
+   "detail": "persistence location: echo 'export NXF_SINGULARITY_CACHEDIR=\"$HOME/.singularity/cache\"' >> ~/.bashrc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 59,
+   "detail": "package install (check pinning): pip install nf-core==2.14.1",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 88,
+   "detail": "persistence location: echo 'export PATH=\"$HOME/bin:$PATH\"' >> ~/.bashrc",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/installation.md",
+   "line": 89,
+   "detail": "persistence location: source ~/.bashrc",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 61,
+   "detail": "recursive delete: rm -rf work/ .nextflow*",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "scripts/check_environment.py",
+   "line": 2,
+   "detail": "privilege elevation: # Modified by Skilling, 2026-12-13: replaced curl-to-bash and sudo fix messages with user-run prerequisites. Original: https://github.com/a",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/manage_genomes.py",
+   "line": 2,
+   "detail": "package install (check pinning): # Modified by Skilling, 2026-12-13: replaced unpinned pip install awscli message with user-run prerequisite guidance. Original:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/manage_genomes.py",
+   "line": 299,
+   "detail": "package install (check pinning): print(\"or install a pinned version in a virtual environment (e.g. pip install awscli==1.36.40).\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1451,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 10254,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9489,
+   "kind": "text"
+  },
+  {
+   "file": "references/geo-sra-acquisition.md",
+   "bytes": 14122,
+   "kind": "text"
+  },
+  {
+   "file": "references/installation.md",
+   "bytes": 2731,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/atacseq.md",
+   "bytes": 4181,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/rnaseq.md",
+   "bytes": 3614,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipelines/sarek.md",
+   "bytes": 4018,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 3368,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/check_environment.py",
+   "bytes": 14720,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config/genomes.yaml",
+   "bytes": 3520,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/config/pipelines/atacseq.yaml",
+   "bytes": 5158,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/config/pipelines/rnaseq.yaml",
+   "bytes": 4173,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/config/pipelines/sarek.yaml",
+   "bytes": 6278,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/detect_data_type.py",
+   "bytes": 9953,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_samplesheet.py",
+   "bytes": 15440,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/manage_genomes.py",
+   "bytes": 17185,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sra_geo_fetch.py",
+   "bytes": 24982,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utils/__init__.py",
+   "bytes": 1788,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utils/file_discovery.py",
+   "bytes": 5169,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utils/ncbi_utils.py",
+   "bytes": 28700,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utils/sample_inference.py",
+   "bytes": 7848,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utils/validators.py",
+   "bytes": 8419,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2435,
+   "kind": "text"
+  }
+ ]
+}

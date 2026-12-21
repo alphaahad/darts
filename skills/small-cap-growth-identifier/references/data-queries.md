@@ -2,6 +2,8 @@
 
 > Modified by Darts, 2026-12-19: removed the external toolkit install/run instructions; kept the data specification. Original: https://github.com/yuping322/finskills/tree/dcce68f4bfae8f8f41af61383b7ea0fb2d63a2a5/China-market/small-cap-growth-identifier
 
+*Modified by Darts, 2026-12-21: removed the line telling the agent to accept a data-source token (e.g. Xueqiu/雪球) from the user.*
+
 本技能不附带数据脚本，也不会安装或运行外部仓库的工具包。请向用户索取下面的数据，或让用户粘贴导出的数据文件（CSV / JSON / Excel 均可）。
 
 ## 本技能使用的数据（views / tools）
@@ -23,4 +25,3 @@
 ## 可选
 
 - 若用户提供缓存目录或导出文件，直接读取其中的 CSV / JSON。
-- 若某些数据源需要 token（例如雪球），请让用户在会话中自行提供，不要写入磁盘。

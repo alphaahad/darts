@@ -1,0 +1,42 @@
+{
+ "folder": "skills/trl-training",
+ "content_sha256": "0b64da9e970331804f9a61c9a5c73fc728a15ef8c096e4d0a6c7185e5bc4690f",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "huggingface.co": [
+   "SKILL.md:7",
+   "SKILL.md:23",
+   "SKILL.md:41"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4400,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1962,
+   "kind": "text"
+  }
+ ]
+}

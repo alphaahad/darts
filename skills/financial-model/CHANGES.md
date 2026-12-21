@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Added a "Professional Boundary" section: the output is not financial, investment, tax or accounting advice and a qualified professional should review it before it is used | SAFETY.md R23: regulated finance market needs boundary wording | Not yet |
+| 2026-12-21 | `SKILL.md` | Deleted the "Part of the claude-skills collection" footer. | Promotional content (SAFETY.md) | not yet |

@@ -42,7 +42,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "1a80edc9cde7dab074a99c056f48d0bc220cf449c83e830fc6cb829f527d3dd4",
+  "content_sha256": "3026484891b3f4780bedc4f8d16ce69eccb7dc002e37154b5aedf943efa7bfc9",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -58,13 +58,13 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/childhood/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/childhood/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

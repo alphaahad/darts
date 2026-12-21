@@ -1,0 +1,50 @@
+{
+ "folder": "skills/brief-to-prototypes",
+ "content_sha256": "5c051a1f7801edb3ec2bf85a4d09531357f403a2866b0f11372c530801aa4a34",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "SKILL.md:133"
+  ],
+  "fonts.googleapis.com": [
+   "SKILL.md:193",
+   "SKILL.md:195"
+  ],
+  "fonts.gstatic.com": [
+   "SKILL.md:194"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 955,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13318,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2086,
+   "kind": "text"
+  }
+ ]
+}

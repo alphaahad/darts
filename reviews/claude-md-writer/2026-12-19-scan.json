@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\claude-md-writer",
+ "content_sha256": "fb7c79c098019d2f88db35a689d5af1678171cf6d3503942f32cd6f744d4d2f4",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: Use to create or clean up the CLAUDE.md (or AGENTS.md) file that tells a coding agent how to work in a repo \u2014 commands, conven",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 7,
+   "detail": "agent configuration: # CLAUDE.md Writer",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": ".env file: npm run dev          # port 3000, needs .env.local",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 77,
+   "detail": "agent configuration: Nested files work: a `CLAUDE.md` inside a package or app directory applies to work in that subtree. Use one when a monorepo's packages genu",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4022,
+   "kind": "text"
+  }
+ ]
+}

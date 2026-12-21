@@ -1,0 +1,71 @@
+{
+  "id": "cold-outreach-sequence",
+  "name": "Cold Outreach Sequence",
+  "description": "Builds personalised cold outreach for LinkedIn and email: researches each prospect for a real signal, assigns a personalisation tier, drafts a connection request, first message, two follow-ups and a break-up message, self-critiques the sequence and keeps a pipeline tracking table. Drafts only; the user sends.",
+  "categories": {
+    "primary": "sales/sdr",
+    "also": [
+      "marketing/email-crm"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "cold-outreach-sequence",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "36bd9eefee8e63db8daee7250b0761c66515d54768060e8e3c40194a57434b59",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/cold-outreach-sequence/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/cold-outreach-sequence/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

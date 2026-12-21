@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\create-skill",
+ "content_sha256": "3d95c9f1b2772191ce937a3411103acb06884fbd4854e305987358d2ca518708",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fsf.org": [
+   "LICENSE:4"
+  ],
+  "www.gnu.org": [
+   "LICENSE:646",
+   "LICENSE:661"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 34523,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3296,
+   "kind": "text"
+  }
+ ]
+}

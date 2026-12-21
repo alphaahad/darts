@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\paper-slides",
+ "content_sha256": "e44027319be72c06807a0f0481040333beb065bc456d93650874e690d75a5730",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 450,
+   "detail": "package install (check pinning): python3 -c \"import pptx\" 2>/dev/null || pip install python-pptx",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 471,
+   "detail": "package install (check pinning): > \u26a0\ufe0f If `python-pptx` is not installed, skip with a note: \"Install `pip install python-pptx` to enable PowerPoint export.\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23606,
+   "kind": "text"
+  }
+ ]
+}

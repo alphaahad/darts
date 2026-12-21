@@ -1,0 +1,174 @@
+{
+ "folder": "skills/env-secrets-manager",
+ "content_sha256": "63611cb26576c004753b17cdafd5572b774a8e7b96caa88fa6b742b5b6432538",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 145,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.service.com": [
+   "references/validation-detection-rotation.md:353"
+  ],
+  "github.com": [
+   "SKILL.md:209",
+   "references/validation-detection-rotation.md:256",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": ".env file: description: \"Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo against leaked ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": ".env file: - `.env` and `.env.example` lifecycle guidance",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 54,
+   "detail": ".env file: 4. Update `.env.example` and `.gitignore` as needed.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 68,
+   "detail": ".env file: - Committing real values in `.env.example`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 84,
+   "detail": ".env file: Production applications should never read secrets from `.env` files or environment variables baked into container images. Use a dedicated secret stor",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secret-patterns.md",
+   "line": 38,
+   "detail": ".env file: - Commit only `.env.example`, never `.env`.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/validation-detection-rotation.md",
+   "line": 79,
+   "detail": ".env file: echo \"Copy .env.example to .env and fill in missing values.\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/validation-detection-rotation.md",
+   "line": 135,
+   "detail": ".env file: grep -E \"$pattern\" | grep -v \".env.example\" | grep -v \"test\\|mock\\|fixture\\|fake\" || true)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/validation-detection-rotation.md",
+   "line": 229,
+   "detail": "persistence location: HOOK_PATH=\".git/hooks/pre-commit\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/validation-detection-rotation.md",
+   "line": 290,
+   "detail": ".env file: git log --all -p --no-color -- \"*.env\" \"*.json\" \"*.yaml\" \"*.ts\" \"*.py\" | \\",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/validation-detection-rotation.md",
+   "line": 336,
+   "detail": ".env file: git filter-repo --path-glob \"*.env\" --invert-paths",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/validation-detection-rotation.md",
+   "line": 342,
+   "detail": "destructive operation: git push origin --force --all",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/env_auditor.py",
+   "line": 26,
+   "detail": ".env file: \".env\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/env_auditor.py",
+   "line": 62,
+   "detail": ".env file: if path.name.startswith(\".env\"):",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "source.json",
+   "line": 4,
+   "detail": ".env file: \"description\": \"Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo against leake",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10896,
+   "kind": "text"
+  },
+  {
+   "file": "references/secret-patterns.md",
+   "bytes": 1181,
+   "kind": "text"
+  },
+  {
+   "file": "references/validation-detection-rotation.md",
+   "bytes": 9815,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/env_auditor.py",
+   "bytes": 4627,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2000,
+   "kind": "text"
+  }
+ ]
+}

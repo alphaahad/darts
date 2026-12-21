@@ -1,0 +1,71 @@
+{
+  "id": "understand-customers",
+  "name": "Understand Customers",
+  "description": "Builds a buyer-psychology brief before any copy is written: who the ideal customer really is, their pains and inner monologue, what they tried before, their 'magic wand' outcome, and the words they use, then brainstorms copy angles from it.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "marketing/product-marketing"
+    ],
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/illyism/seo-skills",
+    "path": "copywriting/understand-customers",
+    "commit": "2a9cbc690e88c286841500484602b854fc593de1",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Ilias Ism",
+      "url": "https://github.com/illyism",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Ilias Ism",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d6a15ae277ad8c0f374c2cb567bfc81ee69bab25572a05c09ee534c0e7941129",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/understand-customers/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/understand-customers/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "folder": "skills/create-formal-verification-skill",
+ "content_sha256": "ba4fda66f62fffbf5eeae93aec090d77c252d0016b636c496b1c4f50f2fca00c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5713,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 124,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2172,
+   "kind": "text"
+  }
+ ]
+}

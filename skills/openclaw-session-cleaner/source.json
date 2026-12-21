@@ -43,7 +43,7 @@
     "non-commercial",
     "copyleft"
   ],
-  "content_sha256": "9b92c4be709da1f1493b98ca8e057be974844952e123e970b01fd342b60d77ce",
+  "content_sha256": "8e36a8c9c964375b95348908c739cccc904669145417d21c843ffbb09542857f",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -66,13 +66,13 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/openclaw-session-cleaner/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/openclaw-session-cleaner/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

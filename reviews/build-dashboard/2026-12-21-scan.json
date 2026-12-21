@@ -1,0 +1,41 @@
+{
+ "folder": "skills/build-dashboard",
+ "content_sha256": "b40797445cb5b690b96e67326b8fe1ad20739c768f53027a1a809ca9b57f85ca",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "SKILL.md:140",
+   "SKILL.md:141"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 26926,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2026,
+   "kind": "text"
+  }
+ ]
+}

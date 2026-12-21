@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\cozy-wholesome-mood",
+ "content_sha256": "ca8f92872c3194c53174fb3c223be1aaafde1f724c7c52ea6f0984b866af78d0",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:6"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 652,
+   "kind": "text"
+  },
+  {
+   "file": "references/cozy-palette.md",
+   "bytes": 104,
+   "kind": "text"
+  }
+ ]
+}

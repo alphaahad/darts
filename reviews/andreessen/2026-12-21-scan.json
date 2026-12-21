@@ -1,0 +1,102 @@
+{
+ "folder": "skills/andreessen",
+ "content_sha256": "8a44b60929cda80287122a4cd562c238c645e7ec4e68e649fe12316e979e7037",
+ "files": 17,
+ "code_files": 3,
+ "code_lines": 647,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 492,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 2690,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11418,
+   "kind": "text"
+  },
+  {
+   "file": "assets/blank_3x5_card.md",
+   "bytes": 960,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_3x5_card.md",
+   "bytes": 1748,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_market_verdict.md",
+   "bytes": 2958,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_pmf_check.md",
+   "bytes": 1987,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forcing_question_worksheet.md",
+   "bytes": 2618,
+   "kind": "text"
+  },
+  {
+   "file": "references/market_first_canon.md",
+   "bytes": 5202,
+   "kind": "text"
+  },
+  {
+   "file": "references/operating_prompt.md",
+   "bytes": 5365,
+   "kind": "text"
+  },
+  {
+   "file": "references/personal_productivity_system.md",
+   "bytes": 5495,
+   "kind": "text"
+  },
+  {
+   "file": "references/pmf_and_build_canon.md",
+   "bytes": 5601,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/anti_todo_card.py",
+   "bytes": 9572,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/market_first_evaluator.py",
+   "bytes": 8946,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pmf_signal_scorer.py",
+   "bytes": 8628,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1819,
+   "kind": "text"
+  }
+ ]
+}

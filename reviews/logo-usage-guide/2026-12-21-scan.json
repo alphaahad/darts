@@ -1,0 +1,33 @@
+{
+ "folder": "skills/logo-usage-guide",
+ "content_sha256": "45554025d85ebe5ccf706bac1b2b39f433cd9a280adcfa42896bf4b5f7769b94",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6566,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1877,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\writing-hive-skills",
+ "content_sha256": "c3951f8d3dac9c20e270b0435d07f578ac71d3b8659bb029021a3e2d37c8e59a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "agentskills.io": [
+   "SKILL.md:7"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 83,
+   "detail": "| `allowed-tools` | Experimental. Space-separated pre-approved tools, e.g. `Bash(curl:*) Bash(jq:*) Read` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10753,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9781,
+   "kind": "text"
+  }
+ ]
+}

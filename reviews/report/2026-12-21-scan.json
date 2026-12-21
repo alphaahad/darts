@@ -1,0 +1,63 @@
+{
+ "folder": "skills/report",
+ "content_sha256": "7a2c16bd23d1f507bd458e968d25d142cf8528b7081919c42ea150d8f87c57d8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: npx playwright test --reporter=json,html,list 2>&1 | tee test-output.log",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "npx runs a package from the registry: npx playwright test --reporter=json 2> /dev/null",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 107,
+   "detail": "npx runs a package from the registry: npx playwright show-report",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 148,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3333,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1849,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "folder": "skills/runbook-generator",
+ "content_sha256": "e4ac29086a55ac382d54fa769eb7c4e1e3198ae7495280d36f78c061fdf475d8",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 140,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 193,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2047,
+   "kind": "text"
+  },
+  {
+   "file": "references/runbook-templates.md",
+   "bytes": 1119,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/runbook_generator.py",
+   "bytes": 3434,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1893,
+   "kind": "text"
+  }
+ ]
+}

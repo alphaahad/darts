@@ -1,0 +1,69 @@
+{
+ "folder": "skills/build-connector",
+ "content_sha256": "fc2b376716d8ae443459149ea3b47349f75ca9b156f037122b9068797670ddec",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "registry.modelcontextprotocol.io": [
+   "reference/discovery.md:19"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "reference/discovery.md",
+   "line": 27,
+   "detail": "agent configuration: **Primary path — the Zapier MCP is present.** This plugin declares it in `.mcp.json`, so this is normally the case:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9206,
+   "kind": "text"
+  },
+  {
+   "file": "reference/discovery.md",
+   "bytes": 7603,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 6945,
+   "kind": "text"
+  },
+  {
+   "file": "reference/paths.md",
+   "bytes": 4325,
+   "kind": "text"
+  },
+  {
+   "file": "reference/use-zapier.md",
+   "bytes": 10796,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1866,
+   "kind": "text"
+  }
+ ]
+}

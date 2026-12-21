@@ -1,0 +1,64 @@
+{
+ "folder": "skills/sred-project-organizer",
+ "content_sha256": "97772ca06908d225824642bb2827c1607703980263980a0c29a0dc2e269466ba",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/project-template.md:1",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ],
+  "www.canada.ca": [
+   "SKILL.md:133"
+  ],
+  "www.notion.so": [
+   "SKILL.md:123",
+   "references/project-template.md:73",
+   "references/project-template.md:82",
+   "references/project-template.md:95"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 955,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6694,
+   "kind": "text"
+  },
+  {
+   "file": "references/SRED.md",
+   "bytes": 2917,
+   "kind": "text"
+  },
+  {
+   "file": "references/project-template.md",
+   "bytes": 2817,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1890,
+   "kind": "text"
+  }
+ ]
+}

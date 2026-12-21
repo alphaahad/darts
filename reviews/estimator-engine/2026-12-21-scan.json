@@ -1,0 +1,41 @@
+{
+ "folder": "skills/estimator-engine",
+ "content_sha256": "73ea05815e8b9f7e0d93f3863088246c088cd9e8ead83f82a2806aae51205629",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:22",
+   "SKILL.md:12",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2299,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1055,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12102,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1903,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "folder": "skills/stripe-directory",
+ "content_sha256": "b8e0635640e394d5473c114d30c7e2be38d62d17aaeaa930488e8d467f29240e",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.stripe.com": [
+   "SKILL.md:57",
+   "SKILL.md:61"
+  ],
+  "cli.stripe.com": [
+   "CHANGES.md:11"
+  ],
+  "docs.stripe.com": [
+   "CHANGES.md:11",
+   "SKILL.md:16",
+   "SKILL.md:22",
+   "SKILL.md:124",
+   "SKILL.md:134"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:22",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "shop.example.com": [
+   "SKILL.md:53"
+  ],
+  "www.example.com": [
+   "SKILL.md:53"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "download piped to shell: | 2026-12-14 | `SKILL.md` | Replaced `curl -fsSL https://cli.stripe.com/install.sh | sh` with official docs link https://docs.stripe.co",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: - Bash(npx skills add https://docs.stripe.com *)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": "download piped to shell: > Modified by Skilling, 2026-12-14: replaced `curl | sh` install command with a link to https://docs.stripe.com/cli/install. Original: ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 789,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16365,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2291,
+   "kind": "text"
+  }
+ ]
+}

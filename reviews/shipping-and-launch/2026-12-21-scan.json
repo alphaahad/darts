@@ -1,0 +1,177 @@
+{
+ "folder": "skills/shipping-and-launch",
+ "content_sha256": "15d1d3d346a7856af5647a1e9b420778474a361cfbcfba6b14614caadd18dd23",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "app.yourdomain.com": [
+   "references/shared/security-checklist.md:124"
+  ],
+  "developer.chrome.com": [
+   "references/shared/performance-checklist.md:191"
+  ],
+  "docs.npmjs.com": [
+   "references/shared/security-checklist.md:182",
+   "references/shared/security-checklist.md:182"
+  ],
+  "genai.owasp.org": [
+   "references/shared/security-checklist.md:237"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "references/shared/accessibility-checklist.md:1",
+   "references/shared/performance-checklist.md:1",
+   "references/shared/security-checklist.md:182",
+   "source.json:24"
+  ],
+  "owasp.org": [
+   "references/shared/security-checklist.md:220"
+  ],
+  "pnpm.io": [
+   "references/shared/security-checklist.md:182",
+   "references/shared/security-checklist.md:182"
+  ],
+  "yarnpkg.com": [
+   "references/shared/security-checklist.md:182",
+   "references/shared/security-checklist.md:182"
+  ],
+  "yourdomain.com": [
+   "references/shared/security-checklist.md:124"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/shared/accessibility-checklist.md",
+   "line": 68,
+   "detail": "HTML comment addressed to the reader/agent: NEVER use div/span as buttons",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/shared/security-checklist.md",
+   "line": 33,
+   "detail": ".env file: - [ ] `.gitignore` covers: `.env`, `.env.local`, `*.pem`, `*.key`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/shared/security-checklist.md",
+   "line": 34,
+   "detail": ".env file: - [ ] `.env.example` uses placeholder values (not real secrets)",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 152,
+   "detail": "package install (check pinning): | pnpm | `pnpm install --frozen-lockfile` | `pnpm audit` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 153,
+   "detail": "package install (check pinning): | Yarn 2+ | `yarn install --immutable` | `yarn npm audit -A -R` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 154,
+   "detail": "package install (check pinning): | Yarn 1 | `yarn install --frozen-lockfile` | `yarn audit` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 172,
+   "detail": "package install (check pinning): | npm 11.18.x (verified on 11.18.0) | Unreviewed dependency scripts run with a warning by default. Enforce `strict-allow-script",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 173,
+   "detail": "package install (check pinning): | npm 12.x (verified on 12.0.1) | Unreviewed dependency scripts are skipped by default; `strict-allow-scripts=true` makes their",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 177,
+   "detail": "package install (check pinning): | Older or unknown pnpm | Bootstrap with `pnpm install --frozen-lockfile --ignore-scripts`. Keep scripts disabled unless the pi",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 180,
+   "detail": "package install (check pinning): | Yarn 1 | Bootstrap with `yarn install --ignore-scripts`; keep scripts disabled unless each required exception is reviewed und",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/shared/security-checklist.md",
+   "line": 182,
+   "detail": "package install (check pinning): Authoritative checks: [npm install-scripts](https://docs.npmjs.com/cli/v11/commands/npm-install-scripts/), [install policy](htt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 876,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11721,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/accessibility-checklist.md",
+   "bytes": 5879,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/definition-of-done.md",
+   "bytes": 3798,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/performance-checklist.md",
+   "bytes": 13768,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/security-checklist.md",
+   "bytes": 14993,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2034,
+   "kind": "text"
+  }
+ ]
+}

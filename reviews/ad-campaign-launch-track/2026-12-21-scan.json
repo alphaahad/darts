@@ -1,0 +1,50 @@
+{
+ "folder": "skills/ad-campaign-launch-track",
+ "content_sha256": "4747d3720b3fec86e5ee4dc6cca7ddd6b984171af7bd540ea8e089575c69f596",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 32,
+   "detail": "Each step produces one artifact and stops for approval or edits; later steps build on approved versions without reopening them unasked. Use only facts the marke",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9038,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 315,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2004,
+   "kind": "text"
+  }
+ ]
+}

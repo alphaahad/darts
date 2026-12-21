@@ -1,0 +1,63 @@
+{
+ "folder": "skills/cfo-advisor",
+ "content_sha256": "7cb5e5b415955b17cf926d47ae675f129d8d2cecebeba00f234261cf9898b120",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 1421,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7229,
+   "kind": "text"
+  },
+  {
+   "file": "references/cash_management.md",
+   "bytes": 13210,
+   "kind": "text"
+  },
+  {
+   "file": "references/financial_planning.md",
+   "bytes": 16769,
+   "kind": "text"
+  },
+  {
+   "file": "references/fundraising_playbook.md",
+   "bytes": 14347,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/burn_rate_calculator.py",
+   "bytes": 16354,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fundraising_model.py",
+   "bytes": 19117,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/unit_economics_analyzer.py",
+   "bytes": 21559,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1904,
+   "kind": "text"
+  }
+ ]
+}

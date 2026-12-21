@@ -1,0 +1,37 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\cos-watch",
+ "content_sha256": "8f13240a37ab202ce1ec97f6accf531c88aed8ee5dbc94f635c841f8293eb9e0",
+ "files": 4,
+ "code_files": 2,
+ "code_lines": 25,
+ "suggested_min_class": "C",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10169,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13019,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/selftest/run-selftest.sh",
+   "bytes": 204,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/selftest/text-check.py",
+   "bytes": 1073,
+   "kind": "code"
+  }
+ ]
+}

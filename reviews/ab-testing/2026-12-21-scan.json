@@ -1,0 +1,72 @@
+{
+ "folder": "skills/ab-testing",
+ "content_sha256": "3153b06b2b3795c40f7c3f63224bfc0e8eaae950eb4f45ffae355d9a584f65a3",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "vwo.com": [
+   "references/sample-size-guide.md:167"
+  ],
+  "www.abtestguide.com": [
+   "references/sample-size-guide.md:162"
+  ],
+  "www.amstat.org": [
+   "SKILL.md:208",
+   "references/sample-size-guide.md:34"
+  ],
+  "www.evanmiller.org": [
+   "SKILL.md:93",
+   "references/sample-size-guide.md:152"
+  ],
+  "www.optimizely.com": [
+   "SKILL.md:94",
+   "references/sample-size-guide.md:157"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 521,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13329,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 9025,
+   "kind": "text"
+  },
+  {
+   "file": "references/sample-size-guide.md",
+   "bytes": 9183,
+   "kind": "text"
+  },
+  {
+   "file": "references/test-templates.md",
+   "bytes": 6473,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2083,
+   "kind": "text"
+  }
+ ]
+}

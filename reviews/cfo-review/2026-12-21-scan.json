@@ -1,0 +1,33 @@
+{
+ "folder": "skills/cfo-review",
+ "content_sha256": "43ab2db2faa3cd5702909fe2137f9127921cb24bfe26f3e8e767aec2789b1e59",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3406,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1820,
+   "kind": "text"
+  }
+ ]
+}

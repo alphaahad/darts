@@ -1,0 +1,60 @@
+{
+ "folder": "skills/migrating-claude-agent-sdk-to-pydantic-ai",
+ "content_sha256": "ad364f3c648a761935315aaaed73e03c78b757509f21cba44f60e60a0d0e568c",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "code.claude.com": [
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9",
+   "references/RESEARCH-AND-MAPPING.md:9"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "pydantic.dev": [
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:10",
+   "references/RESEARCH-AND-MAPPING.md:11"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6462,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 345,
+   "kind": "text"
+  },
+  {
+   "file": "references/RESEARCH-AND-MAPPING.md",
+   "bytes": 7822,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 4605,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2091,
+   "kind": "text"
+  }
+ ]
+}

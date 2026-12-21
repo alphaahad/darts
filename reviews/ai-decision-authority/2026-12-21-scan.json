@@ -1,0 +1,33 @@
+{
+ "folder": "skills/ai-decision-authority",
+ "content_sha256": "acd6ec7ecce81535acc6e15b0541ede2aac38a9c2b93d7188178689ddad49b7a",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6003,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1958,
+   "kind": "text"
+  }
+ ]
+}

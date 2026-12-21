@@ -1,0 +1,38 @@
+{
+ "folder": "skills/compliance-readiness",
+ "content_sha256": "ee52369419005a6a767efa41fcb74700f642c8e2c69890d0bb0d3647ce17fe02",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:17",
+   "source.json:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 94,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6030,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1719,
+   "kind": "text"
+  }
+ ]
+}

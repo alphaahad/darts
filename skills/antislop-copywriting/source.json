@@ -1,0 +1,71 @@
+{
+  "id": "antislop-copywriting",
+  "name": "Antislop Copywriting",
+  "description": "Catalogue of the patterns that make copy read as AI-written (empty buzzwords, fake candour, rule-of-three, mic-drop closers, em dashes and many more), each with why it reads as AI, a before/after rewrite, what not to flag, voice calibration and a final checklist. Never invents facts in rewrites.",
+  "categories": {
+    "primary": "media/copywriting",
+    "also": [
+      "media/editing",
+      "everyday/writing-help"
+    ],
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/miqdadbadjuber/anti-slop",
+    "path": "skills/antislop-copywriting",
+    "commit": "37bbd153a9b41714acf04772ed0b6cb20660a234",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Miqdad Badjuber",
+      "url": "https://github.com/miqdadbadjuber",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Miqdad Badjuber (antislop)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d6119a279d112bd2d02b765454f42a9427327110d4c0f347ee76e4c84c19e2ae",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/antislop-copywriting/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/antislop-copywriting/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

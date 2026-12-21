@@ -1,0 +1,68 @@
+{
+  "id": "task-planning",
+  "name": "Task Planning (Paperclip)",
+  "description": "Writes or revises a right-sized Paperclip plan with a clear outcome, constraints, approach and verification, saves it as the issue's plan document, and respects planning mode and approval requests before execution.",
+  "categories": {
+    "primary": "business/project-management",
+    "also": [
+      "engineering/eng-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/paperclipai/paperclip",
+    "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
+    "commit": "11236f82575473f334401d12f379bc9d37ac0d26",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Paperclip",
+      "url": "https://github.com/paperclipai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Paperclip AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2bbf94064076970ae8a81f66c8224b11349d25dd521df24312ae9fd4d5015c5b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/task-planning/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/task-planning/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

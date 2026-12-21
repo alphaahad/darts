@@ -1,0 +1,84 @@
+{
+ "folder": "skills/migrating-deep-agents-to-pydantic-ai-harness",
+ "content_sha256": "44e7bb9e8ec0fc557b22b5c67dcad23ee980c7f86d06247c183735d3ab17848a",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.langchain.com": [
+   "references/CONTEXT-AND-EXECUTION.md:29",
+   "references/CONTEXT-AND-EXECUTION.md:29",
+   "references/CONTEXT-AND-EXECUTION.md:29",
+   "references/CONTEXT-AND-EXECUTION.md:29",
+   "references/CONTEXT-AND-EXECUTION.md:29"
+  ],
+  "github.com": [
+   "references/CONTEXT-AND-EXECUTION.md:29",
+   "references/CONTEXT-AND-EXECUTION.md:29",
+   "references/CORE-MIGRATION.md:26",
+   "references/CORE-MIGRATION.md:26",
+   "source.json:22"
+  ],
+  "pydantic.dev": [
+   "references/CORE-MIGRATION.md:26",
+   "references/CORE-MIGRATION.md:26",
+   "references/ORCHESTRATION-AND-RECOVERY.md:27",
+   "references/ORCHESTRATION-AND-RECOVERY.md:27"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6684,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 262,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONTEXT-AND-EXECUTION.md",
+   "bytes": 7454,
+   "kind": "text"
+  },
+  {
+   "file": "references/CORE-MIGRATION.md",
+   "bytes": 4224,
+   "kind": "text"
+  },
+  {
+   "file": "references/HOSTS-AND-PROTOCOLS.md",
+   "bytes": 2471,
+   "kind": "text"
+  },
+  {
+   "file": "references/ORCHESTRATION-AND-RECOVERY.md",
+   "bytes": 6140,
+   "kind": "text"
+  },
+  {
+   "file": "references/TESTED-COMPOSITION.md",
+   "bytes": 2443,
+   "kind": "text"
+  },
+  {
+   "file": "references/VALIDATION.md",
+   "bytes": 5032,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2120,
+   "kind": "text"
+  }
+ ]
+}

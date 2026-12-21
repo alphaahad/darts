@@ -1,0 +1,40 @@
+{
+ "folder": "skills/home-workout-builder",
+ "content_sha256": "df83b4ebf56b3404ab3e59ae2fb8e7899300829d98af15fe1ecf71dac3742a88",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:5",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4572,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1921,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "plan-review",
+  "name": "Plan Review",
+  "description": "Reviews a feature plan or requirements document before development from three angles (strategy, design/UX scored on six dimensions, and engineering feasibility) and produces a scored report with blocking, important and nice-to-have issues.",
+  "categories": {
+    "primary": "product/pm",
+    "also": [
+      "product/design",
+      "engineering/eng-management"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/mvschwarz/openrig",
+    "path": "packages/daemon/specs/agents/shared/skills/pm/plan-review",
+    "commit": "08516bc754890bf2eb87d6ea7f3de7384303d5ed",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Mike Schwarz",
+      "url": "https://github.com/mvschwarz",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 Mike Schwarz",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "aa9b00536f96acce69624e49ebb26892115720ca2283638a6c14fdcc0cc50e4c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/plan-review/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/plan-review/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

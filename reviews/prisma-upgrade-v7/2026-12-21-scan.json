@@ -1,0 +1,362 @@
+{
+ "folder": "skills/prisma-upgrade-v7",
+ "content_sha256": "c52b91e4ffcef883c2435f99762b0ab252f792fafac2a3c2c48a0e78d591b77e",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.prisma.io": [
+   "SKILL.md:253",
+   "SKILL.md:254",
+   "SKILL.md:255"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 74,
+   "detail": "package install (check pinning): npm install @prisma/client@7",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 75,
+   "detail": "package install (check pinning): npm install -D prisma@7",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 78,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 81,
+   "detail": "package install (check pinning): npm install dotenv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 84,
+   "detail": "npx runs a package from the registry: npx prisma generate",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 95,
+   "detail": ".env file: | Config file | `.env` + schema | `prisma.config.ts` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 180,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 183,
+   "detail": "package install (check pinning): npm install @prisma/adapter-mariadb mariadb",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 186,
+   "detail": "package install (check pinning): npm install @prisma/adapter-better-sqlite3 better-sqlite3",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 189,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 192,
+   "detail": "package install (check pinning): npm install @prisma/adapter-ppg @prisma/ppg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 195,
+   "detail": "package install (check pinning): npm install @prisma/adapter-neon",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 233,
+   "detail": "npx runs a package from the registry: npx prisma generate",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 234,
+   "detail": "npx runs a package from the registry: npx prisma migrate dev  # if needed",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/accelerate-users.md",
+   "line": 16,
+   "detail": ".env file: # .env",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/accelerate-users.md",
+   "line": 25,
+   "detail": "package install (check pinning): npm install @prisma/extension-accelerate",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/driver-adapters.md",
+   "line": 35,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/driver-adapters.md",
+   "line": 41,
+   "detail": "package install (check pinning): npm install @prisma/adapter-mariadb mariadb",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/driver-adapters.md",
+   "line": 47,
+   "detail": "package install (check pinning): npm install @prisma/adapter-better-sqlite3",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/driver-adapters.md",
+   "line": 53,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/driver-adapters.md",
+   "line": 59,
+   "detail": "package install (check pinning): npm install @prisma/adapter-mssql mssql",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 9,
+   "detail": ".env file: Prisma CLI automatically loaded `.env` files.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/env-variables.md",
+   "line": 20,
+   "detail": "package install (check pinning): npm install dotenv",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 38,
+   "detail": ".env file: Bun automatically loads `.env` files. No additional setup needed:",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 51,
+   "detail": ".env file: ## Multiple .env Files",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/env-variables.md",
+   "line": 56,
+   "detail": "package install (check pinning): npm install -D dotenv-cli",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 62,
+   "detail": ".env file: \"db:migrate\": \"dotenv -e .env.local -- prisma migrate dev\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 63,
+   "detail": ".env file: \"db:push\": \"dotenv -e .env.development -- prisma db push\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 75,
+   "detail": ".env file: // Load specific .env file",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/env-variables.md",
+   "line": 76,
+   "detail": ".env file: config({ path: path.join(__dirname, '.env.local') })",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/env-variables.md",
+   "line": 158,
+   "detail": "npx runs a package from the registry: - run: npx prisma migrate deploy",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/esm-support.md",
+   "line": 114,
+   "detail": ".env file: Bun loads `.env` files automatically, so ESM plus `env()` is the smoothest default. You can still choose `moduleFormat = \"cjs\"` if the rest of your p",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/prisma-config.md",
+   "line": 128,
+   "detail": ".env file: This provides type safety but does NOT load .env files automatically.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/prisma-config.md",
+   "line": 130,
+   "detail": ".env file: ### Loading .env files",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/prisma-config.md",
+   "line": 135,
+   "detail": "package install (check pinning): npm install dotenv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/schema-changes.md",
+   "line": 114,
+   "detail": "npx runs a package from the registry: npx prisma generate",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8342,
+   "kind": "text"
+  },
+  {
+   "file": "references/accelerate-users.md",
+   "bytes": 3626,
+   "kind": "text"
+  },
+  {
+   "file": "references/driver-adapters.md",
+   "bytes": 6371,
+   "kind": "text"
+  },
+  {
+   "file": "references/env-variables.md",
+   "bytes": 3553,
+   "kind": "text"
+  },
+  {
+   "file": "references/esm-support.md",
+   "bytes": 3340,
+   "kind": "text"
+  },
+  {
+   "file": "references/prisma-config.md",
+   "bytes": 3610,
+   "kind": "text"
+  },
+  {
+   "file": "references/removed-features.md",
+   "bytes": 4984,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-changes.md",
+   "bytes": 3804,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1940,
+   "kind": "text"
+  }
+ ]
+}

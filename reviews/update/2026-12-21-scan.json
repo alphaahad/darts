@@ -1,0 +1,53 @@
+{
+ "folder": "skills/update",
+ "content_sha256": "fa19c092469581badc0495331a7161a8d289866be3949818f35e8ae2b3c964c7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "agent configuration: | 2026-12-14 | `SKILL.md` | Removed R14 reference to modifying agent instruction files (`CLAUDE.md`) in favor of `memory/` only, and remove",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 857,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5607,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2092,
+   "kind": "text"
+  }
+ ]
+}

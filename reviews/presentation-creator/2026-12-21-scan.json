@@ -1,0 +1,76 @@
+{
+ "folder": "skills/presentation-creator",
+ "content_sha256": "58760b9767601a2c686adb2085c805507ada7b1ce61f7c4d4e49575e22d8821d",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "fonts.googleapis.com": [
+   "SKILL.md:51",
+   "SKILL.md:52",
+   "SKILL.md:53",
+   "references/design-system.md:262"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ],
+  "www.w3.org": [
+   "references/sentry-glyph.svg:1",
+   "references/sentry-logo.svg:1"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 206,
+   "detail": "package install (check pinning): 1. Run `npm install && npm run dev` to start the dev server",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9501,
+   "kind": "text"
+  },
+  {
+   "file": "references/chart-patterns.md",
+   "bytes": 7578,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-system.md",
+   "bytes": 9468,
+   "kind": "text"
+  },
+  {
+   "file": "references/sentry-glyph.svg",
+   "bytes": 718,
+   "kind": "text"
+  },
+  {
+   "file": "references/sentry-logo.svg",
+   "bytes": 1468,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2042,
+   "kind": "text"
+  }
+ ]
+}

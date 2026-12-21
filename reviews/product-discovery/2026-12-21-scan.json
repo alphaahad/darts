@@ -1,0 +1,43 @@
+{
+ "folder": "skills/product-discovery",
+ "content_sha256": "bbcc656796dc00f4f068988c2e6fb698d4c0ba7ed33987ad88807448b063a512",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 123,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3415,
+   "kind": "text"
+  },
+  {
+   "file": "references/discovery-frameworks.md",
+   "bytes": 1921,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/assumption_mapper.py",
+   "bytes": 4185,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1868,
+   "kind": "text"
+  }
+ ]
+}

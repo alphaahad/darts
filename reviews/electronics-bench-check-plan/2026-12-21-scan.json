@@ -1,0 +1,33 @@
+{
+ "folder": "skills/electronics-bench-check-plan",
+ "content_sha256": "e22f5771c9fa2ec076c845c9d931f9babe6d88e1bd761708589a460eb78319c5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10605,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

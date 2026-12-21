@@ -1,0 +1,70 @@
+{
+  "id": "ads-test",
+  "name": "Paid Ads Experiment",
+  "description": "Designs one paid-ad A/B test and reads it out: decision, causal hypothesis, randomisation unit, primary metric and guardrails, minimum detectable effect, power, sample size and duration, preregistered stopping rules, and an integrity check before estimating the effect.",
+  "categories": {
+    "primary": "marketing/performance",
+    "also": [
+      "data/statistics",
+      "product/analyst"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/agricidaniel/claude-ads",
+    "path": "plugins/paid-ads/skills/ads-test",
+    "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Agrici Daniel",
+      "url": "https://github.com/agricidaniel",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Daniel Agrici (AgriciDaniel)",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cc9eb6c40b9a19522fd0eb8c4a3c03e45e240c5ffef41bad33eb43ad40f1124c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ads-test/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ads-test/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

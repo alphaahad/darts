@@ -1,0 +1,43 @@
+{
+ "folder": "skills/community-marketing",
+ "content_sha256": "2d6e331aa08ed3f678e621add2279059de0996b2fad92af79348fa47ea3207b0",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9525,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 9451,
+   "kind": "text"
+  },
+  {
+   "file": "references/community-models.md",
+   "bytes": 4046,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2108,
+   "kind": "text"
+  }
+ ]
+}

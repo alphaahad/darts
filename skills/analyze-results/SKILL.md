@@ -2,8 +2,10 @@
 name: analyze-results
 description: Analyze ML experiment results, compute statistics, generate comparison tables and insights. Use when user says "analyze results", "compare", or needs to interpret experimental data.
 argument-hint: "[results-path-or-description]"
-allowed-tools: Bash(*), Read, Grep, Glob, Write, Edit
+allowed-tools: Read, Grep, Glob, Write
 ---
+
+*Modified by Darts, 2026-12-21: narrowed allowed-tools to Read, Grep, Glob, Write.*
 
 # Analyze Experiment Results
 

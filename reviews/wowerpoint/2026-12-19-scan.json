@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\wowerpoint",
+ "content_sha256": "ed937a3c645fed2fa226293bdad510957293a2be61e6c6f4ec06c2730e8e9108",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "notebooklm.google.com": [
+   "SKILL.md:66"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11358,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3776,
+   "kind": "text"
+  }
+ ]
+}

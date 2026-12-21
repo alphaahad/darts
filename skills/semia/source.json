@@ -1,0 +1,70 @@
+{
+  "id": "semia",
+  "name": "Semia Skill Audit",
+  "description": "Audits an agent skill with the Semia CLI: prepare the skill as untrusted input, synthesise grounded SDL Datalog facts with quoted evidence (ideally in an isolated read-only sub-agent), validate and repair them, run deterministic detectors for capability, data-flow, secret, installer, network, filesystem and policy risk, and report in Markdown and SARIF.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/code-review"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/berabuddies/semia",
+    "path": "packages/semia-plugins/shared/skills/semia",
+    "commit": "379bc25fe99833eb185efe56a38fe15f0235799c",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Bera Buddies",
+      "url": "https://github.com/berabuddies",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright 2026 RiemaLabs",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8a6260089123abb680c607fd9cc55190a479ea9040a765c626134f76c5898681",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/semia/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/semia/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

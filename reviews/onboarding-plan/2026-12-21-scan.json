@@ -1,0 +1,40 @@
+{
+ "folder": "skills/onboarding-plan",
+ "content_sha256": "8a3d0794a8c06607b6dd33302f5aa254d5052b03c1a49dd9a30b66a23fa6e750",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 813,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4432,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1864,
+   "kind": "text"
+  }
+ ]
+}

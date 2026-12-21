@@ -1,0 +1,73 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\rescans\\data-extractor",
+ "content_sha256": "76d8d60643e030d9761271768464ddcf328f3734b0434c71aa60216d2b5a2365",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:49",
+   "SKILL.md:555"
+  ],
+  "unstructured-io.github.io": [
+   "SKILL.md:556"
+  ],
+  "unstructured.io": [
+   "SKILL.md:557"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 541,
+   "detail": "package install (check pinning): pip install unstructured==0.27.39",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 544,
+   "detail": "package install (check pinning): pip install \"unstructured[all-docs]==0.27.39\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 547,
+   "detail": "package install (check pinning): pip install \"unstructured[pdf]==0.27.39\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 550,
+   "detail": "package install (check pinning): pip install \"unstructured[docx,pptx,xlsx]==0.27.39\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 682,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1090,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14810,
+   "kind": "text"
+  }
+ ]
+}

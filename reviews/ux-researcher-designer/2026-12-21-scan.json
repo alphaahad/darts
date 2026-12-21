@@ -1,0 +1,63 @@
+{
+ "folder": "skills/ux-researcher-designer",
+ "content_sha256": "2fd4adbc19092f003690ca7af4667cd1924d10ac6fa0384d5d3a275b65107cce",
+ "files": 9,
+ "code_files": 1,
+ "code_lines": 585,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12263,
+   "kind": "text"
+  },
+  {
+   "file": "assets/research_plan_template.md",
+   "bytes": 4964,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-personas.md",
+   "bytes": 12401,
+   "kind": "text"
+  },
+  {
+   "file": "references/journey-mapping-guide.md",
+   "bytes": 18599,
+   "kind": "text"
+  },
+  {
+   "file": "references/persona-methodology.md",
+   "bytes": 12031,
+   "kind": "text"
+  },
+  {
+   "file": "references/usability-testing-frameworks.md",
+   "bytes": 12344,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/persona_generator.py",
+   "bytes": 25146,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1878,
+   "kind": "text"
+  }
+ ]
+}

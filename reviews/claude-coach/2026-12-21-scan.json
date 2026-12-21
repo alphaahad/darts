@@ -1,0 +1,63 @@
+{
+ "folder": "skills/claude-coach",
+ "content_sha256": "582a71a191286331ec03fefc84fbc30f603915353615912a5cb4ef41be5172fd",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 554,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 668,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8335,
+   "kind": "text"
+  },
+  {
+   "file": "references/cheat-codes.md",
+   "bytes": 5304,
+   "kind": "text"
+  },
+  {
+   "file": "references/coaching-rules.md",
+   "bytes": 2825,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cheat_code_filter.py",
+   "bytes": 6454,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/coach_tip_classifier.py",
+   "bytes": 8974,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/prompt_rater.py",
+   "bytes": 7247,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1993,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "folder": "skills/eu-ai-act-specialist",
+ "content_sha256": "81bbefc63dd46f5a952ef83a6b31cc3c94580418f7af6e4393d90247e4e1f19f",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 984,
+ "suggested_min_class": "C",
+ "domains": {
+  "eur-lex.europa.eu": [
+   "references/eu_ai_act_titles.md:197"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15523,
+   "kind": "text"
+  },
+  {
+   "file": "references/cross_framework_mapping_ai_act.md",
+   "bytes": 11531,
+   "kind": "text"
+  },
+  {
+   "file": "references/eu_ai_act_titles.md",
+   "bytes": 14825,
+   "kind": "text"
+  },
+  {
+   "file": "references/gpai_obligations.md",
+   "bytes": 7631,
+   "kind": "text"
+  },
+  {
+   "file": "references/high_risk_systems_annex_iii.md",
+   "bytes": 8364,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ai_act_obligation_tracker.py",
+   "bytes": 14635,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ai_system_risk_classifier.py",
+   "bytes": 16719,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/conformity_assessment_planner.py",
+   "bytes": 14724,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1948,
+   "kind": "text"
+  }
+ ]
+}

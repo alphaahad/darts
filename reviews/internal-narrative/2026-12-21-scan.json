@@ -1,0 +1,43 @@
+{
+ "folder": "skills/internal-narrative",
+ "content_sha256": "ab572ba4275a13e49318aeab9a6a769bb95098bf1b7112ab02fcc498828d3ea9",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10531,
+   "kind": "text"
+  },
+  {
+   "file": "references/narrative-frameworks.md",
+   "bytes": 10653,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1919,
+   "kind": "text"
+  },
+  {
+   "file": "templates/all-hands-template.md",
+   "bytes": 3881,
+   "kind": "text"
+  }
+ ]
+}

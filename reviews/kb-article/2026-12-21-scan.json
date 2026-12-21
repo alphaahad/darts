@@ -1,0 +1,45 @@
+{
+ "folder": "skills/kb-article",
+ "content_sha256": "477cfdc7b5cc5821296ef964569610a6e7416ce94ac74530390667bc1d250d84",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 916,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12669,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2065,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/signature-request",
+ "content_sha256": "88ed255e1b8b5d886d2dad8b39a8afe883124ef98cf6168bd4c1c9066453d645",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 871,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3950,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2142,
+   "kind": "text"
+  }
+ ]
+}

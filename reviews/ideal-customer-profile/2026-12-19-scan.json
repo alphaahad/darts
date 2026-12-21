@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\ideal-customer-profile",
+ "content_sha256": "c0d0beb09a6c1e2e61f55c7011c2739956f7c75e225d0457467b090433195b54",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.productcompass.pm": [
+   "SKILL.md:163",
+   "SKILL.md:164"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6002,
+   "kind": "text"
+  }
+ ]
+}

@@ -5,3 +5,7 @@
 - **Risk class:** A
 - **Verdict:** ready (`awaiting-sign-off`)
 - **Summary:** Clean documentation-only skill for scanning API routes and generating Vitest/Pytest test suites.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

@@ -1,0 +1,76 @@
+{
+ "folder": "skills/stage-launch",
+ "content_sha256": "47a663aaa33b9ab85a303332ca1a6ee4185800d01800d22d5db73b0c7081af06",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 404,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.anthropic.com": [
+   "scripts/launch_script_writer.py:21"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "platform.claude.com": [
+   "scripts/launch_script_writer.py:80"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/payload_generator.py",
+   "line": 38,
+   "detail": "agent configuration: for k in (\"tools\", \"mcp_servers\", \"skills\", \"multiagent\", \"description\", \"metadata\"):",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/payload_generator.py",
+   "line": 83,
+   "detail": "agent configuration: for s in agent.get(\"mcp_servers\", []):",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1086,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3508,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/launch_script_writer.py",
+   "bytes": 4422,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/payload_generator.py",
+   "bytes": 4775,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/payload_validator.py",
+   "bytes": 6784,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

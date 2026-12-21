@@ -1,0 +1,141 @@
+{
+ "folder": "skills/astropy",
+ "content_sha256": "df96ac3cac0056a09d0aa75ded06a0efe219e54686f8e8582f909cbc0b88bf12",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "datacenter.iers.org": [
+   "references/review.md:52"
+  ],
+  "developers.google.com": [
+   "references/review.md:78",
+   "references/review.md:79"
+  ],
+  "docs.astropy.org": [
+   "SKILL.md:176",
+   "SKILL.md:354",
+   "references/review.md:65",
+   "references/review.md:66",
+   "references/review.md:68"
+  ],
+  "example.com": [
+   "references/wcs_and_other_modules.md:361"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:356",
+   "references/review.md:74",
+   "references/review.md:75"
+  ],
+  "learn.astropy.org": [
+   "SKILL.md:355"
+  ],
+  "maia.usno.navy.mil": [
+   "references/review.md:52"
+  ],
+  "nominatim.org": [
+   "references/review.md:77"
+  ],
+  "operations.osmfoundation.org": [
+   "references/review.md:76"
+  ],
+  "pypi.org": [
+   "references/review.md:67"
+  ],
+  "pyvo.readthedocs.io": [
+   "references/review.md:102"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 204,
+   "detail": "package install (check pinning): uv pip install \"astropy==8.0.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 207,
+   "detail": "package install (check pinning): uv pip install \"astropy[recommended]==8.0.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 210,
+   "detail": "package install (check pinning): uv pip install \"astropy[all]==8.0.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 764,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16347,
+   "kind": "text"
+  },
+  {
+   "file": "references/coordinates.md",
+   "bytes": 9079,
+   "kind": "text"
+  },
+  {
+   "file": "references/cosmology.md",
+   "bytes": 8508,
+   "kind": "text"
+  },
+  {
+   "file": "references/fits.md",
+   "bytes": 10814,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 8199,
+   "kind": "text"
+  },
+  {
+   "file": "references/tables.md",
+   "bytes": 10839,
+   "kind": "text"
+  },
+  {
+   "file": "references/time.md",
+   "bytes": 11061,
+   "kind": "text"
+  },
+  {
+   "file": "references/units.md",
+   "bytes": 4550,
+   "kind": "text"
+  },
+  {
+   "file": "references/wcs_and_other_modules.md",
+   "bytes": 11001,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2027,
+   "kind": "text"
+  }
+ ]
+}

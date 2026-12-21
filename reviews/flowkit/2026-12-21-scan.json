@@ -1,0 +1,75 @@
+{
+ "folder": "skills/flowkit",
+ "content_sha256": "f185835bd694be8c050ae13d0a49bf6e8e7d324452c2d44fccd9b46fe02553c3",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 204,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "SKILL.md:183"
+  ],
+  "flowkit.readthedocs.io": [
+   "SKILL.md:180",
+   "references/compensation-and-gating.md:86",
+   "references/compensation-and-gating.md:87",
+   "references/compensation-and-gating.md:88",
+   "references/compensation-and-gating.md:89"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:181",
+   "references/workspaces-and-results.md:119",
+   "references/workspaces-and-results.md:120"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "package install (check pinning): uv pip install --python .venv-flowkit/bin/python \"flowkit==1.3.2\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 890,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9415,
+   "kind": "text"
+  },
+  {
+   "file": "references/compensation-and-gating.md",
+   "bytes": 4967,
+   "kind": "text"
+  },
+  {
+   "file": "references/workspaces-and-results.md",
+   "bytes": 6626,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/analyze_gates.py",
+   "bytes": 8981,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2298,
+   "kind": "text"
+  }
+ ]
+}

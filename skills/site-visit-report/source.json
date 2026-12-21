@@ -1,0 +1,69 @@
+{
+  "id": "site-visit-report",
+  "name": "Site Visit Report",
+  "description": "Prepares a sourced site-visit record for architecture and construction projects that keeps direct observations, participant reports, interpretations, access limits, issues and proposed follow-ups separate, never treats unseen work as 'no issue', and does not certify code or compliance. Includes a report template.",
+  "categories": {
+    "primary": "built/architecture",
+    "also": [
+      "built/construction"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/alpacalabsllc/skills-for-architects",
+    "path": "skills/site-visit-report",
+    "commit": "e5a99cb0ed3b8e8e9720698b923be6c08a78f7e3",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "alpacalabsllc",
+      "url": "https://github.com/alpacalabsllc",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Alpaca Labs, LLC",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f66b9039df64dbc5692fdcb2a8e17901addd8a119674c9af53202f3e83106241",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/site-visit-report/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/site-visit-report/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

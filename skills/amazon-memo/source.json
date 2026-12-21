@@ -1,0 +1,70 @@
+{
+  "id": "amazon-memo",
+  "name": "Amazon Memo",
+  "description": "Creates, adapts or revises Amazon-style narrative decision memos, six-pagers, PR/FAQs and short decision briefs, with form routing, evidence-led argument, honest page-length handling, readability revision passes for mechanical AI prose, and reading-meeting or async review plans. Includes original templates, sourced claim boundaries and synthetic examples.",
+  "categories": {
+    "primary": "business/strategy",
+    "also": [
+      "product/pm",
+      "media/editing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/magnus919/agent-skills",
+    "path": "amazon-memo",
+    "commit": "c58f6cd69fef7a7544fa1eb6f1af74b36c29dad6",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Magnus Hedemark",
+      "url": "https://github.com/magnus919",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2026 Magnus Hedemark",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "f2ff1f70d9879ad13853ff83995011c81c0775c042236aa897731e5d628f6596",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/amazon-memo/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/amazon-memo/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

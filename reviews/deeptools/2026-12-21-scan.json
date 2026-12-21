@@ -1,0 +1,108 @@
+{
+ "folder": "skills/deeptools",
+ "content_sha256": "7b9e246249063a3d01dffd804245770b10db085dcce53099db190b8df3d1059b",
+ "files": 13,
+ "code_files": 2,
+ "code_lines": 798,
+ "suggested_min_class": "C",
+ "domains": {
+  "deeptools.readthedocs.io": [
+   "references/effective_genome_sizes.md:80",
+   "references/effective_genome_sizes.md:82",
+   "references/normalization_methods.md:126",
+   "references/normalization_methods.md:127",
+   "references/review.md:63"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "references/effective_genome_sizes.md:81",
+   "references/normalization_methods.md:128",
+   "references/normalization_methods.md:129"
+  ],
+  "pypi.org": [
+   "references/review.md:62"
+  ],
+  "pysam.readthedocs.io": [
+   "references/review.md:77"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": "package install (check pinning): uv pip install --python .venv-deeptools/bin/python deepTools==4.0.0",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 778,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18268,
+   "kind": "text"
+  },
+  {
+   "file": "assets/quick_reference.md",
+   "bytes": 2233,
+   "kind": "text"
+  },
+  {
+   "file": "references/core_workflows.md",
+   "bytes": 4866,
+   "kind": "text"
+  },
+  {
+   "file": "references/effective_genome_sizes.md",
+   "bytes": 3691,
+   "kind": "text"
+  },
+  {
+   "file": "references/normalization_methods.md",
+   "bytes": 7971,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 6495,
+   "kind": "text"
+  },
+  {
+   "file": "references/tools_reference.md",
+   "bytes": 25217,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 12541,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/validate_files.py",
+   "bytes": 10268,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/workflow_generator.py",
+   "bytes": 18695,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2142,
+   "kind": "text"
+  }
+ ]
+}

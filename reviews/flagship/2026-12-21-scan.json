@@ -1,0 +1,72 @@
+{
+ "folder": "skills/flagship",
+ "content_sha256": "fbd7116c3c1e204573e5879a550f52af26296c319d63f828c0c4dd82e5f6ea80",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:14",
+   "SKILL.md:15",
+   "SKILL.md:15",
+   "SKILL.md:15",
+   "SKILL.md:15"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 25,
+   "detail": "npx runs a package from the registry: For the full page list, read [Flagship llms.txt](https://developers.cloudflare.com/flagship/llms.txt). After adding a bind",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 33,
+   "detail": "npx runs a package from the registry: - **Local development starts with an empty flag store.** `wrangler dev`, the Vite plugin, the Vitest integration, and `cf ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 636,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8535,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2699,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2066,
+   "kind": "text"
+  }
+ ]
+}

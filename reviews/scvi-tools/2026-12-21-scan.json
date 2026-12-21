@@ -1,0 +1,354 @@
+{
+ "folder": "skills/scvi-tools",
+ "content_sha256": "5b9579d86a30637797c365787a8292f9d04eeeb7613828b2ad962dc03de4dcbc",
+ "files": 24,
+ "code_files": 8,
+ "code_lines": 2467,
+ "suggested_min_class": "C",
+ "domains": {
+  "cellxgene.cziscience.com": [
+   "references/scarches_mapping.md:297"
+  ],
+  "discourse.scverse.org": [
+   "references/troubleshooting.md:413"
+  ],
+  "docs.scvi-tools.org": [
+   "SKILL.md:154",
+   "SKILL.md:155",
+   "references/spatial_deconvolution.md:438",
+   "references/troubleshooting.md:411",
+   "references/troubleshooting.md:414"
+  ],
+  "download.pytorch.org": [
+   "references/environment_setup.md:21",
+   "references/environment_setup.md:83",
+   "references/environment_setup.md:84",
+   "references/environment_setup.md:85",
+   "references/troubleshooting.md:161"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "SKILL.md:157",
+   "references/environment_setup.md:3",
+   "references/troubleshooting.md:412"
+  ],
+  "huggingface.co": [
+   "SKILL.md:156",
+   "references/label_transfer.md:159"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:3",
+   "LICENSE.txt:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-13 | `SKILL.md`, `references/environment_setup.md`, `scripts/cluster_embed.py`, `scripts/prepare_data.py`, `scripts/t",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 19,
+   "detail": "package install (check pinning): # pip install \"scvi-tools==<version>\" \"scanpy==<version>\" \"leidenalg==<version>\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 21,
+   "detail": "package install (check pinning): # pip install \"torch==<version>\" --index-url https://download.pytorch.org/whl/cu118",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 33,
+   "detail": "package install (check pinning): # pip install \"scvi-tools==<version>\" \"scanpy==<version>\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 43,
+   "detail": "package install (check pinning): # pip install \"scvi-tools==<version>\" \"scanpy==<version>\" \"squidpy==<version>\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 50,
+   "detail": "package install (check pinning): # pip install \"scvi-tools==<version>\" \"mudata==<version>\" \"muon==<version>\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 83,
+   "detail": "package install (check pinning): | CUDA 11.8 | `pip install torch --index-url https://download.pytorch.org/whl/cu118` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 84,
+   "detail": "package install (check pinning): | CUDA 12.1 | `pip install torch --index-url https://download.pytorch.org/whl/cu121` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 85,
+   "detail": "package install (check pinning): | CPU only | `pip install torch --index-url https://download.pytorch.org/whl/cpu` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 107,
+   "detail": "package install (check pinning): | `Import error scvi` | Missing dependencies | `pip install scvi-tools[all]` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 113,
+   "detail": "package install (check pinning): pip install ipykernel",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 117,
+   "detail": "package install (check pinning): pip install matplotlib seaborn",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 125,
+   "detail": "package install (check pinning): pip install \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 218,
+   "detail": "package install (check pinning): | MuData errors | mudata < 0.2 | `pip install mudata>=0.2.0` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/environment_setup.md",
+   "line": 220,
+   "detail": "package install (check pinning): | numpy 2.0 issues | Early 2024 builds | `pip install numpy<2.0` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/scrna_integration.md",
+   "line": 227,
+   "detail": "package install (check pinning): # pip install scib-metrics",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 14,
+   "detail": "package install (check pinning): | Import error | Missing dependencies | `pip install scvi-tools[all]` |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 161,
+   "detail": "package install (check pinning): pip install torch --index-url https://download.pytorch.org/whl/cu118  # For CUDA 11.8",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/troubleshooting.md",
+   "line": 163,
+   "detail": "package install (check pinning): pip install torch --index-url https://download.pytorch.org/whl/cu121  # For CUDA 12.1",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/cluster_embed.py",
+   "line": 2,
+   "detail": "package install (check pinning): # Modified by Skilling, 2026-12-13: replaced unpinned pip install hint with user-approved prerequisite message. Original: https",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/prepare_data.py",
+   "line": 2,
+   "detail": "package install (check pinning): # Modified by Skilling, 2026-12-13: replaced unpinned pip install hint with user-approved prerequisite message. Original: https",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/train_model.py",
+   "line": 2,
+   "detail": "package install (check pinning): # Modified by Skilling, 2026-12-13: replaced unpinned pip install hints with user-approved prerequisite messages. Original: htt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/validate_adata.py",
+   "line": 2,
+   "detail": "package install (check pinning): # Modified by Skilling, 2026-12-13: replaced unpinned pip install hint with user-approved prerequisite message. Original: https",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 996,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 10254,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7926,
+   "kind": "text"
+  },
+  {
+   "file": "references/atac_peakvi.md",
+   "bytes": 9498,
+   "kind": "text"
+  },
+  {
+   "file": "references/batch_correction_sysvi.md",
+   "bytes": 10456,
+   "kind": "text"
+  },
+  {
+   "file": "references/citeseq_totalvi.md",
+   "bytes": 10341,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_preparation.md",
+   "bytes": 6335,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment_setup.md",
+   "bytes": 7359,
+   "kind": "text"
+  },
+  {
+   "file": "references/label_transfer.md",
+   "bytes": 10431,
+   "kind": "text"
+  },
+  {
+   "file": "references/multiome_multivi.md",
+   "bytes": 9145,
+   "kind": "text"
+  },
+  {
+   "file": "references/rna_velocity_velovi.md",
+   "bytes": 8824,
+   "kind": "text"
+  },
+  {
+   "file": "references/scarches_mapping.md",
+   "bytes": 11090,
+   "kind": "text"
+  },
+  {
+   "file": "references/scrna_integration.md",
+   "bytes": 9877,
+   "kind": "text"
+  },
+  {
+   "file": "references/spatial_deconvolution.md",
+   "bytes": 11428,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 11010,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cluster_embed.py",
+   "bytes": 6717,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/differential_expression.py",
+   "bytes": 6821,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/integrate_datasets.py",
+   "bytes": 7027,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/model_utils.py",
+   "bytes": 17434,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/prepare_data.py",
+   "bytes": 5519,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/train_model.py",
+   "bytes": 11953,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/transfer_labels.py",
+   "bytes": 7354,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_adata.py",
+   "bytes": 12509,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2196,
+   "kind": "text"
+  }
+ ]
+}

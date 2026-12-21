@@ -1,0 +1,33 @@
+{
+ "folder": "skills/journey-map",
+ "content_sha256": "2adde35a41aa4d29c545f1fc182d6f3eec3e1321477b84aec4241ea477a0979c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5248,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2039,
+   "kind": "text"
+  }
+ ]
+}

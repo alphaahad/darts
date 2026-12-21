@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\readwise-cli",
+ "content_sha256": "198f58f316ac8e68f183dbb899f0042939f3b4827e96dfd587a0a9e8e865e3e0",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "SKILL.md:96",
+   "SKILL.md:99",
+   "SKILL.md:226"
+  ],
+  "me.com": [
+   "SKILL.md:102"
+  ],
+  "readwise.io": [
+   "SKILL.md:20"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 17,
+   "detail": "package install (check pinning): npm install -g @readwise/cli",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1085,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9033,
+   "kind": "text"
+  }
+ ]
+}

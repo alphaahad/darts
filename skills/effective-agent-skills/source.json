@@ -1,0 +1,71 @@
+{
+  "id": "effective-agent-skills",
+  "name": "Effective Agent Skills",
+  "description": "Guide to writing, reviewing and debugging agent skills (SKILL.md): progressive disclosure, frontmatter rules, tool-wrapper vs process skills, description writing, validation loops, anti-patterns, authoring workflow, trigger testing, composition, a security checklist for third-party skills and a ship checklist.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [
+      "media/technical-writing"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "learn",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/effective-agent-skills",
+    "commit": "4594166297b4042a691047b15c196759c2553f0a",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1e814d8e6c12d4c6e81d74282f25f22306efc1c3324148a3942e30644d865498",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/effective-agent-skills/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/effective-agent-skills/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -4,16 +4,17 @@ description: >
   Create dynamic, queryable Obsidian dashboard views using Bases or Dataview. Use for auto-updating tables, indexes, or structured views of vault content; not for ordinary question answering.
 ---
 
+*Modified by Darts, 2026-12-21: replaced references to llm-wiki/SKILL.md (not included) with using $OBSIDIAN_VAULT_PATH or asking the user for the vault path.*
+
 # Wiki Dashboard — Dynamic Vault Views
 
 Two tools available: **Obsidian Bases** (native, GUI-driven, no plugin) and **Dataview** (community plugin, SQL-like, more powerful). Check which the user has and prefer Bases unless they ask for Dataview or need GROUP BY / computed columns.
 
 ## Before You Start
 
-**Writing profile:** Before drafting or rewriting natural-language Markdown, read and apply the `Writing Profile Resolution` section in `llm-wiki/SKILL.md`. Framework schema, provenance, safety, and operation-specific requirements take precedence.
-Apply `WRITING.md` preferences only to optional Markdown dashboard prose; `.base` syntax remains unchanged.
+**Writing profile:** If the vault has a `WRITING.md`, apply its preferences only to optional Markdown dashboard prose; `.base` syntax remains unchanged. Framework schema, provenance, safety, and operation-specific requirements take precedence.
 
-1. **Resolve config** — follow the Config Resolution Protocol in `llm-wiki/SKILL.md` (inline `@name` override → walk up CWD for `.env` → global config → prompt setup). This gives `OBSIDIAN_VAULT_PATH`.
+1. **Resolve config** — use $OBSIDIAN_VAULT_PATH, or ask the user for the vault path.
 2. Read `$OBSIDIAN_VAULT_PATH/index.md` to understand what categories and pages exist.
 3. Ask the user what they want to view if not specified — folder, tag, category, date range?
 4. Ask if they have Dataview installed if you're unsure which tool to use.

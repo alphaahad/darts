@@ -1,0 +1,123 @@
+{
+ "folder": "skills/prisma-mongodb-upgrade",
+ "content_sha256": "f096836a2b632efabd602b22a5bd5d9d7640b53d20220d1ec6f0568ef2e6fc6f",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:83",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.prisma.io": [
+   "SKILL.md:14",
+   "SKILL.md:16",
+   "SKILL.md:81",
+   "references/client-api-mapping.md:26",
+   "references/client-api-mapping.md:27"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 30,
+   "detail": "npx runs a package from the registry: npx prisma contract emit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 31,
+   "detail": "npx runs a package from the registry: npx prisma db update --db \"$DATABASE_URL\" --dry-run",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 32,
+   "detail": "npx runs a package from the registry: npx prisma db update --db \"$DATABASE_URL\" --advance-ref db",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 43,
+   "detail": "npx runs a package from the registry: npx prisma contract emit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 44,
+   "detail": "npx runs a package from the registry: npx prisma migration plan --name add_posts_indexes",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 45,
+   "detail": "npx runs a package from the registry: npx prisma db migrate --db \"$DATABASE_URL\" --advance-ref db",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migrations-mapping.md",
+   "line": 46,
+   "detail": "npx runs a package from the registry: npx prisma db verify --db \"$DATABASE_URL\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5941,
+   "kind": "text"
+  },
+  {
+   "file": "references/client-api-mapping.md",
+   "bytes": 4248,
+   "kind": "text"
+  },
+  {
+   "file": "references/decision-stay-or-migrate.md",
+   "bytes": 4207,
+   "kind": "text"
+  },
+  {
+   "file": "references/migrations-mapping.md",
+   "bytes": 3717,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema-contract-mapping.md",
+   "bytes": 4476,
+   "kind": "text"
+  },
+  {
+   "file": "references/verify-cutover-checklist.md",
+   "bytes": 3348,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1985,
+   "kind": "text"
+  }
+ ]
+}

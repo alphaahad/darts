@@ -1,0 +1,570 @@
+{
+ "folder": "skills/pi-agent",
+ "content_sha256": "1fa87f3b4277edef3599cb733c3136fd9f025192e3c834a77c191c8124c77e99",
+ "files": 39,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "agent-plugins.org": [
+   "references/pi-mcp-adapter.md:40"
+  ],
+  "agentskills.io": [
+   "references/skills.md:7"
+  ],
+  "api.example.com": [
+   "references/custom-provider.md:50"
+  ],
+  "api.openai.com": [
+   "references/pi-web-access.md:88"
+  ],
+  "docs.nvidia.com": [
+   "references/containerization.md:68"
+  ],
+  "example.com": [
+   "references/pi-web-access.md:38",
+   "references/pi-web-access.md:39",
+   "references/pi-web-access.md:39",
+   "references/pi-web-access.md:40",
+   "references/pi-web-access.md:41"
+  ],
+  "generativelanguage.googleapis.com": [
+   "references/models.md:33"
+  ],
+  "git-scm.com": [
+   "references/windows.md:13"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:18",
+   "SKILL.md:13",
+   "SKILL.md:63",
+   "SKILL.md:95"
+  ],
+  "inference.local": [
+   "references/containerization.md:86"
+  ],
+  "mcp.example.com": [
+   "references/mcp.md:20",
+   "references/pi-mcp-adapter.md:54"
+  ],
+  "my-proxy.example.com": [
+   "references/models.md:93"
+  ],
+  "pi.dev": [
+   "SKILL.md:95",
+   "references/compaction.md:3",
+   "references/containerization.md:5",
+   "references/custom-provider.md:3",
+   "references/environment-variables.md:3"
+  ],
+  "proxy.example.com": [
+   "references/custom-provider.md:44"
+  ],
+  "shittycodingagent.ai": [
+   "references/pi-subagents.md:370"
+  ],
+  "sw.kovidgoyal.net": [
+   "references/terminal-setup.md:7"
+  ],
+  "www.npmjs.com": [
+   "references/pi-web-access.md:3"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "download piped to shell: | 2026-12-14 | `SKILL.md`, `references/overview.md`, `references/quickstart.md`, `references/sdk.md`, `references/termux.md`, `referenc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 13,
+   "detail": "package install (check pinning): > Modified by Skilling, 2026-12-14: removed R24 self-citation block and pinned `@earendil-works/pi-coding-agent@0.99.2` in npm ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 80,
+   "detail": "package install (check pinning): npm install -g --ignore-scripts @earendil-works/pi-coding-agent@0.99.2",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/containerization.md",
+   "line": 28,
+   "detail": "package install (check pinning): npm install --ignore-scripts",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/containerization.md",
+   "line": 47,
+   "detail": "recursive delete: && rm -rf /var/lib/apt/lists/*",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/containerization.md",
+   "line": 48,
+   "detail": "package install (check pinning): RUN npm install -g --ignore-scripts @earendil-works/pi-coding-agent@0.99.2",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/development.md",
+   "line": 14,
+   "detail": "package install (check pinning): npm install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/development.md",
+   "line": 43,
+   "detail": "package install (check pinning): Pi has npm install, standalone binary, and Node type-stripping source execution modes. Always use `src/config.ts` helpers such ",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/extensions.md",
+   "line": 29,
+   "detail": "recursive delete: if (event.toolName === \"bash\" && event.input.command?.includes(\"rm -rf\")) {",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/extensions.md",
+   "line": 30,
+   "detail": "recursive delete: const ok = await ctx.ui.confirm(\"Dangerous\", \"Allow rm -rf?\");",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/extensions.md",
+   "line": 54,
+   "detail": "package install (check pinning): `@earendil-works/pi-coding-agent` (extension types and APIs), `typebox` (tool parameter schemas), `@earendil-works/pi-ai` (`Str",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/extensions.md",
+   "line": 126,
+   "detail": "dynamic eval/exec: Other: `exec(command, args, { signal, timeout })` → `{ stdout, stderr, code, killed }`, `on(event, handler)` (returns unsubscribe), `events` ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/mcp.md",
+   "line": 10,
+   "detail": "npx runs a package from the registry: pi mcp add filesystem -- npx -y @modelcontextprotocol/server-filesystem .",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp.md",
+   "line": 48,
+   "detail": "agent configuration: Enabled servers connect in the background at session start. First prompts wait only for direct-tool servers (up to 10s); discovery/tool use",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/overview.md",
+   "line": 3,
+   "detail": "download piped to shell: > Modified by Skilling, 2026-12-14: removed `curl | sh` installer and pinned `@earendil-works/pi-coding-agent@0.99.2` (R11). Original: ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/overview.md",
+   "line": 23,
+   "detail": "package install (check pinning): npm install -g --ignore-scripts @earendil-works/pi-coding-agent@0.99.2",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/overview.md",
+   "line": 27,
+   "detail": "package install (check pinning): pnpm and bun global installs work too (`pnpm add -g --ignore-scripts @earendil-works/pi-coding-agent@0.99.2`, `bun add -g --ign",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/packages.md",
+   "line": 42,
+   "detail": "package install (check pinning): **git** — `git:github.com/user/repo@v1`, `git:git@github.com:user/repo@v1`, `https://github.com/user/repo@v1`, `ssh://git@githu",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/packages.md",
+   "line": 42,
+   "detail": "SSH keys: **git** — `git:github.com/user/repo@v1`, `git:git@github.com:user/repo@v1`, `https://github.com/user/repo@v1`, `ssh://git@github.com/user/repo@v1`. Wi",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/packages.md",
+   "line": 67,
+   "detail": "package install (check pinning): Third-party runtime dependencies belong in `dependencies`; Pi runs `npm install` when installing from npm or git.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/pi-mcp-adapter.md",
+   "line": 23,
+   "detail": "agent configuration: 5. `.mcp.json` — project-local shared (preferred for projects)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/pi-mcp-adapter.md",
+   "line": 46,
+   "detail": "agent configuration: Each directory needs a valid Agent Plugins 1.0 `plugin.json`; a root `mcp.json` there contributes `mcpServers` entries prefixed `<plugin>__",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/pi-mcp-adapter.md",
+   "line": 104,
+   "detail": "`toolPrefix` (`\"server\"` default, `\"short\"` strips a `-mcp` suffix, `\"none\"`, `\"mcp\"` prefixes `mcp__`; per-server `toolPrefix` overrides it), `idleTimeout` (mi",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/pi-mcp-adapter.md",
+   "line": 168,
+   "detail": "agent configuration: `/mcp-adapter` (interactive panel: status, tools, direct/proxy toggles, reconnect, `ctrl+a` or Enter for OAuth, Save on `ctrl+s` — remappab",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/pi-mcp-adapter.md",
+   "line": 198,
+   "detail": "agent configuration: Project `.mcp.json` and `.pi/mcp-adapter.json` servers follow Pi trust and a separate approval tied to the effective server definition. Tru",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/pi-subagents.md",
+   "line": 256,
+   "detail": ".env file: The worktree setup hook runs once per created worktree with an absolute, `~/`, or repo-relative path (bare command names rejected). stdin is JSON wit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/quickstart.md",
+   "line": 12,
+   "detail": "package install (check pinning): npm install -g --ignore-scripts @earendil-works/pi-coding-agent@0.99.2",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/quickstart.md",
+   "line": 53,
+   "detail": "agent configuration: - `AGENTS.md` or `CLAUDE.md` from parent directories and the current directory",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/quickstart.md",
+   "line": 55,
+   "detail": "agent configuration: A directory containing `AGENTS.override.md` contributes that file instead of its `AGENTS.md`/`CLAUDE.md`. Run `/reload` or restart after ch",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/sdk.md",
+   "line": 12,
+   "detail": "package install (check pinning): npm install @earendil-works/pi-coding-agent@0.99.2",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/security.md",
+   "line": 26,
+   "detail": "agent configuration: Declining skips protected resources. Context files — `AGENTS.override.md`, `AGENTS.md`, and `CLAUDE.md` — load regardless of trust unless c",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "references/settings.md",
+   "line": 109,
+   "detail": "Built-in extensions can be disabled with `-builtin:mcp`, `-builtin:llama.cpp`, `-builtin:codemode`, or `-builtin:tool-search` in `extensions`; project `+builtin",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/shell-aliases.md",
+   "line": 22,
+   "detail": "persistence location: Run `/reload`, then `!ll`. The prefix runs before every Bash command. Do not parse/evaluate arbitrary alias lines from `.zshrc` or source ",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/skills.md",
+   "line": 32,
+   "detail": "agent configuration: { \"skills\": [\"~/.claude/skills\", \"~/.codex/skills\"] }",
+   "hard": false
+  },
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "references/skills.md",
+   "line": 69,
+   "detail": "| `allowed-tools` | No | Space-delimited pre-approved tools (experimental). |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/termux.md",
+   "line": 20,
+   "detail": "package install (check pinning): npm install -g --ignore-scripts @earendil-works/pi-coding-agent@0.99.2",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/usage.md",
+   "line": 60,
+   "detail": "agent configuration: Pi loads `AGENTS.md` or `CLAUDE.md` from `~/.pi/agent/AGENTS.md`, parent directories walking up from cwd, and the current directory. A dire",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1304,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7747,
+   "kind": "text"
+  },
+  {
+   "file": "references/compaction.md",
+   "bytes": 5899,
+   "kind": "text"
+  },
+  {
+   "file": "references/containerization.md",
+   "bytes": 4170,
+   "kind": "text"
+  },
+  {
+   "file": "references/custom-provider.md",
+   "bytes": 9382,
+   "kind": "text"
+  },
+  {
+   "file": "references/development.md",
+   "bytes": 2017,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment-variables.md",
+   "bytes": 4204,
+   "kind": "text"
+  },
+  {
+   "file": "references/extensions.md",
+   "bytes": 20359,
+   "kind": "text"
+  },
+  {
+   "file": "references/json.md",
+   "bytes": 3801,
+   "kind": "text"
+  },
+  {
+   "file": "references/keybindings.md",
+   "bytes": 5761,
+   "kind": "text"
+  },
+  {
+   "file": "references/llama-cpp.md",
+   "bytes": 3581,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp.md",
+   "bytes": 6090,
+   "kind": "text"
+  },
+  {
+   "file": "references/models.md",
+   "bytes": 9746,
+   "kind": "text"
+  },
+  {
+   "file": "references/overview.md",
+   "bytes": 2404,
+   "kind": "text"
+  },
+  {
+   "file": "references/packages.md",
+   "bytes": 6489,
+   "kind": "text"
+  },
+  {
+   "file": "references/pi-interview.md",
+   "bytes": 8243,
+   "kind": "text"
+  },
+  {
+   "file": "references/pi-mcp-adapter.md",
+   "bytes": 24697,
+   "kind": "text"
+  },
+  {
+   "file": "references/pi-subagents.md",
+   "bytes": 46246,
+   "kind": "text"
+  },
+  {
+   "file": "references/pi-web-access.md",
+   "bytes": 15459,
+   "kind": "text"
+  },
+  {
+   "file": "references/prompt-templates.md",
+   "bytes": 1853,
+   "kind": "text"
+  },
+  {
+   "file": "references/providers.md",
+   "bytes": 9404,
+   "kind": "text"
+  },
+  {
+   "file": "references/quickstart.md",
+   "bytes": 3020,
+   "kind": "text"
+  },
+  {
+   "file": "references/rpc.md",
+   "bytes": 9674,
+   "kind": "text"
+  },
+  {
+   "file": "references/sdk.md",
+   "bytes": 13976,
+   "kind": "text"
+  },
+  {
+   "file": "references/security.md",
+   "bytes": 4830,
+   "kind": "text"
+  },
+  {
+   "file": "references/session-format.md",
+   "bytes": 6351,
+   "kind": "text"
+  },
+  {
+   "file": "references/sessions.md",
+   "bytes": 3112,
+   "kind": "text"
+  },
+  {
+   "file": "references/settings.md",
+   "bytes": 8670,
+   "kind": "text"
+  },
+  {
+   "file": "references/shell-aliases.md",
+   "bytes": 794,
+   "kind": "text"
+  },
+  {
+   "file": "references/skills.md",
+   "bytes": 4250,
+   "kind": "text"
+  },
+  {
+   "file": "references/terminal-setup.md",
+   "bytes": 4543,
+   "kind": "text"
+  },
+  {
+   "file": "references/termux.md",
+   "bytes": 1624,
+   "kind": "text"
+  },
+  {
+   "file": "references/themes.md",
+   "bytes": 2316,
+   "kind": "text"
+  },
+  {
+   "file": "references/tmux.md",
+   "bytes": 1829,
+   "kind": "text"
+  },
+  {
+   "file": "references/tui.md",
+   "bytes": 7977,
+   "kind": "text"
+  },
+  {
+   "file": "references/usage.md",
+   "bytes": 8948,
+   "kind": "text"
+  },
+  {
+   "file": "references/windows.md",
+   "bytes": 1165,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2482,
+   "kind": "text"
+  }
+ ]
+}

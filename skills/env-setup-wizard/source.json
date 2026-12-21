@@ -1,0 +1,68 @@
+{
+  "id": "env-setup-wizard",
+  "name": "Environment Setup Wizard",
+  "description": "Sets up environment variables and .env files for an app: a commented .env.example template, type-safe validation with Zod (and T3 Env for Next.js), .gitignore rules and security practices such as never committing secrets.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/onewave-ai/claude-skills",
+    "path": "env-setup-wizard",
+    "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "OneWave AI",
+      "url": "https://github.com/onewave-ai",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 OneWave AI",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7291c8af4046ef34de084a1e8a600e02b94a56f14586885a9685f2176a6d717f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/env-setup-wizard/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/env-setup-wizard/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

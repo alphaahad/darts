@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\clarion-sec-research",
+ "content_sha256": "1a1677e7f0f8ee41d2a801d142c565f36d32f4885743ffec40d1b5270492ea50",
+ "files": 3,
+ "code_files": 1,
+ "code_lines": 600,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "SKILL.md:8"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9143,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/research.py",
+   "bytes": 21096,
+   "kind": "code"
+  }
+ ]
+}

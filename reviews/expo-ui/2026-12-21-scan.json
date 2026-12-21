@@ -1,0 +1,86 @@
+{
+ "folder": "skills/expo-ui",
+ "content_sha256": "451ad38a40a2fb9fd4ce920a59e4cc15eb4456a01c5cf17f830a25e427077cbc",
+ "files": 10,
+ "code_files": 1,
+ "code_lines": 193,
+ "suggested_min_class": "C",
+ "domains": {
+  "developer.android.com": [
+   "references/jetpack-compose.md:34"
+  ],
+  "docs.expo.dev": [
+   "references/drop-in-replacements.md:24",
+   "references/drop-in-replacements.md:25",
+   "references/jetpack-compose.md:43",
+   "references/jetpack-compose.md:44",
+   "references/jetpack-compose.md:61"
+  ],
+  "fonts.google.com": [
+   "references/jetpack-compose.md:66"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "m3.material.io": [
+   "references/jetpack-compose.md:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 776,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7494,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 726,
+   "kind": "text"
+  },
+  {
+   "file": "references/drop-in-replacements.md",
+   "bytes": 2112,
+   "kind": "text"
+  },
+  {
+   "file": "references/jetpack-compose.md",
+   "bytes": 5590,
+   "kind": "text"
+  },
+  {
+   "file": "references/swift-ui.md",
+   "bytes": 4470,
+   "kind": "text"
+  },
+  {
+   "file": "references/universal.md",
+   "bytes": 4896,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/list-components.js",
+   "bytes": 7536,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2337,
+   "kind": "text"
+  }
+ ]
+}

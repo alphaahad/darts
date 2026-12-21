@@ -1,0 +1,68 @@
+{
+ "folder": "skills/chief-ai-officer-advisor",
+ "content_sha256": "8232e86834b1e7a2b8f333e2958062a5cbee22ef58d900c16585705b2dd1b0de",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1194,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14417,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai_cost_economics.md",
+   "bytes": 10804,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai_risk_governance.md",
+   "bytes": 14000,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai_team_org_evolution.md",
+   "bytes": 12226,
+   "kind": "text"
+  },
+  {
+   "file": "references/model_buildvsbuy_strategy.md",
+   "bytes": 8180,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ai_cost_economics.py",
+   "bytes": 16822,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ai_risk_classifier.py",
+   "bytes": 20930,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/model_buildvsbuy_calculator.py",
+   "bytes": 17453,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

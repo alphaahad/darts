@@ -1,7 +1,7 @@
 {
   "id": "trl-training",
   "name": "Trl Training",
-  "description": "Post-train LLMs with TRL (Transformers Reinforcement Learning) \u2014 SFT, DPO, GRPO, KTO, and reward-model training. Use when writing or debugging training code with the TRL Python API or the trl CLI.",
+  "description": "Post-train LLMs with TRL (Transformers Reinforcement Learning) — SFT, DPO, GRPO, KTO, and reward-model training. Use when writing or debugging training code with the TRL Python API or the trl CLI.",
   "categories": {
     "primary": "engineering/ml-ai",
     "also": [
@@ -65,7 +65,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/trl-training/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/trl-training/2026-12-14-checklist.md",
     "approved": "2026-12-14",

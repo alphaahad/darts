@@ -9,6 +9,8 @@ author: Claude Code
 tags: [dashboard-builder]
 ---
 
+*Modified by Darts, 2026-12-21: removed the promotional footer line.*
+
 # Dashboard Builder
 
 ## Overview
@@ -62,6 +64,3 @@ Required: python, streamlit, plotly
 
 Available on: claude.ai, claude-code, api
 
----
-
-*Part of the [claude-skills](https://github.com/inbharatai/claude-skills) collection — 183+ skills for Claude.*

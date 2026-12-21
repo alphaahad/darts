@@ -1,0 +1,36 @@
+{
+ "folder": "skills/paper-plan",
+ "content_sha256": "90988e1f5a4c35acb5f28b00e6f241ffdc460438e5daf8d800ef64fdbaac074b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "SKILL.md:145",
+   "SKILL.md:395",
+   "SKILL.md:395"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 894,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 22520,
+   "kind": "text"
+  }
+ ]
+}

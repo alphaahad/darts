@@ -1,0 +1,41 @@
+{
+ "folder": "skills/getsentry-doc-coauthoring",
+ "content_sha256": "50c654a4706079307cac7bfa91173fe3f372ddc8b4a8da16765c074af22e34d7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "claude.ai": [
+   "SKILL.md:303"
+  ],
+  "github.com": [
+   "SKILL.md:379",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16346,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2006,
+   "kind": "text"
+  }
+ ]
+}

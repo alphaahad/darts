@@ -1,0 +1,105 @@
+{
+ "folder": "skills/claude-settings-audit",
+ "content_sha256": "74c79a1aff72c5580b12ee598adc19cd9ced1cf6ff5e3a3c042c3079c7517522",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "mcp.sentry.dev": [
+   "SKILL.md:228"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 52,
+   "detail": "agent configuration: cat .claude/settings.json 2>/dev/null || echo \"No existing settings\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 213,
+   "detail": "agent configuration: MCP servers are configured in `.mcp.json` (not `settings.json`). Check for existing config:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 216,
+   "detail": "agent configuration: cat .mcp.json 2>/dev/null || echo \"No existing .mcp.json\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 221,
+   "detail": "agent configuration: Add to `.mcp.json` (replace `{org-slug}` and `{project-slug}` with your Sentry organization and project slugs):",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 236,
+   "detail": "agent configuration: Add to `.mcp.json`:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 276,
+   "detail": "agent configuration: ## Recommended .claude/settings.json",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 289,
+   "detail": "agent configuration: ## Recommended .mcp.json (if applicable)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 291,
+   "detail": "agent configuration: If you use Sentry or Linear, add the MCP config to `.mcp.json`...",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12413,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1989,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "folder": "skills/ontology-term-resolution",
+ "content_sha256": "7e68cdd4f9bbf43bc889840a46173c74a83e3e75b20713d07423e57d0adddbc7",
+ "files": 15,
+ "code_files": 7,
+ "code_lines": 1901,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.cellosaurus.org": [
+   "references/ontology-registry.md:36"
+  ],
+  "bioregistry.io": [
+   "SKILL.md:5",
+   "references/companion-apis.md:16",
+   "references/companion-apis.md:17",
+   "references/companion-apis.md:17",
+   "scripts/id_client.py:12"
+  ],
+  "docs.identifiers.org": [
+   "references/companion-apis.md:65"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/companion-apis.md:109",
+   "references/companion-apis.md:111",
+   "references/companion-apis.md:138"
+  ],
+  "identifiers.org": [
+   "references/companion-apis.md:79",
+   "references/companion-apis.md:90",
+   "scripts/id_client.py:201"
+  ],
+  "ontobee.org": [
+   "references/companion-apis.md:155",
+   "references/companion-apis.md:161",
+   "references/companion-apis.md:170",
+   "scripts/id_client.py:43"
+  ],
+  "purl.obolibrary.org": [
+   "SKILL.md:61",
+   "references/companion-apis.md:171",
+   "references/ols4-api.md:68",
+   "references/ols4-api.md:90",
+   "scripts/ols_client.py:56"
+  ],
+  "resolver.api.identifiers.org": [
+   "SKILL.md:5",
+   "references/companion-apis.md:38",
+   "references/companion-apis.md:65",
+   "references/companion-apis.md:95",
+   "references/companion-apis.md:96"
+  ],
+  "www.ebi.ac.uk": [
+   "SKILL.md:5",
+   "SKILL.md:5",
+   "SKILL.md:207",
+   "references/companion-apis.md:107",
+   "references/ols4-api.md:3"
+  ],
+  "www.orpha.net": [
+   "references/ols4-api.md:92",
+   "scripts/ols_client.py:53",
+   "scripts/ols_client.py:54",
+   "scripts/ols_client.py:307"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 947,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14085,
+   "kind": "text"
+  },
+  {
+   "file": "references/companion-apis.md",
+   "bytes": 9775,
+   "kind": "text"
+  },
+  {
+   "file": "references/curation-rules.md",
+   "bytes": 6196,
+   "kind": "text"
+  },
+  {
+   "file": "references/ols4-api.md",
+   "bytes": 7797,
+   "kind": "text"
+  },
+  {
+   "file": "references/ontology-registry.md",
+   "bytes": 6402,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/id_client.py",
+   "bytes": 12126,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/lookup_prefix.py",
+   "bytes": 6645,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/map_terms.py",
+   "bytes": 7754,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/ols_client.py",
+   "bytes": 16248,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/resolve_terms.py",
+   "bytes": 8780,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_terms.py",
+   "bytes": 11293,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/zooma_client.py",
+   "bytes": 5513,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2556,
+   "kind": "text"
+  }
+ ]
+}

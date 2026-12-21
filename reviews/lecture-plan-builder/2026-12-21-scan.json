@@ -1,0 +1,33 @@
+{
+ "folder": "skills/lecture-plan-builder",
+ "content_sha256": "5d390ac57a3e58e85e0e863f33ec55774555adac4466c1a4a6f843801da6e8d5",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6828,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1945,
+   "kind": "text"
+  }
+ ]
+}

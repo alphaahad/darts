@@ -1,0 +1,109 @@
+{
+ "folder": "skills/flowio",
+ "content_sha256": "4d9420ae0b486dc3490ece173d5521c58ae7d2c23b560db342e9ce7fa63541d4",
+ "files": 10,
+ "code_files": 1,
+ "code_lines": 465,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "references/sources.md:51",
+   "references/sources.md:55"
+  ],
+  "flowio.readthedocs.io": [
+   "SKILL.md:272",
+   "references/sources.md:28",
+   "references/sources.md:30",
+   "references/sources.md:33"
+  ],
+  "flowkit.readthedocs.io": [
+   "references/sources.md:77"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/sources.md:15",
+   "references/sources.md:19",
+   "references/sources.md:21"
+  ],
+  "numpy.org": [
+   "references/sources.md:66"
+  ],
+  "pandas.pydata.org": [
+   "references/sources.md:68"
+  ],
+  "pmc.ncbi.nlm.nih.gov": [
+   "references/sources.md:57"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "references/sources.md:49",
+   "references/sources.md:53"
+  ],
+  "pypi.org": [
+   "references/sources.md:13"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "package install (check pinning): uv pip install \"flowio==1.4.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 771,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13327,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 12905,
+   "kind": "text"
+  },
+  {
+   "file": "references/fcs_semantics.md",
+   "bytes": 10912,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 5992,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 12346,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 12208,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/inspect_fcs.py",
+   "bytes": 15562,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2234,
+   "kind": "text"
+  }
+ ]
+}

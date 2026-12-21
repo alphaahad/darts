@@ -1,0 +1,72 @@
+{
+ "folder": "skills/attribution",
+ "content_sha256": "3d5e10361177927fe50d73cf8da61834af9799b707feef5372910c3f81154c6e",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:215",
+   "SKILL.md:219",
+   "SKILL.md:220",
+   "SKILL.md:221",
+   "SKILL.md:222"
+  ],
+  "research.google.com": [
+   "references/measurement-paradigms.md:55"
+  ],
+  "www.cochrane.org": [
+   "references/measurement-paradigms.md:54"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 24348,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 13186,
+   "kind": "text"
+  },
+  {
+   "file": "references/attribution-models.md",
+   "bytes": 6783,
+   "kind": "text"
+  },
+  {
+   "file": "references/by-business-type.md",
+   "bytes": 7857,
+   "kind": "text"
+  },
+  {
+   "file": "references/demo-attribution.md",
+   "bytes": 3406,
+   "kind": "text"
+  },
+  {
+   "file": "references/first-party-tracking.md",
+   "bytes": 19867,
+   "kind": "text"
+  },
+  {
+   "file": "references/measurement-paradigms.md",
+   "bytes": 10598,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2083,
+   "kind": "text"
+  }
+ ]
+}

@@ -52,3 +52,7 @@ None - copied verbatim.
 
 ## Notes
 Large developer reference for building Zoom Apps. Documentation only, no scripts. Examples use illustrative credentials and placeholder ngrok hosts.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

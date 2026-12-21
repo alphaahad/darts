@@ -1,0 +1,45 @@
+{
+ "folder": "skills/stripe-implementation-planner",
+ "content_sha256": "d8c452571f7cc393535ae4b2b25c3a196b7df33fd20c2d6ba73a388cc073abc2",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.stripe.com": [
+   "SKILL.md:64"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "package install (check pinning): 3. Check that the Stripe CLI is available with `which stripe && stripe --version`. Before running any installer, including a fa",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6570,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1845,
+   "kind": "text"
+  }
+ ]
+}

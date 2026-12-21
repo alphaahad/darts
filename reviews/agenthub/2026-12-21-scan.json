@@ -1,0 +1,95 @@
+{
+ "folder": "skills/agenthub",
+ "content_sha256": "1ab3458f6d7dcea4f1579a0100eaa6f67ec9082e439fe21c6c728306775647b6",
+ "files": 12,
+ "code_files": 6,
+ "code_lines": 1729,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/dry_run.py",
+   "line": 226,
+   "detail": "agent configuration: \"CLAUDE.md\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/dry_run.py",
+   "line": 253,
+   "detail": "agent configuration: (\"CLAUDE.md\", \"content drafts\"),",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8418,
+   "kind": "text"
+  },
+  {
+   "file": "references/agent-templates.md",
+   "bytes": 7992,
+   "kind": "text"
+  },
+  {
+   "file": "references/coordination-strategies.md",
+   "bytes": 6142,
+   "kind": "text"
+  },
+  {
+   "file": "references/dag-patterns.md",
+   "bytes": 4240,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/board_manager.py",
+   "bytes": 8828,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dag_analyzer.py",
+   "bytes": 9217,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dry_run.py",
+   "bytes": 11737,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/hub_init.py",
+   "bytes": 8791,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/result_ranker.py",
+   "bytes": 10877,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/session_manager.py",
+   "bytes": 10293,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1969,
+   "kind": "text"
+  }
+ ]
+}

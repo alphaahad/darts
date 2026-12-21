@@ -39,32 +39,36 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "debfbd525cbe02a5764c0d2fcf00c8e863d9a84ab80fa97a1f0693982105decb",
-  "risk_class": "A",
+  "content_sha256": "ac1b6148877b31e683f2a6cbd05ab7f155418d158e5d0e55e91743eaf1fbd0da",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "api.cloudflare.com"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "deploy a Worker to the user's Cloudflare account (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/bun-cloudflare-workers/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/bun-cloudflare-workers/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

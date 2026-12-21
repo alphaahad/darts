@@ -1,0 +1,49 @@
+{
+ "folder": "skills/consciousness-council",
+ "content_sha256": "12f23b1ef657de276df896633300c180fbc47de3ed650aef8c5e1e9e747776e1",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "arxiv.org": [
+   "SKILL.md:172",
+   "SKILL.md:172"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "themindbook.app": [
+   "SKILL.md:176",
+   "SKILL.md:176"
+  ],
+  "www.ahkstrategies.net": [
+   "SKILL.md:176"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14108,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced-configurations.md",
+   "bytes": 6711,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1960,
+   "kind": "text"
+  }
+ ]
+}

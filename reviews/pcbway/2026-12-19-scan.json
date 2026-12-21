@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\pcbway",
+ "content_sha256": "12168b25ae71051f2ebb04a0376038c3e29f80957ed6869f5aca5ded9613cb64",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api-partner.pcbway.com": [
+   "SKILL.md:141",
+   "SKILL.md:149"
+  ],
+  "www.pcbway.com": [
+   "SKILL.md:156",
+   "SKILL.md:157"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8859,
+   "kind": "text"
+  }
+ ]
+}

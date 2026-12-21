@@ -1,0 +1,71 @@
+{
+  "id": "multiplayer-sync",
+  "name": "Multiplayer Sync (Godot)",
+  "description": "Godot 4.3+ guide to synchronising multiplayer state: MultiplayerSynchronizer setup and authority, property sync, interpolation, client-side prediction and reconciliation, lag compensation, state vs input sync, and bandwidth optimisation, with GDScript and C# examples and a checklist.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jame581/godotprompter",
+    "path": "skills/multiplayer-sync",
+    "commit": "27fb5b28aadc795f4bc5a1aac2c20ee5406c24ee",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Jan MesarÄ",
+      "url": "https://github.com/jame581",
+      "role": "author"
+    },
+    {
+      "name": "GodotPrompter Contributors",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 GodotPrompter Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "31f088775cc15804cde040755503cb05099a9680e1bd9ea7b69ff00e6ec78f36",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/multiplayer-sync/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/multiplayer-sync/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

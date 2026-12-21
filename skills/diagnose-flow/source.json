@@ -1,0 +1,75 @@
+{
+  "id": "diagnose-flow",
+  "name": "Diagnose a Failed Power Automate Flow Run",
+  "description": "Investigates one failed Power Automate flow run (environment, flow and run IDs) through the FlowAgent MCP tools: finds the root-cause action, explains the failure and proposes a fix. Changes are only previewed; nothing is applied, published or re-run until you approve.",
+  "categories": {
+    "primary": "business/operations",
+    "also": [
+      "engineering/devops"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/microsoft/power-platform-skills",
+    "path": "plugins/power-automate/skills/diagnose-flow",
+    "commit": "e1c512b27131796598777f50a5c66b3407ac1093",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Microsoft",
+      "url": "https://github.com/microsoft",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) Microsoft Corporation.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "610d0ad28cdaf07bc298284b71cdd133578559be3d2b0b0ed6a5164f4a6d13a2",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [
+      "make.powerautomate.com"
+    ],
+    "credentials": [
+      "POWER_AUTOMATE_MICROSOFT_SIGNIN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": [
+      "edit or update a flow definition, only after the user approves a previewed diff"
+    ]
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/diagnose-flow/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/diagnose-flow/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

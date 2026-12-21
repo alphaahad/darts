@@ -1,0 +1,129 @@
+{
+ "folder": "skills/eas-app-stores",
+ "content_sha256": "dd1ba328ac7270b2e59870f992a128cadbe5f89862f44dd742e835bf3cf2e8a6",
+ "files": 12,
+ "code_files": 1,
+ "code_lines": 64,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "references/app-store-metadata.md:293"
+  ],
+  "developer.apple.com": [
+   "references/ios-app-store.md:26",
+   "references/ios-app-store.md:161",
+   "references/ios-app-store.md:164",
+   "references/ios-app-store.md:165",
+   "references/native-ios.md:141"
+  ],
+  "docs.expo.dev": [
+   "SKILL.md:18",
+   "SKILL.md:196",
+   "references/ios-app-store.md:159",
+   "references/native-ios.md:5",
+   "references/native-ios.md:59"
+  ],
+  "example.com": [
+   "references/app-store-metadata.md:71",
+   "references/app-store-metadata.md:72",
+   "references/app-store-metadata.md:73"
+  ],
+  "expo.dev": [
+   "SKILL.md:10"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/app-store-metadata.md:1",
+   "references/ios-app-store.md:1",
+   "references/native-ios.md:1"
+  ],
+  "marketplace.visualstudio.com": [
+   "references/app-store-metadata.md:450"
+  ],
+  "play.google.com": [
+   "references/play-store.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/ios-app-store.md",
+   "line": 284,
+   "detail": "browser or OS credential store: Ask the account owner to inspect the selected team's credentials through the EAS dashboard or `npx --no eas-cli credentials -p i",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/play-store.md",
+   "line": 129,
+   "detail": "browser or OS credential store: Have the account owner inspect the selected app's signing status in Play Console/EAS or `npx --no eas-cli credentials -p android",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 948,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13757,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 347,
+   "kind": "text"
+  },
+  {
+   "file": "references/app-store-metadata.md",
+   "bytes": 15561,
+   "kind": "text"
+  },
+  {
+   "file": "references/ios-app-store.md",
+   "bytes": 14388,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-ios.md",
+   "bytes": 10790,
+   "kind": "text"
+  },
+  {
+   "file": "references/play-store.md",
+   "bytes": 8745,
+   "kind": "text"
+  },
+  {
+   "file": "references/testflight.md",
+   "bytes": 7493,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 4599,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/status-summary.cjs",
+   "bytes": 2293,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2530,
+   "kind": "text"
+  }
+ ]
+}

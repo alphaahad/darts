@@ -1,0 +1,37 @@
+{
+ "folder": "skills/stakeholder-map",
+ "content_sha256": "0be9eb7f50428c161b314d29f1d7a0e3329c10bc217d6bdc01fe988a6d1df23b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10318,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2003,
+   "kind": "text"
+  }
+ ]
+}

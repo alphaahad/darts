@@ -1,0 +1,30 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\transcription-to-content",
+ "content_sha256": "328b33918c4b33afcfec3762432d6a0cd5799e0501d8e710c45febbc24da2e74",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "airtable.com": [
+   "SKILL.md:563"
+  ],
+  "notion.so": [
+   "SKILL.md:562"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1061,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18924,
+   "kind": "text"
+  }
+ ]
+}

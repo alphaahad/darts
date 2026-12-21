@@ -39,12 +39,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "eb1a00102cb156a71c94f2d8ab37d6bca5200b4a800d18cace050ced7112d0d8",
+  "content_sha256": "bddad1d5969d57e084b023993452afc25ee19543f7c653f8cfd51eced731d497",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/web-perf/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/web-perf/2026-12-14-checklist.md",
     "approved": "2026-12-14",

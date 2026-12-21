@@ -1,0 +1,57 @@
+{
+ "folder": "skills/sandbox-stable",
+ "content_sha256": "d301edf9f8935eff0e5f6346e35273f296faee874522f226a991321a91aa28a8",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:8",
+   "SKILL.md:12",
+   "SKILL.md:29",
+   "SKILL.md:33",
+   "SKILL.md:46"
+  ],
+  "github.com": [
+   "SKILL.md:33",
+   "SKILL.md:90",
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 642,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9610,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2711,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2031,
+   "kind": "text"
+  }
+ ]
+}

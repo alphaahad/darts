@@ -1,0 +1,33 @@
+{
+ "folder": "skills/cco-review",
+ "content_sha256": "b7d5c3c00fb879161970e8058f1f0d56f188ad2d4ef27ff36edc5e5a73380d08",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5310,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1800,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/embedded-test-plan",
+ "content_sha256": "ea093c4d3de6ff075aa159f16d1ac5bd4b192fb9cfa243b58085e490e6bafd37",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8390,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1906,
+   "kind": "text"
+  }
+ ]
+}

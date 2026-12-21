@@ -1,0 +1,96 @@
+{
+ "folder": "skills/agent-decision-receipts",
+ "content_sha256": "fea34593a7c88fac065b3f214960851e05765c82a2ed537615d03657081c3be7",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 103,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 5,
+   "detail": "package install (check pinning): - Pin pip install \"openagentontology[pq]\" to a specific version in SKILL.md, references/receipt-fields.md, and scripts/build_ac",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 30,
+   "detail": "package install (check pinning): pip install \"openagentontology[pq]==0.1.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "package install (check pinning): > **Dependency note.** This skill delegates the signing to `openagentontology` (Apache-2.0, opt-in `pip install`). The script s",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 104,
+   "detail": "package install (check pinning): - OpenAgentOntology (Apache-2.0): the open receipt primitive this skill drives — `pip install \"openagentontology[pq]==0.1.0\"`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/receipt-fields.md",
+   "line": 63,
+   "detail": "package install (check pinning): Install both legs: `pip install \"openagentontology[pq]==0.1.0\"`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/build_action_manifest.py",
+   "line": 6,
+   "detail": "package install (check pinning): The actual signing is done by the OpenAgentOntology receipt primitive (pip install",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 369,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7854,
+   "kind": "text"
+  },
+  {
+   "file": "references/receipt-fields.md",
+   "bytes": 4825,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/build_action_manifest.py",
+   "bytes": 4462,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1928,
+   "kind": "text"
+  }
+ ]
+}

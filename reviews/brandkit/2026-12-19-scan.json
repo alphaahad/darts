@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\brandkit",
+ "content_sha256": "853ac410660f62ddf9be793d0fc3d1473cbfb770509ab642e182dbe6c99d59e9",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: the design-system library. Install it with `npx ux-ui-agent-skills@3.1.1 init`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "npx runs a package from the registry: or as the Claude Code plugin. `npx skills@1.7.6 add` copies the skill folder and",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3909,
+   "kind": "text"
+  }
+ ]
+}

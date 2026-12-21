@@ -1,0 +1,38 @@
+{
+ "folder": "skills/architect",
+ "content_sha256": "cda393f126c1ad8100d439948a6b3ebe886c880d4363dfb841d02195a4fc846d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1583,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 91,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1967,
+   "kind": "text"
+  }
+ ]
+}

@@ -3,6 +3,8 @@ name: brainstorm-ideas-new
 description: "Brainstorm feature ideas for a new product in initial discovery from PM, Designer, and Engineer perspectives. Use when starting product discovery for a new product, exploring features for a startup idea, or doing initial ideation."
 ---
 
+*Modified by Darts, 2026-12-21: removed the paid video course (Masterclass) links.*
+
 ## Brainstorm Product Ideas (New Product)
 
 Multi-perspective ideation for initial product discovery of a new product. Generates specific feature ideas from PM, Designer, and Engineer viewpoints.
@@ -42,5 +44,3 @@ Think step by step. Save substantial output as a markdown document.
 ### Further Reading
 
 - [Startup Canvas: Product Strategy and a Business Model for a New Product](https://www.productcompass.pm/p/startup-canvas)
-- [Product Innovation Masterclass](https://www.productcompass.pm/p/product-innovation-masterclass) (video course)
-- [Continuous Product Discovery Masterclass (CPDM)](https://www.productcompass.pm/p/cpdm) (video course)

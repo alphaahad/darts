@@ -1,0 +1,32 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\pm-skill-creator",
+ "content_sha256": "9a6841b1501c6152456a7329146d7b2ff0f334c9e2988fda446c7dab6757c069",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 326,
+   "detail": "agent configuration: - `CLAUDE.md` — Master skill distillation protocol and quality standards",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 20850,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18096,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "folder": "skills/secret-serialization",
+ "content_sha256": "9b5a500ca62e6c7d5e4078b56d3a29046f74b5c9d52ed7aac9500ed119847d50",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.invalid": [
+   "references/javascript-typescript.md:96"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 22,
+   "detail": ".env file: - Hardcoded secret literals and committed `.env` files are out of scope.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SPEC.md",
+   "line": 20,
+   "detail": ".env file: - Hardcoded secret literals and committed `.env` files. Secret scanners cover those.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10543,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCES.md",
+   "bytes": 7042,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 5299,
+   "kind": "text"
+  },
+  {
+   "file": "references/javascript-typescript.md",
+   "bytes": 5284,
+   "kind": "text"
+  },
+  {
+   "file": "references/python.md",
+   "bytes": 10295,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1987,
+   "kind": "text"
+  }
+ ]
+}

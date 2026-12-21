@@ -1,0 +1,40 @@
+{
+ "folder": "skills/page-composition",
+ "content_sha256": "89da3299e70c30907e77dab594940663f4deb6daf06095ef271c959434659f6c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 857,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1098,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15308,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2085,
+   "kind": "text"
+  }
+ ]
+}

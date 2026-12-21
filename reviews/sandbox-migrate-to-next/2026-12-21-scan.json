@@ -1,0 +1,80 @@
+{
+ "folder": "skills/sandbox-migrate-to-next",
+ "content_sha256": "d83912fff33445da2b6919fa020779b400db149f747e59a198fff8e4c73a44b1",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:10",
+   "SKILL.md:10",
+   "SKILL.md:12",
+   "SKILL.md:55",
+   "SKILL.md:93"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 63,
+   "detail": "dynamic eval/exec: Also: string `exec(`, `cd` then a later `exec`, bare `createCodeContext` / `runCode` on `Sandbox`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 77,
+   "detail": "package install (check pinning): npm install @cloudflare/sandbox@next",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 157,
+   "detail": "npx runs a package from the registry: npx wrangler deploy --containers-rollout=immediate",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 651,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8278,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2729,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2056,
+   "kind": "text"
+  }
+ ]
+}

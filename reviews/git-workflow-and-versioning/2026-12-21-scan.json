@@ -1,0 +1,88 @@
+{
+ "folder": "skills/git-workflow-and-versioning",
+ "content_sha256": "a7e9bf497ff062706f6b677662be83d309006cf67767a31c9ca4528d172b5141",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cli.github.com": [
+   "references/shared/agent-first-clis.md:56"
+  ],
+  "git-scm.com": [
+   "references/shared/agent-first-clis.md:48",
+   "references/shared/agent-first-clis.md:48"
+  ],
+  "github.com": [
+   "references/shared/agent-first-clis.md:40",
+   "references/shared/agent-first-clis.md:40",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 234,
+   "detail": "npx runs a package from the registry: npx tsc --noEmit",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 252,
+   "detail": ".env file: - **Don't commit** build output (`dist/`, `.next/`), environment files (`.env`), or IDE config (`.vscode/settings.json` unless shared)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 253,
+   "detail": ".env file: - **Have a `.gitignore`** that covers: `node_modules/`, `dist/`, `.env`, `.env.local`, `*.pem`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 327,
+   "detail": ".env file: | \"I don't need a .gitignore\" | Until `.env` with production secrets gets committed. Set it up immediately. |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 338,
+   "detail": ".env file: - Committing `node_modules/`, `.env`, or build artifacts",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14668,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/agent-first-clis.md",
+   "bytes": 4812,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2115,
+   "kind": "text"
+  }
+ ]
+}

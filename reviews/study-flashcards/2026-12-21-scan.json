@@ -1,0 +1,56 @@
+{
+ "folder": "skills/study-flashcards",
+ "content_sha256": "c23d6546b45ca69bb748676e52833c977c2355cd51b67a9eca5c3d43af84fad2",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "metadata.json:7",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 804,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1312,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9563,
+   "kind": "text"
+  },
+  {
+   "file": "assets/flashcard-quiz-app.html",
+   "bytes": 20075,
+   "kind": "text"
+  },
+  {
+   "file": "metadata.json",
+   "bytes": 507,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2013,
+   "kind": "text"
+  }
+ ]
+}

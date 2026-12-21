@@ -1,0 +1,41 @@
+{
+ "folder": "skills/accessibility-fix-sweep-track",
+ "content_sha256": "40330e7eace09fec9d14457fe7619909b0a53e32f8fd7fd471c2089ebb1b2ebc",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7336,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 324,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2014,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "folder": "skills/marketing-demand-acquisition",
+ "content_sha256": "1b8e34f421c0254f8a97ea1467cdbd08d6da7ac013e7a3e651b37197566aebd2",
+ "files": 8,
+ "code_files": 1,
+ "code_lines": 112,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9825,
+   "kind": "text"
+  },
+  {
+   "file": "references/attribution-guide.md",
+   "bytes": 5839,
+   "kind": "text"
+  },
+  {
+   "file": "references/campaign-templates.md",
+   "bytes": 6175,
+   "kind": "text"
+  },
+  {
+   "file": "references/hubspot-workflows.md",
+   "bytes": 4741,
+   "kind": "text"
+  },
+  {
+   "file": "references/international-playbooks.md",
+   "bytes": 5470,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/calculate_cac.py",
+   "bytes": 3803,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

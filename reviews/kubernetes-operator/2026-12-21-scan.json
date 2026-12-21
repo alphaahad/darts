@@ -1,0 +1,78 @@
+{
+ "folder": "skills/kubernetes-operator",
+ "content_sha256": "9d9ffe10c5c1b6367e09009c5a0ea4a60902b4c6c3aac16360dab93ae66a5b78",
+ "files": 12,
+ "code_files": 4,
+ "code_lines": 583,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11181,
+   "kind": "text"
+  },
+  {
+   "file": "assets/crd_template.yaml",
+   "bytes": 2691,
+   "kind": "text"
+  },
+  {
+   "file": "assets/reconcile_skeleton.go",
+   "bytes": 4174,
+   "kind": "code"
+  },
+  {
+   "file": "references/crd_design.md",
+   "bytes": 7194,
+   "kind": "text"
+  },
+  {
+   "file": "references/operator_pattern.md",
+   "bytes": 7309,
+   "kind": "text"
+  },
+  {
+   "file": "references/reconcile_loop.md",
+   "bytes": 7485,
+   "kind": "text"
+  },
+  {
+   "file": "references/tooling_landscape.md",
+   "bytes": 7859,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/crd_validator.py",
+   "bytes": 6073,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/operator_capability_audit.py",
+   "bytes": 6066,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/reconcile_lint.py",
+   "bytes": 6672,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1965,
+   "kind": "text"
+  }
+ ]
+}

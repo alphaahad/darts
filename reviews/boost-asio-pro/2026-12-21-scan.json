@@ -1,0 +1,70 @@
+{
+ "folder": "skills/boost-asio-pro",
+ "content_sha256": "02fb14396cf1daae08464c335ed18c93d0b4e1bc03022dd75e262040baf8e1d1",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:131",
+   "SKILL.md:132",
+   "SKILL.md:133",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "think-async.com": [
+   "SKILL.md:12"
+  ],
+  "www.boost.org": [
+   "SKILL.md:12",
+   "SKILL.md:137",
+   "SKILL.md:138",
+   "SKILL.md:139"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10679,
+   "kind": "text"
+  },
+  {
+   "file": "references/build.md",
+   "bytes": 3191,
+   "kind": "text"
+  },
+  {
+   "file": "references/classic-boost.md",
+   "bytes": 1770,
+   "kind": "text"
+  },
+  {
+   "file": "references/coroutines.md",
+   "bytes": 16871,
+   "kind": "text"
+  },
+  {
+   "file": "references/pre-cpp20.md",
+   "bytes": 8517,
+   "kind": "text"
+  },
+  {
+   "file": "references/ssl.md",
+   "bytes": 1226,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1917,
+   "kind": "text"
+  }
+ ]
+}

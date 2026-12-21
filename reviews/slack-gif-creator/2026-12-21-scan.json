@@ -1,0 +1,79 @@
+{
+ "folder": "skills/slack-gif-creator",
+ "content_sha256": "f334edfaf9e4dfc4c19e87a37ea7eaef7461e06529e2880e322c9c19e94ec6ac",
+ "files": 9,
+ "code_files": 4,
+ "code_lines": 815,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 257,
+   "detail": "package install (check pinning): pip install pillow==11.1.0 imageio==2.37.0 numpy==2.2.3",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 900,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8351,
+   "kind": "text"
+  },
+  {
+   "file": "core/easing.py",
+   "bytes": 6265,
+   "kind": "code"
+  },
+  {
+   "file": "core/frame_composer.py",
+   "bytes": 4548,
+   "kind": "code"
+  },
+  {
+   "file": "core/gif_builder.py",
+   "bytes": 9847,
+   "kind": "code"
+  },
+  {
+   "file": "core/validators.py",
+   "bytes": 3785,
+   "kind": "code"
+  },
+  {
+   "file": "requirements.txt",
+   "bytes": 66,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2096,
+   "kind": "text"
+  }
+ ]
+}

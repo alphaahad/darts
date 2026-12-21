@@ -1,0 +1,70 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\scribiz",
+ "content_sha256": "0e6f4a4bf12ffb3a222bd784fe879c202d088fa94178fe95733b4eb7742fc283",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "il.ly": [
+   "SKILL.md:7"
+  ],
+  "scribiz.com": [
+   "SKILL.md:12",
+   "SKILL.md:14",
+   "SKILL.md:30",
+   "SKILL.md:34",
+   "SKILL.md:40"
+  ],
+  "www.youtube.com": [
+   "SKILL.md:73"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "agent configuration: # Codex: ~/.codex/config.toml",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "agent configuration: [mcp_servers.scribiz]",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "package install (check pinning): npm install -g scribiz     # or: npx scribiz --help",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 64,
+   "detail": "npx runs a package from the registry: npm install -g scribiz     # or: npx scribiz --help",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1066,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5234,
+   "kind": "text"
+  }
+ ]
+}

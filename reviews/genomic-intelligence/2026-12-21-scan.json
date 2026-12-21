@@ -1,0 +1,121 @@
+{
+ "folder": "skills/genomic-intelligence",
+ "content_sha256": "a88149f2caced736f9570c7920a9c326ff69709757705a50037939816d989c80",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.genomicintelligence.ai": [
+   "SKILL.md:32",
+   "SKILL.md:66",
+   "SKILL.md:82",
+   "SKILL.md:217",
+   "references/api-and-auth.md:5"
+  ],
+  "docs.genomicintelligence.ai": [
+   "SKILL.md:31",
+   "SKILL.md:76",
+   "references/api-and-auth.md:13",
+   "references/api-and-auth.md:150",
+   "references/review.md:13"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:19",
+   "references/api-and-auth.md:1",
+   "source.json:24",
+   "source.json:36"
+  ],
+  "mcp.genomicintelligence.ai": [
+   "SKILL.md:33",
+   "SKILL.md:56",
+   "references/mcp.md:3",
+   "references/review.md:24"
+  ],
+  "pypi.org": [
+   "references/review.md:25"
+  ],
+  "rest.ensembl.org": [
+   "references/review.md:29",
+   "references/review.md:30",
+   "references/review.md:31",
+   "references/sequence-acquisition.md:47",
+   "references/sequence-acquisition.md:48"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md`, `references/api-and-auth.md` | Removed .env / python-dotenv credential loading guidance; use GI_API_KEY environment variab",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 19,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: removed .env / python-dotenv credential guidance so GI_API_KEY is read only from the environment (SAFETY.md R13),",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/api-and-auth.md",
+   "line": 1,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: removed .env / python-dotenv credential guidance so GI_API_KEY is read only from the environment (SAFETY.md R13).",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1129,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 25721,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-and-auth.md",
+   "bytes": 8827,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp.md",
+   "bytes": 6122,
+   "kind": "text"
+  },
+  {
+   "file": "references/review.md",
+   "bytes": 4291,
+   "kind": "text"
+  },
+  {
+   "file": "references/sequence-acquisition.md",
+   "bytes": 6360,
+   "kind": "text"
+  },
+  {
+   "file": "references/tasks.md",
+   "bytes": 13141,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2657,
+   "kind": "text"
+  }
+ ]
+}

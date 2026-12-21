@@ -1,0 +1,73 @@
+{
+ "folder": "skills/linkedin-strategy",
+ "content_sha256": "79ecd69d846aafba946e7f1079cc4b93d6f0f9919599e9a9b76ea01c20b772c2",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 820,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4874,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_brief.json",
+   "bytes": 1548,
+   "kind": "text"
+  },
+  {
+   "file": "assets/positioning_brief_template.md",
+   "bytes": 2813,
+   "kind": "text"
+  },
+  {
+   "file": "references/cadence_and_consistency.md",
+   "bytes": 5707,
+   "kind": "text"
+  },
+  {
+   "file": "references/newsletter_playbook.md",
+   "bytes": 6084,
+   "kind": "text"
+  },
+  {
+   "file": "references/objective_to_pillars.md",
+   "bytes": 6360,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cadence_planner.py",
+   "bytes": 12324,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/newsletter_planner.py",
+   "bytes": 11931,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/positioning_brief.py",
+   "bytes": 15458,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1994,
+   "kind": "text"
+  }
+ ]
+}

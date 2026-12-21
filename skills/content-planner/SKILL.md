@@ -12,6 +12,8 @@ description: >
   my SEO content".
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # Canonical NotFair workflow
 
-Read [`../../seo/content-planner/SKILL.md`](../../seo/content-planner/SKILL.md) completely, then follow it as the active workflow. Resolve every relative reference from that file against `../../seo/content-planner/`.
+Read `../../seo/content-planner/SKILL.md` completely, then follow it as the active workflow. Resolve every relative reference from that file against `../../seo/content-planner/`.

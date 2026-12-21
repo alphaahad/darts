@@ -1,7 +1,7 @@
 {
   "id": "100x-grind",
   "name": "100x Grind",
-  "description": "Keeps judge rounds going past the usual count until a fresh judge says the work is ready to ship with no blocker or major finding. Use for /100x-grind or when the owner says 'grind it' or 'do not stop until the judge is happy'.",
+  "description": "Keeps judge rounds going past the usual count until a fresh judge says the work is ready to ship with no blocker or major finding. Use for /100x-grind or when the owner says 'grind it' or 'do not stop until the judge is happy'. Requires the 100x CLI and companion skills (100x, 100x-judge, 100x-continue, 100x-report), not all included.",
   "categories": {
     "primary": "engineering/code-review",
     "also": [

@@ -1,0 +1,71 @@
+{
+ "folder": "skills/lead-finder",
+ "content_sha256": "355072559a47cf8f31a67a2e9851b63b56ad44c67153a94847fdeebdd6e6b233",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "reference/scoring.md",
+   "line": 36,
+   "detail": "| Hiring for a role related to what the owner sells | 9 | Budget already approved |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9038,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 4463,
+   "kind": "text"
+  },
+  {
+   "file": "reference/icp_method.md",
+   "bytes": 3863,
+   "kind": "text"
+  },
+  {
+   "file": "reference/output_template.md",
+   "bytes": 4090,
+   "kind": "text"
+  },
+  {
+   "file": "reference/scoring.md",
+   "bytes": 3780,
+   "kind": "text"
+  },
+  {
+   "file": "reference/sourcing.md",
+   "bytes": 3901,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1801,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\fundraising-and-investor-relations",
+ "content_sha256": "3c4d5e0dc4b2fed0a47307df90d6e7dab71af02ee028596c912b5e092733a0e0",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "delcode.delaware.gov": [
+   "references/sources.md:19"
+  ],
+  "nyse.wolterskluwer.cloud": [
+   "references/sources.md:37"
+  ],
+  "www.ecfr.gov": [
+   "references/sources.md:11",
+   "references/sources.md:29"
+  ],
+  "www.sec.gov": [
+   "references/sources.md:27"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6185,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 2198,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folder": "skills/create-branch",
+ "content_sha256": "1dfd6792062dd66bab4553e28def9c8b704f57e2bc24427900a49d3f8da803cf",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "develop.sentry.dev": [
+   "SKILL.md:68"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2596,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1970,
+   "kind": "text"
+  }
+ ]
+}

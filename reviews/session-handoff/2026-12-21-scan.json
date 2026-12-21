@@ -1,0 +1,142 @@
+{
+ "folder": "skills/session-handoff",
+ "content_sha256": "2b7dea1a080418ec0f7963ee177727fc4387ae2fdb333952e4ba85ce55995568",
+ "files": 17,
+ "code_files": 7,
+ "code_lines": 1839,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "scripts/redaction_linter.py:257"
+  ],
+  "github.com": [
+   "README.md:29",
+   "SKILL.md:9",
+   "SKILL.md:197",
+   "assets/example_handoff.md:54",
+   "assets/example_handoff.md:57"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 99,
+   "detail": ".env file: - `.env`-style `KEY=value` lines containing secrets",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/redaction_checklist.md",
+   "line": 50,
+   "detail": ".env file: - \"The DB password is in `~/.env` on my laptop\" — leaks both the location and the existence of the secret.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/skill_recommender.py",
+   "line": 54,
+   "detail": "agent configuration: \"\"\"Walk parents and return the OUTERMOST dir containing CLAUDE.md.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/skill_recommender.py",
+   "line": 62,
+   "detail": "agent configuration: if (parent / \"CLAUDE.md\").exists():",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1233,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10019,
+   "kind": "text"
+  },
+  {
+   "file": "assets/example_handoff.md",
+   "bytes": 2392,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 5536,
+   "kind": "text"
+  },
+  {
+   "file": "references/deduplication_discipline.md",
+   "bytes": 4729,
+   "kind": "text"
+  },
+  {
+   "file": "references/handoff_prompt.md",
+   "bytes": 4459,
+   "kind": "text"
+  },
+  {
+   "file": "references/handoff_structure.md",
+   "bytes": 4706,
+   "kind": "text"
+  },
+  {
+   "file": "references/redaction_checklist.md",
+   "bytes": 4839,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cleanup.py",
+   "bytes": 5373,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config_loader.py",
+   "bytes": 5174,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/handoff_self_check.py",
+   "bytes": 13794,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/handoff_template_generator.py",
+   "bytes": 8343,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/redaction_linter.py",
+   "bytes": 9690,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/setup.py",
+   "bytes": 10138,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/skill_recommender.py",
+   "bytes": 8439,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2000,
+   "kind": "text"
+  }
+ ]
+}

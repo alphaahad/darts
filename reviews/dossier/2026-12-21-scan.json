@@ -1,0 +1,117 @@
+{
+ "folder": "skills/dossier",
+ "content_sha256": "7154014c714b8383599eff983c11858e98a2379fdab9ab5ad7a929998e57cef7",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 771,
+ "suggested_min_class": "C",
+ "domains": {
+  "data.sec.gov": [
+   "references/subject_type_source_matrix.md:84"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "glassdoor.com": [
+   "scripts/source_tier_classifier.py:198"
+  ],
+  "medium.com": [
+   "scripts/source_tier_classifier.py:199"
+  ],
+  "news.ycombinator.com": [
+   "scripts/source_tier_classifier.py:20",
+   "scripts/source_tier_classifier.py:197"
+  ],
+  "projects.propublica.org": [
+   "references/subject_type_source_matrix.md:193",
+   "scripts/source_tier_classifier.py:201"
+  ],
+  "random-blog-i-just-found.com": [
+   "scripts/source_tier_classifier.py:204"
+  ],
+  "scholar.google.com": [
+   "scripts/source_tier_classifier.py:202"
+  ],
+  "techcrunch.com": [
+   "scripts/source_tier_classifier.py:196"
+  ],
+  "www.federalregister.gov": [
+   "scripts/source_tier_classifier.py:203"
+  ],
+  "www.microsoft.com": [
+   "scripts/source_tier_classifier.py:200"
+  ],
+  "www.nytimes.com": [
+   "scripts/source_tier_classifier.py:195"
+  ],
+  "www.sec.gov": [
+   "references/subject_type_source_matrix.md:191",
+   "scripts/source_tier_classifier.py:19",
+   "scripts/source_tier_classifier.py:194"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/conversation_hook_quality.md",
+   "line": 108,
+   "detail": "| Personal vetting | Generally skip hooks; vetting is a one-way information flow |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 606,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16464,
+   "kind": "text"
+  },
+  {
+   "file": "references/conversation_hook_quality.md",
+   "bytes": 7816,
+   "kind": "text"
+  },
+  {
+   "file": "references/hypothesis_testing_discipline.md",
+   "bytes": 8993,
+   "kind": "text"
+  },
+  {
+   "file": "references/subject_type_source_matrix.md",
+   "bytes": 9088,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/citation_tracker.py",
+   "bytes": 12881,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/disconfirming_evidence_balance.py",
+   "bytes": 9195,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/source_tier_classifier.py",
+   "bytes": 10354,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2030,
+   "kind": "text"
+  }
+ ]
+}

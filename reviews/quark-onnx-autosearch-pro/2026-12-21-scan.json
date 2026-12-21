@@ -1,0 +1,98 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\quark-onnx-autosearch-pro",
+ "content_sha256": "5f8efa7a7640520c47cacfb3befd34df7924a6470799a8a3c283cadb7b045c4b",
+ "files": 14,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "json-schema.org": [
+   "references/contracts/model_analysis.schema.json:2",
+   "references/contracts/run_manifest.schema.json:2",
+   "references/contracts/search_plan.schema.json:2"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/search-space.md",
+   "line": 197,
+   "detail": "quietly switch to CPU without telling the user — fast finetune on CPU is far",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": ".federated.json",
+   "bytes": 356,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1106,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12113,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 3635,
+   "kind": "text"
+  },
+  {
+   "file": "references/contracts/model_analysis.schema.json",
+   "bytes": 5734,
+   "kind": "text"
+  },
+  {
+   "file": "references/contracts/run_manifest.schema.json",
+   "bytes": 3366,
+   "kind": "text"
+  },
+  {
+   "file": "references/contracts/search_plan.schema.json",
+   "bytes": 4880,
+   "kind": "text"
+  },
+  {
+   "file": "references/environment.md",
+   "bytes": 6435,
+   "kind": "text"
+  },
+  {
+   "file": "references/example-xint8-yolov8n.md",
+   "bytes": 10567,
+   "kind": "text"
+  },
+  {
+   "file": "references/execution.md",
+   "bytes": 8979,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-intake.md",
+   "bytes": 7503,
+   "kind": "text"
+  },
+  {
+   "file": "references/search-space.md",
+   "bytes": 10914,
+   "kind": "text"
+  },
+  {
+   "file": "references/troubleshooting.md",
+   "bytes": 6978,
+   "kind": "text"
+  },
+  {
+   "file": "skill-card.md",
+   "bytes": 227,
+   "kind": "text"
+  }
+ ]
+}

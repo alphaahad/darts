@@ -1,0 +1,218 @@
+{
+ "folder": "skills/omero-integration",
+ "content_sha256": "a637941d20fd01c2a184de2de909c2c2b8d2ae25831fd8a85f1a0d8d8d7ecc2d",
+ "files": 18,
+ "code_files": 5,
+ "code_lines": 1911,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.openmicroscopy.org": [
+   "references/sources.md:120",
+   "references/sources.md:126"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:37",
+   "references/sources.md:37",
+   "references/sources.md:38",
+   "references/sources.md:39"
+  ],
+  "omero.readthedocs.io": [
+   "SKILL.md:153",
+   "references/sources.md:27",
+   "references/sources.md:60",
+   "references/sources.md:66",
+   "references/sources.md:78"
+  ],
+  "pypi.org": [
+   "references/sources.md:31",
+   "references/sources.md:46"
+  ],
+  "www.glencoesoftware.com": [
+   "references/sources.md:72"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 10,
+   "detail": ".env file: and read only named OMERO_* variables; they never load .env files.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 75,
+   "detail": ".env file: Never search parent directories or load `.env` files.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 120,
+   "detail": "package install (check pinning): uv pip install \"/absolute/path/to/zeroc_ice-3.6.5-<matching-tags>.whl\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 121,
+   "detail": "package install (check pinning): uv pip install \"omero-py==5.22.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "references/advanced.md",
+   "line": 49,
+   "detail": "privilege elevation: `suConn()` and CLI `--sudo` are privileged impersonation mechanisms. Use only",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/connection.md",
+   "line": 39,
+   "detail": "package install (check pinning): uv pip install \"/absolute/path/to/zeroc_ice-3.6.5-<matching-tags>.whl\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/connection.md",
+   "line": 40,
+   "detail": "package install (check pinning): uv pip install \"omero-py==5.22.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/connection.md",
+   "line": 70,
+   "detail": ".env file: 1. Never crawl for `.env` files or read unrelated environment variables.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/scripts.md",
+   "line": 15,
+   "detail": ".env file: - never loads `.env`;",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/scripts.md",
+   "line": 251,
+   "detail": "dynamic eval/exec: Do not use Python `eval()` or `exec()` for parameters. Do not interpolate",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/tables.md",
+   "line": 147,
+   "detail": "dynamic eval/exec: arbitrary Python. Do not use Python `eval()` or `exec()` around it.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 933,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10645,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced.md",
+   "bytes": 10960,
+   "kind": "text"
+  },
+  {
+   "file": "references/connection.md",
+   "bytes": 11233,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_access.md",
+   "bytes": 10485,
+   "kind": "text"
+  },
+  {
+   "file": "references/image_processing.md",
+   "bytes": 8195,
+   "kind": "text"
+  },
+  {
+   "file": "references/metadata.md",
+   "bytes": 9681,
+   "kind": "text"
+  },
+  {
+   "file": "references/rois.md",
+   "bytes": 9362,
+   "kind": "text"
+  },
+  {
+   "file": "references/scripts.md",
+   "bytes": 9193,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 11335,
+   "kind": "text"
+  },
+  {
+   "file": "references/tables.md",
+   "bytes": 9114,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/export_image_metadata.py",
+   "bytes": 18098,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/inventory.py",
+   "bytes": 8666,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/omero_common.py",
+   "bytes": 14995,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/plan_transfer.py",
+   "bytes": 12686,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_config.py",
+   "bytes": 4286,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2428,
+   "kind": "text"
+  }
+ ]
+}

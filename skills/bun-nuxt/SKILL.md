@@ -4,14 +4,18 @@ description: Use when running Nuxt 3 with Bun runtime, building Vue/Nuxt apps wi
 license: MIT
 ---
 
+*Modified by Darts, 2026-12-21: project setup is run by the user; removed the external skill reference and the dangling references section; base-name check in the file example.*
+
 # Bun Nuxt
 
 Run Nuxt 3 applications with Bun for faster development.
 
 ## Quick Start
 
+The user runs the project setup command themselves (it downloads and runs remote code); the agent does not run it.
+
 ```bash
-# Create new Nuxt project
+# Create new Nuxt project (run by the user)
 bunx nuxi@latest init my-app
 cd my-app
 
@@ -35,8 +39,6 @@ Scaffolding tools like `bunx nuxi init` download and execute remote code. Before
 - **Block post-install scripts** — Bun disables them by default; allow specific packages via `trustedDependencies` in `package.json`
 - **Cooldown period** — Configure `minimumReleaseAge` in `bunfig.toml` to wait 7 days for new versions
 - **Audit before installing** — Run `socket package score npm <pkg>` or use `socket npm install <pkg>` to check packages
-
-Load the `dependency-upgrade` skill for full security configuration including Socket CLI integration, cooldown setup, lockfile validation, and CI enforcement.
 
 ## Project Setup
 
@@ -139,7 +141,12 @@ export default defineEventHandler(async (event) => {
 // server/api/files/[name].ts
 export default defineEventHandler(async (event) => {
   const name = getRouterParam(event, "name");
-  const file = Bun.file(`./data/${name}`);
+  // Strip any directory parts so the path cannot leave ./data
+  const safeName = (name ?? "").split(/[\\/]/).pop();
+  if (!safeName || safeName === "." || safeName === "..") {
+    throw createError({ statusCode: 400, message: "Invalid file name" });
+  }
+  const file = Bun.file(`./data/${safeName}`);
 
   if (!(await file.exists())) {
     throw createError({
@@ -350,14 +357,3 @@ export default defineNuxtConfig({
 | `Hydration mismatch` | Server/client diff | Check async data |
 | `EADDRINUSE` | Port in use | Change port or kill process |
 
-## When to Load References
-
-Load `references/nitro.md` when:
-- Advanced Nitro configuration
-- Storage drivers
-- Cache handlers
-
-Load `references/deployment.md` when:
-- Edge deployment
-- Cloudflare Workers
-- Vercel/Netlify

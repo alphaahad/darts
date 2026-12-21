@@ -1,0 +1,42 @@
+{
+ "folder": "skills/maintaining-dbt-documentation",
+ "content_sha256": "08ba58b210dcbdd86a02093e6b69e9231bc98f4cb6945c030956a5008d92d2be",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 160,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8334,
+   "kind": "text"
+  },
+  {
+   "file": "audit_coverage.py",
+   "bytes": 6610,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2232,
+   "kind": "text"
+  }
+ ]
+}

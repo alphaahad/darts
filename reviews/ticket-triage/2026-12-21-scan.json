@@ -1,0 +1,45 @@
+{
+ "folder": "skills/ticket-triage",
+ "content_sha256": "33c69b45dcd65e0582dd0c0fef8fc267e3d02980090b5367e5bc772b2a8fd3a3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:7",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 925,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11680,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2030,
+   "kind": "text"
+  }
+ ]
+}

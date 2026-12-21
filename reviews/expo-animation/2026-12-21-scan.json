@@ -1,0 +1,101 @@
+{
+ "folder": "skills/expo-animation",
+ "content_sha256": "8ef75a1b4d3936b48a3497767e90612ce2ce9b24f2a161bfd8b489524d89315f",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "RECIPES.md:255",
+   "RECIPES.md:335"
+  ],
+  "docs.swmansion.com": [
+   "RECIPES.md:177"
+  ],
+  "github.com": [
+   "SKILL.md:9",
+   "SKILL.md:9",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "RECIPES.md",
+   "line": 10,
+   "detail": "npx runs a package from the registry: npx expo install react-native-reanimated react-native-worklets react-native-gesture-handler expo-haptics",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "RECIPES.md",
+   "line": 13,
+   "detail": "package install (check pinning): (`react-native-keyboard-controller` only for the keyboard recipe.) `expo install`, not `npm install` — it resolves the versions",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "RECIPES.md",
+   "line": 258,
+   "detail": "npx runs a package from the registry: npx expo install react-native-keyboard-controller",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": "package install (check pinning): **Dependencies.** Install with `npx expo install <package>` — it resolves the version that matches the project's SDK, which pla",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 79,
+   "detail": "npx runs a package from the registry: **Dependencies.** Install with `npx expo install <package>` — it resolves the version that matches the project's SDK, whic",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 211,
+   "detail": "npx runs a package from the registry: - Install through Expo so versions match the SDK: `npx expo install react-native-reanimated react-native-worklets`. In an ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1091,
+   "kind": "text"
+  },
+  {
+   "file": "RECIPES.md",
+   "bytes": 17207,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19426,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 220,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1971,
+   "kind": "text"
+  }
+ ]
+}

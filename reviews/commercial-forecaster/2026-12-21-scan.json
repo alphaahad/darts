@@ -1,0 +1,68 @@
+{
+ "folder": "skills/commercial-forecaster",
+ "content_sha256": "319c01e741ba765033b03832b8602f83cacc14b3b5cb0d769e2209b4ba6c4a22",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 954,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11736,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forecast_intake_template.md",
+   "bytes": 6291,
+   "kind": "text"
+  },
+  {
+   "file": "references/cohort_analysis_canon.md",
+   "bytes": 6723,
+   "kind": "text"
+  },
+  {
+   "file": "references/forecast_anti_patterns.md",
+   "bytes": 8919,
+   "kind": "text"
+  },
+  {
+   "file": "references/saas_forecasting_canon.md",
+   "bytes": 7291,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/bookings_forecaster.py",
+   "bytes": 19252,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cohort_arr_projector.py",
+   "bytes": 12782,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/funnel_confidence_scorer.py",
+   "bytes": 8029,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1949,
+   "kind": "text"
+  }
+ ]
+}

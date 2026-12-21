@@ -1,0 +1,54 @@
+{
+ "folder": "skills/performance-optimization",
+ "content_sha256": "e48439e311ab99f288b5ab95ac922933373bbaf32b5c70db1368a4aea3ce1f4c",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developer.chrome.com": [
+   "references/shared/performance-checklist.md:191"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "references/shared/performance-checklist.md:1",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 834,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17323,
+   "kind": "text"
+  },
+  {
+   "file": "references/optimization-patterns.md",
+   "bytes": 9694,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/performance-checklist.md",
+   "bytes": 13773,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2235,
+   "kind": "text"
+  }
+ ]
+}

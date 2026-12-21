@@ -1,0 +1,48 @@
+{
+ "folder": "skills/pricing-strategy",
+ "content_sha256": "5b2edd5bb0214dd63f12355f0525b5fa7dada9a0adcedd3912c84fe9298dd6f0",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 283,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14293,
+   "kind": "text"
+  },
+  {
+   "file": "references/pricing-models.md",
+   "bytes": 8079,
+   "kind": "text"
+  },
+  {
+   "file": "references/pricing-page-playbook.md",
+   "bytes": 8055,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/pricing_modeler.py",
+   "bytes": 11741,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1893,
+   "kind": "text"
+  }
+ ]
+}

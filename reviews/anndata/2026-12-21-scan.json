@@ -1,0 +1,96 @@
+{
+ "folder": "skills/anndata",
+ "content_sha256": "d6f695cb216eee543a9b344b2159ca4e01ae5db4dbfdd32232b5ac941e173269",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "anndata.readthedocs.io": [
+   "SKILL.md:56",
+   "SKILL.md:326",
+   "SKILL.md:396",
+   "SKILL.md:456",
+   "references/best_practices.md:426"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "SKILL.md:459",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "scanpy.readthedocs.io": [
+   "SKILL.md:457"
+  ],
+  "scverse.org": [
+   "SKILL.md:458"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 41,
+   "detail": "package install (check pinning): uv pip install \"anndata==0.13.4\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "package install (check pinning): uv pip install \"anndata[dask,lazy]==0.13.4\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 764,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15053,
+   "kind": "text"
+  },
+  {
+   "file": "references/best_practices.md",
+   "bytes": 15136,
+   "kind": "text"
+  },
+  {
+   "file": "references/concatenation.md",
+   "bytes": 12685,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_structure.md",
+   "bytes": 10514,
+   "kind": "text"
+  },
+  {
+   "file": "references/io_operations.md",
+   "bytes": 15405,
+   "kind": "text"
+  },
+  {
+   "file": "references/manipulation.md",
+   "bytes": 14323,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2077,
+   "kind": "text"
+  }
+ ]
+}

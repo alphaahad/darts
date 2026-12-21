@@ -1,0 +1,52 @@
+{
+ "folder": "skills/ticket-deflector",
+ "content_sha256": "53336b992a6fd59092afb90f458229480017f0cdfc7829ca63470306c05c0bc8",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17954,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/deny-refund-request.md",
+   "bytes": 4436,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/respond-refund-request.md",
+   "bytes": 2074,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 2439,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1829,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "folder": "skills/spec-to-repo",
+ "content_sha256": "6f403860ce341317682412dabf1a21206c1dfb38b2c14adc93a9bb978e1031c7",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 261,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 83,
+   "detail": ".env file: ├── .env.example",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 102,
+   "detail": ".env file: - **Environment variables.** Generate `.env.example` with every required variable, commented with purpose.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 105,
+   "detail": ".env file: - **.gitignore.** Stack-appropriate ignores (node_modules, __pycache__, .env, build artifacts).",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 109,
+   "detail": ".env file: 2. Config files (.env.example, .gitignore, CI)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 123,
+   "detail": ".env file: - [ ] `.env.example` lists every env var used in code",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 143,
+   "detail": ".env file: ├── .env.example              # API_KEY, DATABASE_URL",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 167,
+   "detail": ".env file: ├── .env.example              # DATABASE_URL, NEXTAUTH_SECRET, NEXTAUTH_URL",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 227,
+   "detail": ".env file: | **Missing .gitignore** — committing node_modules or .env | Generate stack-appropriate .gitignore as one of the first files. |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 231,
+   "detail": ".env file: | **Missing env vars** — code reads `process.env.X` but `.env.example` doesn't list it | Every env var used in code must appear in `.env.example` wit",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 252,
+   "detail": ".env file: - .env.example exists (if code references env vars)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 254,
+   "detail": ".env file: - No .env file committed (secrets leak)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 249,
+   "detail": ".env file: | Node/Next.js | `node_modules/`, `.next/`, `.env`, `dist/`, `.turbo/` |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 250,
+   "detail": ".env file: | Python | `__pycache__/`, `*.pyc`, `.venv/`, `.env`, `*.egg-info/` |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 251,
+   "detail": ".env file: | Go | Binary name, `.env`, `vendor/` (if not committed) |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 252,
+   "detail": ".env file: | Rust | `target/`, `.env` |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 253,
+   "detail": ".env file: | Flutter | `.dart_tool/`, `build/`, `.env`, `*.iml` |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 254,
+   "detail": ".env file: | Rails | `log/`, `tmp/`, `.env`, `storage/`, `node_modules/` |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stack-templates.md",
+   "line": 256,
+   "detail": ".env file: All stacks: `.env`, `.DS_Store`, `*.log`, IDE folders (`.idea/`, `.vscode/`)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 8,
+   "detail": ".env file: - .env.example exists (if code references env vars)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 10,
+   "detail": ".env file: - No .env file committed (secrets leak)",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 71,
+   "detail": ".env file: r\"process\\.env\\.\\w+\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 127,
+   "detail": ".env file: return {\"name\": \"env_example\", \"status\": \"PASS\", \"message\": \"No env vars detected — .env.example not required\"}",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 129,
+   "detail": ".env file: path = os.path.join(root, \".env.example\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 131,
+   "detail": ".env file: return {\"name\": \"env_example\", \"status\": \"FAIL\", \"message\": \"Code references env vars but .env.example is missing\"}",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 132,
+   "detail": ".env file: return {\"name\": \"env_example\", \"status\": \"PASS\", \"message\": \".env.example exists\"}",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 136,
+   "detail": ".env file: path = os.path.join(root, \".env\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 138,
+   "detail": ".env file: return {\"name\": \"no_env_committed\", \"status\": \"FAIL\", \"message\": \".env file found — secrets may be committed\"}",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/validate_project.py",
+   "line": 139,
+   "detail": ".env file: return {\"name\": \"no_env_committed\", \"status\": \"PASS\", \"message\": \"No .env file committed\"}",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11737,
+   "kind": "text"
+  },
+  {
+   "file": "references/spec-parsing-guide.md",
+   "bytes": 4156,
+   "kind": "text"
+  },
+  {
+   "file": "references/stack-templates.md",
+   "bytes": 6318,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/validate_project.py",
+   "bytes": 8701,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1918,
+   "kind": "text"
+  }
+ ]
+}

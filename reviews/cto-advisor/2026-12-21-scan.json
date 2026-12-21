@@ -1,0 +1,63 @@
+{
+ "folder": "skills/cto-advisor",
+ "content_sha256": "eac14b834fb4b06666b10f23cb3f8ad1a5b085267287ef166cc4150cdfd346c4",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 1047,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 154,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12025,
+   "kind": "text"
+  },
+  {
+   "file": "references/architecture_decision_records.md",
+   "bytes": 9010,
+   "kind": "text"
+  },
+  {
+   "file": "references/engineering_metrics.md",
+   "bytes": 12758,
+   "kind": "text"
+  },
+  {
+   "file": "references/technology_evaluation_framework.md",
+   "bytes": 10245,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/team_scaling_calculator.py",
+   "bytes": 23500,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tech_debt_analyzer.py",
+   "bytes": 17747,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1945,
+   "kind": "text"
+  }
+ ]
+}

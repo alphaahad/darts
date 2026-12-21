@@ -1,0 +1,37 @@
+{
+ "folder": "skills/explore-data",
+ "content_sha256": "8331a1e9048a457a70ef01c82888a134e9461ea80e0d8c80bf4849d7a8af039b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11845,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2021,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "skills/sred-work-summary",
+ "content_sha256": "f0ca4639675a73574a995d92dfb57b8d26819500d62e3e30d7d2563357696ef0",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 873,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6243,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1923,
+   "kind": "text"
+  }
+ ]
+}

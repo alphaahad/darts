@@ -1,0 +1,127 @@
+{
+ "folder": "skills/memory-review",
+ "content_sha256": "06f687891f870d37837acc75f02167a69ff878b374b693646ec34185659344b0",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 48,
+   "detail": "agent configuration: - Contradicts current CLAUDE.md rules",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 58,
+   "detail": "agent configuration: - Not already in CLAUDE.md or `.claude/rules/`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 67,
+   "detail": "agent configuration: ### Step 4: Cross-reference with CLAUDE.md",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 69,
+   "detail": "agent configuration: Read the project's `CLAUDE.md` (if it exists) and compare:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 70,
+   "detail": "agent configuration: - Are there MEMORY.md entries that duplicate CLAUDE.md rules? (→ remove from memory)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 71,
+   "detail": "agent configuration: - Are there MEMORY.md entries that contradict CLAUDE.md? (→ flag conflict)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 72,
+   "detail": "agent configuration: - Are there MEMORY.md patterns not yet in CLAUDE.md that should be? (→ promotion candidate)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 86,
+   "detail": "agent configuration: CLAUDE.md:        {{lines}} lines",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 91,
+   "detail": "agent configuration: → Suggest: {{target}} (CLAUDE.md / .claude/rules/{{name}}.md)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 103,
+   "detail": "agent configuration: 1. MEMORY.md line {{n}} contradicts CLAUDE.md: {{detail}}",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 26,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced $HOME/.claude/ and ~/.claude/ references with project-local ./.memor",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 124,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4353,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1841,
+   "kind": "text"
+  }
+ ]
+}

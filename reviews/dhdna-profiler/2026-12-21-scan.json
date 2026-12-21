@@ -1,0 +1,55 @@
+{
+ "folder": "skills/dhdna-profiler",
+ "content_sha256": "c5d813b91da443fdbb51dbaff610c2f3d2c742c8bc8b10bb6a98835a796faac6",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "doi.org": [
+   "SKILL.md:22",
+   "SKILL.md:22",
+   "references/advanced-profiling.md:23"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "themindbook.app": [
+   "SKILL.md:136"
+  ],
+  "www.ahkstrategies.net": [
+   "SKILL.md:20",
+   "SKILL.md:136",
+   "references/advanced-profiling.md:47"
+  ],
+  "zenodo.org": [
+   "references/advanced-profiling.md:47",
+   "references/advanced-profiling.md:47"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11510,
+   "kind": "text"
+  },
+  {
+   "file": "references/advanced-profiling.md",
+   "bytes": 4459,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1968,
+   "kind": "text"
+  }
+ ]
+}

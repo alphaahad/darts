@@ -1,7 +1,7 @@
 {
   "id": "hf-cloud-sagemaker-deployment-planner",
   "name": "Hf Cloud Sagemaker Deployment Planner",
-  "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS \u2014 including phrases like \"deploy a model\",...",
+  "description": "Plan and coordinate the deployment of a model to Amazon SageMaker AI. Use this skill whenever the user wants to deploy, host, serve, or expose a model on SageMaker or AWS — including phrases like \"deploy a model\",...",
   "categories": {
     "primary": "engineering/ml-ai",
     "also": [
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/hf-cloud-sagemaker-deployment-planner/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/hf-cloud-sagemaker-deployment-planner/2026-12-14-checklist.md",
     "approved": "2026-12-14",

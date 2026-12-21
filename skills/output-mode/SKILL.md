@@ -6,10 +6,11 @@ user-invocable: false
 allowed-tools: Read
 ---
 
+*Modified by Darts, 2026-12-21: removed the always-on scope claim and the ai-toolkit installer / CLAUDE.md override lines.*
+
 # Output Mode
 
-This rule comes from `app/rules/output-mode.md` in ai-toolkit. It applies to
-every task in this workspace, not only when it is loaded.
+This rule comes from `app/rules/output-mode.md` in ai-toolkit.
 
 # Output Mode
 
@@ -38,5 +39,3 @@ Default response mode for this project is **concise**. The `brand-voice` skill (
 ## How to override
 
 - Per-session: `/brand-voice default` (or `/brand-voice strict` for even tighter)
-- Per-project: change this rule's `output-mode:` value in the project's `CLAUDE.md`
-- Permanent removal: re-run `ai-toolkit install --skip rules` or strip the `<!-- TOOLKIT:output-mode -->` block manually

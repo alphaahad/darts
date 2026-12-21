@@ -1,0 +1,142 @@
+{
+ "folder": "skills/k12-lesson-plan-creation",
+ "content_sha256": "d0cf77113c9cb4430275554f19b72816a31c6c00630b401499da36d68a67e35e",
+ "files": 21,
+ "code_files": 5,
+ "code_lines": 1949,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:8",
+   "references/ela.md:3",
+   "references/learning-commons-kg.md:3",
+   "references/lesson-json.md:1"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ],
+  "www.nps.gov": [
+   "references/ela.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/render_lesson_docx.py",
+   "line": 39,
+   "detail": "package install (check pinning): print(\"error: python-docx is required — pip install \\\"python-docx==1.1.2\\\"\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 3085,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11358,
+   "kind": "text"
+  },
+  {
+   "file": "NOTICE",
+   "bytes": 62,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13585,
+   "kind": "text"
+  },
+  {
+   "file": "references/ela.md",
+   "bytes": 14930,
+   "kind": "text"
+  },
+  {
+   "file": "references/example_lesson.json",
+   "bytes": 21306,
+   "kind": "text"
+  },
+  {
+   "file": "references/learning-commons-kg.md",
+   "bytes": 10880,
+   "kind": "text"
+  },
+  {
+   "file": "references/lesson-json.md",
+   "bytes": 12560,
+   "kind": "text"
+  },
+  {
+   "file": "references/math.md",
+   "bytes": 12463,
+   "kind": "text"
+  },
+  {
+   "file": "references/output.md",
+   "bytes": 9633,
+   "kind": "text"
+  },
+  {
+   "file": "references/science.md",
+   "bytes": 19191,
+   "kind": "text"
+  },
+  {
+   "file": "references/social_studies.md",
+   "bytes": 13241,
+   "kind": "text"
+  },
+  {
+   "file": "rendering/claude-artifact.md",
+   "bytes": 9902,
+   "kind": "text"
+  },
+  {
+   "file": "rendering/docx.md",
+   "bytes": 2298,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/lesson_common.py",
+   "bytes": 33326,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/render_all.sh",
+   "bytes": 2525,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/render_documents.py",
+   "bytes": 4677,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/render_lesson_docx.py",
+   "bytes": 25982,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/render_lesson_html.py",
+   "bytes": 17148,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/theme.css",
+   "bytes": 5293,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2391,
+   "kind": "text"
+  }
+ ]
+}

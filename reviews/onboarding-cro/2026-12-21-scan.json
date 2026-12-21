@@ -1,0 +1,38 @@
+{
+ "folder": "skills/onboarding-cro",
+ "content_sha256": "286f118df7e201867f48e44293f92bff1aeb6d0f2feb6661f3ec013ae94dd77f",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 217,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9052,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/activation_funnel_analyzer.py",
+   "bytes": 7519,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1885,
+   "kind": "text"
+  }
+ ]
+}

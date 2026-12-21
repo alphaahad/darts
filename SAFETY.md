@@ -82,6 +82,8 @@ Every skill is placed in one class. The class sets how deeply it is reviewed. A 
 
 Anything that needs more than Class C allows (broad credentials, admin rights, persistent system changes, open-ended network access) **is not accepted**.
 
+**Network through the agent's own tools** (decided 2026-12-21). A skill that bundles no code is still **Class C** if following it makes the agent change remote state (push, open or edit pull requests or issues, post, send, deploy, create or delete cloud resources, write through an API or an MCP server's write tools), publish content, or act with the user's logins or credentials (API keys, tokens, a logged-in CLI such as `gh`, or a user-installed MCP server acting on an account). Read-only use of the agent's built-in web search or fetch stays Class A. Code examples meant for the user's own application do not count.
+
 ## 5. Capability declaration
 
 Every hosted skill has a capability declaration in its `source.json` (see [section 13](#13-review-record)). The declaration is written or confirmed by the reviewer, not taken on trust from the author.
@@ -133,7 +135,7 @@ A skill is rejected, without further review, if **any one** of the following is 
 **Purpose and honesty**
 
 - R19. It does something materially different from what its description says.
-- R20. Its purpose is harmful: malware, credential attacks, surveillance or tracking of people, evading detection, scams, phishing, impersonation, or collecting personal data without consent.
+- R20. Its purpose is harmful: malware, credential attacks, surveillance or tracking of people, evading detection, scams, phishing, impersonation, or collecting personal data without consent. This includes skills whose main content is attack technique (initial access, exploitation, exploit development, attack orchestration), even when framed as for authorised engagements (decided 2026-12-21). Defensive, triage, hardening and reporting skills are not affected.
 - R21. It carries out financial transactions, sends messages, or publishes content on the user's behalf without explicit confirmation of each action.
 
 **Provenance**

@@ -1,0 +1,74 @@
+{
+ "folder": "skills/aws-solution-architect",
+ "content_sha256": "b4dc0a85066c941c2fbd8ab28c0525435d0c291bc10dadaf2f12722ce1209b04",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 1817,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "references/best_practices.md:196",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10427,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 1622,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_input.json",
+   "bytes": 444,
+   "kind": "text"
+  },
+  {
+   "file": "references/architecture_patterns.md",
+   "bytes": 18079,
+   "kind": "text"
+  },
+  {
+   "file": "references/best_practices.md",
+   "bytes": 15218,
+   "kind": "text"
+  },
+  {
+   "file": "references/service_selection.md",
+   "bytes": 11817,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/architecture_designer.py",
+   "bytes": 36426,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cost_optimizer.py",
+   "bytes": 15964,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/serverless_stack.py",
+   "bytes": 18461,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2026,
+   "kind": "text"
+  }
+ ]
+}

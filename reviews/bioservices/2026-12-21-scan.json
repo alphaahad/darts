@@ -1,0 +1,166 @@
+{
+ "folder": "skills/bioservices",
+ "content_sha256": "ebef3073bec2e82483073bb3bbb2092da4a9eaee524b7beb77ef1c2ff64f65ba",
+ "files": 11,
+ "code_files": 4,
+ "code_lines": 1447,
+ "suggested_min_class": "C",
+ "domains": {
+  "bigg.ucsd.edu": [
+   "references/services_reference.md:169"
+  ],
+  "bioservices.readthedocs.io": [
+   "SKILL.md:221",
+   "references/identifier_mapping.md:60",
+   "references/services_reference.md:4",
+   "references/services_reference.md:38",
+   "references/services_reference.md:89"
+  ],
+  "docs.mygene.info": [
+   "references/services_reference.md:173"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:18",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "mygene.info": [
+   "references/services_reference.md:159"
+  ],
+  "omnipathdb.org": [
+   "references/services_reference.md:139"
+  ],
+  "pubchem.ncbi.nlm.nih.gov": [
+   "references/services_reference.md:160",
+   "references/services_reference.md:174"
+  ],
+  "pypath.omnipathdb.org": [
+   "references/services_reference.md:148"
+  ],
+  "reactome.org": [
+   "references/services_reference.md:161",
+   "references/services_reference.md:175"
+  ],
+  "rest.genenames.org": [
+   "references/services_reference.md:158"
+  ],
+  "rest.kegg.jp": [
+   "SKILL.md:91",
+   "references/identifier_mapping.md:96",
+   "references/services_reference.md:43",
+   "references/workflow_patterns.md:85",
+   "scripts/compound_cross_reference.py:34"
+  ],
+  "rest.uniprot.org": [
+   "SKILL.md:222",
+   "references/identifier_mapping.md:24",
+   "references/identifier_mapping.md:37",
+   "references/services_reference.md:13",
+   "references/services_reference.md:39"
+  ],
+  "search.rcsb.org": [
+   "references/services_reference.md:165",
+   "references/services_reference.md:177"
+  ],
+  "string-db.org": [
+   "SKILL.md:226",
+   "references/services_reference.md:122",
+   "references/services_reference.md:127"
+  ],
+  "www.biomodels.org": [
+   "references/services_reference.md:167"
+  ],
+  "www.ebi.ac.uk": [
+   "SKILL.md:173",
+   "SKILL.md:224",
+   "SKILL.md:225",
+   "references/identifier_mapping.md:136",
+   "references/services_reference.md:75"
+  ],
+  "www.genenames.org": [
+   "references/services_reference.md:172"
+  ],
+  "www.kegg.jp": [
+   "SKILL.md:223",
+   "references/identifier_mapping.md:108",
+   "references/services_reference.md:70",
+   "references/services_reference.md:71",
+   "references/services_reference.md:71"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/services_reference.md:168"
+  ],
+  "www.uniprot.org": [
+   "references/identifier_mapping.md:61"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 35,
+   "detail": "package install (check pinning): uv pip install \"bioservices==1.16.0\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 831,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11688,
+   "kind": "text"
+  },
+  {
+   "file": "references/identifier_mapping.md",
+   "bytes": 6717,
+   "kind": "text"
+  },
+  {
+   "file": "references/services_reference.md",
+   "bytes": 15850,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflow_patterns.md",
+   "bytes": 8305,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/batch_id_converter.py",
+   "bytes": 11932,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/compound_cross_reference.py",
+   "bytes": 14599,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pathway_analysis.py",
+   "bytes": 10315,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/protein_analysis_workflow.py",
+   "bytes": 13676,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2297,
+   "kind": "text"
+  }
+ ]
+}

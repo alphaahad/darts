@@ -1,0 +1,70 @@
+{
+ "folder": "skills/pricing",
+ "content_sha256": "6e88e3f1f69c6981dba35f976005e3b948bda5f0e406cdde9eed71dde787fae1",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/pricing-models.md:1",
+   "references/tier-structure.md:1",
+   "source.json:24"
+  ],
+  "sawtoothsoftware.com": [
+   "references/research-methods.md:33",
+   "references/research-methods.md:43"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1662,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1069,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13360,
+   "kind": "text"
+  },
+  {
+   "file": "evals/evals.json",
+   "bytes": 11295,
+   "kind": "text"
+  },
+  {
+   "file": "references/pricing-models.md",
+   "bytes": 4967,
+   "kind": "text"
+  },
+  {
+   "file": "references/pricing-page-teardown.md",
+   "bytes": 7283,
+   "kind": "text"
+  },
+  {
+   "file": "references/research-methods.md",
+   "bytes": 6677,
+   "kind": "text"
+  },
+  {
+   "file": "references/tier-structure.md",
+   "bytes": 7443,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

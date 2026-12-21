@@ -1,0 +1,84 @@
+{
+ "folder": "skills/hf-cloud-serving-image-selection",
+ "content_sha256": "ff45a42f0f4e88b163f9521512ccc820456f447623075ab4847bf112361036b7",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 145,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.github.com": [
+   "SKILL.md:193"
+  ],
+  "aws.github.io": [
+   "SKILL.md:28",
+   "SKILL.md:32",
+   "SKILL.md:82",
+   "SKILL.md:98",
+   "references/model-to-image.md:6"
+  ],
+  "docs.djl.ai": [
+   "references/model-to-image.md:101"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "SKILL.md:55",
+   "SKILL.md:202",
+   "references/model-to-image.md:32"
+  ],
+  "huggingface.co": [
+   "SKILL.md:69",
+   "references/model-to-image.md:39"
+  ],
+  "raw.githubusercontent.com": [
+   "SKILL.md:194"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "source.json",
+   "line": 59,
+   "detail": "cloud credentials: \"~/.aws/credentials\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 912,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19286,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-to-image.md",
+   "bytes": 10937,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/mirror_image.py",
+   "bytes": 4948,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2913,
+   "kind": "text"
+  }
+ ]
+}

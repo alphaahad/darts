@@ -8,6 +8,8 @@ tags: [Sentence Transformers, Embeddings, Semantic Similarity, RAG, Multilingual
 dependencies: [sentence-transformers, transformers, torch]
 ---
 
+*Modified by Darts, 2026-12-21: reworded the pip install as a user prerequisite at a pinned version (sentence-transformers==5.7.0).*
+
 # Sentence Transformers - State-of-the-Art Embeddings
 
 Python framework for sentence and text embeddings using transformers.
@@ -37,8 +39,11 @@ Python framework for sentence and text embeddings using transformers.
 
 ### Installation
 
+Prerequisite: the user installs sentence-transformers themselves, at a pinned version; the agent does not install packages.
+
 ```bash
-pip install sentence-transformers
+# Run by the user, not the agent
+pip install sentence-transformers==5.7.0
 ```
 
 ### Basic usage

@@ -6,6 +6,8 @@ applies-to: [claude, gemini, cursor, copilot, any]
 version: 1.0.0
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 ## Overview
 
 Meetings produce decisions and commitments. Without structure, these dissolve into vague memory. This skill transforms raw meeting notes into a concrete, actionable task list.
@@ -76,4 +78,4 @@ Meetings produce decisions and commitments. Without structure, these dissolve in
 
 ## References
 
-- [goal-driven-execution skill](../goal-driven-execution/SKILL.md)
+- goal-driven-execution skill

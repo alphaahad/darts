@@ -1,0 +1,57 @@
+{
+ "folder": "skills/paperzilla",
+ "content_sha256": "a033c0ad3f74026f21e9b535caea36f8d8577de412c55d589729b9c043844281",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.paperzilla.ai": [
+   "SKILL.md:63",
+   "SKILL.md:253",
+   "SKILL.md:254",
+   "references/cli-contracts.md:95",
+   "references/cli-contracts.md:96"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:56",
+   "SKILL.md:68",
+   "SKILL.md:215"
+  ],
+  "paperzilla.ai": [
+   "SKILL.md:240",
+   "references/cli-contracts.md:26"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 938,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9965,
+   "kind": "text"
+  },
+  {
+   "file": "references/cli-contracts.md",
+   "bytes": 7441,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2396,
+   "kind": "text"
+  }
+ ]
+}

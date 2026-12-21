@@ -1,0 +1,26 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\conversion-path-analysis",
+ "content_sha256": "14e48646a1212e7a76e98f224abd6d13ff086e380b72a57ab3fe0d969e55b40a",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "connector.get-ryze.ai": [
+   "SKILL.md:9",
+   "SKILL.md:10"
+  ],
+  "www.get-ryze.ai": [
+   "SKILL.md:11"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 3811,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "folder": "skills/tech-debt-tracker",
+ "content_sha256": "281c6da84e8bb01efcb460d73926f90873b12a731b3489b2ef4e99200e3c6162",
+ "files": 20,
+ "code_files": 6,
+ "code_lines": 3504,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "assets/sample_codebase/src/frontend.js:4"
+  ],
+  "api.paypal.com": [
+   "assets/sample_codebase/src/payment_processor.py:183"
+  ],
+  "api.stripe.com": [
+   "assets/sample_codebase/src/payment_processor.py:101"
+  ],
+  "connect.squareup.com": [
+   "assets/sample_codebase/src/payment_processor.py:143"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "twitter.com": [
+   "assets/sample_codebase/src/frontend.js:180"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 9816,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4698,
+   "kind": "text"
+  },
+  {
+   "file": "assets/historical_debt_2024-01-15.json",
+   "bytes": 8457,
+   "kind": "text"
+  },
+  {
+   "file": "assets/historical_debt_2024-02-01.json",
+   "bytes": 6755,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_codebase/src/frontend.js",
+   "bytes": 15285,
+   "kind": "code"
+  },
+  {
+   "file": "assets/sample_codebase/src/payment_processor.py",
+   "bytes": 14308,
+   "kind": "code"
+  },
+  {
+   "file": "assets/sample_codebase/src/user_service.py",
+   "bytes": 9773,
+   "kind": "code"
+  },
+  {
+   "file": "assets/sample_debt_inventory.json",
+   "bytes": 8072,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_dashboard_output.json",
+   "bytes": 5494,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_prioritization_output.json",
+   "bytes": 47339,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_scan_output.json",
+   "bytes": 60383,
+   "kind": "text"
+  },
+  {
+   "file": "references/debt-classification-taxonomy.md",
+   "bytes": 10684,
+   "kind": "text"
+  },
+  {
+   "file": "references/debt-frameworks.md",
+   "bytes": 14501,
+   "kind": "text"
+  },
+  {
+   "file": "references/prioritization-framework.md",
+   "bytes": 11223,
+   "kind": "text"
+  },
+  {
+   "file": "references/stakeholder-communication-templates.md",
+   "bytes": 13321,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/debt_dashboard.py",
+   "bytes": 41854,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/debt_prioritizer.py",
+   "bytes": 35552,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/debt_scanner.py",
+   "bytes": 26985,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1971,
+   "kind": "text"
+  }
+ ]
+}

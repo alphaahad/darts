@@ -1,0 +1,40 @@
+{
+ "folder": "skills/donor-update",
+ "content_sha256": "783a1c1644a1944776961dd410eda6ab163361723a58f51d7743c0a4103c11d3",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 955,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4187,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1915,
+   "kind": "text"
+  }
+ ]
+}

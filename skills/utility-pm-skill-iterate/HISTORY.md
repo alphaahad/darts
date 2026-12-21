@@ -1,3 +1,5 @@
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # utility-pm-skill-iterate - Version History
 
 | Version | Date | Release | Effort | Type | Summary |
@@ -7,7 +9,7 @@
 
 ## 1.1.0 (2026-10-16)
 
-Released in [v2.34.0](../../site/src/content/docs/releases/Release_v2.34.0.md), under ruling R1 (re-scope the release around the deliver-prd increment) in its release plan.
+Released in v2.34.0, under ruling R1 (re-scope the release around the deliver-prd increment) in its release plan.
 
 On 2026-10-15 the repo retired the per-release `skills-manifest.yaml` and made HISTORY.md required from a skill's first 1.0.0 release. This skill still called the file premature until a skill's second version, which contradicted that rule. Aligning it was a v2.34.0 plan item.
 
@@ -17,7 +19,7 @@ On 2026-10-15 the repo retired the per-release `skills-manifest.yaml` and made H
 
 ## 1.0.0 (2026-04-03)
 
-Released in [v2.8.0](../../site/src/content/docs/releases/Release_v2.8.0.md). Effort: F-11 (#122).
+Released in v2.8.0. Effort: F-11 (#122).
 
 Initial release, completing the skill lifecycle of create (`utility-pm-skill-builder`), validate (`utility-pm-skill-validate`) and iterate. Given an existing skill and a source of change, it reads the skill's current files, previews each proposed edit, and writes only on confirmation. It closes by suggesting a patch, minor or major bump under the versioning tie-breaker, and offers to create or update this file.
 

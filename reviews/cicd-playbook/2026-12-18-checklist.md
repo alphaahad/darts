@@ -13,3 +13,7 @@
 - **Credit:** Author Mohit Aggarwal (https://github.com/mohitagw15856), per `gh api users/mohitagw15856`. Copyright line from the licence file recorded in `source.json`.
 
 Candidate content was treated as untrusted data: nothing was run, imported, installed, or followed during review. Class A skills contain no bundled code to run.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

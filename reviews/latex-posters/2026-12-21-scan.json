@@ -1,0 +1,211 @@
+{
+ "folder": "skills/latex-posters",
+ "content_sha256": "582caad23c0a15eb344e7d964e2d3e388d5d610fd1aa14804d2727adb91bce00",
+ "files": 20,
+ "code_files": 3,
+ "code_lines": 1144,
+ "suggested_min_class": "C",
+ "domains": {
+  "ctan.org": [
+   "references/compilation_and_quality_control.md:165",
+   "references/latex_poster_packages.md:5",
+   "references/latex_poster_packages.md:6",
+   "references/poster_content_guide.md:77",
+   "references/poster_design_principles.md:414"
+  ],
+  "doi.org": [
+   "references/latex_poster_reference.md:237",
+   "references/poster_layout_design.md:517"
+  ],
+  "example.org": [
+   "assets/baposter_template.tex:255",
+   "assets/beamerposter_template.tex:245",
+   "assets/tikzposter_template.tex:220"
+  ],
+  "ghostscript.readthedocs.io": [
+   "references/compilation_and_quality_control.md:157",
+   "references/compilation_and_quality_control.md:169",
+   "references/latex_poster_packages.md:688"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:18",
+   "references/ai_graphics_for_posters.md:1",
+   "references/latex_poster_packages.md:16",
+   "references/latex_poster_packages.md:382"
+  ],
+  "mirrors.ctan.org": [
+   "references/compilation_and_quality_control.md:166",
+   "references/latex_poster_packages.md:7"
+  ],
+  "openrouter.ai": [
+   "references/ai_graphics_for_posters.md:41",
+   "references/ai_graphics_for_posters.md:47",
+   "references/ai_graphics_for_posters.md:116",
+   "references/ai_graphics_for_posters.md:117",
+   "references/ai_graphics_for_posters.md:118"
+  ],
+  "poppler.freedesktop.org": [
+   "references/compilation_and_quality_control.md:167"
+  ],
+  "webaim.org": [
+   "assets/poster_quality_checklist.md:206",
+   "references/poster_design_principles.md:328"
+  ],
+  "www.brian-amberg.de": [
+   "references/latex_poster_packages.md:13"
+  ],
+  "www.color-blindness.com": [
+   "assets/poster_quality_checklist.md:213"
+  ],
+  "www.w3.org": [
+   "references/compilation_and_quality_control.md:137",
+   "references/poster_design_principles.md:722"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `scripts/generate_schematic.py`, `scripts/generate_schematic_ai.py`, `references/ai_graphics_for_posters.md` | Removed upward and scri",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/ai_graphics_for_posters.md",
+   "line": 1,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: updated helper contract to reflect environment/CLI key resolution without `.env` scanning and pinned `requests==2",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/generate_schematic.py",
+   "line": 2,
+   "detail": ".env file: # Modified by Skilling, 2026-12-14: removed .env file scanning (read OPENROUTER_API_KEY from environment or --api-key only). Original: https://github",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/generate_schematic_ai.py",
+   "line": 2,
+   "detail": ".env file: # Modified by Skilling, 2026-12-14: removed .env file scanning (read OPENROUTER_API_KEY from environment or --api-key only) and pinned requests==2.34",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/generate_schematic_ai.py",
+   "line": 35,
+   "detail": "package install (check pinning): print(\"Error: requests library not found. Install with: uv pip install 'requests==2.34.2'\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1249,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10306,
+   "kind": "text"
+  },
+  {
+   "file": "assets/baposter_template.tex",
+   "bytes": 8298,
+   "kind": "text"
+  },
+  {
+   "file": "assets/beamerposter_template.tex",
+   "bytes": 8534,
+   "kind": "text"
+  },
+  {
+   "file": "assets/poster_quality_checklist.md",
+   "bytes": 11967,
+   "kind": "text"
+  },
+  {
+   "file": "assets/tikzposter_template.tex",
+   "bytes": 8656,
+   "kind": "text"
+  },
+  {
+   "file": "references/README.md",
+   "bytes": 3083,
+   "kind": "text"
+  },
+  {
+   "file": "references/ai_graphics_for_posters.md",
+   "bytes": 7051,
+   "kind": "text"
+  },
+  {
+   "file": "references/compilation_and_quality_control.md",
+   "bytes": 8452,
+   "kind": "text"
+  },
+  {
+   "file": "references/latex_poster_packages.md",
+   "bytes": 20661,
+   "kind": "text"
+  },
+  {
+   "file": "references/latex_poster_reference.md",
+   "bytes": 7939,
+   "kind": "text"
+  },
+  {
+   "file": "references/poster_content_guide.md",
+   "bytes": 21914,
+   "kind": "text"
+  },
+  {
+   "file": "references/poster_design_principles.md",
+   "bytes": 23646,
+   "kind": "text"
+  },
+  {
+   "file": "references/poster_layout_design.md",
+   "bytes": 23767,
+   "kind": "text"
+  },
+  {
+   "file": "references/poster_patterns_and_presentation.md",
+   "bytes": 3084,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/generate_schematic.py",
+   "bytes": 7117,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_schematic_ai.py",
+   "bytes": 35616,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/review_poster.sh",
+   "bytes": 6625,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2271,
+   "kind": "text"
+  }
+ ]
+}

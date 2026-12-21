@@ -1,0 +1,91 @@
+{
+ "folder": "skills/stripe-projects",
+ "content_sha256": "853f7dd52e9109805f9c43f3520ce928e62c6e9ef540bec11bda05784252856d",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cli.stripe.com": [
+   "CHANGES.md:11"
+  ],
+  "dashboard.stripe.com": [
+   "SKILL.md:58"
+  ],
+  "docs.stripe.com": [
+   "CHANGES.md:11",
+   "SKILL.md:45",
+   "SKILL.md:56",
+   "SKILL.md:68",
+   "SKILL.md:75"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "references/stripe-projects-cli.md:1",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "download piped to shell: | 2026-12-14 | `references/stripe-projects-cli.md` | Replaced `curl -fsSL https://cli.stripe.com/install.sh | sh` with official docs li",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/stripe-projects-cli.md",
+   "line": 1,
+   "detail": "download piped to shell: > Modified by Skilling, 2026-12-14: replaced `curl | sh` install command with a link to https://docs.stripe.com/cli/install. Original: ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stripe-projects-cli.md",
+   "line": 87,
+   "detail": ".env file: The CLI manages all state under `.projects/` and generates `.env` files. Don’t hand-edit these files. If you need to inspect project state, use the a",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/stripe-projects-cli.md",
+   "line": 96,
+   "detail": ".env file: Only inspect `.projects/` or `.env` directly if the user explicitly asks you to — the CLI is authoritative, so manual edits may be overwritten.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 812,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6124,
+   "kind": "text"
+  },
+  {
+   "file": "references/stripe-projects-cli.md",
+   "bytes": 6733,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2329,
+   "kind": "text"
+  }
+ ]
+}

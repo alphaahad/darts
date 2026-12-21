@@ -1,0 +1,47 @@
+{
+ "folder": "skills/extract",
+ "content_sha256": "fe39a25a68930ed6f1d85e7dc0e2c770b40c37576bbbca993d9af4a6abd1fc6f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 40,
+   "detail": "HTML comment addressed to the reader/agent: Modified for Skilling: replaced $HOME/.claude/projects/.../memory with project-local ./.memory (R13/",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 114,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6044,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1923,
+   "kind": "text"
+  }
+ ]
+}

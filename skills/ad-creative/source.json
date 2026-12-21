@@ -43,32 +43,38 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "1cb71be9a07d34b6409f74b6345c6f5e7d408824e62aea24ee23752070fea39a",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "none"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.elevenlabs.io",
+      "api.openai.com",
+      "vercel.com"
+    ],
+    "credentials": [
+      "ELEVENLABS_API_KEY"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": []
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "Gemini 4 Hydrogen (AI second review, independent)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/ad-creative/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/ad-creative/2026-12-13-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

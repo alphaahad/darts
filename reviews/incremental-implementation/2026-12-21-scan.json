@@ -1,0 +1,47 @@
+{
+ "folder": "skills/incremental-implementation",
+ "content_sha256": "05210e09cee8fd6c64d33e86d0328c3186dc3f8ef9d5ca74056a675d4d870503",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 206,
+   "detail": "npx runs a package from the registry: - [ ] Type checking passes, where the stack has one (`npx tsc --noEmit`, `mypy`, ...)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9630,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/definition-of-done.md",
+   "bytes": 3798,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2003,
+   "kind": "text"
+  }
+ ]
+}

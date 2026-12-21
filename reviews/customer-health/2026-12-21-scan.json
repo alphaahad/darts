@@ -1,0 +1,37 @@
+{
+ "folder": "skills/customer-health",
+ "content_sha256": "77b0f2ddbb47ae33d5010ee45618608593f44eca16440505ab17cf46a931a675",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10261,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1996,
+   "kind": "text"
+  }
+ ]
+}

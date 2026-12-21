@@ -1,0 +1,42 @@
+{
+ "folder": "skills/focused-fix",
+ "content_sha256": "f75cc4510b7d93544a891cb62a7c407f6f15ce778beff1c5147a4d803227340d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 137,
+   "detail": ".env file: - [ ] All required environment variables are set (check .env)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14483,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1912,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/interview-me",
+ "content_sha256": "549002970cba84ce36ef6bcd9199c2a76aa3328765d4695e1ea488aa506fd9dd",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15080,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2011,
+   "kind": "text"
+  }
+ ]
+}

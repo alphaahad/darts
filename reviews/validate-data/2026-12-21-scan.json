@@ -1,0 +1,37 @@
+{
+ "folder": "skills/validate-data",
+ "content_sha256": "8bb7a20a2818fb864d58c6b336839b79ba9e2ef79190726bbc3b512f8e726328",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15299,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2011,
+   "kind": "text"
+  }
+ ]
+}

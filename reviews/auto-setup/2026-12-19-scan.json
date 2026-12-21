@@ -1,0 +1,51 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\auto-setup",
+ "content_sha256": "0e1f536800a809e17a17e10aec07f920b81702da34cccd76a198805481020fa3",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 34,
+   "detail": "npx runs a package from the registry: \"typecheck\": \"npx tsc --noEmit\",",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 36,
+   "detail": "npx runs a package from the registry: \"format\": \"npx prettier --check .\"",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": "agent configuration: Generate a `.claude/settings.json` with:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 97,
+   "detail": "agent configuration: Settings written to: .claude/settings.json",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 2331,
+   "kind": "text"
+  }
+ ]
+}

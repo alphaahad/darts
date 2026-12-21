@@ -1,0 +1,51 @@
+{
+ "folder": "skills/expo-dev-client",
+ "content_sha256": "9a91c8ff6b5ffc6adf83d4034221478f1c1838f864ebc6019d6c068f72ec2f54",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.expo.dev": [
+   "SKILL.md:15"
+  ],
+  "expo.dev": [
+   "SKILL.md:11"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 808,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1127,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6622,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 335,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1900,
+   "kind": "text"
+  }
+ ]
+}

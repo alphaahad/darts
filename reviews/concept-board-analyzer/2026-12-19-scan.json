@@ -1,0 +1,59 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\concept-board-analyzer",
+ "content_sha256": "e6efbebd1746e3b0cb82d15acd51b1fc46b277eed4fb49c81f1a5ef480a856b7",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:186",
+   "LICENSE:195",
+   "LICENSE.txt:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/data-queries.md",
+   "line": 15,
+   "detail": "package install (check pinning): python -m pip install -r ../findata-toolkit-cn/requirements.txt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11274,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 565,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1779,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-queries.md",
+   "bytes": 4416,
+   "kind": "text"
+  },
+  {
+   "file": "references/methodology.md",
+   "bytes": 13939,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-template.md",
+   "bytes": 833,
+   "kind": "text"
+  }
+ ]
+}

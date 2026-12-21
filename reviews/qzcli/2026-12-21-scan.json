@@ -1,0 +1,72 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\qzcli",
+ "content_sha256": "d1e48f8fc75ff02691c90ca6a544d18758c84de950b8bcdd6700bd0007755040",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:12",
+   "SKILL.md:26"
+  ],
+  "qz.yourorg.edu.cn": [
+   "SKILL.md:60"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 25,
+   "detail": "package install (check pinning): pip install rich requests prompt_toolkit mcp",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 27,
+   "detail": "package install (check pinning): cd qzcli_tool && pip install -e .",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": ".env file: `CLI args > --password-stdin > env vars > QZCLI_ENV_FILE (.env) > ~/.qzcli/config.json > interactive input`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 52,
+   "detail": ".env file: cat > ~/.qzcli/.env <<'EOF'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 321,
+   "detail": "package install (check pinning): | `qzcli-mcp` not found | Not installed | `cd qzcli_tool && pip install -e .` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7947,
+   "kind": "text"
+  }
+ ]
+}

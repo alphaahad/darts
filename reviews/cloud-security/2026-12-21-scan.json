@@ -1,0 +1,43 @@
+{
+ "folder": "skills/cloud-security",
+ "content_sha256": "bee87c8e3ce9a1160cc29c090ac50c0aaa206f1439d45ee972a606165c7058a3",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 1180,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16928,
+   "kind": "text"
+  },
+  {
+   "file": "references/cspm-checks.md",
+   "bytes": 9047,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cloud_posture_check.py",
+   "bytes": 44271,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1982,
+   "kind": "text"
+  }
+ ]
+}

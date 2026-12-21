@@ -1,0 +1,58 @@
+{
+ "folder": "skills/linkedin-skills",
+ "content_sha256": "82920a3c1957a077636f6a04b8751208bcf9cf9f9924e600846ec5cbc7702dd9",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 712,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5371,
+   "kind": "text"
+  },
+  {
+   "file": "assets/linkedin_operating_agreement.md",
+   "bytes": 3451,
+   "kind": "text"
+  },
+  {
+   "file": "references/linkedin_platform_canon.md",
+   "bytes": 8153,
+   "kind": "text"
+  },
+  {
+   "file": "references/policy_and_account_safety.md",
+   "bytes": 8069,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/linkedin_goal_router.py",
+   "bytes": 9297,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/linkedin_policy_gate.py",
+   "bytes": 27240,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1997,
+   "kind": "text"
+  }
+ ]
+}

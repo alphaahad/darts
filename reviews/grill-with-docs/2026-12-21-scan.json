@@ -1,0 +1,81 @@
+{
+ "folder": "skills/grill-with-docs",
+ "content_sha256": "7ca0e3a914ebe3bee32c40e0b74e6a434e5e8d5dd8698e2fb647103f7a81541a",
+ "files": 11,
+ "code_files": 3,
+ "code_lines": 814,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "ADR-FORMAT.md:3",
+   "CONTEXT-FORMAT.md:3",
+   "SKILL.md:6",
+   "SKILL.md:15",
+   "source.json:20"
+  ],
+  "martinfowler.com": [
+   "references/context_md_as_artifact.md:97",
+   "references/context_md_as_artifact.md:99",
+   "references/ubiquitous_language.md:66"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "ADR-FORMAT.md",
+   "bytes": 3033,
+   "kind": "text"
+  },
+  {
+   "file": "CONTEXT-FORMAT.md",
+   "bytes": 3446,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7367,
+   "kind": "text"
+  },
+  {
+   "file": "references/adr_practice.md",
+   "bytes": 8853,
+   "kind": "text"
+  },
+  {
+   "file": "references/context_md_as_artifact.md",
+   "bytes": 9481,
+   "kind": "text"
+  },
+  {
+   "file": "references/ubiquitous_language.md",
+   "bytes": 6915,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/adr_scanner.py",
+   "bytes": 9908,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/context_md_linter.py",
+   "bytes": 10215,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/glossary_code_consistency.py",
+   "bytes": 10692,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1941,
+   "kind": "text"
+  }
+ ]
+}

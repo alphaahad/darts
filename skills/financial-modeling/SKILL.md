@@ -56,6 +56,8 @@ related_skills:
 
 > **Modified by Darts, 2026-12-19:** added a professional-boundary line under Limitations (SAFETY.md R23, regulated finance market). Original: https://github.com/claude-office-skills/skills/tree/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/financial-modeling
 
+*Modified by Darts, 2026-12-21: removed the promotional footer line.*
+
 ## Overview
 
 I help you build integrated 3-statement financial models that link Income Statement, Balance Sheet, and Cash Flow Statement. These models are essential for valuation, budgeting, and strategic planning.
@@ -321,6 +323,3 @@ Net Change in Cash = CFO + CFI + CFF
 - Currency assumed constant (no FX modeling)
 - Not financial or accounting advice - have a qualified accountant or financial professional review the model before using it for a decision or a filing
 
----
-
-*Built by the Claude Office Skills community. Contributions welcome!*

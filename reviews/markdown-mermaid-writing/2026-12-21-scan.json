@@ -1,0 +1,627 @@
+{
+ "folder": "skills/markdown-mermaid-writing",
+ "content_sha256": "4c275c1d1b881634d97fbb178404d41bdebf9d7bd8642e427ca461c607b7b2d5",
+ "files": 40,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "references/current-rendering.md:95"
+  ],
+  "daringfireball.net": [
+   "references/markdown_style_guide.md:199"
+  ],
+  "docs.github.com": [
+   "SKILL.md:193",
+   "references/current-rendering.md:9",
+   "references/markdown_style_guide.md:666",
+   "references/markdown_style_guide.md:722"
+  ],
+  "example.com": [
+   "references/markdown_style_guide.md:356",
+   "templates/decision_record.md:200",
+   "templates/how_to_guide.md:75",
+   "templates/how_to_guide.md:76",
+   "templates/how_to_guide.md:77"
+  ],
+  "github.blog": [
+   "SKILL.md:341",
+   "references/markdown_style_guide.md:201",
+   "references/mermaid_style_guide.md:473"
+  ],
+  "github.com": [
+   "SKILL.md:13",
+   "SKILL.md:333",
+   "references/current-rendering.md:23",
+   "references/current-rendering.md:53",
+   "references/diagrams/architecture.md:1"
+  ],
+  "github.github.com": [
+   "references/markdown_style_guide.md:11",
+   "references/markdown_style_guide.md:722"
+  ],
+  "mermaid.js.org": [
+   "SKILL.md:343",
+   "assets/examples/example-research-report.md:91",
+   "references/current-rendering.md:17",
+   "references/current-rendering.md:44",
+   "references/current-rendering.md:77"
+  ],
+  "mermaid.live": [
+   "references/mermaid_style_guide.md:465",
+   "references/mermaid_style_guide.md:473"
+  ],
+  "spec.commonmark.org": [
+   "references/markdown_style_guide.md:10"
+  ],
+  "www.rfc-editor.org": [
+   "references/diagrams/packet.md:40"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/current-rendering.md",
+   "line": 57,
+   "detail": "package install (check pinning): npm install --save-dev --save-exact @mermaid-js/mermaid-cli@12.0.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/current-rendering.md",
+   "line": 58,
+   "detail": "npx runs a package from the registry: npx mmdc --version",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/current-rendering.md",
+   "line": 59,
+   "detail": "npx runs a package from the registry: npx mmdc -i diagram.mmd -o diagram.svg -c mermaid-config.json",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/current-rendering.md",
+   "line": 60,
+   "detail": "npx runs a package from the registry: npx mmdc -i diagram.mmd -o diagram-dark.png -t dark -b transparent",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/current-rendering.md",
+   "line": 61,
+   "detail": "npx runs a package from the registry: npx mmdc -i report-source.md -o report-rendered.md",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/architecture.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/block.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/c4.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/class.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/complex_examples.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/er.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/flowchart.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/gantt.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/git_graph.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/kanban.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/mindmap.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/packet.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/pie.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/quadrant.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/radar.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/requirement.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/sankey.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/sequence.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/state.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/timeline.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/treemap.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/user_journey.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/xy_chart.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/diagrams/zenuml.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/markdown_style_guide.md",
+   "line": 106,
+   "detail": "package install (check pinning): | `Code`     | `` `text` `` | Technical terms, commands, file names, values | Run `npm install` to install        |",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/markdown_style_guide.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "references/mermaid_style_guide.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/decision_record.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/how_to_guide.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/issue.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/kanban.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/presentation.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "templates/project_documentation.md",
+   "line": 77,
+   "detail": ".env file: cp .env.example .env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "templates/project_documentation.md",
+   "line": 78,
+   "detail": ".env file: # Edit .env with your values",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "templates/project_documentation.md",
+   "line": 211,
+   "detail": ".env file: | `.env`                   | Local environment variables (never committed) |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "templates/project_documentation.md",
+   "line": 341,
+   "detail": ".env file: 2. Check `DATABASE_URL` in `.env`",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/project_documentation.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/pull_request.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/research_paper.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/status_report.md",
+   "line": 1,
+   "detail": "HTML comment addressed to the reader/agent: Source: https://github.com/SuperiorByteWorks-LLC/agent-project | License: Apache-2.0 | Author: Clayt",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17034,
+   "kind": "text"
+  },
+  {
+   "file": "assets/examples/example-research-report.md",
+   "bytes": 3602,
+   "kind": "text"
+  },
+  {
+   "file": "references/current-rendering.md",
+   "bytes": 7893,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/architecture.md",
+   "bytes": 5211,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/block.md",
+   "bytes": 5320,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/c4.md",
+   "bytes": 6964,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/class.md",
+   "bytes": 9091,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/complex_examples.md",
+   "bytes": 17632,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/er.md",
+   "bytes": 8466,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/flowchart.md",
+   "bytes": 7385,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/gantt.md",
+   "bytes": 6244,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/git_graph.md",
+   "bytes": 2373,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/kanban.md",
+   "bytes": 4159,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/mindmap.md",
+   "bytes": 2595,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/packet.md",
+   "bytes": 2550,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/pie.md",
+   "bytes": 2018,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/quadrant.md",
+   "bytes": 2777,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/radar.md",
+   "bytes": 2919,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/requirement.md",
+   "bytes": 3218,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/sankey.md",
+   "bytes": 2768,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/sequence.md",
+   "bytes": 6234,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/state.md",
+   "bytes": 5977,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/timeline.md",
+   "bytes": 4685,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/treemap.md",
+   "bytes": 2727,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/user_journey.md",
+   "bytes": 5415,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/xy_chart.md",
+   "bytes": 2717,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagrams/zenuml.md",
+   "bytes": 2644,
+   "kind": "text"
+  },
+  {
+   "file": "references/markdown_style_guide.md",
+   "bytes": 33917,
+   "kind": "text"
+  },
+  {
+   "file": "references/mermaid_style_guide.md",
+   "bytes": 27731,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2021,
+   "kind": "text"
+  },
+  {
+   "file": "templates/decision_record.md",
+   "bytes": 7536,
+   "kind": "text"
+  },
+  {
+   "file": "templates/how_to_guide.md",
+   "bytes": 7572,
+   "kind": "text"
+  },
+  {
+   "file": "templates/issue.md",
+   "bytes": 12216,
+   "kind": "text"
+  },
+  {
+   "file": "templates/kanban.md",
+   "bytes": 11049,
+   "kind": "text"
+  },
+  {
+   "file": "templates/presentation.md",
+   "bytes": 8617,
+   "kind": "text"
+  },
+  {
+   "file": "templates/project_documentation.md",
+   "bytes": 12209,
+   "kind": "text"
+  },
+  {
+   "file": "templates/pull_request.md",
+   "bytes": 12450,
+   "kind": "text"
+  },
+  {
+   "file": "templates/research_paper.md",
+   "bytes": 10667,
+   "kind": "text"
+  },
+  {
+   "file": "templates/status_report.md",
+   "bytes": 7523,
+   "kind": "text"
+  }
+ ]
+}

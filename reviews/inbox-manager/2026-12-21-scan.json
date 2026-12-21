@@ -1,0 +1,62 @@
+{
+ "folder": "skills/inbox-manager",
+ "content_sha256": "fb549608dfcb022804d08b0760136a0cb22195246f78708d9f5720eb98eb3ffc",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10910,
+   "kind": "text"
+  },
+  {
+   "file": "reference/digest_format.md",
+   "bytes": 4683,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 7213,
+   "kind": "text"
+  },
+  {
+   "file": "reference/handoffs.md",
+   "bytes": 4621,
+   "kind": "text"
+  },
+  {
+   "file": "reference/reply_drafting.md",
+   "bytes": 3888,
+   "kind": "text"
+  },
+  {
+   "file": "reference/triage_rules.md",
+   "bytes": 3977,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1852,
+   "kind": "text"
+  }
+ ]
+}

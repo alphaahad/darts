@@ -36,37 +36,43 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "156bd1af35d280db1403619561c2113cfce57265cd3bf9911c9f6eb4525b43bb",
-  "risk_class": "A",
+  "content_sha256": "a76537d89be9b1817ed310e6c00a01d7cfa2dae29f231bbc9665abe53d4ff82e",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.cloudflare.com"
+    ],
+    "credentials": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "add or remove email suppression entries (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/cloudflare-email-service/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/cloudflare-email-service/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

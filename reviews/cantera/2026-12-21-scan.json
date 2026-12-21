@@ -1,0 +1,55 @@
+{
+ "folder": "skills/cantera",
+ "content_sha256": "95da28823ee5f9fe51eb0f023a138d0d3847e0d8415d3b039af70bec872044b2",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 198,
+ "suggested_min_class": "C",
+ "domains": {
+  "cantera.org": [
+   "SKILL.md:132",
+   "SKILL.md:133",
+   "SKILL.md:134",
+   "SKILL.md:135",
+   "SKILL.md:136"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8765,
+   "kind": "text"
+  },
+  {
+   "file": "assets/hydrogen-ignition.json",
+   "bytes": 432,
+   "kind": "text"
+  },
+  {
+   "file": "references/interpretation.md",
+   "bytes": 3328,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ignition_delay.py",
+   "bytes": 10917,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2022,
+   "kind": "text"
+  }
+ ]
+}

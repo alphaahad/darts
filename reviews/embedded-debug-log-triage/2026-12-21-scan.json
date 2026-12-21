@@ -1,0 +1,33 @@
+{
+ "folder": "skills/embedded-debug-log-triage",
+ "content_sha256": "58b023596cb82bafb4eec5025fad060d4eec1b3c33e58bedcb2f61196e8c3fa8",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9535,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1886,
+   "kind": "text"
+  }
+ ]
+}

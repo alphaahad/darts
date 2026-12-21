@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\open-design",
+ "content_sha256": "9cbbbb4b5c51b4e1f6c2314660403a0aeeb659571e2da43b2a53aad2f885363b",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:5",
+   "SKILL.md:14"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: - **Install upstream:** `npx skills add nexu-io/open-design`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11341,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3108,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "folder": "skills/scienceworld-circuit-builder",
+ "content_sha256": "ccf488c97c415984c88e38332863d472db2070b58c1f68e6d4efb119a010989b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1063,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3340,
+   "kind": "text"
+  },
+  {
+   "file": "references/circuit_schematic.md",
+   "bytes": 65,
+   "kind": "text"
+  }
+ ]
+}

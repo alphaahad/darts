@@ -1,0 +1,43 @@
+{
+ "folder": "skills/marketing-context",
+ "content_sha256": "d647c4346c28b9a9d281e0d4fe204a8e6ccd68a9f7a6d952733dafaedad8adda",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 219,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7773,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/context_validator.py",
+   "bytes": 9367,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1927,
+   "kind": "text"
+  },
+  {
+   "file": "templates/marketing-context-template.md",
+   "bytes": 3572,
+   "kind": "text"
+  }
+ ]
+}

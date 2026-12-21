@@ -1,0 +1,91 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\firecrawl",
+ "content_sha256": "34aa1b689da4bbd5a6cba06d540cc8e981d91ee2c8f77accd40ed5a4d82e6272",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.firecrawl.dev": [
+   "SKILL.md:125"
+  ],
+  "docs.firecrawl.dev": [
+   "SKILL.md:150",
+   "SKILL.md:151"
+  ],
+  "example.com": [
+   "SKILL.md:54",
+   "SKILL.md:57",
+   "SKILL.md:60",
+   "SKILL.md:63",
+   "SKILL.md:69"
+  ],
+  "github.com": [
+   "SKILL.md:152"
+  ],
+  "www.firecrawl.dev": [
+   "SKILL.md:95",
+   "SKILL.md:106",
+   "SKILL.md:110",
+   "SKILL.md:153"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: npx -y firecrawl-cli@latest init --all --browser",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 76,
+   "detail": ".env file: Requires `FIRECRAWL_API_KEY=fc-...` in `.env`.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 80,
+   "detail": "package install (check pinning): pip install firecrawl-py",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 85,
+   "detail": "package install (check pinning): npm install @mendable/firecrawl-js",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 115,
+   "detail": ".env file: - `{\"status\": \"complete\", \"apiKey\": \"fc-...\"}` \u2192 save to `.env`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 118,
+   "detail": ".env file: echo \"FIRECRAWL_API_KEY=fc-...\" >> .env",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 4664,
+   "kind": "text"
+  }
+ ]
+}

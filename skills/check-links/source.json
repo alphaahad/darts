@@ -1,0 +1,72 @@
+{
+  "id": "check-links",
+  "name": "Check Links",
+  "description": "Runs your project's link checker (`npm run linkcheck`) on a folder and explains each broken link it reports: the file, the line, what the link points at, why it is broken and the file or heading it probably meant.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "also": [
+      "media/editing"
+    ],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/wesammustafa/claude-code-quest",
+    "path": "solutions/i-capstone/dot-claude/skills/check-links",
+    "commit": "287b474b2cb34356cf032a43676f859c3144c4c1",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Wesam Abousaid",
+      "url": "https://github.com/wesammustafa",
+      "role": "author"
+    }
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025-2026 Wesam Abousaid",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "non-commercial"
+  ],
+  "content_sha256": "5b25d4a83bbfcda3dd68563188af1fd447b039e37abdbb5160b60c4ba4f7461a",
+  "risk_class": "B",
+  "capabilities": {
+    "executes_code": [
+      "npm"
+    ],
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/check-links/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/check-links/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "skills/api-and-interface-design",
+ "content_sha256": "be61784cffeb20ae4bc8a9cef7ff6021688fe80f9787765bb55084c612e483b9",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14938,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2085,
+   "kind": "text"
+  }
+ ]
+}

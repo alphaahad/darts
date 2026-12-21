@@ -1,0 +1,56 @@
+{
+ "folder": "skills/debugging-and-error-recovery",
+ "content_sha256": "8f2484b010c110753bafd7e6d1016ab29d2f89d4c1fc27f96408e7932a6ae0a0",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cli.github.com": [
+   "references/shared/agent-first-clis.md:56"
+  ],
+  "git-scm.com": [
+   "references/shared/agent-first-clis.md:48",
+   "references/shared/agent-first-clis.md:48"
+  ],
+  "github.com": [
+   "references/shared/agent-first-clis.md:40",
+   "references/shared/agent-first-clis.md:40",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 197,
+   "detail": "package install (check pinning): ├── Dependency error → Check package.json, run npm install",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11317,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/agent-first-clis.md",
+   "bytes": 4812,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2141,
+   "kind": "text"
+  }
+ ]
+}

@@ -46,31 +46,38 @@
     "verified-creator"
   ],
   "content_sha256": "b634caea00dce421ced9b2741e9ca324e0f2246f05dcf63bde1ba17e29fc0a38",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.supabase.com",
+      "mcp.supabase.com"
+    ],
+    "credentials": [
+      "SUPABASE_ACCESS_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "apply schema changes or manage projects via Supabase CLI or MCP (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/supabase/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/supabase/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

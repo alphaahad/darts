@@ -1,0 +1,52 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\library-skills",
+ "content_sha256": "dafa7169e724aef11c4100298d96fb5423d9ab98958cc4fa3016e0cc672988a5",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "library-skills.io": [
+   "SKILL.md:10"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 12,
+   "detail": "npx runs a package from the registry: Run `uvx library-skills` or `npx library-skills` from the project root. Append the commands and options shown below to eit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 16,
+   "detail": "package install (check pinning): - Install project dependencies first, for example with `uv sync` for Python projects or `npm install` / `bun install` for Node.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 37,
+   "detail": "package install (check pinning): - If installed skill symlinks are broken, dependencies may not be installed yet. Try the project's normal install command first",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1086,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2401,
+   "kind": "text"
+  }
+ ]
+}

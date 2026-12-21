@@ -1,0 +1,297 @@
+{
+ "folder": "skills/clinical-reports",
+ "content_sha256": "464f3ccef6ef14ded024bdb8e8a91a62a5ae653dda47e1976dde374bbf3d098f",
+ "files": 39,
+ "code_files": 9,
+ "code_lines": 2906,
+ "suggested_min_class": "C",
+ "domains": {
+  "alt.meddra.org": [
+   "references/sources.md:62"
+  ],
+  "code-medical-ethics.ama-assn.org": [
+   "references/sources.md:74"
+  ],
+  "database.ich.org": [
+   "references/sources.md:23",
+   "references/sources.md:24",
+   "references/sources.md:25",
+   "references/sources.md:26",
+   "references/sources.md:32"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "scripts/_common.py:2",
+   "scripts/generate_report_template.py:2",
+   "source.json:20"
+  ],
+  "gravitas.acr.org": [
+   "references/sources.md:51",
+   "references/sources.md:52"
+  ],
+  "loinc.org": [
+   "references/sources.md:63",
+   "references/sources.md:63",
+   "references/sources.md:64"
+  ],
+  "ucum.org": [
+   "references/sources.md:66"
+  ],
+  "www.bmj.com": [
+   "references/sources.md:17",
+   "references/sources.md:18",
+   "references/sources.md:19"
+  ],
+  "www.cap.org": [
+   "references/sources.md:53",
+   "references/sources.md:54"
+  ],
+  "www.care-statement.org": [
+   "references/sources.md:9",
+   "references/sources.md:10",
+   "references/sources.md:11"
+  ],
+  "www.cdc.gov": [
+   "references/sources.md:65"
+  ],
+  "www.consort-spirit.org": [
+   "references/sources.md:15",
+   "references/sources.md:16"
+  ],
+  "www.ecfr.gov": [
+   "references/sources.md:37",
+   "references/sources.md:55",
+   "references/sources.md:56"
+  ],
+  "www.fda.gov": [
+   "references/sources.md:27",
+   "references/sources.md:28",
+   "references/sources.md:34",
+   "references/sources.md:38",
+   "references/sources.md:39"
+  ],
+  "www.hhs.gov": [
+   "references/sources.md:46",
+   "references/sources.md:47"
+  ],
+  "www.ich.org": [
+   "references/sources.md:33",
+   "references/sources.md:60"
+  ],
+  "www.icmje.org": [
+   "references/sources.md:73"
+  ],
+  "www.meddra.org": [
+   "references/sources.md:61"
+  ],
+  "www.nlm.nih.gov": [
+   "references/sources.md:68"
+  ],
+  "www.snomed.org": [
+   "references/sources.md:67"
+  ],
+  "www.wma.net": [
+   "references/sources.md:72"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 2847,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16054,
+   "kind": "text"
+  },
+  {
+   "file": "assets/adverse_event_aggregate_input_template.csv",
+   "bytes": 120,
+   "kind": "text"
+  },
+  {
+   "file": "assets/case_report_template.json",
+   "bytes": 2178,
+   "kind": "text"
+  },
+  {
+   "file": "assets/clinical_trial_csr_template.json",
+   "bytes": 2713,
+   "kind": "text"
+  },
+  {
+   "file": "assets/clinical_trial_results_template.json",
+   "bytes": 3873,
+   "kind": "text"
+  },
+  {
+   "file": "assets/clinical_trial_safety_aggregate_template.json",
+   "bytes": 1481,
+   "kind": "text"
+  },
+  {
+   "file": "assets/consistency_manifest_template.json",
+   "bytes": 531,
+   "kind": "text"
+  },
+  {
+   "file": "assets/deidentification_process_checklist.json",
+   "bytes": 2130,
+   "kind": "text"
+  },
+  {
+   "file": "assets/lab_report_template.json",
+   "bytes": 1700,
+   "kind": "text"
+  },
+  {
+   "file": "assets/pathology_report_template.json",
+   "bytes": 1751,
+   "kind": "text"
+  },
+  {
+   "file": "assets/provenance_manifest_template.json",
+   "bytes": 560,
+   "kind": "text"
+  },
+  {
+   "file": "assets/quality_review_checklist.json",
+   "bytes": 1691,
+   "kind": "text"
+  },
+  {
+   "file": "assets/radiology_report_template.json",
+   "bytes": 1585,
+   "kind": "text"
+  },
+  {
+   "file": "assets/research_summary_template.json",
+   "bytes": 1606,
+   "kind": "text"
+  },
+  {
+   "file": "assets/terminology_manifest_template.json",
+   "bytes": 426,
+   "kind": "text"
+  },
+  {
+   "file": "assets/trial_protocol_reporting_checklist.json",
+   "bytes": 4261,
+   "kind": "text"
+  },
+  {
+   "file": "references/README.md",
+   "bytes": 2302,
+   "kind": "text"
+  },
+  {
+   "file": "references/case_report_guidelines.md",
+   "bytes": 3413,
+   "kind": "text"
+  },
+  {
+   "file": "references/clinical_trial_reporting.md",
+   "bytes": 5457,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_presentation.md",
+   "bytes": 4173,
+   "kind": "text"
+  },
+  {
+   "file": "references/diagnostic_reports_standards.md",
+   "bytes": 4379,
+   "kind": "text"
+  },
+  {
+   "file": "references/medical_terminology.md",
+   "bytes": 4273,
+   "kind": "text"
+  },
+  {
+   "file": "references/privacy_and_deidentification.md",
+   "bytes": 4917,
+   "kind": "text"
+  },
+  {
+   "file": "references/professional_review.md",
+   "bytes": 4280,
+   "kind": "text"
+  },
+  {
+   "file": "references/report_type_routing.md",
+   "bytes": 4494,
+   "kind": "text"
+  },
+  {
+   "file": "references/safety_reporting.md",
+   "bytes": 6971,
+   "kind": "text"
+  },
+  {
+   "file": "references/sources.md",
+   "bytes": 11026,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 10448,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_deidentification.py",
+   "bytes": 10978,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/consistency_checker.py",
+   "bytes": 13697,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/format_adverse_events.py",
+   "bytes": 16369,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_report_template.py",
+   "bytes": 4349,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/provenance_validator.py",
+   "bytes": 9399,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/terminology_validator.py",
+   "bytes": 10286,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_case_report.py",
+   "bytes": 9643,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate_trial_report.py",
+   "bytes": 20351,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2110,
+   "kind": "text"
+  }
+ ]
+}

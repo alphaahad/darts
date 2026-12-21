@@ -1,0 +1,44 @@
+{
+ "folder": "skills/variance-analysis",
+ "content_sha256": "0039b613bad392c0d29d104ee9dfbf2058c541cb923e916e0048d92a39c43dea",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1233,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12898,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1913,
+   "kind": "text"
+  }
+ ]
+}

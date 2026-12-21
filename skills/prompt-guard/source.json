@@ -1,0 +1,70 @@
+{
+  "id": "prompt-guard",
+  "name": "Prompt Guard",
+  "description": "Guide to Meta's Prompt Guard 86M classifier for detecting prompt injection and jailbreak attempts in LLM apps: loading it with Hugging Face transformers, filtering user input and third-party/RAG data, batch processing, thresholds, long-text sliding windows and defence-in-depth with other guards.",
+  "categories": {
+    "primary": "engineering/security",
+    "also": [
+      "engineering/ml-ai"
+    ],
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/orchestra-research/ai-research-skills",
+    "path": "07-safety-alignment/prompt-guard",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Orchestra Research",
+      "url": "https://github.com/orchestra-research",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Claude AI Research Skills Contributors",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cd46d4aa352acd57ba83902c7155a5a3bc257102ed969924b7ce0f676fbce4e4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prompt-guard/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prompt-guard/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

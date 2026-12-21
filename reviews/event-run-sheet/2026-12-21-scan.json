@@ -1,0 +1,33 @@
+{
+ "folder": "skills/event-run-sheet",
+ "content_sha256": "d0d94fe3bcfa60893b0387aa16c537fe863b7d08bfd3cac9a8d8d4281d55609f",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:27",
+   "source.json:35"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4101,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2100,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\bun-nuxt",
+ "content_sha256": "8bc7011572542bb0da1244197ae544379a9406f78feba233b824837a14efacee",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:321"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 37,
+   "detail": "package install (check pinning): - **Audit before installing** \u2014 Run `socket package score npm <pkg>` or use `socket npm install <pkg>` to check packages",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 320,
+   "detail": ".env file: # .env",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1082,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6861,
+   "kind": "text"
+  }
+ ]
+}

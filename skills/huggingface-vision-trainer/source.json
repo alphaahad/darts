@@ -1,7 +1,7 @@
 {
   "id": "huggingface-vision-trainer",
   "name": "Huggingface Vision Trainer",
-  "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models \u2014 MobileNetV3, MobileViT, ResNet, ViT/DINOv3 \u2014 plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost...",
+  "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet, ViT/DINOv3 — plus any Transformers classifier), and SAM/SAM2 segmentation using Hugging Face Transformers on Hugging Face Jobs cloud GPUs. Covers COCO-format dataset preparation, Albumentations augmentation, mAP/mAR evaluation, accuracy metrics, SAM segmentation with bbox/point prompts, DiceCE loss, hardware selection, cost...",
   "categories": {
     "primary": "engineering/ml-ai",
     "also": [
@@ -95,7 +95,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/huggingface-vision-trainer/2026-12-21-scan.json",
     "sandbox_report": "reviews/huggingface-vision-trainer/2026-12-14-sandbox-report.md",
     "checklist": "reviews/huggingface-vision-trainer/2026-12-14-checklist.md",
     "approved": "2026-12-14",

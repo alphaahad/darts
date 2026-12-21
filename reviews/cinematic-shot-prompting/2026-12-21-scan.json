@@ -1,0 +1,51 @@
+{
+ "folder": "skills/cinematic-shot-prompting",
+ "content_sha256": "f0dfb954272fea09f58c0b80d0f9ae8f86958af10e464979fa4c0dffeb80c6bf",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 169,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   ".claude-plugin/plugin.json:7",
+   ".claude-plugin/plugin.json:9",
+   ".claude-plugin/plugin.json:10",
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": ".claude-plugin/plugin.json",
+   "bytes": 847,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4354,
+   "kind": "text"
+  },
+  {
+   "file": "references/camera-mechanics.md",
+   "bytes": 1898,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/motion_contract_compiler.py",
+   "bytes": 7657,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1951,
+   "kind": "text"
+  }
+ ]
+}

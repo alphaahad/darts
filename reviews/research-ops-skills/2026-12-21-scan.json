@@ -1,0 +1,33 @@
+{
+ "folder": "skills/research-ops-skills",
+ "content_sha256": "c42732616382beaea83b793398ffc0c518e0d19a48e530cb66c019b0b979598b",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10755,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1932,
+   "kind": "text"
+  }
+ ]
+}

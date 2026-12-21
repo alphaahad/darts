@@ -1,0 +1,68 @@
+{
+ "folder": "skills/content-creator",
+ "content_sha256": "b9cb7cf46cf8da145bf9fb4d777c98bf378554f181b3a2e31c4b8a580f8d9e04",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3071,
+   "kind": "text"
+  },
+  {
+   "file": "assets/content_calendar_template.md",
+   "bytes": 1709,
+   "kind": "text"
+  },
+  {
+   "file": "examples/brand_voice_analysis_example.md",
+   "bytes": 5172,
+   "kind": "text"
+  },
+  {
+   "file": "examples/seo_optimization_example.md",
+   "bytes": 7568,
+   "kind": "text"
+  },
+  {
+   "file": "references/analytics_guide.md",
+   "bytes": 9176,
+   "kind": "text"
+  },
+  {
+   "file": "references/brand_guidelines.md",
+   "bytes": 7033,
+   "kind": "text"
+  },
+  {
+   "file": "references/content_frameworks.md",
+   "bytes": 11721,
+   "kind": "text"
+  },
+  {
+   "file": "references/social_media_optimization.md",
+   "bytes": 10382,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1855,
+   "kind": "text"
+  }
+ ]
+}

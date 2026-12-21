@@ -1,0 +1,68 @@
+{
+ "folder": "skills/sample-skill",
+ "content_sha256": "402979402b1b2c5f6eec95e57480c4d065adc5f4c58beb89092b5341f7d3695a",
+ "files": 10,
+ "code_files": 1,
+ "code_lines": 394,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 185,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1015,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5991,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_text.txt",
+   "bytes": 877,
+   "kind": "text"
+  },
+  {
+   "file": "assets/test_data.csv",
+   "bytes": 554,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_text_analysis.json",
+   "bytes": 246,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-reference.md",
+   "bytes": 2634,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/text_processor.py",
+   "bytes": 14582,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1885,
+   "kind": "text"
+  }
+ ]
+}

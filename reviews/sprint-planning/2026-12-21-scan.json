@@ -1,0 +1,37 @@
+{
+ "folder": "skills/sprint-planning",
+ "content_sha256": "c63b239700eec2899e1fcb2549f5a3222e846a65d5c32abe0df49379f163b285",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4238,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2069,
+   "kind": "text"
+  }
+ ]
+}

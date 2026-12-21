@@ -1,0 +1,50 @@
+{
+ "folder": "skills/full-page-screenshot",
+ "content_sha256": "4128f472fc9ca635ca7d8e00be6e6060f137cb4100deb28b9315565d4ef6bfff",
+ "files": 4,
+ "code_files": 1,
+ "code_lines": 951,
+ "suggested_min_class": "C",
+ "domains": {
+  "example.com": [
+   "SKILL.md:42"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 118,
+   "detail": "package install (check pinning): | \"PIL not available for stitching\" | Python Pillow not installed | Install with `pip3 install Pillow` or accept separate tile ",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5573,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/full-page-screenshot.mjs",
+   "bytes": 37040,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

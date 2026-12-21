@@ -1,0 +1,68 @@
+{
+ "folder": "skills/vpe-advisor",
+ "content_sha256": "f8283c47bdb6d31f02013f47477cd6310638c2ad866a0193fe495089a45e5a05",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 837,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13260,
+   "kind": "text"
+  },
+  {
+   "file": "references/delivery_throughput.md",
+   "bytes": 7488,
+   "kind": "text"
+  },
+  {
+   "file": "references/eng_team_structure.md",
+   "bytes": 8107,
+   "kind": "text"
+  },
+  {
+   "file": "references/engineering_hiring_funnel.md",
+   "bytes": 8492,
+   "kind": "text"
+  },
+  {
+   "file": "references/production_discipline.md",
+   "bytes": 8182,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/delivery_throughput_analyzer.py",
+   "bytes": 10329,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/eng_hiring_funnel_calculator.py",
+   "bytes": 11331,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/eng_team_structure_designer.py",
+   "bytes": 11549,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1910,
+   "kind": "text"
+  }
+ ]
+}

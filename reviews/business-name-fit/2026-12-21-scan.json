@@ -1,0 +1,58 @@
+{
+ "folder": "skills/business-name-fit",
+ "content_sha256": "fb5dfc8069e6017a7d6883e8ee940eafe3aacce0bece8f6de6ff66b0556415c3",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "creativecommons.org": [
+   "references/naming-research.md:15"
+  ],
+  "digital.wpi.edu": [
+   "references/naming-research.md:50"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "static1.squarespace.com": [
+   "references/naming-research.md:75"
+  ],
+  "tmep.uspto.gov": [
+   "references/naming-research.md:95"
+  ],
+  "www.wipo.int": [
+   "references/naming-research.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10856,
+   "kind": "text"
+  },
+  {
+   "file": "references/naming-research.md",
+   "bytes": 6524,
+   "kind": "text"
+  },
+  {
+   "file": "references/worked-examples.md",
+   "bytes": 7426,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

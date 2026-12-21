@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\voice-ai-integration",
+ "content_sha256": "b743cb23c73ce29a47e802341ebe74e2722663b32a7b71685c8039b21573c33d",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dev.hume.ai": [
+   "SKILL.md:447"
+  ],
+  "orm.drizzle.team": [
+   "SKILL.md:450"
+  ],
+  "trpc.io": [
+   "SKILL.md:449"
+  ],
+  "www.twilio.com": [
+   "SKILL.md:448"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 116,
+   "detail": "package install (check pinning): pnpm add hume",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 150,
+   "detail": "package install (check pinning): pnpm add twilio",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 13688,
+   "kind": "text"
+  }
+ ]
+}

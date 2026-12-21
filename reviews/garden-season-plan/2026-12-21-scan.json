@@ -1,0 +1,33 @@
+{
+ "folder": "skills/garden-season-plan",
+ "content_sha256": "675aca8a48f21fce555820d67f52b27588a3bbaaebad8a93353c62308c0ab793",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4042,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2072,
+   "kind": "text"
+  }
+ ]
+}

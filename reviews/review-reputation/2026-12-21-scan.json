@@ -1,0 +1,62 @@
+{
+ "folder": "skills/review-reputation",
+ "content_sha256": "c11d4f56e7accc46349127ad33d8ff25fb3ce40c1774c26c4004835b23f4112f",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10802,
+   "kind": "text"
+  },
+  {
+   "file": "reference/churn-signals.md",
+   "bytes": 4200,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/example-report.md",
+   "bytes": 5033,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5726,
+   "kind": "text"
+  },
+  {
+   "file": "reference/response-patterns.md",
+   "bytes": 4174,
+   "kind": "text"
+  },
+  {
+   "file": "reference/sources.md",
+   "bytes": 5026,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1837,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\site-visit-report",
+ "content_sha256": "1d06f51ac00775f82bde785f448ae4f6dcaf023fad24edcf0e36351d15bde022",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 159,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4397,
+   "kind": "text"
+  },
+  {
+   "file": "host-contract.json",
+   "bytes": 1521,
+   "kind": "text"
+  },
+  {
+   "file": "templates/site-visit-report.md",
+   "bytes": 2653,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "folder": "skills/dora-readiness",
+ "content_sha256": "2c20e913a2faf69f0db2988bb9c088a5ed0cf20c049f8408048254f3a09e3dcb",
+ "files": 13,
+ "code_files": 3,
+ "code_lines": 892,
+ "suggested_min_class": "C",
+ "domains": {
+  "eur-lex.europa.eu": [
+   "references/major_incident_reporting.md:71",
+   "references/major_incident_reporting.md:72",
+   "references/major_incident_reporting.md:73",
+   "references/major_incident_reporting.md:74",
+   "references/major_incident_reporting.md:75"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.eba.europa.eu": [
+   "references/major_incident_reporting.md:76",
+   "references/third_party_register_and_contracts.md:92"
+  ],
+  "www.eiopa.europa.eu": [
+   "references/scope_and_proportionality.md:67",
+   "references/third_party_register_and_contracts.md:93"
+  ],
+  "www.esma.europa.eu": [
+   "references/scope_and_proportionality.md:68",
+   "references/third_party_register_and_contracts.md:94"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6312,
+   "kind": "text"
+  },
+  {
+   "file": "assets/entities.example.csv",
+   "bytes": 452,
+   "kind": "text"
+  },
+  {
+   "file": "assets/incidents.example.csv",
+   "bytes": 1076,
+   "kind": "text"
+  },
+  {
+   "file": "assets/major_incident_runbook.md",
+   "bytes": 1482,
+   "kind": "text"
+  },
+  {
+   "file": "assets/register.example.csv",
+   "bytes": 764,
+   "kind": "text"
+  },
+  {
+   "file": "references/major_incident_reporting.md",
+   "bytes": 5194,
+   "kind": "text"
+  },
+  {
+   "file": "references/scope_and_proportionality.md",
+   "bytes": 4874,
+   "kind": "text"
+  },
+  {
+   "file": "references/third_party_register_and_contracts.md",
+   "bytes": 5650,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/dora_incident_classifier.py",
+   "bytes": 25093,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/dora_scope_check.py",
+   "bytes": 13671,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/register_of_information_check.py",
+   "bytes": 14004,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1936,
+   "kind": "text"
+  }
+ ]
+}

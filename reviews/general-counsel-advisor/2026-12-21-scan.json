@@ -1,0 +1,63 @@
+{
+ "folder": "skills/general-counsel-advisor",
+ "content_sha256": "b85a6945edc452581c8581a11212d2ed718b85a685d88f56373084414e49b313",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 835,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 202,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8995,
+   "kind": "text"
+  },
+  {
+   "file": "references/contracts_playbook.md",
+   "bytes": 8009,
+   "kind": "text"
+  },
+  {
+   "file": "references/ip_and_regulatory.md",
+   "bytes": 10937,
+   "kind": "text"
+  },
+  {
+   "file": "references/term_sheet_decoder.md",
+   "bytes": 12136,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/contract_risk_scanner.py",
+   "bytes": 17542,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/term_sheet_analyzer.py",
+   "bytes": 17726,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2074,
+   "kind": "text"
+  }
+ ]
+}

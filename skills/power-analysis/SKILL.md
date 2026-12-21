@@ -10,6 +10,8 @@ metadata:
   version: 1.0.0
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # `/power-analysis` — Power / MDE for study design
 
 Compute the three interlocking quantities of an ex-ante design calculation — **power**, **required N**, and **minimum detectable effect (MDE)** — and emit a power section the user can paste straight into a preregistration. Analytical for standard designs; simulation-based (reusing the `/simulation-study` harness pattern) for non-standard ones.
@@ -19,7 +21,7 @@ Compute the three interlocking quantities of an ex-ante design calculation — *
 ## When to use
 
 - **Before launching an RCT / field / survey experiment** — to choose N (or clusters) for a target MDE at 80–90% power.
-- **Invoked by [`/preregister`](../preregister/SKILL.md) for RCTs** — the AEA RCT Registry and most IRBs require a power/MDE justification; `/preregister`'s `aea-rct` style follows this skill's phases to fill that section (this skill is user-invoked only, so it is read and followed, not called).
+- **Invoked by `/preregister` for RCTs** — the AEA RCT Registry and most IRBs require a power/MDE justification; `/preregister`'s `aea-rct` style follows this skill's phases to fill that section (this skill is user-invoked only, so it is read and followed, not called).
 - **During R&R** — when a referee asks "was this study adequately powered to detect the effect you claim?"
 - **Designing a Monte Carlo** — to set `R` and sample sizes before handing off to `/simulation-study`.
 
@@ -29,7 +31,7 @@ Compute the three interlocking quantities of an ex-ante design calculation — *
 
 - `--mode mde|n|power` — solve for MDE given N+power, N given MDE+power, or power given N+MDE. Default `mde`.
 - `--design rct|cluster|multiarm|sim` — two-arm RCT, clustered RCT (ICC), multiple arms, or simulation-based. Default inferred from the elicited design.
-- `--input <path>` — a spec from [`/interview-me`](../interview-me/SKILL.md) (under `quality_reports/specs/`) to pull the RQ, outcome, and design from.
+- `--input <path>` — a spec from `/interview-me` (under `quality_reports/specs/`) to pull the RQ, outcome, and design from.
 
 ## Workflow
 
@@ -59,7 +61,7 @@ Sweep a grid (N or #clusters × effect size) so Phase 3 can draw a power curve a
 
 ### Phase 2 — Simulation-based power (non-standard designs)
 
-When the design is **not** a clean two-arm comparison — DiD / staggered event-study, IV / 2SLS, panel with serial correlation, a non-normal or censored outcome, or any estimator with no closed-form SE — switch to simulation. **Reuse the `/simulation-study` harness** exactly (see [`simulation-study`](../simulation-study/SKILL.md) and [`.claude/rules/simulation-conventions.md`](../../rules/simulation-conventions.md)):
+When the design is **not** a clean two-arm comparison — DiD / staggered event-study, IV / 2SLS, panel with serial correlation, a non-normal or censored outcome, or any estimator with no closed-form SE — switch to simulation. **Reuse the `/simulation-study` harness** exactly (see `simulation-study` and `.claude/rules/simulation-conventions.md`):
 
 1. **Seeded, parameterized DGP** that embeds the hypothesized effect (and the null DGP for size). `set.seed(YYYYMMDD)` once; L'Ecuyer streams if parallel.
 2. **Estimator** = the one you will actually use on the real data (e.g. `fixest::feols` two-way FE, `did::att_gt`, `AER::ivreg`), returning `est, se, ci, p, reject`.
@@ -116,11 +118,11 @@ If invoked by `/preregister`, return the methods paragraph + MDE row for the pre
 
 ## Cross-references
 
-- [`.claude/skills/preregister/SKILL.md`](../preregister/SKILL.md) — follows this skill to fill the power/MDE section of an `aea-rct` (and OSF) preregistration; this skill returns the methods paragraph.
-- [`.claude/skills/simulation-study/SKILL.md`](../simulation-study/SKILL.md) — the Monte Carlo harness Phase 2 reuses (seeded DGP, estimator grid, % rejecting H0).
-- [`.claude/rules/simulation-conventions.md`](../../rules/simulation-conventions.md) — the simulation contract (truth from DGP, MCSE, size-under-the-null) that Phase 2 must honor.
-- [`.claude/skills/data-analysis/SKILL.md`](../data-analysis/SKILL.md) · [`.claude/skills/stata-replication/SKILL.md`](../stata-replication/SKILL.md) — where the realised analysis (and its actual estimator/SE) lives; the power calc should use the same estimator.
-- [`.claude/rules/confidential-data.md`](../../rules/confidential-data.md) — when baseline mean/SD/ICC are taken from restricted-access data, disclosure-avoidance limits apply; cite published or pilot moments rather than embedding raw confidential statistics in the (externally-uploaded) preregistration.
+- `.claude/skills/preregister/SKILL.md` — follows this skill to fill the power/MDE section of an `aea-rct` (and OSF) preregistration; this skill returns the methods paragraph.
+- `.claude/skills/simulation-study/SKILL.md` — the Monte Carlo harness Phase 2 reuses (seeded DGP, estimator grid, % rejecting H0).
+- `.claude/rules/simulation-conventions.md` — the simulation contract (truth from DGP, MCSE, size-under-the-null) that Phase 2 must honor.
+- `.claude/skills/data-analysis/SKILL.md` · `.claude/skills/stata-replication/SKILL.md` — where the realised analysis (and its actual estimator/SE) lives; the power calc should use the same estimator.
+- `.claude/rules/confidential-data.md` — when baseline mean/SD/ICC are taken from restricted-access data, disclosure-avoidance limits apply; cite published or pilot moments rather than embedding raw confidential statistics in the (externally-uploaded) preregistration.
 
 ## What this skill does NOT do
 

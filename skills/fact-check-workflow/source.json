@@ -1,0 +1,67 @@
+{
+  "id": "fact-check-workflow",
+  "name": "Fact-Check Workflow",
+  "description": "Structured fact-checking workflow for journalists: extract and prioritise claims, research primary sources, log evidence, contact sources for right of response, rate claims, document the fact-check file, publish corrections and run a pre-publication checklist, with templates for each step.",
+  "categories": {
+    "primary": "media/journalism",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/jamditis/claude-skills-journalism",
+    "path": "journalism-core/skills/fact-check-workflow",
+    "commit": "a3571988d7be4e9d70e677006e313e72fe4e8328",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Joe Amditis",
+      "url": "https://github.com/jamditis",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Joe Amditis",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4c226b68abdfc37b6cb221ae81c6ac6a05fdc6732211ffa44dd8df74bba66296",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/fact-check-workflow/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/fact-check-workflow/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

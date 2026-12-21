@@ -1,0 +1,33 @@
+{
+ "folder": "skills/sop-gap-audit",
+ "content_sha256": "16e56ce32a0d7ed951c5fe09384d2fb750f759d760bf732c066e65904a474bfe",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6860,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1865,
+   "kind": "text"
+  }
+ ]
+}

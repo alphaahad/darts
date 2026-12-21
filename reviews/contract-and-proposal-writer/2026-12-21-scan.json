@@ -1,0 +1,41 @@
+{
+ "folder": "skills/contract-and-proposal-writer",
+ "content_sha256": "8b6a35d2e2088f9b034f494b5d1af4825351ed9245c7af31155f64610c1c15e2",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 985,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14214,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2048,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "folder": "skills/open-house-plan",
+ "content_sha256": "38ddd2b7586639502c245ed94d6a0e74c5cc59a33e4ae77264a97f5c893e405d",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1286,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5491,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1910,
+   "kind": "text"
+  }
+ ]
+}

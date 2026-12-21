@@ -1,0 +1,82 @@
+{
+ "folder": "skills/job-post-builder",
+ "content_sha256": "1452b564793e6333906d41d397d88482ad1cbf92af5c5feee681f4d28b12f0b1",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "app.docusign.com": [
+   "reference/docusign-routing.md:33",
+   "reference/examples/worked-example.md:99",
+   "reference/gotchas.md:5"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10736,
+   "kind": "text"
+  },
+  {
+   "file": "reference/docusign-routing.md",
+   "bytes": 2849,
+   "kind": "text"
+  },
+  {
+   "file": "reference/examples/worked-example.md",
+   "bytes": 4771,
+   "kind": "text"
+  },
+  {
+   "file": "reference/existing-document-merge.md",
+   "bytes": 2019,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 2831,
+   "kind": "text"
+  },
+  {
+   "file": "reference/interview-guide-structure.md",
+   "bytes": 4010,
+   "kind": "text"
+  },
+  {
+   "file": "reference/job-post-structure.md",
+   "bytes": 2594,
+   "kind": "text"
+  },
+  {
+   "file": "reference/offer-letter-template.md",
+   "bytes": 5364,
+   "kind": "text"
+  },
+  {
+   "file": "reference/role-intake.md",
+   "bytes": 3033,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1864,
+   "kind": "text"
+  }
+ ]
+}

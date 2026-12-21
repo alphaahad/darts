@@ -1,0 +1,55 @@
+{
+ "folder": "skills/gateway-workers",
+ "content_sha256": "e2eeaf984dbb149cdb623d193eaea90fcde86f8e58e6248522c5aedaf2017c8e",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "developers.cloudflare.com": [
+   "SKILL.md:8",
+   "SKILL.md:12",
+   "SKILL.md:15",
+   "SKILL.md:24",
+   "SKILL.md:26"
+  ],
+  "github.com": [
+   "references/skill-feedback.md:27",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 643,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4726,
+   "kind": "text"
+  },
+  {
+   "file": "references/skill-feedback.md",
+   "bytes": 2713,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2039,
+   "kind": "text"
+  }
+ ]
+}

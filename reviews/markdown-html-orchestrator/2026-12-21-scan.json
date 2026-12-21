@@ -1,0 +1,81 @@
+{
+ "folder": "skills/markdown-html-orchestrator",
+ "content_sha256": "d1a42aca563ad78db9f680563dd73b65fd87ddfcf5d550f3b274412c66bdad0f",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 625,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "references/single_file_html_discipline.md:42",
+   "references/single_file_html_discipline.md:44",
+   "references/single_file_html_discipline.md:46"
+  ],
+  "fonts.googleapis.com": [
+   "references/single_file_html_discipline.md:36",
+   "references/single_file_html_discipline.md:38"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 99,
+   "detail": "agent configuration: Recommended: yes, globally (`~/.config/markdown-html/design-system.json`). Canon: research-ops onboarding pattern (`research-ops/CLAUDE.md`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10923,
+   "kind": "text"
+  },
+  {
+   "file": "references/information_density_canon.md",
+   "bytes": 4118,
+   "kind": "text"
+  },
+  {
+   "file": "references/orchestrator_routing_patterns.md",
+   "bytes": 4114,
+   "kind": "text"
+  },
+  {
+   "file": "references/single_file_html_discipline.md",
+   "bytes": 5371,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/doctype_classifier.py",
+   "bytes": 9750,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/output_path_resolver.py",
+   "bytes": 6665,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/route_explainer.py",
+   "bytes": 6449,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2053,
+   "kind": "text"
+  }
+ ]
+}

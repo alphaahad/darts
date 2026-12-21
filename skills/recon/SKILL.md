@@ -3,6 +3,8 @@ name: recon
 description: "Standalone codebase investigation. Produces a layered Investigation Brief with core findings (structure, patterns, scope, prior art) plus optional depth modules. Dispatches parallel scouts, synthesizes findings, and feeds cartographer. Use before a specific task requiring codebase understanding — task-scoped to the surface that task touches (for first-time whole-repo onboarding with cross-repo topology, use project-init, which bootstraps the cartographer data recon consults)."
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # Recon
 
 ## Overview
@@ -13,7 +15,7 @@ All subagent dispatches use disk-mediated dispatch. See `shared/dispatch-convent
 <!-- CANONICAL: shared/model-tier-policy.md -->
 Dispatch profiles (`high`, `standard`, `fast`) are recommendations resolved per harness; missing mappings must not stop a live dispatch. See `shared/model-tier-policy.md` for resolution, fallback, and trust rules.
 
-<!-- Trust framework: see [skills/getting-started/trust-hierarchy.md](../getting-started/trust-hierarchy.md). -->
+<!-- Trust framework: see skills/getting-started/trust-hierarchy.md. -->
 
 Structured, parallel codebase investigation with a layered output model. Produces a core Investigation Brief that all consumers share, plus optional depth modules for consumer-specific needs.
 

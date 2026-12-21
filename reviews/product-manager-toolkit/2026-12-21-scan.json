@@ -1,0 +1,68 @@
+{
+ "folder": "skills/product-manager-toolkit",
+ "content_sha256": "42f82888db5d4359b81363b546417381f5994de8ca85d49de5fec18084d897ef",
+ "files": 10,
+ "code_files": 2,
+ "code_lines": 748,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10340,
+   "kind": "text"
+  },
+  {
+   "file": "assets/prd_template.md",
+   "bytes": 3547,
+   "kind": "text"
+  },
+  {
+   "file": "assets/rice_input_template.csv",
+   "bytes": 134,
+   "kind": "text"
+  },
+  {
+   "file": "references/frameworks.md",
+   "bytes": 17307,
+   "kind": "text"
+  },
+  {
+   "file": "references/input-output-examples.md",
+   "bytes": 3935,
+   "kind": "text"
+  },
+  {
+   "file": "references/prd_templates.md",
+   "bytes": 7566,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/customer_interview_analyzer.py",
+   "bytes": 17856,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rice_prioritizer.py",
+   "bytes": 12168,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1933,
+   "kind": "text"
+  }
+ ]
+}

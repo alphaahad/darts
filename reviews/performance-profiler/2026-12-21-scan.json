@@ -1,0 +1,95 @@
+{
+ "folder": "skills/performance-profiler",
+ "content_sha256": "6865640cb12fbb72b6aa6550b77c1a9bb1a09ade225dee172a781751b8e7fc32",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 192,
+ "suggested_min_class": "C",
+ "domains": {
+  "bundlephobia.com": [
+   "references/profiling-recipes.md:251"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "staging.myapp.com": [
+   "references/profiling-recipes.md:469"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/profiling-recipes.md",
+   "line": 9,
+   "detail": "package install (check pinning): npm install -g clinic",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/profiling-recipes.md",
+   "line": 125,
+   "detail": "package install (check pinning): pip install py-spy",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/profiling-recipes.md",
+   "line": 169,
+   "detail": "package install (check pinning): # pip install memory-profiler",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/profiling-recipes.md",
+   "line": 231,
+   "detail": "package install (check pinning): pnpm add -D @next/bundle-analyzer",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/profiling-recipes.md",
+   "line": 258,
+   "detail": "npx runs a package from the registry: npx source-map-explorer .next/static/chunks/*.js",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2673,
+   "kind": "text"
+  },
+  {
+   "file": "references/optimization-playbook.md",
+   "bytes": 3363,
+   "kind": "text"
+  },
+  {
+   "file": "references/profiling-recipes.md",
+   "bytes": 12006,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/performance_profiler.py",
+   "bytes": 6329,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  }
+ ]
+}

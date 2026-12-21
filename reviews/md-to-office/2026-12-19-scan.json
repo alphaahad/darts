@@ -1,0 +1,61 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\md-to-office",
+ "content_sha256": "2cbceac2a7e3e520d1ab847b9acd7b1ce40720b70772e09b13dce87c86b9562a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:50",
+   "SKILL.md:548",
+   "SKILL.md:549",
+   "SKILL.md:550"
+  ],
+  "pandoc.org": [
+   "SKILL.md:547"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 536,
+   "detail": "privilege elevation: sudo apt-get install pandoc",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 542,
+   "detail": "package install (check pinning): pip install pypandoc",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 723,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1090,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11627,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1932,
+   "kind": "text"
+  }
+ ]
+}

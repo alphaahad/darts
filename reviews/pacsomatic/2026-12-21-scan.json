@@ -1,0 +1,90 @@
+{
+ "folder": "skills/pacsomatic",
+ "content_sha256": "4630e60cd6f6f08a0d458a41025bca4d0d05b169cdfa4913f693de49382dc5f4",
+ "files": 9,
+ "code_files": 1,
+ "code_lines": 891,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.seqera.io": [
+   "references/pacsomatic_guide.md:59",
+   "references/pacsomatic_guide.md:60",
+   "references/pacsomatic_guide.md:61",
+   "references/pacsomatic_guide.md:63",
+   "references/pacsomatic_guide.md:64"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "SKILL.md:15",
+   "config.yaml:5",
+   "references/pacsomatic_guide.md:53"
+  ],
+  "nf-co.re": [
+   "references/pacsomatic_guide.md:50",
+   "references/pacsomatic_guide.md:51",
+   "references/pacsomatic_guide.md:52",
+   "references/pacsomatic_guide.md:66"
+  ],
+  "pacbiofileformats.readthedocs.io": [
+   "references/pacsomatic_guide.md:67",
+   "references/pacsomatic_guide.md:68"
+  ],
+  "slurm.schedmd.com": [
+   "references/pacsomatic_guide.md:62"
+  ],
+  "www.ibm.com": [
+   "references/pacsomatic_guide.md:69",
+   "references/pacsomatic_guide.md:70"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 802,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1089,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7136,
+   "kind": "text"
+  },
+  {
+   "file": "config.yaml",
+   "bytes": 1091,
+   "kind": "text"
+  },
+  {
+   "file": "references/agent-playbook.md",
+   "bytes": 2076,
+   "kind": "text"
+  },
+  {
+   "file": "references/config-and-output.md",
+   "bytes": 6082,
+   "kind": "text"
+  },
+  {
+   "file": "references/pacsomatic_guide.md",
+   "bytes": 5416,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/run_pacsomatic.py",
+   "bytes": 37619,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2318,
+   "kind": "text"
+  }
+ ]
+}

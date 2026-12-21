@@ -1,0 +1,62 @@
+{
+ "folder": "skills/ab-test-setup",
+ "content_sha256": "d1234cd8d1d3941f755a887d2d5838fce06f2d90be3231b950e3d002545fe2cc",
+ "files": 6,
+ "code_files": 1,
+ "code_lines": 337,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "vwo.com": [
+   "references/sample-size-guide.md:148"
+  ],
+  "www.abtestguide.com": [
+   "references/sample-size-guide.md:143"
+  ],
+  "www.evanmiller.org": [
+   "SKILL.md:109",
+   "references/sample-size-guide.md:133"
+  ],
+  "www.optimizely.com": [
+   "SKILL.md:110",
+   "references/sample-size-guide.md:138"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10445,
+   "kind": "text"
+  },
+  {
+   "file": "references/sample-size-guide.md",
+   "bytes": 7320,
+   "kind": "text"
+  },
+  {
+   "file": "references/test-templates.md",
+   "bytes": 6518,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/sample_size_calculator.py",
+   "bytes": 12944,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\legal-work-plugin",
+ "content_sha256": "f51bc7c3b71decf67e945663ffdef03f60bae2850e2f85afb2970cde9e0a2db4",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:5",
+   "SKILL.md:14"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: - **Install upstream:** `npx skills add anthropics/knowledge-work-plugins`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11341,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3010,
+   "kind": "text"
+  }
+ ]
+}

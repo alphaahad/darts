@@ -1,0 +1,53 @@
+{
+ "folder": "skills/run-without-you",
+ "content_sha256": "8c295b844505bdcdf1d3f11a6e70ec05071075050937a79d6297ff377d101e5a",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 383,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1142,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3770,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/cron_validator.py",
+   "bytes": 5430,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/deployment_builder.py",
+   "bytes": 6206,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/next_directions_writer.py",
+   "bytes": 4096,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1922,
+   "kind": "text"
+  }
+ ]
+}

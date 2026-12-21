@@ -1,7 +1,7 @@
 {
   "id": "vendor-check",
   "name": "Vendor Check",
-  "description": "Check the status of existing agreements with a vendor across all connected systems \u2014 CLM, CRM, email, and document storage \u2014 with gap analysis and upcoming deadlines. Use when onboarding or renewing a vendor, when...",
+  "description": "Check the status of existing agreements with a vendor across all connected systems — CLM, CRM, email, and document storage — with gap analysis and upcoming deadlines. Use when onboarding or renewing a vendor, when...",
   "categories": {
     "primary": "legal/contracts",
     "also": [
@@ -66,7 +66,7 @@
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/vendor-check/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/vendor-check/2026-12-14-checklist.md",
     "approved": "2026-12-14",

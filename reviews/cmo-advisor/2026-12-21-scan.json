@@ -1,0 +1,58 @@
+{
+ "folder": "skills/cmo-advisor",
+ "content_sha256": "50b61db32a8ba338a0fce85aac3146f5eb788019d2ed4c16d7d5d7041c98029d",
+ "files": 8,
+ "code_files": 2,
+ "code_lines": 856,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8524,
+   "kind": "text"
+  },
+  {
+   "file": "references/brand_positioning.md",
+   "bytes": 16959,
+   "kind": "text"
+  },
+  {
+   "file": "references/growth_frameworks.md",
+   "bytes": 19383,
+   "kind": "text"
+  },
+  {
+   "file": "references/marketing_org.md",
+   "bytes": 11876,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/growth_model_simulator.py",
+   "bytes": 17286,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/marketing_budget_modeler.py",
+   "bytes": 15951,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1919,
+   "kind": "text"
+  }
+ ]
+}

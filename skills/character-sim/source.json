@@ -1,0 +1,66 @@
+{
+  "id": "character-sim",
+  "name": "Character Simulation",
+  "description": "Speaks as a named fiction character for in-character conversation, voice discovery or a relationship pressure test, working only from what the character knows, how they talk and how they feel at that story moment, and stating assumptions when given only a sketch.",
+  "categories": {
+    "primary": "media/creative-writing",
+    "also": [],
+    "audience": [
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/haowjy/creative-writing-skills",
+    "path": "plugin/agy/skills/character-sim",
+    "commit": "d9fbc565c208a4c0cef37bc022a466d8c1ae8689",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Jimmy Yao",
+      "url": "https://github.com/haowjy",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "484b50a5cb39037884b38c391d3ea6993434432ac5b0888ef26afe171d41386f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/character-sim/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/character-sim/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

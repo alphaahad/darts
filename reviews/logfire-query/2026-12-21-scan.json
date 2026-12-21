@@ -1,0 +1,61 @@
+{
+ "folder": "skills/logfire-query",
+ "content_sha256": "e56ff7bc31c4000cfc9193d26d240aee4185783ef785c98f82e08d7e5f0bd19a",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "logfire-eu.pydantic.dev": [
+   "SKILL.md:199",
+   "references/client-usage.md:190"
+  ],
+  "logfire-us.pydantic.dev": [
+   "SKILL.md:198",
+   "references/client-usage.md:189",
+   "references/client-usage.md:227",
+   "references/client-usage.md:232",
+   "references/client-usage.md:238"
+  ],
+  "logfire.pydantic.dev": [
+   "references/client-usage.md:9"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:119",
+   "references/client-usage.md:17"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11160,
+   "kind": "text"
+  },
+  {
+   "file": "references/client-usage.md",
+   "bytes": 9227,
+   "kind": "text"
+  },
+  {
+   "file": "references/schema.md",
+   "bytes": 7677,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2027,
+   "kind": "text"
+  }
+ ]
+}

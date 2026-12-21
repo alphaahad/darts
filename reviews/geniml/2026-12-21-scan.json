@@ -1,0 +1,154 @@
+{
+ "folder": "skills/geniml",
+ "content_sha256": "1641c0132bd4c13f603ec92b4612f01d53aaf3b2c5d014d27e6b71feef5e256f",
+ "files": 17,
+ "code_files": 8,
+ "code_lines": 2671,
+ "suggested_min_class": "C",
+ "domains": {
+  "anndata.readthedocs.io": [
+   "references/utilities.md:445"
+  ],
+  "api.bedbase.org": [
+   "SKILL.md:273",
+   "references/utilities.md:192"
+  ],
+  "docs.bedbase.org": [
+   "references/bedspace.md:272",
+   "references/consensus_peaks.md:341",
+   "references/consensus_peaks.md:343",
+   "references/consensus_peaks.md:345",
+   "references/region2vec.md:311"
+  ],
+  "doi.org": [
+   "references/bedspace.md:14",
+   "references/bedspace.md:279",
+   "references/consensus_peaks.md:18",
+   "references/consensus_peaks.md:349",
+   "references/region2vec.md:16"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:14",
+   "SKILL.md:172",
+   "references/bedspace.md:217",
+   "references/bedspace.md:274"
+  ],
+  "pypi.org": [
+   "references/region2vec.md:307",
+   "references/utilities.md:389",
+   "references/utilities.md:391",
+   "references/utilities.md:399",
+   "references/utilities.md:446"
+  ],
+  "python-client.qdrant.tech": [
+   "references/utilities.md:449"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 49,
+   "detail": "package install (check pinning): uv pip install \"geniml==0.8.4\" \"gtars==0.10.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "package install (check pinning): uv pip install \"torch==2.14.1\" \"gensim==4.4.0\" \"huggingface-hub==2.0.0\" \\",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 903,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16096,
+   "kind": "text"
+  },
+  {
+   "file": "references/bedspace.md",
+   "bytes": 10551,
+   "kind": "text"
+  },
+  {
+   "file": "references/consensus_peaks.md",
+   "bytes": 11643,
+   "kind": "text"
+  },
+  {
+   "file": "references/region2vec.md",
+   "bytes": 12075,
+   "kind": "text"
+  },
+  {
+   "file": "references/scembed.md",
+   "bytes": 13761,
+   "kind": "text"
+  },
+  {
+   "file": "references/utilities.md",
+   "bytes": 19091,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/__init__.py",
+   "bytes": 59,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 14114,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/bed_validator.py",
+   "bytes": 11549,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/consensus_plan.py",
+   "bytes": 14661,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/corpus_auditor.py",
+   "bytes": 10941,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/embedding_plan.py",
+   "bytes": 17775,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/model_artifact_inspector.py",
+   "bytes": 13139,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/tokenizer_compatibility.py",
+   "bytes": 11305,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2209,
+   "kind": "text"
+  }
+ ]
+}

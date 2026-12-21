@@ -1,0 +1,155 @@
+{
+ "folder": "skills/infographics",
+ "content_sha256": "f8cadf4d81c2ec13413f726c96b83e61a76e96161c84153a59fe2ffafb7a2a2c",
+ "files": 11,
+ "code_files": 2,
+ "code_lines": 1609,
+ "suggested_min_class": "C",
+ "domains": {
+  "color.adobe.com": [
+   "references/color_palettes.md:489"
+  ],
+  "coolors.co": [
+   "references/color_palettes.md:480",
+   "references/color_palettes.md:488"
+  ],
+  "doi.org": [
+   "references/color_palettes.md:13"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:18",
+   "scripts/generate_infographic.py:2",
+   "scripts/generate_infographic_ai.py:2",
+   "source.json:25"
+  ],
+  "jfly.uni-koeln.de": [
+   "references/color_palettes.md:13"
+  ],
+  "openrouter.ai": [
+   "SKILL.md:288",
+   "SKILL.md:289",
+   "SKILL.md:290",
+   "SKILL.md:291",
+   "references/iterative_refinement.md:134"
+  ],
+  "paletton.com": [
+   "references/color_palettes.md:490"
+  ],
+  "sronpersonalpages.nl": [
+   "references/color_palettes.md:78"
+  ],
+  "webaim.org": [
+   "references/color_palettes.md:479"
+  ],
+  "www.color-blindness.com": [
+   "references/color_palettes.md:483"
+  ],
+  "www.w3.org": [
+   "SKILL.md:351",
+   "references/color_palettes.md:391",
+   "references/color_palettes.md:392",
+   "references/design_principles.md:465"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `scripts/generate_infographic.py`, `scripts/generate_infographic_ai.py` | Removed upward and script-directory `.env` file scanning; re",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 49,
+   "detail": "package install (check pinning): Install the only runtime dependency in your chosen Python environment (`python -m pip install \"requests==2.34.2\"`),",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/generate_infographic.py",
+   "line": 2,
+   "detail": ".env file: # Modified by Skilling, 2026-12-14: removed .env file scanning (read OPENROUTER_API_KEY from environment or --api-key only). Original: https://github",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/generate_infographic_ai.py",
+   "line": 2,
+   "detail": ".env file: # Modified by Skilling, 2026-12-14: removed .env file scanning (read OPENROUTER_API_KEY from environment or --api-key only) and pinned requests==2.34",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/generate_infographic_ai.py",
+   "line": 37,
+   "detail": "package install (check pinning): print(\"Error: requests library not found. Install with: uv pip install 'requests==2.34.2'\")",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1183,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15181,
+   "kind": "text"
+  },
+  {
+   "file": "references/color_palettes.md",
+   "bytes": 15528,
+   "kind": "text"
+  },
+  {
+   "file": "references/design_principles.md",
+   "bytes": 20121,
+   "kind": "text"
+  },
+  {
+   "file": "references/infographic_type_catalog.md",
+   "bytes": 5485,
+   "kind": "text"
+  },
+  {
+   "file": "references/infographic_types.md",
+   "bytes": 30220,
+   "kind": "text"
+  },
+  {
+   "file": "references/iterative_refinement.md",
+   "bytes": 4254,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/generate_infographic.py",
+   "bytes": 11495,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/generate_infographic_ai.py",
+   "bytes": 57499,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2299,
+   "kind": "text"
+  }
+ ]
+}

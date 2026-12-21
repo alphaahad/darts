@@ -1,0 +1,230 @@
+{
+ "folder": "skills/react-native-tv-best-practices",
+ "content_sha256": "91d10a3b99bd4f9790caa7ba9ed573c8d3c2b7775ec61934ab8cfe5ba720ab97",
+ "files": 31,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/release-cicd.md",
+   "line": 37,
+   "detail": "npx runs a package from the registry: npx expo fingerprint:generate --platform ios,android,tvos",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-getting-started.md",
+   "line": 23,
+   "detail": "npx runs a package from the registry: npx @react-native-community/cli@latest init TVTest \\",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-getting-started.md",
+   "line": 56,
+   "detail": "npx runs a package from the registry: npx create-expo-app MyTVProject -- -e with-tv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-getting-started.md",
+   "line": 58,
+   "detail": "npx runs a package from the registry: npx create-expo-app MyTVProject -- -e with-router-tv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-getting-started.md",
+   "line": 72,
+   "detail": "npx runs a package from the registry: npx expo install @react-native-tvos/config-tv -- --dev",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/setup-getting-started.md",
+   "line": 81,
+   "detail": "npx runs a package from the registry: npx expo prebuild --clean",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/test-e2e.md",
+   "line": 109,
+   "detail": "npx runs a package from the registry: 4. Run: `npx wdio run wdio.browserstack.conf.ts`",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11316,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 311,
+   "kind": "text"
+  },
+  {
+   "file": "references/a11y-checklist.md",
+   "bytes": 4524,
+   "kind": "text"
+  },
+  {
+   "file": "references/a11y-implementation.md",
+   "bytes": 4612,
+   "kind": "text"
+  },
+  {
+   "file": "references/a11y-overview.md",
+   "bytes": 2887,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-10foot.md",
+   "bytes": 3079,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-color.md",
+   "bytes": 3968,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-layout.md",
+   "bytes": 3141,
+   "kind": "text"
+  },
+  {
+   "file": "references/design-typography.md",
+   "bytes": 2747,
+   "kind": "text"
+  },
+  {
+   "file": "references/focus-management.md",
+   "bytes": 6732,
+   "kind": "text"
+  },
+  {
+   "file": "references/focus-performance.md",
+   "bytes": 3652,
+   "kind": "text"
+  },
+  {
+   "file": "references/nav-directional.md",
+   "bytes": 3836,
+   "kind": "text"
+  },
+  {
+   "file": "references/nav-keyboard.md",
+   "bytes": 3772,
+   "kind": "text"
+  },
+  {
+   "file": "references/nav-patterns.md",
+   "bytes": 4652,
+   "kind": "text"
+  },
+  {
+   "file": "references/perf-animations.md",
+   "bytes": 3118,
+   "kind": "text"
+  },
+  {
+   "file": "references/perf-lists.md",
+   "bytes": 3424,
+   "kind": "text"
+  },
+  {
+   "file": "references/perf-memory.md",
+   "bytes": 2627,
+   "kind": "text"
+  },
+  {
+   "file": "references/perf-network.md",
+   "bytes": 2794,
+   "kind": "text"
+  },
+  {
+   "file": "references/perf-overview.md",
+   "bytes": 3740,
+   "kind": "text"
+  },
+  {
+   "file": "references/release-cicd.md",
+   "bytes": 3402,
+   "kind": "text"
+  },
+  {
+   "file": "references/setup-architecture.md",
+   "bytes": 3946,
+   "kind": "text"
+  },
+  {
+   "file": "references/setup-cross-platform.md",
+   "bytes": 3476,
+   "kind": "text"
+  },
+  {
+   "file": "references/setup-getting-started.md",
+   "bytes": 5311,
+   "kind": "text"
+  },
+  {
+   "file": "references/test-e2e.md",
+   "bytes": 3821,
+   "kind": "text"
+  },
+  {
+   "file": "references/test-javascript.md",
+   "bytes": 3888,
+   "kind": "text"
+  },
+  {
+   "file": "references/test-strategy.md",
+   "bytes": 2373,
+   "kind": "text"
+  },
+  {
+   "file": "references/video-debugging.md",
+   "bytes": 1625,
+   "kind": "text"
+  },
+  {
+   "file": "references/video-players.md",
+   "bytes": 3368,
+   "kind": "text"
+  },
+  {
+   "file": "references/video-streaming.md",
+   "bytes": 2179,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2023,
+   "kind": "text"
+  }
+ ]
+}

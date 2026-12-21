@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\codex",
+ "content_sha256": "def054dd91cab8ed2e29246893327a74622f9b2fc6901f7ac16c8272061d54f7",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:3",
+   "SKILL.md:6"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 407,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3830,
+   "kind": "text"
+  }
+ ]
+}

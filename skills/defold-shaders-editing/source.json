@@ -1,0 +1,67 @@
+{
+  "id": "defold-shaders-editing",
+  "name": "Defold Shader Editing",
+  "description": "Creates and edits Defold game-engine shaders (.vp, .fp, .glsl) for the modern #version 140 pipeline: uniform blocks, in/out varyings, texture(), EDITOR defines, #include snippets with header guards, matching names to the .material file, and view-space vs world-space normals.",
+  "categories": {
+    "primary": "engineering/games",
+    "also": [],
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/indiesoftby/defold-agent-config",
+    "path": ".agents/skills/defold-shaders-editing",
+    "commit": "da5bd18f7f7114af0e0f09fa3bb3a26f091845fd",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Indiesoft LLC",
+      "url": "https://github.com/indiesoftby",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE.md",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "19350918b69c7219709cb5ae9162bb8e21df252cfb6cfcd23fb92a3343213f10",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/defold-shaders-editing/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/defold-shaders-editing/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

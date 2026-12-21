@@ -1,0 +1,188 @@
+{
+ "folder": "skills/migration-architect",
+ "content_sha256": "89c07bbdb7e9c1d12048831c0b87ac0ebb33c00257b24b32e7e2a5417a6b9544",
+ "files": 23,
+ "code_files": 3,
+ "code_lines": 2692,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.example.com": [
+   "references/zero_downtime_techniques.md:777"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "monitoring.company.com": [
+   "references/zero_downtime_techniques.md:354"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "expected_outputs/rollback_runbook.json",
+   "line": 231,
+   "detail": "destructive operation: \"script_content\": \"-- Drop migration artifacts\\nDROP TABLE IF EXISTS migration_log;\\nDROP PROCEDURE IF EXISTS migrate_data();\",",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "expected_outputs/rollback_runbook.txt",
+   "line": 214,
+   "detail": "destructive operation: DROP TABLE IF EXISTS migration_log;",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "expected_outputs/schema_compatibility_report.json",
+   "line": 73,
+   "detail": "destructive operation: \"rollback_script\": \"DROP TABLE IF EXISTS user_preferences;\",",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/compatibility_checker.py",
+   "line": 243,
+   "detail": "destructive operation: rollback_script=f\"DROP TABLE IF EXISTS {table_name};\",",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/rollback_generator.py",
+   "line": 135,
+   "detail": "destructive operation: \"drop_table\": \"DROP TABLE IF EXISTS {table_name};\",",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/rollback_generator.py",
+   "line": 416,
+   "detail": "destructive operation: script_content=\"-- Drop migration artifacts\\nDROP TABLE IF EXISTS migration_log;\\nDROP PROCEDURE IF EXISTS migrate_data();\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 392,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 12170,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17504,
+   "kind": "text"
+  },
+  {
+   "file": "assets/database_schema_after.json",
+   "bytes": 9670,
+   "kind": "text"
+  },
+  {
+   "file": "assets/database_schema_before.json",
+   "bytes": 6024,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_database_migration.json",
+   "bytes": 2518,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_service_migration.json",
+   "bytes": 5063,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/rollback_runbook.json",
+   "bytes": 24289,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/rollback_runbook.txt",
+   "bytes": 11231,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_database_migration_plan.json",
+   "bytes": 9709,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_database_migration_plan.txt",
+   "bytes": 4854,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_service_migration_plan.json",
+   "bytes": 9409,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_service_migration_plan.txt",
+   "bytes": 4565,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/schema_compatibility_report.json",
+   "bytes": 10890,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/schema_compatibility_report.txt",
+   "bytes": 4856,
+   "kind": "text"
+  },
+  {
+   "file": "references/data_reconciliation_strategies.md",
+   "bytes": 48723,
+   "kind": "text"
+  },
+  {
+   "file": "references/migration_patterns_catalog.md",
+   "bytes": 20306,
+   "kind": "text"
+  },
+  {
+   "file": "references/zero_downtime_techniques.md",
+   "bytes": 32984,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/compatibility_checker.py",
+   "bytes": 43863,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/migration_planner.py",
+   "bytes": 28233,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/rollback_generator.py",
+   "bytes": 51705,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1923,
+   "kind": "text"
+  }
+ ]
+}

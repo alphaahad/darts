@@ -1,0 +1,33 @@
+{
+ "folder": "skills/driver-day-plan",
+ "content_sha256": "c304faded6cb26f46d37902daab3602d5f5de1a906a914e3140a56477eb3a479",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:26",
+   "source.json:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5253,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2126,
+   "kind": "text"
+  }
+ ]
+}

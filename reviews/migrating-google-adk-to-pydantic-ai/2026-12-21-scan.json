@@ -1,0 +1,67 @@
+{
+ "folder": "skills/migrating-google-adk-to-pydantic-ai",
+ "content_sha256": "7e3a380641b1d99c647455998b71cb1cd43e3978ccd82774ce1eb18d13943cd8",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "adk.dev": [
+   "references/CONCEPT-MAPPING.md:45",
+   "references/CONCEPT-MAPPING.md:45",
+   "references/CONCEPT-MAPPING.md:45",
+   "references/CONCEPT-MAPPING.md:45",
+   "references/CONCEPT-MAPPING.md:45"
+  ],
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "pydantic.dev": [
+   "SKILL.md:21",
+   "SKILL.md:22",
+   "SKILL.md:23",
+   "SKILL.md:23",
+   "SKILL.md:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6291,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 321,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONCEPT-MAPPING.md",
+   "bytes": 6700,
+   "kind": "text"
+  },
+  {
+   "file": "references/SEMANTIC-GAPS.md",
+   "bytes": 7216,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 3604,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2068,
+   "kind": "text"
+  }
+ ]
+}

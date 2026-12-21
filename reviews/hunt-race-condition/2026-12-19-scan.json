@@ -1,0 +1,62 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\hunt-race-condition",
+ "content_sha256": "2a56622eedffb84f4d7d3863905569055347e5ce908dc1fb913720b733b6e42d",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "flatt.tech": [
+   "SKILL.md:317",
+   "SKILL.md:337",
+   "SKILL.md:450"
+  ],
+  "hackerone.com": [
+   "SKILL.md:287",
+   "SKILL.md:293",
+   "SKILL.md:299",
+   "SKILL.md:305",
+   "SKILL.md:311"
+  ],
+  "medium.com": [
+   "SKILL.md:281"
+  ],
+  "nvd.nist.gov": [
+   "SKILL.md:274",
+   "SKILL.md:324"
+  ],
+  "portswigger.net": [
+   "SKILL.md:274",
+   "SKILL.md:337"
+  ],
+  "target.com": [
+   "SKILL.md:143",
+   "SKILL.md:160",
+   "SKILL.md:190",
+   "SKILL.md:385"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 371,
+   "detail": "privilege elevation: 1. Capture the loopback or your egress interface during the attack: `sudo tcpdump -i lo0 -w race.pcap port 443` (or interface 0).",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1070,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 35443,
+   "kind": "text"
+  }
+ ]
+}

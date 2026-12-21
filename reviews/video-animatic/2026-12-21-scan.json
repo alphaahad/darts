@@ -1,0 +1,78 @@
+{
+ "folder": "skills/video-animatic",
+ "content_sha256": "cb378896bc4313912d56db983bf7180a91f09bee29796ed6217a6133cadbadbc",
+ "files": 9,
+ "code_files": 5,
+ "code_lines": 1402,
+ "suggested_min_class": "C",
+ "domains": {
+  "fonts.googleapis.com": [
+   "scripts/timeline_compiler.py:427"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.w3.org": [
+   "scripts/timeline_compiler.py:149"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": "package install (check pinning): > **Portability:** Python stdlib scripts + Playwright (`pip install playwright && python -m playwright install chromium`, or No",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5181,
+   "kind": "text"
+  },
+  {
+   "file": "references/motion_craft.md",
+   "bytes": 2572,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/frame_renderer.py",
+   "bytes": 14520,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/motion_linter.py",
+   "bytes": 10718,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/scene_model.py",
+   "bytes": 10086,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/shot_manifest.py",
+   "bytes": 6507,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/timeline_compiler.py",
+   "bytes": 26206,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1912,
+   "kind": "text"
+  }
+ ]
+}

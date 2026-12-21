@@ -1,0 +1,76 @@
+{
+  "id": "saudi-food",
+  "name": "Saudi Food Delivery & Restaurant POS APIs",
+  "description": "Arabic-language guide to Saudi restaurant POS and food-delivery integrations: read-only Foodics API v5 calls (products, orders, branches, inventory), the HungerStation partner orders API, and onboarding pointers for Jahez and Careem.",
+  "categories": {
+    "primary": "services/food-service",
+    "also": [
+      "engineering/backend"
+    ],
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "learn"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/moshe-ship/hurmoz",
+    "path": "saudi-food",
+    "commit": "e053ba8a324984b326710769151d4ae155e40041",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Musa",
+      "url": "https://github.com/moshe-ship",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Musa the Carpenter",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1843771d9da2cf2ceccd31f098c6ccd65d5fdc9e8e32ca90189f8fecdec5c867",
+  "risk_class": "C",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "none",
+      "write": "none"
+    },
+    "network": [
+      "api.foodics.com",
+      "api.hungerstation.com"
+    ],
+    "credentials": [
+      "FOODICS_TOKEN",
+      "HUNGERSTATION_TOKEN"
+    ],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/saudi-food/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/saudi-food/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

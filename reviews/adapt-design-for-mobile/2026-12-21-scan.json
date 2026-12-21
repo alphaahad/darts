@@ -1,0 +1,41 @@
+{
+ "folder": "skills/adapt-design-for-mobile",
+ "content_sha256": "bcf16d5506275ff9daadc6134a044fbf76efc8f4bcecbb35bbf6bbb5a96b84a2",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "hermes-ide.com": [
+   "SKILL.md:9"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 7048,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4721,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 309,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1994,
+   "kind": "text"
+  }
+ ]
+}

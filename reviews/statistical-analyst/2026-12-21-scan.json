@@ -1,0 +1,53 @@
+{
+ "folder": "skills/statistical-analyst",
+ "content_sha256": "eba4a15463e25b9cbacaccee0169a3a92034636c073428746372ff5379a4f4df",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 942,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10289,
+   "kind": "text"
+  },
+  {
+   "file": "references/statistical-testing-concepts.md",
+   "bytes": 6486,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/confidence_interval.py",
+   "bytes": 7195,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/hypothesis_tester.py",
+   "bytes": 17061,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sample_size_calculator.py",
+   "bytes": 9978,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2035,
+   "kind": "text"
+  }
+ ]
+}

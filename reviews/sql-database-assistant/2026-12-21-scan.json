@@ -1,0 +1,224 @@
+{
+ "folder": "skills/sql-database-assistant",
+ "content_sha256": "4ff5ff11c2b521b4cf5dd4bceaa6c587bf9587f06a9985f430d85320aec0f833",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 1105,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 311,
+   "detail": "npx runs a package from the registry: **Migrations**: `npx prisma migrate dev --name add_user_email`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 328,
+   "detail": "npx runs a package from the registry: **Migrations**: `npx drizzle-kit generate:pg` then `npx drizzle-kit push:pg`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 348,
+   "detail": "npx runs a package from the registry: **Migrations**: `npx typeorm migration:generate -n AddUserEmail`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 329,
+   "detail": "npx runs a package from the registry: npx prisma migrate dev --name add_posts_table",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 332,
+   "detail": "npx runs a package from the registry: npx prisma generate",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 335,
+   "detail": "npx runs a package from the registry: npx prisma migrate deploy",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 338,
+   "detail": "npx runs a package from the registry: npx prisma migrate reset",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 346,
+   "detail": "npx runs a package from the registry: npx drizzle-kit generate:pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 349,
+   "detail": "npx runs a package from the registry: npx drizzle-kit push:pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 352,
+   "detail": "npx runs a package from the registry: npx drizzle-kit migrate",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 360,
+   "detail": "npx runs a package from the registry: npx typeorm migration:generate -d data-source.ts -n AddPostsTable",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 363,
+   "detail": "npx runs a package from the registry: npx typeorm migration:create -n CustomMigration",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 366,
+   "detail": "npx runs a package from the registry: npx typeorm migration:run -d data-source.ts",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/orm_patterns.md",
+   "line": 369,
+   "detail": "npx runs a package from the registry: npx typeorm migration:revert -d data-source.ts",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/migration_generator.py",
+   "line": 10,
+   "detail": "destructive operation: - Add table, drop table, rename table",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/migration_generator.py",
+   "line": 97,
+   "detail": "destructive operation: \"\"\"Parse: drop table <name>\"\"\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/migration_generator.py",
+   "line": 241,
+   "detail": "destructive operation: down = f\"DROP TABLE {table};\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/migration_generator.py",
+   "line": 250,
+   "detail": "destructive operation: up = f\"DROP TABLE {table};\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/migration_generator.py",
+   "line": 251,
+   "detail": "destructive operation: down = f\"-- WARNING: Cannot reverse DROP TABLE without original DDL.\\nCREATE TABLE {table} (id INTEGER PRIMARY KEY);\"",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/migration_generator.py",
+   "line": 372,
+   "detail": "destructive operation: \"drop table temp_imports\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16549,
+   "kind": "text"
+  },
+  {
+   "file": "references/optimization_guide.md",
+   "bytes": 11099,
+   "kind": "text"
+  },
+  {
+   "file": "references/orm_patterns.md",
+   "bytes": 13394,
+   "kind": "text"
+  },
+  {
+   "file": "references/query_patterns.md",
+   "bytes": 10193,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/migration_generator.py",
+   "bytes": 16878,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/query_optimizer.py",
+   "bytes": 12104,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/schema_explorer.py",
+   "bytes": 14615,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2014,
+   "kind": "text"
+  }
+ ]
+}

@@ -4,6 +4,8 @@ description: Run tests, linting, and quality checks for WooCommerce development.
 license: MIT
 ---
 
+*Modified by Darts, 2026-12-21: replaced links to four reference files not included here with plain names.*
+
 # WooCommerce Development Cycle
 
 This skill provides guidance for the WooCommerce development workflow, including running tests, code quality checks, and troubleshooting.
@@ -12,10 +14,10 @@ This skill provides guidance for the WooCommerce development workflow, including
 
 Follow these guidelines for WooCommerce development workflow:
 
-1. **Running tests**: See [running-tests.md](running-tests.md) for PHP and JavaScript test commands, test environment setup, and troubleshooting
-2. **Code quality**: See [code-quality.md](code-quality.md) for linting and code style fixes
-3. **PHP linting patterns**: See [php-linting-patterns.md](php-linting-patterns.md) for common PHP linting issues and fixes
-4. **Markdown linting**: See [markdown-linting.md](markdown-linting.md) for markdown file linting and formatting
+1. **Running tests**: PHP and JavaScript test commands, test environment setup, and troubleshooting (upstream running-tests.md, not included here)
+2. **Code quality**: linting and code style fixes (upstream code-quality.md, not included here)
+3. **PHP linting patterns**: common PHP linting issues and fixes (upstream php-linting-patterns.md, not included here)
+4. **Markdown linting**: markdown file linting and formatting (upstream markdown-linting.md, not included here)
 
 ## Development Workflow
 

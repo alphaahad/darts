@@ -1,0 +1,33 @@
+{
+ "folder": "skills/home-services-quote-comparer",
+ "content_sha256": "39762a450234d6b57cd2cc17cbd6c93b480d38e0d8c9b57dd802a825becd37eb",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6901,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1890,
+   "kind": "text"
+  }
+ ]
+}

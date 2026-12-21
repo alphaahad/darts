@@ -1,0 +1,52 @@
+{
+ "folder": "skills/migrate",
+ "content_sha256": "4f05bd697b46a995c0857ae23338e836a17aec2f761c8f529cb2b8d31a17ee06",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 112,
+   "detail": "npx runs a package from the registry: npx playwright test <converted-file> --reporter=list",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4271,
+   "kind": "text"
+  },
+  {
+   "file": "cypress-mapping.md",
+   "bytes": 3761,
+   "kind": "text"
+  },
+  {
+   "file": "selenium-mapping.md",
+   "bytes": 4604,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1857,
+   "kind": "text"
+  }
+ ]
+}

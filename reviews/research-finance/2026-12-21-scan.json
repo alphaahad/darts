@@ -1,0 +1,88 @@
+{
+ "folder": "skills/research-finance",
+ "content_sha256": "42d37447144ea64dc87b49d38e43feec789ebd08b79558fdb14bfc3bf1450c2c",
+ "files": 14,
+ "code_files": 6,
+ "code_lines": 818,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 261,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10450,
+   "kind": "text"
+  },
+  {
+   "file": "assets/rd_program_budget_template.md",
+   "bytes": 1840,
+   "kind": "text"
+  },
+  {
+   "file": "references/burn_and_portfolio.md",
+   "bytes": 2804,
+   "kind": "text"
+  },
+  {
+   "file": "references/indirect_rate_modeling.md",
+   "bytes": 2501,
+   "kind": "text"
+  },
+  {
+   "file": "references/rd_program_finance_canon.md",
+   "bytes": 2862,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/ar_evaluator.py",
+   "bytes": 2558,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/burn_runway_tracker.py",
+   "bytes": 6465,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/capex_vs_opex_router.py",
+   "bytes": 7847,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/config_loader.py",
+   "bytes": 4126,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/onboard.py",
+   "bytes": 4486,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/program_budget_planner.py",
+   "bytes": 7350,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1943,
+   "kind": "text"
+  }
+ ]
+}

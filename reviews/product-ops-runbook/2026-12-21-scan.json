@@ -1,0 +1,33 @@
+{
+ "folder": "skills/product-ops-runbook",
+ "content_sha256": "032ddf2039df2ab7a31febeb70c641b94eb35ed5b73971dcd97027fcf8cfcdfa",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5425,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1851,
+   "kind": "text"
+  }
+ ]
+}

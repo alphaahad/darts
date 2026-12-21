@@ -1,0 +1,28 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\skill-feedback-writer",
+ "content_sha256": "9adceb8ed3f9dae658b2c919a1916274115f2130d403146cb4437e36a6e79e7a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11344,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 816,
+   "kind": "text"
+  }
+ ]
+}

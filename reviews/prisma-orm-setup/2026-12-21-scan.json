@@ -1,0 +1,250 @@
+{
+ "folder": "skills/prisma-orm-setup",
+ "content_sha256": "c5dd828e157a6b7087c0fd80c6925b682a26b2c2105d297a4aef3da0eb525062",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:14",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.prisma.io": [
+   "SKILL.md:26",
+   "SKILL.md:32",
+   "SKILL.md:36",
+   "SKILL.md:36",
+   "SKILL.md:62"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 94,
+   "detail": "npx runs a package from the registry: 1. `npx create-db@latest`: a temporary Prisma Postgres database with no account and nothing to install. It prints a connec",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 95,
+   "detail": "npx runs a package from the registry: 2. A local PostgreSQL. **Prisma 8:** PostgreSQL in Docker, as in [A database on your machine](https://www.prisma.io/docs/p",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 100,
+   "detail": ".env file: Write the connection string and claim URL only where the user asks, for example `.env`, kept out of Git. Never put them in source code, commits, or l",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/v6-mongodb.md",
+   "line": 60,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v6-mongodb.md",
+   "line": 77,
+   "detail": "package install (check pinning): npm install --save-dev prisma@6",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v6-mongodb.md",
+   "line": 78,
+   "detail": "package install (check pinning): npm install @prisma/client@6 dotenv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-client-setup.md",
+   "line": 8,
+   "detail": "package install (check pinning): npm install --save-dev prisma@7",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-client-setup.md",
+   "line": 9,
+   "detail": "package install (check pinning): npm install @prisma/client@7 dotenv",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-client-setup.md",
+   "line": 30,
+   "detail": "npx runs a package from the registry: npx prisma generate",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/v7-cockroachdb.md",
+   "line": 42,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-cockroachdb.md",
+   "line": 56,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg@7 pg",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/v7-mysql.md",
+   "line": 43,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-mysql.md",
+   "line": 67,
+   "detail": "package install (check pinning): npm install @prisma/adapter-mariadb@7 mariadb",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/v7-postgresql.md",
+   "line": 43,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-postgresql.md",
+   "line": 68,
+   "detail": "package install (check pinning): npm install @prisma/adapter-pg@7 pg",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-prisma-postgres.md",
+   "line": 14,
+   "detail": "package install (check pinning): npm install @prisma/adapter-ppg@7 @prisma/ppg",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/v7-sqlite.md",
+   "line": 42,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-sqlite.md",
+   "line": 62,
+   "detail": "package install (check pinning): npm install @prisma/adapter-better-sqlite3@7 better-sqlite3",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-sqlite.md",
+   "line": 84,
+   "detail": "package install (check pinning): npm install @prisma/adapter-libsql@7 @libsql/client",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/v7-sqlserver.md",
+   "line": 43,
+   "detail": ".env file: In `.env`:",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/v7-sqlserver.md",
+   "line": 64,
+   "detail": "package install (check pinning): npm install @prisma/adapter-mssql@7 mssql",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1084,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9367,
+   "kind": "text"
+  },
+  {
+   "file": "references/v6-mongodb.md",
+   "bytes": 2872,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-client-setup.md",
+   "bytes": 1682,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-cockroachdb.md",
+   "bytes": 2259,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-mysql.md",
+   "bytes": 3734,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-postgresql.md",
+   "bytes": 2488,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-prisma-postgres.md",
+   "bytes": 1596,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-sqlite.md",
+   "bytes": 2768,
+   "kind": "text"
+  },
+  {
+   "file": "references/v7-sqlserver.md",
+   "bytes": 2844,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1963,
+   "kind": "text"
+  }
+ ]
+}

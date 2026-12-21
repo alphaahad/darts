@@ -1,0 +1,53 @@
+{
+ "folder": "skills/huggingface-hf-sandbox",
+ "content_sha256": "03d2438aaaca483351613f25b5a55927d8e38101145b4c1b44cd6b5c34a4f96a",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 60,
+   "detail": "package install (check pinning): out = hf_sandbox_exec(sandbox=sb, command=\"pip install -q polars==<pinned-version> && python explore.py\",",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 798,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11558,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5052,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2248,
+   "kind": "text"
+  }
+ ]
+}

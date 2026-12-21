@@ -1,0 +1,44 @@
+{
+ "folder": "skills/stripe-pay",
+ "content_sha256": "7f30cde14091a92090759a4e6ad39e195bd71e3f77eb1a8de8acfcbce11c9721",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "dashboard.stripe.com": [
+   "SKILL.md:64",
+   "SKILL.md:65"
+  ],
+  "docs.stripe.com": [
+   "SKILL.md:19",
+   "SKILL.md:21",
+   "SKILL.md:23",
+   "SKILL.md:24",
+   "SKILL.md:26"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5333,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1763,
+   "kind": "text"
+  }
+ ]
+}

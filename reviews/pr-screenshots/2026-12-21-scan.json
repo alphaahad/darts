@@ -1,0 +1,42 @@
+{
+ "folder": "skills/pr-screenshots",
+ "content_sha256": "f4a4c52f4102b87119b7c2a3fb1f3e943c80c358fcb78a9b6a25d5c5234cbfce",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7100,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 1223,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1930,
+   "kind": "text"
+  }
+ ]
+}

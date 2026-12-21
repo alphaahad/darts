@@ -1,0 +1,37 @@
+{
+ "folder": "skills/answering-natural-language-questions-with-dbt",
+ "content_sha256": "1ce7a02bee03ef511c73844d3c4b7e494c3d2f9d60b4bff7fe3bca1915117277",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7969,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2141,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "folder": "skills/autoskill",
+ "content_sha256": "840f97abdde64c33973ef6da0a3802a45cb71980cae8f7cd297fdb25415006ee",
+ "files": 19,
+ "code_files": 10,
+ "code_lines": 836,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.anthropic.com": [
+   "SKILL.md:34",
+   "references/api-contracts.md:73",
+   "scripts/backends.py:57"
+  ],
+  "caddyserver.com": [
+   "references/api-contracts.md:105",
+   "references/https-proxy.md:19",
+   "references/https-proxy.md:59"
+  ],
+  "docs.screenpipe.com": [
+   "references/api-contracts.md:14"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:28",
+   "SKILL.md:32",
+   "SKILL.md:38",
+   "SKILL.md:67"
+  ],
+  "huggingface.co": [
+   "references/api-contracts.md:98"
+  ],
+  "learn.microsoft.com": [
+   "references/api-contracts.md:71"
+  ],
+  "lmstudio.ai": [
+   "SKILL.md:54",
+   "SKILL.md:108",
+   "references/api-contracts.md:48",
+   "references/api-contracts.md:49",
+   "references/api-contracts.md:50"
+  ],
+  "platform.claude.com": [
+   "references/api-contracts.md:69",
+   "references/api-contracts.md:70"
+  ],
+  "sbert.net": [
+   "references/api-contracts.md:94"
+  ],
+  "screenpipe.local": [
+   "SKILL.md:218",
+   "references/https-proxy.md:48"
+  ],
+  "www.python-httpx.org": [
+   "references/https-proxy.md:60"
+  ],
+  "your-resource.services.ai.azure.com": [
+   "config.yaml:25"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 72,
+   "detail": "privilege elevation: #   # if xcodebuild plug-ins error: sudo xcodebuild -runFirstLaunch",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 100,
+   "detail": "package install (check pinning): uv pip install --python .venv-autoskill/bin/python httpx==0.28.1 pyyaml==6.0.3 sentence-transformers==6.1.0",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": ".gitignore",
+   "bytes": 37,
+   "kind": "text"
+  },
+  {
+   "file": "CHANGES.md",
+   "bytes": 805,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16698,
+   "kind": "text"
+  },
+  {
+   "file": "config.yaml",
+   "bytes": 2224,
+   "kind": "text"
+  },
+  {
+   "file": "references/api-contracts.md",
+   "bytes": 7692,
+   "kind": "text"
+  },
+  {
+   "file": "references/https-proxy.md",
+   "bytes": 2294,
+   "kind": "text"
+  },
+  {
+   "file": "references/screenpipe-config.yaml",
+   "bytes": 1447,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/autoskill.py",
+   "bytes": 1193,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/backends.py",
+   "bytes": 5408,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cluster.py",
+   "bytes": 1777,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/doctor.py",
+   "bytes": 4728,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fetch_window.py",
+   "bytes": 2926,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/match_skills.py",
+   "bytes": 1317,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/promote.py",
+   "bytes": 1617,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/redact.py",
+   "bytes": 1687,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/run.py",
+   "bytes": 7777,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/synthesize.py",
+   "bytes": 2864,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2696,
+   "kind": "text"
+  }
+ ]
+}

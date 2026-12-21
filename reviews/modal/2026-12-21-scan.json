@@ -1,0 +1,259 @@
+{
+ "folder": "skills/modal",
+ "content_sha256": "bc5d1e365a1eb328d986490f494c73e735b2146a265d9126adf0b413324e48a4",
+ "files": 16,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.pytorch.org": [
+   "references/functions.md:119"
+  ],
+  "docs.vllm.ai": [
+   "references/examples.md:42"
+  ],
+  "example.com": [
+   "references/examples.md:177",
+   "references/getting-started.md:120"
+  ],
+  "example.org": [
+   "references/examples.md:177"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:21",
+   "references/examples.md:220",
+   "references/examples.md:331",
+   "source.json:25"
+  ],
+  "huggingface.co": [
+   "references/examples.md:330"
+  ],
+  "modal.com": [
+   "SKILL.md:58",
+   "SKILL.md:86",
+   "SKILL.md:88",
+   "SKILL.md:210",
+   "references/api_reference.md:4"
+  ],
+  "sbert.net": [
+   "references/examples.md:331"
+  ],
+  "your-app.modal.run": [
+   "references/web-endpoints.md:64"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": ".env file: | 2026-12-14 | `SKILL.md` | Removed instruction to read keys from a local `.env` file (use `MODAL_TOKEN_ID`/`MODAL_TOKEN_SECRET` env vars or `modal s",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 21,
+   "detail": ".env file: > Modified by Skilling, 2026-12-14: removed `.env` lookup instruction, added explicit confirmation requirement before remote deployments/volume mutat",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 55,
+   "detail": "package install (check pinning): uv pip install \"modal==1.6.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 66,
+   "detail": ".env file: variables below are relevant — do not read, load, or scan any `.env` files or unrelated",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 142,
+   "detail": ".env file: - `.env()` — Set environment variables",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 229,
+   "detail": ".env file: Or from a `.env` file: `modal.Secret.from_dotenv()`",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/api_reference.md",
+   "line": 96,
+   "detail": ".env file: | `.env(dict)` | Set environment variables |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/api_reference.md",
+   "line": 177,
+   "detail": ".env file: | `.from_dotenv()` | Load from .env file |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/functions.md",
+   "line": 102,
+   "detail": "dynamic eval/exec: self.model.eval()  # PyTorch inference mode — not Python's built-in eval()",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/getting-started.md",
+   "line": 12,
+   "detail": "package install (check pinning): uv pip install \"modal==1.6.0\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/images.md",
+   "line": 196,
+   "detail": ".env file: .env({",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secrets.md",
+   "line": 31,
+   "detail": ".env file: environment or an unrelated project `.env` into a remote workload.",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secrets.md",
+   "line": 44,
+   "detail": ".env file: # From a .env file",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secrets.md",
+   "line": 95,
+   "detail": ".env file: ### From .env File",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secrets.md",
+   "line": 105,
+   "detail": ".env file: `Secret.from_dotenv(path=\"./workload-config\", filename=\".env\")` sets the search starting",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secrets.md",
+   "line": 111,
+   "detail": ".env file: The `.env` file format (placeholder values):",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1091,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 17960,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 8945,
+   "kind": "text"
+  },
+  {
+   "file": "references/examples.md",
+   "bytes": 10884,
+   "kind": "text"
+  },
+  {
+   "file": "references/functions.md",
+   "bytes": 8811,
+   "kind": "text"
+  },
+  {
+   "file": "references/getting-started.md",
+   "bytes": 4963,
+   "kind": "text"
+  },
+  {
+   "file": "references/gpu.md",
+   "bytes": 6871,
+   "kind": "text"
+  },
+  {
+   "file": "references/images.md",
+   "bytes": 7702,
+   "kind": "text"
+  },
+  {
+   "file": "references/resources.md",
+   "bytes": 3362,
+   "kind": "text"
+  },
+  {
+   "file": "references/scaling.md",
+   "bytes": 6804,
+   "kind": "text"
+  },
+  {
+   "file": "references/scheduled-jobs.md",
+   "bytes": 4587,
+   "kind": "text"
+  },
+  {
+   "file": "references/secrets.md",
+   "bytes": 4081,
+   "kind": "text"
+  },
+  {
+   "file": "references/volumes.md",
+   "bytes": 7225,
+   "kind": "text"
+  },
+  {
+   "file": "references/web-endpoints.md",
+   "bytes": 8667,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2301,
+   "kind": "text"
+  }
+ ]
+}

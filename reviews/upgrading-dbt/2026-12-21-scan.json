@@ -1,0 +1,1122 @@
+{
+ "folder": "skills/upgrading-dbt",
+ "content_sha256": "851d4e3a3c5722a6d756743393650f08e66802c65740bfdb5871d90f090efb9c",
+ "files": 129,
+ "code_files": 2,
+ "code_lines": 1280,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "references/exec-local.md:3",
+   "scripts/tools.py:2",
+   "source.json:23"
+  ],
+  "json-schema.org": [
+   "kb/_schema.json:2"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-14 | `scripts/tools.py` | Required pre-installed `dbt-migrate-1x` (`DBT_MIGRATE_1X_BIN` or `PATH`) instead of unpinne",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 12,
+   "detail": "package install (check pinning): > Modified by Skilling, 2026-12-14: removed unpinned `git+https` download of `dbt-migrate-1x` and unpinned `uv pip install` of ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "kb/core/1_4_005.yaml",
+   "line": 20,
+   "detail": ".env file: Dockerfiles, .env / *.env files, shell scripts, Makefiles, and tox.ini. Present if the token appears",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "kb/core/1_4_006.yaml",
+   "line": 19,
+   "detail": ".env file: - Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "kb/core/1_4_007.yaml",
+   "line": 19,
+   "detail": ".env file: - Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "kb/core/1_4_008.yaml",
+   "line": 19,
+   "detail": ".env file: - Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_bigquery.json",
+   "line": 262,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_bigquery.json",
+   "line": 282,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_bigquery.json",
+   "line": 302,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_bigquery.json",
+   "line": 322,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_core.json",
+   "line": 202,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_core.json",
+   "line": 222,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_core.json",
+   "line": 242,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_core.json",
+   "line": 262,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_databricks.json",
+   "line": 262,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_databricks.json",
+   "line": 282,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_databricks.json",
+   "line": 302,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_databricks.json",
+   "line": 322,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_redshift.json",
+   "line": 222,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_redshift.json",
+   "line": 242,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_redshift.json",
+   "line": 262,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_redshift.json",
+   "line": 282,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_snowflake.json",
+   "line": 222,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_snowflake.json",
+   "line": 242,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_snowflake.json",
+   "line": 262,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_snowflake.json",
+   "line": 282,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_spark.json",
+   "line": 242,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_spark.json",
+   "line": 262,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_spark.json",
+   "line": 282,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_3_spark.json",
+   "line": 302,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_bigquery.json",
+   "line": 102,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_bigquery.json",
+   "line": 122,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_bigquery.json",
+   "line": 142,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_bigquery.json",
+   "line": 162,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_core.json",
+   "line": 102,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_core.json",
+   "line": 122,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_core.json",
+   "line": 142,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_core.json",
+   "line": 162,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_databricks.json",
+   "line": 102,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_databricks.json",
+   "line": 122,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_databricks.json",
+   "line": 142,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_databricks.json",
+   "line": 162,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_redshift.json",
+   "line": 102,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_redshift.json",
+   "line": 122,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_redshift.json",
+   "line": 142,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_redshift.json",
+   "line": 162,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_snowflake.json",
+   "line": 102,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_snowflake.json",
+   "line": 122,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_snowflake.json",
+   "line": 142,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_snowflake.json",
+   "line": 162,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_spark.json",
+   "line": 102,
+   "detail": ".env file: \"detection\": \"- Grep the repo for the literal `DBT_NO_PRINT` in CI YAML (.github/**, .gitlab-ci.yml, etc.),\\n  Dockerfiles, .env / *.env files, shell",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_spark.json",
+   "line": 122,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_ARTIFACT_STATE_PATH` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Commonly us",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_spark.json",
+   "line": 142,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_FAVOR_STATE_MODE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Typically set ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/kb_1_4_spark.json",
+   "line": 162,
+   "detail": ".env file: \"detection\": \"- Grep the repo for `DBT_DEFER_TO_STATE` in CI YAML, Dockerfiles, .env files, shell scripts,\\n  Makefiles, tox.ini.\\n- Used in --defer ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/tools.py",
+   "line": 2,
+   "detail": "package install (check pinning): # Modified by Skilling, 2026-12-14: required pre-installed `dbt-migrate-1x` and `DBT_TARGET_BIN` instead of unpinned `git+https",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/tools.py",
+   "line": 692,
+   "detail": "package install (check pinning): # Require pre-installed target dbt-core binary rather than running unpinned uv pip install.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1226,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11539,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 39255,
+   "kind": "text"
+  },
+  {
+   "file": "kb/_schema.json",
+   "bytes": 5227,
+   "kind": "text"
+  },
+  {
+   "file": "kb/bigquery/1_3_008.yaml",
+   "bytes": 1755,
+   "kind": "text"
+  },
+  {
+   "file": "kb/bigquery/1_3_009.yaml",
+   "bytes": 1537,
+   "kind": "text"
+  },
+  {
+   "file": "kb/bigquery/1_3_012.yaml",
+   "bytes": 1082,
+   "kind": "text"
+  },
+  {
+   "file": "kb/bigquery/1_4_015.yaml",
+   "bytes": 1755,
+   "kind": "text"
+  },
+  {
+   "file": "kb/bigquery/1_6_006.yaml",
+   "bytes": 1783,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_10_001.yaml",
+   "bytes": 1152,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_10_002.yaml",
+   "bytes": 1291,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_001.yaml",
+   "bytes": 1310,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_002.yaml",
+   "bytes": 1234,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_003.yaml",
+   "bytes": 1058,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_004.yaml",
+   "bytes": 1236,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_005.yaml",
+   "bytes": 1305,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_006.yaml",
+   "bytes": 1142,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_11_007.yaml",
+   "bytes": 1265,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_3_001.yaml",
+   "bytes": 1940,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_3_002.yaml",
+   "bytes": 3412,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_3_003.yaml",
+   "bytes": 1773,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_3_013.yaml",
+   "bytes": 1286,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_3_014.yaml",
+   "bytes": 1082,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_001.yaml",
+   "bytes": 1881,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_002.yaml",
+   "bytes": 1656,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_003.yaml",
+   "bytes": 1317,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_004.yaml",
+   "bytes": 1175,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_005.yaml",
+   "bytes": 1339,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_006.yaml",
+   "bytes": 1102,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_007.yaml",
+   "bytes": 952,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_4_008.yaml",
+   "bytes": 965,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_5_001.yaml",
+   "bytes": 5308,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_5_002.yaml",
+   "bytes": 3302,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_5_003.yaml",
+   "bytes": 1935,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_6_001.yaml",
+   "bytes": 3022,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_6_002.yaml",
+   "bytes": 2228,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_6_003.yaml",
+   "bytes": 2206,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_6_011.yaml",
+   "bytes": 1143,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_7_001.yaml",
+   "bytes": 1731,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_7_002.yaml",
+   "bytes": 2320,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_7_003.yaml",
+   "bytes": 3279,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_7_008.yaml",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_7_009.yaml",
+   "bytes": 975,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_7_010.yaml",
+   "bytes": 1080,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_8_001.yaml",
+   "bytes": 1109,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_8_002.yaml",
+   "bytes": 1362,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_8_003.yaml",
+   "bytes": 1302,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_8_004.yaml",
+   "bytes": 1257,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_9_001.yaml",
+   "bytes": 1389,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_9_002.yaml",
+   "bytes": 1157,
+   "kind": "text"
+  },
+  {
+   "file": "kb/core/1_9_003.yaml",
+   "bytes": 1341,
+   "kind": "text"
+  },
+  {
+   "file": "kb/databricks/1_3_004.yaml",
+   "bytes": 1835,
+   "kind": "text"
+  },
+  {
+   "file": "kb/databricks/1_3_005.yaml",
+   "bytes": 1878,
+   "kind": "text"
+  },
+  {
+   "file": "kb/databricks/1_3_006.yaml",
+   "bytes": 1754,
+   "kind": "text"
+  },
+  {
+   "file": "kb/databricks/1_5_010.yaml",
+   "bytes": 1395,
+   "kind": "text"
+  },
+  {
+   "file": "kb/databricks/1_6_005.yaml",
+   "bytes": 1989,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_3_007.yaml",
+   "bytes": 1536,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_4_011.yaml",
+   "bytes": 1739,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_4_013.yaml",
+   "bytes": 1306,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_4_014.yaml",
+   "bytes": 1660,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_5_006.yaml",
+   "bytes": 1524,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_5_007.yaml",
+   "bytes": 1539,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_5_008.yaml",
+   "bytes": 1629,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_6_004.yaml",
+   "bytes": 1976,
+   "kind": "text"
+  },
+  {
+   "file": "kb/redshift/1_7_004.yaml",
+   "bytes": 2152,
+   "kind": "text"
+  },
+  {
+   "file": "kb/snowflake/1_3_015.yaml",
+   "bytes": 942,
+   "kind": "text"
+  },
+  {
+   "file": "kb/snowflake/1_4_009.yaml",
+   "bytes": 1646,
+   "kind": "text"
+  },
+  {
+   "file": "kb/spark/1_3_010.yaml",
+   "bytes": 1870,
+   "kind": "text"
+  },
+  {
+   "file": "kb/spark/1_3_011.yaml",
+   "bytes": 1496,
+   "kind": "text"
+  },
+  {
+   "file": "kb/spark/1_6_010.yaml",
+   "bytes": 1958,
+   "kind": "text"
+  },
+  {
+   "file": "references/exec-local.md",
+   "bytes": 10979,
+   "kind": "text"
+  },
+  {
+   "file": "references/exec-platform.md",
+   "bytes": 19551,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_10_bigquery.json",
+   "bytes": 13026,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_10_core.json",
+   "bytes": 13022,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_10_databricks.json",
+   "bytes": 13028,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_10_redshift.json",
+   "bytes": 13026,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_10_snowflake.json",
+   "bytes": 13027,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_10_spark.json",
+   "bytes": 13023,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_11_bigquery.json",
+   "bytes": 10159,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_11_core.json",
+   "bytes": 10155,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_11_databricks.json",
+   "bytes": 10161,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_11_redshift.json",
+   "bytes": 10159,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_11_snowflake.json",
+   "bytes": 10160,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_11_spark.json",
+   "bytes": 10156,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_3_bigquery.json",
+   "bytes": 84977,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_3_core.json",
+   "bytes": 76295,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_3_databricks.json",
+   "bytes": 85910,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_3_redshift.json",
+   "bytes": 92752,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_3_snowflake.json",
+   "bytes": 79225,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_3_spark.json",
+   "bytes": 82040,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_4_bigquery.json",
+   "bytes": 69968,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_4_core.json",
+   "bytes": 66128,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_4_databricks.json",
+   "bytes": 69840,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_4_redshift.json",
+   "bytes": 80896,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_4_snowflake.json",
+   "bytes": 67931,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_4_spark.json",
+   "bytes": 68228,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_5_bigquery.json",
+   "bytes": 56429,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_5_core.json",
+   "bytes": 54491,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_5_databricks.json",
+   "bytes": 58203,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_5_redshift.json",
+   "bytes": 64070,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_5_snowflake.json",
+   "bytes": 54496,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_5_spark.json",
+   "bytes": 56591,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_6_bigquery.json",
+   "bytes": 45757,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_6_core.json",
+   "bytes": 43819,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_6_databricks.json",
+   "bytes": 45962,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_6_redshift.json",
+   "bytes": 48207,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_6_snowflake.json",
+   "bytes": 43824,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_6_spark.json",
+   "bytes": 45919,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_7_bigquery.json",
+   "bytes": 34693,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_7_core.json",
+   "bytes": 34689,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_7_databricks.json",
+   "bytes": 34695,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_7_redshift.json",
+   "bytes": 36964,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_7_snowflake.json",
+   "bytes": 34694,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_7_spark.json",
+   "bytes": 34690,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_8_bigquery.json",
+   "bytes": 23398,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_8_core.json",
+   "bytes": 23394,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_8_databricks.json",
+   "bytes": 23400,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_8_redshift.json",
+   "bytes": 23398,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_8_snowflake.json",
+   "bytes": 23399,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_8_spark.json",
+   "bytes": 23395,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_9_bigquery.json",
+   "bytes": 17532,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_9_core.json",
+   "bytes": 17528,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_9_databricks.json",
+   "bytes": 17534,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_9_redshift.json",
+   "bytes": 17532,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_9_snowflake.json",
+   "bytes": 17533,
+   "kind": "text"
+  },
+  {
+   "file": "references/kb_1_9_spark.json",
+   "bytes": 17529,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/tools.py",
+   "bytes": 43917,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/validate.py",
+   "bytes": 8595,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2425,
+   "kind": "text"
+  }
+ ]
+}

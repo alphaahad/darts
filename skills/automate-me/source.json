@@ -1,0 +1,75 @@
+{
+  "id": "automate-me",
+  "name": "Automate Me",
+  "description": "Turns a user's working conventions into a personal '-mode' skill: mines recent agent transcripts for this workspace only, asks targeted multiple-choice questions, clusters the findings, drafts the skill in the project with skill-authoring and prose-tightening skills, iterates with the user, and opens a PR with their confirmation.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "path": "plugins/pstack/skills/automate-me",
+    "commit": "e7a33843782be4657b28b1207c24a51cb722d96e",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "Michael Denyer",
+      "url": "https://github.com/michael-denyer",
+      "role": "author"
+    },
+    {
+      "name": "Lauren Tan",
+      "url": "https://github.com/poteto",
+      "role": "co-author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Lauren Tan\nCopyright (c) 2026 Michael Denyer",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "18df1b791733f5bbffb4b8ea5229aa89fbb9cf5a1eb824ce2e4a3ffcaa1b1bde",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "working-folder",
+        "this workspace's transcript folder under ~/.claude/projects/"
+      ],
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/automate-me/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/automate-me/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

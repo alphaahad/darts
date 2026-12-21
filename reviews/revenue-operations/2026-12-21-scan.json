@@ -1,0 +1,113 @@
+{
+ "folder": "skills/revenue-operations",
+ "content_sha256": "952c6f18aa12e1bb69cf4ecbaafcd5920c5b6737f5891b2510e21365c2502352",
+ "files": 17,
+ "code_files": 3,
+ "code_lines": 1749,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "references/pipeline-management-framework.md",
+   "line": 148,
+   "detail": "- Standardized contracts and pre-approved terms",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 905,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9198,
+   "kind": "text"
+  },
+  {
+   "file": "assets/expected_output.json",
+   "bytes": 2580,
+   "kind": "text"
+  },
+  {
+   "file": "assets/forecast_report_template.md",
+   "bytes": 3710,
+   "kind": "text"
+  },
+  {
+   "file": "assets/gtm_dashboard_template.md",
+   "bytes": 5310,
+   "kind": "text"
+  },
+  {
+   "file": "assets/pipeline_review_template.md",
+   "bytes": 3259,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_forecast_data.json",
+   "bytes": 999,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_gtm_data.json",
+   "bytes": 525,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_pipeline_data.json",
+   "bytes": 3486,
+   "kind": "text"
+  },
+  {
+   "file": "references/gtm-efficiency-benchmarks.md",
+   "bytes": 10850,
+   "kind": "text"
+  },
+  {
+   "file": "references/pipeline-management-framework.md",
+   "bytes": 9710,
+   "kind": "text"
+  },
+  {
+   "file": "references/revops-metrics-guide.md",
+   "bytes": 10151,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/forecast_accuracy_tracker.py",
+   "bytes": 17986,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/gtm_efficiency_calculator.py",
+   "bytes": 23809,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pipeline_analyzer.py",
+   "bytes": 18638,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2058,
+   "kind": "text"
+  }
+ ]
+}

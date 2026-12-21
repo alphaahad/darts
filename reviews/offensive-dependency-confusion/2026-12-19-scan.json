@@ -1,0 +1,159 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\offensive-dependency-confusion",
+ "content_sha256": "da4016e801014fd5276f58793421073d95ab0996cc1da03062d62b39c4fb8d12",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.nuget.org": [
+   "SKILL.md:333",
+   "SKILL.md:357"
+  ],
+  "canary.researcher.example": [
+   "SKILL.md:368",
+   "SKILL.md:443",
+   "SKILL.md:469"
+  ],
+  "docs.npmjs.com": [
+   "SKILL.md:595"
+  ],
+  "github.com": [
+   "SKILL.md:594",
+   "SKILL.md:599",
+   "SKILL.md:602"
+  ],
+  "hub.docker.com": [
+   "SKILL.md:145",
+   "SKILL.md:481"
+  ],
+  "learn.microsoft.com": [
+   "SKILL.md:597"
+  ],
+  "medium.com": [
+   "SKILL.md:593"
+  ],
+  "nexus.corp.example.com": [
+   "SKILL.md:386",
+   "SKILL.md:401"
+  ],
+  "npm.corp.example.com": [
+   "SKILL.md:171",
+   "SKILL.md:200"
+  ],
+  "nuget.corp.example.com": [
+   "SKILL.md:334",
+   "SKILL.md:341"
+  ],
+  "pip.pypa.io": [
+   "SKILL.md:596"
+  ],
+  "proxy.golang.org": [
+   "SKILL.md:410",
+   "SKILL.md:416",
+   "SKILL.md:420"
+  ],
+  "pypi.corp.example.com": [
+   "SKILL.md:260",
+   "SKILL.md:264",
+   "SKILL.md:271",
+   "SKILL.md:276"
+  ],
+  "pypi.org": [
+   "SKILL.md:70"
+  ],
+  "registry.npmjs.org": [
+   "SKILL.md:146",
+   "SKILL.md:165",
+   "SKILL.md:180",
+   "SKILL.md:192",
+   "SKILL.md:199"
+  ],
+  "registry.yarnpkg.com": [
+   "SKILL.md:60"
+  ],
+  "repo.maven.apache.org": [
+   "SKILL.md:385",
+   "SKILL.md:394"
+  ],
+  "rubygems.org": [
+   "SKILL.md:455"
+  ],
+  "schemas.microsoft.com": [
+   "SKILL.md:366"
+  ],
+  "slsa.dev": [
+   "SKILL.md:598"
+  ],
+  "target.example.com": [
+   "SKILL.md:85",
+   "SKILL.md:89",
+   "SKILL.md:94",
+   "SKILL.md:97",
+   "SKILL.md:108"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 260,
+   "detail": "package install (check pinning): pip install --extra-index-url https://pypi.corp.example.com/simple/ internal-lib",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 264,
+   "detail": "package install (check pinning): pip install --index-url https://pypi.corp.example.com/simple/ internal-lib",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 272,
+   "detail": "package install (check pinning): # All pip install commands now check both indexes",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 466,
+   "detail": "package install (check pinning): # ext/extconf.rb -- executed during gem install",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 556,
+   "detail": "package install (check pinning): strace -f -e trace=network npm install 2>&1 | grep -i connect",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 557,
+   "detail": "npx runs a package from the registry: npx can-i-ignore-scripts",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1085,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 23800,
+   "kind": "text"
+  }
+ ]
+}

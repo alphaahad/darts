@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\agency-socials",
+ "content_sha256": "ea2e22be4a925fe6c64dee92adef7f5b9ea66494d4f93c3fc38f0d57a8d7872a",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "SKILL.md:32",
+   "SKILL.md:37"
+  ],
+  "fonts.googleapis.com": [
+   "SKILL.md:29",
+   "SKILL.md:31"
+  ],
+  "fonts.gstatic.com": [
+   "SKILL.md:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1074,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5324,
+   "kind": "text"
+  }
+ ]
+}

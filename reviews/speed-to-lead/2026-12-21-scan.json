@@ -1,0 +1,57 @@
+{
+ "folder": "skills/speed-to-lead",
+ "content_sha256": "62757cf652ef9da6568f69ae5709858d739493eee311ac6b59e4f53b0c95fbf8",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13901,
+   "kind": "text"
+  },
+  {
+   "file": "reference/approval.md",
+   "bytes": 3866,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5253,
+   "kind": "text"
+  },
+  {
+   "file": "reference/qualification.md",
+   "bytes": 5590,
+   "kind": "text"
+  },
+  {
+   "file": "reference/response_patterns.md",
+   "bytes": 5957,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1808,
+   "kind": "text"
+  }
+ ]
+}

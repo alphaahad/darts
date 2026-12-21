@@ -14,9 +14,9 @@ allowed-tools:
   - bitwize-music-mcp
 ---
 
-## Your Task
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references and the Codex direct-entry guide line*
 
-In Codex, first follow the [direct-entry guide](../../reference/runtime-compatibility.md#direct-entry-in-codex) from this installed skill's directory.
+## Your Task
 
 **Input**: $ARGUMENTS
 

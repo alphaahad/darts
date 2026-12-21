@@ -39,13 +39,15 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "a626c1d0e33d60d4dfb5f713527ad7242e4d94c8d0513ba30e6f48f9884983bd",
-  "risk_class": "A",
+  "content_sha256": "c4927a03b87b10b384c881c63b199e3ee023033d8ea776a0731e105e38ece5ec",
+  "risk_class": "B",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "python (local analysis script the agent writes)"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
@@ -58,13 +60,13 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "ai_assisted": true,
     "scan_report": "reviews/ab-test-analysis/2026-12-19-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/ab-test-analysis/2026-12-19-checklist.md",
-    "approved": "2026-12-19",
-    "next_review_due": "2027-12-19",
+    "approved": null,
+    "next_review_due": null,
     "reviewers": [
       "alphaahad (maintainer, named human approver)"
     ]

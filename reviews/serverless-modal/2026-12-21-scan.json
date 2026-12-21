@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\serverless-modal",
+ "content_sha256": "912b0532bb869822500389d66cc91cb168947476d84ec99cce8c5d62b3faf54f",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "modal.com": [
+   "SKILL.md:37",
+   "SKILL.md:39",
+   "SKILL.md:45",
+   "SKILL.md:328",
+   "SKILL.md:332"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "package install (check pinning): pip install modal",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 316,
+   "detail": "agent configuration: ## CLAUDE.md Example",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 326,
+   "detail": "package install (check pinning): No SSH keys, no Docker images, no instance management needed. Just `pip install modal && modal setup`.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13161,
+   "kind": "text"
+  }
+ ]
+}

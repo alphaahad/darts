@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\oxidize-shared-database",
+ "content_sha256": "9ac090db6dfa33fb195e1ec2bb7d8107976505a20ac5c8cb3dcc255b730858eb",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 14,
+   "detail": ".env file: - Rust's database session, cache or queue drivers on the shared database. `oxidize:install` sets `SESSION_DRIVER=cookie`, `CACHE_STORE=memory` and `Q",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 56,
+   "detail": ".env file: Rust tests must never touch the shared database. Point them at an in-memory or throwaway database in the Rust app's testing setup (for example `(\"DAT",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1072,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4017,
+   "kind": "text"
+  }
+ ]
+}

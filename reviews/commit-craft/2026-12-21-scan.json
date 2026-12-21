@@ -1,0 +1,298 @@
+{
+ "folder": "skills/commit-craft",
+ "content_sha256": "6aa05bfed8ea881fbb71ba39f819006521333613b6cc105cd9d477ddc8c683ed",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 991,
+ "suggested_min_class": "C",
+ "domains": {
+  "cbea.ms": [
+   "references/message_discipline.md:55"
+  ],
+  "cheatsheetseries.owasp.org": [
+   "references/secret_response.md:62"
+  ],
+  "cwe.mitre.org": [
+   "references/secret_response.md:64"
+  ],
+  "docs.github.com": [
+   "references/secret_response.md:63"
+  ],
+  "git-scm.com": [
+   "references/commit_series_design.md:49",
+   "references/commit_series_design.md:53",
+   "references/commit_series_design.md:54",
+   "references/commit_series_design.md:55",
+   "references/message_discipline.md:52"
+  ],
+  "github.com": [
+   "references/secret_response.md:66",
+   "references/secret_response.md:67",
+   "references/secret_response.md:68",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "google.github.io": [
+   "references/commit_series_design.md:51"
+  ],
+  "registry.npmjs.org": [
+   "scripts/commit_planner.py:66"
+  ],
+  "tbaggery.com": [
+   "references/message_discipline.md:56"
+  ],
+  "wiki.openstack.org": [
+   "references/commit_series_design.md:52"
+  ],
+  "www.conventionalcommits.org": [
+   "references/message_discipline.md:57"
+  ],
+  "www.kernel.org": [
+   "references/commit_series_design.md:50",
+   "references/message_discipline.md:54"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": ".env file: description: \"Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use whenever the user ",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": ".env file: stray `.env`, all in one tree. Committed as one blob, that diff cannot be",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": ".env file: `.env`, keys and tfstate (exit 4), flags files that mix formatting with real",
+   "hard": false
+  },
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/commit-craft-allow.example",
+   "line": 0,
+   "detail": "unrecognised file type '.example'",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/hooks/commit-msg",
+   "line": 3,
+   "detail": "persistence location: # Install: cp commit-msg .git/hooks/commit-msg && chmod +x .git/hooks/commit-msg",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/hooks/pre-commit",
+   "line": 3,
+   "detail": "persistence location: # Install: cp pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/hooks/pre-push",
+   "line": 3,
+   "detail": "persistence location: # Install: cp pre-push .git/hooks/pre-push && chmod +x .git/hooks/pre-push",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secret_response.md",
+   "line": 15,
+   "detail": "browser or OS credential store: | `SENSITIVE_FILE` | `.env` (but not `.env.example`), `*.pem`, `*.key`, keystores, SSH keys, `credentials.json`, `.netrc`, `*.tf",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secret_response.md",
+   "line": 15,
+   "detail": ".env file: | `SENSITIVE_FILE` | `.env` (but not `.env.example`), `*.pem`, `*.key`, keystores, SSH keys, `credentials.json`, `.netrc`, `*.tfstate` | Terraform st",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/secret_response.md",
+   "line": 24,
+   "detail": ".env file: secrets in YAML, JSON, .env, Dockerfile, shell, Terraform, Go, Python and JS, it",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/commit_planner.py",
+   "line": 18,
+   "detail": ".env file: DO_NOT_COMMIT      .env, keys, tfstate: left out of every group              BLOCKER",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/commit_planner.py",
+   "line": 51,
+   "detail": ".env file: DO_NOT_COMMIT = re.compile(r\"((^|/)\\.env(\\.[\\w-]+)?$|\\.(pem|key|p12|pfx|jks|keystore|kdbx)$|(^|/)id_(rsa|dsa|ecdsa|ed25519)$|\\.tfstate(\\.backup)?$)\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/commit_planner.py",
+   "line": 132,
+   "detail": ".env file: diff --git a/.env.local b/.env.local",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/commit_planner.py",
+   "line": 135,
+   "detail": ".env file: +++ b/.env.local",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/secret_gate.py",
+   "line": 14,
+   "detail": ".env file: SENSITIVE_FILE    .env, private keys, keystores, tfstate, credentials files            BLOCKER",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/secret_gate.py",
+   "line": 64,
+   "detail": ".env file: # unquoted value filling the rest of a config line: YAML, .env, ini, Dockerfile ENV",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/secret_gate.py",
+   "line": 69,
+   "detail": ".env file: r\"<[^>]*>|\\$\\{|\\{\\{|process\\.env|os\\.environ|getenv|secrets\\.|vault:|^(.)\\1+$|test[_-]?(?:key|token|secret)\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/secret_gate.py",
+   "line": 71,
+   "detail": ".env file: (re.compile(r\"(^|/)\\.env(\\.[\\w-]+)?$\"), \"environment file\"),",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/secret_gate.py",
+   "line": 95,
+   "detail": ".env file: diff --git a/.env b/.env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/secret_gate.py",
+   "line": 98,
+   "detail": ".env file: +++ b/.env",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "source.json",
+   "line": 4,
+   "detail": ".env file: \"description\": \"Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use whenever the use",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5203,
+   "kind": "text"
+  },
+  {
+   "file": "assets/commit-craft-allow.example",
+   "bytes": 452,
+   "kind": "other"
+  },
+  {
+   "file": "assets/hooks/commit-msg",
+   "bytes": 546,
+   "kind": "text"
+  },
+  {
+   "file": "assets/hooks/pre-commit",
+   "bytes": 620,
+   "kind": "text"
+  },
+  {
+   "file": "assets/hooks/pre-push",
+   "bytes": 1076,
+   "kind": "text"
+  },
+  {
+   "file": "assets/series_checklist.md",
+   "bytes": 1087,
+   "kind": "text"
+  },
+  {
+   "file": "references/commit_series_design.md",
+   "bytes": 4129,
+   "kind": "text"
+  },
+  {
+   "file": "references/message_discipline.md",
+   "bytes": 3546,
+   "kind": "text"
+  },
+  {
+   "file": "references/secret_response.md",
+   "bytes": 4430,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/commit_planner.py",
+   "bytes": 18327,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/message_linter.py",
+   "bytes": 17094,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/secret_gate.py",
+   "bytes": 15963,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1995,
+   "kind": "text"
+  }
+ ]
+}

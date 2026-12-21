@@ -1,0 +1,117 @@
+{
+ "folder": "skills/cmmc-readiness",
+ "content_sha256": "9b91c76659148749398e1ee6b80a176f60a2a9f0c7204a3a1ab6dbae760368a7",
+ "files": 13,
+ "code_files": 3,
+ "code_lines": 860,
+ "suggested_min_class": "C",
+ "domains": {
+  "cloudsecurityalliance.org": [
+   "references/scoping_and_providers.md:60"
+  ],
+  "csrc.nist.gov": [
+   "references/level2_scoring_and_status.md:57",
+   "references/rev2_rev3_and_levels.md:37",
+   "references/rev2_rev3_and_levels.md:38",
+   "references/rev2_rev3_and_levels.md:39",
+   "references/rev2_rev3_and_levels.md:40"
+  ],
+  "dodcio.defense.gov": [
+   "references/level2_scoring_and_status.md:55",
+   "references/rev2_rev3_and_levels.md:35",
+   "references/scoping_and_providers.md:61"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.acquisition.gov": [
+   "references/scoping_and_providers.md:59"
+  ],
+  "www.crowell.com": [
+   "references/rev2_rev3_and_levels.md:36"
+  ],
+  "www.grfcpa.com": [
+   "references/level2_scoring_and_status.md:54"
+  ],
+  "www.justice.gov": [
+   "references/level2_scoring_and_status.md:58"
+  ],
+  "www.law.cornell.edu": [
+   "references/level2_scoring_and_status.md:50",
+   "references/level2_scoring_and_status.md:51",
+   "references/level2_scoring_and_status.md:52",
+   "references/level2_scoring_and_status.md:53",
+   "references/rev2_rev3_and_levels.md:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6058,
+   "kind": "text"
+  },
+  {
+   "file": "assets/assessment.example.csv",
+   "bytes": 2545,
+   "kind": "text"
+  },
+  {
+   "file": "assets/assessment_readiness_signoff.md",
+   "bytes": 1850,
+   "kind": "text"
+  },
+  {
+   "file": "assets/inventory.example.csv",
+   "bytes": 801,
+   "kind": "text"
+  },
+  {
+   "file": "assets/poam.example.csv",
+   "bytes": 289,
+   "kind": "text"
+  },
+  {
+   "file": "references/level2_scoring_and_status.md",
+   "bytes": 6070,
+   "kind": "text"
+  },
+  {
+   "file": "references/rev2_rev3_and_levels.md",
+   "bytes": 3153,
+   "kind": "text"
+  },
+  {
+   "file": "references/scoping_and_providers.md",
+   "bytes": 4935,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/poam_closeout.py",
+   "bytes": 13267,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/scope_classifier.py",
+   "bytes": 11773,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/sprs_score.py",
+   "bytes": 21150,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1938,
+   "kind": "text"
+  }
+ ]
+}

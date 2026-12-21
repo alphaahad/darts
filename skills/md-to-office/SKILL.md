@@ -49,6 +49,8 @@ languages:
 
 > Modified by Darts, 2026-12-19: replaced the placeholder frontmatter description (`">"`) with a real one. Original: https://github.com/claude-office-skills/skills/tree/9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11/md-to-office
 
+*Modified by Darts, 2026-12-21: fixed the pypandoc documentation link.*
+
 # Markdown to Office Skill
 
 ## Overview
@@ -547,4 +549,4 @@ pip install pypandoc
 - [Pandoc User's Guide](https://pandoc.org/MANUAL.html)
 - [GitHub Repository](https://github.com/jgm/pandoc)
 - [Pandoc Templates](https://github.com/jgm/pandoc-templates)
-- [pypandoc Documentation](https://github.com/JessicaTegworthy/pypandoc)
+- [pypandoc Documentation](https://github.com/JessicaTegner/pypandoc)

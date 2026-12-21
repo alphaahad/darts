@@ -11,6 +11,8 @@ metadata:
     cliHelp: "gws gmail +read --help"
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # gmail +read
 
 > **PREREQUISITE:** Read `../gws-shared/SKILL.md` for auth, global flags, and security rules. If missing, run `gws generate-skills` to create it.
@@ -48,5 +50,5 @@ gws gmail +read --id 18f1a2b3c4d --format json | jq '.body'
 
 ## See Also
 
-- [gws-shared](../gws-shared/SKILL.md) — Global flags and auth
-- [gws-gmail](../gws-gmail/SKILL.md) — All send, read, and manage email commands
+- gws-shared — Global flags and auth
+- gws-gmail — All send, read, and manage email commands

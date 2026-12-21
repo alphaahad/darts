@@ -1,0 +1,38 @@
+{
+ "folder": "skills/popup-cro",
+ "content_sha256": "379c7fa1d18948ab9a2a447dc5c956150554653f34eb48972d9fe8cbea052059",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7818,
+   "kind": "text"
+  },
+  {
+   "file": "references/popup-cro-playbook.md",
+   "bytes": 6389,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1859,
+   "kind": "text"
+  }
+ ]
+}

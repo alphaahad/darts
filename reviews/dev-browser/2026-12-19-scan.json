@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\dev-browser",
+ "content_sha256": "a85d9c5934779ee07c9e28cbf603b559ada7455faca71a8b06956dd5f4cdbaf4",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "SKILL.md:20"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 11,
+   "detail": "package install (check pinning): npm install -g dev-browser   # bun add -g dev-browser works too; the first run downloads the binary if the install script was b",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1820,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "folder": "skills/interview",
+ "content_sha256": "b16cb5921bdb64c874e5baf5f2a2a2d5bc8a2fd8bc459f6ab9aa555e9ea03411",
+ "files": 7,
+ "code_files": 3,
+ "code_lines": 474,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/interview_planner.py",
+   "line": 46,
+   "detail": "agent configuration: \"mcp_servers\": [],",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1136,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3957,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/build_sheet_builder.py",
+   "bytes": 3795,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/interview_planner.py",
+   "bytes": 8583,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/primitives_validator.py",
+   "bytes": 7003,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1909,
+   "kind": "text"
+  }
+ ]
+}

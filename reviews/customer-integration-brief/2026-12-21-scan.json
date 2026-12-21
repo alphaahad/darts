@@ -1,0 +1,33 @@
+{
+ "folder": "skills/customer-integration-brief",
+ "content_sha256": "c393afe9eed616ef8b4efe6d1eeb0ce302de2b485714773c2a829fd96ac1d728",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6297,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1880,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "folder": "skills/doubt-driven-development",
+ "content_sha256": "6ff920ee94f0d8c23db8c12d7e595e64cfc6dc3fb9e6c31128c3c7406835fbcf",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/shared/orchestration-patterns.md",
+   "line": 205,
+   "detail": "agent configuration: Agent Teams is experimental. In `~/.claude/settings.json`:",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16755,
+   "kind": "text"
+  },
+  {
+   "file": "references/shared/orchestration-patterns.md",
+   "bytes": 18201,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2150,
+   "kind": "text"
+  }
+ ]
+}

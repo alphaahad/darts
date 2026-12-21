@@ -1,0 +1,94 @@
+{
+ "folder": "skills/deepspot-m",
+ "content_sha256": "cfb237480b0b9c35ea27821fb315d96c6defa47e59079d355602d7bfd76f41c4",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "anndata.readthedocs.io": [
+   "references/whole_slide.md:242",
+   "references/whole_slide.md:243"
+  ],
+  "doi.org": [
+   "SKILL.md:220",
+   "references/api.md:147"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:221",
+   "references/api.md:143",
+   "references/whole_slide.md:237"
+  ],
+  "histolab.readthedocs.io": [
+   "references/whole_slide.md:240"
+  ],
+  "huggingface.co": [
+   "SKILL.md:62",
+   "SKILL.md:139",
+   "SKILL.md:222",
+   "references/api.md:144",
+   "references/api.md:145"
+  ],
+  "openslide.org": [
+   "references/whole_slide.md:241"
+  ],
+  "pypi.org": [
+   "SKILL.md:223",
+   "references/api.md:142",
+   "references/whole_slide.md:239"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 49,
+   "detail": "package install (check pinning): uv pip install deepspotm==1.0.0",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 138,
+   "detail": "package install (check pinning): \"DeepSpot-M is unavailable. Install it with `uv pip install deepspotm==1.0.0`, request \"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 868,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10831,
+   "kind": "text"
+  },
+  {
+   "file": "references/api.md",
+   "bytes": 7392,
+   "kind": "text"
+  },
+  {
+   "file": "references/whole_slide.md",
+   "bytes": 11255,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2308,
+   "kind": "text"
+  }
+ ]
+}

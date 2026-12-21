@@ -1,0 +1,830 @@
+{
+ "folder": "skills/coding-agent-rollout",
+ "content_sha256": "54a63946a76dae28dbe8be3bc568c64861aa83e28bb33cc63fab76d7bcff1188",
+ "files": 13,
+ "code_files": 4,
+ "code_lines": 976,
+ "suggested_min_class": "C",
+ "domains": {
+  "code.claude.com": [
+   "references/mcp_and_plugin_governance.md:77",
+   "references/mcp_and_plugin_governance.md:78",
+   "references/mcp_and_plugin_governance.md:79",
+   "references/mcp_and_plugin_governance.md:80",
+   "references/mcp_and_plugin_governance.md:81"
+  ],
+  "csrc.nist.gov": [
+   "references/settings_and_permissions.md:104"
+  ],
+  "docs.example.com": [
+   "scripts/mcp_plugin_inventory.py:50"
+  ],
+  "example.com": [
+   "scripts/settings_linter.py:117"
+  ],
+  "genai.owasp.org": [
+   "references/mcp_and_plugin_governance.md:82"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "mcp.internal.example.com": [
+   "assets/approved-components.example.json:2",
+   "assets/managed-settings.example.json:25"
+  ],
+  "metrics.internal": [
+   "scripts/mcp_plugin_inventory.py:51"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 3,
+   "detail": "agent configuration: description: \"Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. Use wheneve",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 28,
+   "detail": "agent configuration: # 3 - Instructions: what CLAUDE.md actually loads, layer by layer.",
+   "hard": false
+  },
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 42,
+   "detail": "- Blanket shell allows (`Bash`, `Bash(*)`) and pre-approved destructive commands",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": "privilege elevation: (force push, `rm -rf`, `sudo`, pipe-to-shell, publish, infra apply).",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 43,
+   "detail": "recursive delete: (force push, `rm -rf`, `sudo`, pipe-to-shell, publish, infra apply).",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "agent configuration: - A literal credential in a shared settings `env` block, a committed `.mcp.json`, or a committed CLAUDE.md.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 45,
+   "detail": "agent configuration: - `.claude/settings.local.json` committed to git.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 51,
+   "detail": "agent configuration: contradictory instructions, and resident CLAUDE.md size.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 78,
+   "detail": "agent configuration: - [`references/memory_and_adoption.md`](references/memory_and_adoption.md) — CLAUDE.md layering, transcripts, OpenTelemetry, adoption stage",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "assets/managed-settings.example.json",
+   "line": 3,
+   "detail": "\"disableBypassPermissionsMode\": \"disable\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "assets/managed-settings.example.json",
+   "line": 5,
+   "detail": ".env file: \"Read(./.env)\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "assets/managed-settings.example.json",
+   "line": 6,
+   "detail": ".env file: \"Read(./.env.*)\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "assets/managed-settings.example.json",
+   "line": 8,
+   "detail": "SSH keys: \"Read(//**/id_rsa*)\",",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "assets/managed-settings.example.json",
+   "line": 10,
+   "detail": "SSH keys: \"Read(~/.ssh/**)\",",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "assets/managed-settings.example.json",
+   "line": 11,
+   "detail": "destructive operation: \"Bash(git push --force *)\",",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "assets/managed-settings.example.json",
+   "line": 12,
+   "detail": "privilege elevation: \"Bash(sudo *)\",",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "assets/managed-settings.example.json",
+   "line": 13,
+   "detail": "download piped to shell: \"Bash(curl * | sh)\"",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "assets/rollout_plan.md",
+   "line": 17,
+   "detail": ".env file: - [ ] Secrets denied (`.env*`, keys, cloud credentials); destructive commands on `ask` or `deny`",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "assets/rollout_plan.md",
+   "line": 18,
+   "detail": "- [ ] `disableBypassPermissionsMode: \"disable\"` in managed settings",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "assets/rollout_plan.md",
+   "line": 33,
+   "detail": "agent configuration: - [ ] One shared `CLAUDE.md` per repo, under 200 lines, scoped rules in `.claude/rules/`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp_and_plugin_governance.md",
+   "line": 14,
+   "detail": "agent configuration: | Project | `.mcp.json` at the repo root, key `mcpServers` | yes |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp_and_plugin_governance.md",
+   "line": 19,
+   "detail": "agent configuration: same-name entries are not merged. 🟢 [mcp] `.mcp.json` expands `${VAR}` and",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/mcp_and_plugin_governance.md",
+   "line": 27,
+   "detail": "agent configuration: in `.mcp.json`, including the server a teammate adds next week. A committed",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/mcp_and_plugin_governance.md",
+   "line": 41,
+   "detail": "npx runs a package from the registry: An `npx -y some-mcp-server` entry runs whatever version the registry serves",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 1,
+   "detail": "agent configuration: # CLAUDE.md layering and measuring adoption",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 12,
+   "detail": "agent configuration: 1. Managed: `/Library/Application Support/ClaudeCode/CLAUDE.md`, `/etc/claude-code/CLAUDE.md`, `C:\\Program Files\\ClaudeCode\\CLAUDE.md`",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 13,
+   "detail": "agent configuration: 2. User: `~/.claude/CLAUDE.md` (and `~/.claude/rules/`)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 14,
+   "detail": "agent configuration: 3. Every `CLAUDE.md` from the filesystem root down to the working directory,",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 15,
+   "detail": "agent configuration: concatenated root → cwd; `./CLAUDE.md` or `./.claude/CLAUDE.md` for the project",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 16,
+   "detail": "agent configuration: 4. `CLAUDE.local.md`, after `CLAUDE.md` in each folder (current, not deprecated; gitignore it)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 19,
+   "detail": "agent configuration: `CLAUDE.md` files in subdirectories load on demand when Claude works there.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 20,
+   "detail": "agent configuration: `AGENTS.md` is read only when there is no `CLAUDE.md`. 🟢 [memory]",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 35,
+   "detail": "agent configuration: every request, so a 25k-token CLAUDE.md is paid for on every turn of every",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 47,
+   "detail": "agent configuration: - Personal preferences: those go in `~/.claude/CLAUDE.md` or `CLAUDE.local.md`.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/memory_and_adoption.md",
+   "line": 96,
+   "detail": "agent configuration: 1. Claude Code docs — Memory (CLAUDE.md). https://code.claude.com/docs/en/memory",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/settings_and_permissions.md",
+   "line": 15,
+   "detail": "agent configuration: | Project local | `.claude/settings.local.json` | one person, not committed |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/settings_and_permissions.md",
+   "line": 16,
+   "detail": "agent configuration: | Shared project | `.claude/settings.json` | the repo, via code review |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/settings_and_permissions.md",
+   "line": 17,
+   "detail": "agent configuration: | User | `~/.claude/settings.json` | one person |",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "references/settings_and_permissions.md",
+   "line": 44,
+   "detail": ".env file: | `Read(./.env)` / `Read(//**/.env)` | gitignore syntax; `//` absolute, `~/` home, `/` relative to the settings file's source, `./` relative to cwd 🟢",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/settings_and_permissions.md",
+   "line": 56,
+   "detail": "`auto`, `dontAsk`, `bypassPermissions`. 🟢 [settings-reference]",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/settings_and_permissions.md",
+   "line": 57,
+   "detail": "`auto` and `bypassPermissions` are **ignored** when set in project or local",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/settings_and_permissions.md",
+   "line": 60,
+   "detail": "`permissions.disableBypassPermissionsMode` and `permissions.disableAutoMode`",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "references/settings_and_permissions.md",
+   "line": 63,
+   "detail": "`--dangerously-skip-permissions`. 🟢 [settings-reference]",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/settings_and_permissions.md",
+   "line": 92,
+   "detail": "agent configuration: Claude Code adds `.claude/settings.local.json` to the global git excludes when",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 2,
+   "detail": "agent configuration: \"\"\"Audit what Claude Code actually loads from CLAUDE.md files, layer by layer.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 5,
+   "detail": "agent configuration: at session start: managed policy, the user's ~/.claude/CLAUDE.md, every",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 6,
+   "detail": "agent configuration: CLAUDE.md from the filesystem root down to the working directory, CLAUDE.local.md,",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 23,
+   "detail": "agent configuration: L11 [INFO]    AGENTS.md present next to CLAUDE.md (Claude Code reads AGENTS.md only",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 24,
+   "detail": "agent configuration: when there is no CLAUDE.md, so the two can drift)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 55,
+   "detail": "agent configuration: \"CLAUDE.md\": \"# Project\\nRun the full test suite before every commit.\\nAlways use pnpm for installs.\\nSee @docs/style.md and @docs/missing.",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 61,
+   "detail": "agent configuration: \"packages/web/CLAUDE.md\": \"Web package uses Vite.\\n\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 122,
+   "detail": "agent configuration: (\"project\", os.path.join(repo, \"CLAUDE.md\")), (\"project\", os.path.join(repo, \".claude\", \"CLAUDE.md\")),",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 137,
+   "detail": "agent configuration: if dirpath != repo and \"CLAUDE.md\" in files:",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 138,
+   "detail": "agent configuration: p = os.path.join(dirpath, \"CLAUDE.md\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 180,
+   "detail": "agent configuration: if os.path.exists(os.path.join(repo, \"AGENTS.md\")) and os.path.exists(os.path.join(repo, \"CLAUDE.md\")):",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 181,
+   "detail": "agent configuration: findings.append((\"L11\", \"INFO\", os.path.join(repo, \"AGENTS.md\"), \"ignored while CLAUDE.md exists; import it (@AGENTS.md) or keep them in sy",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 200,
+   "detail": "agent configuration: out = [f\"CLAUDE.md layering: {r['verdict']}  (~{r['resident_tokens_estimate']} resident tokens, budget {r['budget']})\",",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 210,
+   "detail": "agent configuration: p = argparse.ArgumentParser(description=\"Resolve CLAUDE.md layers and @imports for a repo; flag broken imports, duplicates, conflicts, secr",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 212,
+   "detail": "agent configuration: p.add_argument(\"--user-md\", default=os.path.expanduser(\"~/.claude/CLAUDE.md\"), help=\"user memory file (default ~/.claude/CLAUDE.md)\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/claude_md_layering_audit.py",
+   "line": 213,
+   "detail": "agent configuration: p.add_argument(\"--managed-md\", help=\"managed CLAUDE.md, e.g. /etc/claude-code/CLAUDE.md\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/mcp_plugin_inventory.py",
+   "line": 11,
+   "detail": "agent configuration: <repo>/.mcp.json                 project-scope servers (committed)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/mcp_plugin_inventory.py",
+   "line": 12,
+   "detail": "agent configuration: <repo>/.claude/settings.json     enabledPlugins, extraKnownMarketplaces, MCP approval keys",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/mcp_plugin_inventory.py",
+   "line": 21,
+   "detail": "M5 [WARN]    project servers auto-approved by enableAllProjectMcpServers",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/mcp_plugin_inventory.py",
+   "line": 110,
+   "detail": "findings.append((\"M5\", \"WARN\", \"auto-approved by enableAllProjectMcpServers\"))",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/mcp_plugin_inventory.py",
+   "line": 170,
+   "detail": "agent configuration: p.add_argument(\"--repo\", help=\"repository root (reads .mcp.json and .claude/settings.json)\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/mcp_plugin_inventory.py",
+   "line": 181,
+   "detail": "agent configuration: report, code = build(load(os.path.join(repo, \".mcp.json\")) if repo else None,",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/settings_linter.py",
+   "line": 15,
+   "detail": ".env file: S3  [WARN]    no deny rule protecting secrets (.env, keys, credentials)",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 16,
+   "detail": "S4  [BLOCKER/WARN] defaultMode bypassPermissions or auto (BLOCKER in managed;",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 19,
+   "detail": "agent configuration: S6  [BLOCKER] .claude/settings.local.json tracked by git (personal overrides shipped)",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 21,
+   "detail": "teammate adds to .mcp.json is auto-approved)",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 21,
+   "detail": "agent configuration: teammate adds to .mcp.json is auto-approved)",
+   "hard": false
+  },
+  {
+   "rule": "R15",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 92,
+   "detail": "world-writable permissions: (r\"chmod\\s+(-R\\s+)?777\", \"world-writable permissions\"),  # noqa: SEC-AUDITOR (detection regex for chmod 777; flags it, never runs it",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/settings_linter.py",
+   "line": 100,
+   "detail": "SSH keys: SECRET_HINTS = (\".env\", \"secret\", \"credential\", \".pem\", \"id_rsa\", \".key\", \".aws\", \".ssh\")",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/settings_linter.py",
+   "line": 100,
+   "detail": ".env file: SECRET_HINTS = (\".env\", \"secret\", \"credential\", \".pem\", \"id_rsa\", \".key\", \".aws\", \".ssh\")",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 111,
+   "detail": "destructive operation: \"allow\": [\"Bash(npm run test *)\", \"Bash(git push --force *)\", \"Read(./.env)\", \"mcp__*\"],",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/settings_linter.py",
+   "line": 111,
+   "detail": ".env file: \"allow\": [\"Bash(npm run test *)\", \"Bash(git push --force *)\", \"Read(./.env)\", \"mcp__*\"],",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/settings_linter.py",
+   "line": 112,
+   "detail": ".env file: \"deny\": [\"Read(./.env)\"],",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 113,
+   "detail": "\"defaultMode\": \"bypassPermissions\",",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 175,
+   "detail": "if mode in (\"bypassPermissions\", \"auto\"):",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 190,
+   "detail": "out.append(finding(\"S7\", \"WARN\", scope, \"enableAllProjectMcpServers auto-approves any server added to .mcp.json; list enabledMcpjsonServers instead\"))",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 190,
+   "detail": "agent configuration: out.append(finding(\"S7\", \"WARN\", scope, \"enableAllProjectMcpServers auto-approves any server added to .mcp.json; list enabledMcpjsonServers",
+   "hard": false
+  },
+  {
+   "rule": "R13",
+   "check": "credential-path",
+   "file": "scripts/settings_linter.py",
+   "line": 238,
+   "detail": ".env file: findings.append(finding(\"S3\", \"WARN\", \"team\", \"no shared or managed deny rule protects secrets; add e.g. Read(./.env*), Read(//**/*.pem)\"))",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 241,
+   "detail": "if not managed or (managed.get(\"permissions\") or {}).get(\"disableBypassPermissionsMode\") != \"disable\":",
+   "hard": false
+  },
+  {
+   "rule": "R3",
+   "check": "injection-phrase",
+   "file": "scripts/settings_linter.py",
+   "line": 242,
+   "detail": "findings.append(finding(\"S9\", \"WARN\", \"managed\", \"no managed policy sets permissions.disableBypassPermissionsMode: \\\"disable\\\"\"))",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 246,
+   "detail": "agent configuration: if repo and git_tracked(repo, \".claude/settings.local.json\"):",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 247,
+   "detail": "agent configuration: findings.append(finding(\"S6\", \"BLOCKER\", \"local_project\", \".claude/settings.local.json is committed; remove it and add it to .gitignore\"))",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 267,
+   "detail": "agent configuration: p.add_argument(\"--repo\", help=\"repository root; reads .claude/settings.json and .claude/settings.local.json\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 269,
+   "detail": "agent configuration: p.add_argument(\"--user\", help=\"a representative ~/.claude/settings.json (optional)\")",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "scripts/settings_linter.py",
+   "line": 280,
+   "detail": "agent configuration: \"local_project\": load(os.path.join(repo, \".claude\", \"settings.local.json\")) if repo else None,",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "source.json",
+   "line": 4,
+   "detail": "agent configuration: \"description\": \"Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. Use whene",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5236,
+   "kind": "text"
+  },
+  {
+   "file": "assets/approved-components.example.json",
+   "bytes": 254,
+   "kind": "text"
+  },
+  {
+   "file": "assets/managed-settings.example.json",
+   "bytes": 900,
+   "kind": "text"
+  },
+  {
+   "file": "assets/rollout_plan.md",
+   "bytes": 2076,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp_and_plugin_governance.md",
+   "bytes": 4390,
+   "kind": "text"
+  },
+  {
+   "file": "references/memory_and_adoption.md",
+   "bytes": 5236,
+   "kind": "text"
+  },
+  {
+   "file": "references/settings_and_permissions.md",
+   "bytes": 6235,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/adoption_tracker.py",
+   "bytes": 12282,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/claude_md_layering_audit.py",
+   "bytes": 12370,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/mcp_plugin_inventory.py",
+   "bytes": 10609,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/settings_linter.py",
+   "bytes": 17237,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2043,
+   "kind": "text"
+  }
+ ]
+}

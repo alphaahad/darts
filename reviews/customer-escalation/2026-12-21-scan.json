@@ -1,0 +1,45 @@
+{
+ "folder": "skills/customer-escalation",
+ "content_sha256": "bf27d0616b6e2d757fd658ee36fbd2883843cb8f85c0d752de7088dae4083e63",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:7",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 943,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11607,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11615,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2098,
+   "kind": "text"
+  }
+ ]
+}

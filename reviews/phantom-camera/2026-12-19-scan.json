@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\phantom-camera",
+ "content_sha256": "a68f266b9f1930400db5811f943c4ce2579508e2f8c30355929296148d0c43b4",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:10",
+   "SKILL.md:12"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1083,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13747,
+   "kind": "text"
+  },
+  {
+   "file": "references/follow-modes.md",
+   "bytes": 3871,
+   "kind": "text"
+  }
+ ]
+}

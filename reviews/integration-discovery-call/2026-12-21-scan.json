@@ -1,0 +1,33 @@
+{
+ "folder": "skills/integration-discovery-call",
+ "content_sha256": "0737d66a7d0e4978378c2b28918821fd53c5dafa9c2616eb166a963a57335545",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7559,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1900,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "validate-album",
+  "name": "Validate Album",
+  "description": "Checks an album project's folder structure, file locations, audio and art placement, and track files (status, Suno inputs, links, instrumental flags) and prints a PASS/FAIL/WARN/SKIP report with suggested fix commands. Part of the bitwize music plugin.",
+  "categories": {
+    "primary": "design/music-audio",
+    "also": [],
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/validate-album",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "bitwize-music-studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1a9bc5445288482bb9b61d0c93e308be45f4637238bd1a5f0902934227d7d2b6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": [
+        "~/.bitwize-music/config.yaml",
+        "the configured content_root and audio_root folders"
+      ],
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/validate-album/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/validate-album/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

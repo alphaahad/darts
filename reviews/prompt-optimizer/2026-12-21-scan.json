@@ -1,0 +1,116 @@
+{
+ "folder": "skills/prompt-optimizer",
+ "content_sha256": "aa44e7e006cf35aa8ddb7afa2a44255fad4024003c37472b2dbce65068167255",
+ "files": 9,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "agents.md": [
+   "SOURCES.md:20"
+  ],
+  "ai.google.dev": [
+   "SOURCES.md:29",
+   "SOURCES.md:30",
+   "SOURCES.md:31",
+   "SOURCES.md:32"
+  ],
+  "arxiv.org": [
+   "SOURCES.md:33",
+   "SOURCES.md:34",
+   "SOURCES.md:35",
+   "SOURCES.md:36"
+  ],
+  "developers.openai.com": [
+   "SOURCES.md:21",
+   "SOURCES.md:24"
+  ],
+  "dspy.ai": [
+   "SOURCES.md:37"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "platform.claude.com": [
+   "SOURCES.md:25",
+   "SOURCES.md:26",
+   "SOURCES.md:27",
+   "SOURCES.md:28"
+  ],
+  "platform.openai.com": [
+   "SOURCES.md:22",
+   "SOURCES.md:23"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "agent configuration: | Agent rules | `AGENTS.md`, `CLAUDE.md` |",
+   "hard": false
+  },
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/core-patterns.md",
+   "line": 95,
+   "detail": "agent configuration: - Platform behavior must work when `AGENTS.md`, `CLAUDE.md`, or persona files are empty or customized.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 10975,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4735,
+   "kind": "text"
+  },
+  {
+   "file": "SOURCES.md",
+   "bytes": 11752,
+   "kind": "text"
+  },
+  {
+   "file": "SPEC.md",
+   "bytes": 5311,
+   "kind": "text"
+  },
+  {
+   "file": "references/core-patterns.md",
+   "bytes": 5664,
+   "kind": "text"
+  },
+  {
+   "file": "references/meta-optimization-loop.md",
+   "bytes": 3841,
+   "kind": "text"
+  },
+  {
+   "file": "references/model-family-notes.md",
+   "bytes": 3449,
+   "kind": "text"
+  },
+  {
+   "file": "references/transformed-examples.md",
+   "bytes": 3744,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1936,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "folder": "skills/medchem",
+ "content_sha256": "eee898674b688f22ea5852098e0b30f64317378a64d5b265ffa674669530a424",
+ "files": 7,
+ "code_files": 1,
+ "code_lines": 331,
+ "suggested_min_class": "C",
+ "domains": {
+  "doi.org": [
+   "references/rules_catalog.md:328"
+  ],
+  "dx.doi.org": [
+   "references/api_guide.md:111",
+   "references/rules_catalog.md:173"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:19",
+   "SKILL.md:341",
+   "references/api_guide.md:361"
+  ],
+  "medchem-docs.datamol.io": [
+   "SKILL.md:340",
+   "references/api_guide.md:3",
+   "references/api_guide.md:361",
+   "references/api_guide.md:362",
+   "references/api_guide.md:362"
+  ],
+  "pubmed.ncbi.nlm.nih.gov": [
+   "references/rules_catalog.md:57",
+   "references/rules_catalog.md:83",
+   "references/rules_catalog.md:331"
+  ],
+  "pypi.org": [
+   "SKILL.md:342"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 38,
+   "detail": "package install (check pinning): uv pip install \"medchem==2.1.1\" \"datamol==0.13.0\" \"rdkit==2026.3.6\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "scripts/filter_molecules.py",
+   "line": 25,
+   "detail": "package install (check pinning): print('Install dependencies: uv pip install \"medchem==2.1.1\" \"datamol==0.13.0\" \"rdkit==2026.3.6\" \"pandas==2.2.3\" \"tqdm==4.67.1\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1042,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15760,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_guide.md",
+   "bytes": 14406,
+   "kind": "text"
+  },
+  {
+   "file": "references/rules_catalog.md",
+   "bytes": 11980,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/filter_molecules.py",
+   "bytes": 14226,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2212,
+   "kind": "text"
+  }
+ ]
+}

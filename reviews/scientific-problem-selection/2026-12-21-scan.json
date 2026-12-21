@@ -1,0 +1,82 @@
+{
+ "folder": "skills/scientific-problem-selection",
+ "content_sha256": "48ce4b8db108a26aa0e217fa4503e2779a39729d15990adc73423de3bb9b0a9d",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:3",
+   "LICENSE.txt:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE.txt",
+   "bytes": 10254,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11184,
+   "kind": "text"
+  },
+  {
+   "file": "references/01-intuition-pumps.md",
+   "bytes": 12495,
+   "kind": "text"
+  },
+  {
+   "file": "references/02-risk-assessment.md",
+   "bytes": 13177,
+   "kind": "text"
+  },
+  {
+   "file": "references/03-optimization-function.md",
+   "bytes": 18167,
+   "kind": "text"
+  },
+  {
+   "file": "references/04-parameter-strategy.md",
+   "bytes": 14423,
+   "kind": "text"
+  },
+  {
+   "file": "references/05-decision-tree.md",
+   "bytes": 3295,
+   "kind": "text"
+  },
+  {
+   "file": "references/06-adversity-planning.md",
+   "bytes": 4734,
+   "kind": "text"
+  },
+  {
+   "file": "references/07-problem-inversion.md",
+   "bytes": 5671,
+   "kind": "text"
+  },
+  {
+   "file": "references/08-integration-synthesis.md",
+   "bytes": 5416,
+   "kind": "text"
+  },
+  {
+   "file": "references/09-meta-framework.md",
+   "bytes": 16539,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2207,
+   "kind": "text"
+  }
+ ]
+}

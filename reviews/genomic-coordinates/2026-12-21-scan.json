@@ -1,0 +1,139 @@
+{
+ "folder": "skills/genomic-coordinates",
+ "content_sha256": "0f12cdfeb228de7bd2cdc3385e5b3fd38fda586acaff803bfc18cf7ee05d4f7f",
+ "files": 13,
+ "code_files": 5,
+ "code_lines": 1798,
+ "suggested_min_class": "C",
+ "domains": {
+  "bedtools.readthedocs.io": [
+   "references/format-conventions.md:230",
+   "references/format-conventions.md:231",
+   "references/format-conventions.md:232"
+  ],
+  "bioconductor.org": [
+   "references/format-conventions.md:234"
+  ],
+  "crossmap.readthedocs.io": [
+   "references/reference-builds.md:158"
+  ],
+  "daler.github.io": [
+   "references/format-conventions.md:235"
+  ],
+  "genome.ucsc.edu": [
+   "references/format-conventions.md:216",
+   "references/reference-builds.md:155"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "references/format-conventions.md:219",
+   "references/reference-builds.md:157",
+   "references/transcript-coordinates.md:165"
+  ],
+  "hgdownload.soe.ucsc.edu": [
+   "references/reference-builds.md:152",
+   "references/reference-builds.md:153",
+   "references/reference-builds.md:154"
+  ],
+  "hgvs-nomenclature.org": [
+   "SKILL.md:126",
+   "references/transcript-coordinates.md:162",
+   "references/transcript-coordinates.md:163",
+   "references/variant-representation.md:181",
+   "references/variant-representation.md:182"
+  ],
+  "pyranges1.readthedocs.io": [
+   "references/format-conventions.md:236"
+  ],
+  "pysam.readthedocs.io": [
+   "references/format-conventions.md:224"
+  ],
+  "rest.ensembl.org": [
+   "references/format-conventions.md:225"
+  ],
+  "samtools.github.io": [
+   "references/format-conventions.md:221",
+   "references/format-conventions.md:222",
+   "references/format-conventions.md:223",
+   "references/variant-representation.md:179",
+   "references/variant-representation.md:180"
+  ],
+  "www.gencodegenes.org": [
+   "references/format-conventions.md:218",
+   "references/transcript-coordinates.md:164"
+  ],
+  "www.ncbi.nlm.nih.gov": [
+   "references/transcript-coordinates.md:166"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 929,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12596,
+   "kind": "text"
+  },
+  {
+   "file": "references/format-conventions.md",
+   "bytes": 12563,
+   "kind": "text"
+  },
+  {
+   "file": "references/reference-builds.md",
+   "bytes": 8152,
+   "kind": "text"
+  },
+  {
+   "file": "references/transcript-coordinates.md",
+   "bytes": 8554,
+   "kind": "text"
+  },
+  {
+   "file": "references/variant-representation.md",
+   "bytes": 8285,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/_common.py",
+   "bytes": 15097,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/audit_intervals.py",
+   "bytes": 21740,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/check_contigs.py",
+   "bytes": 17605,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/convert_coords.py",
+   "bytes": 7798,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/normalize_variant.py",
+   "bytes": 11622,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2445,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "scienceworld-object-selector",
+  "name": "ScienceWorld Object Selector",
+  "description": "Helps an AI agent in the ScienceWorld text simulator pick the right object for a task (for example a non-living thing, an electrical component or a container): survey the room, rule out destinations and furniture, then focus on the best match.",
+  "categories": {
+    "primary": "science-eng/lab",
+    "also": [
+      "engineering/ml-ai",
+      "education/students"
+    ],
+    "audience": [
+      "students",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "automate",
+      "plan"
+    ],
+    "tools": [
+      "other"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/zjunlp/skillnet",
+    "path": "experiments/src/skills/scienceworld/scienceworld-object-selector",
+    "commit": "edfbda23ac2108b59579300d050218558d20f6a6",
+    "retrieved": "2026-12-21"
+  },
+  "authors": [
+    {
+      "name": "ZJUNLP",
+      "url": "https://github.com/zjunlp",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 ZJUNLP",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3d316ec3abe328d534672e13c2a9e92942c9ba3b60de10163ff6f20930068aeb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "none"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/scienceworld-object-selector/2026-12-21-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/scienceworld-object-selector/2026-12-21-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

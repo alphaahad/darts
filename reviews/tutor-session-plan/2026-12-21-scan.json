@@ -1,0 +1,33 @@
+{
+ "folder": "skills/tutor-session-plan",
+ "content_sha256": "8ff34f34196c7a62b2ed19a0ae9856e3a72d0ca73f904be403d9af93daf58165",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6738,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1877,
+   "kind": "text"
+  }
+ ]
+}

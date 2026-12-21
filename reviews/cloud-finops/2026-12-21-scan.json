@@ -1,0 +1,78 @@
+{
+ "folder": "skills/cloud-finops",
+ "content_sha256": "1f159ecfa1d2c303b66bf1723d3d5e061242840bc12e244ff77dfb2a62312be5",
+ "files": 12,
+ "code_files": 4,
+ "code_lines": 580,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5392,
+   "kind": "text"
+  },
+  {
+   "file": "assets/finops_review_template.md",
+   "bytes": 937,
+   "kind": "text"
+  },
+  {
+   "file": "assets/focus_export.example.csv",
+   "bytes": 10860,
+   "kind": "text"
+  },
+  {
+   "file": "references/anomalies_and_unit_economics.md",
+   "bytes": 3170,
+   "kind": "text"
+  },
+  {
+   "file": "references/commitments_and_esr.md",
+   "bytes": 3213,
+   "kind": "text"
+  },
+  {
+   "file": "references/focus_and_allocation.md",
+   "bytes": 3650,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/allocation_check.py",
+   "bytes": 7502,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/commitment_check.py",
+   "bytes": 8530,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/cost_anomaly.py",
+   "bytes": 8012,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/focus_common.py",
+   "bytes": 5026,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1989,
+   "kind": "text"
+  }
+ ]
+}

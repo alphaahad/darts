@@ -1,0 +1,53 @@
+{
+ "folder": "skills/marketing-strategy-pmm",
+ "content_sha256": "f1ef14e8ac3193df7c4021ad81686daa37c33f814f9289c3a2d2f9777fea061b",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12482,
+   "kind": "text"
+  },
+  {
+   "file": "references/international-gtm.md",
+   "bytes": 10918,
+   "kind": "text"
+  },
+  {
+   "file": "references/launch-checklists.md",
+   "bytes": 9325,
+   "kind": "text"
+  },
+  {
+   "file": "references/messaging-templates.md",
+   "bytes": 11229,
+   "kind": "text"
+  },
+  {
+   "file": "references/positioning-frameworks.md",
+   "bytes": 8086,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1953,
+   "kind": "text"
+  }
+ ]
+}

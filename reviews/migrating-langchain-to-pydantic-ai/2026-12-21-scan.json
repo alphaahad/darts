@@ -1,0 +1,84 @@
+{
+ "folder": "skills/migrating-langchain-to-pydantic-ai",
+ "content_sha256": "f8ccf85f2683bfc9e8f5885e8929a52d6c2ba0f354d5e3490a225b8b097808e8",
+ "files": 10,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.langchain.com": [
+   "references/DEEP-AGENTS-MAPPING.md:180",
+   "references/DEEP-AGENTS-MAPPING.md:180",
+   "references/DEEP-AGENTS-MAPPING.md:180",
+   "references/DEEP-AGENTS-MAPPING.md:180",
+   "references/DEEP-AGENTS-MAPPING.md:180"
+  ],
+  "github.com": [
+   "references/DEEP-AGENTS-MAPPING.md:180",
+   "references/DEEP-AGENTS-MAPPING.md:180",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "pydantic.dev": [
+   "references/CONCEPT-MAPPING.md:237",
+   "references/CONCEPT-MAPPING.md:237",
+   "references/CONCEPT-MAPPING.md:237",
+   "references/CONCEPT-MAPPING.md:237",
+   "references/CONCEPT-MAPPING.md:237"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1138,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10161,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 398,
+   "kind": "text"
+  },
+  {
+   "file": "references/CONCEPT-MAPPING.md",
+   "bytes": 16819,
+   "kind": "text"
+  },
+  {
+   "file": "references/DEEP-AGENTS-MAPPING.md",
+   "bytes": 25222,
+   "kind": "text"
+  },
+  {
+   "file": "references/LOGFIRE-VERIFICATION.md",
+   "bytes": 10546,
+   "kind": "text"
+  },
+  {
+   "file": "references/SEMANTIC-GAPS.md",
+   "bytes": 22386,
+   "kind": "text"
+  },
+  {
+   "file": "references/VERIFICATION-AND-CUTOVER.md",
+   "bytes": 12775,
+   "kind": "text"
+  },
+  {
+   "file": "references/WORKAROUND-RECIPES.md",
+   "bytes": 18677,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2063,
+   "kind": "text"
+  }
+ ]
+}

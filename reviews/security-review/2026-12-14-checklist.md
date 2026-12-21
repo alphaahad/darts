@@ -5,3 +5,7 @@
 - **Risk class:** A
 - **Verdict:** ready (`awaiting-sign-off`)
 - **Summary:** Instructions-only OWASP security review guide with proper CC BY-SA 4.0 attribution; scanner hits are defensive examples.
+
+## Re-grade, 2026-12-21
+
+Re-graded under the 2026-12-21 rule (network through the agent's own tools): kept **Class A**. The matches are documentation or code examples for the user's own application, or local commands; the agent does not change remote state or use user credentials as part of the skill.

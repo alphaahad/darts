@@ -1,0 +1,135 @@
+{
+ "folder": "skills/i18n-localization",
+ "content_sha256": "bed9d0ccda57c1d30d22ee5767b9a0b7d85b859a4824bc1d313e0c3336ae4d1c",
+ "files": 12,
+ "code_files": 3,
+ "code_lines": 1557,
+ "suggested_min_class": "C",
+ "domains": {
+  "cldr.unicode.org": [
+   "references/string_routing_and_formatting.md:77"
+  ],
+  "developer.android.com": [
+   "references/layout_rtl_pseudo.md:61",
+   "references/plurals_and_messages.md:84"
+  ],
+  "developer.mozilla.org": [
+   "references/layout_rtl_pseudo.md:64",
+   "references/plurals_and_messages.md:86",
+   "references/string_routing_and_formatting.md:71"
+  ],
+  "docs.oracle.com": [
+   "references/plurals_and_messages.md:85"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "learn.microsoft.com": [
+   "references/layout_rtl_pseudo.md:62"
+  ],
+  "m2.material.io": [
+   "references/layout_rtl_pseudo.md:66"
+  ],
+  "tc39.es": [
+   "references/string_routing_and_formatting.md:72"
+  ],
+  "unicode-org.github.io": [
+   "references/plurals_and_messages.md:82"
+  ],
+  "www.gnu.org": [
+   "references/plurals_and_messages.md:87"
+  ],
+  "www.i18next.com": [
+   "references/plurals_and_messages.md:83"
+  ],
+  "www.rfc-editor.org": [
+   "references/string_routing_and_formatting.md:73",
+   "references/string_routing_and_formatting.md:74"
+  ],
+  "www.unicode.org": [
+   "references/plurals_and_messages.md:80",
+   "references/plurals_and_messages.md:81"
+  ],
+  "www.w3.org": [
+   "references/layout_rtl_pseudo.md:60",
+   "references/layout_rtl_pseudo.md:63",
+   "references/layout_rtl_pseudo.md:65",
+   "references/string_routing_and_formatting.md:75",
+   "references/string_routing_and_formatting.md:76"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/i18n-allow.example",
+   "line": 0,
+   "detail": "unrecognised file type '.example'",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 659,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5352,
+   "kind": "text"
+  },
+  {
+   "file": "assets/i18n-allow.example",
+   "bytes": 290,
+   "kind": "other"
+  },
+  {
+   "file": "assets/i18n-gate.yml",
+   "bytes": 675,
+   "kind": "text"
+  },
+  {
+   "file": "references/layout_rtl_pseudo.md",
+   "bytes": 3795,
+   "kind": "text"
+  },
+  {
+   "file": "references/plurals_and_messages.md",
+   "bytes": 5654,
+   "kind": "text"
+  },
+  {
+   "file": "references/string_routing_and_formatting.md",
+   "bytes": 4504,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/hardcoded_strings.py",
+   "bytes": 20852,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/locale_sync.py",
+   "bytes": 37845,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/pseudo_localize.py",
+   "bytes": 9737,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2006,
+   "kind": "text"
+  }
+ ]
+}

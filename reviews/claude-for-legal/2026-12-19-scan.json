@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\claude-for-legal",
+ "content_sha256": "5951887d9e963a1d70d9c05029098dc65e330e934cac5fccef39ba97e8b38e65",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:5",
+   "SKILL.md:14"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 15,
+   "detail": "npx runs a package from the registry: - **Install upstream:** `/plugin install commercial-legal@claude-for-legal` (Claude Code) or `npx skills add anthropics/cl",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11341,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3945,
+   "kind": "text"
+  }
+ ]
+}

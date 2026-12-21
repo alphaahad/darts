@@ -1,0 +1,40 @@
+{
+ "folder": "skills/connect-required-verification-information",
+ "content_sha256": "fd3025fdba4ca8bbbd5f1239251b4c5c10dd6a97e9912174723a328cc0d574ac",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.stripe.com": [
+   "SKILL.md:142",
+   "SKILL.md:143",
+   "SKILL.md:144",
+   "SKILL.md:154",
+   "SKILL.md:155"
+  ],
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 29259,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1885,
+   "kind": "text"
+  }
+ ]
+}

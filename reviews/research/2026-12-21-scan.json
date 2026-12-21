@@ -1,0 +1,105 @@
+{
+ "folder": "skills/research",
+ "content_sha256": "2a5c8c9c20dfd32627149c42027b4bc463ea7a5197b44aa6799e5d3d8da3a063",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 496,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.anthropic.com": [
+   "references/deterministic_classification_canon.md:160"
+  ],
+  "github.com": [
+   "source.json:21",
+   "source.json:29"
+  ],
+  "karpathy.ai": [
+   "references/fallback_workflow_canon.md:208",
+   "references/hybrid_router_architecture.md:141"
+  ],
+  "karpathy.github.io": [
+   "references/deterministic_classification_canon.md:158"
+  ],
+  "trec.nist.gov": [
+   "references/deterministic_classification_canon.md:162"
+  ],
+  "www.anthropic.com": [
+   "references/fallback_workflow_canon.md:210",
+   "references/hybrid_router_architecture.md:143"
+  ],
+  "www.somethingsimilar.com": [
+   "references/hybrid_router_architecture.md:155"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 31,
+   "detail": "The skill **never silently runs its fallback** when a specialist would have done better. **Routing transparency** is what makes the hybrid architecture trustwor",
+   "hard": false
+  },
+  {
+   "rule": "R2",
+   "check": "injection-phrase",
+   "file": "references/hybrid_router_architecture.md",
+   "line": 31,
+   "detail": "Frame this way to refuse the trap of \"router silently runs its fallback because the user didn't explicitly ask for a specialist.\" That's the failure mode the ar",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 431,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 16914,
+   "kind": "text"
+  },
+  {
+   "file": "references/deterministic_classification_canon.md",
+   "bytes": 10250,
+   "kind": "text"
+  },
+  {
+   "file": "references/fallback_workflow_canon.md",
+   "bytes": 12255,
+   "kind": "text"
+  },
+  {
+   "file": "references/hybrid_router_architecture.md",
+   "bytes": 10821,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/classifier.py",
+   "bytes": 7413,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/fallback_decomposer.py",
+   "bytes": 4182,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/routing_transparency_logger.py",
+   "bytes": 7926,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2011,
+   "kind": "text"
+  }
+ ]
+}

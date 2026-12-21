@@ -38,18 +38,15 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "50655e8581e0e7dc7bcad698266302b052b304b34415c2a84906df4f52c81a13",
+  "content_sha256": "355e23cb621b7cded02ca641e3e848f3598a140dfcdfa723b02be85204de7e7b",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
-      "read": [
-        "working-folder",
-        "~/.codex/skills/research/validate_json.py (validation script, when present)"
-      ],
+      "read": "working-folder",
       "write": "working-folder"
     },
     "network": [],

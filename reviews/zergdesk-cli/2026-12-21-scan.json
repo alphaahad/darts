@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\zergdesk-cli",
+ "content_sha256": "660461c90c2e67a7ef3c4260d30ad64b9b4ae9805b17a8857bfa92c87e8532d4",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "zergdesk.com": [
+   "SKILL.md:10",
+   "SKILL.md:10",
+   "SKILL.md:11",
+   "SKILL.md:13",
+   "SKILL.md:20"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 20,
+   "detail": "package install (check pinning): npm install --global https://zergdesk.com/downloads/cli/zergai-zergdesk-0.2.0.tgz",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 10569,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "folder": "skills/accountant-controller",
+ "content_sha256": "bc550e056f7bf38b52ab567d26c1b9fadd23f3fea82f5c1122a5fdca53711a64",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:16",
+   "SKILL.md:14",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 982,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1100,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 12375,
+   "kind": "text"
+  },
+  {
+   "file": "references/artifacts.md",
+   "bytes": 4544,
+   "kind": "text"
+  },
+  {
+   "file": "references/red-flags.md",
+   "bytes": 6441,
+   "kind": "text"
+  },
+  {
+   "file": "references/vocabulary.md",
+   "bytes": 7680,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2138,
+   "kind": "text"
+  }
+ ]
+}

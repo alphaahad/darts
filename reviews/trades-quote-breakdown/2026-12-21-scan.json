@@ -1,0 +1,33 @@
+{
+ "folder": "skills/trades-quote-breakdown",
+ "content_sha256": "5ff0b5ed51ab680a93f3fff83f4aefe0cf9780a9cd3152706396b1d2d8053996",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1075,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7679,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1917,
+   "kind": "text"
+  }
+ ]
+}

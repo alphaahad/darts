@@ -1,0 +1,27 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\observability-integrator",
+ "content_sha256": "aa4b94ad9dfc4a58a710af642c659da89aa6eaf90295e775bc54c5552e7cfa5f",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "SKILL.md:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 6025,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 222,
+   "kind": "text"
+  }
+ ]
+}

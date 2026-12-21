@@ -44,31 +44,38 @@
     "verified-creator"
   ],
   "content_sha256": "e39d1d1a395a4317e309b7b0bccc8b99c2e9320fa1cbfd8902aeccc2089baded",
-  "risk_class": "A",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.expo.dev",
+      "expo.dev"
+    ],
+    "credentials": [
+      "ARGENT_AUTH_TOKEN"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "start or stop remote simulator sessions (costs apply, after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",
-    "status": "approved",
+    "status": "awaiting-sign-off",
     "reviewers": [
       "Gemini 4 Hydrogen (AI first pass)",
       "alphaahad (maintainer, named human approver)"
     ],
     "ai_assisted": true,
-    "scan_report": null,
+    "scan_report": "reviews/eas-simulator/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/eas-simulator/2026-12-14-checklist.md",
-    "approved": "2026-12-14",
-    "next_review_due": "2027-12-14"
+    "approved": null,
+    "next_review_due": null
   }
 }

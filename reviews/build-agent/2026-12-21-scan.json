@@ -1,0 +1,52 @@
+{
+ "folder": "skills/build-agent",
+ "content_sha256": "26d9d862d8d273c9d90e5e017940a0de3b18ab3c5902f257336ed849c4837f45",
+ "files": 6,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6677,
+   "kind": "text"
+  },
+  {
+   "file": "reference/capture.md",
+   "bytes": 4596,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5347,
+   "kind": "text"
+  },
+  {
+   "file": "reference/skill_authoring.md",
+   "bytes": 5999,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1845,
+   "kind": "text"
+  }
+ ]
+}

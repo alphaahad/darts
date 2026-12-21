@@ -1,0 +1,72 @@
+{
+ "folder": "skills/prompt-engineer-toolkit",
+ "content_sha256": "ccbf1f74e4b7c2f82dd8265e7212f78002bb2d825abc024cd6e46f82c58eeb69",
+ "files": 9,
+ "code_files": 2,
+ "code_lines": 474,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "README.md",
+   "line": 44,
+   "detail": "agent configuration: cp -R marketing-skill/prompt-engineer-toolkit ~/.codex/skills/prompt-engineer-toolkit",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 1295,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5468,
+   "kind": "text"
+  },
+  {
+   "file": "references/evaluation-rubric.md",
+   "bytes": 4816,
+   "kind": "text"
+  },
+  {
+   "file": "references/prompt-templates.md",
+   "bytes": 6237,
+   "kind": "text"
+  },
+  {
+   "file": "references/technique-guide.md",
+   "bytes": 6044,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/prompt_tester.py",
+   "bytes": 8032,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/prompt_versioner.py",
+   "bytes": 8346,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1957,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "folder": "skills/caveman",
+ "content_sha256": "a9e198b05e64b889805b7125a143df331244dce1e3025868fbd0df719f256774",
+ "files": 9,
+ "code_files": 3,
+ "code_lines": 576,
+ "suggested_min_class": "C",
+ "domains": {
+  "docs.claude.com": [
+   "references/companion_tooling.md:61",
+   "references/compression_principles.md:110"
+  ],
+  "github.com": [
+   "SKILL.md:6",
+   "SKILL.md:15",
+   "references/companion_tooling.md:54",
+   "references/companion_tooling.md:60",
+   "references/compression_principles.md:105"
+  ],
+  "www.plainlanguage.gov": [
+   "references/compression_principles.md:107"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": "destructive operation: > DROP TABLE users;",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/when_caveman_backfires.md",
+   "line": 32,
+   "detail": "package install (check pinning): **Failure:** `npm install. npm test. npm build. deploy.`",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/when_caveman_backfires.md",
+   "line": 37,
+   "detail": "package install (check pinning): > 1. Install dependencies: `npm install`",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/when_caveman_backfires.md",
+   "line": 55,
+   "detail": "recursive delete: **Failure:** `rm -rf node_modules. Confirm.`",
+   "hard": false
+  },
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "references/when_caveman_backfires.md",
+   "line": 60,
+   "detail": "recursive delete: > About to run `rm -rf node_modules` which permanently deletes the directory.",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3357,
+   "kind": "text"
+  },
+  {
+   "file": "references/companion_tooling.md",
+   "bytes": 3594,
+   "kind": "text"
+  },
+  {
+   "file": "references/compression_principles.md",
+   "bytes": 6281,
+   "kind": "text"
+  },
+  {
+   "file": "references/when_caveman_backfires.md",
+   "bytes": 6449,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/caveman_compressor.py",
+   "bytes": 8546,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/caveman_lint.py",
+   "bytes": 6936,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/token_savings_estimator.py",
+   "bytes": 5390,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1963,
+   "kind": "text"
+  }
+ ]
+}

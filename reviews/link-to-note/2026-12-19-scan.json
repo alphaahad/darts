@@ -1,0 +1,50 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\link-to-note",
+ "content_sha256": "012a6926e3db83fe70b5bdc765edf27bcce0fd1ed19fae56f06fcbd6edece1f3",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.bilibili.com": [
+   "SKILL.md:84",
+   "SKILL.md:95",
+   "SKILL.md:107"
+  ],
+  "dashscope.aliyuncs.com": [
+   "SKILL.md:252",
+   "SKILL.md:253",
+   "SKILL.md:254"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ],
+  "www.bilibili.com": [
+   "SKILL.md:80"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R16",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 499,
+   "detail": "recursive delete: | `rm -rf` \u88ab hook \u62e6\u622a | \u5b89\u5168 | \u7528 Python `os.remove` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 20618,
+   "kind": "text"
+  }
+ ]
+}

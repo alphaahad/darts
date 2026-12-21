@@ -1,0 +1,68 @@
+{
+ "folder": "skills/capacity-planner",
+ "content_sha256": "57b954d1ca38acc6947c644165cd4333231643e7a416e3feddd46a7acdb6fde3",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1087,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11913,
+   "kind": "text"
+  },
+  {
+   "file": "assets/capacity_brief_template.md",
+   "bytes": 5139,
+   "kind": "text"
+  },
+  {
+   "file": "references/capacity_anti_patterns.md",
+   "bytes": 9269,
+   "kind": "text"
+  },
+  {
+   "file": "references/ops_workforce_planning_canon.md",
+   "bytes": 6456,
+   "kind": "text"
+  },
+  {
+   "file": "references/queueing_theory_canon.md",
+   "bytes": 6111,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/capacity_modeler.py",
+   "bytes": 16816,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/hiring_sequencer.py",
+   "bytes": 12853,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/utilization_analyzer.py",
+   "bytes": 10210,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

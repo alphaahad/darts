@@ -1,0 +1,62 @@
+{
+ "folder": "skills/hiring-screener",
+ "content_sha256": "3183c7939a6196cb4da026898af22f7562e49233d92d5f7f5c6a48d44be923ab",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:23",
+   "source.json:31"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11819,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10407,
+   "kind": "text"
+  },
+  {
+   "file": "reference/candidate_comms.md",
+   "bytes": 5038,
+   "kind": "text"
+  },
+  {
+   "file": "reference/fair_screening.md",
+   "bytes": 5617,
+   "kind": "text"
+  },
+  {
+   "file": "reference/gotchas.md",
+   "bytes": 5802,
+   "kind": "text"
+  },
+  {
+   "file": "reference/onboarding.md",
+   "bytes": 4507,
+   "kind": "text"
+  },
+  {
+   "file": "reference/rubric.md",
+   "bytes": 5535,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1859,
+   "kind": "text"
+  }
+ ]
+}

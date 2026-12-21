@@ -1,0 +1,31 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\whizard-events",
+ "content_sha256": "1bbc324609c6413a9bc3d382424afed8e0ceedb1a7ef466592438f7dbf9b33a7",
+ "files": 2,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "whizard-telemetry-apiserver.extension-whizard-telemetry.svc": [
+   "SKILL.md:161"
+  ],
+  "www.apache.org": [
+   "LICENSE:23",
+   "LICENSE:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 2004,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7085,
+   "kind": "text"
+  }
+ ]
+}

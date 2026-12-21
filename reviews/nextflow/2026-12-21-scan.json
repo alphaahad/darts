@@ -1,0 +1,159 @@
+{
+ "folder": "skills/nextflow",
+ "content_sha256": "472c1cd452ff3fb5356ccf0b7f43afa2caad40fcfdf49bc02093ae0bd5060f7d",
+ "files": 11,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "community-cr-prod.seqera.io": [
+   "references/developing.md:98"
+  ],
+  "depot.galaxyproject.org": [
+   "references/containers.md:37"
+  ],
+  "docs.seqera.io": [
+   "SKILL.md:41",
+   "SKILL.md:201",
+   "references/configuration.md:3",
+   "references/configuration.md:3",
+   "references/configuration.md:3"
+  ],
+  "get.nf-test.com": [
+   "references/testing.md:27"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:13",
+   "SKILL.md:41",
+   "SKILL.md:46",
+   "references/language.md:3"
+  ],
+  "nf-co.re": [
+   "SKILL.md:201",
+   "references/developing.md:3",
+   "references/developing.md:307",
+   "references/nf-core-tools.md:3",
+   "references/nf-core-tools.md:91"
+  ],
+  "training.nextflow.io": [
+   "SKILL.md:201"
+  ],
+  "www.htslib.org": [
+   "references/developing.md:165"
+  ],
+  "www.nf-test.com": [
+   "references/testing.md:3",
+   "references/testing.md:3",
+   "references/testing.md:19"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/configuration.md",
+   "line": 239,
+   "detail": "dynamic eval/exec: | `-stub-run` (`-stub`) | Execute stubs where defined; other task scripts and `eval()` outputs still run |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/developing.md",
+   "line": 107,
+   "detail": "dynamic eval/exec: eval('samtools --version | sed \"1!d; s/samtools //\"'),",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/developing.md",
+   "line": 138,
+   "detail": "dynamic eval/exec: Current module specifications and tools 4.1.0 templates recommend **topic channels + `eval()`**, as shown above. The command executes in the ",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/developing.md",
+   "line": 145,
+   "detail": "dynamic eval/exec: eval('samtools --version | sed \"1!d; s/samtools //\"'),",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/language.md",
+   "line": 111,
+   "detail": "dynamic eval/exec: | `eval('cmd')` | Capture the stdout of a command run in the task env (24.04+) — used for tool versions |",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/language.md",
+   "line": 139,
+   "detail": "dynamic eval/exec: - `stub:` replaces that task’s script under `-stub-run`; a task without one runs its real script. Containers, staging and `eval()` outputs ma",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 993,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 14397,
+   "kind": "text"
+  },
+  {
+   "file": "references/configuration.md",
+   "bytes": 13252,
+   "kind": "text"
+  },
+  {
+   "file": "references/containers.md",
+   "bytes": 5522,
+   "kind": "text"
+  },
+  {
+   "file": "references/developing.md",
+   "bytes": 17345,
+   "kind": "text"
+  },
+  {
+   "file": "references/language.md",
+   "bytes": 18977,
+   "kind": "text"
+  },
+  {
+   "file": "references/nf-core-tools.md",
+   "bytes": 7135,
+   "kind": "text"
+  },
+  {
+   "file": "references/running-pipelines.md",
+   "bytes": 8244,
+   "kind": "text"
+  },
+  {
+   "file": "references/testing.md",
+   "bytes": 9428,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2269,
+   "kind": "text"
+  }
+ ]
+}

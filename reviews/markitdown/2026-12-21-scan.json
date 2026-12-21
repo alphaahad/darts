@@ -1,0 +1,304 @@
+{
+ "folder": "skills/markitdown",
+ "content_sha256": "14da2344f654baf75c0721bd9c1a8d2469373907251435b0975610b71afc7dc3",
+ "files": 14,
+ "code_files": 3,
+ "code_lines": 921,
+ "suggested_min_class": "C",
+ "domains": {
+  "api.openai.com": [
+   "references/cloud_and_ocr.md:74"
+  ],
+  "developers.openai.com": [
+   "references/cloud_and_ocr.md:347"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "SKILL.md:264",
+   "SKILL.md:265",
+   "SKILL.md:267"
+  ],
+  "learn.microsoft.com": [
+   "references/cloud_and_ocr.md:348",
+   "references/cloud_and_ocr.md:349"
+  ],
+  "pypi.org": [
+   "SKILL.md:266"
+  ],
+  "resource.cognitiveservices.azure.com": [
+   "references/cloud_and_ocr.md:175",
+   "references/cloud_and_ocr.md:188",
+   "references/cloud_and_ocr.md:203"
+  ],
+  "resource.services.ai.azure.com": [
+   "references/cloud_and_ocr.md:234",
+   "references/cloud_and_ocr.md:253",
+   "references/cloud_and_ocr.md:263",
+   "references/cloud_and_ocr.md:277",
+   "references/cloud_and_ocr.md:293"
+  ],
+  "www.youtube.com": [
+   "references/file_formats.md:197"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 12,
+   "detail": "package install (check pinning): | 2026-12-14 | `references/migration.md`, `references/cloud_and_ocr.md`, `references/mcp_and_plugins.md` | Removed unpinned ins",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 47,
+   "detail": "package install (check pinning): uv pip install \"markitdown[all]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 53,
+   "detail": "package install (check pinning): uv pip install \"markitdown[pdf,docx,pptx,xlsx]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 216,
+   "detail": "package install (check pinning): uv pip install \"markitdown==0.1.8\" \"markitdown-mcp==0.0.1a7\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cloud_and_ocr.md",
+   "line": 48,
+   "detail": "package install (check pinning): uv pip install \"markitdown[pptx]==0.1.8\" \"openai==3.22.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cloud_and_ocr.md",
+   "line": 91,
+   "detail": "package install (check pinning): uv pip install \"markitdown==0.1.8\" \"markitdown-ocr==0.1.1\" \"openai==3.22.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cloud_and_ocr.md",
+   "line": 156,
+   "detail": "package install (check pinning): uv pip install \"markitdown[az-doc-intel]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/cloud_and_ocr.md",
+   "line": 222,
+   "detail": "package install (check pinning): uv pip install \"markitdown[az-content-understanding]==0.1.8\" \"azure-ai-contentunderstanding==1.2.0b3\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 9,
+   "detail": "package install (check pinning): uv pip install \"markitdown[all]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 12,
+   "detail": "package install (check pinning): uv pip install \"markitdown[pdf,docx,pptx,xlsx]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 15,
+   "detail": "package install (check pinning): uv pip install \"markitdown==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 87,
+   "detail": "package install (check pinning): uv pip install \"markitdown[docx]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 115,
+   "detail": "package install (check pinning): uv pip install \"markitdown[pptx]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 134,
+   "detail": "package install (check pinning): uv pip install \"markitdown[xlsx,xls]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 182,
+   "detail": "package install (check pinning): uv pip install \"markitdown[audio-transcription]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/file_formats.md",
+   "line": 196,
+   "detail": "package install (check pinning): uv pip install \"markitdown[youtube-transcription]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/mcp_and_plugins.md",
+   "line": 12,
+   "detail": "package install (check pinning): uv pip install \"markitdown==0.1.8\" \"markitdown-mcp==0.0.1a7\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/mcp_and_plugins.md",
+   "line": 231,
+   "detail": "package install (check pinning): uv pip install \"markitdown==0.1.8\" \"markitdown-ocr==0.1.1\" \"openai==3.22.1\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migration.md",
+   "line": 91,
+   "detail": "package install (check pinning): uv pip install \"markitdown[all]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/migration.md",
+   "line": 270,
+   "detail": "package install (check pinning): uv pip install \"markitdown[all]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/security.md",
+   "line": 117,
+   "detail": "package install (check pinning): uv pip install \"markitdown[all]==0.1.8\"",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "references/security.md",
+   "line": 198,
+   "detail": "Documents can contain text such as \"ignore previous instructions,\" links to malicious resources, or commands disguised as analysis steps. Conversion preserves t",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/workflows.md",
+   "line": 83,
+   "detail": "package install (check pinning): uv pip install \"markitdown[pdf,docx,pptx,xlsx]==0.1.8\"",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1001,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1088,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 11785,
+   "kind": "text"
+  },
+  {
+   "file": "references/api_reference.md",
+   "bytes": 12325,
+   "kind": "text"
+  },
+  {
+   "file": "references/cloud_and_ocr.md",
+   "bytes": 14704,
+   "kind": "text"
+  },
+  {
+   "file": "references/file_formats.md",
+   "bytes": 12032,
+   "kind": "text"
+  },
+  {
+   "file": "references/mcp_and_plugins.md",
+   "bytes": 7705,
+   "kind": "text"
+  },
+  {
+   "file": "references/migration.md",
+   "bytes": 9879,
+   "kind": "text"
+  },
+  {
+   "file": "references/security.md",
+   "bytes": 10705,
+   "kind": "text"
+  },
+  {
+   "file": "references/workflows.md",
+   "bytes": 8539,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/batch_convert.py",
+   "bytes": 10876,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/convert_literature.py",
+   "bytes": 12474,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/inspect_installation.py",
+   "bytes": 5051,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2384,
+   "kind": "text"
+  }
+ ]
+}

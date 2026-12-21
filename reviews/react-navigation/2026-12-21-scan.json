@@ -1,0 +1,90 @@
+{
+ "folder": "skills/react-navigation",
+ "content_sha256": "298b3565504ca7680f85c4ceb092524081992d8fc8a37f5c8fe343b71f2c8595",
+ "files": 12,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "references/safe-areas.md:88",
+   "source.json:22",
+   "source.json:30"
+  ],
+  "reactnative.dev": [
+   "references/safe-areas.md:85",
+   "references/safe-areas.md:87"
+  ],
+  "reactnavigation.org": [
+   "references/bottom-tabs.md:487",
+   "references/bottom-tabs.md:488",
+   "references/bottom-tabs.md:489",
+   "references/drawers.md:11",
+   "references/drawers.md:78"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1097,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3482,
+   "kind": "text"
+  },
+  {
+   "file": "agents/openai.yaml",
+   "bytes": 272,
+   "kind": "text"
+  },
+  {
+   "file": "references/bottom-tabs.md",
+   "bytes": 13516,
+   "kind": "text"
+  },
+  {
+   "file": "references/drawers.md",
+   "bytes": 12752,
+   "kind": "text"
+  },
+  {
+   "file": "references/form-sheet.md",
+   "bytes": 8468,
+   "kind": "text"
+  },
+  {
+   "file": "references/header.md",
+   "bytes": 7207,
+   "kind": "text"
+  },
+  {
+   "file": "references/material-top-tabs.md",
+   "bytes": 12262,
+   "kind": "text"
+  },
+  {
+   "file": "references/native-bottom-tabs.md",
+   "bytes": 9290,
+   "kind": "text"
+  },
+  {
+   "file": "references/safe-areas.md",
+   "bytes": 3953,
+   "kind": "text"
+  },
+  {
+   "file": "references/stacks.md",
+   "bytes": 12368,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1943,
+   "kind": "text"
+  }
+ ]
+}

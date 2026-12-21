@@ -7,6 +7,8 @@ allowed-tools: ["Read", "Write", "Glob", "Bash"]
 effort: medium
 ---
 
+*Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+
 # /triage-inbox — Academic Inbox + Calendar Triage
 
 Turn a noisy academic inbox into a short, decision-ready digest. Fetch recent mail and calendar context through the session's MCP servers (Gmail / Google Calendar), classify each thread into the categories an academic actually acts on, and propose **one** action per thread — always human-gated. The companion artifact is a running **referee-obligations tracker** so you never silently overcommit to reviews.
@@ -24,7 +26,7 @@ Turn a noisy academic inbox into a short, decision-ready digest. Fetch recent ma
 
 - To actually send a reply, accept an invite, or book an event — this skill stops at *proposals*. You confirm and execute.
 - To handoff a project to a co-author — that's [`/coauthor-brief`](../coauthor-brief/SKILL.md).
-- To draft the R&R response document itself — that's [`/respond-to-referees`](../respond-to-referees/SKILL.md).
+- To draft the R&R response document itself — that's `/respond-to-referees`.
 
 ## Phases
 
@@ -59,7 +61,7 @@ For each non-noise thread, propose exactly one of:
 
 - **Draft reply** — write a courteous draft *for review*. Do not send. If the Gmail MCP exposes a create-draft tool, you MAY stage a Gmail draft (which still requires the user to hit send) — otherwise inline the text in the digest.
 - **Calendar hold** — for an R&R / grant / talk deadline, propose a hold (title, date, lead-time reminder). Surface conflicts against existing events. **Propose only** — booking is the user's click.
-- **Scaffold a referee project** — for an *accepted* (or leaning-yes) referee request under the cap, offer to scaffold a referee project: a dated notes folder and notes template, outside the repository or under the gitignored `quality_reports/inbox/`. The manuscript itself is not copied in, and before it enters any Claude session the user checks the journal's or funder's reviewer rules — NIH forbids it outright ([`master_supporting_docs/README.md`](../../../master_supporting_docs/README.md) rule 5). Over the cap → recommend a polite decline draft instead, and say why ("4 reviews already open vs. cap of 3").
+- **Scaffold a referee project** — for an *accepted* (or leaning-yes) referee request under the cap, offer to scaffold a referee project: a dated notes folder and notes template, outside the repository or under the gitignored `quality_reports/inbox/`. The manuscript itself is not copied in, and before it enters any Claude session the user checks the journal's or funder's reviewer rules — NIH forbids it outright (`master_supporting_docs/README.md` rule 5). Over the cap → recommend a polite decline draft instead, and say why ("4 reviews already open vs. cap of 3").
 - **Summarize + offer a brief** — for a co-author thread, distill the asks and offer to generate a [`/coauthor-brief`](../coauthor-brief/SKILL.md).
 - **Snooze** — defer with a re-surface date; nothing else happens.
 
@@ -107,10 +109,10 @@ Plus the one-line chat summary: digest path, counts per bucket, open-reviews-vs-
 ## Cross-references
 
 - [`.claude/skills/coauthor-brief/SKILL.md`](../coauthor-brief/SKILL.md) — the handoff brief offered for co-author threads.
-- [`.claude/skills/respond-to-referees/SKILL.md`](../respond-to-referees/SKILL.md) — drafts the R&R response document once a revision deadline surfaces here.
+- `.claude/skills/respond-to-referees/SKILL.md` — drafts the R&R response document once a revision deadline surfaces here.
 - Desktop scheduled tasks — run this skill each morning on your machine (a cloud `/schedule` routine would lose the gitignored digest and tracker); the human-gated design is what makes unattended runs safe.
-- [`.claude/rules/orchestrator-protocol.md`](../../rules/orchestrator-protocol.md) — the "no daemon, user/skill-initiated, human-in-the-loop" contract this skill honors for outbound actions.
-- [`.claude/rules/confidential-data.md`](../../rules/confidential-data.md) — never copy attachment contents, restricted data, or credentials into a digest (gitignored, but still on disk).
+- `.claude/rules/orchestrator-protocol.md` — the "no daemon, user/skill-initiated, human-in-the-loop" contract this skill honors for outbound actions.
+- `.claude/rules/confidential-data.md` — never copy attachment contents, restricted data, or credentials into a digest (gitignored, but still on disk).
 
 ## What this skill does NOT do
 

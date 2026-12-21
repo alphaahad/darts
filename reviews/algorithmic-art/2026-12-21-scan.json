@@ -1,0 +1,91 @@
+{
+ "folder": "skills/algorithmic-art",
+ "content_sha256": "8c15717769d76330df4387b85402a3754d858b97749ae259d3365ea9ea394f89",
+ "files": 5,
+ "code_files": 1,
+ "code_lines": 223,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdnjs.cloudflare.com": [
+   "SKILL.md:280",
+   "templates/viewer.html:23"
+  ],
+  "fonts.googleapis.com": [
+   "templates/viewer.html:24",
+   "templates/viewer.html:26"
+  ],
+  "fonts.gstatic.com": [
+   "templates/viewer.html:25"
+  ],
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ],
+  "www.apache.org": [
+   "LICENSE.txt:4",
+   "LICENSE.txt:196"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "SKILL.md",
+   "line": 279,
+   "detail": "HTML comment addressed to the reader/agent: p5.js from CDN - always available",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/viewer.html",
+   "line": 2,
+   "detail": "HTML comment addressed to the reader/agent: THIS IS A TEMPLATE THAT SHOULD BE USED EVERY TIME AND MODIFIED.\n    WHAT TO KEEP:\n    ✓ Overall stru",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/viewer.html",
+   "line": 339,
+   "detail": "HTML comment addressed to the reader/agent: Seed Section (ALWAYS KEEP THIS)",
+   "hard": false
+  },
+  {
+   "rule": "R6",
+   "check": "hidden-markup",
+   "file": "templates/viewer.html",
+   "line": 423,
+   "detail": "HTML comment addressed to the reader/agent: Actions Section (ALWAYS KEEP THIS)",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE.txt",
+   "bytes": 11345,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 19769,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2210,
+   "kind": "text"
+  },
+  {
+   "file": "templates/generator_template.js",
+   "bytes": 7826,
+   "kind": "code"
+  },
+  {
+   "file": "templates/viewer.html",
+   "bytes": 20844,
+   "kind": "text"
+  }
+ ]
+}

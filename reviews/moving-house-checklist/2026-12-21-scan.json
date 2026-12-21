@@ -1,0 +1,40 @@
+{
+ "folder": "skills/moving-house-checklist",
+ "content_sha256": "f744686409bde1b2c4723505f58064f91b77d2576252ff3a7271e4dac1cb5369",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 867,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5624,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1917,
+   "kind": "text"
+  }
+ ]
+}

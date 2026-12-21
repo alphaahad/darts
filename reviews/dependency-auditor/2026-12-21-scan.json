@@ -1,0 +1,162 @@
+{
+ "folder": "skills/dependency-auditor",
+ "content_sha256": "46b551d446bb4c60fee6640049cbf4725144b250f438516de1f177b0245dfb8f",
+ "files": 18,
+ "code_files": 3,
+ "code_lines": 2819,
+ "suggested_min_class": "C",
+ "domains": {
+  "github.com": [
+   "assets/sample_package.json:66",
+   "assets/sample_package.json:69",
+   "assets/sample_package.json:71",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "nvd.nist.gov": [
+   "expected_outputs/sample_vulnerability_report.json:21",
+   "scripts/dep_scanner.py:87",
+   "scripts/dep_scanner.py:99",
+   "scripts/dep_scanner.py:111",
+   "scripts/dep_scanner.py:125"
+  ],
+  "rustsec.org": [
+   "scripts/dep_scanner.py:177"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R8",
+   "check": "inventory",
+   "file": "assets/sample_go.mod",
+   "line": 0,
+   "detail": "unrecognised file type '.mod'",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/dependency_management_best_practices.md",
+   "line": 308,
+   "detail": "package install (check pinning): npm install --package-lock-only",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/dependency_management_best_practices.md",
+   "line": 502,
+   "detail": "package install (check pinning): npm install -g webpack-bundle-analyzer",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/dependency_management_best_practices.md",
+   "line": 506,
+   "detail": "package install (check pinning): pip install pip-audit",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "references/vulnerability_assessment_guide.md",
+   "line": 56,
+   "detail": "dynamic eval/exec: - **Detection**: eval() usage, dynamic code generation",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 15734,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4954,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_go.mod",
+   "bytes": 2160,
+   "kind": "other"
+  },
+  {
+   "file": "assets/sample_package.json",
+   "bytes": 1990,
+   "kind": "text"
+  },
+  {
+   "file": "assets/sample_requirements.txt",
+   "bytes": 1177,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_license_report.txt",
+   "bytes": 966,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_upgrade_plan.txt",
+   "bytes": 2119,
+   "kind": "text"
+  },
+  {
+   "file": "expected_outputs/sample_vulnerability_report.json",
+   "bytes": 1778,
+   "kind": "text"
+  },
+  {
+   "file": "references/dependency_management_best_practices.md",
+   "bytes": 18831,
+   "kind": "text"
+  },
+  {
+   "file": "references/license_compatibility_matrix.md",
+   "bytes": 9097,
+   "kind": "text"
+  },
+  {
+   "file": "references/vulnerability_assessment_guide.md",
+   "bytes": 14913,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/dep_scanner.py",
+   "bytes": 32049,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/license_checker.py",
+   "bytes": 45392,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/upgrade_planner.py",
+   "bytes": 43678,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2006,
+   "kind": "text"
+  },
+  {
+   "file": "test-inventory.json",
+   "bytes": 10336,
+   "kind": "text"
+  },
+  {
+   "file": "test-project/package.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "folder": "C:\\Users\\ahadn\\AppData\\Local\\Temp\\opencode\\batch012\\downloads\\rev-idapython",
+ "content_sha256": "51ce32ec7030de7c7bea6e2e424753890ca162a9779536906cc705af70a7e25a",
+ "files": 1,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {},
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 690,
+   "detail": "package install (check pinning): pip install .",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 778,
+   "detail": "os.system: os.system(\"python3 decompile.py {} {}\".format(file, out_file))",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "SKILL.md",
+   "bytes": 19094,
+   "kind": "text"
+  }
+ ]
+}

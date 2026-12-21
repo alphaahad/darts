@@ -1,0 +1,43 @@
+{
+ "folder": "skills/intl-expansion",
+ "content_sha256": "213d44e8f7041ca18a2952b4e211bf64f29476fe6910c0c6e32aee1a68c66035",
+ "files": 5,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4513,
+   "kind": "text"
+  },
+  {
+   "file": "references/market-entry-playbook.md",
+   "bytes": 6420,
+   "kind": "text"
+  },
+  {
+   "file": "references/regional-guide.md",
+   "bytes": 6203,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1829,
+   "kind": "text"
+  }
+ ]
+}

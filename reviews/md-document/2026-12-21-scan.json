@@ -1,0 +1,93 @@
+{
+ "folder": "skills/md-document",
+ "content_sha256": "738079b3e6f339de4f87c698108ec087bd95c6fa2d4b4fe0947946404ba0c133",
+ "files": 10,
+ "code_files": 3,
+ "code_lines": 1287,
+ "suggested_min_class": "C",
+ "domains": {
+  "cdn.jsdelivr.net": [
+   "assets/md_document_template.html:24",
+   "assets/md_document_template.html:97",
+   "assets/md_document_template.html:98",
+   "references/single_file_html_discipline.md:62",
+   "scripts/html_renderer.py:374"
+  ],
+  "fonts.googleapis.com": [
+   "assets/md_document_template.html:20",
+   "assets/md_document_template.html:21",
+   "scripts/html_renderer.py:358",
+   "scripts/html_renderer.py:551"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ],
+  "stripe.com": [
+   "scripts/markdown_parser.py:341"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "references/single_file_html_discipline.md",
+   "line": 53,
+   "detail": "agent configuration: | ~470 lines (markdown-html/CLAUDE.md) | ~17 KB | ~23 KB |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1093,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 6391,
+   "kind": "text"
+  },
+  {
+   "file": "assets/md_document_template.html",
+   "bytes": 4394,
+   "kind": "text"
+  },
+  {
+   "file": "references/information_density_patterns.md",
+   "bytes": 5044,
+   "kind": "text"
+  },
+  {
+   "file": "references/single_file_html_discipline.md",
+   "bytes": 5167,
+   "kind": "text"
+  },
+  {
+   "file": "references/toc_and_nav_ux.md",
+   "bytes": 4547,
+   "kind": "text"
+  },
+  {
+   "file": "scripts/html_renderer.py",
+   "bytes": 21920,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/interactivity_injector.py",
+   "bytes": 10619,
+   "kind": "code"
+  },
+  {
+   "file": "scripts/markdown_parser.py",
+   "bytes": 12588,
+   "kind": "code"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1970,
+   "kind": "text"
+  }
+ ]
+}
