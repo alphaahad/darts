@@ -6,7 +6,13 @@ Thousands of skills and plugins for AI agents (Claude, Gemini and others) are sh
 
 Darts collects the good ones, checks them properly, and credits the people who made them.
 
-> **Status: 1,018 skills approved.** The standards, scanner, GitHub Actions sandbox harness, and static site generator are in place; 1,018 verified skills span 19 markets and 135 roles, while 3 Office skills remain held out of git pending disclosure.
+<!-- darts-facts:start -->
+> **Status: 2,569 skills approved, 319 awaiting sign-off.**
+> Approved: 2,290 Class A (instructions only), 196 Class B (local code), 83 Class C (goes online).
+> Awaiting: 122 A, 36 B, 161 C. Across 19 markets and 135 roles.
+> Class B/C queue: 197 skills, 197 sandbox reports, 48 independent second reviews.
+> See [FLOW.md](FLOW.md) for the whole journey and [DECISIONS.md](DECISIONS.md) for the dated log.
+<!-- darts-facts:end -->
 
 ---
 
@@ -39,17 +45,25 @@ skills/<skill-id>/          one folder per approved skill
   NOTICE                    only if the original has one
   CHANGES.md                only if we changed anything
   source.json               credit, capabilities and review record
-reviews/<skill-id>/         scan reports, sandbox reports, checklists
+reviews/<skill-id>/         scan reports, sandbox reports, checklists, second reviews
 reviews/rejected/           records of rejected skills, with reasons
 permissions/                public records of authors' permission
 candidates/                 skills found but not yet reviewed
 taxonomy/taxonomy.json      markets, roles and audiences (source of TAXONOMY.md)
 templates/                  blank source.json, checklist and letters
 schema/source.schema.json   the rules every source.json must follow
+api/mcp.py, api/v1.py, api/health.py   MCP server, public API v1 and health check
+cli/darts.py                single-file CLI: search, install, verify
+keys/                       public signing key and trust model
+signatures/registry.json    signed content hashes for every approved skill
+kits/<kit-id>.json          curated bundles (pages and zip downloads under /kits/)
 scripts/scan_skill.py       first-pass automated safety scan
 scripts/sandbox_run.py      Docker/strace sandbox harness for Class B/C
+scripts/sign_registry.py    signs and verifies approved skill hashes
+scripts/build_flow.py       regenerates FLOW.md from DECISIONS.md and the registry
 scripts/build_taxonomy.py   regenerates TAXONOMY.md
 scripts/build_site.py       builds the static site and skill zip bundles
+FLOW.md                     the whole journey as a generated Mermaid diagram
 ```
 
 ## Use it from code
@@ -90,3 +104,10 @@ scripts/build_site.py       builds the static site and skill zip bundles
 - [x] Claude Code plugin marketplace file ([`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) via `scripts/build_marketplace.py`)
 - [x] Code of conduct
 - [x] Independent AI second reviews while the project has one human maintainer (SAFETY.md section 7)
+- [x] MCP v3: structured search filters, `server.json` registry metadata, `/api/health` ([FLOW.md](FLOW.md))
+- [x] Public API v1 with mandatory credit fields and rate limits (https://darts.surf/developers/)
+- [x] Signed registry hashes and the single-file CLI `darts search/install/verify` ([keys/README.md](keys/README.md))
+- [x] Policy packs, per-client setup docs, kits and segment landing pages (https://darts.surf/clients/)
+- [x] Proof sheet and stats page (https://darts.surf/proof/)
+- [ ] Class B/C queue: independent second reviews and maintainer sign-off for the 197 awaiting skills
+- [ ] MCP v3 conformance on 3+ clients and end-to-end install tests on every documented client

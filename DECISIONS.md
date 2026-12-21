@@ -228,6 +228,16 @@ entries short; link to the detailed record instead of copying it.
   the 197-skill awaiting B/C queue is being run through `sandbox.yml` in batches
   by `sandbox_queue.py` (results recorded under `reviews/<id>/2026-12-21-sandbox-report.md`).
 
+## 2026-12-21 (later) - README and FLOW.md kept current by rule
+
+- **Rule: README.md and FLOW.md are generated where they can be.** The README
+  status block comes from `scripts/check_readme.py --write` and FLOW.md from
+  `scripts/build_flow.py`; CI (`checks.yml`) fails on a stale block, a broken
+  README link or a missing layout path, and CONTRIBUTING states the rule. The
+  README was rewritten on 2026-12-21 because its status line still said 1,018
+  approved skills; the layout and roadmap now list the Phase 3 pieces (API,
+  MCP v3, CLI, signing, kits, policy packs, proof and stats).
+
 ## Open items
 
 - **Class B/C sandbox queue**: 197 awaiting skills were dispatched to

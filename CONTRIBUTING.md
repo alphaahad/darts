@@ -44,3 +44,8 @@ This adds a line like `Signed-off-by: Your Name <you@example.com>` to the commit
 - Be kind and assume good faith, especially with skill authors.
 - Never contact an author on Darts's behalf more than twice, and never pressure them (see [CREDITS.md, section 7](CREDITS.md#7-asking-an-author-for-permission)).
 - Report safety problems privately (see [SECURITY.md](SECURITY.md)), not in public issues.
+- **Keep README.md and FLOW.md current in the same commit as the change.** The
+  README status block is generated (`python scripts/check_readme.py --write`) and
+  the journey diagram is generated (`python scripts/build_flow.py`). CI fails when
+  either is stale or a README link is broken, so there is no silent drift: update
+  them whenever counts, paths or decisions change.

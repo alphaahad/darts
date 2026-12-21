@@ -50,5 +50,7 @@ jobs:
         run: python3 scripts/sign_registry.py verify pdf
       - name: Flow diagram is up to date
         run: python3 scripts/build_flow.py --check
+      - name: README is up to date
+        run: python3 scripts/check_readme.py
       - name: Site builds
         run: python3 scripts/build_site.py

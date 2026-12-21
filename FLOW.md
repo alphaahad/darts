@@ -161,13 +161,17 @@ flowchart TD
   P10S5 --> P10S6
   P10S6 --> P10S7
   P10S7 --> P10S8
+  subgraph P11[2026-12-21 (later) - README and FLOW.md kept current by rule]
+    P11S0["Rule: README.md and FLOW.md are generated where they can be ..."]
+  end
+  P10S8 --> P11S0
   subgraph NOW[Current work]
     N1["Registry: 2569 approved (A 2290, B 196, C 83) and 319 awaiting sign-off (A 122, B 36, C 161)"]
     N2["Class B/C queue: sandbox reports 197/197"]
     N3["Independent second reviews: 48/197 written"]
     N4["Maintainer sign-off: pending for all 197 queued skills"]
   end
-  P10S8 --> N1
+  P11S0 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Class B/C sandbox queue"]
