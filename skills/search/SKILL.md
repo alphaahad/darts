@@ -4,9 +4,11 @@ description: Search across all connected sources in one query. Trigger with "fin
 argument-hint: "<query>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Search Command
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Search across all connected MCP sources in a single query. Decompose the user's question, run parallel searches, and synthesize results.
 

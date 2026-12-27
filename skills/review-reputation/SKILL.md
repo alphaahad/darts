@@ -17,6 +17,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Review and Reputation
 
 Know what customers are saying, answer it in the owner's voice, and notice the ones quietly walking away.
@@ -54,7 +56,7 @@ Report what the data shows, never what it implies about a number you do not have
 
 ## Step 4 — Draft a response to every review
 
-Read [the shared voice profile](../../shared/voice-profile.md). Every skill writing in the owner's name reads the same file, so a correction made once holds everywhere. Without a profile, build one from their own writing and confirm it — a public review response in a guessed voice is embarrassing in a way a draft email is not.
+Read `the shared voice profile` (upstream reference, not bundled). Every skill writing in the owner's name reads the same file, so a correction made once holds everywhere. Without a profile, build one from their own writing and confirm it — a public review response in a guessed voice is embarrassing in a way a draft email is not.
 
 Answer every review, not only the bad ones. Read `reference/response-patterns.md` for the shape of each.
 

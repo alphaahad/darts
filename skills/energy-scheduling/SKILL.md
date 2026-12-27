@@ -14,7 +14,7 @@ Hours are not interchangeable — the 9am hour and the 3pm hour hold different p
 - **The observation protocol** — the week-long, three-times-daily energy check (10 seconds each) that produces the real map
 - **The energy map** — the personal curve: peaks, troughs, shoulders, and the day-of-week effects
 - **The matching table** — the user's actual work-types assigned to their curve zones
-- **The rebuilt week** — the calendar re-shaped: blocks on peaks ([deep-work-blocking](../deep-work-blocking/SKILL.md) placement input), corridors on shoulders (context-switch-budget alignment), admin in the troughs
+- **The rebuilt week** — the calendar re-shaped: blocks on peaks (`deep-work-blocking` (upstream reference, not bundled) placement input), corridors on shoulders (context-switch-budget alignment), admin in the troughs
 
 ## Required Inputs
 
@@ -28,8 +28,8 @@ Ask for these if not provided:
 
 1. **Observe before believing:** one week, three daily checks (mid-morning, mid-afternoon, late day): energy 1–5 + one word of context — ten seconds each. The context column catches the confounds (the 2pm trough that's actually the post-lunch-meeting crash, the Thursday peak that's really deadline adrenaline) — the map wants the *baseline* curve, not the artifact of one week's chaos.
 2. **The map has four zones, personally shaped:** peak (the 2–3 genuinely sharp hours — most people get one solid peak, morning or evening by chronotype) · shoulders (functional, social, fine) · trough (the slump — universal, personally timed) · and the day-of-week layer (Monday ramp, Friday fade — real for most). Two peaks a day is rare; planning as if you have them is the fantasy the observation kills.
-3. **Match by cognitive price:** peaks → the work only you can do at full sharpness (creating, hard analysis, the decision-meeting-format-grade decisions) · shoulders → meetings and collaboration (interaction generates its own energy — it's shoulder-priced) · troughs → the mechanical backlog (expense reports, [email-triage-system](../email-triage-system/SKILL.md) windows, filing) — which *fits* the trough honestly; the slump does admin fine, and knowing that removes both the guilt and the waste.
-4. **Rebuild the calendar to the map:** the peak hours get blocked *first* ([deep-work-blocking](../deep-work-blocking/SKILL.md) takes placement from here), the meeting corridors land on shoulders (the counter-offer default aims there), the trough gets the standing admin window — and the one-week trial precedes evangelism, because the rebuild proves itself in output or it doesn't.
+3. **Match by cognitive price:** peaks → the work only you can do at full sharpness (creating, hard analysis, the decision-meeting-format-grade decisions) · shoulders → meetings and collaboration (interaction generates its own energy — it's shoulder-priced) · troughs → the mechanical backlog (expense reports, `email-triage-system` (upstream reference, not bundled) windows, filing) — which *fits* the trough honestly; the slump does admin fine, and knowing that removes both the guilt and the waste.
+4. **Rebuild the calendar to the map:** the peak hours get blocked *first* (`deep-work-blocking` (upstream reference, not bundled) takes placement from here), the meeting corridors land on shoulders (the counter-offer default aims there), the trough gets the standing admin window — and the one-week trial precedes evangelism, because the rebuild proves itself in output or it doesn't.
 5. **Defend the peak like the asset it is:** the peak hours are the scarcest resource in the week — the meeting-cost-meter can price an hour, but a *peak* hour spent on email is the expensive version of the waste. The standing question for anything landing on a peak: "does this need me sharp, or just present?" — present-only work moves to a shoulder, by default.
 
 ## Output Format

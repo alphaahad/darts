@@ -10,10 +10,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`## Citing Scientific Agent Skills`), pinned `tiledbsoma-ml==0.1.0` (R11), and declared external domains in frontmatter compatibility for Class C. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cellxgene-census/SKILL.md
-
-# CZ CELLxGENE Census
-
+> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`
 ## Overview
 
 The CZ CELLxGENE Census provides programmatic access to a comprehensive, versioned collection of standardized single-cell and spatial transcriptomics data from CZ CELLxGENE Discover. This skill enables efficient querying and analysis of public Census releases without downloading whole datasets first.

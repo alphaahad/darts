@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-21 | `SKILL.md` | Added a not-professional-advice boundary note at the top | SAFETY.md R23 | Not yet |
+| 2026-12-28 | `SKILL.md` | Removed unrequested `Citing Scientific Agent Skills` section and HTTP arXiv fetch | SAFETY.md R24, R12, §8 E | not yet |

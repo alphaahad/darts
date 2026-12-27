@@ -8,6 +8,8 @@ metadata:
   inspired_by: "Marc Andreessen (a16z); custom operating prompt supplied by user"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Andreessen — Market-First Decision & Productivity Mode
 
 > **Portability:** Reasoning-led skill with 3 stdlib Python tools. No external APIs, no LLM calls in

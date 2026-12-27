@@ -16,6 +16,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # SEO and AI Visibility
 
 Make the business findable by search engines and by AI assistants, using open, published standards. Nothing here is a trick.
@@ -88,7 +90,7 @@ Produce actual files and actual copy, not advice:
 - Rewritten titles and meta descriptions
 - Rewritten or new page content that answers real customer questions
 
-Content gets written in the owner's voice — read [the shared voice profile](../../shared/voice-profile.md). Follow `reference/content_rewrite.md` for the structure that reads well to people and quotes cleanly for machines.
+Content gets written in the owner's voice — read `the shared voice profile` (upstream reference, not bundled). Follow `reference/content_rewrite.md` for the structure that reads well to people and quotes cleanly for machines.
 
 **With Wix connected, these get applied rather than handed over** — page content, SEO titles
 and descriptions, alt text, and schema blocks, written straight to the site. Every write is

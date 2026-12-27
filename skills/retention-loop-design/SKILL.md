@@ -37,7 +37,7 @@ Ask for these only if they aren't already provided:
 
 **4. Natural frequency match** — align the loop's cadence to how often the job actually recurs; don't manufacture engagement the product doesn't warrant.
 
-**5. Re-engagement** — triggered winback for users sliding toward churn (behavioural signal → message → return path); pair with [`lifecycle-crm-plan`](../lifecycle-crm-plan/SKILL.md).
+**5. Re-engagement** — triggered winback for users sliding toward churn (behavioural signal → message → return path); pair with ``lifecycle-crm-plan`` (upstream reference, not bundled).
 
 **6. Metrics** — the retention metric and cohort view to watch, plus the leading indicator (habit-milestone rate) that predicts it.
 

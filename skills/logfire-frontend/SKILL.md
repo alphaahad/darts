@@ -3,6 +3,8 @@ name: logfire-frontend
 description: Set up and troubleshoot Pydantic Logfire frontend observability and session replays in JavaScript/TypeScript browser applications. Use for browser errors, RUM, Web Vitals, replay recording, privacy controls, or reducing browser telemetry volume. Supports browser entrypoints, React/Vite, and the client side of Next.js; use logfire-instrumentation for server-side telemetry.
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Set Up Frontend Observability and Session Replays
 
 The application uses `@pydantic/logfire-browser` and, when replay is requested,
@@ -70,4 +72,4 @@ link. If account reads or browser playback are unavailable, mark those parts
 unverified and state what evidence is missing.
 
 For server-side Node.js or Next.js setup, use
-[application instrumentation](../logfire-instrumentation/SKILL.md).
+`application instrumentation` (upstream reference, not bundled).

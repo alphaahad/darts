@@ -3,6 +3,8 @@ name: "onboard"
 description: "Use for /cs-onboard, or when the virtual C-suite lacks company context. Interviews the founder and writes .c-level-agents/company-context.md."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /cs-onboard — Founder Interview
 
 **Command:** `/cs-onboard`
@@ -111,7 +113,7 @@ The intake summary captured by the 12 questions:
 
 By default, `.c-level-agents/company-context.md` is local to the founder's machine. To make it persistent across machines / shareable:
 
-- **Markdown vault (recommended):** see [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
+- **Markdown vault (recommended):** see ``../../references/llm-wiki-bridge.md`` (upstream reference, not bundled)
 - **Encrypted dotfile sync:** age + git
 - **Shared team:** keep in a private repo, symlink from `.c-level-agents/`
 
@@ -119,7 +121,7 @@ By default, `.c-level-agents/company-context.md` is local to the founder's machi
 
 - Skill: [`cs-onboard`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cs-onboard/SKILL.md) — the underlying interview protocol
 - Skill: [`context-engine`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/context-engine/SKILL.md) — reads this file
-- Reference: [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
+- Reference: ``../../references/llm-wiki-bridge.md`` (upstream reference, not bundled)
 
 ---
 

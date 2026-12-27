@@ -3,6 +3,8 @@ name: "risk-management-specialist"
 description: "Use for ISO 14971 medical device risk management: hazard analysis, FMEA, fault trees, risk controls, benefit-risk or residual risk. Runs fmea_analyzer.py and risk_matrix_calculator.py."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Risk Management Specialist
 
 > **Disclaimer:** Outputs from this skill are decision support for ISO 14971 risk management only and must be reviewed and approved by qualified risk management and regulatory personnel.
@@ -453,7 +455,7 @@ What is the risk level?
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS integration |
-| [capa-officer](../capa-officer/) | Risk-based CAPA |
-| [regulatory-affairs-head](../regulatory-affairs-head/) | Regulatory submissions |
-| [quality-documentation-manager](../quality-documentation-manager/) | Risk file management |
+| `quality-manager-qms-iso13485` (upstream reference, not bundled) | QMS integration |
+| `capa-officer` (upstream reference, not bundled) | Risk-based CAPA |
+| `regulatory-affairs-head` (upstream reference, not bundled) | Regulatory submissions |
+| `quality-documentation-manager` (upstream reference, not bundled) | Risk file management |

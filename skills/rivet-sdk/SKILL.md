@@ -87,7 +87,7 @@ See [scenarios/high-level-scenarios.md](scenarios/high-level-scenarios.md) for d
 
 ## Chaining
 
-- OAuth architecture and grant selection: [../oauth/SKILL.md](../oauth/SKILL.md)
+- OAuth architecture and grant selection: `../oauth/SKILL.md` (upstream reference, not bundled)
 - API endpoint semantics and request payload details: ../rest-api/SKILL.md
 - Team Chat app cards, command and bot UX: ../team-chat/SKILL.md
 - Video SDK API-specific behavior and BYOS context: ../video-sdk/SKILL.md

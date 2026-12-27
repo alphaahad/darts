@@ -3,6 +3,8 @@ name: "cro-review"
 description: "Challenge a forecast, win-rate drop or sales hires. Use whenever asked or /c-level-agents:cro-review."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:cro-review — CRO Forcing Questions
 
 **Command:** `/c-level-agents:cro-review <plan>`
@@ -101,7 +103,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cro-advisor/scripts/churn_an
 
 ## Related
 
-- Agent: [`cs-cro-advisor`](../../agents/cs-cro-advisor.md)
+- Agent: ``cs-cro-advisor`` (upstream reference, not bundled)
 - Skill: [`cro-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cro-advisor/SKILL.md)
 - Execution: `../../../business-growth/`
 

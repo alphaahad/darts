@@ -19,7 +19,7 @@ Ending a vendor relationship is a transaction wearing a relationship's clothes �
 ## Required Inputs
 
 Ask for these if not provided:
-- **The contract's exit terms** — notice period, renewal date, termination-for-convenience clause; an email sent after the auto-renew deadline is a year-long postscript (route the document through [tos-decoder](../tos-decoder/SKILL.md)-style reading if unclear)
+- **The contract's exit terms** — notice period, renewal date, termination-for-convenience clause; an email sent after the auto-renew deadline is a year-long postscript (route the document through `tos-decoder` (upstream reference, not bundled)-style reading if unclear)
 - **The real reason and the stated reason** — price, fit, quality, politics; the email states a true-but-spare version, and the skill helps pick it
 - **What you need back** — data, files, configurations, domain/account ownerships — named per item, with formats
 - **The retention answer** — if they counter at 40% off, does the answer change? Decided before the email, not during the call

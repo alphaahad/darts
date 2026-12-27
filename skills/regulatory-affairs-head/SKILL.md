@@ -17,6 +17,8 @@ metadata:
     - notified body
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Head of Regulatory Affairs
 
 > **Disclaimer:** Outputs from this skill are decision support only and do not constitute regulatory or legal advice. All regulatory strategies and submissions must be reviewed by qualified regulatory and legal professionals.
@@ -480,7 +482,7 @@ Submission Status Report — 2024-11-01
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [mdr-745-specialist](../mdr-745-specialist/) | Detailed EU MDR technical requirements |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | FDA submission deep expertise |
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS for regulatory compliance |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 risk management |
+| `mdr-745-specialist` (upstream reference, not bundled) | Detailed EU MDR technical requirements |
+| `fda-consultant-specialist` (upstream reference, not bundled) | FDA submission deep expertise |
+| `quality-manager-qms-iso13485` (upstream reference, not bundled) | QMS for regulatory compliance |
+| `risk-management-specialist` (upstream reference, not bundled) | ISO 14971 risk management |

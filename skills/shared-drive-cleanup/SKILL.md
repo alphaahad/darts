@@ -30,7 +30,7 @@ Ask for these if not provided:
 2. **Audit top-down, verdict at folder level:** last-modified > 12 months + no named owner → archive candidate, whole. Duplicated concepts (three Marketings) → one survivor, others merged-then-archived. File-by-file review is how cleanups die; folders are the unit.
 3. **Archive, never delete — and say so loudly:** everything doubtful moves to `_archive/[year]/[original-name]` — visible, searchable, restorable. The announcement leads with this rule because fear is the blocker: "nothing is being deleted; everything is one search away" converts objectors into shruggers. (Actual deletion happens years later, per the document-retention-map, by the steward, quietly.)
 4. **Ex-employee folders get a protocol, not a taboo:** steward + the person's former manager skim for the live material (extract to owned homes), then the folder archives whole. The taboo version — untouchable ghost folders — is how drives become graveyards.
-5. **Regrowth prevention is norms plus cadence:** the surviving structure gets placement rules ([folder-structure-designer](../folder-structure-designer/SKILL.md)), the naming line (filename-convention), and a quarterly 30-minute steward review. A cleanup without the cadence is a before photo.
+5. **Regrowth prevention is norms plus cadence:** the surviving structure gets placement rules (`folder-structure-designer` (upstream reference, not bundled)), the naming line (filename-convention), and a quarterly 30-minute steward review. A cleanup without the cadence is a before photo.
 
 ## Output Format
 

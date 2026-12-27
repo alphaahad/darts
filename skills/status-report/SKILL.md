@@ -4,9 +4,11 @@ description: Generate a status report with KPIs, risks, and action items. Use wh
 argument-hint: "[weekly | monthly | quarterly] [project or team]"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /status-report
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Generate a polished status report for leadership or stakeholders. See the **risk-assessment** skill for risk matrix frameworks and severity definitions.
 

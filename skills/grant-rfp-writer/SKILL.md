@@ -16,6 +16,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Grant and RFP Writer
 
 Find the opportunities worth pursuing, kill the ones that are not, and draft the rest from what the organization has actually done.
@@ -93,7 +95,7 @@ Draft from the past submissions and the organization's actual program data. Meth
 
 When a number or a reference is missing, leave a clearly marked gap with the exact question the owner needs to answer. A gap the owner fills in five minutes beats an invented figure that survives into three future proposals because it was already written down.
 
-Cover letters and any correspondence to the funder read [the shared voice profile](../../shared/voice-profile.md) so they sound like the organization.
+Cover letters and any correspondence to the funder read `the shared voice profile` (upstream reference, not bundled) so they sound like the organization.
 
 ## Step 6 — Review and submit, with approval
 

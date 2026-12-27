@@ -3,6 +3,8 @@ name: gateway-workers
 description: Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation.
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Gateway Workers
 
 Read the current [Forward guide](https://developers.cloudflare.com/cloudflare-one/traffic-controls/integrate-workers/forward-traffic/index.md) before implementing a Worker. It defines how Gateway invokes Workers on permitted HTTP traffic. Retrieve the relevant page below rather than copying setup, API payloads, or limits into the project from memory.
@@ -33,9 +35,9 @@ Check the [response and streaming rules](https://developers.cloudflare.com/cloud
 
 ## Related skills
 
-- [cloudflare-one](../cloudflare-one/SKILL.md): Gateway policy design, traffic paths, identity, TLS, and rollout.
-- [workers-best-practices](../workers-best-practices/SKILL.md): streaming, bindings, generated environment types, background work, observability, and runtime tests.
-- [CLI selection](../cloudflare/SKILL.md#choose-the-cli): choose the existing `cf-cli` or `wrangler` skill for project setup and deployment.
+- `cloudflare-one` (upstream reference, not bundled): Gateway policy design, traffic paths, identity, TLS, and rollout.
+- `workers-best-practices` (upstream reference, not bundled): streaming, bindings, generated environment types, background work, observability, and runtime tests.
+- `CLI selection` (upstream reference, not bundled): choose the existing `cf-cli` or `wrangler` skill for project setup and deployment.
 
 ## Skill feedback
 

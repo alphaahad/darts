@@ -25,5 +25,5 @@ python3 scripts/primitives_validator.py --sheet ./my-agent/build-sheet.json
 | `primitives_validator.py` | validate vs CMA limits (PASS/WARN/FAIL, exit 1 on FAIL) |
 
 The build-sheet schema and a worked example live in
-[`../../assets/`](../../assets/); the intake-slot mapping is documented in
-[`../../references/interview-to-config.md`](../../references/interview-to-config.md).
+``../../assets/`` (upstream reference, not bundled); the intake-slot mapping is documented in
+``../../references/interview-to-config.md`` (upstream reference, not bundled).

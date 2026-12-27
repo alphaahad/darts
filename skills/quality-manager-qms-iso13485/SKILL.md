@@ -17,6 +17,8 @@ metadata:
     - quality records
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Quality Manager - QMS ISO 13485 Specialist
 
 ISO 13485:2016 Quality Management System implementation, maintenance, and certification support for medical device organizations.
@@ -433,8 +435,8 @@ Nonconforming Product Identified
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qmr](../quality-manager-qmr/) | Management review, quality policy |
-| [capa-officer](../capa-officer/) | CAPA system management |
-| [qms-audit-expert](../qms-audit-expert/) | Advanced audit techniques |
-| [quality-documentation-manager](../quality-documentation-manager/) | DHF, DMR, DHR management |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 integration |
+| `quality-manager-qmr` (upstream reference, not bundled) | Management review, quality policy |
+| `capa-officer` (upstream reference, not bundled) | CAPA system management |
+| `qms-audit-expert` (upstream reference, not bundled) | Advanced audit techniques |
+| `quality-documentation-manager` (upstream reference, not bundled) | DHF, DMR, DHR management |
+| `risk-management-specialist` (upstream reference, not bundled) | ISO 14971 integration |

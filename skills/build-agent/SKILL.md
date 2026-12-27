@@ -15,6 +15,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Build Agent
 
 Turn something the owner does every week into something they ask for by name.

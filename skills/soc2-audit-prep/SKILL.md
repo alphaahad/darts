@@ -146,7 +146,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py soc2_scope.json
 
 ## Related
 
-- Agent: [`cs-soc2-auditor`](../../agents/cs-soc2-auditor.md)
+- Agent: ``cs-soc2-auditor`` (upstream reference, not bundled)
 - Skill: [`soc2-compliance`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/SKILL.md)
 - Playbook: [soc2_audit_playbook.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/references/soc2_audit_playbook.md)
 - Adjacent: `../iso27001-audit-prep/`, `../gdpr-audit-prep/`, `../compliance-readiness/`

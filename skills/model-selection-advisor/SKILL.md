@@ -49,7 +49,7 @@ hard cases (length, ambiguity, a validator/judge failing), and escalate those to
 beats picking one model for everything on both cost and quality.
 
 **5. Validation** — how to confirm the choice: a small eval set scored per tier (pair with
-[`eval-rubric-designer`](../eval-rubric-designer/SKILL.md) and [`ai-eval-plan`](../ai-eval-plan/SKILL.md)),
+``eval-rubric-designer`` (upstream reference, not bundled) and ``ai-eval-plan`` (upstream reference, not bundled)),
 and a cost/latency estimate at real volume (pair with `llm-cost-latency-budget`).
 
 ## Quality Checks

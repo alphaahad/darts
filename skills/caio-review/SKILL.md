@@ -3,6 +3,8 @@ name: "caio-review"
 description: "Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no eval set, API vs fine-tune vs self-host, EU AI Act class)."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:caio-review — CAIO Forcing Questions
 
 **Command:** `/c-level-agents:caio-review <plan>`
@@ -131,7 +133,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-ai-officer-advisor/scr
 
 ## Related
 
-- Agent: [`cs-caio-advisor`](../../agents/cs-caio-advisor.md)
+- Agent: ``cs-caio-advisor`` (upstream reference, not bundled)
 - Skill: [`chief-ai-officer-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-ai-officer-advisor/SKILL.md)
 - Adjacent: `${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/` (training data rights, data strategy)
 

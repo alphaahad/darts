@@ -12,7 +12,7 @@ A go/no-go meeting is a decision pretending to be a discussion. This skill makes
 
 ## Where this sits
 
-After [`product-launch-checklist`](../product-launch-checklist/SKILL.md) and `launch-readiness` have produced the evidence. Those skills gather; this one decides.
+After ``product-launch-checklist`` (upstream reference, not bundled) and `launch-readiness` have produced the evidence. Those skills gather; this one decides.
 
 ## What This Skill Produces
 

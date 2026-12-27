@@ -16,5 +16,5 @@ python3 scripts/upgrade_suggester.py --sheet ./my-agent/build-sheet.json --top 2
 | Tool | Purpose |
 |---|---|
 | `primitives_inventory.py` | table of everything owned (agent/env/session/memory/outcome/deployment) |
-| `overview_page.py` | regenerate self-contained `agent-overview.html` (template in [`../../assets/`](../../assets/)) |
+| `overview_page.py` | regenerate self-contained `agent-overview.html` (template in ``../../assets/`` (upstream reference, not bundled)) |
 | `upgrade_suggester.py` | rank next moves from deferrals + standing hardening steps |

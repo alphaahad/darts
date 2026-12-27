@@ -3,6 +3,8 @@ name: "gdpr-audit-prep"
 description: "Use for /compliance-os:gdpr-audit-prep, or before a GDPR review, post-breach audit or DPA investigation."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 > **Disclaimer:** This skill provides GDPR audit-preparation guidance only and does not constitute legal advice. Consult qualified legal counsel or a Data Protection Officer for formal compliance decisions.
 
 # /compliance-os:gdpr-audit-prep — GDPR DPO Forcing Questions
@@ -157,7 +159,7 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 
 ## Related
 
-- Agent: [`cs-dpo-gdpr`](../../agents/cs-dpo-gdpr.md)
+- Agent: ``cs-dpo-gdpr`` (upstream reference, not bundled)
 - Skill: [`gdpr-dsgvo-expert`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/gdpr-dsgvo-expert/SKILL.md)
 - Playbook: [gdpr_audit_playbook.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/gdpr-dsgvo-expert/references/gdpr_audit_playbook.md)
 - Adjacent: `../iso27001-audit-prep/`, `../ai-act-readiness/`, `../soc2-audit-prep/`, `../compliance-readiness/`

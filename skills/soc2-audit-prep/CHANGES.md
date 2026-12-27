@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Added an R23 disclaimer (SOC 2 audit-prep guidance, not legal or audit/attestation advice); added `LICENSE` from upstream | SAFETY.md R23 regulated-market framing; licence file required by CREDITS.md | Not yet |
+| 2026-12-28 | `SKILL.md` | Converted dangling out-of-folder relative markdown links to plain text | SAFETY.md R9 | not yet |

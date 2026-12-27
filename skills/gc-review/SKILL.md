@@ -3,6 +3,8 @@ name: "gc-review"
 description: "Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA, IP assignment or regulatory exposure before signing."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:gc-review — General Counsel Forcing Questions
 
 **Command:** `/c-level-agents:gc-review <plan>`
@@ -123,7 +125,7 @@ The `cs-general-counsel-advisor` agent orchestrates both tools plus 3 references
 ## Related
 
 - Skill: [`general-counsel-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md) — full skill with Python tools + references
-- Agent: [`cs-general-counsel-advisor`](../../agents/cs-general-counsel-advisor.md)
+- Agent: ``cs-general-counsel-advisor`` (upstream reference, not bundled)
 - Compliance execution: `../../../ra-qm-team/`
 - Adjacent: `${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ma-playbook/`
 

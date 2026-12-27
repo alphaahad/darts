@@ -4,9 +4,11 @@ description: Update, create, or reprioritize your product roadmap. Use when addi
 argument-hint: "<update description>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Roadmap Update
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Update, create, or reprioritize a product roadmap.
 

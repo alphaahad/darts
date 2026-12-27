@@ -22,7 +22,7 @@ Ask for these if not provided:
 - **The frictions, honestly** — the recurring clashes ("half the team answers at 10pm and expects the same," "decisions reopen weekly," "meetings start five minutes late, always") — agreements are friction-shaped or they're decoration
 - **The team's shape** — size, time zones, remote/hybrid, the seniority spread; norms about availability and meetings are geometry-dependent
 - **What's already tacit-and-working** — the good invisible rules worth writing down before someone violates them innocently
-- **The authority reality** — is the lead imposing this or the team building it? (Built beats imposed by miles; the skill's process assumes a session, and the [workshop-designer](../workshop-designer/SKILL.md) silent-first mechanics run it)
+- **The authority reality** — is the lead imposing this or the team building it? (Built beats imposed by miles; the skill's process assumes a session, and the `workshop-designer` (upstream reference, not bundled) silent-first mechanics run it)
 
 ## Framework: The Agreement Rules
 
@@ -30,7 +30,7 @@ Ask for these if not provided:
 2. **Phrase as observable behavior:** "we respond to non-urgent asks within one working day; urgent is marked 🔴 and means today" is checkable; "we respect each other's time" is unfalsifiable. The test: could a newcomer tell whether the team kept the agreement this week?
 3. **Small set, ranked frictions:** 6–10 agreements maximum — the set covers the *top* frictions, and the rest stay unlegislated on purpose. Twenty agreements is a policy manual nobody consults; the small set gets memorized by osmosis.
 4. **The disagreement protocol is the keystone:** every set includes how conflict runs — "disagree openly in the room/thread, not after it · escalate to [lead] when stuck after one real attempt · once decided, commit outwardly" (decision-meeting-format dissent rules, socialized). Teams with this one agreement survive the failure of the others.
-5. **Living or dead:** the set lives where work happens (pinned, in the handbook page), newcomers get walked through it in week one (it's the [onboarding-buddy-plan](../onboarding-buddy-plan/SKILL.md)'s best artifact), and the quarterly revisit asks two questions — which agreement did we break most (fix it or change it), and which friction is new (draft for it). An agreement violated freely for a quarter must be amended or re-committed; enforced-nowhere sets teach that all norms are theater.
+5. **Living or dead:** the set lives where work happens (pinned, in the handbook page), newcomers get walked through it in week one (it's the `onboarding-buddy-plan` (upstream reference, not bundled)'s best artifact), and the quarterly revisit asks two questions — which agreement did we break most (fix it or change it), and which friction is new (draft for it). An agreement violated freely for a quarter must be amended or re-committed; enforced-nowhere sets teach that all norms are theater.
 
 ## Output Format
 

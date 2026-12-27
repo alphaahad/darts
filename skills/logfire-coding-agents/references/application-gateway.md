@@ -29,5 +29,5 @@ mechanism without displaying it. A failure after creation may still have
 created the key; do not automatically retry or mint another.
 
 Creating a key does not activate provider billing or configure a model route.
-Continue with the [application Gateway skill](../../logfire-gateway/SKILL.md)
+Continue with the `application Gateway skill` (upstream reference, not bundled)
 for client integration, secret storage, and request verification.

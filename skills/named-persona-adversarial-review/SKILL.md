@@ -3,6 +3,8 @@ name: "named-persona-adversarial-review"
 description: "Use when a PR has architectural or UX impact, or automated review feels generic, and you want it reviewed through named engineers' documented views (Torvalds, Thompson, Carmack, Beck, Jobs, Cagan). Cites the source for each persona's critique."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Named-Persona Adversarial Review
 
 > **TL;DR:** Abstract roles find abstract problems. Named engineers with *documented, sourced* philosophies find problems you would actually fix — as long as you cite the real principle and never invent the quote.
@@ -151,8 +153,8 @@ Inherits all from `adversarial-reviewer`. Plus:
 
 ## Cross-References
 
-- **Extends:** [`engineering-team/adversarial-reviewer`](../adversarial-reviewer/SKILL.md) — abstract-role adversarial review (simpler, faster, no grounding needed)
-- **Related:** [`engineering-team/code-reviewer`](../code-reviewer/SKILL.md), [`engineering-team/senior-security`](../senior-security/SKILL.md)
+- **Extends:** ``engineering-team/adversarial-reviewer`` (upstream reference, not bundled) — abstract-role adversarial review (simpler, faster, no grounding needed)
+- **Related:** ``engineering-team/code-reviewer`` (upstream reference, not bundled), ``engineering-team/senior-security`` (upstream reference, not bundled)
 - **Sibling discipline:** the `andreessen` plugin — the confidence-level / never-fabricate-a-citation pattern this skill adopts
 - **Sources & confidence per persona:** [`references/persona_principles.md`](references/persona_principles.md)
 - **Theory:** Edward de Bono, *Six Thinking Hats* (1985); Daniel Kahneman, *Thinking, Fast and Slow* (2011) — System-2 forcing via role switching

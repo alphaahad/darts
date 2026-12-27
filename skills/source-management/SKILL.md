@@ -4,9 +4,11 @@ description: Manages connected MCP sources for enterprise search. Detects availa
 user-invocable: false
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Source Management
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Knows what sources are available, helps connect new ones, and manages how sources are queried.
 

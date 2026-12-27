@@ -18,6 +18,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Hiring Screener
 
 Turn an inbox full of applications into a short list the owner can act on today, scored fairly and defensibly.
@@ -70,7 +72,7 @@ Show the owner the top candidates with the evidence attached, and one line on an
 
 Everyone who applied hears back. That is the standard, and for an SMB it is also reputation management in a town where word travels.
 
-Three message types, all drafted in the owner's voice per [the shared voice profile](../../shared/voice-profile.md). If that file holds no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with; if they decline, draft plainly and say the replies are un-voiced rather than inventing a personality:
+Three message types, all drafted in the owner's voice per `the shared voice profile` (upstream reference, not bundled). If that file holds no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with; if they decline, draft plainly and say the replies are un-voiced rather than inventing a personality:
 
 - **Invite to interview** — with the times offered
 - **Hold** — honest that they are under consideration, with a date they will hear

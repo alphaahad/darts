@@ -44,7 +44,7 @@ Ask for these only if they aren't already provided (else infer and label):
 | Communities / events | … | med | … |
 | Job posts / inbound | … | low | only part of the mix |
 
-**4. Outreach approach** — the message angle and cadence (pairs with [`recruiter-outreach`](../recruiter-outreach/SKILL.md) and [`boolean-search-builder`](../boolean-search-builder/SKILL.md)).
+**4. Outreach approach** — the message angle and cadence (pairs with ``recruiter-outreach`` (upstream reference, not bundled) and ``boolean-search-builder`` (upstream reference, not bundled)).
 
 **5. Pipeline target & funnel** — how many to source to make the hire: a funnel with **ratios + a worked example** (e.g. sourced → replied → screened → onsite → offer → hire), so weekly activity is sized to the goal.
 

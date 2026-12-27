@@ -9,6 +9,8 @@ metadata:
   inspired_by: "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Handoff
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS — not the current workspace.

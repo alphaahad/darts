@@ -10,7 +10,7 @@ description: "Write a single clear, honest public statement about an incident. U
 A public statement is judged in seconds: does it acknowledge the problem, take responsibility, and tell people
 what to do? This skill writes that statement — honest, human, and specific — avoiding both the legalese that
 reads as evasion and the over-promising that creates the next problem. (Need the whole coordinated response,
-not just the statement? Use [`pr-crisis-response`](../pr-crisis-response/SKILL.md).)
+not just the statement? Use ``pr-crisis-response`` (upstream reference, not bundled).)
 
 ## Working from a brief
 

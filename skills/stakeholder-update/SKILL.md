@@ -4,9 +4,11 @@ description: Generate a stakeholder update tailored to audience and cadence. Use
 argument-hint: "<update type and audience>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Stakeholder Update
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Generate a stakeholder update tailored to the audience and cadence.
 

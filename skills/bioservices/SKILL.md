@@ -15,10 +15,7 @@ metadata:
       description: Contact email for the EMBL-EBI hosted NCBI BLAST service.
 ---
 
-> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`## Citing Scientific Agent Skills`) and declared UniProt, KEGG, EBI, STRING, UniChem, and ChEMBL external network domains in frontmatter compatibility for Class C. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/bioservices/SKILL.md
-
-# BioServices
-
+> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`
 ## When to use
 
 Use BioServices when combining protein annotation, gene/pathway membership,

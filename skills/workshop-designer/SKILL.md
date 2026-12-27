@@ -19,7 +19,7 @@ Workshops fail pleasantly: good discussion, full whiteboards, warm feelings — 
 ## Required Inputs
 
 Ask for these if not provided:
-- **The artifact** — pushed to concrete: "alignment on strategy" becomes "a one-page strategy statement the leads will sign" ([outline-before-prose](../outline-before-prose/SKILL.md) claim-discipline applies to workshop goals too)
+- **The artifact** — pushed to concrete: "alignment on strategy" becomes "a one-page strategy statement the leads will sign" (`outline-before-prose` (upstream reference, not bundled) claim-discipline applies to workshop goals too)
 - **The cast** — headcount, seniority mix, the known dominators and the known silents (the design manages both), remote/hybrid reality
 - **The time box and the room** — 90 minutes designs differently than a day; hybrid needs its own mechanics (boards everyone can touch)
 - **The pre-work tolerance** — what the group will actually do beforehand (honest answer: little — design for it)

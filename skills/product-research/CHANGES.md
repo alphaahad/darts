@@ -9,3 +9,4 @@ Date: 2026-12-14
 
 - `scripts/config_loader.py`: made `~/.config/research-ops/` reads and global-scope writes opt-in via `RESEARCH_OPS_GLOBAL_CONFIG=1`; default remains working-folder `.research-ops/` (SAFETY.md R13). `scripts/onboard.py --scope global` now inherits the same opt-in guard. Aligned `source.json:capabilities.filesystem` accordingly.
 
+- 2026-12-28 (`SKILL.md`): Converted dangling out-of-folder relative markdown links to plain text — SAFETY.md R9

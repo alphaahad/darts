@@ -3,6 +3,8 @@ name: "compliance-readiness"
 description: "Use for /compliance-os:compliance-readiness, or before adding a framework or planning the annual audit calendar."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 > **Disclaimer:** This skill provides compliance readiness guidance only and does not constitute legal advice. Consult qualified legal counsel for formal regulatory interpretation or compliance sign-off.
 
 # /compliance-os:compliance-readiness — Compliance Officer Forcing Questions
@@ -129,8 +131,8 @@ python ../../skills/compliance-os/scripts/audit_simulator.py scope.json
 
 ## Related
 
-- Agent: [`cs-compliance-officer`](../../agents/cs-compliance-officer.md)
-- Skill: [`compliance-os`](../compliance-os/SKILL.md)
+- Agent: ``cs-compliance-officer`` (upstream reference, not bundled)
+- Skill: ``compliance-os`` (upstream reference, not bundled)
 - Adjacent: `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/iso42001-specialist/`, `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/eu-ai-act-specialist/`, `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/information-security-manager-iso27001/`, `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/`, `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/gdpr-dsgvo-expert/`
 
 ---

@@ -14,3 +14,4 @@ Each changed file starts with a notice: `Modified by Darts, 2026-12-18: ... Orig
 
 Added file: `LICENSE`, copied verbatim from the skill folder at the pinned commit.
 | 2026-12-18 | `SKILL.md` | Replaced dangling links outside this skill folder with plain text: ../launch-readiness/SKILL.md | SAFETY.md R9 (no references to files outside the skill) | Not yet |
+| 2026-12-28 | `SKILL.md` | Converted dangling out-of-folder relative markdown links to plain text | SAFETY.md R9 | not yet |

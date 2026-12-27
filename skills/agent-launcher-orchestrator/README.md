@@ -28,7 +28,7 @@ python3 scripts/loop_compiler.py --out-dir ./my-agent --max-iterations 5
 | `goal_router.py` | goal → phase lane (exit-code route/ask/refuse) |
 | `loop_compiler.py` | goal+phase → `plan.v1` (single-pass / grade-iterate / cron-loop) |
 
-Shared references live at the domain level: [`../../references/`](../../references/)
+Shared references live at the domain level: ``../../references/`` (upstream reference, not bundled)
 (see `session-goal-model.md` and `loops-and-workflows.md`). All tools are
 stdlib-only and make no network calls. See [`SKILL.md`](SKILL.md) for the full
 workflow and forcing questions.

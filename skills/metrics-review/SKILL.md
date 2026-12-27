@@ -4,9 +4,11 @@ description: Review and analyze product metrics with trend analysis and actionab
 argument-hint: "<time period or metric focus>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Metrics Review
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Review and analyze product metrics, identify trends, and surface actionable insights.
 

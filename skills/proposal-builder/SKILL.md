@@ -15,6 +15,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Proposal Builder
 
 Turn discovery into a document the customer can sign.
@@ -74,7 +76,7 @@ already writes and charges.
 
 If no template exists, use the structure in `reference/proposal_structure.md` and offer to save it as their template going forward.
 
-What every proposal needs, in the owner's own voice per [the shared voice profile](../../shared/voice-profile.md):
+What every proposal needs, in the owner's own voice per `the shared voice profile` (upstream reference, not bundled):
 
 - What the customer asked for, restated so they know they were heard
 - Scope, in specifics — and an explicit "not included" section

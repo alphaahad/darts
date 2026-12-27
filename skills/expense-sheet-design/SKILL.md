@@ -19,7 +19,7 @@ Expense tracking has one law: it happens at spend-time or it happens badly. The 
 ## Required Inputs
 
 Ask for these if not provided:
-- **The downstream consumer** — reimbursement (get the policy's categories and rules — per-diem? caps? receipt thresholds?), tax deductions (the return's categories — via the local professional per [quarterly-tax-rhythm](../quarterly-tax-rhythm/SKILL.md) discipline), or just visibility; the categories are *theirs*, not ours
+- **The downstream consumer** — reimbursement (get the policy's categories and rules — per-diem? caps? receipt thresholds?), tax deductions (the return's categories — via the local professional per `quarterly-tax-rhythm` (upstream reference, not bundled) discipline), or just visibility; the categories are *theirs*, not ours
 - **The spend surfaces** — cards (which), cash frequency, subscriptions (auto-captured monthly rows), mileage/travel if relevant (their own capture rules)
 - **The volume and the users** — solo (one sheet, one habit) vs. team (submission rules and the approver's view enter the design)
 

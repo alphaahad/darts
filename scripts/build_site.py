@@ -966,28 +966,48 @@ class Site:
         return [s for s in self.skills if s["review"]["status"] == "approved"]
 
     @staticmethod
-    def _sandbox_summary(root: Path) -> dict:
-        reports = sorted((root / "reviews").glob("*/*sandbox-report.md"))
-        verdicts: dict[str, int] = {}
-        for p in reports:
-            text = p.read_text(encoding="utf-8", errors="replace")
-            m = re.search(r"verdict=([A-Z]+)", text) or re.search(r"\*\*Verdict:\s*([A-Z]+)\*\*", text)
-            v = m.group(1) if m else "UNRECORDED"
-            verdicts[v] = verdicts.get(v, 0) + 1
-        return {"reports": len(reports), "verdicts": verdicts}
+    def _proof_counts(root: Path) -> dict:
+        cache_path = root / "site" / "src" / "proof-counts.json"
+        reviews_dir = root / "reviews"
+        rej_dir = reviews_dir / "rejected"
+        if reviews_dir.is_dir() and any(reviews_dir.glob("*/*sandbox-report.md")):
+            reports = sorted(reviews_dir.glob("*/*sandbox-report.md"))
+            verdicts: dict[str, int] = {}
+            for p in reports:
+                text = p.read_text(encoding="utf-8", errors="replace")
+                m = re.search(r"verdict=([A-Z]+)", text) or re.search(r"\*\*Verdict:\s*([A-Z]+)\*\*", text)
+                v = m.group(1) if m else "UNRECORDED"
+                verdicts[v] = verdicts.get(v, 0) + 1
+            rejected = len(list(rej_dir.glob("*.md"))) if rej_dir.is_dir() else 0
+            return {"reports": len(reports), "verdicts": verdicts, "rejected": rejected}
+        if cache_path.is_file():
+            try:
+                data = json.loads(cache_path.read_text(encoding="utf-8"))
+                return {
+                    "reports": int(data.get("reports", 0)),
+                    "verdicts": dict(data.get("verdicts") or {}),
+                    "rejected": int(data.get("rejected", 0)),
+                }
+            except (OSError, json.JSONDecodeError, ValueError):
+                pass
+        return {"reports": 0, "verdicts": {}, "rejected": 0}
+
+    @classmethod
+    def _sandbox_summary(cls, root: Path) -> dict:
+        pc = cls._proof_counts(root)
+        return {"reports": pc["reports"], "verdicts": pc["verdicts"]}
 
     def _proof_numbers(self) -> list[dict]:
         approved = self._approved()
         risk = {k: sum(1 for s in approved if s.get("risk_class", "A") == k) for k in ("A", "B", "C")}
-        rejected = len(list((ROOT / "reviews" / "rejected").glob("*.md")))
-        reports = list((ROOT / "reviews").glob("*/*sandbox-report.md"))
-        sb = self._sandbox_summary(ROOT)
-        clean = sb["verdicts"].get("CLEAN", 0)
-        review = sb["verdicts"].get("REVIEW", 0)
+        pc = self._proof_counts(ROOT)
+        rejected = pc["rejected"]
+        clean = pc["verdicts"].get("CLEAN", 0)
+        review = pc["verdicts"].get("REVIEW", 0)
         return [
             ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} · Class B {risk['B']:,} · Class C {risk['C']:,}"),
             ("Rejected after review", f"{rejected:,}", "Reasons kept in the public review records"),
-            ("Sandbox reports", f"{len(reports):,}", f"Class B/C runs: {clean:,} clean, {review:,} flagged for reviewer follow-up"),
+            ("Sandbox reports", f"{pc['reports']:,}", f"Class B/C runs: {clean:,} clean, {review:,} flagged for reviewer follow-up"),
             ("Content hashes", f"{len(approved):,}", "SHA-256 pinned for every approved dart"),
         ]
 
@@ -1067,12 +1087,12 @@ class Site:
             ("Segment landing pages", f"{len(list((SRC / 'templates').glob('for-*.html'))):,}", "Generated from /for/<segment>/ templates"),
             ("Download counts", "not tracked", "Zero-tracker site: downloads are served without cookies or beacons"),
         ]
-        sb = self._sandbox_summary(ROOT)
-        clean = sb["verdicts"].get("CLEAN", 0)
-        flagged = sb["verdicts"].get("REVIEW", 0)
+        pc = self._proof_counts(ROOT)
+        clean = pc["verdicts"].get("CLEAN", 0)
+        flagged = pc["verdicts"].get("REVIEW", 0)
         review_rows = [
-            ("Sandbox reports", f"{sb['reports']:,}", f"{clean:,} clean, {flagged:,} flagged for follow-up"),
-            ("Rejected skills", f"{len(list((ROOT / 'reviews' / 'rejected').glob('*.md'))):,}", "Public rejection records"),
+            ("Sandbox reports", f"{pc['reports']:,}", f"{clean:,} clean, {flagged:,} flagged for follow-up"),
+            ("Rejected skills", f"{pc['rejected']:,}", "Public rejection records"),
         ]
         mk = "\n".join(
             f'  <div class="dl-row"><dt>{esc(name)}</dt><dd>{n:,} approved darts</dd></div>'

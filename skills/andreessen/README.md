@@ -1,7 +1,7 @@
 # andreessen (skill)
 
 Market-first decision & productivity skill in Marc Andreessen's mold. This is the inner skill
-package; see the [plugin README](../../README.md) for the full overview and install notes.
+package; see the `plugin README` (upstream reference, not bundled) for the full overview and install notes.
 
 ## What it does
 

@@ -19,8 +19,8 @@ A wedding is a live event with one absolute production rule: **the couple cannot
 ## Required Inputs
 
 Ask for these if not provided:
-- **The shape of the day** — ceremony and reception locations (travel between them is the most-underestimated block), guest count, indoor/outdoor exposure, sunset time if photos care (they care — see [sun-and-moon](../sun-and-moon/SKILL.md) for the golden-hour math)
-- **The vendor list** — who's confirmed, their contracted windows (setup hours and overtime triggers come from the contracts — cross-check [wedding-vendor-contract-decoder](../wedding-vendor-contract-decoder/SKILL.md))
+- **The shape of the day** — ceremony and reception locations (travel between them is the most-underestimated block), guest count, indoor/outdoor exposure, sunset time if photos care (they care — see `sun-and-moon` (upstream reference, not bundled) for the golden-hour math)
+- **The vendor list** — who's confirmed, their contracted windows (setup hours and overtime triggers come from the contracts — cross-check `wedding-vendor-contract-decoder` (upstream reference, not bundled))
 - **The people available to draft** — the organized friend, the unflappable uncle; the roster needs names, and "someone will handle it" is the phrase this skill exists to delete
 - **The couple's non-negotiables for the day** — the two moments that must be protected (the first look, the toast) — buffers concentrate around them
 

@@ -19,7 +19,7 @@ Everyone now dies twice — once in the world and once across forty accounts, an
 ## Required Inputs
 
 Ask for these if not provided:
-- **Which direction** — planning your own (the calm version) or handling someone else's (the checklist version, cross-linked with [estate-settlement-organizer](../estate-settlement-organizer/SKILL.md))
+- **Which direction** — planning your own (the calm version) or handling someone else's (the checklist version, cross-linked with `estate-settlement-organizer` (upstream reference, not bundled))
 - **The digital footprint, roughly** — main email provider, phone platform, password manager (or its absence — fixing that is step one), where the photos live, anything monetized (channel, store, domains, crypto — the last needs special handling and its absence from this plan is a finding)
 - **The people** — who should get access, who should decide, and whether those are the same person
 

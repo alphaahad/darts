@@ -3,6 +3,8 @@ name: "founder-mode"
 description: "Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. Sends it to the right C-suite advisor or the boardroom."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:founder-mode — The Auto-Router
 
 **Command:** `/c-level-agents:founder-mode <question>`
@@ -99,7 +101,7 @@ gstack requires the founder to know all 23 slash commands and pick the right one
 
 ## Related
 
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md) — does the routing
+- Agent: ``cs-chief-of-staff`` (upstream reference, not bundled) — does the routing
 - Skill: [`chief-of-staff`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-of-staff/SKILL.md) — routing logic
 - Skill: [`context-engine`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/context-engine/SKILL.md) — loads context
 

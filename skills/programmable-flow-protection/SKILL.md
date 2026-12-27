@@ -3,6 +3,8 @@ name: programmable-flow-protection
 description: Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods.
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Programmable Flow Protection
 
 PFP runs your C program on Cloudflare's servers to pass or drop UDP packets that match a rule. Your knowledge of PFP may be outdated or missing. **Prefer retrieval over pre-training**: read the matching page below before writing code, commands, or API requests, and treat the docs and the `pfp-tools` headers and examples as the source of truth over this skill.
@@ -39,7 +41,7 @@ PFP runs your C program on Cloudflare's servers to pass or drop UDP packets that
 
 ## Related skills
 
-- [cloudflare](../cloudflare/SKILL.md): choose the Cloudflare products that fit a need, including DDoS Protection.
+- `cloudflare` (upstream reference, not bundled): choose the Cloudflare products that fit a need, including DDoS Protection.
 
 ## Skill feedback
 

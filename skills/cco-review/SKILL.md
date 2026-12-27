@@ -3,6 +3,8 @@ name: "cco-review"
 description: "Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or /c-level-agents:cco-review."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:cco-review — CCO Forcing Questions
 
 **Command:** `/c-level-agents:cco-review <plan>`
@@ -121,7 +123,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-customer-officer-advis
 
 ## Related
 
-- Agent: [`cs-cco-advisor`](../../agents/cs-cco-advisor.md)
+- Agent: ``cs-cco-advisor`` (upstream reference, not bundled)
 - Skill: [`chief-customer-officer-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-customer-officer-advisor/SKILL.md)
 - Adjacent: `../../../business-growth/` (tactical CS execution)
 

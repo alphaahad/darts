@@ -4,9 +4,11 @@ description: Generate headcount, attrition, diversity, or org health reports. Us
 argument-hint: "<report type — headcount, attrition, diversity, org health>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /people-report
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Generate people analytics reports from your HR data. Analyze workforce data to surface trends, risks, and opportunities.
 

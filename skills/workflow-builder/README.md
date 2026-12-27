@@ -1,6 +1,6 @@
 # workflow-builder (skill)
 
-Intake-first authoring of deterministic multi-agent **workflow `.js` files** for Claude Code's Workflow tool (`CLAUDE_CODE_WORKFLOWS=1`, `/workflows`). See the plugin root [README](../../README.md) for the full overview and attribution.
+Intake-first authoring of deterministic multi-agent **workflow `.js` files** for Claude Code's Workflow tool (`CLAUDE_CODE_WORKFLOWS=1`, `/workflows`). See the plugin root `README` (upstream reference, not bundled) for the full overview and attribution.
 
 ## Tools (`scripts/`)
 

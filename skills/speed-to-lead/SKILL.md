@@ -17,6 +17,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Speed to Lead
 
 Answer every inbound inquiry fast, in the owner's voice, without the owner having to be at their desk.
@@ -74,7 +76,7 @@ Sort each inquiry into one of four buckets:
 
 ## Step 3 — Draft the reply
 
-Read [the shared voice profile](../../shared/voice-profile.md) — it lives at `shared/voice-profile.md`, one file for the whole plugin, so every skill writing in the owner's name sounds the same. If it has no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with; if they decline, write plain and neutral and say the reply is un-voiced. Never invent a personality.
+Read `the shared voice profile` (upstream reference, not bundled) — it lives at `shared/voice-profile.md`, one file for the whole plugin, so every skill writing in the owner's name sounds the same. If it has no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with; if they decline, write plain and neutral and say the reply is un-voiced. Never invent a personality.
 
 The reply follows the pattern in `reference/response_patterns.md`. Four things, in this order:
 

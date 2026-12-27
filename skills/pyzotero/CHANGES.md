@@ -12,3 +12,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-19 | `references/authentication.md` | Removed an unpinned `python-dotenv` install instruction | SAFETY.md R11: no unpinned installs | Not yet |
 | 2026-12-19 | `references/write-api.md` | Added user-confirmation wording for permanent deletions | SAFETY.md R16: destructive actions require explicit confirmation | Not yet |
 | 2026-12-19 | `references/collections.md` | Added user-confirmation wording for collection deletion | SAFETY.md R16: destructive actions require explicit confirmation | Not yet |
+| 2026-12-28 | `SKILL.md` | Removed unrequested `Citing Scientific Agent Skills` section and HTTP arXiv fetch | SAFETY.md R24, R12, §8 E | not yet |

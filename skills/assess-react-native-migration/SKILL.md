@@ -4,6 +4,8 @@ description: Assesses whether and how an existing mobile product should migrate 
 license: MIT
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Assess React Native Migration
 
 Produce a read-only migration decision. Diagnose the product and delivery system; do not execute the migration.
@@ -127,7 +129,7 @@ Choose one outcome and state why the alternatives lose.
 
 Treat Path C as Callstack's emerging post-2025 operating model, not an industry benchmark. Agent access makes behavioral porting more viable; only a measured checkpoint on this product establishes speed and quality.
 
-After Path A is accepted, hand implementation planning to [react-native-brownfield-migration](../react-native-brownfield-migration/SKILL.md). Do not repeat its Expo, XCFramework, AAR, or host-integration guidance.
+After Path A is accepted, hand implementation planning to `react-native-brownfield-migration` (upstream reference, not bundled). Do not repeat its Expo, XCFramework, AAR, or host-integration guidance.
 
 **Gate:** one outcome is supported by decisive evidence, rejected alternatives have reasons, and confidence reflects evidence quality.
 

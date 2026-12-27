@@ -7,7 +7,7 @@ description: "Land a sprawling chat thread on an actual decision — the summari
 
 # Thread To Decision Skill
 
-Threads orbit because nobody performs the landing: forty messages in, three positions have emerged, two side-quests have spawned, and every participant believes a different thing was "basically agreed." The landing is a *move*, performable by anyone (not just the boss): summarize the positions fairly with names, isolate the actual question from the side-quests, inject the missing structure — a decider and a deadline ([async-instead](../async-instead/SKILL.md) closure rules) — and when the call lands, record it where decisions live, because a decision that exists only at message 47 doesn't exist.
+Threads orbit because nobody performs the landing: forty messages in, three positions have emerged, two side-quests have spawned, and every participant believes a different thing was "basically agreed." The landing is a *move*, performable by anyone (not just the boss): summarize the positions fairly with names, isolate the actual question from the side-quests, inject the missing structure — a decider and a deadline (`async-instead` (upstream reference, not bundled) closure rules) — and when the call lands, record it where decisions live, because a decision that exists only at message 47 doesn't exist.
 
 ## What This Skill Produces
 
@@ -30,7 +30,7 @@ Ask for these if not provided:
 2. **Isolate the question, park the quests:** threads orbit partly because three questions share one thread — the landing names *the* question and explicitly parks the others ("Y deserves its own thread — starting it separately"). One thread, one decision.
 3. **Inject the missing trio:** decider, deadline, silence-meaning — "Proposal: [name] decides by Thu EOD; comments until then; silence = can-live-with-it." When the user lacks authority to appoint, the *proposal* of structure almost always gets adopted, because everyone is tired of orbiting — the mover's advantage.
 4. **Close with the why and the dissent:** the decision message states the call, two sentences of why, and names the road not taken ("going with 1; C's cost concern is real — we'll cap the spend at X to address it"). Acknowledged dissent ends threads; ignored dissent schedules the sequel.
-5. **Record or relitigate:** the decision goes to the durable home (the decision log, the project doc) with a link back — and the thread gets the final message pointing there. Six weeks later, "wait, did we decide this?" gets a link instead of a rematch. This is the [decision-meeting-format](../decision-meeting-format/SKILL.md) record discipline, applied to the async venue where it's skipped most.
+5. **Record or relitigate:** the decision goes to the durable home (the decision log, the project doc) with a link back — and the thread gets the final message pointing there. Six weeks later, "wait, did we decide this?" gets a link instead of a rematch. This is the `decision-meeting-format` (upstream reference, not bundled) record discipline, applied to the async venue where it's skipped most.
 
 ## Output Format
 

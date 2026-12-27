@@ -15,7 +15,7 @@ A clinical trial protocol stands or falls on a few linked decisions: a clear obj
 it, endpoints that measure it, eligibility that defines who's studied, and a statistical plan that can detect the
 effect. This skill drafts a protocol synopsis that makes those decisions explicit and internally consistent, in
 the structure IRBs/ethics committees and regulators expect. (For a general academic or UX study, use
-[`research-protocol`](../research-protocol/SKILL.md).)
+``research-protocol`` (upstream reference, not bundled).)
 
 > **Safety & compliance note:** this is a drafting aid for **expert review**, not regulatory, medical, or
 > statistical sign-off. Real trials require qualified investigators, a statistician, and IRB/ethics and

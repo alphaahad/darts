@@ -14,7 +14,7 @@ Debriefs go wrong when the loudest interviewer wins or when everyone waits to se
 
 ## Where this sits
 
-After [`hiring-rubric`](../hiring-rubric/SKILL.md) (which defines the competencies) and [`engineering-hiring-rubric`](../engineering-hiring-rubric/SKILL.md), and after the interviews. This one runs the debrief decision.
+After ``hiring-rubric`` (upstream reference, not bundled) (which defines the competencies) and ``engineering-hiring-rubric`` (upstream reference, not bundled), and after the interviews. This one runs the debrief decision.
 
 ## What This Skill Produces
 

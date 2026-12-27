@@ -18,10 +18,7 @@ metadata:
       description: NCBI API key to raise Entrez rate limits.
 ---
 
-> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`## Citing Scientific Agent Skills`) and declared NCBI/PDB external network domains in frontmatter compatibility for Class C. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/biopython/SKILL.md
-
-# Biopython: Computational Molecular Biology in Python
-
+> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`
 ## Overview
 
 Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionality for sequence manipulation, file I/O, database access, structural bioinformatics, phylogenetics, and many other bioinformatics tasks. These examples target **Biopython 1.88** (released 6 August 2026), tested here on Python 3.13. It requires Python 3.10+ and NumPy; Python 3.10 support is deprecated. Upgrade to 1.88 for its `Bio.Nexus` parser security fix, in addition to the Entrez XML fix in 1.87. See the [release notes](https://github.com/biopython/biopython/blob/biopython-188/NEWS.rst). Local example checks and external-service limits are recorded in `references/review.md`; examples requiring user files or external programs are illustrative unless listed there as exercised.

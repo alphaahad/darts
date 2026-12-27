@@ -21,16 +21,16 @@ Without a weekly review, weeks are driven by whatever arrived loudest — the ca
 ## Required Inputs
 
 Ask for these if not provided:
-- **The existing systems** — task list, calendar, notes; the review orchestrates what exists ([email-triage-system](../email-triage-system/SKILL.md), [task-triage-matrix](../task-triage-matrix/SKILL.md) are its natural companions) — a review without a task system to sweep *into* needs that installed first
+- **The existing systems** — task list, calendar, notes; the review orchestrates what exists (`email-triage-system` (upstream reference, not bundled), `task-triage-matrix` (upstream reference, not bundled) are its natural companions) — a review without a task system to sweep *into* needs that installed first
 - **The capture points, honestly** — everywhere commitments accumulate: inboxes, chat mentions, meeting notes, the head (the head is always on the list)
 - **The week's shape** — when the review can actually happen (Friday 3pm default; the slot must be real, recurring, and defended)
 - **The dropped-thread history** — what tends to fall between weeks; the sweep checklist gets built around the actual leaks
 
 ## Framework: The Ritual Rules
 
-1. **Close before choosing:** phase one walks the week's intended outcomes — done (acknowledge it: momentum is data), stalled (why? — the answer routes to [unblock-protocol](../unblock-protocol/SKILL.md) or renegotiation), and dropped-on-purpose (said explicitly, per the [decision-journal](../decision-journal/SKILL.md) honesty: a conscious drop is a decision; a silent one is a leak).
+1. **Close before choosing:** phase one walks the week's intended outcomes — done (acknowledge it: momentum is data), stalled (why? — the answer routes to `unblock-protocol` (upstream reference, not bundled) or renegotiation), and dropped-on-purpose (said explicitly, per the `decision-journal` (upstream reference, not bundled) honesty: a conscious drop is a decision; a silent one is a leak).
 2. **The sweep is mechanical, from a list:** each capture point opened and emptied — every loose commitment becomes a task, a calendar block, or a conscious no (email-to-tasks grain). The head-sweep closes it: two minutes, "what am I carrying that isn't written anywhere?" — the question that empties the 3am anxiety cache.
-3. **The big three are outcomes, calendar-checked:** three finishable outcomes for next week ("ship the draft to legal" not "work on the doc") — then held against the calendar's *actual* open hours (meeting-cost-meter reality: a 4-hour week can't carry three big outcomes; better to know Friday than Thursday) — and blocked into it ([deep-work-blocking](../deep-work-blocking/SKILL.md)) before Monday's invitations arrive.
+3. **The big three are outcomes, calendar-checked:** three finishable outcomes for next week ("ship the draft to legal" not "work on the doc") — then held against the calendar's *actual* open hours (meeting-cost-meter reality: a 4-hour week can't carry three big outcomes; better to know Friday than Thursday) — and blocked into it (`deep-work-blocking` (upstream reference, not bundled)) before Monday's invitations arrive.
 4. **The two questions compound:** *what worked this week?* (do more of it — explicitly named) and *what did I avoid?* (the dodge list — usually the same item three weeks running, which is the review telling you something the task list can't). Thirty seconds each, written, because patterns emerge only in writing.
 5. **Survival rules keep the streak:** the crisis version is 10 minutes (sweep + big three only — closing waits), the never-skip-twice rule is absolute (one missed review is a busy week; two is the system dying), and the review reviews itself monthly: is the checklist still matching the real capture points?
 

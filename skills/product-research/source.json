@@ -40,19 +40,18 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "28ceb010da9a9d068c2cd412b25ac8a4a7f0d762540620ada0d420b9c565d317",
+  "content_sha256": "93b7574bd39ac07b311e14a9a0d34acbb1bdcc16761537dcf65fe57a2623c34b",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,
     "filesystem": {
-      
       "read": [
-      "working-folder",
-      "~/.config/research-ops/product-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1)"
+        "working-folder",
+        "~/.config/research-ops/product-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1)"
       ],
       "write": [
-      "working-folder",
-      "~/.config/research-ops/product-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1 and --scope global)"
+        "working-folder",
+        "~/.config/research-ops/product-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1 and --scope global)"
       ]
     },
     "network": [],

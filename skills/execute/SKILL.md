@@ -3,6 +3,8 @@ name: "execute"
 description: "Use for /c-level-agents:execute, or to turn an approved decision into a 90-day plan with weekly milestones and owners."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:execute — 90-Day Execution Plan
 
 **Command:** `/c-level-agents:execute <decision-path>`
@@ -92,7 +94,7 @@ Saved to `.c-level-agents/execution/YYYY-MM-DD-<slug>.md`:
 ## Related
 
 - Skills: [`coo-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/coo-advisor/SKILL.md), [`strategic-alignment`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/strategic-alignment/SKILL.md), [`change-management`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/change-management/SKILL.md)
-- Agent: [`cs-coo-advisor`](../../agents/cs-coo-advisor.md)
+- Agent: ``cs-coo-advisor`` (upstream reference, not bundled)
 
 ---
 

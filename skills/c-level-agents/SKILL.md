@@ -12,6 +12,8 @@ metadata:
   commands: cs-office-hours, cs-cfo-review, cs-cmo-review, cs-cpo-review, cs-cro-review, cs-cto-review, cs-ciso-review, cs-gc-review, cs-cdo-review, cs-caio-review, cs-cco-review, cs-vpe-review, cs-brief, cs-boardroom, cs-decide, cs-execute, cs-post-mortem, cs-founder-mode, cs-onboard, cs-cross-eval, cs-freeze
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # c-level-agents — Founder-Mode Executive Team
 
 A virtual C-suite delivered through slash commands and persona agents.
@@ -107,8 +109,8 @@ User question
 
 ## References
 
-- [persona-voices.md](../../references/persona-voices.md)
-- [llm-wiki-bridge.md](../../references/llm-wiki-bridge.md)
+- `persona-voices.md` (upstream reference, not bundled)
+- `llm-wiki-bridge.md` (upstream reference, not bundled)
 - [Existing executive-mentor sibling](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/executive-mentor/executive-mentor/SKILL.md)
 
 ---

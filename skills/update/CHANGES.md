@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Removed R14 reference to modifying agent instruction files (`CLAUDE.md`) in favor of `memory/` only, and removed reference to missing `/productivity:start` command. | SAFETY.md R14; broken command reference | not yet |
 | 2026-12-14 | `LICENSE` | Added verbatim from repository root at pinned commit. | CREDITS.md | not yet |
+| 2026-12-28 | `SKILL.md` | Converted dangling out-of-folder relative markdown links to plain text | SAFETY.md R9 | not yet |

@@ -4,3 +4,5 @@ Modified by Skilling on 2026-12-14 from upstream lirezarezvani/claude-skills (c
 
 - SKILL.md: Added R23 compliance/audit decision-support disclaimer to SKILL.md.
 - LICENSE: Copied upstream MIT LICENSE into the skill directory.
+
+- 2026-12-28 (`SKILL.md`): Converted dangling out-of-folder relative markdown links to plain text — SAFETY.md R9

@@ -8,7 +8,7 @@ argument-hint: "<document or contract to send>"
 
 # /signature-request -- E-Signature Routing
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Prepare a document for electronic signature — verify completeness, set signing order, and route for execution.
 

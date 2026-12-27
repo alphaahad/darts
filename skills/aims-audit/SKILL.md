@@ -3,6 +3,8 @@ name: "aims-audit"
 description: "ISO 42001 AI readiness check. Use before a stage 1 or internal audit, or /compliance-os:aims-audit."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 > **Disclaimer:** This skill provides ISO 42001 AIMS audit-preparation guidance only and does not constitute legal or formal certification advice. Consult qualified auditors or legal counsel for official certification.
 
 # /compliance-os:aims-audit — AIMS ISO 42001 Forcing Questions
@@ -125,7 +127,7 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 
 ## Related
 
-- Agent: [`cs-aims-iso42001`](../../agents/cs-aims-iso42001.md)
+- Agent: ``cs-aims-iso42001`` (upstream reference, not bundled)
 - Skill: [`iso42001-specialist`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/iso42001-specialist/SKILL.md)
 - Adjacent: `../../skills/compliance-os/`, `../ai-act-readiness/`, `../compliance-readiness/`
 

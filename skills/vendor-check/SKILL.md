@@ -4,9 +4,11 @@ description: Check the status of existing agreements with a vendor across all co
 argument-hint: "[vendor name]"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /vendor-check -- Vendor Agreement Status
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Check the status of existing agreements with a vendor across all connected systems. Provides a consolidated view of the legal relationship.
 

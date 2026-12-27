@@ -17,6 +17,8 @@ metadata:
     - app conversion rate
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # App Store Optimization (ASO)
 
 ---
@@ -460,9 +462,9 @@ Trusted by 500,000+ professionals.
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [content-creator](../content-creator/) | App description copywriting |
-| [marketing-demand-acquisition](../marketing-demand-acquisition/) | Launch promotion campaigns |
-| [marketing-strategy-pmm](../marketing-strategy-pmm/) | Go-to-market planning |
+| `content-creator` (upstream reference, not bundled) | App description copywriting |
+| `marketing-demand-acquisition` (upstream reference, not bundled) | Launch promotion campaigns |
+| `marketing-strategy-pmm` (upstream reference, not bundled) | Go-to-market planning |
 
 ## Proactive Triggers
 

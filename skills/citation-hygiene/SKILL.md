@@ -12,7 +12,7 @@ Business documents run on unsourced confidence: "studies show," "industry-standa
 ## What This Skill Produces
 
 - **The claim audit** — the doc's load-bearing claims listed, each: sourced / sourceable / soften / cut
-- **The fixes** — sources attached (verified to contain the claim — the [source-triangulation](../source-triangulation/SKILL.md) quick check), softenings drafted, the cut list
+- **The fixes** — sources attached (verified to contain the claim — the `source-triangulation` (upstream reference, not bundled) quick check), softenings drafted, the cut list
 - **The venue format** — how citations look here: footnotes for memos, the source line for slides, links for docs
 - **The norm card** — the team's three citation rules, postable
 

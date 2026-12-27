@@ -9,15 +9,17 @@ metadata:
   compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini-cli]
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Phase 3 — Grade → Iterate (the bounded loop)
 
 This is the plugin's **loop**: CMA's `outcome` primitive self-grades the agent's
 work in an isolated context and feeds failing verdicts back for the next attempt.
 It is **always bounded** by `max_iterations` (1..20) — never "improve forever".
 
-See [`../../references/loops-and-workflows.md`](../../references/loops-and-workflows.md)
+See ``../../references/loops-and-workflows.md`` (upstream reference, not bundled)
 and the outcome section of
-[`../../references/cma-primitives.md`](../../references/cma-primitives.md).
+``../../references/cma-primitives.md`` (upstream reference, not bundled).
 
 ## Workflow
 

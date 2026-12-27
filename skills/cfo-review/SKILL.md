@@ -3,6 +3,8 @@ name: "cfo-review"
 description: "Challenge a plan that spends real money: hiring wave, raise, channel budget. Use whenever asked or /c-level-agents:cfo-review."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:cfo-review — CFO Forcing Questions
 
 **Command:** `/c-level-agents:cfo-review <plan>`
@@ -97,7 +99,7 @@ The numerate skeptic stress-tests anything that touches money. Six questions bef
 
 ## Related
 
-- Agent: [`cs-cfo-advisor`](../../agents/cs-cfo-advisor.md)
+- Agent: ``cs-cfo-advisor`` (upstream reference, not bundled)
 - Skill: [`cfo-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cfo-advisor/SKILL.md)
 
 ---

@@ -38,6 +38,6 @@ Choose between Zoom REST API, Webhooks, WebSockets, Meeting SDK, Video SDK, Zoom
 
 ## Related Skills
 
-- [start](../start/SKILL.md)
+- `start` (upstream reference, not bundled)
 - choose-zoom-approach
 - design-mcp-workflow

@@ -10,6 +10,8 @@ metadata:
   compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini-cli]
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # agent-launcher — Domain Orchestrator
 
 Every session starts with a **goal** — one sentence for one CMA. This orchestrator
@@ -18,7 +20,7 @@ a workflow**. Heavy intake stays in the forked context; the parent gets a digest
 
 Inspired by Anthropic's `launch-your-agent` reference skill (Apache-2.0). This is
 an independent re-implementation; CMA semantics come from
-[`../../references/cma-primitives.md`](../../references/cma-primitives.md).
+``../../references/cma-primitives.md`` (upstream reference, not bundled).
 
 ## The through-line: the session goal
 
@@ -55,7 +57,7 @@ python3 scripts/loop_compiler.py \
 
 `loop_compiler.py` emits `plan.v1`: `single-pass`, `grade-iterate` (always with a
 `max_iterations` cap 1..20), or `cron-loop` (optionally nesting a self-grading
-outcome per firing). See [`../../references/loops-and-workflows.md`](../../references/loops-and-workflows.md).
+outcome per firing). See ``../../references/loops-and-workflows.md`` (upstream reference, not bundled).
 
 ## Pre-flight gates (hard refusals)
 

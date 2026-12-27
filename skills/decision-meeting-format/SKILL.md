@@ -23,12 +23,12 @@ Meetings fail to decide for structural reasons, not character ones: the options 
 Ask for these if not provided:
 - **The decision and its options** — what's being decided, the real options (the pre-read needs them written; a decision meeting without written options is a brainstorm wearing a suit)
 - **The decider** — one name, or the explicit rule (consent? majority?); "we'll align" is not a rule, and discovering the rule mid-conflict is the classic failure
-- **The stakes and the reversibility** — reversible decisions get lighter process (the [decision-journal](../decision-journal/SKILL.md) two-way-door logic); one-way doors earn the full format
+- **The stakes and the reversibility** — reversible decisions get lighter process (the `decision-journal` (upstream reference, not bundled) two-way-door logic); one-way doors earn the full format
 - **The relitigation history** — has this been "decided" before? Then the record section works overtime, and the meeting opens by naming what reopening required
 
 ## Framework: The Format Rules
 
-1. **The pre-read carries the options:** each option with its honest best case, cost, and risk ([proposal-skeleton](../proposal-skeleton/SKILL.md) steelman rules), plus a recommendation — shipped 24h ahead. In-room reading time is the fallback (ten silent minutes beats unprepped debate), never the plan.
+1. **The pre-read carries the options:** each option with its honest best case, cost, and risk (`proposal-skeleton` (upstream reference, not bundled) steelman rules), plus a recommendation — shipped 24h ahead. In-room reading time is the fallback (ten silent minutes beats unprepped debate), never the plan.
 2. **Name the decider before the debate:** the invite states "input: everyone · decision: [name]" or the consent rule — announced *before* positions harden, because assigning the decider after disagreement looks like picking the winner. Ambient consensus-assumption is where decisions go to orbit.
 3. **Separate clarifying from advocating:** phase one is questions-only (understanding the options, no positions — facilitator enforces); phase two is timeboxed advocacy (strongest case per option, dissent actively solicited: "who sees a problem with the recommendation?"); phase three is the decider deciding *in the room* — deferring the call to "after I reflect" is sometimes right and always announced with a date, never silent.
 4. **Dissent gets recorded, not converted:** the goal is a decision people can *commit to*, not one everyone agrees with — "disagree and commit" works when the dissent is named in the record ("X preferred option B for reasons Y — noted, decided A"). Unrecorded dissent becomes next quarter's relitigation fuel.

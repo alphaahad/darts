@@ -3,6 +3,8 @@ name: logfire-coding-agents
 description: Connect Claude Code or Codex itself to Logfire telemetry, or route a coding agent's model requests through Pydantic AI Gateway. Use for coding-session recording, capture policies, Gateway agent configuration, temporary proxy launches, status, or removal. Not for instrumenting an application or routing an application's model client.
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Connect Coding Agents to Logfire
 
 Use the exact Rust CLI executable supplied by the handoff for every operation;
@@ -24,8 +26,8 @@ Distinguish three independent capabilities:
 
 Honor the user's stated goal and agent. Ask only for missing choices; do not
 enable all three because the user asked to connect one. For application code,
-use [instrumentation](../logfire-instrumentation/SKILL.md) or the
-[application Gateway skill](../logfire-gateway/SKILL.md) instead.
+use `instrumentation` (upstream reference, not bundled) or the
+`application Gateway skill` (upstream reference, not bundled) instead.
 
 ## Confirm the destination
 

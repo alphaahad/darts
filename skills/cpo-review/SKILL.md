@@ -3,6 +3,8 @@ name: "cpo-review"
 description: "Challenge a roadmap, PMF claim or feature kill. Use whenever asked or /c-level-agents:cpo-review."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:cpo-review — CPO Forcing Questions
 
 **Command:** `/c-level-agents:cpo-review <plan>`
@@ -101,7 +103,7 @@ python product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py
 
 ## Related
 
-- Agent: [`cs-cpo-advisor`](../../agents/cs-cpo-advisor.md)
+- Agent: ``cs-cpo-advisor`` (upstream reference, not bundled)
 - Skill: [`cpo-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cpo-advisor/SKILL.md)
 - Execution: `product-team/skills/product-manager-toolkit/`
 

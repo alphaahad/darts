@@ -3,6 +3,8 @@ name: "incident-response"
 description: "Handle a suspected security breach: triage, SEV1-SEV4 severity, escalation and forensic evidence, per NIST SP 800-61. Use whenever the user thinks they were hacked, sees suspicious activity or a leaked key. Outages: incident-commander."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Incident Response
 
 Incident response skill for the full lifecycle from initial triage through forensic collection, severity declaration, and escalation routing. This is NOT threat hunting (see threat-detection) or post-incident compliance mapping (see governance/compliance-mapping) — this is about classifying, triaging, and managing declared security incidents.
@@ -316,7 +318,7 @@ done
 
 | Skill | Relationship |
 |-------|-------------|
-| [threat-detection](../threat-detection/SKILL.md) | Confirmed hunting findings escalate to incident-response for triage and classification |
-| [cloud-security](../cloud-security/SKILL.md) | Cloud posture findings (IAM compromise, S3 exposure) may trigger incident classification |
-| [red-team](../red-team/SKILL.md) | Red team findings validate detection coverage; confirmed gaps become hunting hypotheses |
-| [security-pen-testing](../security-pen-testing/SKILL.md) | Pen test vulnerabilities exploited in the wild escalate to incident-response for active incident handling |
+| `threat-detection` (upstream reference, not bundled) | Confirmed hunting findings escalate to incident-response for triage and classification |
+| `cloud-security` (upstream reference, not bundled) | Cloud posture findings (IAM compromise, S3 exposure) may trigger incident classification |
+| `red-team` (upstream reference, not bundled) | Red team findings validate detection coverage; confirmed gaps become hunting hypotheses |
+| `security-pen-testing` (upstream reference, not bundled) | Pen test vulnerabilities exploited in the wild escalate to incident-response for active incident handling |

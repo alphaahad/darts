@@ -11,7 +11,7 @@ Pricing decisions are usually made on gut and defended with a spreadsheet built 
 skill does the math cleanly: the margin on each tier, the break-even volume, and the revenue impact of
 a price change under an explicit elasticity assumption — so a pricing proposal rests on numbers, with
 the assumptions visible. (For the *strategy* — model, packaging, positioning — pair with
-[`pricing-strategy`](../pricing-strategy/SKILL.md); this runs the numbers.)
+``pricing-strategy`` (upstream reference, not bundled); this runs the numbers.)
 
 ## Required Inputs
 

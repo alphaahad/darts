@@ -3,6 +3,8 @@ name: "vpe-review"
 description: "Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use when asked or /c-level-agents:vpe-review."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:vpe-review — VPE Forcing Questions
 
 **Command:** `/c-level-agents:vpe-review <plan>`
@@ -120,7 +122,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/vpe-advisor/scripts/eng_team
 
 ## Related
 
-- Agent: [`cs-vpe-advisor`](../../agents/cs-vpe-advisor.md)
+- Agent: ``cs-vpe-advisor`` (upstream reference, not bundled)
 - Skill: [`vpe-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/vpe-advisor/SKILL.md)
 - Adjacent: `../../../engineering/slo-architect/`, `../../../engineering/feature-flags-architect/`, `../../../engineering/chaos-engineering/`
 

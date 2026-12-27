@@ -7,6 +7,8 @@ metadata:
   version: "1.1.0"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Prisma ORM setup
 
 This skill owns ORM version selection for setup and connection work. Preserve the application's ORM version and intended database. A connection repair does not require a major upgrade.
@@ -29,7 +31,7 @@ Use an existing database when supplied. Load `prisma-postgres-setup` only when P
 
 ## 2. Handle requested major upgrades separately
 
-When the user requests a major upgrade, load a workflow that supports the source version and provider. For PostgreSQL 6 or 7 to 8 in one pass, use [prisma-postgres-upgrade](../prisma-postgres-upgrade/SKILL.md); for PostgreSQL 7-to-8 one route at a time, use the [route-by-route guide](https://www.prisma.io/docs/guides/upgrade-prisma-orm/postgresql-incremental); for MongoDB 6-to-8, use [prisma-mongodb-upgrade](../prisma-mongodb-upgrade/SKILL.md). Other providers need an explicitly supported migration path. `prisma-upgrade-v7` covers **6 to 7**; the package-owned `prisma-8` upgrade reference covers updates within 8.
+When the user requests a major upgrade, load a workflow that supports the source version and provider. For PostgreSQL 6 or 7 to 8 in one pass, use `prisma-postgres-upgrade` (upstream reference, not bundled); for PostgreSQL 7-to-8 one route at a time, use the [route-by-route guide](https://www.prisma.io/docs/guides/upgrade-prisma-orm/postgresql-incremental); for MongoDB 6-to-8, use `prisma-mongodb-upgrade` (upstream reference, not bundled). Other providers need an explicitly supported migration path. `prisma-upgrade-v7` covers **6 to 7**; the package-owned `prisma-8` upgrade reference covers updates within 8.
 
 ## 3. Bootstrap a new Prisma 8 application
 
@@ -91,7 +93,7 @@ Use this only when the application has no database it can reach. Confirm that fi
 
 If it names a database the user set up, such as a hosted server or a local one they run, repair that connection instead of offering a new database. When there is no database, tell the user and offer these PostgreSQL options, in this order, and ask before creating anything:
 
-1. `npx create-db@latest`: a temporary Prisma Postgres database with no account and nothing to install. It prints a connection string and a claim URL. The database is deleted after 72 hours unless claimed with a free Prisma account; the output gives the exact deletion time. The create-db section of [provisioning](../prisma-postgres-setup/references/provisioning.md) has the details.
+1. `npx create-db@latest`: a temporary Prisma Postgres database with no account and nothing to install. It prints a connection string and a claim URL. The database is deleted after 72 hours unless claimed with a free Prisma account; the output gives the exact deletion time. The create-db section of `provisioning` (upstream reference, not bundled) has the details.
 2. A local PostgreSQL. **Prisma 8:** PostgreSQL in Docker, as in [A database on your machine](https://www.prisma.io/docs/prisma-orm/local-database). In Prisma 8, `npx prisma dev` runs a Prisma Composer app, so do not offer it as a database. **Prisma 6 and 7:** `npx prisma dev` starts a local Prisma Postgres (on Prisma 6, only releases whose `prisma --help` lists `dev`). With a Prisma 7 driver adapter, use the TCP `postgres://` URL it prints.
 3. The user's own PostgreSQL server or hosting provider: set `DATABASE_URL` to its connection string.
 

@@ -9,10 +9,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`## Citing Scientific Agent Skills`) and pinned package versions (R11). Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/bulk-rnaseq/SKILL.md
-
-# Bulk RNA-seq
-
+> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`
 ## Overview
 
 This skill prepares bulk RNA-seq reads and quantification output for a reproducible gene-level comparison. It owns sample validation, reads-to-counts recipes, and the count/metadata handoff; downstream statistical fitting and enrichment remain in their specialist skills.

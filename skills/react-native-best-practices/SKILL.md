@@ -4,6 +4,8 @@ description: Provides React Native performance optimization guidelines for FPS, 
 license: MIT
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # React Native Best Practices
 
 ## Overview

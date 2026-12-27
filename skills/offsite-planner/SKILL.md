@@ -9,7 +9,7 @@ supersededBy: team-offsite-planner
 
 # Offsite Planner Skill
 
-Offsites fail at the extremes: the all-work version (eight hours of conference room that could have been at the office, plus travel) and the all-vibes version (fun had, nothing changed). The honest design starts by *weighting the purposes* — connection, decisions, planning — because they want different formats, and pretending one agenda serves all three equally serves none. Then: sessions designed like workshops (artifacts, not discussions — [workshop-designer](../workshop-designer/SKILL.md) rules), air between them (the corridor conversations are half the value; schedule the corridors), and the follow-through discipline, because an offsite's ROI is measured two weeks later, on Mondays.
+Offsites fail at the extremes: the all-work version (eight hours of conference room that could have been at the office, plus travel) and the all-vibes version (fun had, nothing changed). The honest design starts by *weighting the purposes* — connection, decisions, planning — because they want different formats, and pretending one agenda serves all three equally serves none. Then: sessions designed like workshops (artifacts, not discussions — `workshop-designer` (upstream reference, not bundled) rules), air between them (the corridor conversations are half the value; schedule the corridors), and the follow-through discipline, because an offsite's ROI is measured two weeks later, on Mondays.
 
 ## What This Skill Produces
 

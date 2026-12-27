@@ -4,9 +4,11 @@ description: Create or update an operational runbook for a recurring task or pro
 argument-hint: "<process or task name>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /runbook
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Create a step-by-step operational runbook for a recurring task or procedure.
 

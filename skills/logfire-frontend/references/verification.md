@@ -34,7 +34,7 @@ Strict Mode do not create duplicate providers or duplicate error reports.
 Use existing read-capable native MCP or the Logfire UI for the exact project.
 Do not require a CLI login or SDK write token for browser setup. If CLI account
 access is specifically needed, use the
-[CLI connection guide](../../logfire-coding-agents/references/connection.md).
+`CLI connection guide` (upstream reference, not bundled).
 Restricted frontend tokens and ordinary SDK write tokens cannot query data.
 
 Use a bounded query for the exercised frontend application and time window:

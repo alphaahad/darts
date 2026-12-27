@@ -14,7 +14,7 @@ Chronic yes is a scheduling decision made by fear — each yes reasonable, the s
 - **The scripts** — the decline by relationship (peer, report, boss, external), each fast-clear-warm
 - **The alternative menu** — the smaller yes, the later yes, the redirect, the resource — attached where honest
 - **The upward version** — the tradeoff frame that converts refusal into prioritization the boss owns
-- **The yes-audit** — the current commitments reviewed for the over-capacity that made no necessary ([task-triage-matrix](../task-triage-matrix/SKILL.md) supplies the evidence)
+- **The yes-audit** — the current commitments reviewed for the over-capacity that made no necessary (`task-triage-matrix` (upstream reference, not bundled) supplies the evidence)
 
 ## Required Inputs
 
@@ -43,7 +43,7 @@ Ask for these if not provided:
 ["Yes to X displaces: [specific costs with dates] — which trade?" · the on-the-record note if overridden]
 
 ## The Pattern Answer (if recurring)
-[The structural fix: the norm, the routing, the [office-hours](../office-hours-design/SKILL.md) lane — instead of decline #15]
+`The structural fix: the norm, the routing, the [office-hours` (upstream reference, not bundled) lane — instead of decline #15]
 
 ## The Yes-Audit
 [Current commitments that would be nos today → their exit moves]

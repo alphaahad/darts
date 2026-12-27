@@ -9,6 +9,8 @@ metadata:
   compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini-cli]
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Wrap-up — close it out
 
 The explicit close-out. Confirm what's live, regenerate the shareable overview,

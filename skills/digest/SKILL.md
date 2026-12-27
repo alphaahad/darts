@@ -4,9 +4,11 @@ description: Generate a daily or weekly digest of activity across all connected 
 argument-hint: "[--daily | --weekly | --since <date>]"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Digest Command
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Scan recent activity across all connected sources and generate a structured digest highlighting what matters.
 

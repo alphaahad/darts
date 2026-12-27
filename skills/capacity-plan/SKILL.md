@@ -4,9 +4,11 @@ description: Plan resource capacity — workload analysis and utilization foreca
 argument-hint: "<team or project scope>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /capacity-plan
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Analyze team capacity and plan resource allocation.
 

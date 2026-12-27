@@ -3,6 +3,8 @@ name: "cdo-review"
 description: "Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data monetization."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:cdo-review — CDO Forcing Questions
 
 **Command:** `/c-level-agents:cdo-review <plan>`
@@ -117,7 +119,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/s
 
 ## Related
 
-- Agent: [`cs-cdo-advisor`](../../agents/cs-cdo-advisor.md)
+- Agent: ``cs-cdo-advisor`` (upstream reference, not bundled)
 - Skill: [`chief-data-officer-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md)
 - Adjacent: `${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/` (contractual constraints), `${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cto-advisor/` (architecture capacity)
 

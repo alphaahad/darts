@@ -3,6 +3,8 @@ name: "brief"
 description: "Use for /c-level-agents:brief, or to frame a strategic question (options, assumptions, success criteria) as a one-page brief before deliberation."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:brief — One-Page Strategy Brief
 
 **Command:** `/c-level-agents:brief <topic>` or `/c-level-agents:brief <office-hours-output>`
@@ -110,7 +112,7 @@ This is also the **artifact handoff** — the next command consumes this file, n
 
 ## Related
 
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
+- Agent: ``cs-chief-of-staff`` (upstream reference, not bundled)
 - Skills: [`context-engine`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/context-engine/SKILL.md), [`board-meeting`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/board-meeting/SKILL.md)
 
 ---

@@ -16,6 +16,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Canva Creator
 
 ## Scope
@@ -66,7 +68,7 @@ Before Stage 1, confirm:
    only the images the approved calendar's slots need. That list is the
    starting photo inventory; ask only about products the store has no
    image for. The pull rules — which fields, the price-claim rule — are in
-   [../social-content-engine/reference/shopify-assets.md](../social-content-engine/reference/shopify-assets.md)
+   `../social-content-engine/reference/shopify-assets.md` (upstream reference, not bundled)
    (written for Shopify; Square's catalog images follow the same steps
    from the tool inventory). With no storefront,
    confirm the path to product photos on disk or that the brand kit is

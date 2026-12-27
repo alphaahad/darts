@@ -4,9 +4,11 @@ description: Audit, document, or extend your design system. Use when checking fo
 argument-hint: "[audit | document | extend] <component or system>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /design-system
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Manage your design system — audit for consistency, document components, or design new patterns.
 

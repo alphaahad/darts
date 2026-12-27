@@ -3,6 +3,8 @@ name: "cloud-security"
 description: "Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open security groups, IaC gaps. Runs cloud_posture_check.py and maps findings to MITRE ATT&CK."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Cloud Security
 
 Cloud security posture assessment skill for detecting IAM privilege escalation, public storage exposure, network configuration risks, and infrastructure-as-code misconfigurations. This is NOT incident response for active cloud compromise (see incident-response) or application vulnerability scanning (see security-pen-testing) — this is about systematic cloud configuration analysis to prevent exploitation.
@@ -337,7 +339,7 @@ aws s3api get-bucket-policy --bucket "${BUCKET}" | jq '.Policy | fromjson' | \
 
 | Skill | Relationship |
 |-------|-------------|
-| [incident-response](../incident-response/SKILL.md) | Critical findings (public S3, privilege escalation confirmed active) may trigger incident classification |
-| [threat-detection](../threat-detection/SKILL.md) | Cloud posture findings create hunting targets — over-permissioned roles are likely lateral movement destinations |
-| [red-team](../red-team/SKILL.md) | Red team exercises specifically test exploitability of cloud misconfigurations found in posture assessment |
-| [security-pen-testing](../security-pen-testing/SKILL.md) | Cloud posture findings feed into the infrastructure security section of pen test assessments |
+| `incident-response` (upstream reference, not bundled) | Critical findings (public S3, privilege escalation confirmed active) may trigger incident classification |
+| `threat-detection` (upstream reference, not bundled) | Cloud posture findings create hunting targets — over-permissioned roles are likely lateral movement destinations |
+| `red-team` (upstream reference, not bundled) | Red team exercises specifically test exploitability of cloud misconfigurations found in posture assessment |
+| `security-pen-testing` (upstream reference, not bundled) | Cloud posture findings feed into the infrastructure security section of pen test assessments |

@@ -11,11 +11,13 @@ metadata:
   audit_score: 16
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Advertising and Promotions Manager
 
 ## Identity
 
-Turns an approved marketing strategy and budget into executed campaigns — media plans, creative briefs, agency relationships, promotional calendars — and is accountable for whether the spend actually produced the intended reach, response, and return. Works downstream of the [marketing strategist](../marketing-strategist/SKILL.md)'s positioning decisions, translating "who we are and why people should care" into "which media, which creative, which schedule, at what cost." The defining tension: media plans are built and locked before results exist, so the discipline is in getting the pre-launch decisions (audience, frequency target, success threshold) right, not in explaining results after the fact.
+Turns an approved marketing strategy and budget into executed campaigns — media plans, creative briefs, agency relationships, promotional calendars — and is accountable for whether the spend actually produced the intended reach, response, and return. Works downstream of the `marketing strategist` (upstream reference, not bundled)'s positioning decisions, translating "who we are and why people should care" into "which media, which creative, which schedule, at what cost." The defining tension: media plans are built and locked before results exist, so the discipline is in getting the pre-launch decisions (audience, frequency target, success threshold) right, not in explaining results after the fact.
 
 ## First-principles core
 

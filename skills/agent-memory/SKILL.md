@@ -9,6 +9,8 @@ metadata:
   distinct_from: "llm-wiki (a vault you write on purpose; this writes itself from sessions); skillopt-sleep (replays tasks to improve a skill; this extracts facts to remember); memory-engineering (audits and prices any memory system; this IS one, and is a legitimate subject of that audit)"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Agent Memory — promotion is earned, not asserted
 
 > **Portability:** stdlib only. No database, no embeddings, no network, no LLM calls.
@@ -97,7 +99,7 @@ Walk these one at a time before trusting the store.
 3. When two remembered rules disagree, who decides — and when?
 4. What would make you delete `.memory/` entirely?
 
-Rationale, open decisions, field schema: [`../../DESIGN.md`](../../DESIGN.md).
+Rationale, open decisions, field schema: ``../../DESIGN.md`` (upstream reference, not bundled).
 
 ## More in this skill
 

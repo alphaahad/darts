@@ -3,6 +3,8 @@ name: "post-mortem"
 description: "Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. Scores it against the original assumptions and dissent."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:post-mortem — Honest Retrospective
 
 **Command:** `/c-level-agents:post-mortem <decision-path>`
@@ -107,7 +109,7 @@ The dissent column from `/c-level-agents:boardroom` is the single most useful pi
 ## Related
 
 - Skill: [`decision-logger`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/decision-logger/SKILL.md)
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
+- Agent: ``cs-chief-of-staff`` (upstream reference, not bundled)
 - Sibling: [`/executive-mentor:postmortem`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/executive-mentor/postmortem/SKILL.md) — adversarial single-decision post-mortem
 
 ---

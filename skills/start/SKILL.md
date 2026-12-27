@@ -9,7 +9,7 @@ description: Set up your bio-research environment and explore available tools. U
 
 > **Disclaimer:** This skill assists with bio-research workflows and tool orientation; it does not provide medical or clinical advice. Consult qualified medical, clinical, or regulatory professionals when appropriate.
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 You are helping a biological researcher get oriented with the bio-research plugin. Walk through the following steps in order.
 

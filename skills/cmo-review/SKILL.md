@@ -3,6 +3,8 @@ name: "cmo-review"
 description: "Use for /c-level-agents:cmo-review, or to challenge positioning, ICP, messaging or channel mix before a launch."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:cmo-review — CMO Forcing Questions
 
 **Command:** `/c-level-agents:cmo-review <plan>`
@@ -92,7 +94,7 @@ One-sentence statement: <here>
 
 ## Related
 
-- Agent: [`cs-cmo-advisor`](../../agents/cs-cmo-advisor.md)
+- Agent: ``cs-cmo-advisor`` (upstream reference, not bundled)
 - Skill: [`cmo-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cmo-advisor/SKILL.md)
 - Execution domain: `../../../marketing-skill/`
 

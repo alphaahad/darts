@@ -3,6 +3,8 @@ name: "ciso-review"
 description: "Challenge a plan touching customer data, compliance or prod access. Use when asked or /c-level-agents:ciso-review."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:ciso-review — CISO Forcing Questions
 
 **Command:** `/c-level-agents:ciso-review <plan>`
@@ -104,7 +106,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/scripts/complia
 
 ## Related
 
-- Agent: [`cs-ciso-advisor`](../../agents/cs-ciso-advisor.md)
+- Agent: ``cs-ciso-advisor`` (upstream reference, not bundled)
 - Skill: [`ciso-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/SKILL.md)
 - Compliance: `../../../ra-qm-team/`
 

@@ -3,6 +3,8 @@ name: "soc2-compliance"
 description: "Use when the user asks to prepare for SOC 2 audits, map Trust Service Criteria, build control matrices, collect audit evidence, perform gap analysis, or assess SOC 2 Type I vs Type II readiness."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # SOC 2 Compliance
 
 > **Disclaimer:** Outputs from this skill are decision support only, not formal audit or legal advice, and do not replace a licensed CPA firm's SOC 2 attestation.
@@ -416,9 +418,9 @@ python scripts/gap_analyzer.py --controls current_controls.json --type type2 --j
 
 ## Cross-References
 
-- **[gdpr-dsgvo-expert](../gdpr-dsgvo-expert/SKILL.md)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
-- **[information-security-manager-iso27001](../information-security-manager-iso27001/SKILL.md)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
-- **[isms-audit-expert](../isms-audit-expert/SKILL.md)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation
+- **`gdpr-dsgvo-expert` (upstream reference, not bundled)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
+- **`information-security-manager-iso27001` (upstream reference, not bundled)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
+- **`isms-audit-expert` (upstream reference, not bundled)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation
 
 ## More in this skill
 

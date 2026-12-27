@@ -21,4 +21,4 @@ python3 scripts/eval_scaffold.py --sheet ./my-agent/build-sheet.json --out ./my-
 | `verdict_reader.py` | grader result → next move (SHIP / SHARPEN / ESCALATE / RESUME) |
 | `eval_scaffold.py` | held-back cases + parallel run plan (≤25 threads) |
 
-Loop discipline: [`../../references/loops-and-workflows.md`](../../references/loops-and-workflows.md).
+Loop discipline: ``../../references/loops-and-workflows.md`` (upstream reference, not bundled).

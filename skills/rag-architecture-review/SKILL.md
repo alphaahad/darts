@@ -48,7 +48,7 @@ the real cause (a confident-but-wrong answer is usually retrieval, not the LLM).
 
 **5. Evaluation gap** — whether retrieval quality (recall@k, MRR) is measured **separately** from answer quality
 (faithfulness, correctness); if not, that's finding #1 — you can't fix what you can't isolate. Pair with an
-[`ai-eval-plan`](../ai-eval-plan/SKILL.md).
+``ai-eval-plan`` (upstream reference, not bundled).
 
 ## Quality Checks
 

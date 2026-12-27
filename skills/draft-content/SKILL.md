@@ -4,9 +4,11 @@ description: Draft blog posts, social media, email newsletters, landing pages, p
 argument-hint: "<content type and topic>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Draft Content
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Generate marketing content drafts tailored to a specific content type, audience, and brand voice.
 

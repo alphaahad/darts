@@ -7,12 +7,12 @@ description: "End the workday on purpose — the ten-minute shutdown that closes
 
 # Shutdown Ritual Skill
 
-The workday that never ends doesn't end because it was never *ended* — open loops hum all evening (the unsent reply, the half-decision, the thing you might forget), and the brain, which can't tell captured from uncaptured, keeps rehearsing all of it. The shutdown is ten minutes of deliberate ending: sweep the loops into the system (written = the hum's off switch), stage tomorrow's start (the named first task — [deep-work-blocking](../deep-work-blocking/SKILL.md) entry ritual's supplier), glance the calendar for ambushes, and *close with the phrase* — the verbal marker that sounds silly and works, because rituals are how brains change state.
+The workday that never ends doesn't end because it was never *ended* — open loops hum all evening (the unsent reply, the half-decision, the thing you might forget), and the brain, which can't tell captured from uncaptured, keeps rehearsing all of it. The shutdown is ten minutes of deliberate ending: sweep the loops into the system (written = the hum's off switch), stage tomorrow's start (the named first task — `deep-work-blocking` (upstream reference, not bundled) entry ritual's supplier), glance the calendar for ambushes, and *close with the phrase* — the verbal marker that sounds silly and works, because rituals are how brains change state.
 
 ## What This Skill Produces
 
 - **The shutdown checklist** — the ten-minute sequence, ordered, tuned to the user's actual systems
-- **The staging step** — tomorrow's first task named and its materials left open ([weekly-review-ritual](../weekly-review-ritual/SKILL.md)'s daily sibling)
+- **The staging step** — tomorrow's first task named and its materials left open (`weekly-review-ritual` (upstream reference, not bundled)'s daily sibling)
 - **The closing phrase** — the state-change marker, chosen by the user, used every time
 - **The boundary rules** — the after-hours contract: what genuinely reopens work (defined narrowly), and the phone mechanics that make the contract keepable
 
@@ -20,13 +20,13 @@ The workday that never ends doesn't end because it was never *ended* — open lo
 
 Ask for these if not provided:
 - **The leak pattern** — what actually intrudes at 9pm: unfinished tasks? Unsent messages? Tomorrow-anxiety? Rumination on the day's friction? The checklist weights toward the real leak
-- **The systems** — where tasks and notes live; the sweep needs destinations ([task-triage-matrix](../task-triage-matrix/SKILL.md) intake), and head-only carriers need the capture habit installed first
+- **The systems** — where tasks and notes live; the sweep needs destinations (`task-triage-matrix` (upstream reference, not bundled) intake), and head-only carriers need the capture habit installed first
 - **The hard stop's reality** — a fixed end time, or variable? Rituals attach best to consistent triggers (the calendar block, the commute, the laptop-close)
-- **The after-hours pressure** — does the job genuinely require evening reachability? The boundary rules negotiate reality, not fantasy ([working-agreements](../working-agreements/SKILL.md) material when it's a team norm problem)
+- **The after-hours pressure** — does the job genuinely require evening reachability? The boundary rules negotiate reality, not fantasy (`working-agreements` (upstream reference, not bundled) material when it's a team norm problem)
 
 ## Framework: The Ritual Rules
 
-1. **Sweep the loops, in writing:** every open thing — the unsent reply (send it in two minutes or task it — [email-triage-system](../email-triage-system/SKILL.md) verbs), the half-decision (task with its next step), the might-forget (captured) — the head emptied into the system. The written loop stops humming; this single step is most of the ritual's power.
+1. **Sweep the loops, in writing:** every open thing — the unsent reply (send it in two minutes or task it — `email-triage-system` (upstream reference, not bundled) verbs), the half-decision (task with its next step), the might-forget (captured) — the head emptied into the system. The written loop stops humming; this single step is most of the ritual's power.
 2. **Stage tomorrow's entry:** the first task named specifically ("finish section 3," not "continue the doc"), its document left open or its materials staged — tomorrow-you starts rolling instead of choosing ([the entry ritual receives this]). The staging also answers tonight's "what about tomorrow?" hum preemptively.
 3. **The ambush glance:** thirty seconds on tomorrow's calendar — the 8:30 meeting discovered tonight is a schedule fact; discovered at 8:25 it's a panic. Anything needing prep gets its task now.
 4. **Close with the phrase, every time:** "shutdown complete" (or the user's variant) — spoken, mildly ridiculous, and effective for the same reason all rituals work: consistent marker, state change. The phrase means *the system has everything; nothing is carried in the head*; earned each time by the sweep that precedes it.

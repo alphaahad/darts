@@ -7,7 +7,7 @@ description: "Keep a team knowledge base alive — the gardener role and its wee
 
 # Knowledge Gardening Skill
 
-Knowledge bases don't die of bad writing — they die of no gardener: pages rot silently, duplicates sprout (because the original wasn't findable), orphans accumulate, and within two years search returns three contradictory versions of everything, teaching everyone to ask humans again. The fix isn't a heroic cleanup (that's the [shared-drive-cleanup](../shared-drive-cleanup/SKILL.md) move, needed once) — it's *gardening*: a named rotating role, a weekly half-hour routine, rot signals with standard fixes, and capture funnels that turn the team's answered-questions and decisions into pages while they're fresh.
+Knowledge bases don't die of bad writing — they die of no gardener: pages rot silently, duplicates sprout (because the original wasn't findable), orphans accumulate, and within two years search returns three contradictory versions of everything, teaching everyone to ask humans again. The fix isn't a heroic cleanup (that's the `shared-drive-cleanup` (upstream reference, not bundled) move, needed once) — it's *gardening*: a named rotating role, a weekly half-hour routine, rot signals with standard fixes, and capture funnels that turn the team's answered-questions and decisions into pages while they're fresh.
 
 ## What This Skill Produces
 
@@ -19,7 +19,7 @@ Knowledge bases don't die of bad writing — they die of no gardener: pages rot 
 ## Required Inputs
 
 Ask for these if not provided:
-- **The garden's state** — page count, the known-rotten zones, whether the [doc-versioning-discipline](../doc-versioning-discipline/SKILL.md) headers exist (they're the gardening substrate; absent, installing them on the top-50 pages is week one)
+- **The garden's state** — page count, the known-rotten zones, whether the `doc-versioning-discipline` (upstream reference, not bundled) headers exist (they're the gardening substrate; absent, installing them on the top-50 pages is week one)
 - **The team's ask-patterns** — where questions get asked and answered (channels, office hours) — the funnels tap the existing flows
 - **The rotation pool** — who can garden (everyone senior enough to judge staleness; rotation spreads both the load and the familiarity)
 - **The platform's tools** — labels, backlinks, analytics (zero-traffic page lists are pruning gold) — the routine uses what exists
@@ -27,9 +27,9 @@ Ask for these if not provided:
 ## Framework: The Gardening Rules
 
 1. **A named gardener or nobody:** the role rotates monthly (spreads knowledge of the garden itself), costs 30 minutes weekly (scoped small enough to actually happen), and is *visible* — the rotation calendar public, the weekly note posted ("gardened: merged the two onboarding pages, flagged 3 stale"). Everyone's-responsibility is the graveyard's origin story.
-2. **The weekly four moves:** (a) triage anything new since last week into the structure ([folder-structure-designer](../folder-structure-designer/SKILL.md) logic for wikis), (b) fix or route the flagged (the ⚠ review-overdue pages — 5-minute owner pings), (c) prune one: archive a zero-traffic or superseded page properly, (d) merge one duplicate pair if found. Four small moves weekly beat quarterly heroics arithmetically and psychologically.
-3. **Rot signals get standard fixes:** stale-flagged → owner ping with the 5-minute review ask · orphan (no owner) → adopt, reassign, or archive · duplicates → merge to the better, pointer from the other · contradicting pages → the [version-chaos-untangler](../version-chaos-untangler/SKILL.md) move at wiki scale (one canonical, one pointer, same day found).
-4. **Funnels feed the garden:** the answered-twice rule (from faq-builder) routes repeat answers into pages · decisions land as links from the decision log · [session-handoff](../session-handoff/SKILL.md) and offboarding notes get harvested for the pages they imply ([spreadsheet-handover](../spreadsheet-handover/SKILL.md) and its cousins). A garden without funnels is maintained-but-shrinking.
+2. **The weekly four moves:** (a) triage anything new since last week into the structure (`folder-structure-designer` (upstream reference, not bundled) logic for wikis), (b) fix or route the flagged (the ⚠ review-overdue pages — 5-minute owner pings), (c) prune one: archive a zero-traffic or superseded page properly, (d) merge one duplicate pair if found. Four small moves weekly beat quarterly heroics arithmetically and psychologically.
+3. **Rot signals get standard fixes:** stale-flagged → owner ping with the 5-minute review ask · orphan (no owner) → adopt, reassign, or archive · duplicates → merge to the better, pointer from the other · contradicting pages → the `version-chaos-untangler` (upstream reference, not bundled) move at wiki scale (one canonical, one pointer, same day found).
+4. **Funnels feed the garden:** the answered-twice rule (from faq-builder) routes repeat answers into pages · decisions land as links from the decision log · `session-handoff` (upstream reference, not bundled) and offboarding notes get harvested for the pages they imply (`spreadsheet-handover` (upstream reference, not bundled) and its cousins). A garden without funnels is maintained-but-shrinking.
 5. **Search health is the KPI:** the garden is working when the team's reflexive move is search-first and the search's first hit is right — measured loosely by the re-ask rate the gardener notices in channels. Rising re-asks = findability rot (naming, duplicates, structure) — a gardening signal, not a training-the-users problem.
 
 ## Output Format

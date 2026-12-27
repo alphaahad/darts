@@ -7,7 +7,7 @@ description: "Turn a pile of newsletters and subscriptions into one skimmable br
 
 # Newsletter Digest Brief Skill
 
-Newsletters are individually reasonable and collectively unreadable — twelve arrivals a week, each 70% padding, each interrupting on its own schedule. The digest move: batch them (the [inbox-unsubscribe-purge](../inbox-unsubscribe-purge/SKILL.md) filter routes them to a label), then process the pile into *one brief* filtered by the reader's actual interests — items extracted with their source and why-it-matters, everything else dropped with a visible count so the reader trusts the filter instead of re-reading behind it.
+Newsletters are individually reasonable and collectively unreadable — twelve arrivals a week, each 70% padding, each interrupting on its own schedule. The digest move: batch them (the `inbox-unsubscribe-purge` (upstream reference, not bundled) filter routes them to a label), then process the pile into *one brief* filtered by the reader's actual interests — items extracted with their source and why-it-matters, everything else dropped with a visible count so the reader trusts the filter instead of re-reading behind it.
 
 ## What This Skill Produces
 

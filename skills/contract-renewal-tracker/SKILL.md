@@ -11,7 +11,7 @@ description: "Never get auto-renewed into another year again — the contract in
 
 # Contract Renewal Tracker Skill
 
-The auto-renewal ambush is a calendar failure wearing a legal costume: the contract renews on March 1, but the *decision* died on January 29 — the 30-day notice deadline nobody tracked (vendor-breakup-email learned this the hard way; this skill prevents needing that lesson). The tracker inventories every contract with the date that matters (notice deadline = renewal date − notice period − decision buffer), alerts at decision-time (not deadline-time — an alert with no time to decide is a countdown to the default), and attaches the renewal *ritual*: every renewal is a negotiation window and a [vendor-comparison-matrix](../vendor-comparison-matrix/SKILL.md)-lite moment, because the rubber-stamp renewal is where pricing quietly ratchets.
+The auto-renewal ambush is a calendar failure wearing a legal costume: the contract renews on March 1, but the *decision* died on January 29 — the 30-day notice deadline nobody tracked (vendor-breakup-email learned this the hard way; this skill prevents needing that lesson). The tracker inventories every contract with the date that matters (notice deadline = renewal date − notice period − decision buffer), alerts at decision-time (not deadline-time — an alert with no time to decide is a countdown to the default), and attaches the renewal *ritual*: every renewal is a negotiation window and a `vendor-comparison-matrix` (upstream reference, not bundled)-lite moment, because the rubber-stamp renewal is where pricing quietly ratchets.
 
 ## What This Skill Produces
 
@@ -30,11 +30,11 @@ Ask for these if not provided:
 
 ## Framework: The Tracker Rules
 
-1. **The act-by date is the only date:** renewal date − notice period − decision buffer (30 days for simple tools, 90 for anything needing a [vendor-comparison-matrix](../vendor-comparison-matrix/SKILL.md) evaluation) = the date on the calendar. Tracking renewal dates instead of act-by dates is the ambush with better documentation.
+1. **The act-by date is the only date:** renewal date − notice period − decision buffer (30 days for simple tools, 90 for anything needing a `vendor-comparison-matrix` (upstream reference, not bundled) evaluation) = the date on the calendar. Tracking renewal dates instead of act-by dates is the ambush with better documentation.
 2. **Alerts carry the decision, not just the date:** the calendar entry names the contract, the cost, the owner, and the question ("Renew CRM at $18k? Act by Feb 15; notice by Mar 1; renews Apr 1") — an alert that requires archaeology to act on gets snoozed into the default.
 3. **The ritual runs three checks before any renewal:** *usage* (are we using what we pay for? — seat counts and feature audits routinely fund the year's savings) · *market* (the 30-minute competitive-scan-lite: has the category moved?) · *the ask* (the renegotiation email — see rule 4). Renew-as-is is a legitimate outcome *of the ritual*; as a default it's a pricing escalator.
 4. **The window is your only leverage:** vendors price renewals expecting rubber stamps — the notice window is the one period where "we're evaluating alternatives" is both true-sounding and consequence-bearing. The playbook asks: multi-year for a discount (only where the tool is proven), seat right-sizing, the competitor quote on the table (the-price-pushback dynamics, reversed — you're the client now). Even the ask that fails costs one email.
-5. **The tracker survives its author:** shared calendar, the inventory in the team's space ([spreadsheet-handover](../spreadsheet-handover/SKILL.md)-grade documentation), owners named per contract, and the quarterly sweep (new contracts in — the intake rule: no signature without an inventory row — departed owners' contracts reassigned). Auto-renewal ambushes cluster in the quarter after the tracker's owner leaves.
+5. **The tracker survives its author:** shared calendar, the inventory in the team's space (`spreadsheet-handover` (upstream reference, not bundled)-grade documentation), owners named per contract, and the quarterly sweep (new contracts in — the intake rule: no signature without an inventory row — departed owners' contracts reassigned). Auto-renewal ambushes cluster in the quarter after the tracker's owner leaves.
 
 ## Output Format
 

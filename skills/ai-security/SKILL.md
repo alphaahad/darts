@@ -3,6 +3,8 @@ name: "ai-security"
 description: "Use when assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or tool abuse. Maps findings to MITRE ATLAS and scores robustness with ai_threat_scanner.py."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # AI Security
 
 AI and LLM security assessment skill for detecting prompt injection, jailbreak vulnerabilities, model inversion risk, data poisoning exposure, and agent tool abuse. This is NOT general application security (see security-pen-testing) or behavioral anomaly detection in infrastructure (see threat-detection) — this is about security assessment of AI/ML systems and LLM-based agents specifically.
@@ -358,7 +360,7 @@ fi
 
 | Skill | Relationship |
 |-------|-------------|
-| [threat-detection](../threat-detection/SKILL.md) | Anomaly detection in LLM inference API logs can surface model inversion attacks and systematic prompt injection probing |
-| [incident-response](../incident-response/SKILL.md) | Confirmed prompt injection exploitation or data extraction from a model should be classified as a security incident |
-| [cloud-security](../cloud-security/SKILL.md) | LLM API keys and model endpoints are cloud resources — IAM misconfiguration enables unauthorized model access (AML.T0012) |
-| [security-pen-testing](../security-pen-testing/SKILL.md) | Application-layer security testing covers the web interface and API layer; ai-security covers the model and agent layer |
+| `threat-detection` (upstream reference, not bundled) | Anomaly detection in LLM inference API logs can surface model inversion attacks and systematic prompt injection probing |
+| `incident-response` (upstream reference, not bundled) | Confirmed prompt injection exploitation or data extraction from a model should be classified as a security incident |
+| `cloud-security` (upstream reference, not bundled) | LLM API keys and model endpoints are cloud resources — IAM misconfiguration enables unauthorized model access (AML.T0012) |
+| `security-pen-testing` (upstream reference, not bundled) | Application-layer security testing covers the web interface and API layer; ai-security covers the model and agent layer |

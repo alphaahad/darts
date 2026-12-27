@@ -37,7 +37,7 @@ Ask for these only if they aren't already provided:
 
 **5. Escalate** — the exact trigger to escalate (time-boxed: "if unresolved in N min" or "if it affects >X users"), **who** to (team/tier), and the **diagnostics to attach** so the next tier doesn't start cold.
 
-**6. Customer comms** — ready snippets for the key moments: acknowledging, mid-resolution update, resolved, and "escalating, here's what's next" (pair with [`support-macro`](../support-macro/SKILL.md)).
+**6. Customer comms** — ready snippets for the key moments: acknowledging, mid-resolution update, resolved, and "escalating, here's what's next" (pair with ``support-macro`` (upstream reference, not bundled)).
 
 **7. Prevention note** — if this issue recurs a lot, the upstream fix/feature to flag to product/eng.
 

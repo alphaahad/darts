@@ -53,7 +53,7 @@ side-effecting actions, and determinism where it matters.
 **4. Cost & latency** — where tokens/steps are spent and how to cut them (cheaper model for sub-steps, caching, fewer round-trips) without losing quality. Pair with `llm-cost-latency-budget`.
 
 **5. Safety** — untrusted input/tool output handled as data not instructions, least-privilege tools, and
-confirmation gates on high-impact actions. Pair with [`llm-guardrails-spec`](../llm-guardrails-spec/SKILL.md).
+confirmation gates on high-impact actions. Pair with ``llm-guardrails-spec`` (upstream reference, not bundled).
 
 **6. Prioritised fix plan** — ordered by impact-to-effort.
 

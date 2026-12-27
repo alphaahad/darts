@@ -3,6 +3,8 @@ name: "ai-act-readiness"
 description: "EU AI Act readiness: risk tier, duties, deadlines. Load whenever AI ships in the EU or the user asks if the Act applies."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 > **Disclaimer:** This skill provides EU AI Act compliance readiness guidance only and does not constitute legal advice. Consult qualified legal counsel for formal regulatory interpretation or compliance sign-off.
 
 # /compliance-os:ai-act-readiness — EU AI Act Forcing Questions
@@ -142,7 +144,7 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 
 ## Related
 
-- Agent: [`cs-ai-act-compliance`](../../agents/cs-ai-act-compliance.md)
+- Agent: ``cs-ai-act-compliance`` (upstream reference, not bundled)
 - Skill: [`eu-ai-act-specialist`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/eu-ai-act-specialist/SKILL.md)
 - Adjacent: `../../skills/compliance-os/`, `../aims-audit/`, `../compliance-readiness/`, `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/gdpr-dsgvo-expert/`
 

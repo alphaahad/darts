@@ -3,6 +3,8 @@ name: "freeze"
 description: "Use for /c-level-agents:freeze, or to put a cooling-off lock on an irreversible decision made under pressure."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:freeze — Cooldown Lock on a Decision
 
 **Command:** `/c-level-agents:freeze <decision-path> <days>`
@@ -94,7 +96,7 @@ Founders have authority. Without an explicit lock + log, every wobble produces a
 ## Related
 
 - Skill: [`decision-logger`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/decision-logger/SKILL.md)
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md) — enforces freezes in routing
+- Agent: ``cs-chief-of-staff`` (upstream reference, not bundled) — enforces freezes in routing
 
 ---
 

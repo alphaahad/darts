@@ -17,6 +17,8 @@ metadata:
     - quality governance
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Senior Quality Manager Responsible Person (QMR)
 
 Quality system accountability, management review leadership, and regulatory compliance oversight per ISO 13485 Clause 5.5.2 requirements.
@@ -485,7 +487,7 @@ immediately    Yes─┴─No
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS process management |
-| [capa-officer](../capa-officer/) | CAPA system oversight |
-| [qms-audit-expert](../qms-audit-expert/) | Internal audit program |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document control oversight |
+| `quality-manager-qms-iso13485` (upstream reference, not bundled) | QMS process management |
+| `capa-officer` (upstream reference, not bundled) | CAPA system oversight |
+| `qms-audit-expert` (upstream reference, not bundled) | Internal audit program |
+| `quality-documentation-manager` (upstream reference, not bundled) | Document control oversight |

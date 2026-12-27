@@ -15,6 +15,8 @@ description: >
 allowed-tools: Read, WebFetch
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Brand Style
 
 One place the owner controls how everything looks and how everything is
@@ -38,7 +40,7 @@ Two paths, both costing the owner almost nothing:
 - **A website link.** Fetch the site (WebFetch) and pull the logo URL,
   primary brand colors (from the CSS, theme, or social-preview image), and
   tagline. The owner does nothing but paste the link. Guidance in
-  [`../smb-onboard/reference/website-research.md`](../smb-onboard/reference/website-research.md).
+  ``../smb-onboard/reference/website-research.md`` (upstream reference, not bundled).
 - **A plain-words description.** "Forest green and cream," "navy and warm
   gray," "like a modern law firm." Translate the words to real colors
   yourself.
@@ -80,7 +82,7 @@ Show what will be stored — Website, Brand colors, Logo, Output preference,
 and Canva brand kit (name and id) when the preference is Canva — and wait
 for the yes. Then update only those fields in the
 `## Business context` block, using the exact field names in
-[`../smb-onboard/reference/onboard-checklist.md`](../smb-onboard/reference/onboard-checklist.md).
+``../smb-onboard/reference/onboard-checklist.md`` (upstream reference, not bundled).
 Never touch the other fields, and never overwrite silently.
 
 Close with the effect, not the mechanics: "Done — every page and document

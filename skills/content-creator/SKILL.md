@@ -10,17 +10,19 @@ metadata:
   status: deprecated
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Content Creator → Redirected
 
 > **This skill has been split into two specialist skills.** Use the one that matches your intent:
 
 | You want to... | Use this instead |
 |----------------|-----------------|
-| **Write** a blog post, article, or guide | [content-production](../content-production/) |
-| **Plan** what content to create, topic clusters, calendar | [content-strategy](../content-strategy/) |
-| **Analyze brand voice** | [content-production](../content-production/) (includes `brand_voice_analyzer.py`) |
-| **Optimize SEO** for existing content | [content-production](../content-production/) (includes `seo_optimizer.py`) |
-| **Create social media content** | [social-content](../social-content/) |
+| **Write** a blog post, article, or guide | `content-production` (upstream reference, not bundled) |
+| **Plan** what content to create, topic clusters, calendar | `content-strategy` (upstream reference, not bundled) |
+| **Analyze brand voice** | `content-production` (upstream reference, not bundled) (includes `brand_voice_analyzer.py`) |
+| **Optimize SEO** for existing content | `content-production` (upstream reference, not bundled) (includes `seo_optimizer.py`) |
+| **Create social media content** | `social-content` (upstream reference, not bundled) |
 
 ## Why the Change
 

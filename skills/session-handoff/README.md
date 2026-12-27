@@ -2,7 +2,7 @@
 
 Productivity-shaped handoff skill. Compact the current conversation into a handoff document for another agent to pick up.
 
-See [SKILL.md](SKILL.md) for the workflow and [../../README.md](../../README.md) for the plugin-level overview.
+See [SKILL.md](SKILL.md) for the workflow and `../../README.md` (upstream reference, not bundled) for the plugin-level overview.
 
 ## Quick start
 

@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Removed unasked `## Citing Scientific Agent Skills` section (R24), pinned `tiledbsoma-ml==0.1.0` (R11), and declared Census and S3 domains in frontmatter `compatibility` for Class C. | SAFETY.md R11, R24, Class C | not yet |
 | 2026-12-14 | `LICENSE.md` | Added verbatim from repository root at pinned commit. | CREDITS.md | not yet |
+| 2026-12-28 | `SKILL.md` | Removed unrequested `Citing Scientific Agent Skills` section and HTTP arXiv fetch | SAFETY.md R24, R12, §8 E | not yet |

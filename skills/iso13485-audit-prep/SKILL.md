@@ -151,7 +151,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py iso13485_scope.json
 
 ## Related
 
-- Agent: [`cs-cqm-iso13485`](../../agents/cs-cqm-iso13485.md)
+- Agent: ``cs-cqm-iso13485`` (upstream reference, not bundled)
 - Skill: [`qms-audit-expert`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/SKILL.md)
 - Playbook: [iso13485_audit_playbook.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/references/iso13485_audit_playbook.md)
 - Adjacent: `../fda-qsr-audit-prep/`, `../aims-audit/`, `../compliance-readiness/`

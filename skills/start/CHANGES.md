@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-14 | `SKILL.md` | Added R23 bio-research/non-clinical disclaimer; added R11 confirmation, release-tag pinning, and checksum/signature verification guidance for optional binary MCP server downloads (`txg-node.mcpb`, `tooluniverse.mcpb`). | SAFETY.md R11, R23 | not yet |
 | 2026-12-14 | `LICENSE` | Added verbatim from repository root at pinned commit. | CREDITS.md | not yet |
+| 2026-12-28 | `SKILL.md` | Converted dangling out-of-folder relative markdown links to plain text | SAFETY.md R9 | not yet |

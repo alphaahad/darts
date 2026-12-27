@@ -22,7 +22,7 @@ Ask for these if not provided:
 - **The basics** — role, manager, intended last day, contractual/customary notice period
 - **The reason and the temperature** — leaving happy, leaving burned, leaving for a rival? The letter stays identical; the *conversation* script changes
 - **What's at stake in the exit** — unvested equity dates, bonus payment dates, non-compete concerns, references wanted — timing may need to move for these
-- **Any special context** — remote manager (video call, not email ambush), toxic situation (shorter script, HR cc'd), or counteroffer expected (see [counteroffer-decoder](../counteroffer-decoder/SKILL.md))
+- **Any special context** — remote manager (video call, not email ambush), toxic situation (shorter script, HR cc'd), or counteroffer expected (see `counteroffer-decoder` (upstream reference, not bundled))
 
 ## Framework: The Clean-Exit Rules
 

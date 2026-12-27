@@ -7,7 +7,7 @@ description: "Triage an overwhelming task list into what actually gets done — 
 
 # Task Triage Matrix Skill
 
-Task lists overwhelm because everything on them claims equal standing — the strategic project and the reply-to-Bob sit as peers, and urgency (the loudest signal) wins by default, which is how important-not-urgent work starves for months. The classic urgent/important matrix helps but needs two honest corrections: *urgency is usually inherited, not assessed* (someone else's "ASAP" is a claim, not a fact — audit it), and *the matrix without verbs is a mural* — every task leaves triage with one of four: do (now, timeboxed), schedule (a real calendar block, not "later"), delegate (with the [delegation-brief](../delegation-brief/SKILL.md)), or drop (explicitly, with permission granted).
+Task lists overwhelm because everything on them claims equal standing — the strategic project and the reply-to-Bob sit as peers, and urgency (the loudest signal) wins by default, which is how important-not-urgent work starves for months. The classic urgent/important matrix helps but needs two honest corrections: *urgency is usually inherited, not assessed* (someone else's "ASAP" is a claim, not a fact — audit it), and *the matrix without verbs is a mural* — every task leaves triage with one of four: do (now, timeboxed), schedule (a real calendar block, not "later"), delegate (with the `delegation-brief` (upstream reference, not bundled)), or drop (explicitly, with permission granted).
 
 ## What This Skill Produces
 
@@ -19,7 +19,7 @@ Task lists overwhelm because everything on them claims equal standing — the st
 ## Required Inputs
 
 Ask for these if not provided:
-- **The list, complete** — everything: the tool's tasks, the sticky notes, the head's carry ([weekly-review-ritual](../weekly-review-ritual/SKILL.md) sweep-grade completeness); triaging half a list re-runs next week
+- **The list, complete** — everything: the tool's tasks, the sticky notes, the head's carry (`weekly-review-ritual` (upstream reference, not bundled) sweep-grade completeness); triaging half a list re-runs next week
 - **What important means here** — importance needs a referent: the quarter's goals, the role's real mandate ("important to whom, for what?"); without it the matrix runs on mood
 - **The real deadlines vs. the claimed** — per urgent-claiming task: who set the date, what actually happens if it slips (the audit's raw material)
 - **The delegation reality** — who could take what; a delegate-verb with nobody to receive it is a schedule-verb in denial

@@ -3,6 +3,8 @@ name: "decide"
 description: "Use for /c-level-agents:decide, or right after the founder approves a boardroom memo, to log it as a durable decision."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # /c-level-agents:decide — Log the Decision
 
 **Command:** `/c-level-agents:decide <memo-path>`
@@ -96,8 +98,8 @@ The biggest risk in approved decisions is forgetting why someone disagreed. When
 ## Related
 
 - Skill: [`decision-logger`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/decision-logger/SKILL.md)
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
-- Bridge: [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
+- Agent: ``cs-chief-of-staff`` (upstream reference, not bundled)
+- Bridge: ``../../references/llm-wiki-bridge.md`` (upstream reference, not bundled)
 
 ---
 

@@ -45,7 +45,7 @@ Ask for these only if they aren't already provided:
 
 **6. Escalation & handoff** — the triggers that stop the agent and route to a human (low confidence, repeated failure, out-of-scope request, high-risk action).
 
-**7. Evaluation** — task success rate, action correctness, and safety (false-action rate). Define with an [`ai-eval-plan`](../ai-eval-plan/SKILL.md), and test on adversarial/trap tasks.
+**7. Evaluation** — task success rate, action correctness, and safety (false-action rate). Define with an ``ai-eval-plan`` (upstream reference, not bundled), and test on adversarial/trap tasks.
 
 **8. Failure handling** — timeouts, tool errors, hallucinated tool calls, and the safe default (stop and ask, never guess on a high-risk action).
 

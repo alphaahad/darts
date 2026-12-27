@@ -4,9 +4,11 @@ description: Build a marketing performance report with key metrics, trend analys
 argument-hint: "<time period or campaign>"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Performance Report
 
-> If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
+> If you see unfamiliar placeholders or need to check which tools are connected, see `CONNECTORS.md` (upstream reference, not bundled).
 
 Generate a marketing performance report with key metrics, trend analysis, insights, and optimization recommendations.
 

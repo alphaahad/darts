@@ -35,7 +35,7 @@ Ask for these only if they aren't already provided:
 
 **5. Lessons log** — 2–4 transferable lessons to carry into your standard process / proposal / SOW (e.g. "add an acceptance window clause," "price discovery separately").
 
-**6. Grow the relationship** — the explicit next step: the **follow-on/renewal** to propose, the **testimonial** to request (while they're happy — pair with [`case-study-writeup`](../case-study-writeup/SKILL.md)), and the **referral ask** ("who else do you know wrestling with this?"). Don't let a good engagement just end.
+**6. Grow the relationship** — the explicit next step: the **follow-on/renewal** to propose, the **testimonial** to request (while they're happy — pair with ``case-study-writeup`` (upstream reference, not bundled)), and the **referral ask** ("who else do you know wrestling with this?"). Don't let a good engagement just end.
 
 ## Quality Checks
 

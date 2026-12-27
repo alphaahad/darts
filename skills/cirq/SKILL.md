@@ -10,12 +10,7 @@ metadata:
   skill-author: K-Dense Inc.
 ---
 
-> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`## Citing Scientific Agent Skills`), pinned `ply==3.11` (R11), and declared quantum-provider domains in frontmatter compatibility for Class C. Original: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cirq/SKILL.md
-
-# Cirq - Quantum Computing with Python
-
-Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators.
-
+> Modified by Skilling, 2026-12-14: removed unasked R24 citation insertion section (`
 ## When to Use This Skill
 
 Use this skill when:

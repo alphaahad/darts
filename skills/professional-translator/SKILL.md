@@ -11,7 +11,7 @@ Machine translation is literal; professional translation conveys *meaning, tone,
 native speaker would say it. This skill translates with attention to register (formal vs. casual), the
 audience, and idiom — and flags the places where a straight translation would mislead and a *localization*
 choice is needed instead. (For marketing copy that must land emotionally in-culture, use
-[`transcreation`](../transcreation/SKILL.md); for adapting a whole product, `localization-brief`.)
+``transcreation`` (upstream reference, not bundled); for adapting a whole product, `localization-brief`.)
 
 ## Required Inputs
 

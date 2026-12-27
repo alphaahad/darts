@@ -396,6 +396,15 @@ esearch-finance, and aligned
 - Fixed: dirty working tree & stray root test scripts (`run_test.py`, `run_tests.py`); `parasite-and-pr` `license_file` (`LICENSE` -> `LICENSE.md`); 29 placeholder `"Skill for <id>."` descriptions populated from frontmatter; 3 invalid `data/data-eng` roles -> `engineering/data-eng`; `sap-btp-cloud-identity-services` missing `copyleft` label; `literature-review` historical rejection follow-up note; `/stats/` literal `&middot;` escaping bug in `scripts/build_site.py`; `ResizeObserver` loop console error in `site/src/assets/footer-dots.js`; and `WinError 10038` cleanup order in `tests/test_phase3_conformance.py`.
 - Escalated for future scoped passes: 51 earlier `K-Dense-AI` `R24` citation blocks, 347 earlier `R9` dangling relative links, 9 `R23` regex spot-checks, `.vercelignore` hiding `reviews/` counts on live `/stats/` & `/proof/`, and `everyday-digital-reset.json` `"segment": "everyday-people"` naming.
 
+## 2026-12-28 - All 5 QA escalations resolved
+
+- **Escalation 1 (`R24`):** audited all 51 regex hits; 43 were existing `Modified by Darts` removal notices and **8** actual `## Citing Scientific Agent Skills` blocks were removed (`0` remaining).
+- **Escalation 2 (`R9`):** converted all **347** dangling out-of-folder `../` markdown links across **201** skills to plain text (`CHANGES.md` + top notice + `modified: true`; `0` ND-licence skips).
+- **Escalation 3 (`R23`):** verified all 9 flagged regulated-market skills already carry non-advice / qualified-professional boundary wording (English or Chinese).
+- **Escalation 4 (live `/stats/` & `/proof/` counts):** added `site/src/proof-counts.json` (`494` sandbox reports, `248` clean / `213` review / `33` unrecorded, `28` rejection records) and updated `scripts/build_site.py` to fall back to it when `reviews/` is excluded by `.vercelignore`.
+- **Escalation 5 (kit segment naming):** updated `kits/everyday-digital-reset.json` `"segment"` from `"everyday-people"` to `"everyday"`.
+- Kept the **41** `mohitagw15856/pm-claude-skills` Class B/C skills in `awaiting-sign-off` under the `1,282` grandfathering cap.
+
 ## Open items
 
 - **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).

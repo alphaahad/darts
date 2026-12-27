@@ -3,6 +3,8 @@ name: "fda-qsr-audit-prep"
 description: "Use for /compliance-os:fda-qsr-audit-prep, or before an FDA inspection, QMSR internal audit or Form 483 response."
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 > **Disclaimer:** This skill provides FDA QSR audit-preparation guidance only and does not constitute legal or medical-device regulatory advice. Consult qualified regulatory or legal counsel for formal compliance decisions.
 
 # /compliance-os:fda-qsr-audit-prep — FDA QSR Forcing Questions
@@ -149,7 +151,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py fda_qsr_scope.json
 
 ## Related
 
-- Agent: [`cs-fda-qsr-auditor`](../../agents/cs-fda-qsr-auditor.md)
+- Agent: ``cs-fda-qsr-auditor`` (upstream reference, not bundled)
 - Skill: [`fda-consultant-specialist`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md)
 - Adjacent: `../iso13485-audit-prep/`, `../compliance-readiness/`
 

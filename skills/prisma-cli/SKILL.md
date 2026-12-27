@@ -7,9 +7,11 @@ metadata:
   version: "7.9.1"
 ---
 
+> Modified by Darts, 2026-12-28: converted dangling out-of-folder relative links to plain text (SAFETY.md R9).
+
 # Prisma ORM 7 CLI reference
 
-These commands and examples apply to **Prisma ORM 7** only. For setup, connection repair, or a Prisma 8 application, load [prisma-orm-setup](../prisma-orm-setup/SKILL.md).
+These commands and examples apply to **Prisma ORM 7** only. For setup, connection repair, or a Prisma 8 application, load `prisma-orm-setup` (upstream reference, not bundled).
 
 Use the project's version-matched CLI. Do not install a floating `prisma@latest` to run these commands.
 
@@ -235,7 +237,7 @@ Load environment variables explicitly in `prisma.config.ts`, commonly with `dote
 import 'dotenv/config'
 ```
 
-`prisma init` writes the placeholder `DATABASE_URL="postgresql://user:password@localhost:5432/mydb"`. If `DATABASE_URL` still holds it, is unset, or names a server that cannot be reached, follow [No working database](../prisma-orm-setup/SKILL.md#no-working-database) in `prisma-orm-setup` before running `migrate` or `db` commands.
+`prisma init` writes the placeholder `DATABASE_URL="postgresql://user:password@localhost:5432/mydb"`. If `DATABASE_URL` still holds it, is unset, or names a server that cannot be reached, follow `No working database` (upstream reference, not bundled) in `prisma-orm-setup` before running `migrate` or `db` commands.
 
 ## Rule Files
 

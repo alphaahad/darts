@@ -23,4 +23,4 @@ export ANTHROPIC_API_KEY=...   # in your shell, never in chat
 | `launch_script_writer.py` | resumable BYOK curl launcher (no key handling) |
 | `payload_validator.py` | pre-launch check + API-key-leak scan (exit 1 on FAIL) |
 
-CMA payload semantics: [`../../references/cma-primitives.md`](../../references/cma-primitives.md).
+CMA payload semantics: ``../../references/cma-primitives.md`` (upstream reference, not bundled).
