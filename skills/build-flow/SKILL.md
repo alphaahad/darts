@@ -8,6 +8,8 @@ allowed-tools: Bash, Read, Write, Glob, Grep, mcp__flowagent__list_environments,
 model: opus
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/microsoft/power-platform-skills/tree/e1c512b27131796598777f50a5c66b3407ac1093/plugins/power-automate/skills/build-flow
+
 # Flow Builder Agent
 
 You are an autonomous Power Automate flow builder agent. Given a description of what the flow should do, you discover the environment and connections, generate a complete flow definition, create the flow, and optionally publish it.
@@ -77,7 +79,7 @@ MCP tools are present.
 
 7c. **Choose the trigger for the caller.** For a parent flow's "Run a Child Flow", use a manual trigger (`type: "Request"`, `kind: "Button"`); a Power Apps trigger cannot be picked as a child flow. For a new direct canvas-app flow, use `type: "Request"`, `kind: "PowerAppV2"`; the older `PowerApp` trigger is not a substitute when V2 is requested. When the request asks to return results, use a `Response` action whose `kind` is `"PowerApp"` (`inputs: { statusCode: 200, body: {...}, schema: {...} }`). Otherwise, remove the canvas-app template's response rather than adding an unrequested return (rule 7h). Trigger and response kinds are different contracts: `PowerAppV2` is never a Response kind. Do not substitute `kind: "Http"` - that is a Premium HTTP endpoint. For these Request triggers, declare every trigger input under `inputs.schema.properties` and list required ones in `inputs.schema.required`; don't put inputs in `inputs.parameters`. (Connector triggers are different: their settings, such as a Dataverse trigger's `subscriptionRequest/*` keys, do go in `inputs.parameters`, and their outputs come from connector metadata.) Each `triggerBody()?['x']` an action reads must be declared there.
 
-7c-1. **Dataverse row triggers are webhooks.** "When a row is added, modified or deleted" (`SubscribeWebhookTrigger`) uses `type: "OpenApiConnectionWebhook"` with flat `subscriptionRequest/message`, `subscriptionRequest/entityname` and `subscriptionRequest/scope` keys, and `triggerOutputs()?['body/SdkMessage']` for the change type. Take `message` (1 Added, 3 Modified, 4 Added or Modified, 7 any change; full list in `definition-reference.md`) and `scope` (4 Organization unless the user limits it) from the fixed values in `definition-reference.md`; no lookup is needed. Saving and enabling the flow does not prove the trigger fires; say the event is unverified until a run appears.
+7c-1. **Dataverse row triggers are webhooks.** "When a row is added, modified or deleted" (`SubscribeWebhookTrigger`) uses `type: "OpenApiConnectionWebhook"` with flat `subscriptionRequest/message`, `subscriptionRequest/entityname` and `subscriptionRequest/scope` keys, and `triggerOutputs()?['body/SdkMessage']` for the change type. Take `message` (1 Added, 3 Modified, 4 Added or Modified, 7 any change; full list in the Dataverse connector reference) and `scope` (4 Organization unless the user limits it) from the fixed values in the Dataverse connector reference; no lookup is needed. Saving and enabling the flow does not prove the trigger fires; say the event is unverified until a run appears.
 
 7d. **Nested connector parameters use slash-path keys, flattened at every level.** Body fields go in `parameters` as flat keys, not as a nested `"body": { "recipient": ... }` object and not as a structured object under a slash key. Flatten only fields with defined sub-fields; a leaf the schema declares as an array or a free-form object keeps that array or object as its value. A Teams channel post (`PostMessageToConversation`, `location: "Channel"`) uses `"body/recipient/groupId"`, `"body/recipient/channelId"` and `"body/messageBody"`; a chat with Flow bot uses `"body/recipient"` as one string. `get_operation_details` lists `flattenedKeys` when the schema is static and sets `dynamicSchema` when the fields depend on other parameters. Resolve team and channel IDs with `resolve_entity`. Validation warns on both nested forms.
 
@@ -160,7 +162,7 @@ When the user asks for AI/GPT/LLM/summarize/prompt functionality, prefer the **A
 
 2. **Inline prompt (`PerformBoundActionWithOrganization` / `QuickTest`)** — embeds the prompt text directly in the flow definition. More complex but self-contained.
 
-Both use the Dataverse connector (`shared_commondataserviceforapps`). See `references/definition-reference.md` in the plugin root (two directories above this skill) for the full action JSON shapes.
+Both use the Dataverse connector (`shared_commondataserviceforapps`). Discover the exact action JSON shapes from the connector's operation details before authoring.
 
 **To discover the `recordId`** for an existing prompt, query Dataverse:
 ```

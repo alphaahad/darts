@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\build-flow",
+ "content_sha256": "82bb6c5d84793a6b1605a62565d7bd538ebccc1ca89c74e1413ad6f157df7eb9",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 656,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 22515,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1984,
+   "kind": "text"
+  }
+ ]
+}

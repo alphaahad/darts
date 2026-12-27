@@ -1,0 +1,49 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\amazon-competitor-analysis",
+ "content_sha256": "d6f07ced915265778854a712403c967d4d56ae02828e9e7e0d254776c32c9e6c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-27 | `SKILL.md` | Removed the unpinned `npx skills add` install block and the unasked Nexscope referral/promotio",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 676,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4156,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2019,
+   "kind": "text"
+  }
+ ]
+}

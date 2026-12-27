@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\album-dashboard",
+ "content_sha256": "efcee3de7bcfdfaccc45759054e4671de57db88fb17806ef8b38ab6f503a3d1c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "creativecommons.org": [
+   "LICENSE:116"
+  ],
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 6556,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4869,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1917,
+   "kind": "text"
+  }
+ ]
+}

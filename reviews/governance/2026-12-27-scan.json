@@ -1,0 +1,49 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\governance",
+ "content_sha256": "4100df5a1a2f1316ff3747f8740bd8f87063f7e221057c32ef39e92d9e43b387",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R14",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "agent configuration: | 2026-12-27 | `SKILL.md` | Removed external-kit `${CLAUDE_SKILL_DIR}/../../../` paths, the external kit install block, and the step that e",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 705,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2574,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1956,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\block-deal-monitor",
+ "content_sha256": "0084128b8a5d6d664618b45215197301ce4f8e09cce40d52d2addfc99472bb68",
+ "files": 8,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:7",
+   "references/data-queries.md:3",
+   "source.json:24",
+   "source.json:32"
+  ],
+  "www.apache.org": [
+   "LICENSE:4",
+   "LICENSE:186",
+   "LICENSE:195",
+   "LICENSE.txt:7"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 3,
+   "detail": "package install (check pinning): - **2026-12-21** - `SKILL.md` and `references/data-queries.md`: removed instructions that installed and ran an external data to",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 872,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11274,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE.txt",
+   "bytes": 566,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2583,
+   "kind": "text"
+  },
+  {
+   "file": "references/data-queries.md",
+   "bytes": 3279,
+   "kind": "text"
+  },
+  {
+   "file": "references/methodology.md",
+   "bytes": 8748,
+   "kind": "text"
+  },
+  {
+   "file": "references/output-template.md",
+   "bytes": 1392,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2045,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\etsy-competitor-analysis",
+ "content_sha256": "801b06025d73b3347340c2133f26e627c66bca494124e0bac2d378c88d1c4e4c",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-21 | `SKILL.md` | Removed the `npx skills add` install section, the Nexscope pitch in Limitations and the \"Built",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 725,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1512,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1990,
+   "kind": "text"
+  }
+ ]
+}

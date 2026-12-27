@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\growth-skills",
+ "content_sha256": "1082ded8e4653372eeeb2ba85186f87d27cc375bf5939aa12cd377668d2e181d",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:26",
+   "source.json:34"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1071,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2346,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1955,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\create-flow",
+ "content_sha256": "d7beec448d1e60998573f282c78d8d2806034a347be6b86017dc52e2acea80da",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13163,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1937,
+   "kind": "text"
+  }
+ ]
+}

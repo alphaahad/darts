@@ -1,0 +1,43 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\dev-browser",
+ "content_sha256": "1534943ae9a5535d30eb68b4affe0f3c45d495217b720c123f6e261ecaaebf3f",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "example.com": [
+   "SKILL.md:23"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 710,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1068,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2139,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1908,
+   "kind": "text"
+  }
+ ]
+}

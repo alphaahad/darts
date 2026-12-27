@@ -1,0 +1,39 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\derive-metric",
+ "content_sha256": "7179efebc6f713446065d42b34cdee7ed9ba52cd6a1a4ce05268322e5a983baf",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 827,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1141,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4052,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1962,
+   "kind": "text"
+  }
+ ]
+}

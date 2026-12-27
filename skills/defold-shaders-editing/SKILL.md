@@ -3,13 +3,15 @@ name: defold-shaders-editing
 description: "Creates and edits Defold shader files (.vp, .fp, .glsl). Use when asked to create, modify, or configure any Defold vertex shader, fragment shader, or GLSL include file."
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/indiesoftby/defold-agent-config/tree/da5bd18f7f7114af0e0f09fa3bb3a26f091845fd/.agents/skills/defold-shaders-editing
+
 # Editing Defold Shaders
 
 Creates and edits Defold shader files: vertex programs (`.vp`), fragment programs (`.fp`), and GLSL include snippets (`.glsl`).
 
 ## When to use
 
-This skill covers GLSL shader files used in Defold's rendering pipeline. It does NOT cover `.material` files — for those, use the `defold-proto-file-editing` skill (see `references/material.md`).
+This skill covers GLSL shader files used in Defold's rendering pipeline. It does NOT cover `.material` files — for those, use the `defold-proto-file-editing` skill.
 
 ## Shader pipeline and GLSL version
 
@@ -194,7 +196,7 @@ Use header guards in `.glsl` snippets to prevent double-inclusion:
 
 ## Relationship with materials
 
-Shaders and materials (`.material`) are tightly coupled. The material file defines **what data** the shader receives. For material file editing, use the `defold-proto-file-editing` skill (reference: `references/material.md`).
+Shaders and materials (`.material`) are tightly coupled. The material file defines **what data** the shader receives. For material file editing, use the `defold-proto-file-editing` skill.
 
 ### Constants (uniforms)
 

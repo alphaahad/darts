@@ -293,6 +293,20 @@ entries short; link to the detailed record instead of copying it.
   notices and `CHANGES.md` rows, `modified: true`, and remain
   `awaiting-sign-off` for human sign-off.
 
+## 2026-12-27 - Class A queue Wave 1 (first 61 alphabetically)
+
+- Scanned and read all 61 awaiting-sign-off Class A skills against SAFETY.md
+  R1–R24 and section 5 (`reviews/CLASS-A-WAVE1-2026-12-27.md`, fresh scans at
+  `reviews/<id>/2026-12-27-scan.json`).
+- **44 clean** and ready for human sign-off; **9 fixed in place** (R9/R11/R24:
+  three Nexscope promo/unpinned-install skills, `automate-me`, `claude-for-legal`,
+  `data-management-plan`, `build-flow`, `defold-shaders-editing`, `governance`);
+  **8 reclassified** (1 `ablation-planner` → B, 7 → C:
+  `ads-launch`, `apple-reminders`, `build-flow`, `create-flow`,
+  `cross-host-rig-commands`, `dev-browser`, `icp-deep-scanner`); **1 rejected**
+  (`content-planner`, R9/R19 redirect stub, `reviews/rejected/content-planner.md`).
+- All 60 survivors remain `awaiting-sign-off`; no skill was self-approved.
+
 ## Open items
 
 - **Remaining awaiting queue (165)**: 122 Class A skills, 2 `R10` script splits

@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\data-management-plan",
+ "content_sha256": "6c9db15e3b0720bbe48951e55a44c6d693e8b92d4ea9c38827d191495af126dd",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 684,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1078,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10884,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2095,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\claude-for-legal",
+ "content_sha256": "840730d7cc2778beb57a6cd1e0e24fa27790fd40013cf28f9b7a8a3ef5afa018",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "CHANGES.md:9",
+   "SKILL.md:5",
+   "SKILL.md:8",
+   "SKILL.md:16"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 9,
+   "detail": "npx runs a package from the registry: - `SKILL.md`: Removed the unpinned `npx skills add` install suggestion (kept the upstream GitHub link and exact plugin com",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 766,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11341,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4249,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2087,
+   "kind": "text"
+  }
+ ]
+}

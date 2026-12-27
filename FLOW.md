@@ -189,13 +189,21 @@ flowchart TD
   P13S3 --> P14S0
   P14S0 --> P14S1
   P14S1 --> P14S2
-  subgraph NOW[Current work]
-    N1["Registry: 2716 approved (A 2290, B 215, C 211) and 165 awaiting sign-off (A 122, B 16, C 27)"]
-    N2["Class B/C queue: sandbox reports 43/43"]
-    N3["Independent second reviews: 10/43 written"]
-    N4["Maintainer sign-off: pending for all 43 queued skills"]
+  subgraph P15[2026-12-27 - Class A queue Wave 1 (first 61 alphabetically)]
+    P15S0["Scanned and read all 61 awaiting-sign-off Class A skills against SAFETY.md R1–R24 an ..."]
+    P15S1["44 clean and ready for human sign-off; 9 fixed in place (R9/R11/R24: three Nexscope ..."]
+    P15S2["All 60 survivors remain awaiting-sign-off; no skill was self-approved."]
   end
-  P14S2 --> N1
+  P14S2 --> P15S0
+  P15S0 --> P15S1
+  P15S1 --> P15S2
+  subgraph NOW[Current work]
+    N1["Registry: 2716 approved (A 2290, B 215, C 211) and 164 awaiting sign-off (A 113, B 17, C 34)"]
+    N2["Class B/C queue: sandbox reports 43/51"]
+    N3["Independent second reviews: 10/51 written"]
+    N4["Maintainer sign-off: pending for all 51 queued skills"]
+  end
+  P15S2 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (165)"]

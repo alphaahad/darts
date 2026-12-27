@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\automate-me",
+ "content_sha256": "a3bc00c5b8b775b073b0aa661970772b53241e02ab6a5c640a32cd41994ac6a9",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:3",
+   "CHANGES.md:15",
+   "SKILL.md:6",
+   "source.json:21",
+   "source.json:29"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1435,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8099,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2181,
+   "kind": "text"
+  }
+ ]
+}

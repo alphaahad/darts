@@ -7,9 +7,11 @@ allowed-tools: ["Read", "Grep", "Glob", "Write", "Agent", "Task"]
 effort: medium
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/pedrohcgs/claude-code-my-workflow/tree/fe7077463c06e6d1572bb6c13d1b00525a4ff28e/.claude/skills/data-management-plan
+
 # `/data-management-plan` — Funder-Compliant DMP Generator
 
-Produce a Data Management Plan ready to paste into a funder portal. This skill writes the prose and structure; it does **not** submit anywhere. It is a **composition** skill — it folds the disclosure-avoidance / IRB rules from [`.claude/rules/confidential-data.md`](../../rules/confidential-data.md) and the environment + replication-package plan from `/capture-environment` and `/replication-package` into a single funder-shaped document.
+Produce a Data Management Plan ready to paste into a funder portal. This skill writes the prose and structure; it does **not** submit anywhere. It is a **composition** skill — it folds the disclosure-avoidance / IRB rules from the project's institutional policy and the environment + replication-package plan from `/capture-environment` and `/replication-package` into a single funder-shaped document.
 
 ## When to use
 
@@ -63,7 +65,7 @@ For any required field the input does not supply, write `[CLARIFY: <specific que
 
 ### Phase 2 — Fold in disclosure-avoidance + IRB constraints (only if `sensitive = true`)
 
-Pull the relevant rules from [`.claude/rules/confidential-data.md`](../../rules/confidential-data.md) and weave them into the **access & sharing** and **preservation** sections:
+Pull the relevant institutional restricted-data and IRB rules, if any, and weave them into the **access & sharing** and **preservation** sections:
 
 - **Restricted data → describe the access path, not the data.** State the data provider, the DUA/restricted-use agreement, and how a replicator obtains access (e.g., FSRDC application, openICPSR restricted-access tier, provider application). The data itself is *not* deposited; the *path to it* is.
 - **Human-subjects → IRB + minimization.** Reference the IRB protocol number (or `[CLARIFY:]`), the consent terms governing sharing, and the de-identification plan. Shared outputs are de-identified per the consent.
@@ -109,13 +111,13 @@ The **funder checklist** is a table: each required section → present? → comp
 
 ## Cross-references
 
-- [`.claude/rules/confidential-data.md`](../../rules/confidential-data.md) — restricted-data / IRB / disclosure-avoidance rules folded in at Phase 2.
-- `.claude/skills/disclosure-check/SKILL.md` — pre-release disclosure scan the plan commits released outputs to.
-- `.claude/skills/capture-environment/SKILL.md` — the environment-capture mechanism Phase 3 references.
-- `.claude/skills/replication-package/SKILL.md` — the replication-package builder Phase 3 commits to.
-- `.claude/skills/grant-proposal/SKILL.md` — follows this skill (via an Agent that reads this SKILL.md) for the proposal's data-management section.
-- [`.claude/skills/preregister/SKILL.md`](../preregister/SKILL.md) — sibling document-generator; shares the MUST/`[CLARIFY:]` + post-flight conventions.
-- [`.claude/rules/replication-protocol.md`](../../rules/replication-protocol.md) — the reproducibility contract the deposited package must satisfy.
+- Institutional restricted-data / IRB / disclosure-avoidance rules (supplied by the project), folded in at Phase 2.
+- Companion `disclosure-check` skill (if installed): pre-release disclosure scan the plan commits released outputs to.
+- Companion `capture-environment` skill (if installed): the environment-capture mechanism Phase 3 references.
+- Companion `replication-package` skill (if installed): the package builder Phase 3 commits to.
+- Companion `grant-proposal` skill (if installed): follows this skill for the proposal's data-management section.
+- Sibling `preregister` skill (if installed): shares the MUST/`[CLARIFY:]` + post-flight conventions.
+- The project's reproducibility contract (if any), which the deposited package must satisfy.
 
 ## What this skill does NOT do
 

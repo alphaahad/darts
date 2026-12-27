@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\ads-test",
+ "content_sha256": "cc9eb6c40b9a19522fd0eb8c4a3c03e45e240c5ffef41bad33eb43ad40f1124c",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1085,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1254,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1935,
+   "kind": "text"
+  }
+ ]
+}

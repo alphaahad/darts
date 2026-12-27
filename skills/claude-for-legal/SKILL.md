@@ -14,7 +14,7 @@ metadata:
 ## Source Repository
 
 - **GitHub:** [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal)
-- **Install upstream:** `/plugin install commercial-legal@claude-for-legal` (Claude Code) or `npx skills add anthropics/claude-for-legal`
+- **Install upstream:** `/plugin install commercial-legal@claude-for-legal` (Claude Code)
 
 Verified citations via CourtListener, Trellis, and Westlaw (via Thomson Reuters CoCounsel plugin).
 

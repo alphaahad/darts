@@ -1,0 +1,48 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\ecommerce-business-plan",
+ "content_sha256": "0489d38942c53635753446fe90d7fc0f08e2b3324c8e2e19b2505bdc2377eb21",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-21 | `SKILL.md` | Removed the `npx skills add ... -g` install block. | SAFETY.md R11: no unpinned installs. | No",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 877,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 1943,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1992,
+   "kind": "text"
+  }
+ ]
+}

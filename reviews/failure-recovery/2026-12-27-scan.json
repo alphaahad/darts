@@ -1,0 +1,33 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\failure-recovery",
+ "content_sha256": "75c5d8842e848bc88289752b1128b9fac964b4eb1a471219cdd082204cc8eb04",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1064,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2797,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1867,
+   "kind": "text"
+  }
+ ]
+}
