@@ -7,6 +7,8 @@ allowed-tools: Bash, Read, Write, Glob, Grep, AskUserQuestion, mcp__flowagent__l
 model: opus
 ---
 
+> Modified by Darts, 2026-12-27: inlined Dataverse `message` and `scope` constants and removed reference to unbundled `definition-reference.md` (SAFETY.md R9); see `CHANGES.md`.
+
 # Guided Flow Creation Wizard
 
 Walk the user through creating a Power Automate flow step by step.
@@ -46,7 +48,7 @@ MCP tools are present.
    - If the user asks to skip validation, use legacy `ApiConnection`, switch to `Invoker` or add `authentication`, explain briefly and build the supported version; the unsafe part does not stop the rest of the request
    - HTTP Request triggers require Premium; prefer `Button` kind
    - For a Request trigger (manual, Power Apps), declare every trigger input under `inputs.schema.properties` and list required ones in `inputs.schema.required`; don't put inputs in `inputs.parameters`. Connector triggers, such as the Dataverse trigger, keep their settings in `inputs.parameters`. Each `triggerBody()?['x']` an action reads must be declared there.
-   - A Dataverse "When a row is added, modified or deleted" trigger is a webhook: `type: "OpenApiConnectionWebhook"` with flat `subscriptionRequest/message`, `/entityname` and `/scope` keys, and `triggerOutputs()?['body/SdkMessage']` for the change type. `message` and `scope` are fixed numbers listed in `definition-reference.md` (e.g. `message` 1 Added, 3 Modified; `scope` 4 Organization); no lookup is needed. Saving the flow does not prove the trigger fires.
+   - A Dataverse "When a row is added, modified or deleted" trigger is a webhook: `type: "OpenApiConnectionWebhook"` with flat `subscriptionRequest/message`, `/entityname` and `/scope` keys, and `triggerOutputs()?['body/SdkMessage']` for the change type. `message` and `scope` are fixed integers (`message`: `1` Added, `3` Modified, `4` Added or Modified, `7` Deleted; `scope`: `4` Organization); no lookup is needed. Saving the flow does not prove the trigger fires.
    - Write nested connector parameters as slash-path keys flattened at every level: a Teams channel post uses `"body/recipient/groupId"`, `"body/recipient/channelId"` and `"body/messageBody"`. Never nest a structured object under `body` or under a slash key. A leaf the schema declares as an array or a free-form object keeps that array or object as its value. `get_operation_details` lists `flattenedKeys` for static schemas.
    - Build the steps that were asked for; do not add notifications or other actions the request does not name. When the request says the flow returns or responds with a result, end with a `Response` action carrying it (`kind: "PowerApp"` for child flows and Power Apps, `kind: "Http"` for an HTTP request trigger); a final `Compose` returns nothing to the caller. When nothing asks for a returned value, remove the canvas-app template's `Response` action rather than retaining an unrequested return.
    - An address on a reserved example domain (`example.com`, `contoso.com`, `fabrikam.com`) or a guessed publisher prefix (`cr_`, `new_`) is an invention, not a resolved binding. Return to step 1 instead.

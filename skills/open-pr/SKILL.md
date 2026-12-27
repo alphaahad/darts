@@ -6,6 +6,8 @@ metadata:
 allowed-tools: Bash(git *) Bash(gh *) Read Write
 ---
 
+> Modified by Darts, 2026-12-27: added explicit user-confirmation gates before pushing branches or creating/editing GitHub PRs (SAFETY.md R21); see `CHANGES.md`.
+
 Open (or refresh) a pull request against `pascalorg/editor` from the current branch.
 
 ## 1. What is actually on the branch
@@ -34,6 +36,8 @@ Run relevant local checks; reuse checks that already cover the change. CI runs t
 Title: under ~70 characters, a concrete result (not "update"/"improve"), scope-prefixed when one package owns it (`core:`, `viewer:`, `editor:`, `nodes:`, `mcp:`).
 
 ## 3. Push and open, or update
+
+Before running `git push`, `gh pr create`, or `gh pr edit`, show the user the target branch, PR title, and full PR body and obtain explicit confirmation.
 
 ```bash
 git push -u origin HEAD

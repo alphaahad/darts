@@ -43,17 +43,24 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "91afe5992111891684e23cd55849db1214635efa54c13068a113420e2fb2ab66",
-  "risk_class": "B",
+  "content_sha256": "bcfad2a7d0eb75bb3b69333c293e99e43428188fb637c4704143861e388d5c4a",
+  "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "python"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "huggingface.co"
+    ],
     "credentials": [],
-    "installs_packages": [],
+    "installs_packages": [
+      "transformers==4.46.3",
+      "torch==2.5.1"
+    ],
     "persistent_changes": false,
     "destructive_actions": []
   },

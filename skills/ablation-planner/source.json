@@ -46,9 +46,12 @@
   "changes_file": null,
   "labels": [],
   "content_sha256": "1a415cc59f16d9f931c989902695d644fb154c9a52791718e2a5c850875f424c",
-  "risk_class": "B",
+  "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "python"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"

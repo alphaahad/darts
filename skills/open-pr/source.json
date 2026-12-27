@@ -38,10 +38,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "12024f55b4cff0c0e8b4cbde3b2b68ec9f303d5e9f864012667c45ab7dcd42c3",
+  "content_sha256": "8323862aa7c3b079687e4df215d42d07c461b084407a8468eeb79d835fbad7ed",
   "risk_class": "C",
   "capabilities": {
     "executes_code": false,
@@ -49,7 +49,10 @@
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
+    "network": [
+      "github.com",
+      "api.github.com"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
