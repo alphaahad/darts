@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "darts",
   "version": "1.0.0",
-  "description": "Darts: 2821 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
+  "description": "Darts: 2838 safety-reviewed, credited AI agent skills across 19 fields (SAFETY.md v1.2, CREDITS.md v1.0).",
   "owner": {
     "name": "Ahad Nadeem",
     "url": "https://github.com/alphaahad"
@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "darts-everyday",
-      "description": "Everyday Life: For anyone, at home and in daily life. No technical knowledge needed. (356 safety-reviewed skills).",
+      "description": "Everyday Life: For anyone, at home and in daily life. No technical knowledge needed. (358 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Darts contributors",
@@ -39,6 +39,7 @@
         "./skills/ai-assistance-statement",
         "./skills/ai-context-primer",
         "./skills/ai-output-verifier",
+        "./skills/apple-reminders",
         "./skills/application-tracker",
         "./skills/arrival-setup",
         "./skills/ask-for-a-raise",
@@ -259,6 +260,7 @@
         "./skills/nordic-move-in-registration-checklist",
         "./skills/note-taking-system",
         "./skills/notify-everyone-of-a-death",
+        "./skills/obsidian-cli",
         "./skills/obsidian-markdown",
         "./skills/occams-razor",
         "./skills/occasion-speech-helper",
@@ -381,7 +383,7 @@
     },
     {
       "name": "darts-engineering",
-      "description": "Software Engineering: Building, testing and running software. (910 safety-reviewed skills).",
+      "description": "Software Engineering: Building, testing and running software. (918 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Darts contributors",
@@ -632,6 +634,7 @@
         "./skills/cro-advisor",
         "./skills/cro-review",
         "./skills/cross-eval",
+        "./skills/cross-host-rig-commands",
         "./skills/cs-onboard",
         "./skills/ctf-writeup",
         "./skills/cto-advisor",
@@ -677,6 +680,7 @@
         "./skills/design-doc-review",
         "./skills/design-mcp-workflow",
         "./skills/design-qa",
+        "./skills/dev-browser",
         "./skills/disaster-recovery-plan",
         "./skills/django-access-review",
         "./skills/django-perf-review",
@@ -989,6 +993,8 @@
         "./skills/onboarding-cro",
         "./skills/oncall-handoff",
         "./skills/oncall-runbook",
+        "./skills/open-pr",
+        "./skills/openclaw-session-cleaner",
         "./skills/openspec-ff-change",
         "./skills/openspec-new-change",
         "./skills/openspec-onboard",
@@ -1057,6 +1063,7 @@
         "./skills/promote",
         "./skills/prompt-engineer-toolkit",
         "./skills/prompt-governance",
+        "./skills/prompt-guard",
         "./skills/prompt-optimizer",
         "./skills/prompt-regression-suite",
         "./skills/pt-analysis-reporting",
@@ -1084,6 +1091,7 @@
         "./skills/react-navigation",
         "./skills/readme-polish",
         "./skills/recall",
+        "./skills/recon",
         "./skills/red-green-proof",
         "./skills/refactoring-plan",
         "./skills/referral-program",
@@ -1148,6 +1156,7 @@
         "./skills/sequential-thinking",
         "./skills/serverless-modal",
         "./skills/service-catalog-entry",
+        "./skills/session-brain",
         "./skills/session-handoff",
         "./skills/session-retro",
         "./skills/setup-zoom-mcp",
@@ -1292,6 +1301,7 @@
         "./skills/wrap-up",
         "./skills/write-a-skill",
         "./skills/writing-great-skills",
+        "./skills/writing-hive-skills",
         "./skills/writing-plans",
         "./skills/x-twitter-growth",
         "./skills/youtube-full",
@@ -1459,7 +1469,7 @@
     },
     {
       "name": "darts-data",
-      "description": "Data & Analytics: Turning data into answers. (61 safety-reviewed skills).",
+      "description": "Data & Analytics: Turning data into answers. (62 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Darts contributors",
@@ -1469,6 +1479,7 @@
       "strict": false,
       "skills": [
         "./skills/ab-test-planner",
+        "./skills/ablation-planner",
         "./skills/aeon",
         "./skills/agent-metrics-verifier",
         "./skills/agent-traffic-metrics",
@@ -1628,7 +1639,7 @@
     },
     {
       "name": "darts-marketing",
-      "description": "Marketing & Communications: Reaching and persuading people. (158 safety-reviewed skills).",
+      "description": "Marketing & Communications: Reaching and persuading people. (160 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Darts contributors",
@@ -1645,6 +1656,7 @@
         "./skills/adapt-trend-format",
         "./skills/ads",
         "./skills/ads-copywriter",
+        "./skills/ads-launch",
         "./skills/ads-test",
         "./skills/advertising-promotions-manager",
         "./skills/agent-ads-guardrails",
@@ -1724,6 +1736,7 @@
         "./skills/gtm-strategy",
         "./skills/hk-cantonese-copy",
         "./skills/hook-writer",
+        "./skills/icp-deep-scanner",
         "./skills/ideal-customer-profile",
         "./skills/incident-public-statement",
         "./skills/influencer-marketing",
@@ -1924,7 +1937,7 @@
     },
     {
       "name": "darts-business",
-      "description": "Business & Operations: Running and growing organisations. (174 safety-reviewed skills).",
+      "description": "Business & Operations: Running and growing organisations. (177 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Darts contributors",
@@ -1949,6 +1962,7 @@
         "./skills/browse-flows",
         "./skills/build-agent",
         "./skills/build-connector",
+        "./skills/build-flow",
         "./skills/business-call-brief",
         "./skills/business-idea-validator",
         "./skills/business-pulse",
@@ -1977,6 +1991,7 @@
         "./skills/consciousness-council",
         "./skills/contract-renewal-tracker",
         "./skills/cowork-data-room-builder",
+        "./skills/create-flow",
         "./skills/daily-cash-book",
         "./skills/decision-autopsy",
         "./skills/decision-forensics",
@@ -2022,6 +2037,7 @@
         "./skills/knowledge-synthesis",
         "./skills/late-invoice-chaser",
         "./skills/late-invoice-escalation",
+        "./skills/manage-desktop-flows",
         "./skills/market-gap-analysis",
         "./skills/market-research-reports",
         "./skills/market-stall-pricing",
@@ -2113,7 +2129,7 @@
     },
     {
       "name": "darts-finance",
-      "description": "Finance & Accounting: Money in organisations. Skills here inform; they do not give regulated financial advice. (110 safety-reviewed skills).",
+      "description": "Finance & Accounting: Money in organisations. Skills here inform; they do not give regulated financial advice. (111 safety-reviewed skills).",
       "version": "1.0.0",
       "author": {
         "name": "Ahad Nadeem and Darts contributors",
@@ -2231,6 +2247,7 @@
         "./skills/variance-analysis",
         "./skills/volunteer-treasurer-basics",
         "./skills/wjs-auditing-paper-trades",
+        "./skills/wjs-trading-diary",
         "./skills/za-uif-claim-guide"
       ],
       "category": "finance",

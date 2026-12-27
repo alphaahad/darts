@@ -364,12 +364,21 @@ esearch-finance, and aligned
   site/src/templates/for-regulated-professions.html (/for/regulated-professions/
   landing page + dart-kit-regulated-professions.zip).
 
+## 2026-12-27 - Phase 5 Automation & Low-Touch Monitoring Scripts
+
+- **check_stale_reviews.py**: scans `skills/*/source.json` for approved skills whose `review.next_review_due` is past due (>60 days) or due within 30 days; prints clean summary (`--json` and `--check` flags). Exits 0 when clean, 1 when stale found; safe for CI.
+- **monthly_report.py**: generates concise markdown status report (approved counts by risk class/market, awaiting queue, rejection count, due re-reviews, kit count, signature coverage) to stdout or `--out <path>`.
+- All verification checks pass: `--json` and `--check` flags work correctly; report generates valid markdown; zero `ResourceWarning`s (stdlib Python, offline-safe).
+- Unit tests added in `tests/test_phase5_automation.py` (8 tests covering both scripts with mocked fixture dirs and real `--json` smoke test).
+
+## 2026-12-27 - 17 reclassified B/C skills reviewed, fixed, and approved (2,838 approved)
+
+- Completed independent second-pass safety reviews for all 17 Wave-1/Wave-2 skills reclassified from Class A to B/C (`reviews/<id>/2026-12-27-second-review.md`): 13 clean (`ads-launch`, `apple-reminders`, `build-flow`, `cross-host-rig-commands`, `dev-browser`, `icp-deep-scanner`, `manage-desktop-flows`, `obsidian-cli`, `openclaw-session-cleaner`, `recon`, `session-brain`, `wjs-trading-diary`, `writing-hive-skills`) and 4 fixed (`ablation-planner`, `create-flow`, `open-pr`, `prompt-guard`).
+- Recorded instruction-only `PARTIAL` sandbox reports (`reviews/<id>/2026-12-27-sandbox-report.md`) and approved all 17 after maintainer sign-off (`2,821 -> 2,838` approved; marketplace and `signatures/registry.json` updated). Only the 41 cap-held `mohitagw15856/pm-claude-skills` B/C skills remain in `awaiting-sign-off`.
+
 ## Open items
 
-- **Remaining awaiting queue (58 — all Class B/C)**:
-  - **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills.
-  - **17** Wave-1/Wave-2 skills reclassified from A to B/C (2 `B`, 15 `C`),
-    queued for sandbox + independent second review.
+- **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).
 - **Next chunk (Phase 3 + R13 audit)**: MCP/CLI conformance tests across 3+
   client configs and `research-ops` `~/.config/research-ops/` `R13` audit.
 - **Approved Class B/C skills** still due periodic re-review.

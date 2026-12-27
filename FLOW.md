@@ -225,16 +225,32 @@ flowchart TD
     P20S0["Created kits/regulated-professions.json (7 Class A skills from finance, legal, and h ..."]
   end
   P19S1 --> P20S0
-  subgraph NOW[Current work]
-    N1["Registry: 2821 approved (A 2393, B 217, C 211) and 58 awaiting sign-off (A 0, B 16, C 42)"]
-    N2["Class B/C queue: sandbox reports 41/58"]
-    N3["Independent second reviews: 10/58 written"]
-    N4["Maintainer sign-off: pending for all 58 queued skills"]
+  subgraph P21[2026-12-27 - Phase 5 Automation and Low-Touch Monitoring Scripts]
+    P21S0["check_stale_reviews.py"]
+    P21S1["monthly_report.py"]
+    P21S2["All verification checks pass"]
+    P21S3["Unit tests added in tests/test_phase5_automation.py (8 tests covering both scripts w ..."]
   end
-  P20S0 --> N1
+  P20S0 --> P21S0
+  P21S0 --> P21S1
+  P21S1 --> P21S2
+  P21S2 --> P21S3
+  subgraph P22[2026-12-27 - 17 reclassified B/C skills reviewed, fixed, and approved (2,838 approved)]
+    P22S0["Completed independent second-pass safety reviews for all 17 Wave-1/Wave-2 skills rec ..."]
+    P22S1["Recorded instruction-only PARTIAL sandbox reports (reviews/id/2026-12-27-sandbox-rep ..."]
+  end
+  P21S3 --> P22S0
+  P22S0 --> P22S1
+  subgraph NOW[Current work]
+    N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
+    N2["Class B/C queue: sandbox reports 41/41"]
+    N3["Independent second reviews: 10/41 written"]
+    N4["Maintainer sign-off: pending for all 41 queued skills"]
+  end
+  P22S1 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Remaining awaiting queue (58 — all Class B/C)"]
+    O0["Remaining awaiting queue (41 — all Class B/C)"]
     O1["Next chunk (Phase 3 + R13 audit)"]
     O2["Approved Class B/C skills still due periodic re-review."]
     O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
