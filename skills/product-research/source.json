@@ -1,7 +1,7 @@
 {
   "id": "product-research",
   "name": "Product Research",
-  "description": "config_loader.py / onboard.py default to writing config in ~/.config/research-ops/ (R13).",
+  "description": "Use when planning or synthesizing user research: choosing the method, deciding how many participants, or turning coded notes into insights. Runs study_designer.py, saturation_planner.py and insight_synthesizer.py, which refuses single-source insights.",
   "categories": {
     "primary": "engineering/fullstack",
     "also": [],

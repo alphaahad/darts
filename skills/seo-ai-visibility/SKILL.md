@@ -141,3 +141,7 @@ One line on what the audit found and what shipped, then the single most relevant
 ## Using a tool that isn't listed
 
 The connectors named in this skill are the tested paths, not a wall. If the owner wants this flow to use a tool that isn't connected or listed, offer `build-connector` — it checks the connector directory first and connects through Zapier otherwise, never hand-building against a raw API. Once the connection exists, the tool joins this skill like any other optional connector, under the same approval gates.
+
+## Output format
+
+Deliver a structured audit report covering: (1) prioritized classic-SEO and AI-visibility findings with affected URLs/pages, (2) concrete fixes (ready-to-apply copy, metadata, `llms.txt`, or `schema.org` snippets), and (3) any proposed batch changes awaiting owner approval.

@@ -307,14 +307,26 @@ entries short; link to the detailed record instead of copying it.
   (`content-planner`, R9/R19 redirect stub, `reviews/rejected/content-planner.md`).
 - All 60 survivors remain `awaiting-sign-off`; no skill was self-approved.
 
+## 2026-12-27 - 54 approvals & Phase 2.5 decisions applied
+
+- **Maintainer sign-off**: approved 52 Wave-1 Class A skills + 2 `R10`-split B/C
+  skills (`api-design-reviewer`, `incident-commander`), raising approved count
+  from 2,716 to **2,770** (marketplace and `signatures/registry.json` updated).
+- **Phase 2.5 duplicates & usefulness (`reviews/PHASE2.5-TRIAGE-2026-12-27.md`)**:
+  - Restored frontmatter descriptions on the 4 `research-ops` skills
+    (`market-research`, `product-research`, `clinical-research`, `research-finance`).
+  - Kept `getsentry-doc-coauthoring` as an attributed derivative of
+    Anthropic's `doc-coauthoring` (`inspired_by` + clean description).
+  - Added trigger descriptions and `## Output format` / `## Example output`
+    sections to `seo-ai-visibility`, `smb-router`, and `stripe-docs` (`1/3 -> 3/3`).
+
 ## Open items
 
-- **Remaining awaiting queue (165)**: 122 Class A skills, 2 `R10` script splits
-  (`api-design-reviewer`, `incident-commander`), and 41 cap-held
-  `mohitagw15856/pm-claude-skills` B/C skills.
-- **Metadata & `R10` cleanup (next chunk)**: fix 7 Stripe `>-` descriptions,
-  208 malformed Apache-2.0 `copyright` fields, and split the 2 >1,500-line scripts.
+- **Remaining awaiting queue (110)**: 61 Class A Wave-2 skills, 41 cap-held
+  `mohitagw15856/pm-claude-skills` B/C skills, and 8 Wave-1 skills reclassified
+  to B/C (`ablation-planner`, `ads-launch`, `apple-reminders`, `build-flow`,
+  `create-flow`, `cross-host-rig-commands`, `dev-browser`, `icp-deep-scanner`).
+- **Separate `R13` check**: `research-ops` (`~/.config/research-ops/` default
+  write path in 4 approved Class B skills).
 - **Approved Class B/C skills** still due periodic re-review.
-- **Phase 2.5 decisions**: 6 duplicate pairs and 5 low-usefulness skills await
-  merge/differentiate or improve decisions.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).

@@ -1,7 +1,7 @@
 {
   "id": "seo-ai-visibility",
   "name": "Seo Ai Visibility",
-  "description": "Skill for seo-ai-visibility.",
+  "description": "Use when auditing or fixing classic SEO and AI answer visibility (GEO/AEO): rankings, site structure, page speed, metadata, crawler access, llms.txt, schema.org data, and approved batch product catalog cleanups.",
   "categories": {
     "primary": "marketing/seo",
     "also": [
@@ -38,12 +38,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "50b114dad237378bff63cad98185a273fa0b865cc818da35c559f68f82281571",
+  "content_sha256": "dbdad5d78b2ba8eb15044de4893a0120cfbd59d6e92f991afaa58bcc9d1ea564",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,

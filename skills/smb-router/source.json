@@ -1,7 +1,7 @@
 {
   "id": "smb-router",
   "name": "Smb Router",
-  "description": "Skill for smb-router.",
+  "description": "Use when a small-business owner asks an open-ended question ('what can you do', 'help me with my business', 'where to start') to route them to the best skill or slash command based on stored context.",
   "categories": {
     "primary": "business/small-business",
     "also": [
@@ -38,12 +38,12 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "ef22bb715c5ce35286dccd98ff148db1c3e56a57be4ecf08b4f98798207ab063",
+  "content_sha256": "b6f9ba0181b14285de3e3ed2170fcde84f336a7ab123c960e21d8603e753b163",
   "risk_class": "A",
   "capabilities": {
     "executes_code": false,

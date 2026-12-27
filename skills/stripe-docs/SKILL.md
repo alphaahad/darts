@@ -45,3 +45,7 @@ stripe docs api GET /v1/products
 # By event type
 stripe docs api product.created
 ```
+
+## Example output
+
+Returns the matching Stripe documentation or API reference markdown/CLI output for the requested topic, endpoint, or webhook event, which can be quoted and linked directly in your answer.

@@ -64,12 +64,16 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": "reviews/automate-me/2026-12-21-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/automate-me/2026-12-21-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-27",
+    "next_review_due": null,
+    "reviewers": [
+      "AI first pass",
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }

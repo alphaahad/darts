@@ -197,28 +197,32 @@ flowchart TD
   P14S2 --> P15S0
   P15S0 --> P15S1
   P15S1 --> P15S2
-  subgraph NOW[Current work]
-    N1["Registry: 2716 approved (A 2290, B 215, C 211) and 164 awaiting sign-off (A 113, B 17, C 34)"]
-    N2["Class B/C queue: sandbox reports 43/51"]
-    N3["Independent second reviews: 10/51 written"]
-    N4["Maintainer sign-off: pending for all 51 queued skills"]
+  subgraph P16[2026-12-27 - 54 approvals and Phase 2.5 decisions applied]
+    P16S0["Maintainer sign-off"]
+    P16S1["Phase 2.5 duplicates and usefulness (reviews/PHASE2.5-TRIAGE-2026-12-27.md): - Resto ..."]
   end
-  P15S2 --> N1
+  P15S2 --> P16S0
+  P16S0 --> P16S1
+  subgraph NOW[Current work]
+    N1["Registry: 2770 approved (A 2342, B 217, C 211) and 110 awaiting sign-off (A 61, B 15, C 34)"]
+    N2["Class B/C queue: sandbox reports 41/49"]
+    N3["Independent second reviews: 10/49 written"]
+    N4["Maintainer sign-off: pending for all 49 queued skills"]
+  end
+  P16S1 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Remaining awaiting queue (165)"]
-    O1["Metadata and R10 cleanup (next chunk)"]
+    O0["Remaining awaiting queue (110)"]
+    O1["Separate R13 check"]
     O2["Approved Class B/C skills still due periodic re-review."]
-    O3["Phase 2.5 decisions"]
-    O4["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
+    O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
   end
   N1 --> O0
   O0 -.-> O1
   O1 -.-> O2
   O2 -.-> O3
-  O3 -.-> O4
   classDef now fill:#fff4d6,stroke:#b58900,stroke-width:2px
   classDef open fill:#eef2f7,stroke:#6b7a90,stroke-dasharray:4 3
   class N1,N2,N3,N4 now
-  class O0,O1,O2,O3,O4 open
+  class O0,O1,O2,O3 open
 ```

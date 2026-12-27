@@ -1,7 +1,7 @@
 {
   "id": "market-research",
   "name": "Market Research",
-  "description": "config_loader.py / onboard.py default to writing config in ~/.config/research-ops/ (R13).",
+  "description": "Use for market sizing (TAM, SAM, SOM both top-down and bottom-up), survey sample sizes or segment scoring. Runs market_sizer.py, sample_size_planner.py and segmentation_scorer.py and never returns one unsourced number.",
   "categories": {
     "primary": "engineering/fullstack",
     "also": [],

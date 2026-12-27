@@ -1,7 +1,7 @@
 {
   "id": "clinical-research",
   "name": "Clinical Research",
-  "description": "Has R23 clinical disclaimer, but config_loader.py / onboard.py default to writing config in ~/.config/research-ops/ (R13).",
+  "description": "Use when designing a prospective clinical study: choosing primary and secondary endpoints, estimating sample size and power, or scoring feasibility before submission. Runs endpoint_selector.py, sample_size_estimator.py and phase_gate_scorer.py; outputs are estimates for a biostatistician to confirm.",
   "categories": {
     "primary": "engineering/fullstack",
     "also": [],

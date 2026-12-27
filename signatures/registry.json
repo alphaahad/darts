@@ -1,6 +1,6 @@
 {
  "algorithm": "RSASSA-PKCS1-v1_5-SHA256",
- "count": 2716,
+ "count": 2770,
  "generated": "2026-12-27",
  "key_id": "29b2c33b72377180",
  "skills": {
@@ -8,6 +8,11 @@
    "content_sha256": "c139bd3b1734d0bb2656e14f94e1d5f2fa9344289fcf127ede8aaf2ccc939e70",
    "risk_class": "A",
    "signature": "y1lbTJl8H8uDnQVZ5AnHFjFIZq7QfSmxpxLfFxHbUimve0QkP9MVE_WPr3ihL_bXsAE8334GUBnxpe1NWLhf0dEo7wMvK5AL1AWn4GqGzK2jghz1OSqP32IbMrCU_C1Y5Q1_1ZsLhjaqjES91VlIn2LCTOW1n9gNZY7X-V6L2LftTmq1chWI93WkRYN2bXJGrG8LpWn-HP0iKJ_fCONToZwkxhc7_e9ggEwwyoX8g25VZx7xgZa12cr4N6zQbia13p0A6PwzH6bz5lfGfaNx8DvIxj2dau0Dk59nhimYJV-LiiIEd6CHiXXyP1mo40eOlFp1Ial1CkWoRDwtmSBjIQ"
+  },
+  "100x-setup": {
+   "content_sha256": "feea1add17c52b9c81bd96db18a275b6c8eb13b986911aec21dbba70ade44f98",
+   "risk_class": "A",
+   "signature": "Iad-g8X94uNigL7eODIVMGbUaBpnJRl4h76sinHvQ9fKiRYgtF7Xcm4yKaG3jD3f0ByTFIUScQd-U2JeJ1W0tNdwmaZjyvQALRE7Ow9oKUWN5LdyM7mSziFokaywuoPKCsrHZNmW2g1gt2H3qDZNpV2mOF6LRrZ1-qU7CbKsZkRaUPGZ8g1pxpggmqYToctuklv0IZqqvZ1KhbRZ3bGfrB46STHvVjZqq07UOdbvNsGEkma-eK-7-ksvuT6xcdHTSdZFFzB7_-ZO7c3P8_ziPlsKzH4GrQHMLVsZVADk2oAbPM4rlyofPOcIlxTBLCdCk2MDy5lgRsvKa_HOCeMrOA"
   },
   "13c-metabolic-flux": {
    "content_sha256": "ba1d6e27b36373f578e3ae67f392ccc9d6567859d0f2377512cc54a7ed6d3628",
@@ -18,6 +23,11 @@
    "content_sha256": "1c442024c71648e00626ad92e776f611688b2b927f750fad84ceb222ce434651",
    "risk_class": "A",
    "signature": "GwjCpfhesPPSlCMYePrCjn1kYjrS6I9ap0qZ728isWpE3KP92clLP3VRnXgugWShSBPOdtj1vPOiv0H77vakFsTj9lu0nLs4wVf9YUOlc3OGZaj8oo1F9XYcTWa-uWYpMswojfOLeVsPFi0EcD35eFbv9BriW9xKEmL7QH5YCKG4-OS9is05-DvsPxG7pLEbHJKgVs-z7tyULvHj-wJ6F145DGmOzco4rrdoLb-9MvaH7WyUdkqVkH9rzTuFwDrpRslZaMqb0Z21iosyT8TPIJqVoxZnoMgv9az8zZR-7rgCWL6TnogCJp2U0ycdc-ETXUpQn1EkxhzXFDDoH5ahGg"
+  },
+  "a-b-test-design": {
+   "content_sha256": "04454fc395486375a7ebae3493548778b5af994d9a23f11d75619ae71b20cffd",
+   "risk_class": "A",
+   "signature": "yjTSWCWqCfPeRTGerqwBEzFDQm8g0DEkJJ_95ncIbXryI2x40ZUMkGHYvegZXWY_DS9zcfkmSPVqGR9XW0b4oLq7j9srhlAAlUQYjVEVUxBWxeqwyd-Vm1dUQH8hqQuvON1EAfCejiUQ_SWQZ9Wj09ORQL_1Pg9JeYh76HAD5dxWht_99_hrw5CNQbZpkFdUSRbcryTyVEaSMjfHmL02t20TAcb_SoFmJ6M0v2i54wdLKtqIjUwxextN4nnft-pA8n59RrYQ4Mz7ha_DJCiVrD1uZMQNjo9opv0_TCSgdfF1gz0DCM2g6tun9S2IqnxEQqGKJiLm3C83kemI8Cy0lw"
   },
   "a11y-audit": {
    "content_sha256": "0c75939fc6f1b433b875b617faf4faabbdd9a2740399406719d46e2b2f55768e",
@@ -298,6 +308,11 @@
    "content_sha256": "5854501ba47b27db175218a29bc58ff0050959195010beeb019a243ab9b99c1e",
    "risk_class": "A",
    "signature": "OL0e_vgsSI2uvuh7R510PzspGZ4iCtb8i2cQ0g98Mz7gp8vX3EBlGQK4kKhb49Yc-F7jxpMIbr9Qvdc863wIr8klP3FVQtiYitmjwe7gqNs0TCtQczebYBA7sEHtAA43bELcwJgY1RuPG26K7rc3Tjk3_oaZuY57hWJZxRgEm8GffkvnkEJmaXLy2bhuZV7iQrFA-ji3bq_9PXWjbFDA4qJPHezVczn6BaDNqN7vKAtdbOWdY9p18FWd2djgbMWkipvsa6e7oxjKRd9wGM07wD1_v3NHuEUvo7OHsaGTIstVmZx8r3DJIIzrsudrA1SmCl1kK5R0h9jXlq2fwodEDw"
+  },
+  "ads-test": {
+   "content_sha256": "cc9eb6c40b9a19522fd0eb8c4a3c03e45e240c5ffef41bad33eb43ad40f1124c",
+   "risk_class": "A",
+   "signature": "CQamdZ7dfsTOxMFJzRi2FPLKPq_b8Aa5UIxj5BxHfhhnWc0PGYf_pxzCvw1Ez7QCFCyZzdegTcQGG1Pl47cbsGezW1fGpXpvTUrgjsLxCQsaII8cBvS8qeT8ns3IlMgnI5ektPRDNBwcXJWRE3QX5p3rdHc1tUjRSX5slYgPItzOwMB0DjRBcPAujpQlPuZdck-jTTGR1_B-HxlvqN3UK3SvPxd_wEmL3f95xT3FuxOIn3H1Y9iOEEPTQNW8rDZnJoAfD7JKGrHuk69zb8EPBQwLQSr3ZRauIdOBqp_12W-goPo0JOWRwRW_I8IJKOz0hM7nEvXzv-ORArK-GRrxPA"
   },
   "adult-esl-instructor": {
    "content_sha256": "e59e184adac27f0fb33b68b104ef104639f1a7db0db9839a95c4de6bfa5d60a1",
@@ -629,6 +644,11 @@
    "risk_class": "A",
    "signature": "heTQPkuclz7Zi-v3W02-lUivNGXxeoa23RWPmeDFQThMu62V6h9oiR3b_HfnAD3YJMZc-4y1jDRPrPL76yvytiFlQw4a2-HGhoASDon-kS4qJ6ja00xs-JxICEl5LqmxABIFC-zvWJy93wYJoDd6Hi4pk_09X92Ju5litgFTo-DlM0mTBfM8WtdEUSFUUCa7FVUNl0CQWl2V7TwwTuNM6KIC44rJRR-XLK8XZKCVdBa5x6lJgVhUApAlkli4l5ilWtbE-ZD_jsiEC0E46t0jvrGWTNw93ItNP_6DS2jPH_wZjUPSVZmUlWyHThaSW8kqkPiCqi-uiSRKiiVbPWrwvg"
   },
+  "album-dashboard": {
+   "content_sha256": "efcee3de7bcfdfaccc45759054e4671de57db88fb17806ef8b38ab6f503a3d1c",
+   "risk_class": "A",
+   "signature": "FW7Kmb6Dsmn5_fVUy_aLGJ9dOpGRd1R0Jcn7VSEZM3xKZeoUsPynWP1M0dZgeD9b_DgbiNa1cMz-mnHADBGle0TQp0SZe5oGpsBtzlg822q-j23LJm2kl9YXWyfx4SlJNRaAWif1HUgrALrxKBxbuDlcdtsX0U0wY1TmSvTtfR_9nBKegAEa6hMuDXmVhmoW-rFsTYxfGH2jbyhXyG0i168HApqVEFO_T1g-gVkwP0xpi4400uOL6-bXpPDBBIdRU26TXMKxle8sqU_LzdPkZioxSXvPTqRyFrUHtUp02aDAPPtTyNbFUpcYsPnrntyT_y9dqoV4HUlrMLmLSBAZMA"
+  },
   "alfworld-receptacle-operator": {
    "content_sha256": "3bfdc2c5468befff4965ca685249cc6fd5dc5e9f66d40ee7d8a87083a5f9eb36",
    "risk_class": "A",
@@ -713,6 +733,36 @@
    "content_sha256": "437f61a83824a975636d7d1f5b279183c750be9eebe80ced2cf4bd2de9a1882b",
    "risk_class": "C",
    "signature": "EhCkg5tY_1swldD5qKHfBE8iy8ex-wPBSHDnEK3hswiEj3E67MP-9OogoafLereUIdjndf2g6VjmOwJw7QZmBNyopz3QpPq5eYNRqmkoPE_OdgcaybSjkASQfNfIUj6U8t8HIzS0W7v3QI9pHojksYmkw6mYxyFfK4ZWbPPjVO4jLxK5yOGtMS6uHNrKiKAZ_9KqQWTgyusUJCPA0FUz0vk3PcIuyPCmRyAhkJ8M0PjzdlZhPuuGbzPmjjcvwvSjo5tOAd4lwFaSzWr34xnOggzU9mCAxBvvnoqhmiYq4XrToyPw9cJ8-IF0mWsMnXd9OSRUhvNpevpRy-s5TrzQCA"
+  },
+  "amazon-competitor-analysis": {
+   "content_sha256": "d6f07ced915265778854a712403c967d4d56ae02828e9e7e0d254776c32c9e6c",
+   "risk_class": "A",
+   "signature": "mplTAxOFKzsmIV22nf6dA37W6PwTnj4GLplu-9VMp1TdZ5vEAeOv7dwWUALJbXERSCu0rV3r-G8hRvYlz276j2U-zxubNq_Mw_C1sqcplXsUky2SN08JTdgHWFOEv0bB-LTnsu2oWdePzwUZdeUdaJo9Jp7_dcFdJtLuag8G8xb5lXFHSTu0bDGCZHHoYjUxvbxSBZypNdXUIu1Ihg_BskCXQWwdtLeWeB-wknTj2kB-EpJ4LDejsrB8UDNXXBvAYUL_hBpwcDam1PbwadQS4wKEtMS7sWFC_5Sh6pfTLDxh1ZHYdiWtLy_tnuoHO7HYHoTlKn92JGo9qq8rF0018Q"
+  },
+  "amazon-display-ads": {
+   "content_sha256": "27adbf8f9e39f051808d91fac12d7750d99fff5a4d7850911b99ec85d455e04c",
+   "risk_class": "A",
+   "signature": "glOwQ9S3Wkr5hw38IhKHqLg9w4JC4SHHx3NQDIGZRIs5JIUK63XcZhGU1XmTEHXqjcJ43xHqK6ftXlmaTUMG1jAxvJo64wB0fbtds7BiV6R670JKtmToPbODxQxZNLeN7qq_4nBgBv-iXDiYQRO99CnwfvWgt5dOcl8cjb7P-4FikdANM26h3ViMPMvgWRm3UL0ph_vSa9QbfKeKHy2KFxxkFzGhTx3GUMk67MmfsUJ8_-I-p3KSwcdN_7BKcTLm8uGbSCXs_5HPYaFXmLUgk0OcRCu9B9MO0FRsSs5qudCFk50JyML8Y7N_OFGTh8oE2kcrMpvon7x3H_KAvURoSw"
+  },
+  "amazon-memo": {
+   "content_sha256": "f2ff1f70d9879ad13853ff83995011c81c0775c042236aa897731e5d628f6596",
+   "risk_class": "A",
+   "signature": "wS4JrkwbEiaB80E2i9dQdWKfc60AnrxwsZpLAUQgEX2oLxOmNh5mLsn-hC4eXIT2aFf_9FnGZ581O96UfMWCsAensFOqEnA79-E6cBTUlOzgUFCUq9icCh2q-QuWqdOj0yDcQTH4BIJXKZAU8ajhuOmdCLOmqU1pOdzKfMWWuRAY2nyBfwCCseq3XmMt8VpF6wK1tAkxdnT0XWDeq2RvvuhIyzP38zsXfkyq_5lcaox4f7fIDreXljyTP0fwP-pO89y6T5VzeIss-plChgTv1xTJUX9v68FmJLglYAAwWUxFBJPUo8cPB6naeamXCXfhs93yM9YDsPjuSVjU_QSaGw"
+  },
+  "amazon-price-tracker": {
+   "content_sha256": "8353ed1ec3ad795536fb4aae89d1e485c73788230e224b6370c1a33dacc61df0",
+   "risk_class": "A",
+   "signature": "CTNfkd3rxMbKub67MMjWzsqqAn2Vs98cVkYcGtVQ7Dy8RSf0Cs8cPCK15pbTPdCjftSZdw-Ggtn_2lg5y-iy-Rf6YsGAili6gRij9U7o9SiXipglszYAQY9w8xC9x9fENaVRFVDg1u_ZkZO0teHuoBEC8giFhfDwheGsEfscBseRrzThYw0FLSvTj0lf36wLiP4lrRmKoynaUQYnUNpc9VTRsT6Q6PVuQfrZuZyMuyVSkL6G69PAUMbDkQQKSMsb99hHWLJkX_13m02POOwTCCWssSZoG71Z2CUdp5Uq_ZU6rAo2UQJkDQiqIU5oY3i1SXE8wFPRkzgFTxbq2omZUQ"
+  },
+  "amazon-profit-analyzer": {
+   "content_sha256": "3ca2de30590ef588b341ceb463595d3e062c7be98b54a4417556122a5d749a9f",
+   "risk_class": "A",
+   "signature": "o0lZh2HlXn00UW_l0E0XHzh-slBRFt5DtanJTNdO2KDURppidMHelLCtMaTECixBLUqZEzWakrj7xstKFqz8yMyaKmru0t1oOhi9DFsu3RIa7WHjIsKb6gVocOJSFtI3zgCaYMMMQEKfsxT3uowOYTq3s3m0uMsNapFaTIwquQypjGYAfpBA44ZZSpmtZZkCE7IskrQzpgzgGIUmqoaRnCAtdMBgbzUrUdWdWGJ3XoECexlEdW860FjF87vk7ShFivAG2ZGGX9XiC0v7GGUV77SGxME0zn2ur_egrbK6qoBsl363PteCPwkerVjXgoSJrcZxV506wEfVEDU2bTIAZg"
+  },
+  "amazon-shipping-calculator": {
+   "content_sha256": "d2c91ce92dd1b34c137e80c30878dffded0f22ca8ff166342637fd9b1e263be6",
+   "risk_class": "A",
+   "signature": "XMfhpZzEEhFmXcIOJjhyFwJcqCyIG7dLlq69eRffgfTGtwChR3Uh1pqUNrp_EJ3kXwIGALBFAR1FfYpr1n3pUFsSrIjzk6ANAHXR4h3L0T67RTvo_E9h_8GjfoRxPk_xDdrT2T_yRd0njKqksiVkHKprYXe2-Jqxt43R1UHpeKr4u_FkLmFNDP5VTa9fJJ2xfP7dJsz9JX9Btd0q6cvJ9-PE-qu7kWfAUDV3ElKmEahRey9Yfg-1hiE_jZ6ujj0cJyD_dh_Czu4BaFZnIduebxQgfhreD4w2KdPDJ8NAh9TXEnR9gPJFcwlP9Ddv6Ax3BX2MLhWVQVz9uGrgvK8CoA"
   },
   "analyst-relations-brief": {
    "content_sha256": "f373baf6764668966e1ca498ae16415cc024dddfda5f84cc89cd5f6b3bf17289",
@@ -849,6 +899,11 @@
    "risk_class": "A",
    "signature": "aelCU3xvEUezc4YAl2QaygZC-KmrqvBDkF5NRt2qM_T2Kf9mgSgysgcO8C8fcdXIXgjPsaW0RUHR2Q_ILq4juZ4-nfhz836WzkV2v3RE_Oi8qR79Y8KKjgJGWooHp78-c9plojpEmBInkMbGV2N7-pVnIobDqj2H_v5KvQCraoResmYlc_Ja_j7Nj00NLQ4pgQxzqvaUq5GasVWMN9KSbphbwUhUWw8I7ZfLEwsLMseE9R_o5cYP48G9ILHxFoineDiXEBBW44IKPEJaT9NDAcp1bYZXVxGWvI_ZS146VvG7cMPPmNh1HQfEBeLY1LaNGwqFd6G_dSiy88B54wliHw"
   },
+  "antislop-copywriting": {
+   "content_sha256": "d6119a279d112bd2d02b765454f42a9427327110d4c0f347ee76e4c84c19e2ae",
+   "risk_class": "A",
+   "signature": "HfeQtxqnpM-bf8aPDNmMvJ-HfvTeosTHJHqVrB4Ye-ZGcbhFyr0B32YdWUHSbvee_Yo4G6OCvVwJ_ARO3tbxgnGMDymZ2okjmJr70YJKX-mUS30ke5p6K95ZfnPij5MRVVxusWp8Uwhbgs8msgUo3cJFVxoMl8O3M5RzmmVfwfos4XFcj9l51y_LILKBBcs9agzbb4DeB6S7EDO4ZaxYPei1g12tXca8QgXyyQRVHtSPSHpSpxQJG57uwG9DTTPz9mLHYWRj0elLMgfuS3hDDrta1e2GQjTkeniHJBcA-11Ar1miPkDAkerPZaBTRGbAd_t0Z2QL699q07EHtkdrSw"
+  },
   "ap-processor": {
    "content_sha256": "5c24c6961e678af0c1e39d3607efa20780a98060bb65a3cd40f7125c39ea556f",
    "risk_class": "A",
@@ -864,10 +919,20 @@
    "risk_class": "A",
    "signature": "OuEDAoyBZVos3DEAKCXJdt8Xmck5twOuD56ZiszV3liKOvNuniqPQQ_pQWaZkeF3yeUfmMfZsiolM_FuDD5kk9YCmAZhcAz9zqU-X_Jh_7G3wWVdtOxUxJ6jSCotD1oE-4ImeRXsIzYTfKmeElSpQL6LqJrrEAevTRqd8hkzXfXX8M6X6nJHZ5c8apCw3vphJdknJtoMMVseOLIq3VTDv6drFlhTgoWCxp9BkNDphC38H6-IYylg9jOBJNKCTs_ZKHgjvW1NUdUvbnL4yliaYnCvnWGeEe7MqQM4vIJk514xbS5NaI3E9fvmv7SZaYrBJqifeglsZo4oLe1nkSdH9A"
   },
+  "api-design-reviewer": {
+   "content_sha256": "12115566ac21175a30af608bdcea6942e7bef22c2c7c69d73e976d9703d1d432",
+   "risk_class": "B",
+   "signature": "m2Zp5BJZxJ9Ry65nFQFSA7WpNKoIczR3pwgURzyWzqhAhOu0F5LAK_skX1F138ojE8UjevP6YQ_DHQcR4-PC8hz5Kq4r1IHYtGtDy0JPX72ucROf69wNXDdvhY0ReFTdn4vaDoksQ57xceAzetN9zBrz5NmrHmkXEkubDwVWY-eSFWJuRf9c7WOhlwr_cbbHQynxBHMfMfnh1EINnIKcwq2j-OTTgz0WsAXYi0xRMq3PDDytfkkRjRH5sGvVxDVxnE4KAA8-4qiHDdPvsE-o1lGqN_zoPh_7eALG_ahPeo_VjXQkBG-8pETZZAs6UMPfrOqS852YwsaFa8Q7MGf3ag"
+  },
   "api-docs-writer": {
    "content_sha256": "4a61aa2cbd07c22e68cd8ab675117471bcf33db878343fd483f26666aa5bad16",
    "risk_class": "A",
    "signature": "ykYfXPoXqYadPfSb7eV-9q09E7BZ8RbIo168X--X0FnbGwXxJBFo41mwNgyotELpOKpS68d240htFz6s91uVI31yjMj0VISBxqY_rw8vRmdxgqWT9gbklhFf5I0rjeU_Cas73A6Wtf0X6dLz7aFUQEufgV5pKSnZZprprC-Tj18mCqTwDMFMUrBbimOafQ1v4ytnRAzwfmjVHj8HK1AHmM7Yhv0z7YWAUe3AUJvJWlhTiWfpBnfFoHA8Phcvu_wXxE_vBOpMEWU2QP_0pb95Q805yXcHIw3iFYNjpnVOK_XzGlGA6hPC4wF7bBfkJttNIrrQDrhExt1x6MS_mq-iWw"
+  },
+  "api-rate-limiting": {
+   "content_sha256": "5b0ec9c7b4df3016cd14935618ab352afb671e2753e4923aee72b53977cf2d47",
+   "risk_class": "A",
+   "signature": "QuhC4EChZMEQJ8NMsPeyI9VRCOUnXnze1YICYEP6tuufTmkujDfIDj7ZqoXP8Y3aLP5DlRP5Tov4jaBr6O7lcaLRGY3cyyQ61yzvZCUG_dz_8ZTA0tT5gnvLufd3FW5-7vFsh_CIbNEODyrDRpuS4a1qkqA9GDEdWJmJDUxFB0ys0OaKwxkU-43VZIry_IFh3NrGiDTPlG_ugT2MSDHWqqA1QFCf4g_8BB4fwQ_AT4YECrBZpbiBsQ95B5ibYpYmI4ts1gEDIjg5z7I98WSqMH0Bm0rhi9T7hlsuQiLuVVJFxE2gBKaUpbga2LPDipaeyhWL1Tk4uCATLD06J8fvFA"
   },
   "api-test-plan": {
    "content_sha256": "28cb216af52e32c0054cd510445c975f6fcf619691b636d423866215446dfb92",
@@ -1124,6 +1189,11 @@
    "risk_class": "A",
    "signature": "czVk0RMrlg5k4QtxbCFabP_ujvk_9SUrigF63a7DDoObqdzjYghow1MffAm9WoZnJT1UQElbmHXi9FMAyl6IXV7BapwXG6xgAmJ6FNL0j9xUB0m6MBQAKiep6fH8TF1NE4NRPxawzw4PqRkdL1BfeU7U-7230KzzFc6tMx3TOZzrPg_pZBT1QLOZv2B8eyGexdRNVot5D2CtsxPCA4kYIacVl6801Ty77IMzfFKQwA4hMX65bR4aWQjpU0kgjY2Ec8GIyIdxeflIRF_OnwsEITyqUDlqKbyvjPHH-lILPeeiB7OZfZOvDUugqwdwszKSGEf6eoiiAEDUhwumfMmMUw"
   },
+  "automate-me": {
+   "content_sha256": "a3bc00c5b8b775b073b0aa661970772b53241e02ab6a5c640a32cd41994ac6a9",
+   "risk_class": "A",
+   "signature": "W_z8aPdBSQhU92LTLl-FmacYlNSaXlxwuG-C7zv9lmem46UK4iSOWDWGKZcgbboWcu0PxsS16-Za_MAfH1MMUPhx0JzGddkd0zRleK3yNnF4B__Bfk-M9jpALB2gFgT6YD0pFErDrS4opdhaF4rKEs0QEYGTzFr8-oI5LdiGr5h9f4F3h4oYclJQXxOwDlku-cCmIf0DOd-Lu3Fmt00NVPz6VxGTQhIj7llF3aPntqzqo8xUnI0PGKLUjvO2TdtQmN5Cpn-CI8XfoA_OZnLPYIUq_b8UrxY2W-qasxaZ7Gvbv_Z4p3nG9NsLskMyvJHW1xwsFePqy_nEn02MIyw00A"
+  },
   "autopilot-charter": {
    "content_sha256": "73ca6a71914fa8523792ec70420091da94059c4fd72c25e77bdb8aefb8a2529c",
    "risk_class": "A",
@@ -1163,6 +1233,11 @@
    "content_sha256": "230f15f2bd9320f4f7c88413bea8beaeebfda21cfbb8cf04ad3a599040aeef48",
    "risk_class": "A",
    "signature": "tLt3P1OCRahRbDncWXl3THvlwmPbnTl64FPlTRtPx5OTIxfHdajNRas2lJrYYRSnxw4zqEWinBY1IDe3cnDEyUmzDWX70RFnuuInZ_WjS2a6FQWld14I7TWzMlGcJtQ8w8TYyvQDxlIVxQiG0IxaJjUKgJPIgh27fLgX30xWPo1QnUPDbsaTP1QRsTA9PGq76A6J_fhZO7Qs-Z6h_oz262YGLSNP6EEmg8zPe6NUUHwCUNzCiLHxfuwx__z-inhsTQC5Hwq3cZG09r7yRKZM3_kVa1C7g6a91hrofaw2R3aHFibre489GoX2_aX39KLznfv12m4ClGS1Kp9Ys0_wrQ"
+  },
+  "backend-development": {
+   "content_sha256": "fb4357f6a1bd18765e4a5e342e0aee14c8e5f952b521e00033f19af2d8dfc90a",
+   "risk_class": "A",
+   "signature": "MH7VjfcpCpeba1jdnjiDAfBrSiTKcI_hPwIZ_WKYMu1P9fbewiGXIPhM7PUvoCqgQkxaCm6fs9J7ZjaqMe--WGhUslSH9yrBy0lMopDnU0g7W6cubuwdFr4tu1IUMh9X6oG6Vc4nsnzLM7eb2IuSHqWpJ3Nh4XrmUWdhlwqMQuJ0hPydweHkxvU9KVq0rqQCTSLmmrVP7ED0GvSdNI4Djbdv59SFmB2or1G6s3572P6dpQ7gkyG36O7Kc_Mv1IMpIhTNRafC2mSrOgF_M0v36Nb1gWPQwvtfDneQnD7_yU3rfkJEATUhiHjHxTV0VVpj2CF66_LFnjzoq8muoBiKyQ"
   },
   "backup-strategy": {
    "content_sha256": "31f70fb4ea33e833eb1f0f08e1f16964edba4cfc659c393566dba25a93cb0a81",
@@ -1303,6 +1378,11 @@
    "content_sha256": "ad4b9b7ffe769c031dd696275d3789fb73fd005c853d4da6bdf0beebf1077020",
    "risk_class": "A",
    "signature": "jrKgl71xIwnCrAwkA6fZttxovEdNlby31l52xe8D5mWt7gY9XzCGvSfGyf0BFnKfl4ghg3FYVTMrYZ1lCY6Pz5kC2NgU-oHR_yIzUjGWtOXAkpb1b4ps5MjiDqzoTyKnY3ymTCvEzu36CsPRGyDoUCGjpKQDXMxv-tA5be_PMEvA8NPlMTN4UOYCSJ5ITE-W7IpUYEUeUZwD54Wv3VS4o_d_DFV_ccvCOJrcgXoTH37635DE-WCsiTY-upyHLozFQQLmP2ojoeW6TPGwOcd7g7H2QD7YBAl1OXJcZuMHVusJsp_ymZKJQMXS1DhSd2Fztcu2JGrGf0bE50-hkJSJYg"
+  },
+  "block-deal-monitor": {
+   "content_sha256": "0084128b8a5d6d664618b45215197301ce4f8e09cce40d52d2addfc99472bb68",
+   "risk_class": "A",
+   "signature": "uTAMN-TR07ZQjUKDBmWhaLhAu2yz9DZMIZGAMDcYsUA6VJ9XXWMjpX3SjwxoeukSrJBCEuKb62Rs4XcMZOrZ4vwIE1ehpWtvGZ1H-KH7wWrKpwwdgHMWKc1ztJ5MjH5CSlUuo8fvDSpF36xNvnF9vEPsDoS8NDcazBhCDvor1yEMBXWT8eE4Zr3Hy2iv6u0NK4CNvz1UUREvhPY0oWjpw-9YwAGi6S6vI-ncryur6XU-DRaeDpuQJqMuQv8hjB_L1BpXxff1j7CfN1o8NCnEjzIpYA9nbrQnmlHa44vCFib9-BaV3Ygnp4v4ssjWTni5kX6OM9Q0JVNbquRSFIl02A"
   },
   "blog-refresher": {
    "content_sha256": "e5ee93623fb530a72b3adff7958c4308db7636e1fa54fb9e094aef8ef9bf4632",
@@ -1448,6 +1528,11 @@
    "content_sha256": "3898cdc02da4172a548e7b19fd12355f0d649de0cb43c7506f6f5f0380503e23",
    "risk_class": "A",
    "signature": "OftXyxYl3l8BRE9NPrVp4qJcUI5FiRtR54JbJhbvZ6f_D8884rlwEYK7NkGWnngTtVoGhXVykRLrZh6xF8O30_sm1na_5oPjwEzn12YmOhp9igqqwCKXVS5_rzzBchpONWSN3gugUmpePDU8aCcNCAiQSyL7iMfCO2FpMW77u3IVTSouKmNRcTUCXUnJogP3lkvbdQa2mX0P4KX4MWA4TkVXdnw8_w_aEo2NHIEJS0pS4l3dLiCrtA5bV5_c8wSycZFp9bJnYTlLcXFxYuzc0xUbJiCCjhAe2kWfMLPcbsHwtoDr4IjtoxF_bDhgDRp-dUFfwDWLJJqtJ0vlobyKuQ"
+  },
+  "brainstorm-experiments-existing": {
+   "content_sha256": "a08fe385c5a4001f5b479ef5cebfe8bffb426981ce95ec03163f874b65bef4df",
+   "risk_class": "A",
+   "signature": "unYaFaw6x0gVo_JXgRvUMMl4BOOaY4UTcBS2JeLdP6KHqeJa1J7BQC0QhAR7TyJd6x7wrDaXv3pb_9g72vlFS4IcdnGieOEZ4uCHftXK3NLTyBxBc8ZdbMNicE5iqgLxU6dbwKtG8_1wiZpAz8ufzTP0sFbT2xBO2bWwNv46kMusxsGVoHR-sDhrIRJ6nB0pXSB5LvlVInefrZv_E9DA7UNNTegfK_s9fqLKXcrPqB3aWEuKpPgX53bAu19ebt0RaAKQfd8O3oh36Sw_R2p99cw7SW5WAuUUwK3a9YrWcY7W8g7X_pyczT0Q1UI2rqC8M2He2DQ9c5G_e0RaLPkqIg"
   },
   "brainstorm-ideas-existing": {
    "content_sha256": "1d957d457aebb48cd56cd59d502c05a943d12b9b9a00db5c68f30426ab76e6c5",
@@ -2039,6 +2124,11 @@
    "risk_class": "A",
    "signature": "uiQNcqVps18dGJxK83y1eQMAb7YoDOV1QjrTaqVuWTHlBiSSAaL58oPv8MYHxWuERa1L0RHc3xrm4nZ4xHujQ5cqIkC2pLpYxy18td5K_NiWmA1cxtyRv1lwoK0sZZ17qwgP7yjZgeA27_oHU9F9DAl1sLgQpc8ztF5cQp70wWr3IzrzcXwjXXKDTOlohbiZ1lYzHJhNUFqgGj2WflUL9HyiG5bcv6EEHD5L0auRu76j8CDTH3rdfk87VgD2kLVm7PmMrtLzaPizXjk2dGUhXablUc5OXQ-C0sLlz3thNbHwSw_v3arJnWwFr4lzMxjJADmy2kW3ZnzRQ-PYRI_E_w"
   },
+  "character-sim": {
+   "content_sha256": "484b50a5cb39037884b38c391d3ea6993434432ac5b0888ef26afe171d41386f",
+   "risk_class": "A",
+   "signature": "sGh7-7xwJRM2SbKM8RfvIAtq07aqOcvZ7eiegeqAi_wlajY_E3ivkgPPS-kEt9ISoudL5IzDbmM0FqZDteVQrFOUcHHNAHROdknbt1SLpvGzsAFmTZY3-Ti4K9IjbmAV-gjs_hdqc8S4b7MHaHjtBc26CgkmvUpHgOxBPdghNpOiid0e0UZUqOgjoFqIejoFaWZUGdLpntE1CG_0aWtIlUErwjzqMuA5FtKpqSORGeVibJSf0UG8J5Zy5Oj9BChqMrhxGABDtdJZxIJgAqkLO2RF_KekActCyWugPjwQVKQjGqnFZsV1eY_mQufFfosy60iWWr4EgBKpD6x8StpG_w"
+  },
   "chart": {
    "content_sha256": "9a78d5b5c4b061652f0af7b1bc0643c0866c143372a76f2bba36fdbe26a4faf8",
    "risk_class": "A",
@@ -2089,10 +2179,25 @@
    "risk_class": "A",
    "signature": "RIazE4IN4DU_B1nwLloOmcsvOhuWBYrnYcMiZ5Htx70SEffzs_ItO_lOd3pDsoPSoUUQcDgW8NtuJc0OLcI7Q2Y2LRRwF61_RBognkkvz8tmGiilNTx5Ck_WPbsq1x1JV2cBV6qgbEX7ruSdB4SI_3rKtX9rcecgGZaxXaVdXtFl6Yw1UuLJuIZvmDKmiOBCzusaeJIbGF9v0ynf74b54EDvLYXDziovge4U94RSauXkiy2ZT34MY4bvkUU1UsabeHNahaGXyxKsfnh66rq5Hkfm5O2irHi8KMI-iHQtY3Tixq3bp4TaPeTWsudjY46N75yXopNZdpSCWtQWY9zEHA"
   },
+  "chief-strategy-officer": {
+   "content_sha256": "44e759b122c904d0152f13983d626fc40684325e2a38fe2732b970d8d8dd42a6",
+   "risk_class": "A",
+   "signature": "vSMCBaL8pnlO5P0UJ8mWOCFsFV7rd3gqomdUQVKFmAQ1nLHDtPJ3ZTHoC2Ip9_Tx4TlZlsAe6PEmS9RCT8eR8kbtBP2vBLyQqOJxU3o1Jrhw3eGxe67zcgTxrcrxmJFy1-K1KmjMGaJi3YuT3I_Gk6MyhEo860FSrWiS4z1IA_gJQ47PDr5Q1eqwDrRErCDxAWRXY8x1yvPzPY_bF6lryhzVO1v1M0roPf4kzv1WZLgW5bwcAPmzUSXIQSzkqXkl0d-Oob5D5S5QZDYpuPLI7-fTCAYbnJxdgEXXajgYxkZao_qcs9MhbEjK-VTtfWtFxQ83ntApIo7ZouZ1RYtHew"
+  },
+  "childhood": {
+   "content_sha256": "3026484891b3f4780bedc4f8d16ce69eccb7dc002e37154b5aedf943efa7bfc9",
+   "risk_class": "A",
+   "signature": "QEdtpHnyXWce4n-yiSgxdIUifaoMlOSGQG-685vqB2at7KaW5BTCJxmFTdGFkJrJHaNnBo-ztA3qedwKVNgHoE9hx6V7nOgMCNHBfOkg5FYz9RrwhU6Mg2sWcz0ga_55MeEck9tKsNntVmPUeho3OY_RYXJfZrXfw0FzitmajNMgIYy_UUPf67X0TVAlJO3d2zitQ7477UqS5SOzBJI7UyONwfcwikncZiPPtTidKGivzj7kUd1hWSulOrLuEk-j0DSLuGCRJ7D0LQp6aee0w91fj5SapgXojNhZTasJ21uPQ89ZVPJkH9VyikrEAOM7MAejgE4hrmRP41YdV6N8PQ"
+  },
   "choose-zoom-approach": {
    "content_sha256": "b4af0bf01e3bd1a7558fa507eb01557155b9866f21b6737b48a1819601bf3db1",
    "risk_class": "A",
    "signature": "MFzWqZVB4xHy5asHwbQMijxc2ajeEeLXvC7Q-dzRedNVi1FpEtWt1ERqqH6bYPbexp6NLBEdeNWWdCwEOHL9UDlVtUoHjjPYGz2-mWn72pFSOvl52H4lnu3SuBSSJhwFVWxN0nRs9dYzD8c-IaCIlyFgspn6_zgQQLpYLgd5wRhZHRQBk9BRp59_64fV5nxy6gX79v0toqJAZ5Xc2jFpgPYhzUNPpGhlk3BZd3TLW0nP0Y_lvm6oYaaQEW4kINjpVMkrsD7Q0Rmr6hc8bj4h-2249rNrJArusZvtZz6hxvXqouq4u55TijnyRh0qQNT171_JCB4vtX5MnRo_sJDSWA"
+  },
+  "choosing-streamlit-selection-widgets": {
+   "content_sha256": "640ba562f6973f4ea648f3d7779bfaf63964057cb5732f7883ff3d16b81dbbd6",
+   "risk_class": "A",
+   "signature": "BoR-lGCyx0CQsUwGq6A8f49SwEAj2cujN9jhx6c-4Cc5IrjG26ywSs1cIVILHvcwg68juHq1VFep8sAWHY2XHjbqJsO8bH0NJTqTXn-CGbhDd-OZXVnMbthpIGn2_cVSXByaKI2SI1OYMn7kNEmZCV4zczuC6tr-_dyCmz5Hn0msQShogLO9NwLFPizCSTNkcg5aMkjLEaEn0fom_RoLGLDpJqXibJ99WzifD6Vrl6yO5_6KPXH5uskQ0YWbJPJrAe5ciuaw3rzBqu7MKvlE05o_irR5H8CCuWHVickUtU_cMeZKMP9Avo3M4VyQ5OKwH_PY1YXfIwV8dud5xRsk_g"
   },
   "chro-advisor": {
    "content_sha256": "8e76976fe6cdc376dbf137b8dff40f478758ee786a88308de3369bc0712a24c4",
@@ -2103,6 +2208,11 @@
    "content_sha256": "c23024a9bed0646f3c21267568d5e043069626599e66175cbd3dba1df464d77a",
    "risk_class": "A",
    "signature": "y5nfHtkBMhZuL6x5AXsZcWNjsPNAZ670IewwBZrvKBXzx6kwi5q6NBduh9KX5J7sUQvSDNk_-7CQ0FMweU9YHTpikYaBq_CR4Edu3lqSGTk9UPGbFxtpLl7F6ig59-gBA1MkPU2G0qXLZrET-QIliEVtYT4FINcdo61TbAR_6yzx3yDOZXtBbzw4NiMYjTTNIB-lKvk0iEt9e0Lp9HFEbDR6YpgfTxs_57c9049mpC6LM5-AvmrfijODpG2dD8rV4QHFUKFmMw_B-MaQPj_bXlaVw7PFiC0Mv29YbujzixfvUTM6kSzgTbrJDpyxQ31v6xutYxWxDt1HM0rSf2gLBg"
+  },
+  "churn-prediction": {
+   "content_sha256": "3c5fcd0020f89a117c29db83eb908f617d9b3a59a7888b7075e50c3a34abf5c2",
+   "risk_class": "A",
+   "signature": "jLwq3wZAPIq0ng12iy7I34s-BmhMIFGCFCRjIzDcSCXPsdZRCqwscjW7Wrkg32K9_NCrjeICnKVt7kwW09Zb8ni0s9TQZxradI4gvuKymJsFT8G0o2q1wbwQozebNl5TWdnK8VKWVC1leGwYyL9YGBzbS0en3bpvmm3f8m-PHhEjiUi0jS2PrzA6N7ZfIHSkPvnTec8ZWxVm71Iy6QQjhrA7aTQpzjvcE2Dvuq4eZkrFwl228zJ6Rs0NaJMDRiYB0W8f8_7Rb3l5DJaQ9pkjvdK6__AwfxWsbNzPBfA_mcCsrWYbMs-1F3SGAkTxXu2u0CdakRaWrtrwBTbrGabd_Q"
   },
   "churn-prevention": {
    "content_sha256": "4164cdac6fedd5dae91152ed64100a10f478b1e0372772d7711e243eea0b8c3f",
@@ -2183,6 +2293,11 @@
    "content_sha256": "d09faa05e05be3b16af7c007d640a54158be0dadd795d5f2a8a075fa6296d332",
    "risk_class": "C",
    "signature": "X0y5ZWJayu4FhMWu_sxWuA_NShEG03FktR1YERKiGF61ltK8Uk5roR-vrRhE52NKgHTVemMIEe366YP6lniL8BRJFyuMtz5_uMopg4rVIjeBdck2WwmZicSwjfdTl8hfIefg_9z7SLxxC9cBlqcYO39UqSrsC-81CikM5mDIxR7GtcdYPiFQwX6t7x-CuRO1Rh-FtBAVdniTXYy6baq2XU7RaOd82RpeJi27ALsAGeXB05zYcUFCo-QXGZSNFXKMaB760sC29wRZiujp7Ws34uozaqm_iDZORmeA_69QaywNKcliiSdeEkkvxD6_mssRfq7skYp2-GTGreigOEvuzg"
+  },
+  "claude-for-legal": {
+   "content_sha256": "840730d7cc2778beb57a6cd1e0e24fa27790fd40013cf28f9b7a8a3ef5afa018",
+   "risk_class": "A",
+   "signature": "xuMwonz0n7zRIEih7KUQSXNR6qDNTHSEM1WNn2SvGN-q2Sf2VOksGfrDDB2JzSWfhMtvLGrYWSOBFrwAjuAOoBm7uRPF5HK4TwZ-lzmoFv_9TAeOxALaloEQSfKpbXqKJOI3uZ1uNtfmUVic0VmXnfrMWilX8FluLpqWBXs7I8UiOTg7inwFt47reMCsHCEPb5rG2fZAZH5ZjDueXhOvH67a5__-NYWhXsmGQQaPG3VahlRnN0HPdK3c5VzcH3C2YNySQGIGe63PYH2B6k7XkmOjv3mJ8FLrPXEgAK80X_YU4E5vnwzSZyykFOiuvk1i5BUv9ACtyyJUZ0Vu_Yz0Qg"
   },
   "claude-md-writer": {
    "content_sha256": "fb7c79c098019d2f88db35a689d5af1678171cf6d3503942f32cd6f744d4d2f4",
@@ -3069,6 +3184,11 @@
    "risk_class": "A",
    "signature": "CwUWAvjdrqa34GQM3T4DEoDyaWQBhEZPicEB6dZ9438TR2wlDnd1chzldOujuGjLMQ3KdC8wwz8aIQV9VNIO4VzRbfTLPGAZoGWwEVmRBetisYpeeT678-sK9Z0FyzZNGmo2nyx_JVqnRmIap8AzOUN0oiHhyLetJt1vHDxm46Ou0PxjP6nRFTmCtHQqBes6xJwt7kXjFuUmJ64K-i3kM--iAoWd76IqESvkaofseSgBuJ-HxjwOLd2QJRGQevpk0Q9ARtbGgPnimyy4nSx7G2jppK_VxsjN1QYCyVNVX3RScRxlP-HYpRdo0A50YhFrBG7noj5DdsYdCXrS_1WIDA"
   },
+  "cold-outreach-sequence": {
+   "content_sha256": "36bd9eefee8e63db8daee7250b0761c66515d54768060e8e3c40194a57434b59",
+   "risk_class": "A",
+   "signature": "juhzQxEeYjFJtQaH-oqi1M0zuGNeW2X9W2-Zkp3H2RW7qHkPAayWpxm5Lf7eO2XtMDnYjVuRwoYsfzBWalbvgjyV3uD4dyqAlzZp3dLwJcCx9DzcNk-4hW9P8EwQrZNk-3KKab8lrqu6Y9fJL089mvqtAMjUOoqNmKB2TKG7MQ97ZusjgFz4XBGwsRDPEO1KxCrj4zLaJzdhX47YOjDN3YU3unwpuN3WEOoxKdLqpxKKWSUd57c2W-PmwSZHpO4Ywx6jGS3aOYVSi4f0sN0nm1Qcm3aTgwSwGZ1Gp68fljxBcEMPksJGFNeu9qX8hrrPy_hNnJARkycCXlIrVSJ1ew"
+  },
   "cold-outreach-that-isnt-spam": {
    "content_sha256": "9a5a0b7fe97e0a397301d21e5459a6904d79e0be62157056b30c8f9f2efd0243",
    "risk_class": "A",
@@ -3189,6 +3309,11 @@
    "risk_class": "A",
    "signature": "tfnL-umVJ9GFJ_m6sUYHMl3xkj1gh9QWkyeinGEx7HlHD3GJTXqF-vbYBTiGG9DMOxf4cBXcgFksmWgz3xaJPNw9MBtkd6tHd1kecR1Tfs4hGsy8tLDg5yCXp9MgKY8wBgS8UYmzCn4Cu4NKAjSEygOoPThkcgvtkb0xla_s0lIfrL9ZuEK9DzZxh8WnxY3yLoJItcCak3NVlceXr7bf1mhSMvAM_cd9eLQCid7duZxbt4PIELq115O6_bR5Bep__WaRf1HoRfpKdtEqCTOMmha3QT80XcouzOsOQ1EkYX7Ilyd9cwKCFWY7-VrUmn64rjIrfjJtFaaAzwJ47aprfg"
   },
+  "competitive-analyst": {
+   "content_sha256": "8d774c9523bac8cf4ab5f07c620c05ddf36b4cf9fe0a11d676f49acdee8cd017",
+   "risk_class": "A",
+   "signature": "SI4UN5oyuzcLNOzyGaNe0BmYTdOY9mCzfhlCGurlntMgQnsTzPK8QP_5R4ys-KWDHgIu86eWBZUooZ85Rggp8xK9k2kNtc3dzCbrAfk5pgp_aJdw4br5HwStmAfB5Es-axTX6yLAZbBKbdSMVTdilltTWvOFIMimrBN1dZRmYsHI6uuTzZyZci-tga6D-6Oqa-BE8df1mLKgJKfzV-kL8pGXNCh8dpqR1eMXfwV3IsPZss6YFq3RaENKORWdjVWjucG4QHXCqwnrVdRRLmsR0j59zOgdR3XPrfMjQ17TaMvM_X0XprKwplSnOYoJ69HVvOcPt7pPASs9PdxHRnaMmQ"
+  },
   "competitive-brief": {
    "content_sha256": "e612c67054a3d81f042c67d24b8d3ecab276b3341f41193afa43d58a032a7ba7",
    "risk_class": "A",
@@ -3283,6 +3408,11 @@
    "content_sha256": "11092f4386ed0000421077dfc0011132a58c92a870f9a3fc519d2a8da58b3bdd",
    "risk_class": "A",
    "signature": "Tyh6Uu3SCkyJ7jrFr-KV1F--TLKgoAwvN3aNtP92J4e2MBj-IaQAQs5X1gjoGyrOTngHcCn8SbF79EEi4XlgZvv-kS-NYoK_xp80iYi0cIxjQaOq9cBWFF22deCZIJ0PqAoeg1edbn1dae_VinYL27BCgfpnXNA3QB2BUVHRVf0Kkn1d0dyx9MESMyjOfkFAXxZ5qNstBR_LmARpV3THyTDU0GeBdXJkzqREtojXP5InmnvFRTpgKt094iBAgug2UGIotf8TY7Iw4S4KBDsJl6y7PVLOXjn7Qrzu0QnPWq86DoBY4Fv1-_2C_lIkmaR8YC4q1zXgkHziiXO9mQpQow"
+  },
+  "composing-videos": {
+   "content_sha256": "ec4ebcb2eea02aff37a16be61dfe5d4b4952ba2469e2010ae482befd76c103b7",
+   "risk_class": "A",
+   "signature": "DYfHovR-yJdqjP10gLjMefQ-h-lB70kmHEJQUaJSh6fttl39f469gqdDTg5RXNl-z-oYjbFgIA-ZJtOKVT5CjoFnZ5l5beyph_DR0wDjMV0raxLBMb11aBFuazoUSYt2VapSX8ULQlKYWXk1Rh0R1mfxRu_kACo5bYvjAD2eak4EMBoAVCiCT7xJELBhq7Yn4RHyMh_jFb67ltHh7G_VJk3UZtJNtvW7DMicWuwwt2WELi804zA5jyvU4AvTZK36M6JzHJqUcEhe9RHiPp71bK11I-DOdNvJhCxUOX0QzKgzocOeCnox6JuoQkTeVRUuPzESQmWXzyt2LjfJ5_QFTw"
   },
   "compound-growth-explainer": {
    "content_sha256": "8d9a3bacc647fd4e243fb37360fa45e44339c279d730b0b543abd3a8ac0001a4",
@@ -3504,6 +3634,11 @@
    "risk_class": "A",
    "signature": "LT11cqYwvOJWRM2TUp-IE7PJLOmtG-bUDlXg6N5mhHWWyCjw7mb0Tp3eoCVvP7ua1zkKu79B4VeYL4COjqqdMd9946ZiV1RuPT5qJgxJV4jpNeNObnZlVN3zce9dDQjPcdQFUOkzfgpCqaIHtZfGKphNm5ovrtVO_mFiSgbiwm2bE2L1IixgVSZMcTaSzlVbQxkxbF37FGq1yq7kc6DY-21sicHrq-9OLFvHlPuODID-PtwGEey3UIv8HPE_wVFr9LOVboA6cyyOXMDH9ty_BlMOWbiD-n19fSLSATnkXE8DSS6r7S2Vx0GfcVKPouLWH-QXMFl-vJbDbxO88I1Q4w"
   },
+  "conversion-copywriting": {
+   "content_sha256": "455ab49a2126b4e6a6f9195b84d3411357fb19dc4428dfdd45725536c00bd2b0",
+   "risk_class": "A",
+   "signature": "UgwC6L9kYzh6jj8oGu6wMxqa0BnzAf5PIas7IUmFAplh-Y7JcxoDdq3f4g2ClzjfPqSXydt8_OxfxreFB9jH3fjPr5quLsckc8cMAcHGQGeezvlazic8HT5sPegEw7_MFU3638iW10JkDWbctoh-GLBJNnjThjKMplNhA1xXvySKruWDu2e-p4KysFQyHbv_gsNtZ3W9Ez-uNV8CeYLrAVOYxMQLRETU4SSwp7wTpsLTFqfJm6SLb5kyHe5mGQh53qJSQzDnXgdd1qghIUIPxMoKwN0sPlD7ku6YjZMIVi-zMCsUN4FuyAEkXHAVeLdcYhTRtaCcbvnkZOgur3lZAA"
+  },
   "conversion-rate-optimization": {
    "content_sha256": "5d5f9d05d75939739e9c01fdf1bcdbfa130117f49a93f4d34fe904a7d55d67ad",
    "risk_class": "A",
@@ -3573,6 +3708,11 @@
    "content_sha256": "cf9325c062bca78e4856154a40e6cbc01fe786d0c1672cec6726b2c3bd28d433",
    "risk_class": "A",
    "signature": "O1suTsVyFoeQd9vxjgSlSwHYbrQomHPvB6cQrRylylJl-GI7JUqTLeADkxv0ax93qBqihRoC6TVNIGdUUH2ZnqQkPMK-ICzfItnAKOKq7nWbWDh9vzDBCxGxYcVoU78fF18-75WN-Lq-koo3_SnI76BrZn08CoYN7_1JxizCbx77tpYaBLUXgHb2kyvAARO11zEhHFnjcLEec-yOKxTvkXa_Uu9hICrzFhaw98MLdvND3E59BlYI_JYQCK4NGFU-2nymB9NG2VM34U5XeTAaGviIkKJbqA6PSp-4ZodUqHvnhuxDYfpxZjq-44eMkD6PpRBXSNQT1hdVIWeMmBzbrA"
+  },
+  "cowork-data-room-builder": {
+   "content_sha256": "47b888fc6cd3da424bda86f2c7237c909fc2e63e7bff2915f08781c6985bc154",
+   "risk_class": "A",
+   "signature": "Mw59xnXlGPpC0sIU25GLz4cUZ-kH9zvxlieuLYN9E432yfrwPFbk1qJ-o0-4tjWJsA-yDevyE01_bBJ3ae6kusBX3zPGvpfQPQfOnfU7IrSe5khRF7uquvYaoiZl6ICs27kZVeIIMZUY0_Bxh_ffxJcBop6en4qGwJT6YMe0Arg1ns79DuEMoHtYB6KSVToiqPi9hqjzJymWi9tvjBKLTk4-NzaGtPL0-FRXPWbIdf_yOyyRCEk4UzZ6IIxV-xYpwCJGUqQHqGv38nzfX6DsTWc2kpoBhITrkbbm7ninssYOOc9VAkwegLb0h_bU0wsmF2qmKlYyy3EEVKkADp-Erg"
   },
   "cowork-folder-organizer": {
    "content_sha256": "1d161a3c67d11fb8674bf74794719bd476b95c9226180f61349e81f0746053ed",
@@ -3653,6 +3793,16 @@
    "content_sha256": "843ab7a811446ed4025120c31ad30dd38b2e988292e452ed222ba1d635645fe3",
    "risk_class": "A",
    "signature": "GIwdekgIqfCUPSut4MTg5iUW0_OaMSFvcRqV6BblhJWsHdKZDOHrSwP9lqO5tRALdudENympXWB83ZKnrYFWMyA7U7sRnlYwf557x0gk7cUnXS6bRguqY5NWWyf1XeATpmrxKrfDltmVw38rI_QYDBjWnqyF0Wcz8Z21TLwTQHL4PS99TlCPZIQ6QCwZo9UOfPRH64_HuxmDwGSv8y_8rWggYGGTS14NnJrz0BQE3d31rINUAb94seAKAS5bqS6-yIt8dS0xAiX-Jpq4_7KmvfBLXpR_QYDLAnKrzmXsBQo6hi56HwP6P-KHYHStKVy0eXW1itBkKN1778ySPgHVmQ"
+  },
+  "creative-writing-craft": {
+   "content_sha256": "57f643bb9059b3e3fe4a95bc724011e6ff2933dafd317e793afa3efbc44c91f4",
+   "risk_class": "A",
+   "signature": "Q12OXoMB2fOVG7NKyvSzpLEFIM2JO4lFuNVTSV861Rs1dr5RzPro8JCe50MeVyICh1WqEGuFTaxK1d95bGtEulTi9U_gT03Y5QWKHZgkUEVaQ6YoxbkMxE9_HkkHssheqV1w_k7yBlJUpxBPqrQ3nfVYdvM-55ry0V0AoEEqdJxnsEaO4fHyL4vcU5f4D06yYVRUe9VEzfHUUQ7_QZOEIqAHJoYhTLOyfAffpNlzLHINmTclwLh_NxKf-WAXgp4T3xwaVfGoxW9371_WZFhHtuGEj-jDrXTyDPOhB3jDscDtNqOMxREoL0JsIztrETo7nQV9PiouvixkHS2E6724jw"
+  },
+  "creative-writing-muse": {
+   "content_sha256": "f21e9151e1e314ebca5bfa8010f0434f648deb650aaa7257aff70184c34635a9",
+   "risk_class": "A",
+   "signature": "l2dkwJRxa2yKj9KAOO2tc9JaStq00V0Jc0h4U-1goTDiUX3mR5et_3Ad715KoW1BDvL5WCDarD0QmaceURQvnTk5gqhEyS7VJM_HbDZ7Bgx2r3uycvnyuG96Zvwx5QRxGFMVZb_eLK7I6GTZVppBxhZ-8WL6BgA3nGQOfznfZMzuTItCuhQ5IX0iEH1E-Nmbq9g6QRCmLm6tplXFD7eEd0TGsVflJxKjniduw4Fr3qnzzCxUX_WkbNwiO6bJr0dazYkWj9s96DyqjfJEdG842DZmugEj7X0Ep5fwRhbYDvVmVofeK2yyIgINL0jWa5H08FyJ9M40la4aiVaWwwkC6A"
   },
   "creator-brand-kit": {
    "content_sha256": "0ec158144b589c963fbd7893787ff46b3a8e9026c02b111a16158fd503fbb4c6",
@@ -3914,6 +4064,11 @@
    "risk_class": "A",
    "signature": "WFq8Qx8z51cBhAwEygSvutvkDhCxiDQ6H4dOGfa9HAb1osn59af7lbrQbUuDCMf0hNkmAQTsYFX24y2gg8swaXOT1903mPVjg5yb0Z6wmO-ItsAGVk9bDXPvD20BANlb9tkBuzwIo5M0-2nE9Yl3bVSKrVsUL_xT1DLu8wkNkl1sWxZJZhSU3TOfkUf6jVn9VKhtmp0RnXpLCIMrLzw9s46RLW9GmfwKzb_LpWXJGrfIaGbeISG_8AIwCdFcGVKyEioSFL1pYRW6wmWh5YLNQVOdlzFTH8UKoCNkXXZqCQn-Xhhn8mPq7hw-smCYVi65tge3yKtDwwP-2oEy7tebfQ"
   },
+  "data-management-plan": {
+   "content_sha256": "6c9db15e3b0720bbe48951e55a44c6d693e8b92d4ea9c38827d191495af126dd",
+   "risk_class": "A",
+   "signature": "uldMcJsI84xvqNvp4JgglU1jQT6soPHMv6qWpaoQ0FxLc9n7c0KKEE1iGdBequt2ZGzdn-Iy_PpvgxbhpnFTY0t18di0TK6KEeDy72JkWC2NdcUnGdJB2qweW52PmfnAlBUiimn3KoOsuEjBa0uGBBLsmq44dJ67vWwTUxuvBDvjIiSBGwGxn-81H50nmxs1G5I51Ds2HBUUWTUtSOg_LKBK9xm3U12VgSwQhd7q0HwFf8g6xb6Yz5nD4Y49gSa7pqSfHasmxriZK2lg0wsH8tgcxnT-8fGS6xqmR65QT35Q3cEKexYFcbQD25gwODuhm7OVUe_T2RQME3PCYpnzmA"
+  },
   "data-pipeline-spec": {
    "content_sha256": "ca367f741ebd48d58c0a70a823e0a1aadb75173432f1eac8a52698c0618a81ba",
    "risk_class": "A",
@@ -4053,6 +4208,11 @@
    "content_sha256": "e6a7eba517f6a37402e1641a9734f906b4aa07408f63f1a9ff7836df6a4179d4",
    "risk_class": "A",
    "signature": "aZCzJNfQBlHoczT7c82udHsJTTQ0mrQnf4AveU0F5-DGp1GGsSrvoz8LmQske3d3NjlzPUvSNlElyi55k53dDMGfkftaKaFX_5uSN52SdHTk0iKHnFlzeaDX0r8J7sDIsfuxKi10ynPVQ24L4UY23oy9fKbmleDgsRPtk4rSjaecQhM8XoRj47z0DYSXW1QgKBHBl5TPE0dhG-keLgP3HFX2rEox9DQ7ceIdlImcYlY9lQWHVbJ-wXaN0gymp8gv5KJjMHVWeD7HQWYr7XWM8sNBD7pQCColdJe-rto6nxJChSN_bGWwcB8ny1hHGKen1xSkTu4R28FFH5JlYqWBiA"
+  },
+  "debug-helper": {
+   "content_sha256": "ea0aa817ac14c680a3078836d283e9e32951042c9d5636fbf95090c0473da465",
+   "risk_class": "A",
+   "signature": "dT-EveyCU6QrC8dtMKKLgXYA-mZURaiJk4dlTbcNCCxFgUoSakdrZasqlfveW9U-MDSLKm5rx2uMQqA5DvCXCqmSDzl8KUvPoRDTqv4TyZQA6afXw3HNkWkoYHneJddAZ-qZUVfsGyN1nZb11tOLMEk4ly1jRfiQ4Z8okjP5OqrtvDSk2uxoc8x155mjdxRd9OccaYa-G2B37hQs5n12i_pAAzcvyCqC6OtAof03Cx4B1wzWIt-yKDOFhlv48GKvYaDEuQ8z8vnifCVE3Am02E2eX3i3Ern4kyPeaY-99HAt-3NhhojnEbn-mm8IKploSnJ_aEJYbGIW5TarTXg1rQ"
   },
   "debug-zoom": {
    "content_sha256": "ce94ad38809fdb2f2b3cf8639c5eb25c989170577fd7de29f090ed5c46871d46",
@@ -4209,6 +4369,11 @@
    "risk_class": "C",
    "signature": "Sfo75X289koOyre215y_MGS11E-6wctEzQ_gsMcX66QlR2mw9prAoWc-oQXDGIMk6ZIa5rHWxHcKejhzdLWMax8L8OJ8eyyc6vDnE9PtbXOVNza6Nho9ZL1hYGH2kBESVdBb8_2donymzPdf5xEJ0lFDxv0JnN47Z5E5WGny6HEy5cBQrIZifvG1Bjv4uEm34HO_-uedVOHSBpqGNlb7NgGL3PmL_Ur99T40KOPHaZrTe7AH6-LqAHG5Q1fDjN4oj4vHxAJIHCic6xn4I0xYBEgiDeNdE0IBBO2Rub1gdULuVU6SQ6NefQpjhX9rrYCd2eGPyKxVQq4rSzQpSPNBjw"
   },
+  "defold-shaders-editing": {
+   "content_sha256": "401f11760efbd1b441c9a59ab5812a778c411b3392bfb7706a651257e2b30c16",
+   "risk_class": "A",
+   "signature": "U6LQE8Vde2e_MSL9UXNL00YNQ_BCs1EugUiHawHNKNOZFC4fE31hpUeJhNH2jphjVXvEG_Kb_85_ZEiOpgNAvOQcQ-ayElQ0wFOUdWcsvj2bmYM73l3bJyyKl0AAhOvOR0fdLdqYymrOkzFlZyYlgQfgqc5mRtMRz2UrppuXqU2aNm5HXnmSzxG-nDf60VWLWsRLFkR5JOUvd-qnoip3Fix6omJo1DU3QDmex0d5Z2FVGN33nOzGG3xEG0SFEhcq7vWvn5zExuJzpotflircqFk_3n-4Vovrmf1syNvfu_ekuiBU_PZOxjeSjkJvBLMzzjeRgKM4tiryBjpv7nsNtw"
+  },
   "delay-claim-letter": {
    "content_sha256": "c0cf64a4dc48282e8f52315c50a3e3813253f04742589e62c520c1d875a7e6f5",
    "risk_class": "A",
@@ -4323,6 +4488,11 @@
    "content_sha256": "c5dde0a6ce3ad7aba22b0283b20799b40cad75ad6baa9ff450a07ca94b3492b6",
    "risk_class": "A",
    "signature": "bnIyF77IRKLT7Yu7ejw0pBGMum8-vpWKoU1kZSWSxJTwiJLrbONB7FPCkn9bKsKUcMSjckHSS2l5S2ID1WeESrY70ELBR2vmQbf2w_KTSEogK6Nt7Tt_uHvvCCAt2XceghK4d1XDZfNSnAxA3LTmpUlQKhTRBWyLg8YWAm22GXaJb-wq0lnzNeWccYXCXUx5r5TKBgJNxqCkX36NQirOrTzLcAtEszvvIoPDV4b1xvHzFFaOwp--aOEQkYaZfIMcahH6x4fSouKZiDYHivzvNRt82E4BaMqExhMvEXWOm7eEHEemhu-_078_3Z4CW2XZYXVvHpzB52FspXZKbK_kIA"
+  },
+  "derive-metric": {
+   "content_sha256": "7179efebc6f713446065d42b34cdee7ed9ba52cd6a1a4ce05268322e5a983baf",
+   "risk_class": "A",
+   "signature": "AELZhMHr3_pcPL5_AvxtBVr8RICZ9YMDbbdVhyBGVQkiDdYYNjz63DxEdBUfp-ZggLCwdMVz3BTzHfHgPE-xNcRLFei7EcrMrx88FPekfDrdsg60TIS-q07mNO2zXqzSoavYxcrG7OJKQJcybpQ2MFeChCVBFOoYKdaGvAJkMw8yLRtfE94d9oRMW6JuCryDHEzWPlEexNH09ZuBwwJhPKxRgmj0f_a7Jzhq4RaNCwq_dUBbBEmma6HVZzPUiJan17JZGXvUdE1s953xxglRKmcrEEvX_e198xPqDeVLnnF-GYqzZbIFByDy6Oaiy4QPPSNo5_4y6aia8IR4HQaWWg"
   },
   "design-critique": {
    "content_sha256": "52a696baca2434f7f9b4ace520507c64d1d3b77e56c67e34606b67dbe701c6dc",
@@ -4580,9 +4750,9 @@
    "signature": "XZ-xQj3bfaIJUEPooQYYFCMqHy19c0uKVUvBQPT1H7_vaOXeh_6lXJXaE55PZYqrh89AZZCqyFqQpazHqDjn6bzBzqvBcxeHVQOi0sM0rncE-Px8k1dqWxvylexPaCFzWcYmed_ZYsr7ICqIfjG0cufsnWOh-ipQxnqPX2b7dbpsOSmNCtdkVWpg1U38RUHmhHnUiRFCDDzIpald_Shf4t2zY5nq3Fyo6koyaqaiO7u_YadMmihg5Kdtm---AzkGK7s-xPEM23spsdO6ls1Aqhe63S491fGVVTyMBumBMfua_5qiIN3qxBFNR2ptClm8urO3BpfzsirKE1sOhmqLwQ"
   },
   "docx": {
-   "content_sha256": "fdf7478c85a560e7996c4b0873291462b2809d7c376092221a75870a3ea50571",
+   "content_sha256": "024305f4134779288c88af156d98e75170a006f520f92c755195c4e80eb377d9",
    "risk_class": "B",
-   "signature": "nifG5ATaYZGc6_BpFwQG2O_aJlF52CKZQqtY4uIrZ2VgPdDAenxNJdMSz6yDnNwyHFm1ujzWkjvXVnax-np_YlcQDUAViXfiFJO729XGCLlXf2e6pXUWI74z1DPVmH_EEeRmL-HxO-ayU90Xv8i8YzSz1FXnhMzGnybVnOIljYD-AVOSLocW64VahuLwa6-AgFGuy5TDKT0S5U--RbGmmaByarOs6wp8drzoupvbImdIm5w7uoK2K3tPDyZOxhmPpK0VRoXqwSZ8v7_tpVu017Pj-a2l581C8sgcWjtdPwIWJyUP4GpFOslEipgmQ0kqChxBIvBkQBLKZ68dxalP4A"
+   "signature": "z1AQ3iBsqBPGiY0f7xWWmPdYh48KDi188HnBvJWfIo3YcVbzkVB7R_1o2aLWosvu18c8ciIKM42gWYuE_NlJgMroXZ8hNNyQqJQ_f7uOzI_97YxWJJVZBpZzVgwnIQZ99MEUO05_xH-uNC60fci7HlQ4Y8kpioq0FBNEaBWDpeqOsiuamhUgblf9rhi9v3h1fizPCpqHvO6Hq7jau-iMAohG9b9cdNSuJ9_1CulM7DrNghOT59H6ZdYI2EPKYiYmiCoZIHQq9BRH9dUK9w8o8LwVDT1pC3u22TkfAaSVbqo6chg-4ypT7e6BuKJNE19NdbPbPRkY1maPPstXAFDpVw"
   },
   "docx-manipulation": {
    "content_sha256": "66ca8ec1919f103c559bf4251defb0c130b50f9d39499a1fdbc8143d87fd1bb0",
@@ -4724,10 +4894,25 @@
    "risk_class": "A",
    "signature": "mIPSbsy9a8x2-pL-xHfiVdibasSIZwlxQevHH1mJTKvZkLlFzmstYcAeqajN-zcbkmwco9LXos40kpP-j9o5zU0NCyOcTm_6YfC7cxjZtNpx21nFrJbLmv08f7b8XfrATALNVRO7Bek5WF8K8ra622o4DOvHR_OMKUcaMjg2vR1xElzl8lLI1I6zJdKdMTTNedY5MAjlywIsbvdawY7clwG4FxQcNERovuJD8_q9IYixXUEs9pJRwm5y63S2vBr2BYjLV9puqI0e69q6bSSyxDeUGOXK4_PUe6_6IbWAwoka5EFnRR6CfpiAk1VEByUXBe1Kqvmt8JGDN56_zd-F-w"
   },
+  "ecommerce-business-plan": {
+   "content_sha256": "0489d38942c53635753446fe90d7fc0f08e2b3324c8e2e19b2505bdc2377eb21",
+   "risk_class": "A",
+   "signature": "FSvI__r-T76H5tcIVpx9P9SaS6oQ_wp6DoCrCs-8GZpM9deeq6WUzWPnqqjWy5M7UJ3zoYkP2sSBFOOa9TwfWEOVKAtPJwUQ1PscchL7wmve1aDMHiiWL8c7q6vGbNGI-pTK_keiSs656UOxfCyHs3_EBNPDhVYoIm7IvnDPYKDzTUd8RAzSpn0-7snqBhN9XFGBsf3c6_RBXafEK0z0NAS5JCs-_i4Qlq2VUJ1pnHXJwH7PZV2Ex4oRzWKp4Cp_73Xcb-HRRQ3EWbSuMrRAoARwDsCnrnPud9IQMIWvs3KOExKLWbyBuQVVaX_4gN4j3dcAMzQiXt7ognNRW07FoQ"
+  },
+  "ecommerce-social-media-marketing": {
+   "content_sha256": "d10a62f1a4fce921286c54cb7658240c1babe0413e3f3741acbccd1e4874bde4",
+   "risk_class": "A",
+   "signature": "1j4-1PtQAb-CtTuO0P4NA9sES_-XLWuptxPv3RWvW6eaQThPbjvi0g8K2otnxeQR0v9Pcum1dAVHWkt_8mIR5Hau4Yfz_o8nq9q_C-E5QRkIL4Gfua-NuXcj8QysZAMsrRmz_2Ne43yT13b3qDCG_3bHmCnnMs8U6ZboL3SZi0-_3av_xWPI5Un77RAwT0TF_FhAk26XC4jZCqrgtxgKdy-VqxnAkCNpMB91CCKlZoReQS4kbT5yYa1q7rAVbrNlAyLRO1r7kI4Qkqz8QdUh-F28vEUkswcVwtIjXg4J-bBSpIux54SF3WyE4GyuBzKikG1uKCmsq29GXxuXoImy_A"
+  },
   "ecosystem-map": {
    "content_sha256": "3e11341be2cb76ddf44ec2fa3ce6adcc063db3b104b0d082a6a6f62e13a8d820",
    "risk_class": "A",
    "signature": "FVtxaae4Azn_BpiJIFlP39M0mJkNW0fBlm6OxvqnEid8a07rq9mFQ0QFFSnACKIQvjMXRjfpoa22zfth1-x9CrtTy1cZfONFrcXPxMMbqFc83YJGrWK6J6GDP1HUujW4oaDpljPCZj5hS-7PIK1Hlx099qKXuy1pcBqemGaHM6V20N4z1SEWnHfnp1tlyZg7bAdUEJVd7gt6WxyRflg2phJD8LE4tAlnisM7aRBF3LgEmxgeoT-A9fHWFTtYoo1whmL_MbRWkUbzHYkZwO8_ToRVzpNDuWw3TzGFgMWP4w6yeRd1vN1VmWkCJ6IwnI5eLQ0uuEhmo1BvUDJ6njEGRA"
+  },
+  "effective-agent-skills": {
+   "content_sha256": "1e814d8e6c12d4c6e81d74282f25f22306efc1c3324148a3942e30644d865498",
+   "risk_class": "A",
+   "signature": "HUhZe1tN5K9996qTHPZ0XlZf4wnXR0gYJ-d49ICtNTwFOPtKJN8wA6qiuxLKDFm0oIabcT7GuenPBfHQVZrixVhsfvBRM_wUaCsahjaG80IMevWdKPC6VwQ8_jgOXQmGH2yncMbg5WnhJiszoI9XtB9FHqHR6hnWgosNEOfN9FsmOSiNWM0wYEME4Gqv0Z2CXX906Wqfw3CGP9U2UdtIF6dt3E9C_I7dAkd6HH2y45lp18Z9AAiJCKRjdxixyQ1AMYI-K96bU6_YdGRD7Pgdw8qYMWdy2r1CdpewxcgiptLR7oBbjIZHhZEFnommN4pZV3whoFQgtF6hA22Oc7xahA"
   },
   "elder-scam-briefing": {
    "content_sha256": "8952fedc17a8e93c4160adc2765cef947114a0a93725c972e439d42f88c88898",
@@ -4844,6 +5029,11 @@
    "risk_class": "A",
    "signature": "RgRMZr2a9C3WTtmQwQ7VIdWT14909Pj228N79w2fAF21tEBdoPYSjEybKQsaI2V0inyaal7Y3B22SHdm1x4TCLcoo-3bZz68ryYAcbaUfOKVm-q9II9M38yD9jkSD7q_mF3gKKwig96v3p4-e3gKU4VUDvcft8vO_y6sjWYIWsFvnL6432txUArYunkVRndH0dfocwLwdywEEyX8OaXKpE5mWYUsvquRHtOUnb3qIHTJqqnx5UJSxaTRa7iJGx8SQ2iWiI0PQ1GANKDlUkjynXGYrOi6wd2gDSs2ZyZHES5MzxdQ8AGA1Rooqt-ooAl_GzYtbOQV5h8_IT30VspMFQ"
   },
+  "employee-handbook-builder": {
+   "content_sha256": "36c8aa9392ccb4ca4083919e2a6579b860915a20aa7b49c23d7ab932127dd7ab",
+   "risk_class": "A",
+   "signature": "NCZNU4lFiY9wGgdi8vsosygvvnHRJd6L6M_dIrnVxFEq8mQOOLMDWINKMMVlZYcfImwm4WsjrzenecO77aOLNVlDkoRPz7pI_ntsuCnRIZ2kS8BRWJT7uwUTpG1e7-IJ1AtHUm1Rx63xVJ1OC7pMx7-Uct1jPmmONq1U7ZTHfm8JLbMBpPpUqjNp_hU_0XAKedMpZOsjNUVGlO1LRJvEaOTxSvECLtA-7PnP15girqXq3Y7ZWx3rRDyPoJCALGtKHtrBVHnJBjRgw-WtDlDYBdl-3tbL1vGXsPUAGHrl0xE6U0oLd8onXYO7LFVz3NYQXnbRHMa7YQghUZcmrkRsPg"
+  },
   "empty-state-writer": {
    "content_sha256": "57f4803618b48b0ba6d342dc7b302f956b067f158ee8cb33954e47183ca5229a",
    "risk_class": "A",
@@ -4908,6 +5098,11 @@
    "content_sha256": "63611cb26576c004753b17cdafd5572b774a8e7b96caa88fa6b742b5b6432538",
    "risk_class": "B",
    "signature": "X_yYHJH0hnDeM_9T8Qv8EXkx7za8JoLHLeoV4AwUCSREPMngGa_u53KDo4GHbTzfI0SGmbTatFoR9-kANtGxXfQr-wywZRYUXsUvx0Ou3XSBZhxv7UhRks0oQallz50_zolLjTrrKRa_xL_UTwN1w_iGlDxBZATtnLFbE8EXZ7PrEL4AQwZst778pN-wUc_lDzTzDuzNvBj_NhKn0k_UEYVqCdkhGmHlQjeE3yqsLEkJj8zAY-4VBtk5za4rnvg7YMZ9CT-c15zNqsn3Q7cFDannC0VlFtu0ut9gn_zRh5jvdAk5thkrRjfomt7iu_vXLy29OFBcZ3qMdv_2UaHj7A"
+  },
+  "env-setup-wizard": {
+   "content_sha256": "7291c8af4046ef34de084a1e8a600e02b94a56f14586885a9685f2176a6d717f",
+   "risk_class": "A",
+   "signature": "SR2R3ZiMeMS5aX1PZnnIWDj6RUVYl1o6otxIuhO20nRFug0JtSCzmzqJmK8Qfa1CGiK4vxk9tyxUWCUdU-jvWyk1_pY-wm9vbpy5YPriQFIIfX_6eHuJTlRqKXb59IK8hJnbgbjRw3pep_RZWAl1grU5LTwZs9qrJukrp9d4I6nQJJF_qzPuCYTVvhKtjGYeQk7bp7McIOmPaoEEMnXdlXMrlKlImkEEzWvPDh4OwLj_iiDh875GCjuJ89UU0FLN79xeq88jUQ1eagU5_gbWtkHrWmcBRvpUtDQLxBbn8mBdeF_NC9rF7NmooFz5C2lVShjspGE0RGYLhGjrBSg0MA"
   },
   "environmental-simulation": {
    "content_sha256": "aa595c10914f5aab78c4e9cf0a12187358292734fef214fb48c138387ddd9d48",
@@ -4998,6 +5193,11 @@
    "content_sha256": "01b2ffb9990113878e41199408af6484513068d1ce41fb9b5c3cf81bcc24dcb3",
    "risk_class": "A",
    "signature": "qlBoEGfhK4Ow_OysC6UBdMzG7fpbv13p3QLtxUVcGGE7iAB6OIAEGmuPH-SgM02dWQn07Plad5U83DZHlzoJMVEbbYg7GC1wbgODoz5YtfHvOLWRQV4ZfwxErXB3lXgmROTGLRC6yy0YwpSFRB_RAzXs1X-uu_sNAQAymWflxhSuHC3N1RrAfUnEBgGRwu700JsgiUkosHPZvuhJFosos2WrCKnTbzvP1IOfvRI33TYKpuwnXLgjT37dH963acLVBhK6QH3tFA6WBBVcjIrxiuk4AFWE7nhI_Lrg3BC0sea658YAdwnuwLunrR5pHOX-9Y3Op6cgIX2oO9kRYyzF0g"
+  },
+  "etsy-competitor-analysis": {
+   "content_sha256": "801b06025d73b3347340c2133f26e627c66bca494124e0bac2d378c88d1c4e4c",
+   "risk_class": "A",
+   "signature": "hxpBtDSntKPCtYknP2gCWi_GQHi76rGIxQZBg6FFlr_wNAauCXFB_r1nOfGoax7Y9yPaqW8Suvk4Ly7BGHKpP7t1ZCaknVPuY-pyWxoZq3HDSYV-QKjSDGsJzsR8yu3W4bwFzcYBC-aMeXZu3PpVHz9nDLthIFVcqu_8vfFCSqH1MYffuXpK0DgSfWSQTBLVTPKRF7a8azJvRwUvO6xCRzp5Rw_aAnVzfy76a30R7RW4hhlt-28umKPeijBWFZ7w5Lx5EVkzYoPthKfMKGu9MKKYXag8Ua3B4Hj4Y7NPGjen15TBi8g23EnxGJ6tvIlfbR4X5_JD7FTdmDWsMkZJdg"
   },
   "eu-ai-act-specialist": {
    "content_sha256": "81bbefc63dd46f5a952ef83a6b31cc3c94580418f7af6e4393d90247e4e1f19f",
@@ -5309,6 +5509,11 @@
    "risk_class": "A",
    "signature": "bZbCFblWIKmMiK6XYl0KCm_cIXHW09w2UjbKcTUXeYL800K15akxrPKjoY7koEp4x05wckDmsmjhqcE-BNnplpQcV2jqRTjRTNdJqGT6oA2Vx7cFidTCEP6woB-4RRatgNXUBz8jLpuM60Sk_B12E2f7DGh8Lt8FRRcIs2pyuEVkN7WOnLfZn3wC1BLaCE85nqky87H-OKSEUjKPjet8WKEG4iZ0sF428IDobV9s0C80Zynm2beicmF0oYd6rwqY6gHgjF9gkzY7DKeO8oXko2jYjD5dfgJnZkh5UvAh1eXIKAreu-EBZ8KE4bAC6_u8XPs1-p9gnbFHVEhgVYm_2Q"
   },
+  "fact-check-workflow": {
+   "content_sha256": "4c226b68abdfc37b6cb221ae81c6ac6a05fdc6732211ffa44dd8df74bba66296",
+   "risk_class": "A",
+   "signature": "zuloWDyZV9ZrRxC51OlDoVGkXn77FVQwED8GG7nDMWkbm2xMFFQsQfPiKYFaBNhOVOyo2boTrJr0DTknKQVuC1snV6QmdUVkKJux94igb26vLnp_g0cHqh3zGgV-fTT3vIs5WDTnYgyXi__jfmo7PQb8-14ERNZ0bMpN44A8nCSsalxa-egGKiQp2rl2O5hkHAw2YymbFZLikwRQ1yus0rKrAea80l2i4ZDx2yNnZoH_MCyoarWrh57kkQfc66qZygg6hMFHhlhkCC8N-Z-wJZlQvuU2jyt2E50mBlw4ewvxv_fpzYMSqXkgGSHK-M-q3dtIkh2EvQf6gVSYuEY6cg"
+  },
   "factory-acceptance-test": {
    "content_sha256": "14557c9e06ac176a953f6284d29c1b564d37e04636bd094a76d9fc1526684911",
    "risk_class": "A",
@@ -5318,6 +5523,11 @@
    "content_sha256": "5f412f90e53d358bf770af4fe8b8b8eb94d1012e193cf1308313a5027c3e19f0",
    "risk_class": "A",
    "signature": "X3EPTwOoeMLHa5_w5hbp4DrJWE0GVjV6wftJ_UH6hZeOwMSDlH0vxV1dUQE0u9KvDd5TVkd2_GLXazVvx2Spl9CmW9h0RbMRIi_hd7T5tFG1F_LSdBkdC4LPhlkp4dHUkwVJML027zQ8oIurRA_Thse4vP2gaQNMTKbbBF4TZzKx0SLr2Xy3Ai7Pl1aQ9_QYlkT3Uok1AvfQoT8LLy5ZSKMb5BQizX9inn7nowNN7hiKP-Raj0NnvGMCbu5qPXHahSK2oTZ03NqMAX13PkHdfW0OcpdvaDtBLrak05reT6aUWsAJmVj_HqCIGQudhAVGpCgR1wt0Ducj8DduFyUlrw"
+  },
+  "failure-recovery": {
+   "content_sha256": "75c5d8842e848bc88289752b1128b9fac964b4eb1a471219cdd082204cc8eb04",
+   "risk_class": "A",
+   "signature": "c75AJookBGfIlRwjHdEgmvesEspohJSj3DpeZYymynD7r8H3cWrO2rPgPQmwDPu-45-KEFtgrySL2aSFpvi4cNDfhQ1nNxolDt1GeGmB-I3BiOYDayiBnZ5327cjriCKx71XZpk2XsH3ZpC_bX1t6HLcd-Oc7hmDuqMZO8_Ldmjf0jW2GKGVsf-NkwigPYQW1_884W-_fKH5hce0vj4VevBm1i6c7JWYLjbZJYCOpbbmAB8RNdG5bvNpOhQLUUa-UEycfBS6IwZpQtlLccBPeH5a54JoIeqwQorrbeCVT5iEltwYC9gNqhWk0xWZC77nafPhB1y82Y2MKB1IKEjmMA"
   },
   "faith-transition-companion": {
    "content_sha256": "acefdd19fba75118e50b4c5de08513ae26ee9e793955320483e959e1afa759b6",
@@ -5484,6 +5694,11 @@
    "risk_class": "A",
    "signature": "OQY1aZxrdOvh4nS_TteEpcq-3YM570C8u-9qZYu4z9q7OiwOaih5nSVeJsCoVunjA4r4uo0AdyAGMUT5SveEPUM5ZulVev8QFWOoIo_NZ7XmlGqQ-resKyjiFbR8STf46AzZukqqEOXMkz9CByKP_Usr402zYoCfv94GqFkU6z96CiuD7NHpvcKNXzTZamIq0EsWdPsIvSddnDfoJyMOXHFTQ7jOshqd8MevBbNDJ-w7EseENuxiNQP611q_MzDVYId7e-cB-XDJfjrmtRUZSpT9TpsrZqkhOk_W3W-YLinowJ-TrHp6ygcl6U8dFDOTuG9pzV5TWysHrniHPwr30w"
   },
+  "file-pr": {
+   "content_sha256": "a6c82202685e286bf583b83d2120cfe3b65f4aa99c44bd51b690bc1e2d55c657",
+   "risk_class": "A",
+   "signature": "0HGBj9GPQsmjIuS-y-BT_ohHl8NfnVVjdlTQH_yJ2nV6l2mgJ6TWhgOeOdkgXGRYk-onYCHlw5nr_Yqb2-GDE079fUHsdQ7HFbN4Gy2Q15i10QVsJbRgfh1vcrqfqFIoVlFroI2jitKURgRHlVAIWO6vQFX7lL5qhSZftgnNQcS_YSeLQkOmPc-NI6m5bXPsoKyR4M1-nS9CLa_PnCPqTmhErfKm-91sSJB91VAnJCCVJ7ffviAYsHnjzCcRkZH0uyDwjTPO2mOUHyWQDMXb1rhUeVEVQV47V7Jq7JlXFLONcfFoQrl_gy3o2Tx31o-DdRUMcSzpLsO8EiHaHruvwQ"
+  },
   "finance-skills": {
    "content_sha256": "2253f9eeea1f8d9dac73473d94e3f7dd306f57153b8c6c01c902e4832ff73652",
    "risk_class": "A",
@@ -5538,6 +5753,11 @@
    "content_sha256": "d5ba96a46ffd252ea9fd326013b4043ececa453151fdf4329a6bc462ffc0879e",
    "risk_class": "A",
    "signature": "l8M7xlk2_-EpogpFnP9yMbhkViHja-M9L0eVleAav7t73H4ohUmx1mq_gs06ljvl8Luz1uL2TYMlDmElDR4v4Wp5JcR196tm239rzzQ53GfXNGX7FK-wBAL9-0E60I7ldX3K6U7DX-OOXdhMS4AjgDO7alx0pEpLyVIwXnkeKKyAhts2wdcksttfAm6Ajwu73dNtMEFn_yZpXyEr1pdtveyg9oqqEVT-eRN7FgBxiRKHQBDIsypHQdYe16iU1fRE66gd45n6NCBBj3jwY4hGFQoVEV0mwNuNPJkR-xp3SsM8K1AlYqiFcE_DHdBftkn3fJLIOP44l1p6uN1j5u5OLg"
+  },
+  "find-docs": {
+   "content_sha256": "643ba2b89b612fd132d62f4c06fb10b7512e1f342d3b51cc6e3901b342acc770",
+   "risk_class": "A",
+   "signature": "YzDO7DIm35MiXBdM1DiRcwd0v-SUgrho9AkzcxkrdEX8C92hzFZZF9IsMwrltHXQ6by7l5kGYzbk-PWy69JntT9P46xyHzLhL9J2Z-0GCzPC7zFWu4wTlhLWDAOgRwYw7HolO1keXNCXcuOCmqpYOGUBA--tXNvZ3JcJlXtY2A07OIGoJukR0A0d5_DtNu3hLSfDJQQ0vvubGHTXwj5mNAcY2tM6NdO2EwYdSNd2WaFz-Jz3mtIWB-NG3AjZ7KauzKbU2reC0bCKG-vBeeTtjycLaTQTmasdoumAXJQceX-wTJmwTvV0Do1Yy38SwSr5WdYDvQuqlRQK-lg0txKBRg"
   },
   "finishes-schedule": {
    "content_sha256": "1dbdf42cde07242f98546bf4a113f2b807422319d16168a919e7420027ef57d1",
@@ -5799,6 +6019,11 @@
    "risk_class": "B",
    "signature": "pzrrNqWwBqx2RRSHrOcPb12hfEVQSX8UO4nYOUnHngssLdvKgHiylTjnvSXuTCnqF84DKlatsc-1d-P_U5nVpF3A-87eXTPgrleBe09wFYFtm1U4gvDC0e7bz54ZwUK2frFziJa3SNYG-zbU4ybJv_h_Z0wYAtxPEwUrBXhP0uozRk4wLZXUbHPfOSIt8USjnS0mgBEg7u6eFo2otHUdeolStoRJ_9RWgXkKIEL25UOJklQKZXTG1x8T2Ni2-kPYr6yGX9qftP7eAE7pZzVldMyrFsUFlut5987CwEVCiHpP17MV3_YYXYhQInGU-QLd7dv66bisZigmUoer-A7EKg"
   },
+  "fundraising-and-investor-relations": {
+   "content_sha256": "3c4d5e0dc4b2fed0a47307df90d6e7dab71af02ee028596c912b5e092733a0e0",
+   "risk_class": "A",
+   "signature": "q0wFKNtaTYBYbJEoWvLKqRhqN8j_OTmdclLsnWMNk39qH0UfxSKHu14ZDKCilA69l8sYgi8m3JG-GfmY2elD0wXyQUaXzG0U3aH9bVONNHM3p_H4-aCd_TzgrOS6UxKYb0nPxdrT9NI9mFgL5EDk0wkS1elZNQE2Td8Dk6rbivOTzWfCuP1QSp2ixIAQ5vPsWv9jIvVfBnfNZMMrjG2EyRiesIsk6O9zxNl76KtMwWLJcK0MFsysDwg7bLKfIF9TunsXVy5BCaM2iZL27Iq3kvxltrw_fLEMfBVsMBOaox1zH6Y2ej8b9hsbTXWlBnMeU8N4s1KrNxqQsV53OGDp-Q"
+  },
   "fundraising-faq": {
    "content_sha256": "b7883b317dbba58ba9fa4920b721af4f07bcc4bcb9b0501ccee88fdc28da8773",
    "risk_class": "A",
@@ -5853,6 +6078,11 @@
    "content_sha256": "ea246fe7e1e17917e729ccd2bf242b03a0a4df0afdfd60cd40b574f573f319a8",
    "risk_class": "A",
    "signature": "GpUfO7oS-Ju4-su5xvro2re9Tyv2JowyYipybSFM13XFYu--gW11YDfsZEgZ5Qv-1PqU9kob6zGsy95TXz8B6_T2UpjbwW2xrwYuopU_WwNrz4tToL-daV7F9ClsJPqpcoQVX8JfVbn0jLkiOhpDWWKY-sAEjLqV1IEfUkd5CRBsZLVfXkHw-w7KGjwEa1Nl_ADeiV_-iNIL69dLgS5fACSVTbRcMSoE6vtLh1LU2dpsbfHzXB5fQozyIZioyrDdyM7FuuFukTK4RCic3zj1l41BgX3hxaBVxlStDSdPsxd4zgczfmTN5faQbcT57CBwhmVYXfr2JjVD36ISp9iMbg"
+  },
+  "gcp-architect": {
+   "content_sha256": "edb7838fb08d914c8fd61b15311bd59d670ab4172c3deba9887162165b7ca955",
+   "risk_class": "A",
+   "signature": "O8TVLJ8oS7PynYxlYW3Bmi10oWqzF9Ud2YRDgltumxAQU7XScPokiMeFXJSBn35AxhoK0A1Zdzu8vfsw4CtUNgJeoBIYr8TUxhLox8I4HOzUCbocoyyzpTNJJNoMb1b6708IuCvxfmgma68o7acet3BLmycMtLRS2Nkzxr3YXXt2Eufo3kEOeb80FDCcG7hXElPC41ww6-2T_gRPr1wSfpUTIXZpouHaLuFzFYdAu5lRkR-6_42H_HVLzFdGPkZ23TPe9YY0DHZh8KGYJqNTqs-OEBTmgqRmORd_FbKT_AGlaPL4gQMqc3PMK2IY3Tncwnb_Wzl8brfAJy6rnANX2w"
   },
   "gcp-cloud-architect": {
    "content_sha256": "ede0bab7d9c6fd2621932f8504a033557bb2dea288dc28e14950b9b6192deb78",
@@ -6089,6 +6319,11 @@
    "risk_class": "C",
    "signature": "xLdenA2bImrRI8428rL75ShVPdYhR-UqMC_JgVwKp1cIRZQn2awS4EYghFMSkHTrtVhcWUXj1O52NSfqdnik3OS0gU-iuVz5sri9D3L6GNRSqthDUFamGOtuCTDdDIlRU2xyX-XXl8qIy5AQCwzmhehrpTegmB5V-q2FSpOoQBg5CrC_Ai4bQznkZEbm6ObASl9XmncnxSzgmtrnyGlHxls_RniDvyNRjDUSRs5rVDxcTM9mvVr5uVxK5bzgL02TC8DCDsxq_tlV6NzzrJd4UrHbCx2XYhaUnEF3anqBHEnAN8MIfbTh-LWe-sezUg97wVrI-cPoNJasdIjDiyCsGQ"
   },
+  "governance": {
+   "content_sha256": "4100df5a1a2f1316ff3747f8740bd8f87063f7e221057c32ef39e92d9e43b387",
+   "risk_class": "A",
+   "signature": "VcqiOLA_zt-4llpUrzlfBF1cqKMjOq0BrvUdHb_irPuQdTLNWk2NxBl1wuCmUOaCSaBk2q91Gox7HiIdLw9jajT0uxSG2Ty6B2JxQ4jgwtzJsRHTj6mjb2WUhDpu4smxlaAlYYg9CTENQsfM7JXj0T6H85sMbMRVobDZ4GW0t7zLALm0R8_msO6yMsmrUtDuHM-3l9WyBPPKrRS5XCL4UG1860Ba6vajep3H-Iy3uWMOfGoPfrry80Br5MaU7qcskvAdyyG6qb-rj0UwsSH2FFoPAH3Ug2ecVlpFcieimB5mIaNdPXuUZsH5T7XVWv-u95v5EoJpdfyegmNLB-MC3A"
+  },
   "govtech-research-plans": {
    "content_sha256": "4fc059d8c43e7242ec6297712654d1b44dbe5b4f532b6fe91a1ed81537f10fd0",
    "risk_class": "B",
@@ -6183,6 +6418,11 @@
    "content_sha256": "601097dcc3ca3b6336ea79c16c0910e35114b28b2ceb1e9c3c26f51dcb48633b",
    "risk_class": "A",
    "signature": "1joJ4GMNbVHZ9gAscpBDh5Kg0AeqKKQ9G2e-fdRgpg8wAb7az4RjI2gCbZLKxyF5Cc8x17SCRcHS3ivlxU71GAyry_4qhtqI-HDcf9xGf8pRUh1WN-Bsdbm4c9OWP19SVUyrQfswXsSBNxfaI8TLxJH2vs-eyOBhOT2TNDpH1n8wPCSARpi69nsKmZOcXceptBPApDdunMsZ5zLbPm5GlfvJud_DFL37Q6OvgG-hn1m3xhTrCl8tAbcikuXiFqg9BtqKwhY-SQXa-HMCIaYKGNBsYG8W4xlbecLOU2G46CqzumsbBs3zScnxOSJeGICQKU4phzLP-S6sujfTzKQ_vQ"
+  },
+  "growth-skills": {
+   "content_sha256": "1082ded8e4653372eeeb2ba85186f87d27cc375bf5939aa12cd377668d2e181d",
+   "risk_class": "A",
+   "signature": "lFW8JRph9muefd3oR4qfYr18qmUi6OXZBskwLRHDcPkqnNpN9mZXMqlm1yAi8YDWKfYgcskKgNmytl4niy29aeXpAyFAlz58EringZ9bSU5IoSm5KVQlFnWrPTRJr2y1L_kgIwvf_zb2817AFiLUFaUIXDQDEMjwrp7l1aFveaRanmsrbMSRRIyyGNWkIIrgoxIeqprQBQ5KC4ZgJ7gXYKw1ai4BRNmOZ4eEl2lyKl41V7JH0bj_84oVm8zKEoyOO0CnRsOrIBpO3CC9hzAcsrsTKC6UFs0mJrqAAOMc070VWWEpYQ_O3Qf6iM9HSBvO2ExQOm3Gc7bMdUBPjkk3UQ"
   },
   "gstack-plan": {
    "content_sha256": "0e3413ef280e4cb874aa5561fdf0d0fb6b1de5d38f2174cf40b358cd5429bd01",
@@ -6283,6 +6523,11 @@
    "content_sha256": "71a63049e04cbdd42b081106b73b3502f3b9597639edb79a656850609d822d28",
    "risk_class": "A",
    "signature": "zj9q89IDhApY1DPhGSiAxVRGRuof0LpQUqacfSJ-Vayjm3A4xsTIr00VbXQrM05qoUbNGUDBfNzSw80HXL2tSHX7b5DWwCOg-TzWZQZ6LrAGscz8ElW3M_fFyhudMdjOdwpsA6r2YbEuROQGThifOBK3C7fuw6Ih3AEQYEA0axJj1d4AeX9cXxAx-3mZ6YZe0s0JxN0Z0mZJnvI1M5TNaFbi8fX-lBhErYpBCoTNVHOR_Ku48IHWY2EIWd4X_H_p60qjuNI3PILUs8wejxfwFVYiHCFrfQWFhbUXmiIMshg3gRNUSS3H8NRo4Bo_fbpe9r6TV3mx24WDd3gqBaSGmA"
+  },
+  "health-score-monitor": {
+   "content_sha256": "38cb0fe49ccfe55e669b08e5c8a47f6c2b19298d6560ec1ab8debe84a2eb59d8",
+   "risk_class": "A",
+   "signature": "Aa0EJ6IQLzAXRpxEX4UcrC-6CtNMHj3bu6AbFOFxYkjT4sMdWcjaNocPl9paDFIxD-AUUWMGVognOqlipy7mL3ujRV-kZ0YXyGFK8OXN4f2r68WJXZOtuRwTt55SqNco4IGdpJxnLirIJVVvbYl1DLqtnL8YqwqG9dnqgQ-WWye0FMwPgXhUaTqixQSQ_vqQkRmPh_ZslX1Mk4NFKJN6DI9GFuMGjzNgmc26nLhLM0IimbwjEexUqK8epf9eltjg46txHYN1V-3j3TlPGNSEcyOtNxJc16RgmgFmsb0StXpLhEbe7PhomnvBdEy5FcL6zh4veZdO4dUMExM-B-9qxg"
   },
   "healthcare-system-primer": {
    "content_sha256": "5889e4855d8d900c40fdc216759a37ff2061463e52eff5076f0b1736a6b5045c",
@@ -6784,6 +7029,11 @@
    "risk_class": "A",
    "signature": "yQyfsA23c46CO5nW61GgowjjOok_Gjjstom9q5dafVdcqgSHXuMSapCCy81XRN6VZ_KkPbI6ALgXHgzD2wcQq3rpul5g-gOKD9aMcpe-plcBLzF4oVpSpNFE-RZP6m-q8L9IBlTiOHrYeA9rrwdrlVax1wb7GmlvbWDuQlkbsp8sGAurgoKYNS87qSJ1quGVU2z8ehZGd5x5ZEficj10Xd8PHSwSQ9bDk53OQ2pQVkqdsA9dO17SsojLBdziERiyXhYvXH1ud7D-bfVjxSXpsgLnYmPBLZMVD-A3Kvl53Slw7zoBTCdKhn0Nyc4i65YfZjW26zhhnPrIgTuB3GScQw"
   },
+  "incident-commander": {
+   "content_sha256": "2a20f389cc240400db6edfe1a214fadf49c9b1695a98fa729933d7f5221dd026",
+   "risk_class": "B",
+   "signature": "rH-36yb0efRDaJNjH6jADZerYC9jKUN9jVxDTmgUdzkPgHjJrpy_llnbyig4RVy_L7MlZIEaojJVBOAEMR3EMSZv11Q-e-LxoYPsaWkWyFFQ3up4wrw2HjVNIv9iQM7uhOqEPpSAR0oQuGQkTWTvX_qfttz_SybSNuNi9u0_3jhHCqWWCfJ4rcqhsQDJ3MV9dxc6c7jVDJ64ORLeDol2nHQiBdQgM_zpjnVAoh0vfu2GW3oa5ZWaEGHRDSnhpUGg_i2KtuSfHa8C4A2_7EcErykuuXaKOLWbspI3t8nfBgvuxWWzZsNKs17O6wd_ufiS5Yj_I7OYBdhYrtQws4yL4A"
+  },
   "incident-postmortem": {
    "content_sha256": "17b97b0d7242a044c7f9701053e8b9a4677257fd27cf53dacb7dc30c55a5d152",
    "risk_class": "A",
@@ -7224,6 +7474,11 @@
    "risk_class": "A",
    "signature": "vR2s33jXGcdgzgodCQidJ991jLkyOcZp0tSTlh0XQ3hSfG8rIfHYMxCU3ph-HafV5pAyq6IGY0RfGcbWIby5sWMQjDZFb1kSwQwFUJfVFONEkraPUKjYYB1EcJbZa5CflGKtuoCPNHqHaLlFKIXEbdbxeakS4Yqui-QfD-UjFJ2HTBnlK9pXKcLTHJNAm1xKYyLkH748Vlm-JDbUy3JCuE8To_YNl1ntrudkG_vEZmQrvaoxxU3ge9rvAmfB03C0peCZv6pwRFADd6HC2mFRLjC_dBLdi1VFZ-RawDwlwgt2Bw642irrNpiO3SbVKBKxKycVoLNhhmS7qXYs-duC9w"
   },
+  "karpathy-practice-environments": {
+   "content_sha256": "6644cbd058ff1f72ddc03ddddba8648be7c14c7b4f198399a48316cd9a9ce0c5",
+   "risk_class": "A",
+   "signature": "Kf-LKekwycPVqRkzR1AhLRjaxHE2ymWro_xI-cw7EceUKR9i0iEkuN4nTcWeEv8AMLO9Ws9kIuzFfg34WNYwyycSjRh13o1yfKMkm7y3gKDp8r6CpF6A6-u3cZgmpPI7mmaPftMk80iH_KkXdyIdB5wGYlIuX25orgnofPSpAwjEZDkgCJ7JoRWaSqSUWjHITtITWqYX_D8WxO7xrwr9UaweXOJzFyGgtXrFHsYy_Mz7jFdq5LsPAmJ8jao3N5y-Rklt5zexRnUF9RPCcNlDAtgetDbSxATBmKX5x0qpwHtXqgAOZGHb5qnJxdivMczUFCGhFYrglvhxRRLcKZq6dQ"
+  },
   "kb-article": {
    "content_sha256": "477cfdc7b5cc5821296ef964569610a6e7416ce94ac74530390667bc1d250d84",
    "risk_class": "A",
@@ -7273,6 +7528,11 @@
    "content_sha256": "781a336d7d8d63c026c4769124b16277640cdba175fff188ea7ffd0bbc692cb5",
    "risk_class": "A",
    "signature": "a56Q40kvup32EIkYod9H_z-V25x8vfyiF7KVBGXmslfKPEMBWnD1yEdxI24spSnbWYmeNmFSPJ6aI6sGinJdSCX5dUDoHqPhPctQplWnZhTb1nWVuYF4AHEcfBlQLJLdcYm68CyDfl0ycCXssJKBnWSBR469e3wn0QnkPwZwQCJ6G_2rH_gVJQD1h-tCyX32D7TGNsJ6vD2rJZ6ZbzXsejOdQOeJ57LQsmgk_z3y00G6vuxHjfjVyZXN181UbmO1x2H2tphbY5YEH-52-Uq-NCaZIMgmF8mEooExMoIpVcdUKlJ4oNUD7_mErhpgKhwd9PUCeBKy6RYt3cpvluMzMA"
+  },
+  "kotlin-patterns": {
+   "content_sha256": "2370ad05f444ba4854e63ca2dc62c93c11bce107860fc5df4c93be356bc9ec67",
+   "risk_class": "A",
+   "signature": "1XA_ge4ytXdRZQXwMc8VbNF-lx4GmZNcM5Al5d2hAM4F8Tqy1VW6vFwagOD26q6aOxyfIIdP-eRnv8oGsTHSCJo_GP75cqMjh0kmhkyhi7qxOZgmNFRG9f5W1Wlfi32mI4Z78C7q-nZFAJ5_CuSzy76pzbdJS9vazfKL1iCQc5uL45gUw0nshUDGcFITxeUK_KRKEQsZWWvi05iIfl3fuvBlL6kLyO9QRJejQS4PPLwecygXvTXgTfrxaw4MJziUBEj1N7q_NqmcHOZ8dVdrYrkvzo50cDlXWZN5u20aOIlRWpQlgkGtpyqak7uElYKV79gBjWji5-6TfFbxwyvXtg"
   },
   "kr-year-end-tax-settlement": {
    "content_sha256": "6c4b5fa52eb53cd0dfcf77b71c67699bea08e6026824938f4d699936b89c9c36",
@@ -7329,6 +7589,11 @@
    "risk_class": "B",
    "signature": "eQ0aDhCGDDpRytyNUen1KulBFmhqhdMjMszOK_CwSGkyU4zo1fGFH8tnOcS3fxD0sPSgOsHs9oI3fQ2cEbYWbz-AFD1Lf1emXvLmDlLpoekVBJqGEv1HL4KSon3hE4CjsxhYjKq-Cd_TdofJYGq_nfeXRSELrLmdmNpztg_gel3tNMWB0wcShITOnXeOYAq-OYIvNzpc2vFX0ZRtUooFcHOyBtEj0P-B-AXaHNkt1c29GTolXZh-Dp7FkdVGtCBf1uRVgJurb_Fjx7inCBKM07ThHGNpf13AVF72MyhbSnwVVtp-Bd8WGtqbinLNKjAyRM_48R4WyCbnFau8pfEA0w"
   },
+  "landing-page": {
+   "content_sha256": "8248a8966cec09198a781e10fdedd015b763446f4eb45846c15114c031fc1e57",
+   "risk_class": "A",
+   "signature": "odF-Ul9DP9LMG4liW-zmYr7fqLEc3rdvS1nLHIcnHaMreUms6NA80JPPW2xGtQlF1254qHSA_YrJvwRbwnNxUosG9bu8LxCoXH0AqtG04x0Ww6P6Nx1uJFLxYYWzrB23HqtI4NG_LFJvFp6Res0t5gRisD7RnBFnaOu1Q3upizTh4ZPGsMjlkhNDnmOpGtCZtEysR0AV5msrZrlNd6G01JGzwzCim7RDYHoLh5_HLmBdxROIQh2rYknGZx5D_OqqLDgdJrno3fsPe-2fpKkTDbtvkwno-b4zkyhMqSwfZGnFtn8PFODFTuJaqonunLrLIM8wd-0OZ01PQSxBNvqwSg"
+  },
   "landing-page-copy": {
    "content_sha256": "d3e48b4c2bbd98c5a89994a6b4a3c990c3e139ec5a26c3f3bd3cb0fbf16643b7",
    "risk_class": "A",
@@ -7338,6 +7603,11 @@
    "content_sha256": "58c0b7f15469998633e0417ebf1f5adf40f7ff8f88096b98aef4b8fc805790dc",
    "risk_class": "A",
    "signature": "OOL0C7m0qxpgOCZtcPfSszlM9d_OggwH9almH6OvxdaHj0gsS9krARacWSEvv2rJ05c0hEYBOdRv4TUCN2eyt2_YhvXK6KD_AkPZ2ilVELKwUlSJWfYGY7fsP9YzEhpS8BP25Q-5ui9sUgDXvryCJKDKCPfQrvsq1dQwAKJGwQsI_KKKCn_QhBJd-xr4qQLXGZtivm1fSk7Iin9wt986CePZS3WsO43wFJG4ScyHfz5Bppb9mYAhz4eKVEe8g4QH8uIPW7WmQDSr6XwKFsY2Gm-h-qiSkHXaug4UzbYXm5i0EB_o1kXMI_LHRkzalqdSBIKHrVqFid7FDNfp-hF4Ug"
+  },
+  "landing-page-optimizer": {
+   "content_sha256": "55c1a5796108f428912abed71d7ad7dae91ebb1122e835d66d85eed83c105d8f",
+   "risk_class": "A",
+   "signature": "lYN3iUVohbuDZjb0pdIEa3nlJt6hOKOD7PDIP4XHyQUiuV6VkZiZw5OiVYdiGj5puajm-_JCHNDPBRr4-vYMzy_8YFXxJqd0Hi4E6BhijoeWRERwQsJPO0sLEYodSQXQJ_0WQf9C1IqTGvkjyKQRNsweVKWAo0YQUeXdf48jHbfOp6r20YFTugiEm2G9hSEZpX_wTknnO1XXO0L30kha9TUsOtERu03q2k54AG7tzOxsq8mMIvbrWPoALlohzr97Z_ZQGzhSUaEIGVp3UD3_zbuHgqgiLY4tRkqwO6aM7wXPZ3BWcso1YewQBPqQskusUvx2EkWAo32A9fJ_bW5F2g"
   },
   "language-learning-plan": {
    "content_sha256": "7fb5dffeae484c27f025cf6e7f3d53f8a5a0dd749c0922a0d941f8913ae761ce",
@@ -8065,9 +8335,9 @@
    "signature": "vgA7PWUkmTtx_6tFKuGY2QDKoXvInMC7oJSG_MCtpYlNw98ASidXmmnH9mh54O_8qn18KDWjtay7Iyp_CdSZzJH3oR58QKiPgToBzCAVfh1ZO_y8FMgLi1Pz15NAQcO1Slsl2KeSW4kgJDKOp9A_P91n1z4K-U4ndQpIVDi3JAhtXTIxtNRn-1X7AJYTxSlVOkSBSk3JV5aUJw5Uqyzj2k0nlYpJlLMXbC9r3L7gwrh3dzp9RFa013InXxeLSG9X5EMi5g0blrB7L4UkA8liRq95QNsGQHLfMFOttWb43Pj5YjE6Fc1ysgR6g7ty4CfJGi-RdUjuDaebv-P-i0aY5A"
   },
   "mcp-server-builder": {
-   "content_sha256": "60d95dbcac1d6548f1cfeb7df166d85be823ab0af9d3e3d5b812465bc3b8e4be",
+   "content_sha256": "508cd9d8cd0cd4b08f07a9ee11a39277cee2b96de809f11df5b999b0e15b9fbc",
    "risk_class": "B",
-   "signature": "LHIRP95YRBWVNthPeKztXLw09EwMXtNtLjxoSszAIfAzQX9GDKXCIIzXRJIaL4VqpSYRdhDymaz4738ytRZck2rNSrm2YT3KyNkvFVYzzOmd6iWE6vAOtwvh4wXUYN0_LyUFhRkC-VxiB6DR8sFj17v-KGHFp11Hc4CBwPisSrdH47FCuhpSKfvyp1Lz-5CsWBYhjaVrkUwN9SxhxUHaNXsMJWlmo9rVGMJh7ncrq3-KrTC7OdwSA_yfHjZm2RQ0wRKqUaokCiOjf79XewhXclLOloJj8AA-oa2CwCOQdtWdWHhCmF8EW0pn2VsunVbtR8GH0qBSlc9fD8vsYs5WwQ"
+   "signature": "B-fX8kI9iuyc-F5OZsKuctP8BlsCXps__TUIui35rRN4rr2TAlpTo5D03ejb_1KAWKVv-nfOOUvWcUnpeE-E3IsWe3jv0baIVCBOyiCTdOToTUtanggWlaJ_QCp-tLkAllwqkTgHBOuu-ySaqn7VqXWGf_Qmlqnqx0ebf8IBpGuHEOFCt7M8FLLfwn38npbaax9CdulxZkBlhoMN4P8O5_pbZiOeUTs8WPNAOxFohZuuGgx6W1dXE0tbelvmtr9i9MeSca25yapBWuPwcJKqouySUy3-qhwGTnP3G3JToJyIwl8wmRnr7at3mPFejHeGOQAf9ldIprtE6RSZ6XaiHA"
   },
   "mcp-server-spec": {
    "content_sha256": "880231f3a04b4443926a3253111f2db1baafbc18f145547465d0d718a7eaad2e",
@@ -9625,9 +9895,9 @@
    "signature": "prjc9rrvdRbXsca9OUFJndlRiX77U2eLZ893NGGaWefAiPm4wb0CNmkbQy1SuBXvTNSPg5hznV7DuELRAxlbXzwA5rR7nH8kB9R4iC8s5T4so7h9Vc7tJWDoEqdFFr8LVnb1t928Y05U270mgCK2QQruGh3w03BcmV_H3Hjh3l4sf-ccqL2EHGGv0GM0qRwEg2Rg0L2IUInyK7JgDAquWUO5QbKKMFxW4Uxe2pTLDUkQFwTihnXrubMDR-6wYQ1y0pURgMjQKAA9ifIYALyTJ-2BdOqxtjTluOCi7nCfhs-EpaTfj9yrJtUXjNFNmbO4IfFcCCfojswHakRQ8OyVJw"
   },
   "pptx": {
-   "content_sha256": "152aea149a5f8c86d9fe24a2ba4ca2401d5dcfab5b63ce426ceb66458edd8265",
+   "content_sha256": "d3b070dcbf528a46fa6bc1f112ad08f6ea9ba17e68ea784796b896cf571ad9cc",
    "risk_class": "B",
-   "signature": "0zW49D17Xm8VdR19eTYG2l8fUX5pzbQf56BEu0DvM5NSjNZdEDk1XEAA8PtxHVK8t3L8jvkEWmSI4_oqjs0nEw0N-larEFTOPk0n9KjF-RpJUT7S2EQRadufn-lVLoHsIug_eyCziP1ZQbuN8p-s-VeENkihxEAH9eQ8v6B4ytJsckC6valT8hzPEWQV5_VQs9r5XsnPqJr5tmGgnM2jtLYQesn1ZEJR0xrHk96brVIZ5S88MqQeT8FU4Pwv4kJOjB2FPmFlDqYGKk7FomnsslGtsWFm3tDlgvE8TlzESQjMuwX1OmkNn4xaCzuJOFBskWf1IujSlYFtEz5KEOcrLg"
+   "signature": "E6aWKbhke10CdbgCVbXU_74oHpRnQIbZ0I9w1BOe-_M8ElJqQ1f6DVzjoucO-NDRA91-2CPRZRITFhUlV9FZl1fuUr8Y8goH6m2Qlb4bXmP7v32jFAMgKOfKZGCTC1XqK5zWA8g2hfT-LnSsdCUritOjXfRluZRE3aIFLjM2bIs7TRRK7t0Eomh9OGfenrPKOUrT7CLJ0_1f7BZ76d4ynpppQQcQL-SQEl7Ni8g2Wpza-AVj7ltoUQ7YKBlieHTiVrAfeHWC5Wdhti3NOKI28T8sV70ouqtxIwtQucxAHzbOOnx7gY9pBnQiE2CtR198Fly7sk3McEBOEVT_iY1zyA"
   },
   "pptx-posters": {
    "content_sha256": "2bf0a9a9665acf79e26bec0fce18081ad9382dd064acda929e3ca3581f71fe56",
@@ -10965,9 +11235,9 @@
    "signature": "Ey6xebcnTgVX5369yArajbASuBTdrPw5LJGLTg4C5vxxTSAJjDRJttFnc-IQ2y3gwWiQ677MPXD6UhsftC-z8KL8xU_W0uUTZpgqsE8Izp_pOVsfO95fneoUywvZo6x_85F8Qh0KcqA3Ze2dUEN1ttd-uTYLaEWO_tsQgI6BW0JAoj_amzr2Xja3QEDHFr2NrcqNt7b1Mz83SnWlcW5WalcgPFhh0UMaSz6jvR8u4VlgPDhH2QaQGPu-HiR2SaDHhnJGDAD-k3gfXs4mFD_OM6-PMZyU2mkSsaY2CVXqusr1mTzCF-m3nELUgnT79bGc-Fq0WCCVIDJ4AwGEzwDcVQ"
   },
   "run-without-you": {
-   "content_sha256": "5f9d97182ee831d25e52af19dfb6d3320115ff0ee8271cb37697d02f7094febd",
+   "content_sha256": "2142b50e6be0fb1fc3f5c52baf3c5d76dd30c2081227972ee4dc165d80ddaffc",
    "risk_class": "C",
-   "signature": "pO7HrMWhoPSVuA4mAXtxdgi2RNs01uchPdaeAzxPDr1iK1KPHSlJLnlG4CThFv3AaIx0LQn8uNcuLm_XZUpP8RV5ZYz7tKir7n6ooAXWP0hKerB5lSuCxcLQRn06yrBspRhiweV7rUehKeZIfvhamF_hLm9USfP7RuRdCnDLwH4nungGNxUP16IvAKYMDYtKJ1iODtgYasx2N6OQxTkmkZcZ4L12Nzh4nZuov7v8fuWZlh7WKQEqgqpYq8XpoqHjNlCzqztJYo8QzwjfK6qYnvXzrnB88762EOUJNu4SWOzGNc_XJnkwvQhN2AgQhpuN6PgFtQuKxnYWJLNL7A2p8w"
+   "signature": "eqwPLR0iiZFS_8sjd80GhyzOgU6SUNWjuSdVug9cx269vBkDz2zIuxJOW5xBtQDbiRVvE9B73IlgbwA_1gxlgbwUU9t4L6gopFHHK2vImXbM6nl0VpaTi_UhOZE_Xy3eudNAMT7yYNJUF0qNVIbfpWvI9XGNPuHeIrIGiqwnopPxnn93fQtktjWwOgsEKqMpwR3hI4OEG2DehMRwhK-TCTZhdGKSk8rTfB0qmkx1fLT7UajL7Ngh4zW2c_b-EPV2V9ZhLubLDmb9jw1g6xmdMAIwrwQrwqo0xzKm8Q37TyjpnXczJ4z3e7RdXX-V2qMdS8mT4laGm-HBizLIPZD60Q"
   },
   "runbook": {
    "content_sha256": "61a62db2bf0645c2e99b5a72e002627cc851e4538f1934f97a503c013c93ab8c",
@@ -11000,9 +11270,9 @@
    "signature": "k3fFuEpW1Vs0HxB7xoKtCXw7e5Tqkg6HdeAWvk8zwZrnfPmk8PYXXrkZgDn9wLExI4J-LyAShS-8ezzEo-hppfQeZvvJRgw2RVVg5pfv-knRw4ebTlWVK9aIyv6YSZw4Z2aeHWtL0G9YT7-VmGgiDWCooE4F7DHYhXCSrR3RozHtHwElwsyvJMDdIhspo2A4z4J5gO6nCD3aiMJEslNIC78IZNVwDi2ug4vhZ47CftcVNhCrga8ihfiPDSQ_GfB7R1tqvlM8qHRyJI0z64E1OZQZiBXzm2VFspwfLIlXCGxRr3sROxRn04yVM7m8bdHwieQ5rWdRgjg8W7LopWw-RA"
   },
   "saas-landing-builder": {
-   "content_sha256": "a1830d53aef0b0c22e454672f5fdeda0157ae5a964a08ae3333cee4f47c1dab6",
+   "content_sha256": "fa6080ae376e810edca03817d23601d876f13405cfc95b9ad8c056baa0484753",
    "risk_class": "C",
-   "signature": "Lm_6cVmXJJrsuTZwbpZH015cGrHjUHU3yok3We4kXdsFuLxgyCQqie_IstzcVA2PDlUQWT4GXOAP7y8-SJ49bh0DNlyBKOX8q2amWk9Wj4zR36DD2H3PboFXVDtj-P7TtdAYLP6Oz7pSOjhZaaBNDBD_Rys9IeK3ZP3LczpsNsTdg5B2F8TLKG6eVkNA4WIRkP3fwQQK9Hm1BuRMSN9DbncFPrReezux6YcYFD2PnKSbpdaPA8GrFS9RRY2CQ0DX-VD7SYqsDYpNd_cp8KfdQmvT-Lxo4llc7UqGauhrAc-ZNHGRiWDrtrp67FNWHhuwZM0q2Xx9epLrfxKuyuii1Q"
+   "signature": "aN0KBy9FaQFNmGJSsSaXrG-b4OexmxOtK76xRoor7sQG_mtX2pVYyAXP0JbIcJOb3VEBqXWx05uj-SQYkLwSeHNNE5kroh9hqem2IMTgXrjmTT3aEymNldoU42X-8ZmmIM-WMNycK6Sqt3GIv3aieln0MRZGa7Ql5s1qd203FmyaGMO6sggr533Smqaid9vC6RkspYItDtAWPlc6BIme7o9WloRPVDbntfnl2PGE3ANkol6MbTYbKU5EdEs5ufaivUsFXV4PtG8C63HWITYuOLzvaAcjBRevf6ErhSrdAjZvwrLe7nAX-ksqNeZ0quv-02mqcL3-s36ExH8cNEGjqQ"
   },
   "saas-metrics-coach": {
    "content_sha256": "9d686f9477fc770cfe4702df3146f42302507dfea7523d22f7ad3252d98a7f13",
@@ -11330,9 +11600,9 @@
    "signature": "WdDnBVuVbLxon_XZVBdcV-m-bByAsV_c1TAUjD2PcSIe7Crz4edmk-PjBPTBSGCPUg_tivhjDvhfQSK2yzjpQJAdqLMyiDUTTImCgRrY1BvRGX8sOdudhx8MKAVnw85rxyI4BU-Fq0JQtN6oaPrBnYW1g68ZoiSvnATFv5VtWZP1NZr91xmoReWS0s-08hWkygI0GmPkaI8JkwMwY-nWm9yweP1oYeDnFEOH6OOxOnZeDF1WJ9YZrH1_MnPbG6sOOwHbmed9tdaQkBn32I-tf1dusIcgzArGyHCvDPHbBWBhlfwo79Q8QkPFw9hozDs6XQjQiK3vHfCO6w7QDAy3cQ"
   },
   "seo-ai-visibility": {
-   "content_sha256": "50b114dad237378bff63cad98185a273fa0b865cc818da35c559f68f82281571",
+   "content_sha256": "dbdad5d78b2ba8eb15044de4893a0120cfbd59d6e92f991afaa58bcc9d1ea564",
    "risk_class": "A",
-   "signature": "NXqN-5hy-m7R-nCq4izUAlIBLO1ZbErRGD6qOgwZDFgjZrkDs7Vw0nYFojSlqjm20j0Lh3VEA_F7JUKURxcPyXUde6V2WwQ33-O9Oe5B45PIHq4Fr1oYsVV1y3L0uxG-9kRkpd8TC8u9xbStqEZyiJ2eGd_gs6gc2DKGO-EcuewrfFQvDV5lJk7djcVlD3F5UsAEK82cc0SLrhOxRiVFmjaL51LaIGj00mdG_BtQFJC6vY6CaRod9RY9qRETe0170EC-Ton7kDjNir1SDqo3KfOGSJEqHWSQJqLjHv0kORqS6mt5VYh0rWEmx4aURqPkk6J-uR6me0us26sX7qQDzA"
+   "signature": "wue74m7Yc53FrZ2IwC91IdBwP7G2A2MJQynbiEmVp40XLxJGZtH2WEXGR1oOKxhURkGzj31BH_nO2RsH1epz6RD3-6VcVViIubMpPIXwkAStuCXFx9Tdy1-Jno4ZXTWLhhwmB2N0eMvxkzLAHcs2LctJWGk6EyuG5gb1nYip9bUIF-SG0tYTa3OHXfbtX-3sjz8Jqh9sr8Hyb7BBoyeLSV9Qi7xNDFQnyb72y8Mr7u_yMuCZQH096rNaMjJM69ee6TMG9gj5rjz0PITCUyaU8sL03MkH6MdjOV8p4USsZIYcuSZ6frVMiChX6MpIB6p9rT4Riy6VTveFqyML1QoZmQ"
   },
   "seo-audit": {
    "content_sha256": "9ec5cc336feec8e31293dc24ce451b7159656aa4f9da5850fef08937e3a103e1",
@@ -11750,9 +12020,9 @@
    "signature": "DkAhkJZHr58eWcUF3lpwoLSWWUeaeTXLDaLsY5TN5Kk5Bnl4KHOpYIXxEDHvJJxBmrE9eY04F2BSHFViJxhyA-gkx9akmkJ_zCV7RJ9vIRxwJMl8ErNg7UKedyIT486foy2BamRifWTbGhas5Mpd06D4nMnvqVW5-fL-81zUtpWAJbItDEbvooOm7gWaKG-9WYokcgc84BfCwq9DEVSkAkOX8pbg1L3WaOX0ZSu8HM8buIH0iFmY_WbN-uVgMP-9PMYMnG3U4NJCovtFD7DLK4BCBeadZGG75WFm8HSWzJnvhmDu8AxgEySND14bFGXiSSXuqQ7a-q0-ZsWJQorYOg"
   },
   "smb-router": {
-   "content_sha256": "ef22bb715c5ce35286dccd98ff148db1c3e56a57be4ecf08b4f98798207ab063",
+   "content_sha256": "b6f9ba0181b14285de3e3ed2170fcde84f336a7ab123c960e21d8603e753b163",
    "risk_class": "A",
-   "signature": "zGWVdlRliiGWPB1n2vn0_PIK661O8VxIFVnjM5JEnRYwUxdcMLi3K6faceG496JyWjK8mKG4Er43Lkq_KTmmTdZ-cEg1tO2_axjQPS0oIQfT_XHyz8t9_UoZLPZoErMIxRjlj_wQll9OZ9UsJ_bXiU_qEVfwzULJEz59N-W_y8JAHaVWth9_yrfY_JGILYK-UbBTYfMd2q91Tjn2ulYwpGhz8mGhxAV3g4UGCNZX-Q5YEoShQ_4F_M1T8_-MVJEnYNnbp8rlwOBKZeP7VfQedG5eixC37aznNHtaMKbVUdFTMUzg4EpiO44sULoOth2Ma8l1XWAugIX594Gu717zuw"
+   "signature": "siv9qn3eNnDMCwWP38fcL5FJThYDVQJxwrGsdH40BHmTbPkacQnSdAS7iSygKY3xivYRux8LIqR_VB0fG7Gh-6cbFBHP75FKXr8Xdam4UAjeYiI8_iC6Hb5a1HUuxncGo6LVqkEnHHzk1yBxv0-SmGdLxd7ez0K-f5cPQGKvaCgbE2CGvCTtSi_g5R_QmwGAHM5f6KMwDYZNQO-ZXf0FI24xLKvctP1l_Yobga4jVUYwLTWa8m257lW10Lk2_KAZQ2b7UvZFvg5w2_UqbFmAGe2iqXm1G2K9cAQLcUhJlmwEhzGDGOTNDiMrta_0rSxulHbp5U7_MCex2OCdmH-n0A"
   },
   "soap-note": {
    "content_sha256": "cd61b2988b8f60499889616528e3fa84610b8582b55d3c073bc2582d4848eeca",
@@ -12030,9 +12300,9 @@
    "signature": "UJ1PJ4t1rrfz_OiGu51EqceYAlSXUpeptmIBpM-8PQalHsll32o3wec9HPFnmAwxa4-D8x3lehaGBY94TxrCRdXAOvbmdFeWc1CJBT48NQJMk63E13IliocXbYDehJiS8llNaAJa2IZSAMkxuZuxznU13H5YOm8nAqkJdIYzwkwGHoUjMXJQTvlKVKELKaSpSwI7Nc4gwbB-jTBoKhANBopGdeL5g8VksZXh9elix1otCb6V7ZI7mJFlIb1Ewi5jjboD6aOi58cXrhfbojZdkuNAEzdjYUas9u0MmDVJwIlOCQx21P_ONee-umN3ym3l6lRXLftUtdoeb5ReC52bZg"
   },
   "stage-launch": {
-   "content_sha256": "6db6cecb1335e1eea5010938156a9000ebaaa1bc4db0eafaffd56544f60ec351",
+   "content_sha256": "22dc7d3daced2eed682bb5f57394113b446d2a88e4bb41f7d8a48fcf38a5d786",
    "risk_class": "C",
-   "signature": "jQdTHnFlumSX6sC1iQZcnhQ85G2DknOX2kJzM08vPMfBZWyGdLUfmtdMoQzLlWN_lxdPC4xEamrm_Y0Lm1U98uxG1mj4qBhkR22NeZv4MpTd3h2uyl462_GgaTVJ9x-SY5Fyogfa_6QGMqcud1Dk8PQs68I4wMcvTi2nOUL95ZZt_x2A0ndgmI0v2_Viec4pEPacwv_oIf2TzOrxFj5-At9PomHskE2gNDVIshEKpqgAovJLpqMnoSi_-OzvRkpC31rIVmeNWx56tDh4L4jsSU3UmWr2AcPoHounq8PRI-pU9gOrgaKmUovVyABIcnGs5MHmlTLhpkjyDW9G5JkwKQ"
+   "signature": "JhS6oA8WmPiUIxWumSaU4ufO8wMFspCr_ATWxFvGRw8krqZPGwek5NZx0wIU9cPP0KQCXkHvGahcXxYFg5JMxx9HDfCatV19PFPd9i8Ucyj4lTk1Tgjj0ILieAlwj_xswZbi4ElRIF9cuGIPkqSbzaEQFTu8sEHwdtZ5cUl22tZRv8iExbSJWhYVMOuuaepirnscROigEN6Jp_QcdVit7fF0gKtgvvM-NFOZ4TF_bBWRaLakkev_AAx2N0ZAy8XtD27zIrYgbqqRju9pnbQN6EXQlL4QPkq8ERma6LMCoTCluASI1Er8lW3EDhQ3zXH43OHR2w5vC4H7uc2iE4kFuA"
   },
   "stage-payment-shield": {
    "content_sha256": "b5270a79e5177f1b5a3117387ab938ed87be24d184fc018d1495464386a84993",
@@ -12185,9 +12455,9 @@
    "signature": "ssPzoNk21_8KCW9ez2tP86R5TNBF1p1uNYSAlOx3Qq_XqQ8eCI9KWNa0t879zJTB5uXq0Tp_TEDeuI6yMONW4F4qXbMKZ1drtPUjbfAYvFRmmhAhvd966UDUwgc9SBU5Voqfp9OQ2nDE3LAkypsVyZej0MP_pckJQGRxHjmPJaiuXGgjrxsDaETBmIp7R5hkHUOGVvrLyuVksLqYQD5E8ndXs02h2rXrQ1NmV6-wIFTnY6obN_pSIuHFsnqnZEsoLNsSoCmTZJnwNY4SaXgbjVd4QCkWyVmstqMyKIG320kZb7O3QuyKBUowgLZ1O8c_ycDTraMnDCG9ioADS2FJVg"
   },
   "stripe-docs": {
-   "content_sha256": "016719a20c64ceb84ab55d2377ce99aab8e3937570a3bf54b9013207f3d6ad67",
+   "content_sha256": "a350f9ada9e37cff68bf7cff31180080703dd3b6f956a7b89634c2cce6380862",
    "risk_class": "A",
-   "signature": "UO-C51rQ3dMg7F0XrFFCLLEOkcyqb4x_yrywav-nKqDV20QjZ73P4XcmzbkiSduKUn4UjwSEzVs33HmwEPJLTeGtZtEfbIXkt3u3OjFQ57BXaI2HrLiEZCg-pEyo20ui6RJ7XWLXBqKVRtblpFeXwDFU-E3eKKj8RYrnSJ5igHQzDV0n-RTEa5q3JsMiWiMP4nF2ShnojdMXb0Ys7R_s61UMDICLqUB7k0FDeA9YjuEQahNFdYNBLZ3YjFZui5_gFNyGcocLCLDrjVg8LABwa9YUU8hsZuxAWlpzMoIwl8mAvdsOROdN7Chu_1TuKqvMkbGhsK9WAaza8UVG43OfzQ"
+   "signature": "YUKGsZ0KrdBHHEH1xvjQDS808a_7nIvKhnElfJ6cCXwWyWLAOWgB-8iahbi8C7R8NZptJo8KUp99JHc9pJJFtrs97HKgKEpqHKuPmbkFxOStfmak91ewNXr4iYqTWIYlaG1O-JSq0xzmYQY8OAri3DwiwASWPt9FxB8yDZLhc1rJaJVOLRWJQqkFaLwqZAsrvGC9jMDA-5xSNcq1G5pjboAZHn6a22R89xVzGOrxM4QU_LcX1X8RBwDzVCsqCVufjjn52OQvKkOWgdLxBv5p4Pog7DwNY2b6UskIxk1GOgJ4r1ni4zQX0E_oWDQE0990ZA-mqo5O12osrIoxHPLWhg"
   },
   "stripe-implementation-planner": {
    "content_sha256": "d8c452571f7cc393535ae4b2b25c3a196b7df33fd20c2d6ba73a388cc073abc2",

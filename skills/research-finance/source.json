@@ -1,7 +1,7 @@
 {
   "id": "research-finance",
   "name": "Research Finance",
-  "description": "Has R23 decision-support disclaimers, but config_loader.py / onboard.py default to writing config in ~/.config/research-ops/ (R13).",
+  "description": "Use for R&D program money: multi-period budgets with indirect cost split, burn and runway against milestones, or capitalize vs expense routing. Runs program_budget_planner.py, burn_runway_tracker.py and capex_vs_opex_router.py.",
   "categories": {
     "primary": "engineering/fullstack",
     "also": [],

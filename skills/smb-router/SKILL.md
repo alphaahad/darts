@@ -214,3 +214,7 @@ No match: check whether `build-agent` fits — "I do this every week" is buildab
 ## Reference files
 
 - `reference/connector-map.md` — required and optional connectors per skill and command, with each skill's fallback
+
+## Output format
+
+Respond with: (1) a one-line match explaining why the chosen skill or slash command fits the owner's request, (2) the exact next step or command to run, and (3) 1–2 optional follow-up routes if relevant.
