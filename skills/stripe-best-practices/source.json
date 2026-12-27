@@ -1,7 +1,7 @@
 {
   "id": "stripe-best-practices",
   "name": "Stripe Best Practices",
-  "description": ">-",
+  "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API...",
   "categories": {
     "primary": "engineering/backend",
     "also": [

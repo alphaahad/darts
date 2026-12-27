@@ -181,13 +181,21 @@ flowchart TD
   P13S0 --> P13S1
   P13S1 --> P13S2
   P13S2 --> P13S3
+  subgraph P14[2026-12-27 - Metadata and R10 close-out chunk]
+    P14S0["7 Stripe descriptions repaired"]
+    P14S1["208 Apache-2.0 copyright fields repaired"]
+    P14S2["2 R10 scripts split with no behaviour change"]
+  end
+  P13S3 --> P14S0
+  P14S0 --> P14S1
+  P14S1 --> P14S2
   subgraph NOW[Current work]
     N1["Registry: 2716 approved (A 2290, B 215, C 211) and 165 awaiting sign-off (A 122, B 16, C 27)"]
     N2["Class B/C queue: sandbox reports 43/43"]
     N3["Independent second reviews: 10/43 written"]
     N4["Maintainer sign-off: pending for all 43 queued skills"]
   end
-  P13S3 --> N1
+  P14S2 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (165)"]

@@ -272,6 +272,27 @@ entries short; link to the detailed record instead of copying it.
   208 malformed Apache-2.0 `copyright` + 7 Stripe `>-` descriptions in the next
   scoped cleanup run.
 
+## 2026-12-27 - Metadata and R10 close-out chunk
+
+- **7 Stripe descriptions repaired**: `source.json` descriptions that held the
+  literal `>-` YAML folded-scalar marker now hold the plain-text description
+  from each skill's `SKILL.md` frontmatter (truncated to <=500 characters to
+  match the schema and the other Stripe records).
+- **208 Apache-2.0 copyright fields repaired**: clause 1 of the licence
+  (`"Licensor" shall mean the copyright owner...`) was replaced with the
+  explicit filled-in `Copyright ...` line from the `END OF TERMS AND CONDITIONS`
+  appendix where present (39 skills), or `null` where the appendix is still
+  the `[yyyy] [name of copyright owner]` placeholder (169 skills). `authors`
+  and every `LICENSE` file were left untouched; 148 licence files carry stray
+  trailing text after the boilerplate and are left verbatim as required by
+  CREDITS.md.
+- **2 R10 scripts split with no behaviour change**: `api_scorecard.py`
+  (1,670 -> 1,471 lines) now imports `scorecard_models.py` and
+  `scorecard_reports.py`; `pir_generator.py` (1,638 -> 1,354 lines) now imports
+  `pir_reference_data.py`. Both skills were modified under MIT with top-of-file
+  notices and `CHANGES.md` rows, `modified: true`, and remain
+  `awaiting-sign-off` for human sign-off.
+
 ## Open items
 
 - **Remaining awaiting queue (165)**: 122 Class A skills, 2 `R10` script splits

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Darts, 2026-12-27: split the >1,500-line script into cohesive modules with no behaviour change. Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/api-design-reviewer/scripts/api_scorecard.py; see CHANGES.md.
 """
 API Scorecard - Comprehensive API design quality assessment tool.
 
@@ -23,6 +24,8 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 from dataclasses import dataclass, field
 from enum import Enum
 import math
+from scorecard_models import ScoreCategory, CategoryScore, APIScorecard
+from scorecard_reports import ScorecardReportMixin
 
 # Windows consoles often default to a legacy codepage (e.g. cp1252) that cannot
 # encode the Unicode glyphs this script prints (issue #969). Re-encode
@@ -34,87 +37,9 @@ if hasattr(sys.stderr, "reconfigure"):
 
 
 
-class ScoreCategory(Enum):
-    """Scoring categories."""
-    CONSISTENCY = "consistency"
-    DOCUMENTATION = "documentation"
-    SECURITY = "security"
-    USABILITY = "usability"
-    PERFORMANCE = "performance"
 
 
-@dataclass
-class CategoryScore:
-    """Score for a specific category."""
-    category: ScoreCategory
-    score: float  # 0-100
-    max_score: float  # Usually 100
-    weight: float  # Percentage weight in overall score
-    issues: List[str] = field(default_factory=list)
-    recommendations: List[str] = field(default_factory=list)
-    
-    @property
-    def letter_grade(self) -> str:
-        """Convert score to letter grade."""
-        if self.score >= 90:
-            return "A"
-        elif self.score >= 80:
-            return "B"
-        elif self.score >= 70:
-            return "C"
-        elif self.score >= 60:
-            return "D"
-        else:
-            return "F"
-    
-    @property
-    def weighted_score(self) -> float:
-        """Calculate weighted contribution to overall score."""
-        return (self.score / 100.0) * self.weight
-
-
-@dataclass
-class APIScorecard:
-    """Complete API scorecard with all category scores."""
-    category_scores: Dict[ScoreCategory, CategoryScore] = field(default_factory=dict)
-    overall_score: float = 0.0
-    overall_grade: str = "F"
-    total_endpoints: int = 0
-    api_info: Dict[str, Any] = field(default_factory=dict)
-    
-    def calculate_overall_score(self) -> None:
-        """Calculate overall weighted score and grade."""
-        self.overall_score = sum(score.weighted_score for score in self.category_scores.values())
-        
-        if self.overall_score >= 90:
-            self.overall_grade = "A"
-        elif self.overall_score >= 80:
-            self.overall_grade = "B"
-        elif self.overall_score >= 70:
-            self.overall_grade = "C"
-        elif self.overall_score >= 60:
-            self.overall_grade = "D"
-        else:
-            self.overall_grade = "F"
-    
-    def get_top_recommendations(self, limit: int = 5) -> List[str]:
-        """Get top recommendations across all categories."""
-        all_recommendations = []
-        for category_score in self.category_scores.values():
-            for rec in category_score.recommendations:
-                all_recommendations.append(f"{category_score.category.value.title()}: {rec}")
-        
-        # Sort by category weight (highest impact first)
-        weighted_recs = []
-        for category_score in sorted(self.category_scores.values(), 
-                                   key=lambda x: x.weight, reverse=True):
-            for rec in category_score.recommendations[:2]:  # Top 2 per category
-                weighted_recs.append(f"{category_score.category.value.title()}: {rec}")
-        
-        return weighted_recs[:limit]
-
-
-class APIScoringEngine:
+class APIScoringEngine(ScorecardReportMixin):
     """Main API scoring engine."""
     
     def __init__(self):
@@ -1451,130 +1376,6 @@ class APIScoringEngine:
         
         return min(batch_score, 100)
     
-    def generate_json_report(self) -> str:
-        """Generate JSON format scorecard."""
-        report_data = {
-            "overall": {
-                "score": round(self.scorecard.overall_score, 2),
-                "grade": self.scorecard.overall_grade,
-                "totalEndpoints": self.scorecard.total_endpoints
-            },
-            "api_info": self.scorecard.api_info,
-            "categories": {},
-            "topRecommendations": self.scorecard.get_top_recommendations()
-        }
-        
-        for category, score in self.scorecard.category_scores.items():
-            report_data["categories"][category.value] = {
-                "score": round(score.score, 2),
-                "grade": score.letter_grade,
-                "weight": score.weight,
-                "weightedScore": round(score.weighted_score, 2),
-                "issues": score.issues,
-                "recommendations": score.recommendations
-            }
-        
-        return json.dumps(report_data, indent=2)
-    
-    def generate_text_report(self) -> str:
-        """Generate human-readable scorecard report."""
-        lines = [
-            "═══════════════════════════════════════════════════════════════",
-            "                      API DESIGN SCORECARD",
-            "═══════════════════════════════════════════════════════════════",
-            f"API: {self.scorecard.api_info.get('title', 'Unknown')}",
-            f"Version: {self.scorecard.api_info.get('version', 'Unknown')}",
-            f"Total Endpoints: {self.scorecard.total_endpoints}",
-            "",
-            f"🏆 OVERALL GRADE: {self.scorecard.overall_grade} ({self.scorecard.overall_score:.1f}/100.0)",
-            "",
-            "═══════════════════════════════════════════════════════════════",
-            "DETAILED BREAKDOWN:",
-            "═══════════════════════════════════════════════════════════════"
-        ]
-        
-        # Sort categories by weight (most important first)
-        sorted_categories = sorted(
-            self.scorecard.category_scores.items(),
-            key=lambda x: x[1].weight,
-            reverse=True
-        )
-        
-        for category, score in sorted_categories:
-            category_name = category.value.title().replace('_', ' ')
-            
-            lines.extend([
-                "",
-                f"📊 {category_name.upper()} - Grade: {score.letter_grade} ({score.score:.1f}/100)",
-                f"   Weight: {score.weight}% | Contribution: {score.weighted_score:.1f} points",
-                "   " + "─" * 50
-            ])
-            
-            if score.recommendations:
-                lines.append("   💡 Recommendations:")
-                for rec in score.recommendations[:3]:  # Top 3 recommendations
-                    lines.append(f"      • {rec}")
-            else:
-                lines.append("   ✅ No specific recommendations - performing well!")
-        
-        # Overall assessment
-        lines.extend([
-            "",
-            "═══════════════════════════════════════════════════════════════",
-            "OVERALL ASSESSMENT:",
-            "═══════════════════════════════════════════════════════════════"
-        ])
-        
-        if self.scorecard.overall_grade == "A":
-            lines.extend([
-                "🏆 EXCELLENT! Your API demonstrates outstanding design quality.",
-                "   Continue following these best practices and consider sharing",
-                "   your approach as a reference for other teams."
-            ])
-        elif self.scorecard.overall_grade == "B":
-            lines.extend([
-                "✅ GOOD! Your API follows most best practices with room for",
-                "   minor improvements. Focus on the recommendations above",
-                "   to achieve excellence."
-            ])
-        elif self.scorecard.overall_grade == "C":
-            lines.extend([
-                "⚠️  FAIR! Your API has a solid foundation but several areas",
-                "   need improvement. Prioritize the high-weight categories",
-                "   for maximum impact."
-            ])
-        elif self.scorecard.overall_grade == "D":
-            lines.extend([
-                "❌ NEEDS IMPROVEMENT! Your API has significant issues that",
-                "   may impact developer experience and maintainability.",
-                "   Focus on consistency and documentation first."
-            ])
-        else:  # Grade F
-            lines.extend([
-                "🚨 CRITICAL ISSUES! Your API requires major redesign to meet",
-                "   basic quality standards. Consider comprehensive review",
-                "   of design principles and best practices."
-            ])
-        
-        # Top recommendations
-        top_recs = self.scorecard.get_top_recommendations(3)
-        if top_recs:
-            lines.extend([
-                "",
-                "🎯 TOP PRIORITY RECOMMENDATIONS:",
-                ""
-            ])
-            for i, rec in enumerate(top_recs, 1):
-                lines.append(f"   {i}. {rec}")
-        
-        lines.extend([
-            "",
-            "═══════════════════════════════════════════════════════════════",
-            f"Generated by API Scorecard Tool | Score: {self.scorecard.overall_grade} ({self.scorecard.overall_score:.1f}%)",
-            "═══════════════════════════════════════════════════════════════"
-        ])
-        
-        return "\n".join(lines)
 
 
 def main():

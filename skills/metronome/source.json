@@ -1,7 +1,7 @@
 {
   "id": "metronome",
   "name": "metronome",
-  "description": ">-",
+  "description": "Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifecycle (grace periods, finalization, Stripe sync), credit and commit management (prepaid, postpaid, thresholds, auto-recharge), and Stripe integration (arrears invoicing, tax providers, line item limits).",
   "categories": {
     "primary": "engineering/backend",
     "also": [
