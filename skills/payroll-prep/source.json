@@ -1,7 +1,7 @@
 {
   "id": "payroll-prep",
   "name": "Payroll Prep",
-  "description": "Skill for payroll-prep.",
+  "description": "Gets payroll ready to run without anyone getting shorted: pulls timesheets from Gusto, QuickBooks Payroll, or an uploaded spreadsheet, totals regular, overtime, and PTO hours by person, flags every anomaly it finds — missed punches, overtime spikes, rate changes, mid-period hires and terminations, hours off the schedule — and stages the run for the owner to approve line by line before a dollar moves. Anomalies are always raised, never quietly corrected.",
   "categories": {
     "primary": "people/hr-ops",
     "also": [

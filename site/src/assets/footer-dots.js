@@ -114,6 +114,8 @@
     cv.addEventListener("pointerup", e => { if (e.pointerType === "touch") mouse = null; });
     cv.addEventListener("pointerdown", e => { dart = { ...pos(e), start: performance.now(), hit: false }; wake(); });
   }
-  new ResizeObserver(() => { if (cv.clientWidth !== W) build(); }).observe(cv);
+  new ResizeObserver(() => {
+    if (cv.clientWidth !== W) requestAnimationFrame(() => { if (cv.clientWidth !== W) build(); });
+  }).observe(cv);
   (document.fonts ? document.fonts.load('800 100px "Plus Jakarta Sans"') : Promise.resolve()).finally(build);
 })();

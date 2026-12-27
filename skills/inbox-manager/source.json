@@ -1,7 +1,7 @@
 {
   "id": "inbox-manager",
   "name": "Inbox Manager",
-  "description": "Skill for inbox-manager.",
+  "description": "Turns a full inbox into a short, ranked list of what actually needs the owner. Reads the mail, sorts it into needs-you, drafted-and-waiting, and handled, writes replies in the owner's own voice, pulls out the action items and deadlines buried in long threads, files what is finished, and hands bills, leads, and scheduling requests to the skills that own them. Works from pasted or forwarded email text when no mailbox is connected.",
   "categories": {
     "primary": "business/admin",
     "also": [

@@ -1,7 +1,7 @@
 {
   "id": "contract-review",
   "name": "Contract Review",
-  "description": "Skill for contract-review.",
+  "description": "Lightweight NDA, MSA, and vendor contract review for SMBs without legal on staff. Reads contracts from local files, mail attachments (Gmail or M365), a connected file store (Google Drive or M365), or DocuSign envelopes; flags non-standard terms; explains risks in plain English; and outputs a marked-up redline as a separate DOCX.",
   "categories": {
     "primary": "legal/contracts",
     "also": [

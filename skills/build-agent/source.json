@@ -1,7 +1,7 @@
 {
   "id": "build-agent",
   "name": "Build Agent",
-  "description": "Skill for build-agent.",
+  "description": "Turns a task the owner keeps doing by hand into a named, reusable skill they can trigger by name or put on a schedule. Watches them do it once or listens to them describe it, works out what varies and what stays fixed, writes the skill with approval checkpoints in the right places, registers it with the router, and shares it with the team. This is how a business gets a workflow nobody shipped for them.",
   "categories": {
     "primary": "business/operations",
     "also": [

@@ -1,7 +1,7 @@
 {
   "id": "build-connector",
   "name": "Build Connector",
-  "description": "Skill for build-connector.",
+  "description": "Gets Claude talking to a tool nobody built an official connector for. Works out what the system is, checks the Claude connector directory for an existing connector first, and when there isn't one connects the tool through Zapier — never by hand-building against a raw API — with credentials handled safely and approval gates on anything that writes. This is what turns \"my ERP isn't supported\" into an afternoon.",
   "categories": {
     "primary": "business/operations",
     "also": [

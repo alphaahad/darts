@@ -1,7 +1,7 @@
 {
   "id": "tax-season-organizer",
   "name": "Tax Season Organizer",
-  "description": "Skill for tax-season-organizer.",
+  "description": "Prepares tax-season materials for the owner's accountant, not tax advice. US federal tax; a non-US business gets its closed-books packet instead. Two modes: (1) quarterly estimated tax from YTD net income in the ledger (MYOB, NetSuite, QuickBooks, Xero, or Zoho Books); (2) year-end 1099 prep, scanning the ledger, PayPal, and Stripe for contractors paid over USD 600 into a 1099-NEC list with missing W-9 flags.",
   "categories": {
     "primary": "finance/tax",
     "also": [

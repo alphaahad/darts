@@ -390,6 +390,12 @@ esearch-finance, and aligned
 - Audited /stats/ live counts (2,838 approved, 2,393/217/228 risk mix, 7 kits, 27 rejections) and confirmed zero-tracker wording
 - All deterministic checks verified exit 0
 
+## 2026-12-28 - Full 246-item E2E QA audit & fixes
+
+- Executed the 15-domain, 246-item E2E QA audit across the repo, registry, all `2,838` RSA signatures (`bad=0`), static site build, API/MCP/CLI, CI workflows, and live `https://darts.surf` (desktop `1440×900` + mobile `390×844` browser QA). Full scorecard: `reviews/E2E-QA-REPORT-2026-12-28.md` (**228 PASS · 13 FIXED · 5 ESCALATE · 0 BLOCKED**).
+- Fixed: dirty working tree & stray root test scripts (`run_test.py`, `run_tests.py`); `parasite-and-pr` `license_file` (`LICENSE` -> `LICENSE.md`); 29 placeholder `"Skill for <id>."` descriptions populated from frontmatter; 3 invalid `data/data-eng` roles -> `engineering/data-eng`; `sap-btp-cloud-identity-services` missing `copyleft` label; `literature-review` historical rejection follow-up note; `/stats/` literal `&middot;` escaping bug in `scripts/build_site.py`; `ResizeObserver` loop console error in `site/src/assets/footer-dots.js`; and `WinError 10038` cleanup order in `tests/test_phase3_conformance.py`.
+- Escalated for future scoped passes: 51 earlier `K-Dense-AI` `R24` citation blocks, 347 earlier `R9` dangling relative links, 9 `R23` regex spot-checks, `.vercelignore` hiding `reviews/` counts on live `/stats/` & `/proof/`, and `everyday-digital-reset.json` `"segment": "everyday-people"` naming.
+
 ## Open items
 
 - **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).

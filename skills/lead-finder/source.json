@@ -1,7 +1,7 @@
 {
   "id": "lead-finder",
   "name": "Lead Finder",
-  "description": "Skill for lead-finder.",
+  "description": "Builds a ranked list of prospects worth contacting. Works out the owner's ideal customer profile from the customers they already have, finds look-alike companies and the right contact at each, enriches them with firmographics and buying signals, scores them, and delivers the list as an XLSX, with an offer to also create the records in the CRM. Runs on Apollo when connected and falls back to web research plus an uploaded customer list when it isn't.",
   "categories": {
     "primary": "sales/sdr",
     "also": [

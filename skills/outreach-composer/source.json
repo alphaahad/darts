@@ -1,7 +1,7 @@
 {
   "id": "outreach-composer",
   "name": "Outreach Composer",
-  "description": "Skill for outreach-composer.",
+  "description": "Writes prospect outreach and follow-up sequences that sound like the owner wrote them, not like an AI did. Learns a voice profile from the owner's own sent mail, grounds every message in something specific about that prospect, builds the follow-up sequence behind it, queues every send for approval, and logs each touch to the CRM. Runs draft-only when no mail connector is available, so the copy can be pasted anywhere.",
   "categories": {
     "primary": "sales/sdr",
     "also": [

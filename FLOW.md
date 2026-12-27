@@ -261,13 +261,21 @@ flowchart TD
   P24S0 --> P24S1
   P24S1 --> P24S2
   P24S2 --> P24S3
+  subgraph P25[2026-12-28 - Full 246-item E2E QA audit and fixes]
+    P25S0["Executed the 15-domain, 246-item E2E QA audit across the repo, registry, all 2,838 R ..."]
+    P25S1["Fixed: dirty working tree and stray root test scripts (run_test.py, run_tests.py); p ..."]
+    P25S2["Escalated for future scoped passes"]
+  end
+  P24S3 --> P25S0
+  P25S0 --> P25S1
+  P25S1 --> P25S2
   subgraph NOW[Current work]
     N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P24S3 --> N1
+  P25S2 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (41 — all Class B/C)"]

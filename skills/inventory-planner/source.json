@@ -1,7 +1,7 @@
 {
   "id": "inventory-planner",
   "name": "Inventory Planner",
-  "description": "Skill for inventory-planner.",
+  "description": "Works out what to reorder and when, from what is actually selling: pulls sales history and stock on hand from Shopify, Square, NetSuite, or an uploaded CSV, computes 7-day and 28-day sales velocity per item, projects a conservative stockout date for each, sizes a 60-day reorder quantity, and drafts the purchase orders and vendor emails to cover it.",
   "categories": {
     "primary": "business/procurement",
     "also": [

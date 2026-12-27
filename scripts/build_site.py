@@ -985,7 +985,7 @@ class Site:
         clean = sb["verdicts"].get("CLEAN", 0)
         review = sb["verdicts"].get("REVIEW", 0)
         return [
-            ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} &middot; Class B {risk['B']:,} &middot; Class C {risk['C']:,}"),
+            ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} · Class B {risk['B']:,} · Class C {risk['C']:,}"),
             ("Rejected after review", f"{rejected:,}", "Reasons kept in the public review records"),
             ("Sandbox reports", f"{len(reports):,}", f"Class B/C runs: {clean:,} clean, {review:,} flagged for reviewer follow-up"),
             ("Content hashes", f"{len(approved):,}", "SHA-256 pinned for every approved dart"),
@@ -1058,7 +1058,7 @@ class Site:
                 name = self.roles[prim][0]["name"]
                 market_counts[name] = market_counts.get(name, 0) + 1
         registry = [
-            ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} &middot; Class B {risk['B']:,} &middot; Class C {risk['C']:,}"),
+            ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} · Class B {risk['B']:,} · Class C {risk['C']:,}"),
             ("Awaiting human sign-off", f"{awaiting:,}", "Prepared but not public"),
             ("Upstream sources", f"{len(sources):,}", "Distinct repositories, each pinned to a commit"),
             ("Contributors credited", f"{len(authors):,}", "Distinct author names on approved darts"),
