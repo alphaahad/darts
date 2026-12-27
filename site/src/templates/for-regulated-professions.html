@@ -1,0 +1,36 @@
+<div class="wrap prose-page">
+<h1>Darts for regulated professions</h1>
+<p class="lead">Skills reviewed for finance, legal, and health workflows. Every dart is Class A (instructions-only), carries verified R23 professional-referral boundary wording, and is signed against the published registry. Use these to draft documents, analyse data, and coordinate compliance — always with user approval before any professional advice or external action.</p>
+
+<h2>Start with the kit</h2>
+<p><a class="btn btn-primary" href="${root}kits/regulated-professions/">Open the Regulated Professions kit</a></p>
+<p>Seven approved Class A skills bundled in one zip, each with its own credit sheet and licence. No network access beyond what your assistant already has; no unpinned installs; no reviewer-directed text.</p>
+
+<h2>Professional-referral guidance (R23)</h2>
+<p>Each skill declares its risk class and capabilities in <code>source.json</code>. R23 boundary wording ensures the agent knows when to stop and request user approval before crossing into professional advice territory. The checklist:</p>
+<ol>
+  <li><strong>Read the record first (2 min).</strong> Open the skill's <code>source.json</code>: author, licence, pinned commit, <code>capabilities</code> (network, credentials, filesystem, destructive actions) and <code>risk_class</code> (A instructions only, B local code, C goes online). If the record is vague, stop there.</li>
+  <li><strong>Match declaration to instructions (3 min).</strong> Read <code>SKILL.md</code> and list every command, URL or tool the agent is told to use. Anything not declared (a domain, a CLI, a credential) is a finding, not a detail.</li>
+  <li><strong>Check for outside pulls (2 min).</strong> Search for fetch-and-obey patterns: links told to be read and followed, "download and run", unpinned <code>npx</code>/<code>pip install</code>, or text addressed to the reviewer instead of the agent.</li>
+  <li><strong>Check the sharp edges (2 min).</strong> Destructive or outward-facing steps (push, publish, delete, send, pay) must ask the user first. Credentials must be named, not inferred.</li>
+  <li><strong>Verify the bytes (2 min).</strong> <code>python darts verify &lt;folder&gt;</code> checks the content hash and RSA signature against <a href="${root}keys/darts-public-key.json">the published registry</a>. A mismatch means the files are not what was reviewed.</li>
+  <li><strong>Decide and record (2 min).</strong> Install, request changes, or report a problem privately via <a href="${root}safety/">SAFETY.md</a>.</li>
+</ol>
+
+<h2>Skills in this kit</h2>
+<ul>
+  <li><a href="${root}skills/accountant-controller/">accountant-controller</a> &mdash; finance accounting calculations and reports</li>
+  <li><a href="${root}skills/legal-work-plugin/">legal-work-plugin</a> &mdash; contract and compliance documentation</li>
+  <li><a href="${root}skills/prior-art-search/">prior-art-search</a> &mdash; patent novelty and prior art checking</li>
+  <li><a href="${root}skills/gdpr-compliance/">gdpr-compliance</a> &mdash; EU privacy notice and policy drafting</li>
+  <li><a href="${root}skills/return-to-activity-criteria/">return-to-activity-criteria</a> &mdash; health care recovery criteria</li>
+  <li><a href="${root}skills/medication-therapy-review/">medication-therapy-review</a> &mdash; pharmacy medication review</li>
+  <li><a href="${root}skills/pharmacy-counselling-script/">pharmacy-counselling-script</a> &mdash; prescription counselling script</li>
+</ul>
+
+<h2>Verify before you install</h2>
+<p>Every approved dart is hashed and signed. <code>python darts verify &lt;folder&gt;</code> checks a downloaded skill against the published registry; the public key is at <a href="${root}keys/darts-public-key.json"><code>/keys/darts-public-key.json</code></a>.</p>
+
+<h2>How review works here</h2>
+<p>Every skill is read in full by a reviewer, scanned, and signed off by a named human; code-bearing skills are sandboxed first. The <a href="${root}safety/">Safety Standard</a> is public, and the <a href="${root}proof/">proof sheet</a> shows the numbers.</p>
+</div>

@@ -316,6 +316,7 @@ class Phase3ConformanceTest(unittest.TestCase):
         srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), LocalApi)
         threading.Thread(target=srv.serve_forever, daemon=True).start()
         self.addCleanup(srv.shutdown)
+        self.addCleanup(srv.server_close)
         site = f"http://127.0.0.1:{srv.server_port}"
         env = dict(os.environ, DARTS_SITE=site, PYTHONIOENCODING="utf-8")
         cli = [sys.executable, str(ROOT / "cli" / "darts.py")]
