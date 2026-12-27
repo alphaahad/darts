@@ -29,8 +29,17 @@ from http.server import BaseHTTPRequestHandler
 
 try:
     from api._search import search as _search_skills
+    from api import _analytics
 except ImportError:
     from _search import search as _search_skills
+    import _analytics
+
+
+def _track(counters: list[str], **kwargs) -> None:
+    try:
+        _analytics.record(counters, **kwargs)
+    except Exception:
+        pass
 
 API_VERSION = "v1"
 SITE_URL = "https://darts.surf"
@@ -327,15 +336,29 @@ class handler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         retry = _take_token(_client_ip(self.headers))
         if retry is not None:
+            _track(["api:429"])
             self._send(429, {"api_version": API_VERSION, "error": "Rate limit exceeded", "retry_after": retry},
                        {"Retry-After": str(retry)})
             return
         parsed = urllib.parse.urlsplit(self.path)
         query = {k: v[-1] for k, v in urllib.parse.parse_qs(parsed.query, keep_blank_values=True).items()}
+        r_name = (query.get("route") or "index").strip().lower()
         try:
             payload = route(query)
+            if r_name in ("", "index"):
+                _track(["api:index"])
+            elif r_name == "skills":
+                _track(["api:skills"])
+            elif r_name == "skill":
+                _track(["api:skill"], skill_api=str(query.get("id") or ""))
+            elif r_name == "markets":
+                _track(["api:markets"])
+            elif r_name == "export":
+                _track(["api:export"])
             self._send(200, payload, {"X-Darts-API-Version": API_VERSION, "X-RateLimit-Limit": str(RATE_LIMIT)})
         except ApiError as exc:
+            _track(["api:error"])
             self._send(exc.status, {"api_version": API_VERSION, "error": exc.message})
         except Exception:
+            _track(["api:error"])
             self._send(500, {"api_version": API_VERSION, "error": "Internal error"})

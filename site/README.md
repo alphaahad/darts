@@ -38,7 +38,7 @@ Only skills with `review.status` `approved` are public. Everything read from a s
 
 ## Rules for the site
 
-- No trackers, analytics, cookies or third-party network requests. A strict Content Security Policy in every page allows only the site's own files (`'self'`).
+- No cookies, no third-party trackers, no personal data or raw search text. Same-origin cookieless aggregate counts post to `/api/event` (honours DNT/GPC) and are published publicly on `/stats/` via `/api/metrics`. A strict Content Security Policy in every page allows only the site's own files (`'self'`).
 - Self-hosted SIL-OFL WOFF2 fonts only (`Plus Jakarta Sans` + `JetBrains Mono` in `site/src/assets/fonts/`).
 - Accessibility: WCAG 2.2 AA contrast, keyboard use, 44px targets, reduced motion and reduced transparency respected.
 - Never claim a one-click install: the install steps describe what users actually do.

@@ -405,6 +405,14 @@ esearch-finance, and aligned
 - **Escalation 5 (kit segment naming):** updated `kits/everyday-digital-reset.json` `"segment"` from `"everyday-people"` to `"everyday"`.
 - Kept the **41** `mohitagw15856/pm-claude-skills` Class B/C skills in `awaiting-sign-off` under the `1,282` grandfathering cap.
 
+## 2026-12-28 - Cookieless aggregate analytics & funnels (website, MCP v3, API v1)
+
+- Added zero-dependency cookieless aggregate analytics backed by free-tier Upstash Redis REST (`UPSTASH_REDIS_REST_URL` + `UPSTASH_REDIS_REST_TOKEN`, or `KV_REST_API_URL` + `KV_REST_API_TOKEN` fallback), with graceful no-op when unconfigured.
+- New serverless modules: `api/_analytics.py` (allow-listed daily hashes, 90-day TTL, zero IPs/cookies/user IDs/raw search queries), `api/event.py` (`POST /api/event` same-origin beacon honoring `DNT: 1` and `Sec-GPC: 1`), and `api/metrics.py` (`GET /api/metrics?days=7|30`, 60s cached public aggregates and funnel math).
+- Instrumented `api/mcp.py` (`initialize` + client name, `tools/list`, `find_dart`, `find_zero`, `get_dart`, `list_fields`, resources, errors, `429`), `api/v1.py` (`index`, `skills`, `skill`, `markets`, `export`, errors, `429`), and `site/src/assets/site.js` (pageviews, domain-only referrer, settled/zero/AI searches without raw text, result/download/copy/outbound clicks).
+- Added live 7-day / 30-day KPIs, daily bars, conversion funnels (Website, MCP v3, Kits), and top lists to `/stats/` via `site/src/assets/stats.js` and updated honest privacy copy across `site/src/templates/about.html`, `base.html`, `stats.html`, `site/README.md`, and `AGENTS.md`.
+- Added unit tests in `tests/test_analytics.py` (privacy scrubbing, allow-lists, funnel math, graceful no-op).
+
 ## Open items
 
 - **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).

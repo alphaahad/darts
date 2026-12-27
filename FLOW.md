@@ -283,13 +283,25 @@ flowchart TD
   P26S2 --> P26S3
   P26S3 --> P26S4
   P26S4 --> P26S5
+  subgraph P27[2026-12-28 - Cookieless aggregate analytics and funnels (website, MCP v3, API v1)]
+    P27S0["Added zero-dependency cookieless aggregate analytics backed by free-tier Upstash Red ..."]
+    P27S1["New serverless modules"]
+    P27S2["Instrumented api/mcp.py (initialize + client name, tools/list, find_dart, find_zero ..."]
+    P27S3["Added live 7-day / 30-day KPIs, daily bars, conversion funnels (Website, MCP v3, Kit ..."]
+    P27S4["Added unit tests in tests/test_analytics.py (privacy scrubbing, allow-lists, funnel ..."]
+  end
+  P26S5 --> P27S0
+  P27S0 --> P27S1
+  P27S1 --> P27S2
+  P27S2 --> P27S3
+  P27S3 --> P27S4
   subgraph NOW[Current work]
     N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P26S5 --> N1
+  P27S4 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (41 — all Class B/C)"]

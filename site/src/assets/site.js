@@ -1,8 +1,49 @@
-/* Darts site script. Zero dependencies, zero tracking. Search runs in the browser; the optional AI re-rank sends the query to Darts' own /api/recommend endpoint. */
+/* Darts site script. Zero dependencies, zero cookies, zero third-party trackers.
+   Search runs in the browser; optional AI re-rank posts to /api/recommend;
+   cookieless aggregate counts post to /api/event (honours DNT / GPC). */
 (function () {
   "use strict";
   var root = document.body.getAttribute("data-root") || "";
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  /* ------------------------------------------------ cookieless aggregate beacon */
+  var noTrack = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+  function track(payload) {
+    if (noTrack || !payload || !payload.event) return;
+    try {
+      var url = root + "api/event";
+      var body = JSON.stringify(payload);
+      if (navigator.sendBeacon) {
+        var blob = new Blob([body], { type: "application/json" });
+        if (navigator.sendBeacon(url, blob)) return;
+      }
+      fetch(url, { method: "POST", body: body, keepalive: true, credentials: "omit", headers: { "Content-Type": "application/json" } }).catch(function () {});
+    } catch (e) { /* never break UI */ }
+  }
+  function refDomain() {
+    if (!document.referrer) return "";
+    try { return new URL(document.referrer).hostname || ""; } catch (e) { return ""; }
+  }
+  // Fire one anonymous aggregate pageview on load
+  track({ event: "pv", path: location.pathname || "/", ref: refDomain() });
+  // Track zip downloads and outbound clicks (never stores user identity)
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    var dlKit = href.match(/downloads\/dart-kit-([a-z0-9-]+)\.zip/i);
+    if (dlKit) { track({ event: "click_kit_download", id: dlKit[1].toLowerCase() }); return; }
+    var dlSkill = href.match(/downloads\/dart-([a-z0-9-]+)\.zip/i);
+    if (dlSkill) { track({ event: "click_download", id: dlSkill[1].toLowerCase() }); return; }
+    if (a.closest("[data-search-results]")) {
+      var sm = href.match(/skills\/([a-z0-9-]+)\//i);
+      if (sm) { track({ event: "click_result", id: sm[1].toLowerCase() }); return; }
+    }
+    if (href.indexOf("buymeacoffee.com/alphaahad") !== -1) track({ event: "click_outbound_bmc" });
+    else if (href.indexOf("github.com/alphaahad") !== -1) track({ event: "click_outbound_github" });
+    else if (href.indexOf("linkedin.com/in/ahad-nadeemm") !== -1) track({ event: "click_outbound_linkedin" });
+    else if (href.indexOf("mailto:") === 0) track({ event: "click_outbound_mail" });
+  });
 
   /* ------------------------------------------------------------ search */
   var indexPromise = null;
@@ -46,7 +87,7 @@
     var results = full ? document.querySelector("[data-search-results]") : form.querySelector("[data-search-results]");
     if (!input || !results) return;
     var limit = full ? 500 : 5;
-    var aiTimer = 0, aiAbort = null;
+    var aiTimer = 0, aiAbort = null, trackTimer = 0;
 
     function renderList(found, ts, q, recMap) {
       var list = found.slice();
@@ -68,6 +109,7 @@
 
     function run() {
       clearTimeout(aiTimer);
+      clearTimeout(trackTimer);
       if (aiAbort) { aiAbort.abort(); aiAbort = null; }
       var q = input.value.trim();
       if (!q) {
@@ -79,6 +121,10 @@
         if (input.value.trim() !== q) return;
         var found = window.DartsSearch.search(items, q), ts = window.DartsSearch.terms(q);
         results.hidden = false;
+        trackTimer = setTimeout(function () {
+          if (input.value.trim() !== q) return;
+          track({ event: found.length ? "search" : "search_zero" });
+        }, 700);
         if (!found.length) {
           results.innerHTML = '<p class="result-empty">No skills match “' + escapeHtml(q) + '” yet. Try a simpler word, <a href="' + root + 'markets/">browse by field</a>, or <a href="' + root + 'contribute/">suggest a skill</a>.</p>';
           if (status) status.textContent = "No skills found.";
@@ -111,6 +157,7 @@
                 if (rec && rec.id) recMap[rec.id] = { idx: idx, reason: rec.reason || "" };
               });
               renderList(found, ts, q, recMap);
+              track({ event: "search_ai" });
             }).catch(function () { /* keep local Layer 1 results silently */ });
           }, 500);
         }
@@ -174,6 +221,7 @@
     var label = btn.querySelector(".copy-label");
     btn.addEventListener("click", function () {
       var text = btn.getAttribute("data-copy");
+      track({ event: text && text.indexOf("/api/mcp") !== -1 ? "click_copy_mcp" : "click_copy" });
       var done = function () {
         label.classList.add("out");
         setTimeout(function () { label.textContent = "Copied"; label.classList.remove("out"); }, 150);

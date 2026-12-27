@@ -803,7 +803,7 @@ class Site:
             "safety": ("Safety standard | Darts", "How every Dart is inspected before it is listed.", "safety"),
             "credits": ("Credits policy | Darts", "How skill authors are credited and how their rights are respected.", "credits"),
             "contribute": ("Suggest a skill | Darts", "Suggest a skill, help review, or improve the standards.", "contribute"),
-            "about": ("About | Darts", "Free, non-commercial, zero tracking, self-hosted.", "about"),
+            "about": ("About | Darts", "Free, non-commercial, no cookies or third-party trackers, self-hosted.", "about"),
             "search": ("Search | Darts", "Search all verified Darts.", ""),
         }
         for key, (title, desc, cur) in pages.items():
@@ -1104,9 +1104,9 @@ class Site:
                       registry="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in registry),
                       markets=mk,
                       review="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in review_rows),
-                      mcp_note=esc("The MCP server logs only aggregate client name and version (for example 'opencode 1.2.3') "
-                                   "as structured lines in the server log; it never records IP addresses or per-user identities. "
-                                   "Client counts are read from those logs when preparing releases."),
+                      mcp_note=esc("The MCP server records only aggregate call counts and client names (for example 'claude-desktop') "
+                                   "with no IP addresses, cookies, or per-user identities. "
+                                   "Live 7-day and 30-day totals appear above once storage is connected."),
                   ),
                   "Aggregate registry, market, review and MCP statistics for Darts.", "stats")
 

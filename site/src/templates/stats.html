@@ -1,6 +1,23 @@
 <div class="wrap prose-page">
 <h1>Stats</h1>
-<p class="lead">Aggregate numbers for the Darts registry, rebuilt with the site on every deploy. No per-visitor tracking is used.</p>
+<p class="lead">Aggregate numbers for the Darts registry and anonymous usage totals across the website, MCP v3, and public API v1.</p>
+
+<section id="live-analytics" class="live-analytics" aria-labelledby="live-analytics-heading">
+  <div class="stats-head">
+    <div>
+      <h2 id="live-analytics-heading">Live activity</h2>
+      <p class="small" id="live-analytics-updated">Loading&hellip;</p>
+    </div>
+    <div class="range-toggle" role="group" aria-label="Time window">
+      <button type="button" class="range-btn active" data-metrics-days="7" aria-pressed="true">7 days</button>
+      <button type="button" class="range-btn" data-metrics-days="30" aria-pressed="false">30 days</button>
+    </div>
+  </div>
+  <div id="live-analytics-body">
+    <p class="small">Loading aggregate counts&hellip;</p>
+  </div>
+  <p class="small">Privacy guarantee: cookieless daily totals only. No cookies, no IP addresses, no user or session IDs, no raw search text, and no third-party scripts. Browser Do Not Track (<code>DNT: 1</code>) and Global Privacy Control (<code>GPC</code>) opt out completely.</p>
+</section>
 
 <h2>Registry</h2>
 <dl class="dl">
@@ -19,5 +36,5 @@ $review
 
 <h2>MCP clients</h2>
 <p>$mcp_note</p>
-<p class="small">This page counts the registry, not people. There are no cookies, no analytics scripts and no third-party requests.</p>
 </div>
+<script src="${root}assets/stats.js" defer></script>

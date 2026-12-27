@@ -23,8 +23,17 @@ from http.server import BaseHTTPRequestHandler
 
 try:  # running from the repo root (tests, local preview)
     from api._search import search as _search_skills
+    from api import _analytics
 except ImportError:  # Vercel may put api/ itself on sys.path
     from _search import search as _search_skills
+    import _analytics
+
+
+def _track(counters: list[str], **kwargs) -> None:
+    try:
+        _analytics.record(counters, **kwargs)
+    except Exception:
+        pass
 
 MAX_BODY = 32768
 MAX_QUERY = 500
@@ -337,6 +346,8 @@ def _tool_find_dart(args: dict) -> dict:
     if filters:
         ranked = [item for item in ranked if _matches_filters(item, filters)]
     matches = [_match(item) for item in ranked[:limit]]
+    if not matches:
+        _track(["mcp:find_zero"])
     return {"content": [{"type": "text", "text": json.dumps({"matches": matches}, indent=2)}]}
 
 
@@ -561,6 +572,7 @@ class handler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:
         retry_after = _take_token(_client_ip(self.headers))
         if retry_after is not None:
+            _track(["mcp:429"])
             self._send(
                 429,
                 {"jsonrpc": "2.0", "id": None, "error": {"code": -32000, "message": "Rate limit exceeded"}},
@@ -608,15 +620,20 @@ class handler(BaseHTTPRequestHandler):
         try:
             self._dispatch(rid, method, params)
         except RpcError as exc:
+            _track(["mcp:error"])
             self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": exc.code, "message": exc.message}})
         except IndexUnavailable as exc:
+            _track(["mcp:error"])
             self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32603, "message": str(exc)}})
         except Exception:
+            _track(["mcp:error"])
             self._send(200, {"jsonrpc": "2.0", "id": rid, "error": {"code": -32603, "message": "Internal error while handling the request."}})
 
     def _dispatch(self, rid, method: str, params: dict) -> None:
         if method == "initialize":
             _log_client_info(params)
+            info = params.get("clientInfo") if isinstance(params.get("clientInfo"), dict) else {}
+            _track(["mcp:init"], mcp_client=str(info.get("name") or ""))
             requested = params.get("protocolVersion")
             version = requested if requested in SUPPORTED_PROTOCOL_VERSIONS else PROTOCOL_VERSION
             self._send(200, {
@@ -631,6 +648,7 @@ class handler(BaseHTTPRequestHandler):
         elif method == "ping":
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": {}})
         elif method == "tools/list":
+            _track(["mcp:tools_list"])
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": {"tools": TOOLS}})
         elif method == "tools/call":
             name = params.get("name")
@@ -642,10 +660,20 @@ class handler(BaseHTTPRequestHandler):
             fn = _TOOL_HANDLERS.get(name)
             if fn is None:
                 raise RpcError(-32601, f"Unknown tool: {name}")
+            if name == "find_dart":
+                _track(["mcp:find_dart"])
+            elif name == "get_dart":
+                _track(["mcp:get_dart"], skill_mcp=str(args.get("id") or ""))
+            elif name == "list_fields":
+                _track(["mcp:list_fields"])
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": fn(args)})
         elif method == "resources/list":
+            _track(["mcp:resources_list"])
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": {"resources": _resources_list()}})
         elif method == "resources/read":
+            uri = str(params.get("uri") or "")
+            sid = uri[len("darts://skills/"):].partition("/")[0] if uri.startswith("darts://skills/") else ""
+            _track(["mcp:resources_read"], skill_mcp=sid)
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": _tool_read_resource(params)})
         else:
             raise RpcError(-32601, f"Method not found: {method}")

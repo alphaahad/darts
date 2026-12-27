@@ -629,6 +629,35 @@ body:not(.home) main { padding-top: 5.5rem; }
 table { border-collapse: collapse; width: 100%; font-size: .9375rem; }
 th, td { text-align: left; padding: .6rem .75rem .6rem 0; border-bottom: 1px solid var(--rule); }
 
+/* ---------- Live aggregate analytics (/stats/) */
+.live-analytics { margin: 2rem 0 2.5rem; }
+.stats-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--rule-strong); padding-bottom: .75rem; }
+.stats-head h2 { margin: 0; }
+.range-toggle { display: inline-flex; border: 1px solid var(--ink); }
+.range-btn { min-height: 2.5rem; padding: 0 1rem; border: 0; background: var(--surface); color: var(--ink); font: 500 .8125rem var(--mono-ui); cursor: pointer; }
+.range-btn.active { background: var(--ink); color: #fff; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .75rem; margin: 1rem 0 1.25rem; }
+.kpi-card { background: var(--surface); border: 1px solid var(--rule-strong); padding: 1rem; display: flex; flex-direction: column; gap: .25rem; }
+.kpi-val { font: 700 1.75rem/1.05 var(--sans); font-variant-numeric: tabular-nums; color: var(--ink-strong); }
+.kpi-lbl { font: 500 .72rem var(--mono-ui); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin: 1rem 0; }
+.stats-panel { background: var(--surface); border: 1px solid var(--rule); padding: 1rem 1.15rem; }
+.stats-panel h3 { margin: 0 0 .75rem; font: 600 .85rem var(--mono-ui); text-transform: uppercase; letter-spacing: .06em; }
+.funnel-row { margin-bottom: .65rem; }
+.funnel-meta { display: flex; justify-content: space-between; font-size: .875rem; margin-bottom: .25rem; }
+.funnel-track { height: .45rem; background: var(--paper-2); overflow: hidden; }
+.funnel-fill { height: 100%; background: var(--ink-strong); }
+.top-list { list-style: none; margin: 0; padding: 0; }
+.top-list li { display: flex; justify-content: space-between; gap: .75rem; padding: .35rem 0; border-bottom: 1px solid var(--rule); font-size: .875rem; }
+.top-list li:last-child { border-bottom: 0; }
+.top-list li span { overflow-wrap: anywhere; }
+.spark-panel { margin: 1rem 0; }
+.spark-grid { display: flex; align-items: flex-end; gap: 4px; height: 7rem; padding-top: .5rem; border-bottom: 1px solid var(--rule-strong); overflow-x: auto; }
+.spark-col { flex: 1; min-width: 1.4rem; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: .25rem; }
+.spark-bar { width: 100%; background: var(--ink-strong); min-height: 2px; }
+.spark-lbl { font: 400 .62rem var(--mono); color: var(--ink-2); white-space: nowrap; }
+.stats-offline { border: 1px dashed var(--rule-strong); padding: 1rem; background: var(--surface); color: var(--ink-2); font-size: .9375rem; }
+
 /* ---------- Darts entrance overlay (CSP-safe) */
 .dart-intro {
   position: fixed; inset: 0; z-index: 2147483647;
