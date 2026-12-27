@@ -336,13 +336,20 @@ entries short; link to the detailed record instead of copying it.
   `reviews/rejected/stock-analysis.md`).
 - All 60 survivors remain `awaiting-sign-off`; no skill was self-approved.
 
+## 2026-12-27 - 51 Wave-2 Class A approvals (2,821 approved)
+
+- **Maintainer sign-off**: approved all 51 remaining Wave-2 Class A skills
+  (44 clean + 7 Class-A fixed), raising approved count from 2,770 to **2,821**
+  (marketplace, `signatures/registry.json`, `README.md`, and `site/dist` updated).
+  Class A awaiting-sign-off queue is now **0**.
+
 ## Open items
 
-- **Remaining awaiting queue (110)**: 61 Class A Wave-2 skills, 41 cap-held
-  `mohitagw15856/pm-claude-skills` B/C skills, and 8 Wave-1 skills reclassified
-  to B/C (`ablation-planner`, `ads-launch`, `apple-reminders`, `build-flow`,
-  `create-flow`, `cross-host-rig-commands`, `dev-browser`, `icp-deep-scanner`).
-- **Separate `R13` check**: `research-ops` (`~/.config/research-ops/` default
-  write path in 4 approved Class B skills).
+- **Remaining awaiting queue (58 — all Class B/C)**:
+  - **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills.
+  - **17** Wave-1/Wave-2 skills reclassified from A to B/C (2 `B`, 15 `C`),
+    queued for sandbox + independent second review.
+- **Next chunk (Phase 3 + R13 audit)**: MCP/CLI conformance tests across 3+
+  client configs and `research-ops` `~/.config/research-ops/` `R13` audit.
 - **Approved Class B/C skills** still due periodic re-review.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).

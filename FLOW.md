@@ -211,17 +211,21 @@ flowchart TD
   P16S1 --> P17S0
   P17S0 --> P17S1
   P17S1 --> P17S2
+  subgraph P18[2026-12-27 - 51 Wave-2 Class A approvals (2,821 approved)]
+    P18S0["Maintainer sign-off"]
+  end
+  P17S2 --> P18S0
   subgraph NOW[Current work]
-    N1["Registry: 2770 approved (A 2342, B 217, C 211) and 109 awaiting sign-off (A 51, B 16, C 42)"]
+    N1["Registry: 2821 approved (A 2393, B 217, C 211) and 58 awaiting sign-off (A 0, B 16, C 42)"]
     N2["Class B/C queue: sandbox reports 41/58"]
     N3["Independent second reviews: 10/58 written"]
     N4["Maintainer sign-off: pending for all 58 queued skills"]
   end
-  P17S2 --> N1
+  P18S0 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Remaining awaiting queue (110)"]
-    O1["Separate R13 check"]
+    O0["Remaining awaiting queue (58 — all Class B/C)"]
+    O1["Next chunk (Phase 3 + R13 audit)"]
     O2["Approved Class B/C skills still due periodic re-review."]
     O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
   end
