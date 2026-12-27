@@ -42,14 +42,14 @@ npx ai-agent-skills@4.3.2 info <skill-name> --format json --fields name,descript
 npx ai-agent-skills@4.3.2 validate <skill-name>
 ```
 
-4. If the skill needs curation (notes, collections, verification):
+4. If the skill needs curation (notes, collections, verification), run `--dry-run` first and ask the user for explicit confirmation before running the non-dry-run write:
 
 ```bash
 npx ai-agent-skills@4.3.2 curate <skill-name> --notes "Reviewed: solid patterns" --verify --dry-run
 npx ai-agent-skills@4.3.2 curate <skill-name> --notes "Reviewed: solid patterns" --verify
 ```
 
-5. If the skill should be removed:
+5. If the skill should be removed, run `--dry-run` and check `dependencies.usedBy`, then **ask the user and get explicit confirmation** before running `--remove --yes`:
 
 ```bash
 npx ai-agent-skills@4.3.2 curate <skill-name> --remove --dry-run

@@ -31,7 +31,7 @@
   ],
   "license": "Apache-2.0",
   "license_file": "LICENSE",
-  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "copyright": null,
   "notice_file": null,
   "basis": "licence",
   "permission": null,
@@ -58,7 +58,7 @@
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": [
-      "add or remove email suppression entries (after user confirms)"
+      "send real emails, enable/disable sending domains, and modify suppression/routing entries (after user confirms)"
     ]
   },
   "review": {

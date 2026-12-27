@@ -17,13 +17,15 @@ Example:
 
 from __future__ import annotations
 
+import ipaddress
 import json
 import os
 import re
+import socket
 import sys
 from dataclasses import dataclass, field, asdict
 from typing import Optional
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 try:
     import requests
@@ -247,17 +249,34 @@ class PageAnalysisResult:
     errors: list = field(default_factory=list)
 
 
-def fetch_page(url: str, timeout: int = 15) -> Optional[BeautifulSoup]:
-    """Fetch a web page and return a BeautifulSoup object.
+def _is_public_https_url(url: str) -> bool:
+    """Reject non-HTTPS URLs and private, loopback, link-local, or reserved hosts."""
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or not parsed.hostname:
+        return False
+    host = parsed.hostname
+    if host.lower() in {"localhost", "localhost.localdomain"}:
+        return False
+    try:
+        infos = socket.getaddrinfo(host, None)
+    except socket.gaierror:
+        return False
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0])
+        if (
+            ip.is_private
+            or ip.is_loopback
+            or ip.is_link_local
+            or ip.is_multicast
+            or ip.is_reserved
+            or ip.is_unspecified
+        ):
+            return False
+    return True
 
-    Args:
-        url: The URL to fetch.
-        timeout: Request timeout in seconds.
 
-    Returns:
-        BeautifulSoup object or None if fetch failed.
-    """
-    # NOTE: refresh the Chrome version below periodically so the UA stays current.
+def fetch_page(url: str, timeout: int = 15, max_bytes: int = 5 * 1024 * 1024, max_redirects: int = 5) -> Optional[BeautifulSoup]:
+    """Fetch a public HTTPS URL and return a BeautifulSoup object."""
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -267,10 +286,33 @@ def fetch_page(url: str, timeout: int = 15) -> Optional[BeautifulSoup]:
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.5",
     }
+    current = url
     try:
-        response = requests.get(url, headers=headers, timeout=timeout, allow_redirects=True)
-        response.raise_for_status()
-        return BeautifulSoup(response.text, "html.parser")
+        for _ in range(max_redirects + 1):
+            if not _is_public_https_url(current):
+                print(f"Blocked non-HTTPS or non-public URL: {current}")
+                return None
+            with requests.get(current, headers=headers, timeout=timeout, allow_redirects=False, stream=True) as response:
+                if response.is_redirect or response.is_permanent_redirect:
+                    location = response.headers.get("Location")
+                    if not location:
+                        return None
+                    current = urljoin(current, location)
+                    continue
+                response.raise_for_status()
+                chunks = []
+                total = 0
+                for chunk in response.iter_content(chunk_size=65536):
+                    total += len(chunk)
+                    if total > max_bytes:
+                        print(f"Response exceeded {max_bytes} bytes limit for {current}")
+                        return None
+                    chunks.append(chunk)
+                encoding = response.encoding or "utf-8"
+                text = b"".join(chunks).decode(encoding, errors="replace")
+                return BeautifulSoup(text, "html.parser")
+        print(f"Too many redirects fetching {url}")
+        return None
     except requests.RequestException as e:
         print(f"Error fetching {url}: {e}")
         return None

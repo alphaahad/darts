@@ -204,8 +204,7 @@ record + log  ->  detectors (5)  ->  findings (class, severity, evidence)
   signal cannot be presented as a conclusion.
 - **Evidence is text.** Every finding carries a sentence a reviewer can check against the artifact
   without re-running the tool. A finding you cannot restate in words is not evidence.
-- **No network calls.** The tool never contacts a provider, so it is safe to run inside an incident, on
-  a laptop, or against artifacts exported from production.
+- **No network calls (classifier script).** `scripts/oauth_triage.py` never contacts a provider, so it is safe to run inside an incident, on a laptop, or against artifacts exported from production. (The optional `curl` verification recipes in `references/verification-recipes.md` contact your user-supplied MCP surface when you choose to run them.)
 
 ## Installation
 
@@ -217,7 +216,7 @@ claude /plugin install engineering-advanced-skills
 cp -r engineering/skills/mcp-oauth-triage ~/.claude/skills/
 ```
 
-Python 3.8 or newer, standard library only, no credentials required.
+Python 3.8 or newer, standard library only; the classifier requires no credentials (optional `curl` verification recipes use your user-supplied `$TOKEN` env var).
 
 ## Output Format
 

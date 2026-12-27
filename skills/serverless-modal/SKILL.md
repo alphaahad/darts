@@ -40,7 +40,7 @@ modal run -q 'print("ok")'
 - Free (no card): **$5/month** — enough for quick tests
 - Free (with card): **$30/month** — bind a payment method at https://modal.com/settings for the full free tier. Set a **workspace spending limit** to prevent accidental overcharge (Settings → Usage → Spending Limit)
 - Academic: apply for $10k credits | Startups: apply for $25k credits
-- Secrets: `modal secret create huggingface-secret HF_TOKEN=hf_xxxxx`
+- Secrets: create secrets in the Modal web dashboard (https://modal.com/secrets) or via stdin/env file in your own terminal — do not pass raw secret values inline on the CLI command line.
 
 > **Recommended setup**: Bind a card to unlock $30/month, then immediately set a spending limit (e.g., $30) so you never exceed the free tier. Modal will pause your workloads when the limit is hit.
 >
@@ -290,7 +290,7 @@ modal app list            # List apps
 modal app stop <app>      # Stop
 modal volume ls           # List volumes
 modal volume get <vol> <remote> <local>  # Download from volume
-modal secret create NAME KEY=VALUE       # Create secret
+# Create secrets via the Modal dashboard or env file (avoid inline secret values on argv)
 ```
 
 ## Key Tips

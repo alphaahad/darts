@@ -46,7 +46,11 @@
   "content_sha256": "86b6b5d334935bc616180e530eb37db4d82fdf1a175d0d163fb8035fa7dec539",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "gh",
+      "jq"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "none"
@@ -58,7 +62,9 @@
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "delete GitHub Actions workflow runs (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

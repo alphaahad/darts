@@ -87,9 +87,15 @@ def get_next_slide_number(slides_dir: Path) -> int:
     return max(existing) + 1 if existing else 1
 
 
+def _safe_xml_name(name: str, kind: str) -> str:
+    if not re.fullmatch(rf"{kind}\d+\.xml", name):
+        _die(f"invalid {kind} filename: {name!r}")
+    return name
+
+
 def parse_source(source: str) -> tuple[str, str | None]:
     if source.startswith("slideLayout") and source.endswith(".xml"):
-        return ("layout", source)
+        return ("layout", _safe_xml_name(source, "slideLayout"))
 
     return ("slide", None)
 
@@ -121,6 +127,7 @@ def create_slide_from_layout(unpacked_dir: Path, layout_file: str, after: str | 
 
 
 def duplicate_slide(unpacked_dir: Path, source: str, after: str | None = None) -> str:
+    _safe_xml_name(source, "slide")
     slides_dir = unpacked_dir / "ppt" / "slides"
     rels_dir = slides_dir / "_rels"
     source_slide = slides_dir / source

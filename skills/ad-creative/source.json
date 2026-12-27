@@ -45,10 +45,15 @@
   "content_sha256": "1cb71be9a07d34b6409f74b6345c6f5e7d408824e62aea24ee23752070fea39a",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "node",
+      "curl",
+      "ffmpeg",
+      "npx"
+    ],
     "filesystem": {
       "read": "working-folder",
-      "write": "none"
+      "write": "working-folder"
     },
     "network": [
       "api.elevenlabs.io",

@@ -10,6 +10,7 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-18 | `SKILL.md`, `references/review.md` | Pinned the build tools in the install commands: `setuptools==80.10.2` (was `setuptools<81`) and `wheel==0.45.1` (was unpinned `wheel`) | SAFETY.md R11 (unpinned installs) | not yet |
 | 2026-12-18 | `SKILL.md` | Removed the "Citing Scientific Agent Skills" section | SAFETY.md R24 and R12 (unrequested citation insertion and arXiv fetch) | not yet |
+| 2026-12-27 | `SKILL.md`, `source.json` | Added R23 research-only disclaimer; removed stale `arxiv.org`/`doi.org`/`export.arxiv.org` from `source.json:network` | SAFETY.md R23, §5 | not yet |
 
 Each changed file starts with a notice like:
 

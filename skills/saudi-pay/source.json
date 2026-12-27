@@ -46,10 +46,12 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "ebe389a0ad598c45047d20c420835a36308ea5181f733dd3e0150d3c1f650f17",
+  "content_sha256": "e22f26e1beca5542fc20ed3d86eff496c1b284ffabb6b5b41307f72f0e984bbc",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "curl"
+    ],
     "filesystem": {
       "read": "none",
       "write": "none"

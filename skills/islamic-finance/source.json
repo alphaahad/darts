@@ -39,13 +39,15 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "c7b0d77795eb27e79ac002fd93bad8564b780b9c9036e6da412a8eddf0abd284",
+  "content_sha256": "4d60ff2fcd818cff9cd221c2e94d07498dd907c66aba441700ee292992d3d189",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "curl"
+    ],
     "filesystem": {
       "read": "none",
       "write": "none"

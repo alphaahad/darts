@@ -9,6 +9,7 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Replaced dangling links outside this skill folder with plain text: `../rtms/SKILL.md`, `../rest-api/SKILL.md`, `../webhooks/SKILL.md`, `../general/SKILL.md` | SAFETY.md R9 (no references to files outside the skill) | Not yet |
+| 2026-12-27 | `examples/batch-webhook-pipeline.md`, `source.json` | Switched example curl bearer header to stdin config using `ZOOM_ACCESS_TOKEN`; capped declared credentials | SAFETY.md §5, R13 | not yet |
 
 Each changed file also starts with a notice like:
 

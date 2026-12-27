@@ -44,7 +44,7 @@
   "changes_file": "CHANGES.md",
   "labels": [],
   "content_sha256": "afacf69340afdb25c52e164d5a579f7450a687f11d1fa8b4758f6e879b461133",
-  "risk_class": "B",
+  "risk_class": "C",
   "capabilities": {
     "executes_code": [
       "node",
@@ -54,8 +54,12 @@
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [],
-    "credentials": [],
+    "network": [
+      "api.elevenlabs.io"
+    ],
+    "credentials": [
+      "ELEVENLABS_API_KEY"
+    ],
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": []

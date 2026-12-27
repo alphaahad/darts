@@ -15,7 +15,7 @@ metadata:
 
 # events +subscribe
 
-> **PREREQUISITE:** Read `../gws-shared/SKILL.md` for auth, global flags, and security rules. If missing, run `gws generate-skills` to create it.
+> **PREREQUISITE:** Consult `gws --help` or the official Google Workspace CLI docs for auth, global flags, and security rules.
 
 Subscribe to Workspace events and stream them as NDJSON
 

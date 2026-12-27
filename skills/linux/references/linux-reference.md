@@ -449,11 +449,7 @@ Reference samples may have outdated method names. The SDK header files are the a
 **Cause**: OpenSSL version incompatibility (needs 1.1.x)
 
 **Fix** (Ubuntu):
-```bash
-cd /tmp
-wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
-sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.20_amd64.deb
-```
+This SDK build requires OpenSSL 1.1.x. Do **not** download EOL `libssl1.1_1.1.1f` over plain HTTP; instead use a supported Ubuntu release or upgrade to a Zoom Meeting SDK build compiled for OpenSSL 3.
 
 ### libGL Error (Mesa)
 

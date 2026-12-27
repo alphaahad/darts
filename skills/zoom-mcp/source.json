@@ -45,10 +45,13 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "d55883ef0e0dc2f33d226cc07d073d30bddb0eeaea75fc725b6c93d1a16de99a",
+  "content_sha256": "dc77bbd564c163d3bae3b264eb1e91883545c9b1f10a866ba83e80722768f6d2",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "curl"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "none"
@@ -59,11 +62,7 @@
       "zoom.us"
     ],
     "credentials": [
-      "ZOOM_MCP_ACCESS_TOKEN",
-      "ZOOM_DOCS_MCP_ACCESS_TOKEN",
-      "ZOOM_CLIENT_ID",
-      "ZOOM_CLIENT_SECRET",
-      "ZOOM_REFRESH_TOKEN"
+      "ZOOM_MCP_ACCESS_TOKEN"
     ],
     "installs_packages": [],
     "persistent_changes": false,

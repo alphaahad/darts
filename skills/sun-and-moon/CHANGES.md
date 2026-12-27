@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Removed the author's “Run this skill in your browser” promotional line | Keeps the skill free of promotion unrelated to the task (SAFETY.md R24 spirit) | Not yet |
+| 2026-12-27 | `SKILL.md` | Changed `wttr.in` `curl` URL to explicit `https://wttr.in/...` | SAFETY.md §8 E (HTTPS-only) | not yet |

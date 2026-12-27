@@ -10,9 +10,11 @@ metadata:
   last-reviewed: "2026-10-01"
 ---
 
-> Modified by Darts, 2026-12-18: pinned the unpinned build tools (setuptools, wheel) in the install commands and removed the unrequested citation section. Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/torchdrug/SKILL.md
+> Modified by Darts, 2026-12-27: added R23 research-only disclaimer (earlier 2026-12-18: pinned setuptools/wheel and removed unrequested citation section). Original: https://github.com/K-Dense-AI/scientific-agent-skills/tree/157fc7be3a4b6784821be0b58fa19d69b26990e0/skills/torchdrug/SKILL.md
 
 # TorchDrug
+
+> **Research use only:** TorchDrug models, predictions (including toxicity, drug repurposing, and retrosynthesis), and datasets are research and modeling tools — not medical, clinical, diagnostic, or prescribing advice. Consult a qualified healthcare, chemistry, or regulatory professional before making clinical, safety, or experimental decisions.
 
 Use TorchDrug as a modular PyTorch graph-learning stack:
 

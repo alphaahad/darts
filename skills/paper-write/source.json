@@ -42,10 +42,13 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "48777d0f6570bfc9a3eb3473105a6b86777c35f55a71baa2864407fd4aaac7b9",
+  "content_sha256": "5ca6309f8dbbcb1ae3cb4128f30145003f3d9b400683429015fc80b3ca6b98f5",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "python"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"

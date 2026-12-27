@@ -27,6 +27,11 @@
       "name": "alirezarezvani",
       "url": "https://github.com/alirezarezvani",
       "role": "author"
+    },
+    {
+      "name": "Matt Pocock",
+      "url": "https://github.com/mattpocock",
+      "role": "original-author"
     }
   ],
   "license": "MIT",
@@ -47,7 +52,10 @@
     ],
     "filesystem": {
       "read": "working-folder",
-      "write": "working-folder"
+      "write": [
+        "working-folder",
+        "system temp dir (--mktemp)"
+      ]
     },
     "network": [],
     "credentials": [],

@@ -17,7 +17,7 @@ Verified with `prisma` 8.0.0-rc.21 and `@prisma/cli` 8.0.0-rc.21 (same commands;
 | Situation | Run |
 |-----------|-----|
 | Composer app with `prisma` 8.x in `devDependencies` | `npx prisma <command>` (or `bunx prisma`, `pnpm exec prisma`) |
-| No local `prisma`, or a Prisma 6/7 project | `npx @prisma/cli@latest <command>` |
+| No local `prisma`, or a Prisma 6/7 project | `npx @prisma/cli@8.0.0-rc.23 <command>` |
 
 A Prisma 6 or 7 `prisma` binary has no `auth`, `project`, `service`, `branch`, `git`, or `deploy` commands. In Prisma 7, `dev` starts a local Prisma Postgres server and `postgres` only links an existing database. `npx prisma --version` prints the version; in a non-terminal it prints a JSON envelope with `result.version`.
 

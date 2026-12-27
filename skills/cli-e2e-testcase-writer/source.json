@@ -57,7 +57,9 @@
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "create, mutate, and delete test resources in live Lark/Feishu tenant via go test (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

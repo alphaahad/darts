@@ -37,25 +37,39 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "3d6564efcba40876c47e5d54994f1971f20e2a06a7fd6fbffa06dee7c201a864",
+  "content_sha256": "4fafedd99636c49dc01efe9b91d6c04905d0e7eb35071708b1bfe4793a95850d",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "python",
+      "zoomeye"
+    ],
     "filesystem": {
       "read": "working-folder",
-      "write": "working-folder"
+      "write": [
+        "working-folder",
+        "~/.config/zoomeye"
+      ]
     },
     "network": [
       "www.zoomeye.org",
       "api.zoomeye.org"
     ],
-    "credentials": [],
-    "installs_packages": [],
+    "credentials": [
+      "ZOOMEYE_API_KEY"
+    ],
+    "installs_packages": [
+      "zoomeye==3.0.0"
+    ],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "large/paid ZoomEye export with -save (after user confirms)",
+      "zoomeye clear -setting deleting stored credentials (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

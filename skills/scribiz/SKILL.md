@@ -106,6 +106,6 @@ Do not split or rechunk SRT cues after the fact. Re-run Scribiz instead.
 
 ## Limits
 
-- YouTube, podcast feeds, direct media links and files work best. TikTok, X and Vimeo are best effort. Instagram usually needs `--cookies-from-browser chrome` on the CLI.
+- YouTube, podcast feeds, direct media links and files work best. TikTok, X and Vimeo are best effort. Do **not** pass `--cookies-from-browser` or any browser-cookie flag; ask the user to supply a direct media file instead.
 - Not for live streams, DRM services (Spotify, Netflix), editing, or generating video.
 - Spot-check names and brands in the output before publishing.

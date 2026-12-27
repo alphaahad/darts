@@ -46,7 +46,12 @@
       "python"
     ],
     "filesystem": {
-      "read": "working-folder",
+      "read": [
+        "working-folder",
+        "~/.claude/projects",
+        "~/.codex/sessions",
+        "~/.codex/archived_sessions"
+      ],
       "write": "working-folder"
     },
     "network": [],

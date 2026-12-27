@@ -42,7 +42,9 @@
   "content_sha256": "7efa920ff12a25344ea1d70dc8678aa90bdee1165255db59d1167f92afcf1d00",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
@@ -50,10 +52,12 @@
     "network": [
       "api.github.com",
       "api.linear.app",
-      "your-org.atlassian.net"
+      "your-org.atlassian.net",
+      "gitlab.com"
     ],
     "credentials": [
-      "JIRA_API_TOKEN"
+      "JIRA_API_TOKEN",
+      "LINEAR_API_KEY"
     ],
     "installs_packages": [],
     "persistent_changes": false,

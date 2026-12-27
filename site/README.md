@@ -27,7 +27,11 @@ Then open http://127.0.0.1:8000/. Search loads `search-index.json`, so it needs 
 
 - `skills/*/source.json` and each skill folder: one page per skill, plus `downloads/<id>.zip`. The zip holds the skill folder exactly as reviewed (without `source.json`) and a generated `CREDITS.txt`, as CREDITS.md section 4 requires.
 - `taxonomy/taxonomy.json`: market and role pages, and the facet filters.
-- `site/src/templates/*.html`: hand-written page templates (`string.Template`, `$name` placeholders; write `$$` for a literal dollar sign).
+- `site/src/templates/*.html`: hand-written page templates (`string.Template`, `$name` placeholders; write `$$` for a literal dollar sign). `for-<segment>.html` files become `/for/<segment>/` landing pages.
+- `site/src/clients.json`: client setup snippets rendered to `/clients/<id>/`.
+- `kits/*.json`: kit definitions rendered to `/kits/<id>/` plus `downloads/dart-kit-<id>.zip`.
+- `signatures/registry.json` and `keys/`: copied to `/signatures/<id>.json` and `/keys/` when present.
+- Generated pages: `/proof/`, `/stats/`, `/policy/` (with `class-a-only.json`, `no-network.json`, `permissive-licences.json`) and `/developers/`.
 - `site/src/assets/`: `site.css`, `site.js` and the favicon, copied as they are.
 
 Only skills with `review.status` `approved` are public. Everything read from a skill is HTML-escaped, and only `http(s)` links are written.

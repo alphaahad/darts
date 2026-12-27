@@ -96,9 +96,7 @@ commands accept `--attach '<path>#<alt text>'` (gh 2.99.0+). If `gh` rejects
 the flag, ask the user to upgrade it. Do not push asset branches, commit
 images, or upload through the browser's comment box.
 
-Write the body file with relative Markdown image references, then pass the same
-paths to `--attach`. gh uploads each file and rewrites the matching reference
-to the uploaded URL in place:
+Write the body file with relative Markdown image references, **show the user the images and proposed body, and obtain explicit confirmation** before uploading (uploads persist even if links are later removed), then pass the same paths to `--attach`:
 
 ```bash
 gh pr edit 123 --body-file pr-body.md \
@@ -120,5 +118,6 @@ from the body does not delete the uploaded file.
 ## Step 6: Keep Screenshots Current
 
 When a later commit changes what a screenshot shows, retake the affected pairs,
-re-check which pairs belong in **Changed** and **Unchanged**, and update the
-body without waiting to be asked.
+re-check which pairs belong in **Changed** and **Unchanged**, show the updated
+pairs and proposed diff, and ask for explicit user confirmation before uploading
+or editing the PR body.

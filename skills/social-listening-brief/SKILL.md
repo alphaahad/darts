@@ -23,9 +23,11 @@ metadata:
 
 # Social Listening Brief
 
+> Modified by Darts, 2026-12-27: clarified that public social searches must use the user's declared ScrapeCreators API/MCP connection (`SCRAPECREATORS_API_KEY` against `scrapecreators.com`) rather than unauthenticated direct fetching. Original: https://github.com/scrapecreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/skills/social-listening-brief/SKILL.md
+
 ## Overview
 
-Research what people are saying publicly across social platforms. This is useful for brand monitoring, category research, product feedback, reputation checks, and understanding recent conversations.
+Research what people are saying publicly across social platforms using the user's declared **ScrapeCreators** API/MCP integration (`scrapecreators.com`, authenticated via `SCRAPECREATORS_API_KEY` in the environment). Do not directly scrape social platforms outside that declared integration. This is useful for brand monitoring, category research, product feedback, reputation checks, and understanding recent conversations.
 
 ## When to Use
 

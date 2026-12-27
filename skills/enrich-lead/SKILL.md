@@ -39,7 +39,7 @@ Use `mcp__claude_ai_Apollo_MCP__apollo_people_match` with all available identifi
 - `domain` or `organization_name` if company is known
 - `linkedin_url` if LinkedIn is provided
 - `email` if email is provided
-- Set `reveal_personal_emails` to `true`
+- Set `reveal_personal_emails` to `true` **only after** explicit user confirmation (otherwise omit or set `false`)
 
 If the match fails, try `mcp__claude_ai_Apollo_MCP__apollo_mixed_people_api_search` with looser filters and present the top 3 candidates. Ask the user to pick one, then re-enrich.
 

@@ -14,7 +14,7 @@ These are one-time setup steps for the user. Never install packages or edit the 
 
 The MCP tools below only work when the Skill Seekers MCP server is connected:
 
-1. Install the package: `pip install "skill-seekers[mcp]"`
+1. Install the package (user-run, pin an exact version after confirmation): `pip install "skill-seekers[mcp]==<pinned-version>"`
 2. Connect the server:
    - Installed as the Skill Seekers plugin? Nothing to do — the plugin's bundled `.mcp.json` starts the server automatically (it still needs step 1).
    - Installed standalone (e.g. copied into `~/.claude/skills/`)? Register the server once: `claude mcp add skill-seekers -- python -m skill_seekers.mcp.server_fastmcp`
@@ -72,8 +72,8 @@ Automatically detect the source type from user input:
 ### Post-processing
 - `enhance_skill` — AI-powered skill enhancement
 - `package_skill` — Package for target platform
-- `upload_skill` — Upload to platform API
-- `install_skill` — End-to-end install workflow
+- `upload_skill` — Upload to platform API (**require explicit user confirmation before uploading**)
+- `install_skill` — End-to-end install workflow (**require explicit user confirmation before installing into agent directories**)
 
 ### Advanced
 - `detect_patterns` — Design pattern detection in code
@@ -84,7 +84,7 @@ Automatically detect the source type from user input:
 
 ## CLI Fallback (MCP server not connected)
 
-The same pipeline is available from the command line (requires `pip install skill-seekers`). Run it with the Bash tool:
+The same pipeline is available from the command line (user-run setup with an exact pinned version: `pip install skill-seekers==<pinned-version>`). Confirm any target URLs/repos before scraping, and run it with the Bash tool:
 
 ```bash
 skill-seekers create <source>                      # auto-detects: URL, owner/repo, ./path, file.pdf, video URL, ...

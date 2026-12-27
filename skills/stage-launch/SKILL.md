@@ -43,7 +43,9 @@ their own key. **No script here touches the network or the key** — the user ru
    ```
    Point the founder to platform.claude.com → API keys. **Never print the key to
    chat, never write it to a file.**
-5. **Launch + watch the first poll.**
+5. **Launch + watch the first poll (only after explicit user confirmation).**
+   Present the target environment, agent configuration, and kickoff event to the
+   user and obtain explicit confirmation before executing `launch.sh`:
    ```bash
    export ANTHROPIC_API_KEY=...      # in their shell, not in chat
    ./my-agent/launch.sh

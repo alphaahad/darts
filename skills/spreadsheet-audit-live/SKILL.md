@@ -3,9 +3,11 @@ name: spreadsheet-audit-live
 description: "Audit the user's REAL spreadsheet by opening it in the Cowork sandbox — not by reading a description of it. Use when asked to check this sheet before we present it, audit the model in my Drive, why don't these numbers add up, or is this spreadsheet safe to build on. Pulls the file via the Google Drive connector (or an uploaded .xlsx), opens it programmatically in the sandbox to trace formulas, hunts hardcodes / broken ranges / unit mixes, and produces a ranked findings artifact with a verified-vs-suspect ledger and a fix list."
 ---
 
-*Modified by Darts, 2026-12-18: removed promotional or dangling external references*
+*Modified by Darts, 2026-12-27: added R23 non-advice disclaimer (earlier: removed promotional or dangling external references).*
 
 # Spreadsheet Audit (Live)
+
+> **Informational review only:** Findings highlight formula and structural issues for review — they are not a formal financial audit or professional accounting, tax, or financial advice. Consult a qualified accountant, auditor, or financial professional before relying on audited figures for statutory reporting, board approval, or financial decisions.
 
 Spreadsheets fail silently — the SUM that stops at row 40, the hardcoded 1.1 typed over a formula, the column that's monthly in one section and annual in another. In Claude Cowork this skill opens the *actual file* in the sandbox and traces the real formulas, so the mistake is caught before the meeting corrects it.
 

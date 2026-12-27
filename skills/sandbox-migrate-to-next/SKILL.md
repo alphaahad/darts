@@ -74,7 +74,8 @@ Also: string `exec(`, `cd` then a later `exec`, bare `createCodeContext` / `runC
 ### Package and image
 
 ```sh
-npm install @cloudflare/sandbox@next
+# Pin an exact prerelease version before running (user-run with confirmation)
+npm install --save-exact @cloudflare/sandbox@<pinned-next-version>
 ```
 
 ```dockerfile
@@ -154,7 +155,8 @@ Delete transport settings entirely. Remove session APIs. Isolate users with **se
 Staging/branch first. Production is **one** deploy of matching Worker + image:
 
 ```sh
-npx wrangler deploy --containers-rollout=immediate
+# Use the project's locally installed Wrangler after user confirms deploy
+./node_modules/.bin/wrangler deploy --containers-rollout=immediate
 ```
 
 Leave `rollout_active_grace_period` at default `0` (or set `0` if raised). After cutover, pre-deploy process/terminal IDs are invalid. Details: [Migrate](https://developers.cloudflare.com/sandbox/sdk/migrate/index.md) · [Container rollouts](https://developers.cloudflare.com/containers/configuration/rollouts/index.md)

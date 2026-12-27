@@ -34,7 +34,7 @@
   ],
   "license": "Apache-2.0",
   "license_file": "LICENSE",
-  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "copyright": null,
   "notice_file": null,
   "basis": "licence",
   "permission": null,
@@ -47,13 +47,16 @@
   "content_sha256": "c79bdf0bfd9f986ef44568a26864bad9a7a69fc2f920f943ca8dfe99f5735051",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "wrangler"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
     "network": [
-      "api.cloudflare.com"
+      "api.cloudflare.com",
+      "developers.cloudflare.com"
     ],
     "credentials": [],
     "installs_packages": [],

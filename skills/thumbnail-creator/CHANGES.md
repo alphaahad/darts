@@ -13,3 +13,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | 2026-12-18 | `SKILL.md` | Removed the `npx pm-claude-skills add` line | Runs an unpinned package from the registry (R11); the skill is already installed when it is used | Not yet |
 | 2026-12-18 | `SKILL.md` | Article input is pasted text; a URL is fetched only when the user asks and confirms | Keeps network use bounded and declarable | Not yet |
 | 2026-12-18 | `SKILL.md` | Removed the author's "Run this skill in your browser" promotional line | Keeps the skill free of promotion unrelated to the task (SAFETY.md R24 spirit) | Not yet |
+| 2026-12-27 | `SKILL.md` | Replaced `echo $GEMINI_API_KEY` with non-secret presence check (2 places) | SAFETY.md §8 F (no printing secrets) | not yet |

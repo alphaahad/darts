@@ -16,10 +16,14 @@ One doc in, one deck out. Slide-deck only — videos and podcasts from the same 
 
 ## Setup (one-time per machine)
 
+> Modified by Darts, 2026-12-27: changed setup instructions to pinned user-run prerequisites without `--force`.
+
 If `notebooklm auth check` returns 0 and `command -v jq` resolves, skip.
 
+Ask the user to install pinned versions themselves (do not run unpinned or `--force` installs automatically):
+
 ```bash
-uv tool install --with playwright --force notebooklm-py
+uv tool install --with playwright==1.51.0 notebooklm-py==0.3.2
 $(uv tool dir)/notebooklm-py/bin/playwright install chromium
 ```
 

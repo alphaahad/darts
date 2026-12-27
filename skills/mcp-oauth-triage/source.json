@@ -36,22 +36,21 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "22c782a9e9f16024e5439b04f45e4a35257fd5ed73f2f2b6765373ded591175e",
+  "content_sha256": "495c37456c16b261b5cc505039ce2e4d9b81478d447d6cd09cb37748d1b22a75",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
-      "python"
+      "python",
+      "curl"
     ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [
-      "api.example.com"
-    ],
+    "network": [],
     "credentials": [
       "TOKEN"
     ],

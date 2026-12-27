@@ -14,8 +14,11 @@ submit batch job
 
 ## Submit Example
 
+*(Reference example for your own backend service; pass bearer tokens via stdin/config rather than inline CLI arguments.)*
+
 ```bash
-curl -X POST https://api.zoom.us/v2/aiservices/scribe/jobs   -H "Authorization: Bearer $TOKEN"   -H "Content-Type: application/json"   -d '{
+printf 'header = "Authorization: Bearer %s"\n' "$ZOOM_ACCESS_TOKEN" | \
+  curl -X POST https://api.zoom.us/v2/aiservices/scribe/jobs --config - -H "Content-Type: application/json" -d '{
     "input": {
       "mode": "PREFIX",
       "source": "S3",

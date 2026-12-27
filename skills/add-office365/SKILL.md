@@ -26,7 +26,7 @@ Check for `memory-bank.md` per shared-instructions.md.
 
 Get the connection as described in connector-reference.md.
 
-**CLI 1.3.0+ (`PA_INLINE_CONNECTIONS=yes`):** tell the user that adding Office 365 Outlook may create a connection with their account, then run the add without `-c` and handle the result with the outcome table in connector-reference.md:
+**CLI 1.3.0+ (`PA_INLINE_CONNECTIONS=yes`):** tell the user that adding Office 365 Outlook may create a connection with their account and **wait for explicit confirmation** before running the add without `-c`:
 
 ```bash
 pa app add data-source --connector office365 --non-interactive

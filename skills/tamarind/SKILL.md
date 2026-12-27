@@ -91,10 +91,10 @@ Core job recipes below use HTTP directly.
    if returned, even alongside `valid: true`: an optional-field typo can otherwise
    silently leave the default in effect. Validation checks fields, not all submit
    policies, queue limits, or deployment readiness.
-4. **Submit once.** `POST /submit-job` takes `jobName`, `type`, `settings`, optional
+4. **Submit once (only after explicit user confirmation).** Before submitting any job (which consumes billable compute credits), summarize the `type`, normalized settings, and job count and obtain explicit user confirmation. `POST /submit-job` takes `jobName`, `type`, `settings`, optional
    `version` for a custom-tool build, and optional/organization-required
    `projectTag`. Persist the submitted name and settings. A successful response
-   is plain text, not a JSON receipt. Use the returned stored name.
+   is plain text, not a JSON receipt. Use the returned stored name. Also require explicit user confirmation before calling `POST /stop-job`, `DELETE /delete-job`, or `DELETE /delete-file`.
 5. **Poll.** `GET /jobs?jobName=...` returns a row directly. Single-job terminal
    states are `Complete`, `Stopped`, and `Failed`; handle legacy `Deleted` or an
    exact-lookup error without looping indefinitely. Poll batch parents using
@@ -154,7 +154,7 @@ scientific task because its inputs are easier to supply.
 ## Batches and pipelines
 
 `POST /submit-batch` accepts one `type`, a nonempty `settings` array, `batchName`,
-and optional parallel `jobNames`. Validate **every** row using array-mode
+and optional parallel `jobNames`. **Obtain explicit user confirmation** of the expanded job count and estimated spend before calling `/submit-batch` or `/pipelines/submit`. Validate **every** row using array-mode
 `/validate-job` (up to 1,000 rows per call), and use each row's normalized settings.
 Submission allows up to **30,000 expanded jobs**, counting design fan-out, and
 has a separate approximately **4.5 MB** request limit. Split on both constraints.

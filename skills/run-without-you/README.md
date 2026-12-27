@@ -24,4 +24,4 @@ python3 scripts/next_directions_writer.py --sheet ./my-agent/build-sheet.json \
 | `cron_validator.py` | 5-field POSIX cron + IANA tz + wall-clock DST note (exit 1 on invalid) |
 | `next_directions_writer.py` | write/refresh `NEXT-DIRECTIONS.md` from deferrals |
 
-DST and deployment semantics: [`../../references/cma-primitives.md`](../../references/cma-primitives.md).
+DST and deployment semantics: see `references/cma-primitives.md` in the upstream repository (not bundled in this skill folder).

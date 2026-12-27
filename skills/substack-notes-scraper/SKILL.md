@@ -121,7 +121,7 @@ Sort original notes by Likes descending. Mark the top 20% (round up) for conditi
 
 ### Step 8: Build the .xlsx file
 
-Use Python with `openpyxl` to generate the file. Structure:
+Use Python with `openpyxl==3.1.5` (must already be installed, or install only that exact pinned version with user confirmation) to generate the file. Structure:
 
 ```python
 # Required libraries

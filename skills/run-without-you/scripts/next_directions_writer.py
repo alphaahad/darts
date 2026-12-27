@@ -48,7 +48,23 @@ def render(sheet, loop_shape, last_verdict):
     next_moves = _next_moves(deferrals, prim)
 
     tmpl_path = Path(__file__).resolve().parents[3] / "assets" / "NEXT-DIRECTIONS.template.md"
-    tmpl = tmpl_path.read_text()
+    if tmpl_path.exists():
+        tmpl = tmpl_path.read_text(encoding="utf-8")
+    else:
+        tmpl = (
+            "# Next Directions — {agent_name}\n\n"
+            "**Goal:** {goal}\n"
+            "**Loop shape:** {loop_shape}\n"
+            "**Live primitives:** {live_primitives}\n"
+            "**Last verdict:** {last_verdict}\n"
+            "**Updated:** {updated_at}\n\n"
+            "## Deferred Upgrades\n\n"
+            "| Version | Item | Reason | Mechanism |\n"
+            "|---|---|---|---|\n"
+            "{deferral_rows}\n\n"
+            "## Suggested Next Moves\n\n"
+            "{next_moves}\n"
+        )
     return tmpl.format(
         agent_name=name,
         goal=goal,
@@ -86,7 +102,11 @@ def main() -> int:
     args = ap.parse_args()
 
     if args.sample:
-        sheet = json.loads((Path(__file__).resolve().parents[3] / "assets" / "example-build-sheet.json").read_text())
+        sample_path = Path(__file__).resolve().parents[3] / "assets" / "example-build-sheet.json"
+        if not sample_path.exists():
+            print("Sample build sheet is not bundled in this standalone skill; pass --sheet <path>.", file=sys.stderr)
+            return 2
+        sheet = json.loads(sample_path.read_text(encoding="utf-8"))
         print(render(sheet, "cron-loop", "satisfied"))
         return 0
 

@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-18 | `SKILL.md` | Removed the author's "Run this skill in your browser" promotional line | Keeps the skill free of promotion unrelated to the task (SAFETY.md R24 spirit) | Not yet |
+| 2026-12-27 | `SKILL.md`, `source.json` | Required explicit user confirmation before creating Notion entry and flagged Slack threads as untrusted data; updated `destructive_actions` | SAFETY.md R21, R4, §5 | not yet |

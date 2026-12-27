@@ -45,7 +45,7 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "c2f7b06fe8a6718b0d7d437135c5958ba9ed60dcc363609e476d7f37bd867f9d",
+  "content_sha256": "fdf7478c85a560e7996c4b0873291462b2809d7c376092221a75870a3ea50571",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
@@ -62,7 +62,9 @@
     "network": [],
     "credentials": [],
     "installs_packages": [
-      "docx@9.0.2"
+      "docx@9.0.2",
+      "defusedxml==0.7.1",
+      "lxml==5.3.0"
     ],
     "persistent_changes": false,
     "destructive_actions": [

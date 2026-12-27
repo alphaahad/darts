@@ -3,9 +3,11 @@ name: runway-monte-carlo
 description: "Cash runway as a distribution, not a number — Monte Carlo simulated. Use when someone asks how long their cash lasts, when to start fundraising, or how burn/revenue volatility changes their runway; especially when the naive cash÷burn answer is driving a decision. Produces P10/P50/P90 runway, month-by-month death probabilities, and a real .xlsx with editable assumptions and a live naive-runway formula — via the bundled zero-dependency simulator."
 ---
 
-*Modified by Darts, 2026-12-18: removed promotional or dangling external references*
+*Modified by Darts, 2026-12-27: added R23 non-advice disclaimer (earlier: removed promotional or dangling external references).*
 
 # Runway Monte Carlo
+
+> **Informational modeling only:** Simulation outputs are scenarios based on user-supplied assumptions, not professional financial, accounting, or investment advice. Consult a qualified financial professional (such as a CFO, accountant, or licensed advisor) before making fundraising, spending, or runway decisions.
 
 "Cash divided by burn" is one path through a fan of thousands. Real burn wobbles, revenue growth compounds or doesn't, and the difference between the median path and the unlucky-decile path is the difference between a calm raise and a bridge round. This skill runs the simulation — thousands of paths, actual random draws by the bundled script — and reports runway the way it actually behaves: as percentiles.
 

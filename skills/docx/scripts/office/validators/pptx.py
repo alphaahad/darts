@@ -7,6 +7,7 @@ from pathlib import Path
 
 from helpers import opc_target, rels_source_part, safe_extract
 
+from .base import SAFE_XML_PARSER
 from .base import BaseSchemaValidator
 
 
@@ -103,8 +104,8 @@ class PPTXSchemaValidator(BaseSchemaValidator):
 
         r_id = f"{{{self.OFFICE_RELATIONSHIPS_NAMESPACE}}}id"
         try:
-            pres = lxml.etree.parse(str(self.unpacked_dir / "ppt" / "presentation.xml"))
-            rels = lxml.etree.parse(str(self.unpacked_dir / "ppt" / "_rels" / "presentation.xml.rels"))
+            pres = lxml.etree.parse(str(self.unpacked_dir / "ppt" / "presentation.xml"), parser=SAFE_XML_PARSER)
+            rels = lxml.etree.parse(str(self.unpacked_dir / "ppt" / "_rels" / "presentation.xml.rels"), parser=SAFE_XML_PARSER)
             listed = {e.get(r_id) for e in pres.iter(f"{{{self.PRESENTATIONML_NAMESPACE}}}sldId")}
             return {
                 opc_target(rel.get("Target", ""), "ppt/presentation.xml", rel.get("TargetMode", ""))
@@ -149,14 +150,14 @@ class PPTXSchemaValidator(BaseSchemaValidator):
             if listed is not None and relative not in listed:
                 continue
             try:
-                root = lxml.etree.parse(str(slide)).getroot()
+                root = lxml.etree.parse(str(slide), parser=SAFE_XML_PARSER).getroot()
                 named = [t.get(r_id) for t in root.xpath(
                     ".//p:tags[not(ancestor::mc:Fallback) and not(ancestor::mc:Choice[preceding-sibling::mc:Choice])]",
                     namespaces=ns)]
                 rels_file = slide.parent / "_rels" / f"{slide.name}.rels"
                 targets = {
                     rel.get("Id"): opc_target(rel.get("Target", ""), relative, rel.get("TargetMode", ""))
-                    for rel in lxml.etree.parse(str(rels_file)).getroot()
+                    for rel in lxml.etree.parse(str(rels_file), parser=SAFE_XML_PARSER).getroot()
                     if rel.get("Type", "").endswith("/relationships/tags")
                 } if rels_file.is_file() else {}
             except (lxml.etree.XMLSyntaxError, ValueError):
@@ -257,7 +258,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
                 continue
             unlisted = relative.startswith("ppt/slides/") and listed is not None and relative not in listed
             try:
-                root = lxml.etree.parse(str(xml_file)).getroot()
+                root = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot()
                 stranded = [] if unlisted else stranded_animation_targets(root)
             except lxml.etree.XMLSyntaxError:
                 stranded = []  
@@ -305,7 +306,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
             import lxml.etree
 
             try:
-                root = lxml.etree.parse(str(xml_file)).getroot()
+                root = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot()
             except (lxml.etree.XMLSyntaxError, OSError):
                 root = None  
             if root is not None and (lxml.etree.QName(root).namespace or "").startswith(
@@ -343,7 +344,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
 
         for xml_file in self.xml_files:
             try:
-                root = lxml.etree.parse(str(xml_file)).getroot()
+                root = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot()
 
                 for elem in root.iter():
                     for attr, value in elem.attrib.items():
@@ -389,7 +390,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
 
         for slide_master in slide_masters:
             try:
-                root = lxml.etree.parse(str(slide_master)).getroot()
+                root = lxml.etree.parse(str(slide_master), parser=SAFE_XML_PARSER).getroot()
 
                 rels_file = slide_master.parent / "_rels" / f"{slide_master.name}.rels"
 
@@ -400,7 +401,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
                     )
                     continue
 
-                rels_root = lxml.etree.parse(str(rels_file)).getroot()
+                rels_root = lxml.etree.parse(str(rels_file), parser=SAFE_XML_PARSER).getroot()
 
                 valid_layout_rids = set()
                 for rel in rels_root.findall(
@@ -451,7 +452,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
 
         for rels_file in slide_rels_files:
             try:
-                root = lxml.etree.parse(str(rels_file)).getroot()
+                root = lxml.etree.parse(str(rels_file), parser=SAFE_XML_PARSER).getroot()
 
                 layout_rels = [
                     rel
@@ -496,7 +497,7 @@ class PPTXSchemaValidator(BaseSchemaValidator):
 
         for rels_file in slide_rels_files:
             try:
-                root = lxml.etree.parse(str(rels_file)).getroot()
+                root = lxml.etree.parse(str(rels_file), parser=SAFE_XML_PARSER).getroot()
 
                 for rel in root.findall(
                     f".//{{{self.PACKAGE_RELATIONSHIPS_NAMESPACE}}}Relationship"

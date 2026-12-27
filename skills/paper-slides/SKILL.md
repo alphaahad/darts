@@ -142,7 +142,7 @@ Persist state to `slides/SLIDES_STATE.json` after each phase:
    ls $PAPER_DIR/figures/
    ```
 
-3. **Backup existing slides**: if `slides/` exists, copy to `slides-backup-{timestamp}/`
+3. **Backup existing slides (confirm first)**: if `slides/` exists, ask the user for confirmation before backing up to `slides-backup-{timestamp}/` or overwriting any existing slide files.
 
 4. **Create output directory**: `mkdir -p slides/figures`
 
@@ -447,8 +447,10 @@ Also generate `slides/speaker_notes.md` as a standalone backup:
 
 Generate an editable PPTX using `python-pptx`:
 
+Check whether `python-pptx` is already installed (do not auto-install unpinned packages):
+
 ```bash
-python3 -c "import pptx" 2>/dev/null || pip install python-pptx
+python3 -c "import pptx" 2>/dev/null || echo "Install pinned python-pptx==1.0.2 after user confirmation"
 ```
 
 Write `slides/generate_pptx.py` that:
@@ -469,7 +471,7 @@ cd slides && python3 generate_pptx.py
 # Output: slides/presentation.pptx
 ```
 
-> ⚠️ If `python-pptx` is not installed, skip with a note: "Install `pip install python-pptx` to enable PowerPoint export."
+> ⚠️ If `python-pptx` is not installed, skip with a note: "Install `pip install python-pptx==1.0.2` (with your confirmation) to enable PowerPoint export."
 
 **State**: Write `SLIDES_STATE.json` with `phase: 7`.
 

@@ -44,7 +44,9 @@
   "content_sha256": "d3f5e2218a9795b2e0fac67cd586d150ff64d00cf562d9456ca61004d6866ae2",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "curl"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "none"

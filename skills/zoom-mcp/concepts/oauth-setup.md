@@ -29,8 +29,8 @@ http://localhost:3000/oauth/zoom/callback
 ```
 
 If the local app does not actually handle the callback yet, the browser may show a failed page
-load. You can still copy the `code` and `state` values from the browser URL and paste them into
-Claude or your terminal flow so the token exchange can continue manually.
+load. Copy the `code` and `state` values from the browser URL into your **own local terminal**
+(never paste OAuth codes or client secrets into agent chat) so the token exchange runs outside chat.
 
 Pros:
 - no tunnel and no third-party capture service
@@ -61,29 +61,10 @@ Cons:
 - slightly more setup than a capture-only endpoint
 - you are exposing a local service to the internet, so keep the callback narrow and temporary
 
-**Option 2: `webhook.site` for one-off callback capture**
-
-Example:
-
-```text
-https://webhook.site/your-token
-```
-
-Pros:
-- fastest path when you just need to capture the authorization redirect once
-- no local server required
-- easy to inspect the query string and copy out `code` and `state`
-
-Cons:
-- not a full OAuth app backend; you still need to exchange the code for tokens yourself
-- weaker fit for repeated development flows and team usage
-- the authorization code is sensitive, so only use this for short-lived development testing and
-  avoid shared or long-lived capture URLs
-
 Practical recommendation:
-- use plain `localhost` if you only need a one-off auth code and are fine copying it manually
-- use `ngrok` if you are building a real integration or expect to repeat the flow
-- use `webhook.site` only for quick one-off testing when you do not yet have a callback handler
+- use plain `localhost` if you only need a one-off auth code and are fine handling it locally
+- use `ngrok` (or your own HTTPS callback) if you are building a real integration or expect to repeat the flow
+- avoid third-party public capture services for OAuth authorization codes and state values
 
 ## Step 2: Configure Zoom MCP Scopes
 
@@ -119,11 +100,11 @@ Whiteboard MCP uses a separate scope set. See [../whiteboard/SKILL.md](../whiteb
    ```
 2. Sign in as the Zoom user who should authorize the app and approve the requested scopes.
 3. Copy the `code` from the redirect URL.
-4. Exchange the code for tokens:
+4. Exchange the code for tokens in your own terminal using env/stdin (avoid passing `CLIENT_SECRET` or `code` inline on argv or in chat):
    ```bash
-   curl -X POST https://zoom.us/oauth/token \
-     -u "CLIENT_ID:CLIENT_SECRET" \
-     -d "grant_type=authorization_code&code=CODE&redirect_uri=REDIRECT_URI"
+   printf 'user = "%s:%s"\n' "$ZOOM_CLIENT_ID" "$ZOOM_CLIENT_SECRET" | \
+     curl -X POST https://zoom.us/oauth/token --config - \
+     -d "grant_type=authorization_code&code=$ZOOM_AUTH_CODE&redirect_uri=$ZOOM_REDIRECT_URI"
    ```
 5. Store the returned `access_token` and `refresh_token`.
 
@@ -133,9 +114,7 @@ Treat the refresh token as **single-use**:
 - stop using the old refresh token after a successful refresh
 - avoid concurrent refresh requests against the same stored token
 
-If you used `webhook.site`, the callback will arrive as a captured request and the `code`
-parameter will be in the query string. Exchange it immediately and do not keep using the same
-capture URL longer than necessary.
+Keep the callback URL strictly on `localhost` or an HTTPS endpoint you control, and exchange the authorization code immediately.
 
 ## Step 4: Enable AI Companion Features
 
@@ -177,12 +156,12 @@ Verification:
 | Refresh flow | Exchange `refresh_token` for a new `access_token` and replacement `refresh_token` |
 | Client update | Update `ZOOM_MCP_ACCESS_TOKEN`, then restart Claude Code or re-enable the plugin |
 
-Refresh exchange:
+Refresh exchange (run in your own terminal using env/stdin, not inline secrets on argv):
 
 ```bash
-curl -X POST https://zoom.us/oauth/token \
-  -u "CLIENT_ID:CLIENT_SECRET" \
-  -d "grant_type=refresh_token&refresh_token=YOUR_REFRESH_TOKEN"
+printf 'user = "%s:%s"\n' "$ZOOM_CLIENT_ID" "$ZOOM_CLIENT_SECRET" | \
+  curl -X POST https://zoom.us/oauth/token --config - \
+  -d "grant_type=refresh_token&refresh_token=$ZOOM_REFRESH_TOKEN"
 ```
 
 After a successful refresh:

@@ -42,9 +42,16 @@
   "content_sha256": "a09a2eb3659e0a74c32780a3e685fab7929b583bf3cfe8a17ae6cf46f327c508",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "python3",
+      "git"
+    ],
     "filesystem": {
-      "read": "working-folder",
+      "read": [
+        "working-folder",
+        "~/.claude/projects"
+      ],
       "write": "working-folder"
     },
     "network": [

@@ -5,9 +5,11 @@ description: Use OpenShorts to turn a long video (YouTube link or video file) in
 
 # OpenShorts: long video to vertical clips
 
-OpenShorts downloads, transcribes and analyses the video on its own servers,
+> Modified by Darts, 2026-12-27: explicitly noted that this skill requires the user's connected OpenShorts MCP/app connector (`openshorts.app`) for all remote processing and optional social publishing. Original: https://github.com/mutonby/openshorts/blob/3abc54c62d41eb1bcd8738a7b8fe6019c5ce8830/integrations/chatgpt-app/plugin/skills/get-started/SKILL.md
+
+OpenShorts downloads, transcribes and analyses the video on its own servers (via the user's connected OpenShorts MCP/app integration),
 picks the strongest moments and renders 15-60 s vertical clips with
-word-by-word captions and an AI-written title. A job takes minutes.
+word-by-word captions and an AI-written title. A job takes minutes. Only publish to TikTok, Instagram Reels, or YouTube Shorts when the user explicitly asks for the specific clip and platform.
 
 ## The flow
 

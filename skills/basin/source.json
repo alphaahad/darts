@@ -34,7 +34,7 @@
   ],
   "license": "Apache-2.0",
   "license_file": "LICENSE",
-  "copyright": "\"Licensor\" shall mean the copyright owner or entity authorized by",
+  "copyright": null,
   "notice_file": null,
   "basis": "licence",
   "permission": null,
@@ -54,10 +54,12 @@
     },
     "network": [
       "api.cloudflare.com",
-      "api.sql.cloudflarestorage.com"
+      "api.sql.cloudflarestorage.com",
+      "ingest.cloudflare.com"
     ],
     "credentials": [
-      "API_TOKEN"
+      "API_TOKEN",
+      "WRANGLER_BASIN_SQL_AUTH_TOKEN"
     ],
     "installs_packages": [],
     "persistent_changes": false,

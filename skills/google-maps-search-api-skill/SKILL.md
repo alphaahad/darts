@@ -17,7 +17,7 @@ This skill utilizes the BrowserAct Google Maps Search API template to provide a 
 5. **Cost-Effective**: Significantly lowers data acquisition costs compared to high-token-consuming AI solutions.
 
 ## 🔑 API Key Setup
-Before running, check the `BROWSERACT_API_KEY` environment variable. If not set, do not take other measures; ask and wait for the user to provide it.
+Before running, check the `BROWSERACT_API_KEY` environment variable. If not set, ask the user to set `BROWSERACT_API_KEY` in their own environment (never paste API keys into chat) and wait.
 **Agent must inform the user**:
 > "Since you haven't configured the BrowserAct API Key, please visit the [BrowserAct Console](https://www.browseract.com/reception/integrations) to get your Key."
 

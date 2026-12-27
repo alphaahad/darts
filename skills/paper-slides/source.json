@@ -44,7 +44,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "2d0f70938566da8099cb00bf962f65490d0ba76166aeb2c91ccbfb6846a83559",
+  "content_sha256": "60bac82b916255d5d564cffec3c26892dc59ce01b456f3006c7be198affdeaf0",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
@@ -52,12 +52,17 @@
       "python"
     ],
     "filesystem": {
-      "read": "working-folder",
+      "read": [
+        "working-folder",
+        "~/.aris/repo"
+      ],
       "write": "working-folder"
     },
     "network": [],
     "credentials": [],
-    "installs_packages": [],
+    "installs_packages": [
+      "python-pptx==1.0.2"
+    ],
     "persistent_changes": false,
     "destructive_actions": [
       "replace existing slides after a timestamped backup"

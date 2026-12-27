@@ -11,6 +11,13 @@ from functools import lru_cache
 
 import lxml.etree
 
+SAFE_XML_PARSER = lxml.etree.XMLParser(
+    resolve_entities=False,
+    no_network=True,
+    load_dtd=False,
+    dtd_validation=False,
+)
+
 from helpers import names_another_root, safe_extract
 
 
@@ -18,7 +25,7 @@ from helpers import names_another_root, safe_extract
 def _load_schema(schema_path: str):
     with open(schema_path, "rb") as xsd_file:
         xsd_doc = lxml.etree.parse(
-            xsd_file, parser=lxml.etree.XMLParser(), base_url=schema_path
+            xsd_file, parser=SAFE_XML_PARSER, base_url=schema_path
         )
     return lxml.etree.XMLSchema(xsd_doc)
 
@@ -165,7 +172,7 @@ class BaseSchemaValidator:
 
         for xml_file in self.xml_files:
             try:
-                lxml.etree.parse(str(xml_file))
+                lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER)
             except lxml.etree.XMLSyntaxError as e:
                 errors.append(
                     f"  {xml_file.relative_to(self.unpacked_dir)}: "
@@ -192,7 +199,7 @@ class BaseSchemaValidator:
 
         for xml_file in self.xml_files:
             try:
-                root = lxml.etree.parse(str(xml_file)).getroot()
+                root = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot()
                 declared = set(root.nsmap.keys()) - {None}  
 
                 for attr_val in [
@@ -222,7 +229,7 @@ class BaseSchemaValidator:
 
         for xml_file in self.xml_files:
             try:
-                root = lxml.etree.parse(str(xml_file)).getroot()
+                root = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot()
                 file_ids = {}  
 
                 mc_elements = root.xpath(
@@ -336,7 +343,7 @@ class BaseSchemaValidator:
 
         for rels_file in rels_files:
             try:
-                rels_root = lxml.etree.parse(str(rels_file)).getroot()
+                rels_root = lxml.etree.parse(str(rels_file), parser=SAFE_XML_PARSER).getroot()
 
                 rels_dir = rels_file.parent
 
@@ -434,7 +441,7 @@ class BaseSchemaValidator:
                 continue
 
             try:
-                rels_root = lxml.etree.parse(str(rels_file)).getroot()
+                rels_root = lxml.etree.parse(str(rels_file), parser=SAFE_XML_PARSER).getroot()
                 rid_to_type = {}
 
                 for rel in rels_root.findall(
@@ -454,7 +461,7 @@ class BaseSchemaValidator:
                         )
                         rid_to_type[rid] = type_name
 
-                xml_root = lxml.etree.parse(str(xml_file)).getroot()
+                xml_root = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot()
 
                 r_ns = self.OFFICE_RELATIONSHIPS_NAMESPACE
                 rid_attrs_to_check = ["id", "embed", "link"]
@@ -536,7 +543,7 @@ class BaseSchemaValidator:
             return False
 
         try:
-            root = lxml.etree.parse(str(content_types_file)).getroot()
+            root = lxml.etree.parse(str(content_types_file), parser=SAFE_XML_PARSER).getroot()
             declared_parts = set()
             declared_extensions = set()
 
@@ -591,7 +598,7 @@ class BaseSchemaValidator:
                     continue
 
                 try:
-                    root_tag = lxml.etree.parse(str(xml_file)).getroot().tag
+                    root_tag = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER).getroot().tag
                     root_name = root_tag.split("}")[-1] if "}" in root_tag else root_tag
 
                     if root_name in declarable_roots and path_str not in declared_parts:
@@ -740,7 +747,7 @@ class BaseSchemaValidator:
 
     def _clean_ignorable_namespaces(self, xml_doc):
         xml_string = lxml.etree.tostring(xml_doc, encoding="unicode")
-        xml_copy = lxml.etree.fromstring(xml_string)
+        xml_copy = lxml.etree.fromstring(xml_string, parser=SAFE_XML_PARSER)
 
         for elem in xml_copy.iter():
             attrs_to_remove = []
@@ -796,7 +803,7 @@ class BaseSchemaValidator:
         try:
             schema = _load_schema(str(schema_path))
 
-            xml_doc = lxml.etree.parse(str(xml_file))
+            xml_doc = lxml.etree.parse(str(xml_file), parser=SAFE_XML_PARSER)
 
             xml_doc, _ = self._remove_template_tags_from_text_nodes(xml_doc)
             xml_doc = self._preprocess_for_mc_ignorable(xml_doc)
@@ -856,7 +863,7 @@ class BaseSchemaValidator:
         template_pattern = re.compile(r"\{\{[^}]*\}\}")
 
         xml_string = lxml.etree.tostring(xml_doc, encoding="unicode")
-        xml_copy = lxml.etree.fromstring(xml_string)
+        xml_copy = lxml.etree.fromstring(xml_string, parser=SAFE_XML_PARSER)
 
         def process_text_content(text, content_type):
             if not text:

@@ -25,7 +25,7 @@ Ask for these if not provided:
 
 ## Framework: The Fetch and the Translation
 
-1. **The call:** `curl -s "http://api.open-notify.org/iss-now.json"` → `iss_position.latitude/longitude` + timestamp. A second fetch ~30 seconds later gives direction of travel from the delta — worth doing; "heading northeast" is half the story's life. (wheretheiss.at's richer API — altitude, velocity per call — is the fallback/enrichment when reachable.)
+1. **The call:** `curl -s "https://api.wheretheiss.at/v1/satellites/25544"` → `latitude`/`longitude`, `altitude`, `velocity` + `timestamp` (HTTPS). A second fetch ~30 seconds later gives direction of travel from the delta — worth doing; "heading northeast" is half the story's life.
 2. **Translate coordinates or say why not:** the lat/lon maps to a named place (ocean names count — it's over water ~70% of the time, which is itself a fun fact to deliver); the translation is the product, the raw numbers are the receipt.
 3. **The stable facts carry the wonder:** ~420 km up · ~27,600 km/h · one orbit every ~92 minutes · 16 sunrises a day for the crew — stated from knowledge, labeled as the stable facts they are (the *position* is fetched; the *altitude class* barely changes).
 4. **Visibility honesty:** seeing it requires (a) the station over-ish your horizon, (b) your sky dark, (c) the station still sunlit — which is why passes cluster after dusk and before dawn. Overhead at 2pm = invisible; overhead at 2am = usually invisible (station's in shadow too). The rules of thumb get taught; *precise* pass predictions need orbital propagation — point to the standard spotting services by type rather than faking a timetable.
@@ -41,7 +41,7 @@ Altitude ~420 km · speed ~27,600 km/h · orbit every ~92 minutes (the crew sees
 
 [Location given: "[N] km from you — [above/below] your horizon" · the visibility read: tonight's rules of thumb + where precise pass times live]
 
-Source: open-notify.org (position fetched live; orbital constants are stable facts) · rerun: `curl -s http://api.open-notify.org/iss-now.json`
+Source: api.wheretheiss.at (position fetched live over HTTPS; orbital constants are stable facts) · rerun: `curl -s "https://api.wheretheiss.at/v1/satellites/25544"`
 
 ## Quality Checks
 

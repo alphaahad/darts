@@ -51,7 +51,7 @@ Appends a Sentry-style `#### Issues` block to a PR description, referencing both
    * Resolves: <linear-key>
    ```
 
-6. Update the PR with a heredoc to preserve newlines:
+6. Show the proposed PR description update to the user and **wait for explicit confirmation**, then update the PR with a heredoc to preserve newlines:
 
    ```bash
    gh pr edit <pr-number> --body "$(cat <<'EOF'

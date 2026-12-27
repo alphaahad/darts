@@ -40,10 +40,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "ec02176d81c3da6963feece778e383fb23b1f1bb57f1498a6b80ced16ffcbae4",
+  "content_sha256": "73e9f80523c5fabc78aa704bb7fcead349c611bd6b881d8018bd6f2b0bafc1c1",
   "risk_class": "C",
   "capabilities": {
     "executes_code": false,
@@ -51,7 +51,9 @@
       "read": "working-folder",
       "write": "none"
     },
-    "network": [],
+    "network": [
+      "openshorts.app"
+    ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,

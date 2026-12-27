@@ -17,8 +17,8 @@ CRITICAL
 - The packages:
 
 ```bash
-npm install @prisma/composer @prisma/composer-prisma-cloud
-npm install -D prisma
+npm install --save-exact @prisma/composer@0.30.0 @prisma/composer-prisma-cloud@0.30.0
+npm install --save-exact -D prisma@8.0.0-rc.23
 npx prisma skills sync
 ```
 

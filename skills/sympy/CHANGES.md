@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Pinned the optional NumPy/SciPy/Matplotlib install to the exact tested versions (`numpy==2.5.3`, `scipy==1.18.1`, `matplotlib==3.11.2`); the required `sympy==1.14.0` install was already pinned | SAFETY.md R11: no unpinned installs | Not yet |
+| 2026-12-27 | `SKILL.md` | Removed unrequested `Citing Scientific Agent Skills` section and HTTP arXiv fetch | SAFETY.md R24, R12, §8 E | not yet |

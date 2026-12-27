@@ -7,6 +7,8 @@ description: "Fit a retention curve to observed cohort data and project LTV — 
 
 # Cohort Curve Model
 
+> **Not professional financial advice (`R23`):** Projections are informational estimates based only on the supplied cohort numbers. Consult a qualified finance professional before making investment, valuation, or budgeting decisions.
+
 Retention data has a shape, and the shape is the business. This skill fits the standard consumer-retention power curve r(t) = a·t^(−b) to observed cohort data by log-log least squares — actual arithmetic run by the bundled script, not model vibes — then projects it forward and prices it.
 
 ## Required Inputs

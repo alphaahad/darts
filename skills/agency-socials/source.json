@@ -50,7 +50,10 @@
       "osascript"
     ],
     "filesystem": {
-      "read": "working-folder",
+      "read": [
+        "working-folder",
+        "~/Desktop"
+      ],
       "write": [
         "~/Desktop"
       ]

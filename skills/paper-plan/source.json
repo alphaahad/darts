@@ -52,7 +52,10 @@
       "python"
     ],
     "filesystem": {
-      "read": "working-folder",
+      "read": [
+        "working-folder",
+        "~/.aris/repo"
+      ],
       "write": "working-folder"
     },
     "network": [

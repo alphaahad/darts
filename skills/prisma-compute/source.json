@@ -39,26 +39,40 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "d5104b7a1a313243c4de6298cc1c16b4735363c96eacd9a36112517da837f0e1",
+  "content_sha256": "61736c1dce5b83fc77a06b269dbc5c4535c137e5e305a6998e4b66a257d85730",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "npx",
+      "npm"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
     "network": [
-      "api.prisma.io"
+      "api.prisma.io",
+      "switchboard.prisma.build",
+      "registry.npmjs.org",
+      "github.com"
     ],
     "credentials": [
-      "PRISMA_SERVICE_TOKEN"
+      "PRISMA_SERVICE_TOKEN",
+      "PRISMA_WORKSPACE_ID"
     ],
-    "installs_packages": [],
+    "installs_packages": [
+      "@prisma/composer@0.30.0",
+      "@prisma/composer-prisma-cloud@0.30.0",
+      "prisma@8.0.0-rc.23",
+      "@prisma/cli@8.0.0-rc.23",
+      "create-prisma@0.14.1"
+    ],
     "persistent_changes": false,
     "destructive_actions": [
       "deploy or delete Prisma apps (after user confirms)"

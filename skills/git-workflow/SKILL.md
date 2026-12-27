@@ -93,7 +93,7 @@ When a PR has conflicts:
 
 4. **If rebase is messy** (many conflicts, architectural divergence):
    - Abort: `git rebase --abort` or `git merge --abort`
-   - Extract useful code: `git show origin/branch:path/to/file > /tmp/extracted.txt`
+   - Extract useful code: `git show origin/branch:path/to/file > .extracted.tmp` (inside the working folder; remove when done)
    - Apply changes manually to main
    - Close original PR with explanation
 
@@ -107,7 +107,7 @@ In monorepos, scope tags to the package:
 # ❌ Ambiguous in monorepos
 git tag v2.1.0
 
-# ✅ Scoped to package
+# ✅ Scoped to package (confirm with the user before pushing tags)
 git tag contextbricks-v2.1.0
 git push origin contextbricks-v2.1.0
 ```

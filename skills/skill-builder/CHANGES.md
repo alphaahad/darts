@@ -9,3 +9,4 @@ The original author has not reviewed or approved these changes unless stated bel
 | Date | Files | What changed | Why | Offered upstream |
 |---|---|---|---|---|
 | 2026-12-19 | `SKILL.md` | Added a line that package installation and MCP registration are user-run setup, not agent actions. | Prevent the agent from changing its own MCP configuration or installing unpinned packages (R14/R11). | not yet |
+| 2026-12-27 | `SKILL.md`, `source.json` | Required pinned versions for user-run setup and explicit confirmation for `upload_skill`/`install_skill`; updated `source.json` | SAFETY.md R11, R14, R16, R21, §5 | not yet |

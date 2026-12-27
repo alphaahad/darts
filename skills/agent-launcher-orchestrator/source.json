@@ -35,12 +35,16 @@
   "notice_file": null,
   "basis": "licence",
   "permission": null,
-  "inspired_by": null,
+  "inspired_by": {
+    "name": "launch-your-agent",
+    "author": "Anthropic",
+    "url": "https://github.com/anthropics/skills"
+  },
   "modified": false,
   "changes_file": null,
   "labels": [],
   "content_sha256": "ec5941815b16470d26c5daca76e8117162c8f7b0e051d6ab78be26ace4eaa61d",
-  "risk_class": "C",
+  "risk_class": "B",
   "capabilities": {
     "executes_code": [
       "python"
@@ -49,17 +53,11 @@
       "read": "working-folder",
       "write": "working-folder"
     },
-    "network": [
-      "api.anthropic.com"
-    ],
-    "credentials": [
-      "ANTHROPIC_API_KEY"
-    ],
+    "network": [],
+    "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": [
-      "create, update, schedule or delete managed agents (after user confirms)"
-    ]
+    "destructive_actions": []
   },
   "review": {
     "standard_version": "1.2",

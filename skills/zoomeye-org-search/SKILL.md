@@ -48,9 +48,9 @@ zoomeye info
 
 **如果 `zoomeye` 未安装：**
 
-提示用户安装：
+提示用户安装（固定版本，需用户确认后执行）：
 ```bash
-pip3 install zoomeye
+pip3 install zoomeye==3.0.0
 ```
 
 安装完成后继续下一步。
@@ -59,22 +59,19 @@ pip3 install zoomeye
 
 按以下步骤引导用户：
 
-1. 告知用户需要 ZoomEye 的 API-KEY：
-   > 使用 ZoomEye 搜索需要 API-KEY，请按以下步骤操作：
+1. 告知用户需要 ZoomEye 的 API-KEY（**不要**让用户把 API-KEY 发送到对话中，也不要在命令行参数里内联明文密钥）：
+   > 使用 ZoomEye 搜索需要 API-KEY，请在你自己的终端中完成初始化：
    > 1. 打开 https://www.zoomeye.org/profile 登录你的 ZoomEye 账号
    > 2. 在个人中心找到你的 API-KEY（不设过期时间，可随时重置）
-   > 3. 把 API-KEY 发给我，我帮你执行初始化
+   > 3. 在本地终端自行运行 `zoomeye init`（交互输入或通过环境变量配置，切勿粘贴到对话里）
 
-2. 用户提供 KEY 后，执行：
-   ```bash
-   zoomeye init -apikey "<用户提供的APIKEY>"
-   ```
-
-3. 验证配置是否生效：
+2. 用户完成初始化后，验证配置是否生效：
    ```bash
    zoomeye info
    ```
    确认返回的用户信息正确后，再开始搜索。
+
+> **合规提示与确认：** 仅限授权资产盘点与防御性安全研究使用。运行大批量导出（`-save` / 大 `-pagesize` 会消耗积分）或 `zoomeye clear -setting`（删除已存凭据）前，必须先获得用户明确确认。
 
 **如果 `zoomeye info` 正常返回用户信息：**
 
@@ -108,7 +105,7 @@ zoomeye clear -setting                  # 清除存储的 API Key 和 token
 
 | 错误信息 | 原因 | 处理 |
 |---------|------|------|
-| `login required, missing Authorization header` | 未配置 token | 执行 `zoomeye init -apikey "<APIKEY>"` |
+| `login required, missing Authorization header` | 未配置 token | 提示用户在本地终端自行运行 `zoomeye init`（不要在对话或 CLI 参数中传明文 KEY） |
 | `rate limit exceeded` / 返回空数据 | 配额耗尽或频率限制 | 等待后重试，或检查账户积分 → `zoomeye info` |
 | 命令执行超时 | 网络问题或 ZoomEye API 响应慢 | 重试一次，仍有问题提示用户检查网络 |
 
@@ -460,7 +457,8 @@ zoomeye search 'ip="8.8.8.8"' -pagesize 10
 ```python
 from zoomeye.sdk import ZoomEye
 
-zm = ZoomEye(api_key="你的APIKEY")
+import os
+zm = ZoomEye(api_key=os.environ["ZOOMEYE_API_KEY"])
 
 # 查询账户信息
 zm.userinfo()

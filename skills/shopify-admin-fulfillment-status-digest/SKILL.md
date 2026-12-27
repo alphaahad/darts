@@ -11,6 +11,8 @@ status: stable
 compatibility: Claude Code, Cursor, Codex, Gemini CLI
 ---
 
+> Modified by Darts, 2026-12-27: removed unused `customer { id firstName lastName }` fields from the GraphQL query to minimise personal data fetched. Original: https://github.com/40rty-ai/shopify-admin-skills/blob/3862ed1e7b026c3a9d018bbfc34cac361f077782/skills/fulfillment-ops/shopify-admin-fulfillment-status-digest/SKILL.md
+
 ## Purpose
 Produces a daily ops triage digest of all unfulfilled and partially-fulfilled orders, segmented by how long they've been waiting. Flags orders with active holds. Replaces the manual process of scrolling through the Shopify admin Orders page to find aging orders and exceptions — this skill fetches every open order, computes its age, buckets it into configurable time segments, and surfaces any orders currently on a fulfillment hold, giving the ops team a complete exception queue in a single read-only operation.
 
@@ -54,11 +56,6 @@ query FulfillmentStatusDigest($first: Int!, $after: String, $query: String) {
         displayFinancialStatus
         totalPriceSet {
           shopMoney { amount currencyCode }
-        }
-        customer {
-          id
-          firstName
-          lastName
         }
         fulfillmentOrders(first: 5) {
           edges {

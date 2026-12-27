@@ -43,10 +43,13 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "f12662dffcd2f7b929c4fa85bd09f6ccfd89850099e75af57462c3ff75712b9e",
+  "content_sha256": "bad0713e22e12e5b1b8bc194d46926d8c99a371de382dbd7310b94242ea94cec",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "git",
+      "gh"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
@@ -58,7 +61,7 @@
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": [
-      "git push and gh pr create (after user confirms)"
+      "git push, tag push, gh pr create, merge/rebase, branch cleanup (after user confirms)"
     ]
   },
   "review": {

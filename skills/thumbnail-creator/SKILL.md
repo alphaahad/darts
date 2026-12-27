@@ -36,7 +36,7 @@ Set it for the current session only - never write the key into your shell profil
 Verify it is set:
 
 ```bash
-echo $GEMINI_API_KEY
+[ -n "$GEMINI_API_KEY" ] && echo "GEMINI_API_KEY is set" || echo "GEMINI_API_KEY is not set"
 ```
 
 ### 2. generate_image.py Script
@@ -240,7 +240,7 @@ Before calling the API, verify:
 
 ```bash
 # Check API key is set
-echo $GEMINI_API_KEY
+[ -n "$GEMINI_API_KEY" ] && echo "GEMINI_API_KEY is set" || echo "GEMINI_API_KEY is not set"
 
 # Check script exists
 ls -la ./generate_image.py

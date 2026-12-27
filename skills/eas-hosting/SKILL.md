@@ -246,8 +246,8 @@ Everything lands on EAS Hosting (Cloudflare Workers).
 ### Environment Variables for Production
 
 ```bash
-# Create a secret
-npx --no eas-cli env:create --name OPENAI_API_KEY --value sk-xxx --environment production
+# Create a secret interactively (do NOT pass secrets inline with --value)
+npx --no eas-cli env:create --name OPENAI_API_KEY --environment production
 
 # Or use the Expo dashboard
 ```

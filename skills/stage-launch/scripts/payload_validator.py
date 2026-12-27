@@ -114,12 +114,12 @@ def validate(directory: Path):
         except OSError:
             continue
         for pat in KEY_PATTERNS:
-            if pat.search(text):
-                # x-api-key: sk- in launch.sh header line with a literal key is a leak;
-                # the templated $ANTHROPIC_API_KEY reference is fine.
-                if "$ANTHROPIC_API_KEY" in text and pat.pattern.startswith("x-api-key"):
-                    continue
-                leaked.append(t.name)
+            for line in text.splitlines():
+                if pat.search(line):
+                    # Allow only the exact templated $ANTHROPIC_API_KEY header line.
+                    if pat.pattern.startswith("x-api-key") and "$ANTHROPIC_API_KEY" in line:
+                        continue
+                    leaked.append(t.name)
     if leaked:
         _fail(checks, "key_leak", f"possible embedded API key in: {', '.join(sorted(set(leaked)))}")
     else:

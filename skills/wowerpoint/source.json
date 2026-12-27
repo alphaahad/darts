@@ -36,10 +36,10 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "ed937a3c645fed2fa226293bdad510957293a2be61e6c6f4ec06c2730e8e9108",
+  "content_sha256": "7ab34798f09a061c37af592641f6de149b322ac3e03f52f96d2032cb85c2d932",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
@@ -53,7 +53,10 @@
       "notebooklm.google.com"
     ],
     "credentials": [],
-    "installs_packages": [],
+    "installs_packages": [
+      "playwright==1.51.0",
+      "notebooklm-py==0.3.2"
+    ],
     "persistent_changes": false,
     "destructive_actions": []
   },

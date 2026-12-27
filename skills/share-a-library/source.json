@@ -39,24 +39,33 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "66f3d7c0b0a64e526593b665e1783973ce7840388227bbb7b1a0fe62cf48ebb8",
+  "content_sha256": "5be5468ce2df9d344c8964f7a992872b6d87950efaff6692b0e4bc9296a627f0",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "git",
+      "gh",
+      "npx"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
     "network": [
-      "github.com"
+      "github.com",
+      "registry.npmjs.org"
     ],
     "credentials": [],
-    "installs_packages": [],
+    "installs_packages": [
+      "ai-agent-skills@4.3.2"
+    ],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "creates a public GitHub repository and pushes local files (only after explicit user confirmation)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

@@ -7,6 +7,8 @@ version: 4.1.0
 
 # Share A Library
 
+> Modified by Darts, 2026-12-27: pinned every `npx ai-agent-skills` call to `@4.3.2` and required explicit user confirmation before creating a public GitHub repo or pushing files. Original: https://github.com/moizibnyousaf/ai-agent-skills/blob/6d95c788aa22ce39a4807b9a4c31c758a2036dc6/skills/share-a-library/SKILL.md
+
 ## Goal
 
 Turn a finished local library into a real shared artifact with a repo URL and an install command another agent can use.
@@ -15,17 +17,17 @@ Turn a finished local library into a real shared artifact with a repo URL and an
 
 - You are already inside a managed library workspace.
 - The library has been sanity-checked.
-- `npx ai-agent-skills build-docs` has already run, or you run it now before publishing.
+- `npx ai-agent-skills@4.3.2 build-docs` has already run, or you run it now before publishing.
 
 ## Workflow
 
 1. Regenerate docs if needed.
 
 ```bash
-npx ai-agent-skills build-docs
+npx ai-agent-skills@4.3.2 build-docs
 ```
 
-2. Publish the workspace to GitHub.
+2. Confirm with the user before publishing. Show the proposed repository name (`<owner>/<repo>`), visibility (`--public`), and the list of files that will be staged (do not blindly commit `.env` or secret files), and wait for explicit approval. Once confirmed:
 
 ```bash
 git init
@@ -39,18 +41,18 @@ gh repo create <owner>/<repo> --public --source=. --remote=origin --push
 If the library has a `starter-pack` collection:
 
 ```bash
-npx ai-agent-skills install <owner>/<repo> --collection starter-pack -p
+npx ai-agent-skills@4.3.2 install <owner>/<repo> --collection starter-pack -p
 ```
 
 Otherwise:
 
 ```bash
-npx ai-agent-skills install <owner>/<repo> -p
+npx ai-agent-skills@4.3.2 install <owner>/<repo> -p
 ```
 
 ## Guardrails
 
-- Do not stop at `git init`. A shared library is not shared until the repo exists and the install command is ready.
+- Always get explicit user confirmation before running `gh repo create --public` or `git push`.
 - If the repo already exists, connect the existing remote and push instead of creating a duplicate.
 - Prefer the collection install command when a curated starter pack exists.
 - Return the actual repo coordinates you used, not placeholders.

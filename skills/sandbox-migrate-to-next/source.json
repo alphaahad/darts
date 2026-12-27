@@ -44,16 +44,20 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "d83912fff33445da2b6919fa020779b400db149f747e59a198fff8e4c73a44b1",
+  "content_sha256": "62ebe5a6bdb9fdef2876725b4b17515a5bbaad13151257f22c11e84a990bdebe",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
     "network": [
-      "api.cloudflare.com"
+      "api.cloudflare.com",
+      "registry.npmjs.org",
+      "developers.cloudflare.com"
     ],
     "credentials": [],
     "installs_packages": [],

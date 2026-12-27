@@ -13,7 +13,7 @@ metadata:
     tags: [arabic, saudi-pay]
 ---
 
-*Modified by Darts, 2026-12-21: added a confirmation rule before any request that creates a payment, charge or checkout, limited requests to test keys, and moved the PayTabs Profile ID from an environment variable to a placeholder in the request. Original: https://github.com/moshe-ship/hurmoz/tree/e053ba8a324984b326710769151d4ae155e40041/saudi-pay*
+*Modified by Darts, 2026-12-27: noted `curl` snippets below are reference examples — prefer `curl --config -` (stdin) instead of inline secret headers on CLI argv when running requests (earlier 2026-12-21: confirmation rule before payment/charge/checkout, test keys only, PayTabs Profile ID placeholder). Original: https://github.com/moshe-ship/hurmoz/tree/e053ba8a324984b326710769151d4ae155e40041/saudi-pay*
 
 
 # بوابات الدفع السعودية

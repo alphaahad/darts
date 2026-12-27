@@ -131,7 +131,7 @@ Install dependencies per the env contract (ordered phases — pins first, one
 `pip install` per phase, as in the upstream ARIS compute-env contract, not included in this skill):
 ```bash
 ssh -p <PORT> root@<HOST> "pip install -q torch==<pinned>"       # phase 1: pins
-ssh -p <PORT> root@<HOST> "pip install -q <remaining packages>"  # phase 2+
+ssh -p <PORT> root@<HOST> "pip install -q <package==pinned_version>"  # phase 2+ (always pin exact versions)
 ```
 Legacy fallback — `requirements.txt` only, no env spec: install as one phase,
 and treat any version fight as the signal to convert to ordered phases:
@@ -329,7 +329,7 @@ Users should add their server info to their project's `CLAUDE.md`:
 - Conda env: `ml` (Python 3.10 + PyTorch)
 ```
 
-> **Vast.ai setup**: Run `pip install vastai==<pinned version> && vastai set api-key YOUR_KEY` (pin an exact version). Upload your SSH public key at https://cloud.vast.ai/manage-keys/. Set `gpu: vast` in your `CLAUDE.md` — `/run-experiment` will rent an instance after you choose and confirm it, run the experiment, and offer to destroy it when done.
+> **Vast.ai setup**: Run `pip install vastai==<pinned version>` (pin an exact version), then configure your API key interactively or in your own terminal outside agent chat (never pass your raw key inline as a CLI argument). Upload your SSH public key at https://cloud.vast.ai/manage-keys/. Set `gpu: vast` in your `CLAUDE.md` — `/run-experiment` will rent an instance after you choose and confirm it, run the experiment, and offer to destroy it when done.
 
 > **Modal setup**: Run `pip install modal==<pinned version> && modal setup` (pin an exact version). Bind a payment method at https://modal.com/settings (NEVER through CLI) to unlock the full $30/month free tier (without card: $5/month only). Set a workspace spending limit to prevent accidental charges. Set `gpu: modal` in your `CLAUDE.md` — ideal for users without a local GPU who need to debug code or run small-scale tests.
 

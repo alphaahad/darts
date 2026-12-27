@@ -51,7 +51,9 @@
   "content_sha256": "ad07d37d160beff1ca0cac5b91368e2d8f02998e328fe1680c05a58062886e46",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"

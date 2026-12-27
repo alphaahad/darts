@@ -10,3 +10,4 @@ The original author has not reviewed or approved these changes unless stated bel
 |---|---|---|---|---|
 | 2026-12-21 | `SKILL.md` | Cleanup (`modal app stop`, `modal volume rm`) now requires the user's explicit confirmation. | SAFETY.md R16: destructive actions need explicit confirmation. | Not yet |
 | 2026-12-21 | `SKILL.md` | `pip install modal` now asks for an exact pinned version; the `../shared-references/compute-env-contract.md` reference replaced with plain text. | SAFETY.md R11 (pinned installs) and R9 (no references to files outside the skill). | Not yet |
+| 2026-12-27 | `SKILL.md`, `source.json` | Removed inline `modal secret create ... KEY=VALUE` examples; updated `executes_code` and `~/.modal.toml` write path | SAFETY.md §5, §8 F | not yet |

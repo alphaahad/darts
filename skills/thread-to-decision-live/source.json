@@ -42,7 +42,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "ff7fd63d52f49ba9999832c062345e9da116e53fdb068a1a77dd4feed333653c",
+  "content_sha256": "4f7676585a8c3c1cfc71d2e8479b207f8142caec773c9be30dec782bc903ad6f",
   "risk_class": "C",
   "capabilities": {
     "executes_code": false,
@@ -57,7 +57,9 @@
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "create Notion decision-log entry (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

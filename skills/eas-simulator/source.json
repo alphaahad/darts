@@ -43,10 +43,15 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "e39d1d1a395a4317e309b7b0bccc8b99c2e9320fa1cbfd8902aeccc2089baded",
+  "content_sha256": "c694b0681a835ae007e82e65446979b8f76dc25e87e7379c6d69334a530f4a4f",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "npx",
+      "node",
+      "curl"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
@@ -56,7 +61,8 @@
       "expo.dev"
     ],
     "credentials": [
-      "ARGENT_AUTH_TOKEN"
+      "ARGENT_AUTH_TOKEN",
+      "EXPO_TOKEN"
     ],
     "installs_packages": [],
     "persistent_changes": false,

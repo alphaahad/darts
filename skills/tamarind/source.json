@@ -44,7 +44,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "13dd77ed8c9c93571d4cea99019e2512a23e1b1b94c1d0f8d9e026f7ea99e246",
+  "content_sha256": "9cdbfbebf5333d34a759c7c97e5bfed815885c87abc60a5008260101864f0d60",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
@@ -64,7 +64,10 @@
     ],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "submit billable jobs, batches, or pipelines (after user confirms)",
+      "stop or delete jobs/files (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

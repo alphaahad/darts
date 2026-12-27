@@ -40,22 +40,29 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "b634caea00dce421ced9b2741e9ca324e0f2246f05dcf63bde1ba17e29fc0a38",
+  "content_sha256": "86b9f18004b06810aaaaf40c78e1439f3a8bf4e7a884797e191354c28f58b4ca",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "supabase",
+      "psql",
+      "curl"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"
     },
     "network": [
       "api.supabase.com",
-      "mcp.supabase.com"
+      "mcp.supabase.com",
+      "supabase.com",
+      "github.com"
     ],
     "credentials": [
       "SUPABASE_ACCESS_TOKEN"
@@ -63,7 +70,9 @@
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": [
-      "apply schema changes or manage projects via Supabase CLI or MCP (after user confirms)"
+      "apply schema changes or manage projects via Supabase CLI or MCP (after user confirms)",
+      "execute SQL / db query mutations (after user confirms)",
+      "create/modify .mcp.json (after user confirms)"
     ]
   },
   "review": {

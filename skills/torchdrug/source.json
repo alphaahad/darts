@@ -45,7 +45,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "3b7faa30c69cd6ec2da475acd3cb5a9c2ffcee3492defba63bd633f81be5d095",
+  "content_sha256": "a0ee211b271c1dc1339378d2a2fde132eb25dcb04f4ee6954a1b8201213630f4",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
@@ -56,12 +56,9 @@
       "write": "working-folder"
     },
     "network": [
-      "arxiv.org",
       "data.pyg.org",
       "deepchemdata.s3-us-west-1.amazonaws.com",
       "dl.fbaipublicfiles.com",
-      "doi.org",
-      "export.arxiv.org",
       "github.com",
       "pypi.org",
       "torchdrug.ai"

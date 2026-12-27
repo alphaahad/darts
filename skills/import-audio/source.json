@@ -47,7 +47,11 @@
       "bash"
     ],
     "filesystem": {
-      "read": "working-folder",
+      "read": [
+        "working-folder",
+        "~/Downloads",
+        "~/.bitwize-music/config.yaml"
+      ],
       "write": [
         "{audio_root}/artists/{artist}/albums/{genre}/{album}/"
       ]
@@ -59,7 +63,7 @@
     "installs_packages": [],
     "persistent_changes": false,
     "destructive_actions": [
-      "overwrite an existing file at the destination (asks first)"
+      "move source audio files, delete original Studio downloads after comparison, and spend Suno credits (after user confirms)"
     ]
   },
   "review": {

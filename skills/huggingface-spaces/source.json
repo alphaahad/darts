@@ -44,7 +44,7 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "4ef2a2da60534e162abc4204f482a624500af0f44de90293f7ac4d7ec3cc9a09",
+  "content_sha256": "cf75d05ea096fc4a5cf1596e3953cdbde23bd350ec231427e313a570cfbe21d9",
   "risk_class": "C",
   "capabilities": {
     "executes_code": false,
@@ -58,7 +58,9 @@
     "credentials": [
       "HF_TOKEN"
     ],
-    "installs_packages": [],
+    "installs_packages": [
+      "huggingface_hub==2.7.0"
+    ],
     "persistent_changes": false,
     "destructive_actions": [
       "create or update Spaces and their secrets (after user confirms)"

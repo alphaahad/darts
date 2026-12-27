@@ -18,10 +18,7 @@ If `readwise` is not installed:
 npm install -g @readwise/cli@0.5.11
 ```
 
-If not authenticated, ask the user for their Readwise access token (they can get one at https://readwise.io/access_token), then run:
-```bash
-readwise login-with-token <token>
-```
+If not authenticated, do **not** ask the user to paste their Readwise access token into chat or pass it inline on the command line. Instead, tell them to obtain one at https://readwise.io/access_token and run `readwise login-with-token` interactively in their own terminal (outside the agent session).
 
 ## Discovering Commands
 

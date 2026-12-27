@@ -41,7 +41,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "7c72aa7630927991e02eaed8222baee4dcaa45e8bec5b5d5c891d9ca9c2f311d",
+  "content_sha256": "2badd087182079276087348c2704c28aecc47258f789e65778816799ec6a8c39",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
@@ -55,7 +55,10 @@
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "upload_skill to platform API (after user confirms)",
+      "install_skill into agent directories (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

@@ -6,13 +6,17 @@ author: Mousa Abu Mazin
 license: MIT
 platforms: [linux, macos]
 prerequisites:
-  commands: []
+  commands: [curl]
   env_vars: []
 metadata:
   hermes:
     tags: [islamic, finance, zakat, halal, arabic]
 ---
 # المالية الإسلامية
+
+> Modified by Darts, 2026-12-27: declared `curl` in frontmatter prerequisites and added a general non-advice note (not financial or tax advice). Original: https://github.com/moshe-ship/hurmoz/blob/e053ba8a324984b326710769151d4ae155e40041/islamic-finance/SKILL.md
+
+> **ملاحظة:** هذه المخرجات للتوعية العامة فقط وليست نصيحة مالية أو ضريبية أو فتوى شرعية؛ يُرجى استشارة مستشار مالي أو شرعي مرخص.
 
 ## حاسبة الزكاة
 

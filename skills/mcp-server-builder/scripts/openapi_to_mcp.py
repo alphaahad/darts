@@ -170,10 +170,12 @@ def python_scaffold(server_name: str, tools: List[Dict[str, Any]]) -> str:
     handlers = []
     for tool in tools:
         fname = sanitize_tool_name(tool["name"])
+        desc_lit = json.dumps(tool["description"], ensure_ascii=False)
+        name_lit = json.dumps(tool["name"], ensure_ascii=False)
         handlers.append(
             f"@mcp.tool()\ndef {fname}(input: dict) -> dict:\n"
-            f"    \"\"\"{tool['description']}\"\"\"\n"
-            f"    return {{\"tool\": \"{tool['name']}\", \"status\": \"todo\", \"input\": input}}\n"
+            f"    {desc_lit}\n"
+            f"    return {{\"tool\": {name_lit}, \"status\": \"todo\", \"input\": input}}\n"
         )
 
     return "\n".join(
@@ -198,12 +200,15 @@ def typescript_scaffold(server_name: str, tools: List[Dict[str, Any]]) -> str:
     registrations = []
     for tool in tools:
         const_name = sanitize_tool_name(tool["name"])
+        tname_js = json.dumps(tool["name"], ensure_ascii=False)
+        tdesc_js = json.dumps(tool["description"], ensure_ascii=False)
+        cname_js = json.dumps(const_name, ensure_ascii=False)
         registrations.append(
             "server.tool(\n"
-            f"  '{tool['name']}',\n"
-            f"  '{tool['description']}',\n"
+            f"  {tname_js},\n"
+            f"  {tdesc_js},\n"
             "  async (input) => ({\n"
-            f"    content: [{{ type: 'text', text: JSON.stringify({{ tool: '{const_name}', status: 'todo', input }}) }}],\n"
+            f"    content: [{{ type: 'text', text: JSON.stringify({{ tool: {cname_js}, status: 'todo', input }}) }}],\n"
             "  })\n"
             ");"
         )
@@ -213,7 +218,7 @@ def typescript_scaffold(server_name: str, tools: List[Dict[str, Any]]) -> str:
             "// Generated MCP server scaffold",
             "import { FastMCP } from 'fastmcp';",
             "",
-            f"const server = new FastMCP({{ name: '{server_name}' }});",
+            f"const server = new FastMCP({{ name: {json.dumps(server_name, ensure_ascii=False)} }});",
             "",
             *registrations,
             "",

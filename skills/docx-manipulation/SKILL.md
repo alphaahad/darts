@@ -374,9 +374,7 @@ doc.save('sales_report.docx')
 
 ## Installation
 
-```bash
-pip install python-docx
-```
+Requires `python-docx` to be pre-installed by the user (pin a verified version in your project environment rather than running an unpinned install).
 
 ## Resources
 

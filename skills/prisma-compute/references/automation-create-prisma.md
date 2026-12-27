@@ -15,7 +15,7 @@ Verified with `create-prisma` 0.14.1.
 ## Commands
 
 ```bash
-npx create-prisma@latest --help
+npx create-prisma@0.14.1 --help
 ```
 
 | Flag | Meaning |
@@ -44,7 +44,7 @@ When to deploy:
 For an unattended scaffold with no deploy, pass both:
 
 ```bash
-npx create-prisma@latest my-api --template hono --provider postgres --yes --json --no-deploy
+npx create-prisma@0.14.1 my-api --template hono --provider postgres --yes --json --no-deploy
 ```
 
 ## What It Generates
@@ -68,7 +68,7 @@ With deploy enabled, `create-prisma` runs `prisma auth whoami`, selects the work
 ## Bad
 
 ```bash
-npx create-prisma@latest my-api --template hono --yes --json
+npx create-prisma@0.14.1 my-api --template hono --yes --json
 ```
 
 This deploys to production without anyone deciding to.
@@ -76,7 +76,7 @@ This deploys to production without anyone deciding to.
 ## Good
 
 ```bash
-npx create-prisma@latest my-api --template hono --provider postgres --yes --json --no-deploy
+npx create-prisma@0.14.1 my-api --template hono --provider postgres --yes --json --no-deploy
 cd my-api
 npm run dev:composer
 ```

@@ -41,7 +41,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "1231aadf9fb5cdb062aff4f35a0af0c078719924360e60fb1a4ad611b6debf52",
+  "content_sha256": "112c6f40ac6666b989b13aa8c708c4bfac21d67d7748f371006e03c299ad6531",
   "risk_class": "C",
   "capabilities": {
     "executes_code": false,
@@ -51,12 +51,15 @@
     },
     "network": [
       "www.googleapis.com",
-      "pubsub.googleapis.com"
+      "pubsub.googleapis.com",
+      "workspaceevents.googleapis.com"
     ],
     "credentials": [],
     "installs_packages": [],
     "persistent_changes": false,
-    "destructive_actions": []
+    "destructive_actions": [
+      "create or delete GCP Pub/Sub topics/subscriptions via --cleanup (after user confirms)"
+    ]
   },
   "review": {
     "standard_version": "1.2",

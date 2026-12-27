@@ -1,5 +1,6 @@
-// Reconcile skeleton — passes reconcile_lint.py.
-// Replace <PLACEHOLDER> markers; rename receiver + types to match your CR.
+// Reconcile skeleton — template only; replace <PLACEHOLDER> markers and add imports.
+// Modified by Darts, 2026-12-27: noted missing imports and fixed r.Update(ctx, rec) -> r.Status().Update / cr reference.
+// Original: https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/kubernetes-operator/skills/kubernetes-operator/assets/reconcile_skeleton.go
 package controllers
 
 import (
@@ -7,9 +8,11 @@ import (
 	"errors"
 	"time"
 
+	appsv1 "k8s.io/api/apps/v1"
 	apierrors "k8s.io/apimachinery/pkg/api/errors"
 	"k8s.io/apimachinery/pkg/api/meta"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
+	"k8s.io/apimachinery/pkg/runtime"
 	ctrl "sigs.k8s.io/controller-runtime"
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/controller/controllerutil"

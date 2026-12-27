@@ -46,7 +46,12 @@
   "content_sha256": "1f094a84f1590794f4cba9c0ea5b973e00824244f0a0b2eac53bee91ed55d886",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "npx",
+      "node",
+      "npm",
+      "gh"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"

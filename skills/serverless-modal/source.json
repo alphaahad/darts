@@ -43,13 +43,19 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "4a6a63012225195c1a83ec40948d662302cc3cc96c15e3cb852bcd022248ae86",
+  "content_sha256": "8b3ae6783372a5b3962ad35321af7ace88630babc14e9c0e8201bba333578dde",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "bash",
+      "python"
+    ],
     "filesystem": {
       "read": "working-folder",
-      "write": "working-folder"
+      "write": [
+        "working-folder",
+        "~/.modal.toml"
+      ]
     },
     "network": [
       "modal.com",

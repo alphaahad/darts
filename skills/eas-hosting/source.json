@@ -44,10 +44,13 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "ea5e4cb2a2ebbc9037ffa3e04fb920a18de1d43ae829cabc589f6e374c372a60",
+  "content_sha256": "f78fc9108f2279fb846b0fbd3f82d0925f254847e02bf9c8a2daf99dca08d57e",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "npx",
+      "curl"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"

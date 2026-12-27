@@ -20,7 +20,7 @@ cp -r engineering/skills/mcp-oauth-triage ~/.claude/skills/
 ```
 
 Works with Claude Code, Codex CLI, Gemini CLI, and any agent that reads `SKILL.md` under the
-agentskills.io standard. Python 3.8 or newer, standard library only, no network access.
+agentskills.io standard. Python 3.8 or newer, standard library only; the classifier itself performs no network access (optional `curl` recipes contact your MCP surface).
 
 ## Usage
 

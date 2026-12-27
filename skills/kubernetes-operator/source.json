@@ -36,14 +36,15 @@
   "basis": "licence",
   "permission": null,
   "inspired_by": null,
-  "modified": false,
-  "changes_file": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "9d9ffe10c5c1b6367e09009c5a0ea4a60902b4c6c3aac16360dab93ae66a5b78",
+  "content_sha256": "3331155ad37e117ceaf6134c0fa23ff2d1f546f1e96614835619f6e049406570",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
-      "python"
+      "python",
+      "go"
     ],
     "filesystem": {
       "read": "working-folder",

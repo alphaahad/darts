@@ -45,7 +45,9 @@
   "content_sha256": "cd835a9f872b2e2018ae189f751b4d43771878189a6af3a68941da3c99c0f0ac",
   "risk_class": "C",
   "capabilities": {
-    "executes_code": false,
+    "executes_code": [
+      "rig"
+    ],
     "filesystem": {
       "read": "working-folder",
       "write": "working-folder"

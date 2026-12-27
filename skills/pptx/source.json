@@ -46,7 +46,7 @@
   "labels": [
     "verified-creator"
   ],
-  "content_sha256": "a9cf5d0aaea4bb330ee46a0947ea0b654bc0c06913ceb719b732fa8e048d4551",
+  "content_sha256": "152aea149a5f8c86d9fe24a2ba4ca2401d5dcfab5b63ce426ceb66458edd8265",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
@@ -67,7 +67,11 @@
       "react-icons@5.4.0",
       "react@18.3.1",
       "react-dom@18.3.1",
-      "sharp@0.33.5"
+      "sharp@0.33.5",
+      "python-pptx==1.0.2",
+      "Pillow==11.3.0",
+      "defusedxml==0.7.1",
+      "lxml==5.3.0"
     ],
     "persistent_changes": false,
     "destructive_actions": [

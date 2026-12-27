@@ -43,7 +43,7 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "7594ebc42359a3507b465b3b53cd6c85f69efbd4b26b9a660a8d62128e865ac9",
+  "content_sha256": "d41c5bb94e94a6f113205de98d946a06c49629e7fd56d1db35c749fd54232fe3",
   "risk_class": "C",
   "capabilities": {
     "executes_code": [
@@ -57,7 +57,9 @@
       "substack.com"
     ],
     "credentials": [],
-    "installs_packages": [],
+    "installs_packages": [
+      "openpyxl==3.1.5"
+    ],
     "persistent_changes": false,
     "destructive_actions": []
   },

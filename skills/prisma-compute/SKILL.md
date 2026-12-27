@@ -43,7 +43,7 @@ The Compute CLI from before Composer is gone. Its commands fail with `CLI.UNKNOW
 | `database ...` | `postgres ...` |
 | `project env remove` | `project env delete` |
 | `auth logout --workspace <id>` | `auth workspace logout <id>` |
-| `agent install`, `agent update`, `agent status` | `npx skills add prisma/skills --skill prisma-compute`; `npx prisma skills sync` for package skills |
+| `agent install`, `agent update`, `agent status` | `npx prisma skills sync` for package skills (or install `prisma-compute` directly from this skill library — do not run unpinned `npx skills add`) |
 | `PRISMA_PROJECT_ID`, `PRISMA_APP_ID`, `PRISMA_SERVICE_ID` | `--project <id-or-name>`, the service as a positional argument, and `.prisma/local.json` from `project link` |
 | `/v1/apps` REST endpoints | `/v1/services` (the `/v1/apps` paths are deprecated) |
 
@@ -75,7 +75,7 @@ A repository with `prisma.compute.ts` or a `compute:deploy` script was set up fo
 
 ### 1. CLI surface (CRITICAL)
 
-- `cli-prisma-8-binary` - Platform and deploy commands exist only in the Prisma 8 CLI. In a Prisma 6 or 7 project, `npx prisma` runs that version's ORM CLI, which has no `auth`, `project`, `service`, or `deploy`; Prisma 7's `dev` starts a local database instead. Check `npx prisma --version`; outside a Prisma 8 project use `npx @prisma/cli@latest <command>`.
+- `cli-prisma-8-binary` - Platform and deploy commands exist only in the Prisma 8 CLI. In a Prisma 6 or 7 project, `npx prisma` runs that version's ORM CLI, which has no `auth`, `project`, `service`, or `deploy`; Prisma 7's `dev` starts a local database instead. Check `npx prisma --version`; outside a Prisma 8 project use `npx @prisma/cli@8.0.0-rc.23 <command>`.
 - `cli-help-first` - Command groups are `auth`, `project` (with `project env`), `postgres`, `bucket`, `branch`, `git`, and `service` (with `service version` and `service domain`), plus `deploy`, `dev`, `init`, `skills`, and `feedback`. Read `--help` before using a flag.
 - `cli-json` - Pass `--json`, and `--no-interactive` in scripts. Branch on `error.code` (`NAMESPACE.SUBCODE`) and follow `nextActions`; do not parse messages.
 - `cli-explicit-targets` - Name the service as the first argument, the project with `--project` (or link the directory), and a preview with `--branch`. Without `--branch` a command targets the production branch; the CLI does not read the current Git branch.
@@ -133,8 +133,8 @@ A repository with `prisma.compute.ts` or a `compute:deploy` script was set up fo
 1. Inspect `package.json` (is `prisma` 8.x a dev dependency, are `@prisma/composer` and `@prisma/composer-prisma-cloud` installed?), `module.ts`, `prisma.config.ts`, the build script, and leftovers from the removed flow (`prisma.compute.ts`, `compute:deploy`).
 2. Install what is missing and sync the package skills. In an existing project, pin the Composer packages with `--save-exact` to the version that matches the installed `prisma` and `@prisma/orm-postgres` (see [`deploy-existing-app.md`](references/deploy-existing-app.md)); unpinned installs take the latest release, which may not work with them:
    ```bash
-   npm install @prisma/composer @prisma/composer-prisma-cloud
-   npm install -D prisma
+   npm install --save-exact @prisma/composer@0.30.0 @prisma/composer-prisma-cloud@0.30.0
+   npm install --save-exact -D prisma@8.0.0-rc.23
    npx prisma skills sync
    ```
 3. Declare or port the app: [`app-composer-setup.md`](references/app-composer-setup.md) and [`app-framework-builds.md`](references/app-framework-builds.md).
