@@ -248,16 +248,38 @@ entries short; link to the detailed record instead of copying it.
   `/for/teachers/`, `/for/nonprofits/` and `/for/small-business/`, each
   linking its kit, policy packs and verification instructions.
 
+## 2026-12-27 - Class B/C second reviews completed (197/197) & 147 approved
+
+- **Independent second-pass safety reviews completed (`670d95c8`)**: finished
+  the remaining 147/197 Class B/C second reviews (`reviews/<id>/2026-12-27-second-review.md`).
+  Rejected and removed 7 unfixable skills (`mpp-stripe-client`, `deepseek-usage`,
+  `wjs-voicedrop-reading-aloud`, `nextjs-on-cloudflare`, `cloud-uploader`,
+  `slack-notifications-setup`, `rag-eval`), bringing total rejection records to 26.
+- **Security & policy fixes applied (`670d95c8`)**: hardened `docx`/`pptx` OOXML
+  XML parsers (`SAFE_XML_PARSER`) and `pptx/scripts/add_slide.py` filename
+  validation (`SECURITY.md`-safe notices in `CHANGES.md`), fixed `R23`/`R24`/
+  `R11`/`R13`/`R16`/`R21`/`R9`, HTTPS-only, and SSRF guards across Wave 1 and
+  Chunks 6–10.
+- **Maintainer sign-off (`6c964470`)**: approved 147 ready Class B/C skills
+  (`2,569 -> 2,716` approved), regenerated `.claude-plugin/marketplace.json`,
+  and signed all 2,716 approved skills in `signatures/registry.json`.
+  41 `mohitagw15856/pm-claude-skills` B/C skills remain in `awaiting-sign-off`
+  under the `1,282` grandfathering cap (`scripts/source_concentration.py --check`),
+  alongside 2 `R10` >1,500-line scripts queued for splitting (`api-design-reviewer`,
+  `incident-commander`) and 122 Class A awaiting skills (165 awaiting total).
+- **Decisions**: keep Anthropic `partner-built` `LICENSE` files verbatim per
+  `CREDITS.md` (document stray lines 205–212), split the 2 `R10` scripts and fix
+  208 malformed Apache-2.0 `copyright` + 7 Stripe `>-` descriptions in the next
+  scoped cleanup run.
+
 ## Open items
 
-- **Class B/C sandbox queue**: 197 awaiting skills were dispatched to
-  `sandbox.yml`; each has a `2026-12-21-sandbox-report.md`. Instruction-only
-  skills are marked PARTIAL (agent-behaviour prompt tests not yet automated).
-  Independent second reviews and the maintainer's sign-off are still pending
-  for all 197.
+- **Remaining awaiting queue (165)**: 122 Class A skills, 2 `R10` script splits
+  (`api-design-reviewer`, `incident-commander`), and 41 cap-held
+  `mohitagw15856/pm-claude-skills` B/C skills.
+- **Metadata & `R10` cleanup (next chunk)**: fix 7 Stripe `>-` descriptions,
+  208 malformed Apache-2.0 `copyright` fields, and split the 2 >1,500-line scripts.
 - **Approved Class B/C skills** still due periodic re-review.
 - **Phase 2.5 decisions**: 6 duplicate pairs and 5 low-usefulness skills await
   merge/differentiate or improve decisions.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).
-- **Vercel git integration**: confirm production deploy triggers on
-  `git push origin main` after the Phase 3 push.

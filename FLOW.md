@@ -171,20 +171,30 @@ flowchart TD
   end
   P11S0 --> P12S0
   P12S0 --> P12S1
+  subgraph P13[2026-12-27 - Class B/C second reviews completed (197/197) and 147 approved]
+    P13S0["Independent second-pass safety reviews completed (670d95c8)"]
+    P13S1["Security and policy fixes applied (670d95c8)"]
+    P13S2["Maintainer sign-off (6c964470)"]
+    P13S3["Decisions: keep Anthropic partner-built LICENSE files verbatim per CREDITS.md (docum ..."]
+  end
+  P12S1 --> P13S0
+  P13S0 --> P13S1
+  P13S1 --> P13S2
+  P13S2 --> P13S3
   subgraph NOW[Current work]
     N1["Registry: 2716 approved (A 2290, B 215, C 211) and 165 awaiting sign-off (A 122, B 16, C 27)"]
     N2["Class B/C queue: sandbox reports 43/43"]
     N3["Independent second reviews: 10/43 written"]
     N4["Maintainer sign-off: pending for all 43 queued skills"]
   end
-  P12S1 --> N1
+  P13S3 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Class B/C sandbox queue"]
-    O1["Approved Class B/C skills still due periodic re-review."]
-    O2["Phase 2.5 decisions"]
-    O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
-    O4["Vercel git integration"]
+    O0["Remaining awaiting queue (165)"]
+    O1["Metadata and R10 cleanup (next chunk)"]
+    O2["Approved Class B/C skills still due periodic re-review."]
+    O3["Phase 2.5 decisions"]
+    O4["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
   end
   N1 --> O0
   O0 -.-> O1
