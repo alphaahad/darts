@@ -215,13 +215,23 @@ flowchart TD
     P18S0["Maintainer sign-off"]
   end
   P17S2 --> P18S0
+  subgraph P19[2026-12-27 - Phase 3 conformance + research-ops R13 audit]
+    P19S0["Phase 3 MCP/API/CLI conformance"]
+    P19S1["research-ops R13 audit"]
+  end
+  P18S0 --> P19S0
+  P19S0 --> P19S1
+  subgraph P20[2026-12-27 - Phase 4: M7 Regulated-Professions Kit + landing page]
+    P20S0["Created kits/regulated-professions.json (7 Class A skills from finance, legal, and h ..."]
+  end
+  P19S1 --> P20S0
   subgraph NOW[Current work]
     N1["Registry: 2821 approved (A 2393, B 217, C 211) and 58 awaiting sign-off (A 0, B 16, C 42)"]
     N2["Class B/C queue: sandbox reports 41/58"]
     N3["Independent second reviews: 10/58 written"]
     N4["Maintainer sign-off: pending for all 58 queued skills"]
   end
-  P18S0 --> N1
+  P20S0 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (58 — all Class B/C)"]

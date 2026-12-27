@@ -1,32 +1,376 @@
-# Darts Decisions Log
+# Decisions and updates
 
-All entries are signed-off with `git commit -s`. See individual commits for author attribution.
+A dated log of every significant decision and change in Darts, so the reasoning
+behind the repository is never lost. Newest entries at the bottom.
 
-## 2026-12-27 - Class A queue completed (Waves 1 & 2)
+**How to update:** after each run or batch, append an entry with the date, what was
+decided or changed, why, and where it can be checked (commit, PR or file). Keep
+entries short; link to the detailed record instead of copying it.
 
-- Scanned and read all 122 Class A awaiting-sign-off skills against SAFETY.md R1-R24 and section 5 (`reviews/CLASS-A-WAVE1-2026-12-27.md`, `reviews/CLASS-A-WAVE2-2026-12-27.md`).
-- **44 clean** and ready for human sign-off; **10 fixed in place** (R9/R11/R23/R24: `legal-work-plugin`, `no-comments`, `patent-novelty-check`, `pm-skill-creator`, `prior-art-search`, `product-launch-strategy`, `prompt-guard`, `recon`, `researchers-journalism`, `wjs-trading-diary`); **9 reclassified** (1 B: `prompt-guard`; 8 C: `manage-desktop-flows`, `obsidian-cli`, `open-pr`, `openclaw-session-cleaner`, `recon`, `session-brain`, `wjs-trading-diary`, `writing-hive-skills`); **1 rejected** (`stock-analysis`, 4 hard R10 failures, `reviews/rejected/stock-analysis.md`).
-- All 60 Wave-2 survivors remain `awaiting-sign-off`; no skill was self-approved.
+---
+
+## 2026-12-11 - Foundations
+
+- **Repository set up**: layout, templates, `source.json` schema and issue forms.
+- **SAFETY.md v1.0 (draft) and CREDITS.md v1.0 (draft)** written. Core principles
+  fixed from the start: every byte read, declared-then-verified, least privilege,
+  pinned not followed, when-in-doubt-reject, same rules for everyone.
+- **Why**: a skill is instructions an agent obeys, often with code it runs, so a
+  skill collection is a supply chain and needs a published, reviewable standard.
+
+## 2026-12-12 - Standards v1.1 to v1.2, taxonomy, first batches
+
+- **SAFETY v1.1**: rule R23 for regulated markets (finance, legal, health): no
+  professional-advice presentation, must point users to a qualified professional.
+- **Taxonomy v1.0**: 19 markets, 135 roles, plus audience/level/task/tool facets.
+  `source.json` gains a required `categories` block.
+- **`scripts/scan_skill.py` first pass** (hidden text, injection phrases, risky shell
+  patterns, credential paths, URLs).
+- **SAFETY v1.2**: rule R24 (no unasked promotion inserted into the user's work);
+  while the project has one maintainer, the second review for Class B/C may be a
+  separate AI run, with the named human still signing off; CREDITS gains the
+  "verified creator" label; schema gains `awaiting-sign-off`.
+- **First 186 skills signed off**; batches 001-003 found and first-pass reviewed.
+- **Why**: standards were tightened before volume grew, not after.
+
+## 2026-12-13 to 14 - Scaling to 1,018 approved
+
+- **Batches 004-006 prepared and approved in stages**, moving the catalogue from
+  370 to 1,018 approved skills, with sandbox reports for Class B/C (280 reports).
+- **Site rebuilt and deployed to Vercel** (darts.surf), Swiss Atelier design,
+  approved-only public build, zip downloads with generated CREDITS.txt.
+- **Claude Code plugin marketplace manifest** generated from approved skills.
+
+## 2026-12-15 to 16 - Search, analytics, MCP
+
+- **Hybrid search**: local Layer 1 scoring in `site.js` plus Layer 2 Gemini rerank
+  through `/api/recommend` (`4ecf047`, fallback chain `4c5cf94`, `b166eae`).
+- **Cookieless analytics and structured AI-search logging** (`aa507fb`).
+- **Remote MCP server added** (`bc2493a`): `find_dart`, `get_dart`, `list_fields`
+  at https://darts.surf/api/mcp.
+
+## 2026-12-16 - Hardening run (PR #2)
+
+- **Full scanner wrapper** `scripts/scan_full.py` around Gitleaks, Semgrep and
+  Bandit, with pinned versions and a CI workflow (now manual-only, `40af552`).
+- **Schema enforcement**: `scripts/validate_skills.py` plus CI (there was no
+  consumer of `source.schema.json` before).
+- **MCP v2**: argument validation, CORS, spec-compliant GET/405 and 202
+  notifications, protocol negotiation, MCP resources, index-failure resilience,
+  in-memory rate limiting, and a 33-test suite.
+- **Shared search**: `search.js` extracted from `site.js`, exact Python port in
+  `api/_search.py`, 18 fixture parity tests in both languages.
+- **Sandbox hardening**: declaration checks for `executes_code` and
+  `installs_packages`, canary checks in `/tmp` and `/out`, `--cmd` required.
+- **Content hash redefined** to exclude `source.json` (it was self-referential) and
+  made cross-platform (CRLF normalized, `987a413`, `a3ab54f`); all 1,021 records
+  recomputed and CI-checked.
+- **Code of Conduct** (Contributor Covenant 2.1) and site polish (robots.txt,
+  sitemap, canonical/OG tags, focus and contrast fixes, smaller hero image).
+- **Merged as PR #2** (`b39e146`).
+- **Why**: the published guarantees (schema, hashes, scan records) were not yet
+  enforced by automation.
+
+## 2026-12-16 - Route to 2,000 skills
+
+- **Goal**: 2,000 approved skills.
+- **Cadence**: four batches of 200 (007-010), repeating the proven pipeline.
+- **Allocation by role gap, not market quota**: tiered targets per role (fill zero
+  roles first, then one, two, three), remainder to the thinnest markets.
+- **Class B/C intake capped** (~10 per batch) so the sandbox queue stays bounded;
+  sandbox testing and independent second reviews happen at sign-off prep, flagged
+  per skill, never presented as approval-ready before that.
+- **Original MIT skills allowed** for roles with no licence-clear upstream supply,
+  capped at ~10% of a batch.
+- **"200" means 200 prepared `awaiting-sign-off`** skills, not raw discoveries.
+- **Batch 007 delivered** (`7d16dbc`): 200 prepared; 185 Class A approved
+  (`0a6b318`), bringing the total to 1,203.
+
+## 2026-12-18 - Batches 008 and 009
+
+- **Batch 008 delivered** (`4d03965`): 200 prepared; 189 Class A approved
+  (`46ac45e`), total 1,392.
+- **Batch 009 delivered** (`251b572`): 200 prepared; 188 Class A approved
+  (`2764557`), total 1,580.
+- **Repository state**: 1,621 skill folders (1,580 approved, 41 awaiting sign-off:
+  38 Class B/C across batches 007-009 plus 3 held Office skills).
+- **Deployment**: the Vercel git integration did not publish on push during this
+  run; production was deployed with `vercel --prod --yes --archive=tgz` and the
+  live site was verified (1,580 darts, new skill pages 200, `/api/mcp` GET 405).
+
+## 2026-12-19 - Batch 010
+
+- **Batch 010 delivered**: 200 prepared (180 upstream + 20 original MIT skills);
+  classes A 191, B 3, C 6 - the first batch within the B/C cap.
+- **Two candidates dropped**: `discover-brand` (needs nine enterprise connectors
+  and broad credentials: exceeds Class C) and `template` (no licence file,
+  placeholder content). Backfilled with `first-90-days-out` and
+  `side-business-setup` from the reserve pool.
+- **Cleanup sweep** on 140 skills (promotional lines, dangling external links),
+  every change recorded in that skill's CHANGES.md.
+- **Repository state**: 1,821 skill folders; 1,580 approved; 241 awaiting sign-off
+  (B/C queue from batches 007-010 plus the 3 Office skills).
+
+## 2026-12-19 - Batch 011 (the 2,500 run)
+
+- **Target**: take the collection to 2,500 total skill folders, B/C queue included.
+- **Delivered**: 679 prepared (659 upstream at pinned commits + 20 original MIT
+  skills); classes A 655, B 5, C 19. Two candidates dropped and backfilled
+  (`discover-brand` exceeds Class C; `template` has no licence).
+- **Repository state**: exactly 2,500 skill folders; 1,771 approved; 729 awaiting
+  sign-off. The maintainer handles the Class B/C queue personally.
+- **Cleanup sweep** on 340 skills (promotional lines, dangling external links),
+  each change recorded in that skill's CHANGES.md.
+- **Supply note**: the known-collection pool is now largely consumed; the next
+  batch of this size will need paced GitHub code-search discovery or more
+  authored originals.
+
+## 2026-12-21 - Batch 012 and the QA incident
+
+- **Batch 012**: 500 candidates selected (see `candidates/batch-012/`); 187 approved
+  and live after QA, 201 awaiting sign-off, 112 dropped or rejected.
+- **Incident**: a wave of Batch 012 approvals went live before QA finished. QA of the
+  236 pre-QA approvals found about 45 failures and 55 fixable skills; 89 skills were
+  pulled from the live list and set back to `awaiting-sign-off` (log in
+  `reviews/` and the batch README). Nine skills were rejected outright and delisted
+  where hosted: offensive-initial-access, offensive-dependency-confusion,
+  using-offensive-claude, hunt-race-condition, hunt-dispatch, red-team, and the
+  unhosted ssrf-oob, offensive-ai-security, offensive-exploit-dev-course
+  (`reviews/rejected/`).
+- **Rule: offensive security (R20)**, decided by the maintainer: skills whose main
+  content is attack technique (initial access, exploitation, exploit development,
+  attack orchestration) are rejected even when framed for authorised engagements.
+  Defensive, triage, hardening and reporting skills stay. Recorded in SAFETY.md 6.
+- **Rule: network through the agent's own tools (Class C)**, decided by the
+  maintainer: Class C if the skill makes the agent change remote state, publish, or
+  act with the user's logins or credentials (API keys, tokens, a logged-in CLI such
+  as `gh`, or a user-installed MCP server acting on an account). Read-only built-in
+  web search/fetch stays Class A; code examples for the user's own application do not
+  count. Recorded in SAFETY.md 4. Re-grading 90 flagged approved Class A skills moved
+  38 to C and 6 to B (all now awaiting sign-off); 46 stayed A. The 24 Cloudflare
+  skills that embedded a `gh issue create` feedback step had that step removed
+  (user creates the issue) and were kept A.
+- **Scan reports backfilled**: 1,115 approved skills had no saved scan report; each
+  now has `reviews/<id>/2026-12-21-scan.json`. The backfill surfaced 4 hard failures:
+  i18n-localization (literal bidi controls in a pseudo-localization test script,
+  fixed by writing them as escapes) and three skills with a code file over 1,500
+  lines (api-design-reviewer, incident-commander, stock-analysis), which were
+  pulled back to await a maintainer exception or split.
+- **Repository state**: 2,888 skill folders; 2,569 approved (A 2,290, B 196, C 83);
+  319 awaiting sign-off (A 122, B 36, C 161).
+- **Phase 2.1 process hardening**: CI now also runs `check_batch_records.py`
+  (batch.json count matches README rows; every candidate accounted for),
+  `batch_progress.py check` (a clustered batch must record every cluster in
+  `clusters-done.json`; Batch 012 has all 22 clusters recorded), and
+  `source_concentration.py --check`.
+- **Phase 2.2 queue triage**: `reviews/BC-QUEUE-2026-12-21.md` lists the 197
+  awaiting Class B/C skills (36 B, 161 C); all have checklists and scan reports,
+  none has a sandbox report yet.
+- **Phase 2.3 source concentration**: `source_concentration.py` sets the going-
+  forward cap at 15% of approved skills per upstream repo. Current stock above
+  the cap is grandfathered at its 2026-12-21 count and may not grow:
+  mohitagw15856/pm-claude-skills 1,282 (49.9%), alirezarezvani/claude-skills 370
+  (14.4%), anthropics/knowledge-work-plugins 209, K-Dense-AI/scientific-agent-skills
+  118, alphaahad/darts 98. The next batch directs role-gap slots to underweight
+  markets (science-eng, built, services, public).
+- **Phase 2.4 licence audit**: 5% random sample (123 of 2,461 approved
+  licence-based skills) passed after fixing `soc2-audit-prep` (added author URL,
+  rewrote CHANGES.md to the standard table) and `i-have-adhd` (CHANGES.md table
+  format). All 98 own-work records have pinned commits. Report:
+  `reviews/LICENCE-AUDIT-2026-12-21.md`.
+- **Phase 2.5 first pass (machine-assisted, pending human spot-check)**:
+  `audit_r23.py` scanned 465 approved health/legal/finance skills for
+  not-professional-advice boundary wording: 319 have it, 146 need a human R23
+  read (`reviews/R23-AUDIT-2026-12-21.md`). `find_duplicates.py` found 6
+  near-duplicate description pairs (`reviews/DUPLICATES-2026-12-21.md`).
+  `score_usefulness.py` scored all 2,569 approved skills on the rubric
+  trigger clarity + non-overlap + testability (average 2.94; 5 scored 0-1 for
+  spot-check: market-research, product-research, seo-ai-visibility, smb-router,
+  stripe-docs; report `reviews/USEFULNESS-2026-12-21.md`).
+- **Open for next run**: the 197-skill B/C sandbox queue needs Docker or the
+  manual `sandbox.yml` dispatch (no Docker on the maintainer's machine yet);
+  the 146 R23 candidates need human reads; the 6 duplicate pairs and 5 low
+  usefulness scores need merge/differentiate or improve decisions.
+
+## 2026-12-21 (later) - Phase 3: API, MCP v3, signing, CLI, kits
+
+- **R23 boundary notes applied**: all 146 flagged regulated skills got a short
+  not-professional-advice block at the top of `SKILL.md`, a `CHANGES.md` entry
+  and a fresh scan record; `audit_r23.py` now reports 465/465 with wording.
+- **MCP v3 (`api/mcp.py`, version 3.0.0)**: `find_dart` supports structured
+  filters (`market`, `role`, `risk_class`, `licence`, `network`) with `query`
+  optional; clientInfo is logged only as an aggregate event, never stored.
+  `server.json` added at the repository root for MCP registry metadata.
+- **Public API v1 (`api/v1.py`)**: read-only JSON endpoints `/api/v1`,
+  `/api/v1/skills`, `/api/v1/skills/{id}`, `/api/v1/markets`, `/api/v1/export`
+  (rewrites in `vercel.json`); every skill carries credit fields, responses
+  state the credit obligation, rate limit 120 requests/min per IP. Docs at
+  `/developers/`.
+- **Health endpoint (`api/health.py`)**: service, version and time for uptime
+  checks.
+- **Signing and provenance (`scripts/sign_registry.py`, `keys/`, `signatures/`)**:
+  approved skills are signed with RSASSA-PKCS1-v1_5 + SHA-256 (2048-bit RSA)
+  over id, risk class and content hash. The private key lives outside the
+  repository (`~/.darts-signing/private-key.json`); only the public key and the
+  signatures are committed and served.
+- **CLI (`cli/darts.py`)**: single-file stdlib Python tool with `search`,
+  `install` (verifies signature and content hash before copying) and `verify`.
+  No npm or pip package.
+- **Site additions**: `/proof/` (proof sheet with review, rejection and sandbox
+  numbers), `/stats/`, `/policy/` with `class-a-only.json`, `no-network.json`,
+  `permissive-licences.json`; `/clients/` setup snippets for ten clients;
+  `/kits/` with the first kit `security-review-starter`; `/for/security-teams/`
+  landing page; `/signatures/<id>.json` and `/keys/`.
+- **CI**: checks now compile `cli/`, run all unit tests, verify a registry
+  signature and build the site; over 2,700 internal links checked locally with
+  zero broken.
+- **Batch 012 re-grade queue**: 44 approved skills re-classed B/C on 2026-12-21;
+  the 197-skill awaiting B/C queue is being run through `sandbox.yml` in batches
+  by `sandbox_queue.py` (results recorded under `reviews/<id>/2026-12-21-sandbox-report.md`).
+
+## 2026-12-21 (later) - README and FLOW.md kept current by rule
+
+- **Rule: README.md and FLOW.md are generated where they can be.** The README
+  status block comes from `scripts/check_readme.py --write` and FLOW.md from
+  `scripts/build_flow.py`; CI (`checks.yml`) fails on a stale block, a broken
+  README link or a missing layout path, and CONTRIBUTING states the rule. The
+  README was rewritten on 2026-12-21 because its status line still said 1,018
+  approved skills; the layout and roadmap now list the Phase 3 pieces (API,
+  MCP v3, CLI, signing, kits, policy packs, proof and stats).
+
+## 2026-12-21 (later) - Phase 4 shared assets: kits and landing pages
+
+- Five more kits (all Class A, all approved skills): `everyday-digital-reset`,
+  `finding-work`, `teacher-week`, `running-a-charity` and `smb-cash-flow`,
+  each with a rendered page and `dart-kit-<id>.zip` including per-skill credit
+  sheets and a `KIT.txt`.
+- Five segment landing pages: `/for/everyday/`, `/for/job-seekers/`,
+  `/for/teachers/`, `/for/nonprofits/` and `/for/small-business/`, each
+  linking its kit, policy packs and verification instructions.
+
+## 2026-12-27 - Class B/C second reviews completed (197/197) & 147 approved
+
+- **Independent second-pass safety reviews completed (`670d95c8`)**: finished
+  the remaining 147/197 Class B/C second reviews (`reviews/<id>/2026-12-27-second-review.md`).
+  Rejected and removed 7 unfixable skills (`mpp-stripe-client`, `deepseek-usage`,
+  `wjs-voicedrop-reading-aloud`, `nextjs-on-cloudflare`, `cloud-uploader`,
+  `slack-notifications-setup`, `rag-eval`), bringing total rejection records to 26.
+- **Security & policy fixes applied (`670d95c8`)**: hardened `docx`/`pptx` OOXML
+  XML parsers (`SAFE_XML_PARSER`) and `pptx/scripts/add_slide.py` filename
+  validation (`SECURITY.md`-safe notices in `CHANGES.md`), fixed `R23`/`R24`/
+  `R11`/`R13`/`R16`/`R21`/`R9`, HTTPS-only, and SSRF guards across Wave 1 and
+  Chunks 6–10.
+- **Maintainer sign-off (`6c964470`)**: approved 147 ready Class B/C skills
+  (`2,569 -> 2,716` approved), regenerated `.claude-plugin/marketplace.json`,
+  and signed all 2,716 approved skills in `signatures/registry.json`.
+  41 `mohitagw15856/pm-claude-skills` B/C skills remain in `awaiting-sign-off`
+  under the `1,282` grandfathering cap (`scripts/source_concentration.py --check`),
+  alongside 2 `R10` >1,500-line scripts queued for splitting (`api-design-reviewer`,
+  `incident-commander`) and 122 Class A awaiting skills (165 awaiting total).
+- **Decisions**: keep Anthropic `partner-built` `LICENSE` files verbatim per
+  `CREDITS.md` (document stray lines 205–212), split the 2 `R10` scripts and fix
+  208 malformed Apache-2.0 `copyright` + 7 Stripe `>-` descriptions in the next
+  scoped cleanup run.
+
+## 2026-12-27 - Metadata and R10 close-out chunk
+
+- **7 Stripe descriptions repaired**: `source.json` descriptions that held the
+  literal `>-` YAML folded-scalar marker now hold the plain-text description
+  from each skill's `SKILL.md` frontmatter (truncated to <=500 characters to
+  match the schema and the other Stripe records).
+- **208 Apache-2.0 copyright fields repaired**: clause 1 of the licence
+  (`"Licensor" shall mean the copyright owner...`) was replaced with the
+  explicit filled-in `Copyright ...` line from the `END OF TERMS AND CONDITIONS`
+  appendix where present (39 skills), or `null` where the appendix is still
+  the `[yyyy] [name of copyright owner]` placeholder (169 skills). `authors`
+  and every `LICENSE` file were left untouched; 148 licence files carry stray
+  trailing text after the boilerplate and are left verbatim as required by
+  CREDITS.md.
+- **2 R10 scripts split with no behaviour change**: `api_scorecard.py`
+  (1,670 -> 1,471 lines) now imports `scorecard_models.py` and
+  `scorecard_reports.py`; `pir_generator.py` (1,638 -> 1,354 lines) now imports
+  `pir_reference_data.py`. Both skills were modified under MIT with top-of-file
+  notices and `CHANGES.md` rows, `modified: true`, and remain
+  `awaiting-sign-off` for human sign-off.
+
+## 2026-12-27 - Class A queue Wave 1 (first 61 alphabetically)
+
+- Scanned and read all 61 awaiting-sign-off Class A skills against SAFETY.md
+  R1–R24 and section 5 (`reviews/CLASS-A-WAVE1-2026-12-27.md`, fresh scans at
+  `reviews/<id>/2026-12-27-scan.json`).
+- **44 clean** and ready for human sign-off; **9 fixed in place** (R9/R11/R24:
+  three Nexscope promo/unpinned-install skills, `automate-me`, `claude-for-legal`,
+  `data-management-plan`, `build-flow`, `defold-shaders-editing`, `governance`);
+  **8 reclassified** (1 `ablation-planner` → B, 7 → C:
+  `ads-launch`, `apple-reminders`, `build-flow`, `create-flow`,
+  `cross-host-rig-commands`, `dev-browser`, `icp-deep-scanner`); **1 rejected**
+  (`content-planner`, R9/R19 redirect stub, `reviews/rejected/content-planner.md`).
+- All 60 survivors remain `awaiting-sign-off`; no skill was self-approved.
+
+## 2026-12-27 - 54 approvals & Phase 2.5 decisions applied
+
+- **Maintainer sign-off**: approved 52 Wave-1 Class A skills + 2 `R10`-split B/C
+  skills (`api-design-reviewer`, `incident-commander`), raising approved count
+  from 2,716 to **2,770** (marketplace and `signatures/registry.json` updated).
+- **Phase 2.5 duplicates & usefulness (`reviews/PHASE2.5-TRIAGE-2026-12-27.md`)**:
+  - Restored frontmatter descriptions on the 4 `research-ops` skills
+    (`market-research`, `product-research`, `clinical-research`, `research-finance`).
+  - Kept `getsentry-doc-coauthoring` as an attributed derivative of
+    Anthropic's `doc-coauthoring` (`inspired_by` + clean description).
+  - Added trigger descriptions and `## Output format` / `## Example output`
+    sections to `seo-ai-visibility`, `smb-router`, and `stripe-docs` (`1/3 -> 3/3`).
+
+## 2026-12-27 - Class A queue Wave 2 (remaining 61)
+
+- Scanned and read all 61 remaining awaiting-sign-off Class A skills against
+  SAFETY.md R1–R24 and section 5 (`reviews/CLASS-A-WAVE2-2026-12-27.md`, fresh
+  scans at `reviews/<id>/2026-12-27-scan.json`). This completes the first-pass
+  audit of all 122 Class A awaiting-sign-off skills across Waves 1 and 2.
+- **44 clean** and ready for human sign-off; **10 fixed in place** (R9/R11/R23/R24:
+  `legal-work-plugin`, `no-comments`, `patent-novelty-check`, `pm-skill-creator`,
+  `prior-art-search`, `product-launch-strategy`, `prompt-guard`, `recon`,
+  `researchers-journalism`, `wjs-trading-diary`); **9 reclassified** (1 `B`:
+  `prompt-guard`; 8 `C`: `manage-desktop-flows`, `obsidian-cli`, `open-pr`,
+  `openclaw-session-cleaner`, `recon`, `session-brain`, `wjs-trading-diary`,
+  `writing-hive-skills`); **1 rejected** (`stock-analysis`, 4 hard R10 failures,
+  `reviews/rejected/stock-analysis.md`).
+- All 60 survivors remain `awaiting-sign-off`; no skill was self-approved.
 
 ## 2026-12-27 - 51 Wave-2 Class A approvals (2,821 approved)
 
-- **Maintainer sign-off**: approved all 51 remaining Wave-2 Class A skills (44 clean + 7 Class-A fixed), raising approved count from 2,770 to **2,821** (marketplace, `signatures/registry.json`, `README.md`, and `site/dist` updated). Class A awaiting-sign-off queue is now **0**.
+- **Maintainer sign-off**: approved all 51 remaining Wave-2 Class A skills
+  (44 clean + 7 Class-A fixed), raising approved count from 2,770 to **2,821**
+  (marketplace, `signatures/registry.json`, `README.md`, and `site/dist` updated).
+  Class A awaiting-sign-off queue is now **0**.
 
 ## 2026-12-27 - Phase 3 conformance + research-ops R13 audit
 
-- **Phase 3 MCP/API/CLI conformance**: added `tests/test_phase3_conformance.py` exercising remote MCP JSON-RPC (`initialize`, `tools/list`, `tools/call` with structured filters `market`, `role`, `risk_class`, `licence`, `network`, `get_dart`, `list_fields`), API v1 credit fields and filters, and CLI `search`/`install`/`verify` against signed registry and public key. All 81 unit tests pass with zero `ResourceWarning`s (HTTPServer/ThreadingHTTPServer now call `server_close()` on teardown). Tested across 5 client configs: `claude-desktop`, `claude-code`, `cursor`, `vscode-copilot`, `antigravity`.
-
-- **research-ops R13 audit**: made `~/.config/research-ops/` strictly opt-in via `RESEARCH_OPS_GLOBAL_CONFIG=1` for 4 approved Class B/C skills (`market-research`, `product-research`, `clinical-research`, `research-finance`). Added `global_config_enabled()` gate in `config_loader.py`; aligned `source.json:capabilities.filesystem` and `persistent_changes` accordingly; updated each skill's `CHANGES.md`. All verification checks exit 0 (recompute_hashes, validate_skills, check_review_records, check_batch_records, source_concentration, check_readme, build_flow, build_taxonomy, build_marketplace, unittest discover, build_site).
+- **Phase 3 MCP/API/CLI conformance**: added 	ests/test_phase3_conformance.py
+  exercising remote MCP JSON-RPC (initialize, 	ools/list, 	ools/call with
+  structured filters, get_dart, list_fields), API v1 credit fields/filters,
+  and CLI search/install/erify against signatures/registry.json across
+  5 client configs (claude-desktop, claude-code, cursor, scode-copilot,
+  ntigravity). All 81 tests pass with zero ResourceWarnings.
+- **research-ops R13 audit**: made ~/.config/research-ops/ strictly opt-in
+  via RESEARCH_OPS_GLOBAL_CONFIG=1 in config_loader.py for market-research,
+  product-research, clinical-research, and 
+esearch-finance, and aligned
+  source.json filesystem/persistence declarations.
 
 ## 2026-12-27 - Phase 4: M7 Regulated-Professions Kit + landing page
 
-- Created `kits/regulated-professions.json` with 7 Class A skills from finance, legal, and health, all with verified R23 professional-referral boundary wording: `accountant-controller`, `legal-work-plugin`, `prior-art-search`, `gdpr-compliance`, `return-to-activity-criteria`, `medication-therapy-review`, `pharmacy-counselling-script`.
-- Created `site/src/templates/for-regulated-professions.html` landing page with professional-referral guidance (R23 checklist), kit link, and skill summaries.
-- Built site: kit zip (`dart-kit-regulated-professions.zip`) contains all 7 skills + KIT.txt + per-skill CREDITS.txt; landing page at `/for/regulated-professions/` goes live.
-- Verified zero broken links, all credits present, KIT.txt and per-skill credit sheets correct.
+- Created kits/regulated-professions.json (7 Class A skills from finance,
+  legal, and health, all with verified R23 boundary wording) and
+  site/src/templates/for-regulated-professions.html (/for/regulated-professions/
+  landing page + dart-kit-regulated-professions.zip).
 
 ## Open items
 
-- **Remaining awaiting queue (58 all Class B/C)**: 41 cap-held `mohitagw15856/pm-claude-skills` B/C skills + 17 reclassified skills queued for sandbox + independent second review.
+- **Remaining awaiting queue (58 — all Class B/C)**:
+  - **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills.
+  - **17** Wave-1/Wave-2 skills reclassified from A to B/C (2 `B`, 15 `C`),
+    queued for sandbox + independent second review.
+- **Next chunk (Phase 3 + R13 audit)**: MCP/CLI conformance tests across 3+
+  client configs and `research-ops` `~/.config/research-ops/` `R13` audit.
 - **Approved Class B/C skills** still due periodic re-review.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).
