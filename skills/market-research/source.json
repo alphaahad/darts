@@ -40,15 +40,22 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "5e358f5866804c5939c4d3c28e4e45d920c6e0d9c185d04b844ec4d10f05c3cd",
+  "content_sha256": "092863ae210f90b21a16f45350947bba912e1139fd7ff194e4e610d10b9e8918",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
       "python"
     ],
     "filesystem": {
-      "read": "working-folder",
-      "write": "working-folder"
+      
+      "read": [
+      "working-folder",
+      "~/.config/research-ops/market-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1)"
+      ],
+      "write": [
+      "working-folder",
+      "~/.config/research-ops/market-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1 and --scope global)"
+      ]
     },
     "network": [],
     "credentials": [],

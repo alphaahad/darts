@@ -303,7 +303,7 @@ def _parse_filters(args: dict) -> tuple[dict | None, str | None]:
             if len(value) > 120:
                 return None, f"Invalid '{key}': too long (max 120 characters)."
             if value:
-                filters[key] = value.lower() if key != "licence" else value
+                filters[key] = value.lower()
     risk = args.get("risk_class", args.get("class"))
     if risk is not None:
         if not isinstance(risk, str) or risk.strip().upper() not in ("A", "B", "C"):
@@ -370,9 +370,10 @@ def _tool_get_dart(args: dict) -> dict:
             f"\n\n[DARTS SAFETY NOTICE: Class {risk} skill - may reference local scripts or network domains. "
             "Review commands/URLs and confirm with the user before executing.]\n"
         )
+    licence = meta.get("licence") or meta.get("license") or "See source"
     header = (
         f"# {meta.get('name', skill_id)} ({skill_id})\n"
-        f"Risk Class: {risk} | Licence: {meta.get('licence', 'See source')} | "
+        f"Risk Class: {risk} | Licence: {licence} | "
         f"URL: https://darts.surf/skills/{skill_id}/{note}\n\n"
     )
 

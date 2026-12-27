@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Darts, 2026-12-27: made ~/.config/research-ops/ config reads and writes explicitly opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1 (SAFETY.md R13). Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/research-ops/skills/research-finance; see CHANGES.md.
 # Modified by Skilling (2026-12-14): default config scope to project-local .research-ops/ (R13).
 """config_loader.py - Customization loader for the research-finance skill.
 
@@ -9,7 +10,7 @@ Stdlib-only. Importable from the skill's other scripts. Precedence (highest wins
 
 Onboarding answers (written by onboard.py) live in these files; every tool in this
 skill reads them so the user's customization applies automatically.
-Set RESEARCH_OPS_NO_CONFIG=1 to ignore saved config.
+Set RESEARCH_OPS_NO_CONFIG=1 to ignore saved config. Global config under ~/.config/research-ops/ is opt-in: set RESEARCH_OPS_GLOBAL_CONFIG=1.
 """
 
 from __future__ import annotations
@@ -25,6 +26,11 @@ SKILL = "research-finance"
 
 GLOBAL_CONFIG_DIR = Path.home() / ".config" / "research-ops"
 GLOBAL_CONFIG_PATH = GLOBAL_CONFIG_DIR / f"{SKILL}.json"
+
+
+def global_config_enabled() -> bool:
+    """Opt-in gate for reading or writing ~/.config/research-ops/ (R13)."""
+    return os.environ.get("RESEARCH_OPS_GLOBAL_CONFIG") == "1"
 PROJECT_CONFIG_DIRNAME = ".research-ops"
 
 DEFAULTS: dict[str, Any] = {
@@ -67,7 +73,7 @@ def load_config(cwd: Path | None = None) -> dict[str, Any]:
     config = dict(DEFAULTS)
     if os.environ.get("RESEARCH_OPS_NO_CONFIG") == "1":
         return config
-    global_cfg = _read_json(GLOBAL_CONFIG_PATH)
+    global_cfg = _read_json(GLOBAL_CONFIG_PATH) if global_config_enabled() else None
     if global_cfg:
         config = _deep_merge(config, global_cfg)
     project_cfg = _read_json(project_config_path(cwd))
@@ -77,11 +83,14 @@ def load_config(cwd: Path | None = None) -> dict[str, Any]:
 
 
 def setup_completed() -> bool:
-    cfg = _read_json(GLOBAL_CONFIG_PATH) or _read_json(project_config_path())
+    cfg = (_read_json(GLOBAL_CONFIG_PATH) if global_config_enabled() else None) or _read_json(project_config_path())
     return bool(cfg and cfg.get("setup_completed_at"))
 
 
 def write_config(config: dict[str, Any], scope: str = "project", cwd: Path | None = None) -> Path:
+    if scope != "project" and not global_config_enabled():
+        raise PermissionError(
+            "Global config under ~/.config/research-ops/ requires RESEARCH_OPS_GLOBAL_CONFIG=1")
     path = project_config_path(cwd) if scope == "project" else GLOBAL_CONFIG_PATH
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:

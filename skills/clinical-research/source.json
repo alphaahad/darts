@@ -40,15 +40,22 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "4027e0a1727999d039b5073dafb9470962a46b9f2ad0e67fe436298814dfe2fa",
+  "content_sha256": "70628b0545e5b534b823de3f9850852f2e319acd700faf8a53582d94612eee5d",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
       "python"
     ],
     "filesystem": {
-      "read": "working-folder",
-      "write": "working-folder"
+      
+      "read": [
+      "working-folder",
+      "~/.config/research-ops/clinical-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1)"
+      ],
+      "write": [
+      "working-folder",
+      "~/.config/research-ops/clinical-research.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1 and --scope global)"
+      ]
     },
     "network": [],
     "credentials": [],

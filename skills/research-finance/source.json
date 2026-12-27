@@ -40,15 +40,22 @@
   "modified": true,
   "changes_file": "CHANGES.md",
   "labels": [],
-  "content_sha256": "42d37447144ea64dc87b49d38e43feec789ebd08b79558fdb14bfc3bf1450c2c",
+  "content_sha256": "4202e17d28c1a3f2c4362cc4b3780695386957eef87f26f36d4832c7999b0c07",
   "risk_class": "B",
   "capabilities": {
     "executes_code": [
       "python"
     ],
     "filesystem": {
-      "read": "working-folder",
-      "write": "working-folder"
+      
+      "read": [
+      "working-folder",
+      "~/.config/research-ops/research-finance.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1)"
+      ],
+      "write": [
+      "working-folder",
+      "~/.config/research-ops/research-finance.json (opt-in via RESEARCH_OPS_GLOBAL_CONFIG=1 and --scope global)"
+      ]
     },
     "network": [],
     "credentials": [],
