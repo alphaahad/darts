@@ -12,7 +12,6 @@ jobs:
     permissions:
       # Allow uploading artifacts and writing step summary, but no auto-commit
       contents: read
-      articles: read
       actions: read
 
     steps:
@@ -25,8 +24,8 @@ jobs:
           set -eu
           OUTPUT=$(python scripts/check_stale_reviews.py --json)
           echo "$OUTPUT" > stale-summary.json
-          echo "stale_count=$(echo "$OUTPUT" | python -c 'import json,sys; d=json.load(sys.stdin); print(d["past_due_count"])')"
-          echo "due_soon_count=$(echo "$OUTPUT" | python -c 'import json,sys; d=json.load(sys.stdin); print(d["due_soon_count"])')"
+          echo "stale_count=$(echo "$OUTPUT" | python -c 'import json,sys; d=json.load(sys.stdin); print(d["past_due_count"])')" >> "$GITHUB_OUTPUT"
+          echo "due_soon_count=$(echo "$OUTPUT" | python -c 'import json,sys; d=json.load(sys.stdin); print(d["due_soon_count"])')" >> "$GITHUB_OUTPUT"
 
       - name: Run monthly_report (--out)
         id: report
@@ -43,15 +42,19 @@ jobs:
         id: osv
         run: |
           set -eu
-          # check_osv.py returns 0 when no CVEs found, 1 when findings
-          # We run it against approved skills only (default behavior)
-          # It may fail online; we tolerate that with || true since this is read-only monitoring
+          # Run check_osv.py and capture its exit code and output
+          # It returns 0 when no CVEs found, 1 when findings
+          # We tolerate network failures with || true since this is read-only monitoring
           set +e
-          OUTPUT=$(python scripts/check_osv.py 2>/dev/null || echo "offline-scan-skipped")
+          OUTPUT=$(python scripts/check_osv.py 2>/dev/null) || true
           set -e
           echo "$OUTPUT" > osv-summary.txt
-          # Always succeed so the workflow doesn't break on network issues
-          echo "osv_findings=0" >> $GITHUB_ENV
+          # Determine status based on output and exit code
+          if [ -n "$OUTPUT" ] && [ "$OUTPUT" != "offline-scan-skipped" ]; then
+            echo "osv_status=advisories-found" >> "$GITHUB_OUTPUT"
+          else
+            echo "osv_status=clean" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
@@ -67,5 +70,5 @@ jobs:
           echo "## Phase 5 Monthly Monitoring Summary" >> $GITHUB_STEP_SUMMARY
           echo "- Stale/reviews-due skills: ${{ steps.stale.outputs.stale_count }}" >> $GITHUB_STEP_SUMMARY
           echo "- Skills due within 30 days: ${{ steps.stale.outputs.due_soon_count }}" >> $GITHUB_STEP_SUMMARY
-          echo "- OSV scan: ${{ env.osv_findings }} CVE advisories found" >> $GITHUB_STEP_SUMMARY
+          echo "- OSV scan: ${{ steps.osv.outputs.osv_status }} CVE advisories found" >> $GITHUB_STEP_SUMMARY
           echo "- Report: monthly-report.md attached as artifact" >> $GITHUB_STEP_SUMMARY

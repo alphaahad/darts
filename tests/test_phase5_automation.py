@@ -357,6 +357,31 @@ class TestMonthlyReport(unittest.TestCase):
             self.assertTrue(sp.exists())
             compile(sp.read_text(), str(sp), "exec")
 
+    def test_workflow_no_invalid_articles_permission(self) -> None:
+        """Validate monthly-monitor.yml has no invalid 'articles:' permission key."""
+        wf_path = Path(".github/workflows/monthly-monitor.yml")
+        self.assertTrue(wf_path.exists())
+        wf_text = wf_path.read_text()
+        # Must NOT have articles: read in permissions
+        self.assertNotIn("articles: read", wf_text, "articles: read is not a valid permissions key")
+        # Must have the correct permission keys
+        self.assertIn("contents: read", wf_text)
+        self.assertIn("actions: read", wf_text)
+
+    def test_workflow_uses_github_output(self) -> None:
+        """Validate monthly-monitor.yml writes to GITHUB_OUTPUT."""
+        import re
+        wf_path = Path(".github/workflows/monthly-monitor.yml")
+        self.assertTrue(wf_path.exists())
+        wf_text = wf_path.read_text()
+        # Must write stale_count to GITHUB_OUTPUT
+        self.assertIn("$GITHUB_OUTPUT", wf_text, "Must reference GITHUB_OUTPUT")
+        self.assertIn("stale_count", wf_text, "Must write stale_count to output")
+        # Must write due_soon_count to GITHUB_OUTPUT
+        self.assertIn("due_soon_count", wf_text, "Must write due_soon_count to output")
+        # Must write osv_status to GITHUB_OUTPUT
+        self.assertIn("osv_status", wf_text, "Must write osv_status to output")
+
 
 if __name__ == "__main__":
     unittest.main()
