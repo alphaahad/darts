@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""API scorecard data models (split from api_scorecard.py with no behaviour change)."""
 # Modified by Darts, 2026-12-27: split the >1,500-line script into cohesive modules with no behaviour change. Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/api-design-reviewer/scripts/api_scorecard.py; see CHANGES.md.
+"""API scorecard data models (split from api_scorecard.py with no behaviour change)."""
 from typing import Any, Dict, List
 from dataclasses import dataclass, field
 from enum import Enum

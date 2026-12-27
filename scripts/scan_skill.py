@@ -82,19 +82,35 @@ def entropy(s):
     return -sum(n / len(s) * math.log2(n / len(s)) for n in counts.values())
 
 
+def is_hash_excluded(rel: str) -> bool:
+    """Return True for generated Python bytecode, which must never affect hashes.
+
+    __pycache__/ and *.pyc / *.pyo are build artefacts whose presence depends on
+    what the maintainer ran locally; excluding them keeps content_sha256 stable
+    across Windows, Linux and clean CI checkouts (also for the CLI and signer).
+    Root source.json is excluded separately by the callers.
+    """
+    parts = rel.split("/")
+    if "__pycache__" in parts:
+        return True
+    return parts[-1].endswith((".pyc", ".pyo"))
+
+
 def scan(root: Path):
     findings, inventory, domains = [], [], {}
     code_lines = 0
     # Content hash: every file under root except the root source.json (which
-    # stores this hash, so hashing it would be self-referential), in sorted
-    # relative-path order, each fed in as path + NUL + bytes + NUL.
+    # stores this hash, so hashing it would be self-referential) and generated
+    # Python bytecode (__pycache__/, *.pyc, *.pyo), in sorted relative-path
+    # order, each fed in as path + NUL + bytes + NUL.
     digest = hashlib.sha256()
 
     def hit(rule, check, file, line, detail, hard=False):
         findings.append({"rule": rule, "check": check, "file": file, "line": line, "detail": detail[:160], "hard": hard})
 
     files = sorted(
-        (p for p in root.rglob("*") if p.is_file() or p.is_symlink()),
+        (p for p in root.rglob("*")
+         if (p.is_file() or p.is_symlink()) and not is_hash_excluded(p.relative_to(root).as_posix())),
         key=lambda p: p.relative_to(root).as_posix(),
     )
     for p in files:

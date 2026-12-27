@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""PIR reference data (split from pir_generator.py with no behaviour change)."""
 # Modified by Darts, 2026-12-27: split the >1,500-line script into cohesive modules with no behaviour change. Original: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering-team/skills/incident-commander/scripts/pir_generator.py; see CHANGES.md.
+"""PIR reference data (split from pir_generator.py with no behaviour change)."""
 from typing import Dict, List, Any
 
 

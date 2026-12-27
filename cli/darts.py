@@ -96,7 +96,8 @@ def skill_folder_hash(folder: pathlib.Path) -> str:
                    key=lambda p: p.relative_to(folder).as_posix())
     for p in files:
         rel = p.relative_to(folder).as_posix()
-        if rel == "source.json":
+        parts = rel.split("/")
+        if rel == "source.json" or "__pycache__" in parts or rel.endswith((".pyc", ".pyo")):
             continue
         data = p.read_bytes()
         if rel == "CREDITS.txt" and CREDITS_MARKER in data:

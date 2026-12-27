@@ -207,13 +207,14 @@ CREDITS_MARKER = b"Listed by Darts, a free, non-commercial collection:"
 
 
 def skill_folder_hash(folder: Path) -> str:
-    """Content hash matching scan_skill.py (root source.json excluded; generated CREDITS.txt ignored)."""
+    """Content hash matching scan_skill.py (root source.json and Python bytecode excluded; generated CREDITS.txt ignored)."""
     digest = hashlib.sha256()
     files = sorted((p for p in folder.rglob("*") if p.is_file() and not p.is_symlink()),
                    key=lambda p: p.relative_to(folder).as_posix())
     for p in files:
         rel = p.relative_to(folder).as_posix()
-        if rel == "source.json":
+        parts = rel.split("/")
+        if rel == "source.json" or "__pycache__" in parts or rel.endswith((".pyc", ".pyo")):
             continue
         data = p.read_bytes()
         if rel == "CREDITS.txt" and CREDITS_MARKER in data:

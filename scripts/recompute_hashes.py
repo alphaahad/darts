@@ -2,8 +2,9 @@
 """Recompute content_sha256 for every skills/*/source.json.
 
 The value is the hash reported by scripts/scan_skill.py: every file in the
-skill folder except the root source.json (which stores the value), in sorted
-relative-path order, each fed in as path + NUL + bytes + NUL.
+skill folder except the root source.json (which stores the value) and generated
+Python bytecode (__pycache__/, *.pyc, *.pyo), in sorted relative-path order,
+each fed in as path + NUL + bytes + NUL.
 
     python scripts/recompute_hashes.py           # rewrite stale hashes in place
     python scripts/recompute_hashes.py --check   # exit 1 and list stale ids
