@@ -298,6 +298,65 @@ class TestMonthlyReport(unittest.TestCase):
             # A count should be 0 (no awaiting skills with risk_class A)
             self.assertEqual(awaiting_dict.get("A", 0), 0, f"Expected A count=0, got: {awaiting_dict}")
 
+    def test_workflow_and_osv(self) -> None:
+        """Validate monthly-monitor.yml structure and check_osv.py CLI behavior."""
+        import ast
+        from pathlib import Path
+
+        # 1. Validate workflow file exists and has required keys
+        wf_path = Path(".github/workflows/monthly-monitor.yml")
+        self.assertTrue(wf_path.exists(), "monthly-monitor.yml must exist")
+        wf_text = wf_path.read_text()
+        self.assertIn("schedule", wf_text, "Must have schedule trigger")
+        self.assertIn("workflow_dispatch", wf_text, "Must have workflow_dispatch trigger")
+        self.assertNotIn("push", wf_text, "Must not trigger on push")
+        self.assertNotIn("scan-full.yml", wf_text, "Must not touch scan-full.yml")
+
+        # 2. Validate YAML structure (basic): has on:, jobs:, job name
+        self.assertIn("on:", wf_text)
+        self.assertIn("jobs:", wf_text)
+
+        # 3. Verify check_osv.py is valid Python with only stdlib imports
+        osv_path = Path("scripts/check_osv.py")
+        self.assertTrue(osv_path.exists())
+        with open(osv_path) as f:
+            src = f.read()
+        compile(src, str(osv_path), "exec")
+
+        # 4. Verify check_osv.py only uses stdlib imports (including __future__)
+        with open(osv_path) as f:
+            tree = ast.parse(src)
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Import):
+                for alias in node.names:
+                    assert alias.name in (
+                        "__future__",
+                        "argparse",
+                        "json",
+                        "re",
+                        "sys",
+                        "urllib.error",
+                        "urllib.request",
+                        "pathlib",
+                    ), f"Unexpected import: {alias.name}"
+            elif isinstance(node, ast.ImportFrom):
+                assert node.module in (
+                    "__future__",
+                    "argparse",
+                    "json",
+                    "re",
+                    "sys",
+                    "urllib.error",
+                    "urllib.request",
+                    "pathlib",
+                ), f"Unexpected from-import: {node.module}"
+
+        # 5. Verify monthly_report.py and check_stale_reviews.py are valid Python
+        for script in ["scripts/monthly_report.py", "scripts/check_stale_reviews.py"]:
+            sp = Path(script)
+            self.assertTrue(sp.exists())
+            compile(sp.read_text(), str(sp), "exec")
+
 
 if __name__ == "__main__":
     unittest.main()

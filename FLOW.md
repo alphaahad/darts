@@ -241,13 +241,33 @@ flowchart TD
   end
   P21S3 --> P22S0
   P22S0 --> P22S1
+  subgraph P23[2026-12-27 - Phase 5 Automation and Low-Touch Monitoring Scripts]
+    P23S0["check_stale_reviews.py"]
+    P23S1["monthly_report.py"]
+    P23S2["All verification checks pass"]
+    P23S3["Unit tests added in tests/test_phase5_automation.py (8 tests covering both scripts w ..."]
+  end
+  P22S1 --> P23S0
+  P23S0 --> P23S1
+  P23S1 --> P23S2
+  P23S2 --> P23S3
+  subgraph P24[Phase 5 Scheduled Monitoring Workflows and /stats/ Audit]
+    P24S0["Added .github/workflows/monthly-monitor.yml for scheduled Phase 5 monitoring (monthl ..."]
+    P24S1["Added est_workflow_and_osv unit test validating workflow structure and check_osv.py ..."]
+    P24S2["Audited /stats/ live counts (2,838 approved, 2,393/217/228 risk mix, 7 kits, 27 reje ..."]
+    P24S3["All deterministic checks verified exit 0"]
+  end
+  P23S3 --> P24S0
+  P24S0 --> P24S1
+  P24S1 --> P24S2
+  P24S2 --> P24S3
   subgraph NOW[Current work]
     N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P22S1 --> N1
+  P24S3 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (41 — all Class B/C)"]

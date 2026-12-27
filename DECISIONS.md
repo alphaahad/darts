@@ -383,6 +383,13 @@ esearch-finance, and aligned
 - All verification checks pass: `--json` and `--check` flags work correctly; report generates valid markdown; zero `ResourceWarning`s (stdlib Python, offline-safe).
 - Unit tests added in `tests/test_phase5_automation.py` (8 tests covering both scripts with mocked fixture dirs and real `--json` smoke test).
 
+## Phase 5 Scheduled Monitoring Workflows & /stats/ Audit
+
+- Added .github/workflows/monthly-monitor.yml for scheduled Phase 5 monitoring (monthly cron + workflow_dispatch)
+- Added 	est_workflow_and_osv unit test validating workflow structure and check_osv.py CLI behavior
+- Audited /stats/ live counts (2,838 approved, 2,393/217/228 risk mix, 7 kits, 27 rejections) and confirmed zero-tracker wording
+- All deterministic checks verified exit 0
+
 ## Open items
 
 - **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).
