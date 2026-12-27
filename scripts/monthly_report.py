@@ -37,6 +37,14 @@ def count_by(items: list[str], default: str = "unknown") -> dict[str, int]:
     return {k: c[k] for k in set(c) | {default}}
 
 
+def _risk_class_from_source(s: dict) -> str:
+    """Extract risk_class from source dict, returning actual value or 'unknown'."""
+    rc = s.get("risk_class")
+    if rc and rc in ("A", "B", "C"):
+        return rc
+    return "unknown"
+
+
 def monthly_report(skills_dir: str = "skills", out_path: str | None = None) -> str:
     """Return the markdown report string (write to out_path if given)."""
 
@@ -57,10 +65,9 @@ def monthly_report(skills_dir: str = "skills", out_path: str | None = None) -> s
                     s = json.load(f)
             except Exception:
                 continue
-            review = s.get("review", {})
-            status = review.get("status", "")
+            status = s.get("review", {}).get("status", "")
             if status == "approved":
-                rc = review.get("risk_class", "A")
+                rc = _risk_class_from_source(s)
                 mk = s.get("categories", {}).get("primary", "other")
                 risk_classes.append(rc)
                 markets.append(mk)
@@ -83,13 +90,14 @@ def monthly_report(skills_dir: str = "skills", out_path: str | None = None) -> s
                     s = json.load(f)
             except Exception:
                 continue
-            review = s.get("review", {})
-            status = review.get("status", "")
+            status = s.get("review", {}).get("status", "")
             if status == "awaiting-sign-off":
-                rc = review.get("risk_class", "A")
+                rc = _risk_class_from_source(s)
                 mk = s.get("categories", {}).get("primary", "other")
                 if rc in awaiting_risk:
                     awaiting_risk[rc] += 1
+                else:
+                    awaiting_risk["unknown"] = awaiting_risk.get("unknown", 0) + 1
                 awaiting_market[mk] += 1
 
     awaiting_total = sum(awaiting_risk.values())
@@ -131,6 +139,15 @@ def monthly_report(skills_dir: str = "skills", out_path: str | None = None) -> s
         except Exception:
             sig_coverage = 0
 
+    # --- Rejection count from reviews/rejected/*.md ---
+    rejected_dir = os.path.join(os.getcwd(), "reviews", "rejected")
+    additional_rejection_count = 0
+    if os.path.isdir(rejected_dir):
+        for rf in os.listdir(rejected_dir):
+            if rf.endswith(".md"):
+                additional_rejection_count += 1
+    rejection_count = additional_rejection_count
+
     lines = []
 
     lines.append("# Darts Monthly Report")
@@ -139,7 +156,7 @@ def monthly_report(skills_dir: str = "skills", out_path: str | None = None) -> s
 
     # Approved by risk class
     lines.append("## Approved by risk class")
-    rc_breakdown = count_by(risk_classes, "A")
+    rc_breakdown = count_by(risk_classes, "unknown")
     for rc in ["A", "B", "C", "unknown"]:
         n = rc_breakdown.get(rc, 0)
         lines.append(f"- **{rc}**: {n}")
@@ -154,16 +171,16 @@ def monthly_report(skills_dir: str = "skills", out_path: str | None = None) -> s
 
     # Awaiting queue
     lines.append("## Awaiting-sign-off queue")
-    for rc in ["A", "B", "C"]:
-        lines.append(f"- **{rc}**: {awaiting_risk[rc]}")
+    for rc in ["A", "B", "C", "unknown"]:
+        lines.append(f"- **{rc}**: {awaiting_risk.get(rc, 0)}")
     lines.append(f"- **Total**: {awaiting_total}")
     lines.append("")
 
     # Markets breakdown for awaiting
-    if awaiting_by_market:
+    if awaiting_market:
         lines.append("- **By market**:")
-        for mk in sorted(awaiting_by_market):
-            lines.append(f"  - {mk}: {awaiting_by_market[mk]}")
+        for mk in sorted(awaiting_market):
+            lines.append(f"  - {mk}: {awaiting_market[mk]}")
     lines.append("")
 
     # Rejections
