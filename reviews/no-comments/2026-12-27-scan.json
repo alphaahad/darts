@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\no-comments",
+ "content_sha256": "86d29c049e93d7ab360ba5dc65f65efbbbd5e79ce01402c6d1912a161ba8f7c5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:20",
+   "source.json:28",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 644,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1101,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5184,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2029,
+   "kind": "text"
+  }
+ ]
+}

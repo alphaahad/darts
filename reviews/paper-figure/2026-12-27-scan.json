@@ -1,0 +1,44 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\paper-figure",
+ "content_sha256": "d1f52eba98763e756b29592ad4e8807307eafadab6f0172181178f17347f69a8",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "davidmathlogic.com": [
+   "SKILL.md:306"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:327",
+   "SKILL.md:327",
+   "SKILL.md:327",
+   "source.json:24"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 648,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 15146,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1986,
+   "kind": "text"
+  }
+ ]
+}

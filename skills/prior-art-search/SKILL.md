@@ -5,11 +5,15 @@ argument-hint: "[invention-description-or-path]"
 allowed-tools: Bash(*), Read, Glob, Grep, WebSearch, WebFetch, Write
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/wanshuiyin/auto-claude-code-research-in-sleep/tree/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/prior-art-search
+
 # Prior Art Search
 
 Search patents and literature for prior art relevant to: **$ARGUMENTS**
 
 Adapted from `/research-lit` for patent-specific searching.
+
+> **Not legal advice.** A prior-art search is an information aid, not a patentability determination or legal advice. Tell the user to consult a qualified patent attorney or agent before filing or relying on the results.
 
 ## Constants
 
@@ -27,7 +31,6 @@ Read the invention description from:
 
 ## Shared References
 
-Load `../shared-references/prior-art-databases.md` for search strategy templates and IPC/CPC classification guidance.
 
 ## Workflow
 

@@ -5,14 +5,17 @@ metadata:
   source-repo: https://github.com/anthropics/knowledge-work-plugins
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/eigent-ai/agent-skills/tree/d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558/skills/pdf-and-documents/legal-work-plugin
+
 # Legal Work Plugin
 
 Anthropic's knowledge work plugin suite — legal plugin for in-house counsel workflows.
 
+> **Not legal advice.** This skill provides workflow support only, not legal advice or a substitute for a qualified lawyer. Tell the user to consult a licensed attorney before acting on any contract, privacy or compliance decision.
+
 ## Source Repository
 
 - **GitHub:** [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
-- **Install upstream:** `npx skills add anthropics/knowledge-work-plugins`
 
 Connects to Slack, Box, Egnyte, Jira, and Microsoft 365 when configured.
 

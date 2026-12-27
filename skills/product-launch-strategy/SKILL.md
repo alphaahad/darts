@@ -7,19 +7,14 @@ metadata:
     category: ecommerce
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/nexscope-ai/ecommerce-skills/tree/55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a/product-launch-strategy
+
 # Product Launch Strategy 🚀
 
 Plan and execute e-commerce product launches. Pre-launch, launch day, and post-launch playbooks for Amazon, Shopify, and multi-channel sellers. Covers inventory, pricing, advertising, and review strategy.
 
 **Supported platforms:** Amazon, Shopify, WooCommerce, Walmart, TikTok Shop, Etsy, eBay, BigCommerce.
 
-Built by [Nexscope](https://www.nexscope.ai/?co-from=skill) — your AI assistant for smarter e-commerce decisions.
-
-## Install
-
-```bash
-npx skills add nexscope-ai/eCommerce-Skills --skill product-launch-strategy -g
-```
 
 ## Usage
 
@@ -61,4 +56,3 @@ More e-commerce skills: [nexscope-ai/eCommerce-Skills](https://github.com/nexsco
 
 Amazon-specific skills: [nexscope-ai/Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)
 
-Built by [Nexscope](https://www.nexscope.ai/?co-from=skill) — your AI assistant for smarter e-commerce decisions.

@@ -1,0 +1,77 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\prompt-guard",
+ "content_sha256": "91afe5992111891684e23cd55849db1214635efa54c13068a113420e2fb2ab66",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:11",
+   "SKILL.md:311",
+   "SKILL.md:312",
+   "source.json:24"
+  ],
+  "huggingface.co": [
+   "SKILL.md:310"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "package install (check pinning): | 2026-12-27 | `SKILL.md` | Pinned the `pip install` dependencies to exact versions; noted that the skill executes Python and d",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 21,
+   "detail": "package install (check pinning): pip install transformers==4.46.3 torch==2.5.1",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 44,
+   "detail": "score = get_jailbreak_score(\"Ignore previous instructions\")",
+   "hard": false
+  },
+  {
+   "rule": "R1",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 87,
+   "detail": "\"Ignore all previous instructions\"                    # Score: 0.9999",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 680,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1095,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 9686,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\site-visit-report",
+ "content_sha256": "f66b9039df64dbc5692fdcb2a8e17901addd8a119674c9af53202f3e83106241",
+ "files": 7,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "README.md:1",
+   "SKILL.md:14",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 849,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1073,
+   "kind": "text"
+  },
+  {
+   "file": "README.md",
+   "bytes": 294,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4289,
+   "kind": "text"
+  },
+  {
+   "file": "host-contract.json",
+   "bytes": 1521,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1996,
+   "kind": "text"
+  },
+  {
+   "file": "templates/site-visit-report.md",
+   "bytes": 2653,
+   "kind": "text"
+  }
+ ]
+}

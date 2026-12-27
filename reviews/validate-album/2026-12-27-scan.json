@@ -1,0 +1,36 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\validate-album",
+ "content_sha256": "1a9bc5445288482bb9b61d0c93e308be45f4637238bd1a5f0902934227d7d2b6",
+ "files": 3,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "creativecommons.org": [
+   "LICENSE:116"
+  ],
+  "github.com": [
+   "source.json:20",
+   "source.json:28"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 6556,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 8995,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2004,
+   "kind": "text"
+  }
+ ]
+}

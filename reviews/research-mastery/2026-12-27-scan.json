@@ -1,0 +1,46 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\research-mastery",
+ "content_sha256": "3d420052aabecafe3f2555fadd861b33e88991beb5a06629ee0e92567a2ecdc2",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "NOTICE:5",
+   "NOTICE:67",
+   "NOTICE:70",
+   "source.json:20",
+   "source.json:28"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195",
+   "NOTICE:11"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 11357,
+   "kind": "text"
+  },
+  {
+   "file": "NOTICE",
+   "bytes": 4401,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7131,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2064,
+   "kind": "text"
+  }
+ ]
+}

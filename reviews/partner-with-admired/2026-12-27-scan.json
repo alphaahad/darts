@@ -1,0 +1,38 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\partner-with-admired",
+ "content_sha256": "c04b2d35e393d15aa11f6e27e2fc9e0a591ebab3461710ec9c6b6e93ba7fe6bf",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "source.json:25",
+   "source.json:33"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "LICENSE",
+   "bytes": 1056,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3072,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2018,
+   "kind": "text"
+  },
+  {
+   "file": "test-prompts.json",
+   "bytes": 1973,
+   "kind": "text"
+  }
+ ]
+}

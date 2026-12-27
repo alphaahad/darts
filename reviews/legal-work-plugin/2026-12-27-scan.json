@@ -1,0 +1,54 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\legal-work-plugin",
+ "content_sha256": "42ddfe24764164168ae83958462d5e60b102a8fc6f047b4fae97f29ac72cf26e",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:5",
+   "SKILL.md:8",
+   "SKILL.md:18",
+   "source.json:24"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:195"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-27 | `SKILL.md` | Removed the unpinned `npx skills add` install line and added a not-legal-advice / licensed-att",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 684,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 11341,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 3379,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1996,
+   "kind": "text"
+  }
+ ]
+}

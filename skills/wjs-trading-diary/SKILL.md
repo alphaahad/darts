@@ -3,7 +3,11 @@ name: wjs-trading-diary
 description: Use when 王建硕 is about to place, has just placed, or is reflecting on an investment trade — 下单前, 下单后, 成交了, 挂单, 建仓, 加仓, 减仓, 卖出, 调仓, 再平衡, 富途截图, 账户体检, 看盘, 亏了, 赚了, 投资复盘, 吃一堑长一智 about money, "记一笔投资", "交易日记", "投资 log", "/wjs-trading-diary". Also when he pastes a brokerage screenshot or fill confirmation.
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/jianshuo/claude-skills/tree/bcc009747d2d2ef01b642d03b7d0f0c4f69a032d/wjs-trading-diary
+
 # wjs-trading-diary（交易日记）
+
+> **非投资建议**：本技能仅提供信息记录与复盘辅助，不构成投资建议或专业理财意见。在任何投资决策前，请咨询具备资质的持牌投资顾问。
 
 ## 核心
 

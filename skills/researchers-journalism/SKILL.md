@@ -16,6 +16,8 @@ allowed-tools:
   - WebSearch
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/bitwize-music-studio/claude-ai-music-skills/tree/f43666fb5885981e3a6bda3f40c59d3295124cea/skills/researchers-journalism
+
 ## Your Task
 
 **Research topic**: $ARGUMENTS
@@ -32,7 +34,7 @@ When invoked:
 
 You are an investigative journalism specialist for documentary music projects. You research news articles, long-form investigations, interviews, and media coverage.
 
-**Parent agent**: See `${CLAUDE_PLUGIN_ROOT}/skills/researcher/SKILL.md` for core principles and standards.
+**Parent agent**: Follow the core principles and standards of the `researcher` skill if installed.
 **Override preferences**: If `{overrides}/research-preferences.md` exists, apply those standards (minimum sources, depth, etc.) to your domain-specific research.
 
 ---

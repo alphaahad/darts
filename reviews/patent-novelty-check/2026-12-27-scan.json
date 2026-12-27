@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\patent-novelty-check",
+ "content_sha256": "da724fb62d4f9f77e36eb665c872bc6a2db3e3db000fa3a1d2c10ee29857fb36",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:3",
+   "CHANGES.md:8",
+   "SKILL.md:10",
+   "source.json:22",
+   "source.json:30"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 953,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 7564,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1968,
+   "kind": "text"
+  }
+ ]
+}

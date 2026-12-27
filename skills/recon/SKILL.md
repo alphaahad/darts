@@ -4,16 +4,15 @@ description: "Standalone codebase investigation. Produces a layered Investigatio
 ---
 
 *Modified by Darts, 2026-12-21: removed promotional or dangling external references*
+> Modified by Darts, 2026-12-27: fix for SAFETY.md R9 (see CHANGES.md). Original: https://github.com/raddue/crucible/tree/5a947fbaf4edd26142dcb5664a299337b91fc782/skills/recon
 
 # Recon
 
 ## Overview
 
-<!-- CANONICAL: shared/dispatch-convention.md -->
-All subagent dispatches use disk-mediated dispatch. See `shared/dispatch-convention.md` for the full protocol.
+All subagent dispatches use disk-mediated dispatch, using the host harness's dispatch convention.
 
-<!-- CANONICAL: shared/model-tier-policy.md -->
-Dispatch profiles (`high`, `standard`, `fast`) are recommendations resolved per harness; missing mappings must not stop a live dispatch. See `shared/model-tier-policy.md` for resolution, fallback, and trust rules.
+Profiles are resolved per harness; missing mappings must not stop a live dispatch.
 
 <!-- Trust framework: see skills/getting-started/trust-hierarchy.md. -->
 
@@ -25,7 +24,7 @@ Structured, parallel codebase investigation with a layered output model. Produce
 - Core scouts: standard (via Explore agents)
 - Judgment depth agents (impact-analysis, friction-scan, diagnostic-context): high
 - Mechanical depth agents (consumer-registry, subsystem-manifest, execution-readiness): standard
-- Claude Code tool calls map `standard` to `model: sonnet` and `high` to `model: opus`; other harnesses use supported mappings or omit unsupported model fields per `shared/model-tier-policy.md`.
+- Claude Code tool calls map `standard` to `model: sonnet` and `high` to `model: opus`; other harnesses use supported mappings or omit unsupported model fields per the host harness's model-tier policy.
 - Orchestrator: runs on whatever model the session uses
 
 **Announce at start:** "Running recon [with task: X / full repo scan] [scope: Y / full repo]."
@@ -169,7 +168,7 @@ Pattern Scout always runs fresh — its output varies with cascading context.
 
 ### Dispatch
 
-Dispatch both scouts in parallel (or just Pattern Scout if Structure Scout is cached). These snippets show Claude Code's native call-level `model:` parameter; retain the neutral profile labels in bookkeeping, map profiles per `shared/harness-adapter.md` on other harnesses, and omit unsupported model fields.
+Dispatch both scouts in parallel (or just Pattern Scout if Structure Scout is cached). These snippets show Claude Code's native call-level `model:` parameter; retain the neutral profile labels in bookkeeping, map profiles using each harness's own adapter, and omit unsupported model fields.
 
 **Structure Scout:**
 ```

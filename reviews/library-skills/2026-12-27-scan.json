@@ -1,0 +1,60 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\library-skills",
+ "content_sha256": "d8c2e88aab62a3489d310334c9a2617d1a521e5abd0445ddff0f4c3d6a9bcd7b",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:12",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "library-skills.io": [
+   "SKILL.md:10"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 18,
+   "detail": "package install (check pinning): - Install project dependencies first, for example with `uv sync` for Python projects or `npm install` / `bun install` for Node.",
+   "hard": false
+  },
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "SKILL.md",
+   "line": 39,
+   "detail": "package install (check pinning): - If installed skill symlinks are broken, dependencies may not be installed yet. Try the project's normal install command first",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 678,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1086,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2905,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1909,
+   "kind": "text"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\using-streamlit-cli",
+ "content_sha256": "952756d51a4a3a4e5e0ce4e2b065a454a6ebdde13bc9d68acc0a335fd2c48aa5",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "docs.streamlit.io": [
+   "SKILL.md:161",
+   "SKILL.md:162",
+   "SKILL.md:163"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 634,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1085,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 4512,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2004,
+   "kind": "text"
+  }
+ ]
+}

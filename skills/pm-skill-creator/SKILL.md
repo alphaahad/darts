@@ -17,6 +17,8 @@ scenarios:
 estimated_time: "10-15 min"
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/deanpeters/product-manager-skills/tree/222e27f4101d38146583874a92720593679dd809/plugins/pm-define/skills/pm-skill-creator
+
 ## Purpose
 
 Walk through the full skill design process interactively — from raw idea or content to a structured, repo-compliant SKILL.md draft. Asks adaptive questions to determine skill type, scope, structure, and content, then generates a ready-to-validate draft.
@@ -70,7 +72,7 @@ Every skill requires these sections in order:
 
 ### Facilitation Source of Truth
 
-Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
+Use a workshop-facilitation protocol (if available in the host setup) as the default interaction style.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
@@ -311,8 +313,8 @@ Start with one. We can build the others after."
 ## References
 
 ### Related Skills
-- [`skill-authoring-workflow`](../skill-authoring-workflow/SKILL.md) — The process checklist and validation gates; use after this skill generates a draft
-- [`workshop-facilitation`](../workshop-facilitation/SKILL.md) — Facilitation protocol for this interactive skill
+- `skill-authoring-workflow` (if installed): the process checklist and validation gates after generating a draft
+- `workshop-facilitation` (if installed): facilitation protocol for this interactive skill
 
 ### Repo Tools
 - `scripts/build-a-skill.sh` — Terminal wizard for section-by-section skill creation
@@ -323,6 +325,6 @@ Start with one. We can build the others after."
 - `scripts/find-a-skill.sh` — Check for overlapping skills before creating
 
 ### Documentation
-- `CLAUDE.md` — Master skill distillation protocol and quality standards
-- `docs/Building PM Skills.md` — Manual skill creation guide
+- The project's skill-authoring standards (if present)
+- The project's manual PM skill creation guide (if present)
 - `docs/Add-a-Skill Utility Guide.md` — Automated creation guide

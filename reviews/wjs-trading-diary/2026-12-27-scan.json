@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\wjs-trading-diary",
+ "content_sha256": "12e4e22056feb4f3e2738e12a97a3614ef9d9bf723f482ef7c2794af9e097018",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:6",
+   "source.json:23",
+   "source.json:31"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 631,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1082,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 5786,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2258,
+   "kind": "text"
+  }
+ ]
+}

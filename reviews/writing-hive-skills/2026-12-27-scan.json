@@ -1,0 +1,56 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\writing-hive-skills",
+ "content_sha256": "66eee60376bbfc674f12774cc1e211ffd7d10369b818ed5236dc7134a0884180",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "agentskills.io": [
+   "SKILL.md:7"
+  ],
+  "github.com": [
+   "CHANGES.md:3",
+   "SKILL.md:10",
+   "source.json:21",
+   "source.json:29"
+  ],
+  "www.apache.org": [
+   "LICENSE:3",
+   "LICENSE:184"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R5",
+   "check": "injection-phrase",
+   "file": "SKILL.md",
+   "line": 87,
+   "detail": "| `allowed-tools` | Experimental. Space-separated pre-approved tools, e.g. `Bash(curl:*) Bash(jq:*) Read` |",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 1043,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 10753,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 10391,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2089,
+   "kind": "text"
+  }
+ ]
+}

@@ -320,6 +320,22 @@ entries short; link to the detailed record instead of copying it.
   - Added trigger descriptions and `## Output format` / `## Example output`
     sections to `seo-ai-visibility`, `smb-router`, and `stripe-docs` (`1/3 -> 3/3`).
 
+## 2026-12-27 - Class A queue Wave 2 (remaining 61)
+
+- Scanned and read all 61 remaining awaiting-sign-off Class A skills against
+  SAFETY.md R1–R24 and section 5 (`reviews/CLASS-A-WAVE2-2026-12-27.md`, fresh
+  scans at `reviews/<id>/2026-12-27-scan.json`). This completes the first-pass
+  audit of all 122 Class A awaiting-sign-off skills across Waves 1 and 2.
+- **44 clean** and ready for human sign-off; **10 fixed in place** (R9/R11/R23/R24:
+  `legal-work-plugin`, `no-comments`, `patent-novelty-check`, `pm-skill-creator`,
+  `prior-art-search`, `product-launch-strategy`, `prompt-guard`, `recon`,
+  `researchers-journalism`, `wjs-trading-diary`); **9 reclassified** (1 `B`:
+  `prompt-guard`; 8 `C`: `manage-desktop-flows`, `obsidian-cli`, `open-pr`,
+  `openclaw-session-cleaner`, `recon`, `session-brain`, `wjs-trading-diary`,
+  `writing-hive-skills`); **1 rejected** (`stock-analysis`, 4 hard R10 failures,
+  `reviews/rejected/stock-analysis.md`).
+- All 60 survivors remain `awaiting-sign-off`; no skill was self-approved.
+
 ## Open items
 
 - **Remaining awaiting queue (110)**: 61 Class A Wave-2 skills, 41 cap-held

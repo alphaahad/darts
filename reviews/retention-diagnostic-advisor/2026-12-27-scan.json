@@ -1,0 +1,41 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\retention-diagnostic-advisor",
+ "content_sha256": "db135e4b6a7a939a606ffd0194755b520fdc068499523456d62d447d0a7e5467",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:278",
+   "SKILL.md:280",
+   "SKILL.md:282",
+   "source.json:24"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 890,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 20850,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13451,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2049,
+   "kind": "text"
+  }
+ ]
+}

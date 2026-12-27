@@ -8,6 +8,7 @@ allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, WebSearch, WebFetch, mcp_
 # Patent Novelty and Non-Obviousness Check
 
 > Modified by Darts, 2026-12-19: added the "Advisory Boundary" section (professional-advice wording, SAFETY.md R23). Original: https://github.com/wanshuiyin/auto-claude-code-research-in-sleep/tree/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/patent-novelty-check
+> Modified by Darts, 2026-12-27: fix for SAFETY.md R9 (see CHANGES.md). Original: https://github.com/wanshuiyin/auto-claude-code-research-in-sleep/tree/cc50a8d9471dc39dbda1c6487ffcb65deeda3e96/skills/patent-novelty-check
 
 > **Before each reviewer slot**, follow Selectable Reviewers:
 > resolve invocation → `.aris/reviewer.json` → Claude Code default (Codex MCP)
@@ -37,8 +38,8 @@ Adapted from `/novelty-check` for patent legal standards. Research novelty is NO
 
 ## Shared References
 
-Load `../shared-references/patent-writing-principles.md` for novelty/non-obviousness standards.
-Load `../shared-references/patent-format-us.md` for 102/103 analysis framework.
+Apply standard novelty and non-obviousness criteria (absolute prior art before the priority date; single-reference vs combination analysis).
+Use the US 35 U.S.C. 102/103 analysis framework and state the jurisdiction whose rules apply.
 
 ## Workflow
 

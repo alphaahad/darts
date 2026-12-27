@@ -1,0 +1,40 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\pm-skill-creator",
+ "content_sha256": "ac15642c833219568cd67903898b2b3c0da5c7ad9567b2fa099265156e7843ba",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:20",
+   "source.json:24",
+   "source.json:32"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 699,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 20850,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 18213,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1959,
+   "kind": "text"
+  }
+ ]
+}

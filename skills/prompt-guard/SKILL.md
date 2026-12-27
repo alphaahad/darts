@@ -8,6 +8,8 @@ tags: [Safety Alignment, Prompt Injection, Jailbreak Detection, Meta, Input Vali
 dependencies: [transformers, torch]
 ---
 
+> Modified by Darts, 2026-12-27: fix for SAFETY.md (see CHANGES.md). Original: https://github.com/orchestra-research/ai-research-skills/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc/07-safety-alignment/prompt-guard
+
 # Prompt Guard - Prompt Injection & Jailbreak Detection
 
 Prompt Guard is an 86M parameter classifier that detects prompt injections and jailbreak attempts in LLM applications.
@@ -16,7 +18,7 @@ Prompt Guard is an 86M parameter classifier that detects prompt injections and j
 
 **Installation**:
 ```bash
-pip install transformers torch
+pip install transformers==4.46.3 torch==2.5.1
 ```
 
 **Basic usage**:

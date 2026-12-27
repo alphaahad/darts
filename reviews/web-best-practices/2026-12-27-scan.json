@@ -1,0 +1,76 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\web-best-practices",
+ "content_sha256": "078e3e2df4659acfd5081ea9dae0ddd61e8bd334cfe64f5369283dc7e66012de",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "api.example.com": [
+   "SKILL.md:51",
+   "SKILL.md:65"
+  ],
+  "cdn.example.com": [
+   "SKILL.md:25",
+   "SKILL.md:29"
+  ],
+  "developer.mozilla.org": [
+   "SKILL.md:619"
+  ],
+  "example.com": [
+   "SKILL.md:24",
+   "SKILL.md:28"
+  ],
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "source.json:23",
+   "source.json:31"
+  ],
+  "maps.example.com": [
+   "SKILL.md:569"
+  ],
+  "observatory.mozilla.org": [
+   "SKILL.md:615"
+  ],
+  "owasp.org": [
+   "SKILL.md:620"
+  ],
+  "securityheaders.com": [
+   "SKILL.md:612"
+  ],
+  "trusted-cdn.com": [
+   "SKILL.md:48"
+  ],
+  "trusted.com": [
+   "SKILL.md:62"
+  ],
+  "validator.w3.org": [
+   "SKILL.md:613"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 864,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1526,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 13809,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 2083,
+   "kind": "text"
+  }
+ ]
+}

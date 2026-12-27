@@ -1,0 +1,50 @@
+{
+ "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\product-launch-strategy",
+ "content_sha256": "499a8b7171f57ce5bf2221fe070cce3eb8bf505d3cf8bbde81b6df9e378b8af7",
+ "files": 4,
+ "code_files": 0,
+ "code_lines": 0,
+ "suggested_min_class": "A",
+ "domains": {
+  "github.com": [
+   "CHANGES.md:4",
+   "SKILL.md:10",
+   "SKILL.md:55",
+   "SKILL.md:57",
+   "source.json:23"
+  ]
+ },
+ "hard_failures": 0,
+ "findings": [
+  {
+   "rule": "R11",
+   "check": "shell-pattern",
+   "file": "CHANGES.md",
+   "line": 11,
+   "detail": "npx runs a package from the registry: | 2026-12-27 | `SKILL.md` | Removed the unpinned `npx skills add nexscope-ai/eCommerce-Skills` install block and unasked N",
+   "hard": false
+  }
+ ],
+ "inventory": [
+  {
+   "file": "CHANGES.md",
+   "bytes": 675,
+   "kind": "text"
+  },
+  {
+   "file": "LICENSE",
+   "bytes": 1067,
+   "kind": "text"
+  },
+  {
+   "file": "SKILL.md",
+   "bytes": 2337,
+   "kind": "text"
+  },
+  {
+   "file": "source.json",
+   "bytes": 1922,
+   "kind": "text"
+  }
+ ]
+}
