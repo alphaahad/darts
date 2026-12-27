@@ -71,12 +71,17 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": "reviews/link-to-note/2026-12-19-scan.json",
     "sandbox_report": "reviews/link-to-note/2026-12-21-sandbox-report.md",
     "checklist": "reviews/link-to-note/2026-12-19-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-27",
+    "next_review_due": "2027-12-27",
+    "reviewers": [
+      "AI first pass",
+      "Independent AI second review (2026-12-27)",
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }

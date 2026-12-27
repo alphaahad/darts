@@ -172,10 +172,10 @@ flowchart TD
   P11S0 --> P12S0
   P12S0 --> P12S1
   subgraph NOW[Current work]
-    N1["Registry: 2569 approved (A 2290, B 196, C 83) and 312 awaiting sign-off (A 122, B 35, C 155)"]
-    N2["Class B/C queue: sandbox reports 190/190"]
-    N3["Independent second reviews: 47/190 written"]
-    N4["Maintainer sign-off: pending for all 190 queued skills"]
+    N1["Registry: 2716 approved (A 2290, B 215, C 211) and 165 awaiting sign-off (A 122, B 16, C 27)"]
+    N2["Class B/C queue: sandbox reports 43/43"]
+    N3["Independent second reviews: 10/43 written"]
+    N4["Maintainer sign-off: pending for all 43 queued skills"]
   end
   P12S1 --> N1
   N1 --> N2 --> N3 --> N4
