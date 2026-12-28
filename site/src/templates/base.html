@@ -53,25 +53,18 @@ $preview_banner
 
 <div class="nav-backdrop" id="nav-backdrop" hidden></div>
 <div class="nav-overlay" id="nav-overlay" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
-  <div class="drawer-float">
-    <div class="float-card">
-      <span class="caption-mono">+ (Safety Standard)</span>
-      <h3>Every file read. Zero ad trackers.</h3>
-      <p>Each Dart is pinned to an exact upstream commit, scanned for hidden instructions, and credited to its author.</p>
-      <a class="float-pill" href="${root}safety/">Read Standard &rarr;</a>
-    </div>
-  </div>
   <nav class="drawer-panel" aria-label="Main navigation">
     <div class="drawer-top">
-      <span>+ (Navigation)</span>
+      <span class="drawer-brand">DARTS &middot; + (Navigation)</span>
       <button type="button" class="drawer-close" data-menu-close aria-label="Close navigation">&times;</button>
     </div>
-    <ul class="drawer-links">
-      <li><a href="${root}"><span>Home</span><span>&rarr;</span></a></li>
+    <ul class="drawer-links" role="list">
+      <li><a href="${root}"$home_cur><span class="nav-idx">01</span><span class="nav-title">Home</span><span class="nav-sub">Overview &amp; instant search</span><span class="nav-arrow" aria-hidden="true">&rarr;</span></a></li>
       $nav
     </ul>
     <div class="drawer-foot">
-      Created by Ahad Nadeem &middot; MIT &amp; CC BY 4.0 &middot; <a href="https://github.com/alphaahad" rel="noopener noreferrer">GitHub</a>
+      <span>Created by Ahad Nadeem &middot; MIT &amp; CC BY 4.0</span>
+      <a href="https://github.com/alphaahad/darts" rel="noopener noreferrer">GitHub &rarr;</a>
     </div>
   </nav>
 </div>

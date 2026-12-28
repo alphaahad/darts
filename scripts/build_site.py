@@ -316,14 +316,29 @@ class Site:
         depth = rel_path.count("/")
         root = root_override if root_override is not None else ("../" * depth)
         nav = []
-        for key, href, label in [("browse", "markets/", "Browse Fields"), ("kits", "kits/", "Curated Kits"),
-                                 ("safety", "safety/", "Safety Standard"),
-                                 ("credits", "credits/", "Credits Policy"), ("contribute", "contribute/", "Suggest a Skill"),
-                                 ("proof", "proof/", "Proof Sheet"), ("stats", "stats/", "Stats"),
-                                 ("policy", "policy/", "Policy Packs"), ("clients", "clients/", "Client Setup"),
-                                 ("developers", "developers/", "API Docs"), ("about", "about/", "About")]:
+        nav_items = [
+            ("browse", "markets/", "Browse Fields", "19 fields & 135 roles"),
+            ("kits", "kits/", "Curated Kits", "7 ready-to-use bundles"),
+            ("clients", "clients/", "Client Setup", "Remote MCP for 10 clients"),
+            ("proof", "proof/", "Proof Sheet", "Audits, hashes & signing"),
+            ("stats", "stats/", "Stats", "Live activity & funnels"),
+            ("policy", "policy/", "Policy Packs", "Filtered JSON packs"),
+            ("developers", "developers/", "API Docs", "Public REST API v1 & MCP"),
+            ("safety", "safety/", "Safety Standard", "Risk classes & rules R1–R24"),
+            ("credits", "credits/", "Credits Policy", "Attribution & licences"),
+            ("contribute", "contribute/", "Suggest a Skill", "Submit or report an issue"),
+            ("about", "about/", "About", "Mission, privacy & contact"),
+        ]
+        for idx, (key, href, label, sub) in enumerate(nav_items, start=2):
             cur = ' aria-current="page"' if key == current else ""
-            nav.append(f'<li><a href="{root}{href}"{cur}><span>{label}</span><span>&rarr;</span></a></li>')
+            nav.append(
+                f'<li><a href="{root}{href}"{cur}>'
+                f'<span class="nav-idx">{idx:02d}</span>'
+                f'<span class="nav-title">{label}</span>'
+                f'<span class="nav-sub">{esc(sub)}</span>'
+                f'<span class="nav-arrow" aria-hidden="true">&rarr;</span></a></li>'
+            )
+        home_cur = ' aria-current="page"' if body_class == "home" else ""
         banner = ""
         if self.preview:
             banner = ('<div class="preview-banner" role="note"><div class="wrap">'
@@ -335,7 +350,7 @@ class Site:
         self.pages.append(rel_path)
         out = self.tpl["base"].substitute(
             title=esc(title), description=esc(description), canonical=esc(canonical), root=root, body=body,
-            nav="\n".join(nav), preview_banner=banner, body_class=body_class,
+            nav="\n".join(nav), home_cur=home_cur, preview_banner=banner, body_class=body_class,
             intro_script=intro, repo=REPO_URL, year=dt.date.today().year, asset_v=self._asset_version(),
         )
         dest = DIST / rel_path
