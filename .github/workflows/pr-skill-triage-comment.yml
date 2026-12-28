@@ -1,0 +1,43 @@
+name: PR skill triage comment
+
+# Step 2 of 2. Has write access to pull requests, so it NEVER checks out or runs PR code. It only
+# downloads the text produced by "PR skill triage", validates it, and posts one sticky comment.
+
+on:
+  workflow_run:
+    workflows: ["PR skill triage"]
+    types: [completed]
+
+permissions:
+  actions: read
+  pull-requests: write
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download triage result
+        uses: actions/download-artifact@v4
+        with:
+          name: pr-skill-triage
+          github-token: ${{ github.token }}
+          run-id: ${{ github.event.workflow_run.id }}
+
+      - name: Post or update the sticky comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          PR="$(tr -d '[:space:]' < pr-number.txt)"
+          case "$PR" in (''|*[!0-9]*) echo "bad PR number"; exit 1;; esac
+          head -n 1 triage-comment.md | grep -qx '<!-- darts-pr-triage -->' || { echo "unexpected comment file"; exit 1; }
+          if [ "$(wc -c < triage-comment.md)" -gt 65000 ]; then echo "comment too large"; exit 1; fi
+          EXISTING="$(gh api "repos/${REPO}/issues/${PR}/comments?per_page=100" --jq '[.[] | select(.body | startswith("<!-- darts-pr-triage -->")) | .id] | first // empty')"
+          if [ -n "$EXISTING" ]; then
+            gh api --method PATCH "repos/${REPO}/issues/comments/${EXISTING}" -F body=@triage-comment.md > /dev/null
+          else
+            gh api --method POST "repos/${REPO}/issues/${PR}/comments" -F body=@triage-comment.md > /dev/null
+          fi

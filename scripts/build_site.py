@@ -312,13 +312,16 @@ class Site:
             self._asset_v = h.hexdigest()[:8]
         return self._asset_v
 
-    def page(self, rel_path: str, title: str, body: str, description: str, current: str = "", body_class: str = "", root_override: str | None = None):
+    def page(self, rel_path: str, title: str, body: str, description: str, current: str = "", body_class: str = "",
+             root_override: str | None = None, html_lang: str = "en-GB", extra_head: str = ""):
         depth = rel_path.count("/")
         root = root_override if root_override is not None else ("../" * depth)
         nav = []
+        if not hasattr(self, "_kit_total"):
+            self._kit_total = len(list((ROOT / "kits").glob("*.json"))) if (ROOT / "kits").is_dir() else 0
         nav_items = [
             ("browse", "markets/", "Browse Fields", "19 fields & 135 roles"),
-            ("kits", "kits/", "Curated Kits", "7 ready-to-use bundles"),
+            ("kits", "kits/", "Curated Kits", f"{self._kit_total} ready-to-use bundles"),
             ("clients", "clients/", "Client Setup", "Remote MCP for 10 clients"),
             ("proof", "proof/", "Proof Sheet", "Audits, hashes & signing"),
             ("stats", "stats/", "Stats", "Live activity & funnels"),
@@ -352,6 +355,7 @@ class Site:
             title=esc(title), description=esc(description), canonical=esc(canonical), root=root, body=body,
             nav="\n".join(nav), home_cur=home_cur, preview_banner=banner, body_class=body_class,
             intro_script=intro, repo=REPO_URL, year=dt.date.today().year, asset_v=self._asset_version(),
+            html_lang=esc(html_lang), extra_head=extra_head,
         )
         dest = DIST / rel_path
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -940,15 +944,60 @@ class Site:
                   "Curated bundles of approved Darts skills for one job, with a single zip download.",
                   "kits")
 
+    def _i18n_meta(self) -> dict:
+        meta_path = SRC / "i18n" / "meta.json"
+        if not meta_path.is_file():
+            return {"languages": [], "segments": {}}
+        return json.loads(meta_path.read_text(encoding="utf-8"))
+
+    def _i18n_controls(self, seg: str, active_code: str, root: str, meta: dict) -> tuple[str, str]:
+        if seg not in meta.get("segments", {}):
+            return "", ""
+        langs = meta.get("languages", [])
+        pills = []
+        alts = []
+        for entry in langs:
+            code = entry["code"]
+            label = entry["label"]
+            href = f"{root}for/{seg}/" if code == "en" else f"{root}for/{seg}/{code}/"
+            cur = ' aria-current="page"' if code == active_code else ""
+            pills.append(f'<a class="lang-pill" href="{esc(href)}" lang="{esc(entry["html_lang"])}"{cur}>{esc(label)}</a>')
+            abs_href = page_url(f"for/{seg}/index.html") if code == "en" else page_url(f"for/{seg}/{code}/index.html")
+            alts.append(f'<link rel="alternate" hreflang="{esc(code)}" href="{esc(abs_href)}">\n')
+        alts.append(f'<link rel="alternate" hreflang="x-default" href="{esc(page_url(f"for/{seg}/index.html"))}">\n')
+        bar = '<nav class="lang-bar" aria-label="Language">\n  <span class="lang-label">Language</span>\n  ' + "\n  ".join(pills) + "\n</nav>"
+        return bar, "".join(alts)
+
     def build_landings(self):
+        meta = self._i18n_meta()
         for f in sorted((SRC / "templates").glob("for-*.html")):
             seg = f.stem[4:]
             if not re.match(r"^[a-z0-9][a-z0-9-]{0,60}$", seg):
                 self.warnings.append(f"landing template {f.name}: bad segment name; skipped")
                 continue
-            body = string.Template(f.read_text(encoding="utf-8")).substitute(root="../../", repo=REPO_URL)
+            lang_bar, extra_head = self._i18n_controls(seg, "en", "../../", meta)
+            body = string.Template(f.read_text(encoding="utf-8")).substitute(
+                root="../../", repo=REPO_URL, lang_bar=lang_bar
+            )
             self.page(f"for/{seg}/index.html", f"Darts for {seg.replace('-', ' ').title()} | Darts",
-                      body, f"Safety-reviewed AI skills for {seg.replace('-', ' ')}.")
+                      body, f"Safety-reviewed AI skills for {seg.replace('-', ' ')}.", extra_head=extra_head)
+
+    def build_translations(self):
+        meta = self._i18n_meta()
+        langs = {entry["code"]: entry for entry in meta.get("languages", [])}
+        for seg, by_lang in sorted(meta.get("segments", {}).items()):
+            for code, info in sorted(by_lang.items()):
+                tpl_path = SRC / "i18n" / code / f"{seg}.html"
+                if not tpl_path.is_file():
+                    self.warnings.append(f"missing translation template: {tpl_path.relative_to(ROOT)}")
+                    continue
+                lang_bar, extra_head = self._i18n_controls(seg, code, "../../../", meta)
+                body = string.Template(tpl_path.read_text(encoding="utf-8")).substitute(
+                    root="../../../", repo=REPO_URL, lang_bar=lang_bar
+                )
+                html_lang = langs.get(code, {}).get("html_lang", code)
+                self.page(f"for/{seg}/{code}/index.html", info["title"], body, info["description"],
+                          html_lang=html_lang, extra_head=extra_head)
 
     def build_clients(self):
         data = json.loads((SRC / "clients.json").read_text(encoding="utf-8"))
@@ -1258,6 +1307,7 @@ class Site:
             self.build_skill(s)
         self.build_static()
         self.build_landings()
+        self.build_translations()
         self.build_clients()
         self.build_kits()
         self.build_policy()

@@ -19,3 +19,5 @@
 ## Sign-off
 
 - [ ] Every commit is signed off (`git commit -s`) under the [Developer Certificate of Origin](https://developercertificate.org/)
+
+*(When your PR touches `skills/`, `kits/`, `reviews/`, `schema/`, or policy files, an automated read-only triage bot will post an advisory checklist comment — fix any **FAIL** items before requesting maintainer review.)*

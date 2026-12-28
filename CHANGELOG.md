@@ -2,6 +2,14 @@
 
 Changes to Darts's standards and policies. Skill additions and removals are recorded in their own review records.
 
+## 2026-12-28
+
+- **Registry milestone**: crossed **3,014 approved skills** (`19` markets, `135` roles, `0` empty roles), all RSA-2048 signed in `signatures/registry.json`.
+- **MCP v3.1.0 & Search v2**: `resources/templates/list`, cursor-paginated `resources/list`, single-round-trip `include_top`, `detail="outline"`/`section` progressive disclosure, and Search v2 thin-market/everyday synonym parity across `api/_search.py` and `site/src/assets/search.js`.
+- **Cookieless aggregate analytics**: `api/_analytics.py`, `/api/event`, `/api/metrics`, and `/stats/` dashboard (honours `DNT`/`GPC`, zero cookies/IPs/raw queries).
+- **12 curated kits & 15 multilingual starter pages**: expanded from `7` to `12` kits (`solo-founder-launch`, `academic-researcher`, `real-estate-and-trades`, `personal-finance-reset`, `devops-incident-response`) and added `es`/`fr`/`de`/`hi`/`pt` editions at `/for/<segment>/<lang>/` (`site/src/i18n/`).
+- **Phase 5 automation**: added weekly read-only upstream drift watch (`scripts/check_upstream_drift.py`, `.github/workflows/upstream-watch.yml`), safe two-step community PR triage bot (`scripts/pr_triage.py`, `pr-skill-triage.yml`, `pr-skill-triage-comment.yml`), `check_stale_reviews.py`, `monthly_report.py`, and `check_live_health.py`.
+
 ## 2026-12-21 (later)
 
 - **Public API v1** (`api/v1.py`, `/developers/`): read-only JSON endpoints with

@@ -1,0 +1,52 @@
+name: Upstream drift watch
+
+# Read-only weekly look at what upstream skill repositories have done since we pinned them.
+# It reports security-looking commits that touch our pinned skill paths. It never edits a
+# skill, never approves anything and never opens a PR. Not related to scan-full.yml.
+
+on:
+  schedule:
+    # Mondays 03:00 UTC. A rotating slice (ISO week modulo 4) means every repo is checked monthly.
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      slice:
+        description: "Slice number to check (blank = this ISO week's slice)"
+        required: false
+        default: ""
+      repo:
+        description: "Check one upstream repo only (owner/name, blank = whole slice)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build upstream drift digest
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SLICE: ${{ github.event.inputs.slice }}
+          REPO: ${{ github.event.inputs.repo }}
+        run: |
+          set -eu
+          ARGS=""
+          if [ -n "${SLICE}" ]; then ARGS="${ARGS} --slice ${SLICE}"; fi
+          if [ -n "${REPO}" ]; then ARGS="${ARGS} --repo ${REPO}"; fi
+          python scripts/check_upstream_drift.py ${ARGS} --out upstream-drift.md --json upstream-drift.json > /dev/null
+          cat upstream-drift.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload digest
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-drift-digest
+          path: |
+            upstream-drift.md
+            upstream-drift.json

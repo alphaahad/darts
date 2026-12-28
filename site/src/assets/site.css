@@ -676,6 +676,12 @@ body:not(.home) main { padding-top: 5.5rem; }
 .facets fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
 .facets legend { font: 600 .75rem var(--mono-ui); text-transform: uppercase; color: var(--ink-2); margin-bottom: .45rem; }
 .chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+
+.lang-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin: 0 0 1.25rem; }
+.lang-label { font: 500 .78rem var(--mono-ui); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-right: .25rem; }
+.lang-pill { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .35rem .75rem; border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink); font: 400 .84rem var(--mono-ui); text-decoration: none; }
+.lang-pill:hover { border-color: var(--ink); background: var(--bg); }
+.lang-pill[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .chip { position: relative; cursor: pointer; }
 .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
 .chip > span { display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .65rem; border: 1px solid var(--rule); background: var(--surface); font: 400 .8125rem var(--sans); }

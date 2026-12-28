@@ -19,6 +19,7 @@ Before suggesting, a quick check saves everyone time:
 4. Complete [templates/review-checklist.md](templates/review-checklist.md) and save it in `reviews/<skill-id>/`.
 5. If you changed anything (including converting it for another tool), add `CHANGES.md` from [templates/CHANGES.md](templates/CHANGES.md) and mark each changed file.
 6. Open a pull request. **You cannot be the approving reviewer of a skill you submitted or wrote.**
+   An automated read-only triage bot (`.github/workflows/pr-skill-triage.yml` + `scripts/pr_triage.py`) posts an advisory checklist comment checking schema validity, content hashes, `scan_skill.py`, risk class, licence files, `CHANGES.md`, `R23` wording, source concentration, and DCO sign-off. It never executes PR code and never approves skills.
 
 ## 3. Review skills
 

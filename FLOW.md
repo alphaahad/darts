@@ -331,13 +331,25 @@ flowchart TD
   end
   P30S3 --> P31S0
   P31S0 --> P31S1
+  subgraph P32[2026-12-28 - Zero-involvement roadmap build (Drift watch, PR triage bot, 12 kits, 15 i18n pages, Search v2)]
+    P32S0["Upstream drift and security watch (Horizon 2.2)"]
+    P32S1["Community PR triage bot (Horizon 3.3)"]
+    P32S2["5 new curated kits (7 - 12)"]
+    P32S3["Multilingual starter pages (Horizon 3.2)"]
+    P32S4["Search v2 and live health fix (Horizon 3.4)"]
+  end
+  P31S1 --> P32S0
+  P32S0 --> P32S1
+  P32S1 --> P32S2
+  P32S2 --> P32S3
+  P32S3 --> P32S4
   subgraph NOW[Current work]
     N1["Registry: 3014 approved (A 2569, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P31S1 --> N1
+  P32S4 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Cap-held awaiting queue (41 Class B/C skills)"]

@@ -42,7 +42,16 @@
     email: ["outreach", "newsletter", "reply", "cold", "inbox"],
     linkedin: ["social", "content", "outreach", "marketing", "post", "newsletter", "personal"],
     distribution: ["marketing", "launch", "growth", "social", "channel", "content", "campaign"],
-    grow: ["growth", "marketing", "acquisition", "launch", "audience", "distribution"]
+    grow: ["growth", "marketing", "acquisition", "launch", "audience", "distribution"],
+    plumber: ["plumbing", "trades", "contractor", "quote", "repair"],
+    escrow: ["property", "closing", "real", "lease", "contract"],
+    "401k": ["retirement", "pension", "investing", "finance", "savings"],
+    taxation: ["tax", "deduction", "filing", "accounting", "finance"],
+    dissertation: ["thesis", "academic", "research", "paper", "writing"],
+    bibliography: ["citation", "citations", "reference", "references", "academic"],
+    k8s: ["kubernetes", "container", "cluster", "devops", "helm"],
+    groceries: ["grocery", "meal", "food", "budget", "shopping"],
+    passport: ["visa", "travel", "embassy", "immigration", "documents"]
   };
 
   function terms(q) {

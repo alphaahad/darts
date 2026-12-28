@@ -1,0 +1,33 @@
+{
+  "languages": [
+    {"code": "en", "html_lang": "en-GB", "label": "English"},
+    {"code": "es", "html_lang": "es", "label": "Español"},
+    {"code": "fr", "html_lang": "fr", "label": "Français"},
+    {"code": "de", "html_lang": "de", "label": "Deutsch"},
+    {"code": "hi", "html_lang": "hi", "label": "हिन्दी"},
+    {"code": "pt", "html_lang": "pt", "label": "Português"}
+  ],
+  "segments": {
+    "everyday": {
+      "es": {"title": "Darts para el día a día | Darts", "description": "Habilidades de IA revisadas y gratuitas para la vida cotidiana: correo, contraseñas, phishing y copias de seguridad."},
+      "fr": {"title": "Darts pour le quotidien | Darts", "description": "Compétences IA gratuites et vérifiées pour la vie de tous les jours : boîte mail, mots de passe, hameçonnage et sauvegardes."},
+      "de": {"title": "Darts für den Alltag | Darts", "description": "Geprüfte, kostenlose KI-Skills für den Alltag: Postfach, Passwörter, Phishing und Backups."},
+      "hi": {"title": "रोज़मर्रा की ज़िंदगी के लिए Darts | Darts", "description": "रोज़मर्रा के कामों के लिए मुफ़्त और सुरक्षित AI स्किल्स: इनबॉक्स, पासवर्ड, फ़िशिंग और बैकअप।"},
+      "pt": {"title": "Darts para o dia a dia | Darts", "description": "Habilidades de IA gratuitas e revisadas para o cotidiano: caixa de entrada, senhas, phishing e backups."}
+    },
+    "job-seekers": {
+      "es": {"title": "Darts para buscar empleo | Darts", "description": "Habilidades de IA gratuitas y revisadas para buscar trabajo: currículum, seguimiento de postulaciones, referencias y entrevistas."},
+      "fr": {"title": "Darts pour la recherche d'emploi | Darts", "description": "Compétences IA gratuites et vérifiées pour trouver un emploi : CV, candidatures, références et entretiens."},
+      "de": {"title": "Darts für Jobsuchende | Darts", "description": "Geprüfte, kostenlose KI-Skills für die Jobsuche: Lebenslauf, Bewerbungs-Tracker, Referenzen und Vorstellungsgespräche."},
+      "hi": {"title": "नौकरी खोजने वालों के लिए Darts | Darts", "description": "नौकरी खोजने के लिए मुफ़्त और सुरक्षित AI स्किल्स: रेज़्यूमे, आवेदन ट्रैकर, रेफ़रेंस और इंटरव्यू तैयारी।"},
+      "pt": {"title": "Darts para quem busca emprego | Darts", "description": "Habilidades de IA gratuitas e revisadas para conseguir trabalho: currículo, controle de vagas, referências e entrevistas."}
+    },
+    "teachers": {
+      "es": {"title": "Darts para docentes | Darts", "description": "Habilidades de IA gratuitas y revisadas para docentes: planes de clase, rúbricas, mensajes a familias y adaptaciones."},
+      "fr": {"title": "Darts pour les enseignants | Darts", "description": "Compétences IA gratuites et vérifiées pour les enseignants : plans de cours, grilles d'évaluation, messages aux parents et retours."},
+      "de": {"title": "Darts für Lehrkräfte | Darts", "description": "Geprüfte, kostenlose KI-Skills für Lehrkräfte: Unterrichtspläne, Bewertungsraster, Elternnachrichten und Feedback."},
+      "hi": {"title": "शिक्षकों के लिए Darts | Darts", "description": "शिक्षकों के लिए मुफ़्त और सुरक्षित AI स्किल्स: लेसन प्लान, रूब्रिक, अभिभावक संदेश और छात्र फ़ीडबैक।"},
+      "pt": {"title": "Darts para professores | Darts", "description": "Habilidades de IA gratuitas e revisadas para professores: planos de aula, rubricas, recados às famílias e feedback."}
+    }
+  }
+}

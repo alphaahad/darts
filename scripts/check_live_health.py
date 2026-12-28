@@ -33,6 +33,16 @@ HEALTH_SCHEMA = {
     },
 }
 
+V1_ROOT_SCHEMA = {
+    "type": "object",
+    "required": ["api_version", "credit_notice", "endpoints"],
+    "properties": {
+        "api_version": {"type": "string"},
+        "credit_notice": {"type": "string"},
+        "endpoints": {"type": "array"},
+    },
+}
+
 V1_INDEX_SCHEMA = {
     "type": "object",
     "required": ["api_version", "credit_notice", "total", "skills"],
@@ -71,6 +81,24 @@ def validate_health_schema(data: dict) -> list[str]:
     return errors
 
 
+def validate_v1_root(data: dict) -> list[str]:
+    """Validate /api/v1 root discovery payload."""
+    errors = []
+    if not isinstance(data, dict):
+        return ["payload is not a dict"]
+    for key in V1_ROOT_SCHEMA["required"]:
+        if key not in data:
+            errors.append(f"missing required key: {key}")
+    for key, schema in V1_ROOT_SCHEMA["properties"].items():
+        if key in data:
+            expected_type = schema.get("type")
+            if expected_type == "string" and not isinstance(data[key], str):
+                errors.append(f"{key} is not a string")
+            elif expected_type == "array" and not isinstance(data[key], list):
+                errors.append(f"{key} is not an array")
+    return errors
+
+
 def validate_v1_index(data: dict) -> list[str]:
     """Validate /api/v1/ index response against expected schema."""
     errors = []
@@ -95,7 +123,7 @@ def validate_v1_index(data: dict) -> list[str]:
 
 def run_health_check_live(url: str) -> dict:
     """Run live HTTP check against the given URL."""
-    results = {"url": url, "health": {}, "v1": {}, "errors": []}
+    results = {"url": url, "health": {}, "v1": {}, "v1_skills": {}, "errors": []}
     import urllib.request
 
     # Check /api/health
@@ -107,7 +135,7 @@ def run_health_check_live(url: str) -> dict:
     except Exception as e:
         results["errors"].append(f"health check failed: {e}")
 
-    # Check /api/v1
+    # Check /api/v1 discovery root
     v1_url = f"{url.rstrip('/')}/api/v1"
     try:
         req = urllib.request.Request(v1_url, headers={"User-Agent": "darts-check-live/1.0"})
@@ -115,6 +143,15 @@ def run_health_check_live(url: str) -> dict:
             results["v1"] = json.loads(r.read().decode("utf-8"))
     except Exception as e:
         results["errors"].append(f"v1 check failed: {e}")
+
+    # Check /api/v1/skills?limit=1
+    skills_url = f"{url.rstrip('/')}/api/v1/skills?limit=1"
+    try:
+        req = urllib.request.Request(skills_url, headers={"User-Agent": "darts-check-live/1.0"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            results["v1_skills"] = json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        results["errors"].append(f"v1_skills check failed: {e}")
 
     return results
 
@@ -164,14 +201,19 @@ def main() -> int:
     live_results = {}
     if args.url:
         live_results = run_health_check_live(args.url)
-        if "health" in live_results and "errors" not in live_results.get("health", {}):
+        errors.extend(live_results.get("errors", []))
+        if live_results.get("health"):
             h_errors = validate_health_schema(live_results["health"])
             if h_errors:
                 errors.append(f"live /api/health schema errors: {h_errors}")
-        if "v1" in live_results and "errors" not in live_results.get("v1", {}):
-            v_errors = validate_v1_index(live_results["v1"])
+        if live_results.get("v1"):
+            r_errors = validate_v1_root(live_results["v1"])
+            if r_errors:
+                errors.append(f"live /api/v1 schema errors: {r_errors}")
+        if live_results.get("v1_skills"):
+            v_errors = validate_v1_index(live_results["v1_skills"])
             if v_errors:
-                errors.append(f"live /api/v1 schema errors: {v_errors}")
+                errors.append(f"live /api/v1/skills schema errors: {v_errors}")
 
     # Output
     if args.json:
