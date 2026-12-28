@@ -305,9 +305,9 @@ class Site:
     def _asset_version(self) -> str:
         if not hasattr(self, "_asset_v"):
             h = hashlib.sha256()
-            for name in ("site.css", "site.js", "search.js", "stats.js", "footer-dots.js"):
-                p = SRC / "assets" / name
+            for p in sorted((SRC / "assets").iterdir()):
                 if p.is_file():
+                    h.update(p.name.encode("utf-8"))
                     h.update(p.read_bytes())
             self._asset_v = h.hexdigest()[:8]
         return self._asset_v
@@ -316,7 +316,8 @@ class Site:
         depth = rel_path.count("/")
         root = root_override if root_override is not None else ("../" * depth)
         nav = []
-        for key, href, label in [("browse", "markets/", "Browse Fields"), ("safety", "safety/", "Safety Standard"),
+        for key, href, label in [("browse", "markets/", "Browse Fields"), ("kits", "kits/", "Curated Kits"),
+                                 ("safety", "safety/", "Safety Standard"),
                                  ("credits", "credits/", "Credits Policy"), ("contribute", "contribute/", "Suggest a Skill"),
                                  ("proof", "proof/", "Proof Sheet"), ("stats", "stats/", "Stats"),
                                  ("policy", "policy/", "Policy Packs"), ("clients", "clients/", "Client Setup"),
@@ -328,7 +329,8 @@ class Site:
             banner = ('<div class="preview-banner" role="note"><div class="wrap">'
                       "<strong>Preview build.</strong> This copy includes skills still awaiting human sign-off. "
                       "They are marked on every page and are not part of the public site yet.</div></div>")
-        intro = f'\n<script src="{root}assets/intro.js"></script>' if body_class == "home" else ""
+        av = self._asset_version()
+        intro = f'\n<script src="{root}assets/intro.js?v={av}"></script>' if body_class == "home" else ""
         canonical = page_url(rel_path)
         self.pages.append(rel_path)
         out = self.tpl["base"].substitute(
@@ -804,6 +806,7 @@ class Site:
         body = self.tpl["home"].substitute(
             root=root, everyday_roles="".join(ev_rows), fields="".join(fields),
             count=esc(count_txt), n_markets=len(self.markets), n_roles=len(self.roles), repo=REPO_URL,
+            asset_v=self._asset_version(),
         )
         self.page("index.html", "Darts: precision verified skills for your AI assistant", body,
                   "Free, safety-reviewed skills (Darts) that teach Claude, Gemini and Codex how to handle everyday life and work cleanly.",
@@ -1015,10 +1018,11 @@ class Site:
         rejected = pc["rejected"]
         clean = pc["verdicts"].get("CLEAN", 0)
         review = pc["verdicts"].get("REVIEW", 0)
+        unrec = max(0, pc["reports"] - clean - review)
         return [
             ("Approved darts", f"{len(approved):,}", f"Class A {risk['A']:,} · Class B {risk['B']:,} · Class C {risk['C']:,}"),
             ("Rejected after review", f"{rejected:,}", "Reasons kept in the public review records"),
-            ("Sandbox reports", f"{pc['reports']:,}", f"Class B/C runs: {clean:,} clean, {review:,} flagged for reviewer follow-up"),
+            ("Sandbox reports", f"{pc['reports']:,}", f"Class B/C runs: {clean:,} clean, {review:,} flagged, {unrec:,} unrecorded"),
             ("Content hashes", f"{len(approved):,}", "SHA-256 pinned for every approved dart"),
         ]
 
@@ -1167,10 +1171,12 @@ class Site:
             }
             (out_dir / f"{pid}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
             cards.append(
+                f'<article class="pack-card">'
                 f'<h2>{esc(title)}</h2><p>{esc(guarantee)}</p>'
-                f'<p><strong>{len(chosen):,}</strong> darts &middot; '
-                f'<a href="../policy/{esc(pid)}.json"><code>/policy/{esc(pid)}.json</code></a></p>'
-                f'<p class="small">Rule: <code>{esc(rule)}</code></p>'
+                f'<div class="pack-card-foot">'
+                f'<p><strong>{len(chosen):,}</strong> darts &middot; <span class="small">Rule: <code>{esc(rule)}</code></span></p>'
+                f'<a class="btn btn-secondary" href="../policy/{esc(pid)}.json">Download JSON &rarr;</a>'
+                f'</div></article>'
             )
         body = self.tpl["policy"].substitute(root="../", packs="\n".join(cards))
         self.page("policy/index.html", "Policy packs | Darts",

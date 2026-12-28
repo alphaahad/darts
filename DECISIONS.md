@@ -413,6 +413,13 @@ esearch-finance, and aligned
 - Added live 7-day / 30-day KPIs, daily bars, conversion funnels (Website, MCP v3, Kits), and top lists to `/stats/` via `site/src/assets/stats.js` and updated honest privacy copy across `site/src/templates/about.html`, `base.html`, `stats.html`, `site/README.md`, and `AGENTS.md`.
 - Added unit tests in `tests/test_analytics.py` (privacy scrubbing, allow-lists, funnel math, graceful no-op).
 
+## 2026-12-28 - Frontend-Only E2E QA Audit & Remediation
+
+- Executed a dedicated frontend-only E2E QA sweep (`reviews/FE-E2E-QA-REPORT-2026-12-28.md`) across all 23 templates, 5 JS modules, 5 self-hosted fonts, and 4 viewports (`1440px`, `768px`, `390px`, `360px`) in headless Chrome under production `vercel.json` CSP headers.
+- Fixed unstyled/overflowing `<pre><code>` blocks across `/clients/*`, `/developers/`, `/about/`, and skill pages with a dark Swiss Atelier code slab (`overflow-x: auto`) plus automatic 44px Copy buttons and clipboard fallback in `site/src/assets/site.js`.
+- Fixed long URL overflow on skill pages (`min-width: 0` on `.skill-grid > *`, `overflow-wrap: anywhere`), upgraded mobile tap targets (`.copy`, `[data-clear]`, `.facets button`, `.range-btn`) to `44px` (`2.75rem`), added focus trap + scroll lock to the navigation drawer, added `/kits/` to the drawer and Kits/Clients/Proof/Stats to the footer, hashed all assets in `_asset_version()` (`intro.js`, `hero-mural.jpg`, `favicon.svg` now versioned), polished `/policy/` into `.pack-card` panels, updated `/proof/` sandbox counts (`33 unrecorded`), and replaced `Zero Tracking` in `home.html` with `No Cookies`.
+- Added deterministic regression guards in `tests/test_fe_sanity.py` (CSP inline-style/handler ban, `?v=` cache-busting, stale copy/mojibake ban, and critical CSS presence).
+
 ## Open items
 
 - **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).

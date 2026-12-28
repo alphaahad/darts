@@ -217,12 +217,20 @@
   });
 
   /* ------------------------------------------------------------ copy buttons */
-  document.querySelectorAll("[data-copy]").forEach(function (btn) {
+  function fallbackCopy(text, done) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", ""); ta.className = "visually-hidden";
+    document.body.appendChild(ta); ta.select();
+    try { if (document.execCommand("copy")) done(); } catch (e) { /* ignore */ }
+    ta.remove();
+  }
+  function wireCopy(btn, getText) {
     var label = btn.querySelector(".copy-label");
     btn.addEventListener("click", function () {
-      var text = btn.getAttribute("data-copy");
+      var text = getText();
       track({ event: text && text.indexOf("/api/mcp") !== -1 ? "click_copy_mcp" : "click_copy" });
       var done = function () {
+        if (!label) return;
         label.classList.add("out");
         setTimeout(function () { label.textContent = "Copied"; label.classList.remove("out"); }, 150);
         btn.classList.remove("confirmed"); void btn.offsetWidth; btn.classList.add("confirmed");
@@ -231,14 +239,32 @@
           setTimeout(function () { label.textContent = "Copy"; label.classList.remove("out"); }, 150);
         }, 1800);
       };
-      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, function () {});
-      else {
-        var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
-        document.body.appendChild(ta); ta.select();
-        try { document.execCommand("copy"); done(); } catch (e) { /* ignore */ }
-        ta.remove();
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
       }
     });
+  }
+  document.querySelectorAll("[data-copy]").forEach(function (btn) {
+    wireCopy(btn, function () { return btn.getAttribute("data-copy") || ""; });
+  });
+  document.querySelectorAll("main pre").forEach(function (pre) {
+    if (pre.closest(".cmd") || (pre.parentElement && pre.parentElement.classList.contains("pre-wrap"))) return;
+    var wrap = document.createElement("div");
+    wrap.className = "pre-wrap";
+    pre.parentNode.insertBefore(wrap, pre);
+    wrap.appendChild(pre);
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "copy pre-copy";
+    btn.setAttribute("aria-label", "Copy code block");
+    var sp = document.createElement("span");
+    sp.className = "copy-label";
+    sp.textContent = "Copy";
+    btn.appendChild(sp);
+    wrap.appendChild(btn);
+    wireCopy(btn, function () { return (pre.textContent || "").trim(); });
   });
 
   /* ------------------------------------------------------------ navigation drawer */
@@ -246,10 +272,13 @@
   var menuCloseBtn = document.querySelector("[data-menu-close]");
   var navBackdrop = document.getElementById("nav-backdrop");
   var navOverlay = document.getElementById("nav-overlay");
+  var drawerTimer = 0;
   function setDrawer(open) {
     if (!navOverlay || !navBackdrop) return;
+    clearTimeout(drawerTimer);
     if (open) {
       navBackdrop.hidden = false; navOverlay.hidden = false;
+      document.body.classList.add("drawer-open");
       requestAnimationFrame(function () {
         navBackdrop.classList.add("open"); navOverlay.classList.add("open");
       });
@@ -257,17 +286,26 @@
       if (menuCloseBtn) menuCloseBtn.focus({ preventScroll: true });
     } else {
       navBackdrop.classList.remove("open"); navOverlay.classList.remove("open");
+      document.body.classList.remove("drawer-open");
       if (menuOpenBtn) { menuOpenBtn.setAttribute("aria-expanded", "false"); menuOpenBtn.focus({ preventScroll: true }); }
-      setTimeout(function () {
+      drawerTimer = setTimeout(function () {
         if (!navOverlay.classList.contains("open")) { navBackdrop.hidden = true; navOverlay.hidden = true; }
-      }, 300);
+      }, reduceMotion.matches ? 0 : 280);
     }
   }
   if (menuOpenBtn) menuOpenBtn.addEventListener("click", function () { setDrawer(true); });
   if (menuCloseBtn) menuCloseBtn.addEventListener("click", function () { setDrawer(false); });
   if (navBackdrop) navBackdrop.addEventListener("click", function () { setDrawer(false); });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && navOverlay && navOverlay.classList.contains("open")) setDrawer(false);
+    if (!navOverlay || !navOverlay.classList.contains("open")) return;
+    if (e.key === "Escape") { setDrawer(false); return; }
+    if (e.key === "Tab") {
+      var focusable = navOverlay.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      if (!focusable.length) return;
+      var first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
   });
 
   /* ------------------------------------------------------------ scroll rail & back-to-top */

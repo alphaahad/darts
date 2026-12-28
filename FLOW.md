@@ -295,13 +295,23 @@ flowchart TD
   P27S1 --> P27S2
   P27S2 --> P27S3
   P27S3 --> P27S4
+  subgraph P28[2026-12-28 - Frontend-Only E2E QA Audit and Remediation]
+    P28S0["Executed a dedicated frontend-only E2E QA sweep (reviews/FE-E2E-QA-REPORT-2026-12-28 ..."]
+    P28S1["Fixed unstyled/overflowing precode blocks across /clients/*, /developers/, /about/ ..."]
+    P28S2["Fixed long URL overflow on skill pages (min-width"]
+    P28S3["Added deterministic regression guards in tests/test_fe_sanity.py (CSP inline-style/h ..."]
+  end
+  P27S4 --> P28S0
+  P28S0 --> P28S1
+  P28S1 --> P28S2
+  P28S2 --> P28S3
   subgraph NOW[Current work]
     N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P27S4 --> N1
+  P28S3 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (41 — all Class B/C)"]
