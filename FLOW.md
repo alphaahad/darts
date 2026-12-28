@@ -325,28 +325,32 @@ flowchart TD
   P30S0 --> P30S1
   P30S1 --> P30S2
   P30S2 --> P30S3
+  subgraph P31[2026-12-28 - Batch 013 sign-off (176 Class A skills approved - 3,014 live)]
+    P31S0["Maintainer sign-off (@alphaahad)"]
+    P31S1["Regenerated .claude-plugin/marketplace.json (3,014 skills), RSA-2048 signed all 3,01 ..."]
+  end
+  P30S3 --> P31S0
+  P31S0 --> P31S1
   subgraph NOW[Current work]
-    N1["Registry: 2838 approved (A 2393, B 217, C 228) and 217 awaiting sign-off (A 176, B 14, C 27)"]
+    N1["Registry: 3014 approved (A 2569, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P30S3 --> N1
+  P31S1 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Batch 013 awaiting human sign-off (176 Class A skills)"]
-    O1["Cap-held awaiting queue (41 Class B/C skills)"]
-    O2["Directory submissions and v1.0.0 soak"]
-    O3["Periodic re-reviews"]
-    O4["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
+    O0["Cap-held awaiting queue (41 Class B/C skills)"]
+    O1["Directory submissions and v1.0.0 soak"]
+    O2["Periodic re-reviews"]
+    O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
   end
   N1 --> O0
   O0 -.-> O1
   O1 -.-> O2
   O2 -.-> O3
-  O3 -.-> O4
   classDef now fill:#fff4d6,stroke:#b58900,stroke-width:2px
   classDef open fill:#eef2f7,stroke:#6b7a90,stroke-dasharray:4 3
   class N1,N2,N3,N4 now
-  class O0,O1,O2,O3,O4 open
+  class O0,O1,O2,O3 open
 ```

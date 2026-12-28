@@ -438,9 +438,13 @@ esearch-finance, and aligned
 - **Deferred / dropped / rejected**: **37** Class B/C candidates deferred out of this Class A batch; **27** dropped or rejected (including `fable-safe-prompt` rejected under `R3`/`R20` for safety-classifier evasion — `reviews/rejected/fable-safe-prompt.md` — and `k-dense-ai-scvi-tools` dropped under `R22` for frontmatter/repo-root licence ambiguity).
 - **Release & distribution pack**: added `docs/MCP-DIRECTORY-SUBMISSIONS.md` with copy-paste submission metadata for Official MCP Registry (`mcp-publisher publish`), Smithery, Glama, PulseMCP, and Awesome MCP Servers, plus `v1.0.0` soak/tag checklist.
 
+## 2026-12-28 - Batch 013 sign-off (176 Class A skills approved -> 3,014 live)
+
+- **Maintainer sign-off (`@alphaahad`)**: approved all **176** prepared Batch 013 Class A skills (`129` clean unmodified + `47` modified with `CHANGES.md`), raising the live approved registry from `2,838` to **`3,014`** across `19` markets and `135` roles (**crossing the 3,000+ approved milestone!**).
+- Regenerated `.claude-plugin/marketplace.json` (`3,014` skills), RSA-2048 signed all `3,014` approved skills in `signatures/registry.json`, synced `README.md` / `FLOW.md`, verified all CI checks & unit tests, rebuilt `site/dist`, and pushed to `origin main` for live Vercel deployment. Only the `41` cap-held `mohitagw15856/pm-claude-skills` Class B/C skills remain in `awaiting-sign-off`.
+
 ## Open items
 
-- **Batch 013 awaiting human sign-off (`176` Class A skills)**: all `176` prepared skills in `candidates/batch-013/` are scanned (`0` hard failures), read in full, and ready for maintainer sign-off (`2,838 -> 3,014` approved).
 - **Cap-held awaiting queue (`41` Class B/C skills)**: **41** `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap until non-PM skills dilute share below `15%`).
 - **Directory submissions & `v1.0.0` soak**: submit `server.json` to Official MCP Registry / Glama / Smithery / PulseMCP (see `docs/MCP-DIRECTORY-SUBMISSIONS.md`), observe live `/stats/` + monthly monitor for 30 days, then tag `v1.0.0`.
 - **Periodic re-reviews**: monitored automatically on the 1st of each month by `.github/workflows/monthly-monitor.yml`.

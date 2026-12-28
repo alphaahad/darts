@@ -58,12 +58,15 @@
   },
   "review": {
     "standard_version": "1.2",
-    "status": "awaiting-sign-off",
+    "status": "approved",
     "ai_assisted": true,
     "scan_report": "reviews/critique-composition/2026-12-28-scan.json",
     "sandbox_report": null,
     "checklist": "reviews/critique-composition/2026-12-28-checklist.md",
-    "approved": null,
-    "next_review_due": null
+    "approved": "2026-12-28",
+    "next_review_due": null,
+    "reviewers": [
+      "alphaahad (maintainer, named human approver)"
+    ]
   }
 }
