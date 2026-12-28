@@ -1,0 +1,72 @@
+{
+  "id": "coreyhaines31-onboarding",
+  "name": "Onboarding CRO",
+  "description": "Audits and designs post-signup user onboarding and activation flows covering activation models, minimum path to value, checklists, empty states, re-engagement, measurement cohorts, and experiment ideas.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "product/design"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/onboarding",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a1828c833978d7960f6740accafef5cdbc48f5594e99cf46098bed92e1113b45",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/coreyhaines31-onboarding/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/coreyhaines31-onboarding/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

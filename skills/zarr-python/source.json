@@ -1,0 +1,71 @@
+{
+  "id": "zarr-python",
+  "name": "Zarr Python 3",
+  "description": "Guides storing, querying, chunking, sharding, migrating, and validating N-D scientific arrays with Zarr-Python 3.4.0, including codecs, local/ZIP/fsspec/S3/GCS storage patterns, and NumPy/Dask/Xarray integration.",
+  "categories": {
+    "primary": "data/scientist",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/data-eng",
+      "education/researchers"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/zarr-python",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9a8a1ec4bed8bf7d41a613bbcdbe001870d8394816862a6fce6e409b2da945d1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/zarr-python/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/zarr-python/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

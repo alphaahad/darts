@@ -1,0 +1,71 @@
+{
+  "id": "porters-five-forces",
+  "name": "Porter's Five Forces Analysis",
+  "description": "Conducts a structured Porter's Five Forces industry attractiveness analysis across competitive rivalry, supplier power, buyer power, threat of substitutes, and threat of new entrants with strategic recommendations.",
+  "categories": {
+    "primary": "business/strategy",
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "business/business-analyst"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/porters-five-forces",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c93a0a71d02a25e3502cccec054a2588c3470c569d790c23a1ded2dd92ecd07f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/porters-five-forces/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/porters-five-forces/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

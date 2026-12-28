@@ -1,0 +1,70 @@
+{
+  "id": "design-sprint-plan",
+  "name": "Design Sprint Plan",
+  "description": "Plans and facilitates classic 5-day, mini 2-3 day, remote, and discovery design sprints from challenge framing and sketching through storyboarding, facade prototyping, and 5-user testing.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "product/ops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-ops/skills/design-sprint-plan",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e74880cd711e5815132ee24a14eb544b3b64b900bd4d848956c3f3b60656b6f6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-sprint-plan/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-sprint-plan/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

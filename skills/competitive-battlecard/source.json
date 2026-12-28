@@ -1,0 +1,72 @@
+{
+  "id": "competitive-battlecard",
+  "name": "Competitive Battlecard",
+  "description": "Creates scannable, sales-ready competitive battlecards comparing a product against a specific competitor across positioning, capabilities, win/loss patterns, objections, and discovery questions.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "sales/ae",
+      "sales/sdr"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/competitive-battlecard",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2006434cad42610695dc75af60b19e21321ffebaa5a9da219bdcbd608145ca22",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/competitive-battlecard/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/competitive-battlecard/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

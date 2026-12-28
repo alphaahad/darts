@@ -1,0 +1,72 @@
+{
+  "id": "marketing-principles",
+  "name": "Marketing Principles",
+  "description": "Applies 15 foundational marketing and business principles with mandatory 3-question context intake, problem-to-principle routing, action templates, and required inversion failure critiques.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/strategy",
+      "business/founder"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "marketing-principles",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c19d42387b86f9a57bf105cb59879f2e3ebb6f4e028a3d190ac5ece961240c53",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/marketing-principles/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/marketing-principles/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

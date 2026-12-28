@@ -1,0 +1,72 @@
+{
+  "id": "meeting-prep",
+  "name": "Meeting Prep",
+  "description": "Generates structured pre-meeting prep briefs from local markdown notes and meeting-type templates, surfacing prior commitments, tailored agendas, sharp questions, and desired outcomes.",
+  "categories": {
+    "primary": "sales/ae",
+    "audience": [
+      "professional",
+      "freelancers",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/operations",
+      "everyday/organising"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "meeting-prep",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3153df4b20a6cc05ae0083eff36840940f31d96a9ec708ee9ea8f1f674bc532f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/meeting-prep/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/meeting-prep/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

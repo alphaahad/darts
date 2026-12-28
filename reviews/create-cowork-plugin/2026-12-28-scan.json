@@ -1,0 +1,127 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\create-cowork-plugin",
+  "content_sha256": "063c021917eec806cce36bbe3f3d542c0e366a9786a342d6442aeaeb07915629",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "api.example.com": [
+      "references/component-schemas.md:272"
+    ],
+    "api.githubcopilot.com": [
+      "references/example-plugins.md:190",
+      "references/example-plugins.md:344"
+    ],
+    "mcp.asana.com": [
+      "references/component-schemas.md:259"
+    ],
+    "mcp.linear.app": [
+      "references/example-plugins.md:340"
+    ],
+    "slack.mcp.claude.com": [
+      "references/example-plugins.md:348"
+    ],
+    "www.apache.org": [
+      "LICENSE:4",
+      "LICENSE:196"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 43,
+      "detail": "agent configuration: \u251c\u2500\u2500 .mcp.json                 # MCP server definitions",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 83,
+      "detail": "agent configuration: \"mcpServers\": \"./.mcp.json\"",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 94,
+      "detail": "agent configuration: | MCP Servers                        | `.mcp.json`         | JSON                        |",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 229,
+      "detail": "agent configuration: - **MCP configs** go in `.mcp.json` at plugin root. Use `${CLAUDE_PLUGIN_ROOT}` for local server paths. Document required env vars in READM",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "references/component-schemas.md",
+      "line": 231,
+      "detail": "agent configuration: **Location**: `.mcp.json` at plugin root",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "references/example-plugins.md",
+      "line": 79,
+      "detail": "agent configuration: \u251c\u2500\u2500 .mcp.json",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "references/example-plugins.md",
+      "line": 183,
+      "detail": "agent configuration: ### .mcp.json",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "references/example-plugins.md",
+      "line": 221,
+      "detail": "agent configuration: \u251c\u2500\u2500 .mcp.json",
+      "hard": false
+    },
+    {
+      "rule": "R14",
+      "check": "shell-pattern",
+      "file": "references/example-plugins.md",
+      "line": 333,
+      "detail": "agent configuration: ### .mcp.json",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 11607,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 13354,
+      "kind": "text"
+    },
+    {
+      "file": "references/component-schemas.md",
+      "bytes": 11674,
+      "kind": "text"
+    },
+    {
+      "file": "references/example-plugins.md",
+      "bytes": 8272,
+      "kind": "text"
+    }
+  ]
+}

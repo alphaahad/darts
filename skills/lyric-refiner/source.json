@@ -1,0 +1,71 @@
+{
+  "id": "lyric-refiner",
+  "name": "Lyric Refiner",
+  "description": "Runs structured multi-pass lyric refinement across a single track or full album focusing on tightening language, cross-track cohesion, motifs, album unity, sensory imagery, and singability with a detailed change log.",
+  "categories": {
+    "primary": "design/music-audio",
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "media/creative-writing",
+      "media/editing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/lyric-refiner",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Bitwize Music Studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "b75284ce729ce3b929546c0f2dd56680474f6bd96f66fb398be9e70b6cb4d574",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/lyric-refiner/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/lyric-refiner/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

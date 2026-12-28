@@ -1,0 +1,74 @@
+{
+  "id": "create-cowork-plugin",
+  "name": "Create Cowork Plugin",
+  "description": "Walks users through five guided phases to plan, design, scaffold, validate, and package a Claude plugin containing skills, subagents, hooks, and MCP manifests with complete component schemas and examples.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack",
+      "product/ops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "cowork-plugin-management/skills/create-cowork-plugin",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "063c021917eec806cce36bbe3f3d542c0e366a9786a342d6442aeaeb07915629",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/create-cowork-plugin/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/create-cowork-plugin/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

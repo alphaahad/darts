@@ -1,0 +1,70 @@
+{
+  "id": "feedback-patterns",
+  "name": "Feedback Patterns",
+  "description": "Guides the design of immediate, confirmation, status, and notification UI feedback across visual, text, audio, and haptic channels with clear hierarchy, dismissal timing, and accessibility rules.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "interaction-design/skills/feedback-patterns",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "abae15cca0fa328d2750bfc06433e6a568a9218ae06617116ed0ca6a4ec95a83",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/feedback-patterns/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/feedback-patterns/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "anthropics-code-review",
+  "name": "Code Review",
+  "description": "Reviews code diffs and files through a structured lens covering security (OWASP), performance, correctness, and maintainability with severity-ranked findings.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/security"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/code-review",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "58099edc5a6f8eb8f5801c5e0b46e71ee8c4b5e841020599ba570029e2fbd14a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/anthropics-code-review/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/anthropics-code-review/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

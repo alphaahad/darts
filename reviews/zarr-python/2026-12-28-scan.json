@@ -1,0 +1,124 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\zarr-python",
+  "content_sha256": "9a8a1ec4bed8bf7d41a613bbcdbe001870d8394816862a6fce6e409b2da945d1",
+  "files": 10,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "docs.dask.org": [
+      "references/integration.md:130"
+    ],
+    "docs.h5py.org": [
+      "references/performance_and_patterns.md:145",
+      "references/review.md:37"
+    ],
+    "docs.xarray.dev": [
+      "references/integration.md:131",
+      "references/integration.md:132"
+    ],
+    "example.org": [
+      "references/storage_backends.md:90"
+    ],
+    "filesystem-spec.readthedocs.io": [
+      "references/storage_backends.md:113"
+    ],
+    "gcsfs.readthedocs.io": [
+      "references/storage_backends.md:112"
+    ],
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:15",
+      "SKILL.md:174",
+      "references/api_reference.md:67",
+      "references/api_reference.md:68"
+    ],
+    "pypi.org": [
+      "references/review.md:24"
+    ],
+    "s3fs.readthedocs.io": [
+      "references/storage_backends.md:112"
+    ],
+    "zarr-specs.readthedocs.io": [
+      "SKILL.md:173"
+    ],
+    "zarr.readthedocs.io": [
+      "SKILL.md:171",
+      "SKILL.md:172",
+      "references/api_reference.md:66",
+      "references/chunking_and_compression.md:106",
+      "references/chunking_and_compression.md:107"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 30,
+      "detail": "package install (check pinning): uv pip install \"zarr==3.4.0\" \"numpy==2.5.3\"",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 32,
+      "detail": "package install (check pinning): uv pip install \"zarr[remote,cli]==3.4.0\" \"fsspec==2026.9.0\" \"s3fs==2026.9.0\" \"gcsfs==2026.8.1\"",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 293,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE.md",
+      "bytes": 1068,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 8187,
+      "kind": "text"
+    },
+    {
+      "file": "references/api_reference.md",
+      "bytes": 4931,
+      "kind": "text"
+    },
+    {
+      "file": "references/chunking_and_compression.md",
+      "bytes": 4732,
+      "kind": "text"
+    },
+    {
+      "file": "references/integration.md",
+      "bytes": 6382,
+      "kind": "text"
+    },
+    {
+      "file": "references/performance_and_patterns.md",
+      "bytes": 6580,
+      "kind": "text"
+    },
+    {
+      "file": "references/review.md",
+      "bytes": 2528,
+      "kind": "text"
+    },
+    {
+      "file": "references/storage_backends.md",
+      "bytes": 5580,
+      "kind": "text"
+    },
+    {
+      "file": "references/v3_migration.md",
+      "bytes": 3993,
+      "kind": "text"
+    }
+  ]
+}

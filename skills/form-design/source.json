@@ -1,0 +1,70 @@
+{
+  "id": "form-design",
+  "name": "Form Design",
+  "description": "Designs accessible single- and multi-step forms covering column layout, persistent labels, input type selection, on-blur validation, error placement, and abandonment reduction.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "interaction-design/skills/form-design",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d4689374bfb0d7528ca20e7284f91446a9599eae3595182c19c07798658b8df8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/form-design/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/form-design/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

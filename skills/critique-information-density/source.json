@@ -1,0 +1,70 @@
+{
+  "id": "critique-information-density",
+  "name": "Critique Information Density",
+  "description": "Evaluates a rendered UI screen across cognitive load, content priority, scanning patterns, and progressive disclosure, providing neutral observations, severity ratings, and actionable simplification fixes.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/graphic"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "visual-critique/skills/critique-information-density",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0ba163c1a8779ee2fb970ab3c7e132f0eb36e15b760c2e21c75d6b2c5d6d18ae",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/critique-information-density/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/critique-information-density/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "linkedin-profile-optimizer",
+  "name": "LinkedIn Profile Optimizer",
+  "description": "Audits pasted LinkedIn profile sections with buzzword detection, section scores, three headline variants, About and experience rewrites, and an 8-point AI search visibility checklist.",
+  "categories": {
+    "primary": "everyday/career",
+    "audience": [
+      "everyone",
+      "professional",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/social",
+      "marketing/content"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "linkedin-profile-optimizer",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "f0bbc029ce480115e41f6ce9e70270264a26b1da665c5494f6490d5808b301f5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/linkedin-profile-optimizer/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/linkedin-profile-optimizer/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

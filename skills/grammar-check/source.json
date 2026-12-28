@@ -1,0 +1,72 @@
+{
+  "id": "grammar-check",
+  "name": "Grammar and Flow Check",
+  "description": "Reviews drafts for grammar, logical, and flow errors and returns categorized, prioritized, plain-language fix suggestions with rationale while preserving the author's voice.",
+  "categories": {
+    "primary": "media/editing",
+    "audience": [
+      "everyone",
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "everyday/writing-help",
+      "media/copywriting"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-toolkit/skills/grammar-check",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "cdaf1fa22da726e2de147b298edb1d3cad8b22780ef927c596196a05203b3404",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/grammar-check/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/grammar-check/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

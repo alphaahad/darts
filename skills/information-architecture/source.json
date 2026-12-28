@@ -1,0 +1,71 @@
+{
+  "id": "information-architecture",
+  "name": "Information Architecture",
+  "description": "Guides designing sitemaps, navigation models, taxonomies, and content models using IA heuristics, card sorting, and tree testing.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/research"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ux-strategy/skills/information-architecture",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "a261907f94f85b7b625a4bab4edc517a92fd69d4645ce1db53b38e4e6e053ca0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/information-architecture/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/information-architecture/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

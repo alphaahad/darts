@@ -1,0 +1,70 @@
+{
+  "id": "phuryn-stakeholder-map",
+  "name": "Stakeholder Map",
+  "description": "Maps project stakeholders on a Power vs. Interest grid, recommends quadrant-specific communication cadences and formats, flags competing interests, and generates a communication plan table.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/project-management",
+      "product/program"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-execution/skills/stakeholder-map",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "df55805ee2ad54003a76eb4d30e2038efad0a0664e1dc7f518f9ac569ef7cc27",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/phuryn-stakeholder-map/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phuryn-stakeholder-map/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

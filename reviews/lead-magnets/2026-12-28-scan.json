@@ -1,0 +1,63 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\lead-magnets",
+  "content_sha256": "ab36f2b2e766f2b0e401af9745467b72554d9ce45ba808ce901cdecbdb021eaf",
+  "files": 8,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "agentskills.io": [
+      "references/content-to-skill-release.md:21"
+    ],
+    "github.com": [
+      "references/content-to-skill.md:109"
+    ],
+    "support.claude.com": [
+      "references/content-to-skill-release.md:26"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 1069,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 10863,
+      "kind": "text"
+    },
+    {
+      "file": "evals/evals.json",
+      "bytes": 9645,
+      "kind": "text"
+    },
+    {
+      "file": "references/benchmarks.md",
+      "bytes": 4234,
+      "kind": "text"
+    },
+    {
+      "file": "references/content-to-skill-corpus-design.md",
+      "bytes": 5008,
+      "kind": "text"
+    },
+    {
+      "file": "references/content-to-skill-release.md",
+      "bytes": 4792,
+      "kind": "text"
+    },
+    {
+      "file": "references/content-to-skill.md",
+      "bytes": 8406,
+      "kind": "text"
+    },
+    {
+      "file": "references/format-guide.md",
+      "bytes": 5826,
+      "kind": "text"
+    }
+  ]
+}

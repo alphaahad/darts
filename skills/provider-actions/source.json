@@ -1,0 +1,73 @@
+{
+  "id": "provider-actions",
+  "name": "Terraform Provider Actions",
+  "description": "Implementation guide for building imperative Terraform Provider actions in Go with the Plugin Framework, covering schemas, Invoke methods, progress events, polling, HCL triggers, tests, and docs.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/provider-actions",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "6d69a7bc266b9b66f45da27cd039ec0bf2cffcc57fcaf6993e60ee5eb10e9d43",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/provider-actions/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/provider-actions/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

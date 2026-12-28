@@ -1,0 +1,73 @@
+{
+  "id": "provider-resources",
+  "name": "Terraform Provider Resources",
+  "description": "Reference guide for implementing Terraform Provider resources and data sources with the Plugin Framework, covering CRUD lifecycle, schema design, validators, plan modifiers, finders, waiters, import support, and acceptance tests.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/provider-resources",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "3bda101960dd0759b9a4c9b7daa1c27943d2fda67796ce0c84f0c201bef2f0d1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/provider-resources/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/provider-resources/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

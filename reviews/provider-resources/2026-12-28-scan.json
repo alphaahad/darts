@@ -1,0 +1,44 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-resources",
+  "content_sha256": "3bda101960dd0759b9a4c9b7daa1c27943d2fda67796ce0c84f0c201bef2f0d1",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developer.hashicorp.com": [
+      "SKILL.md:27",
+      "SKILL.md:31",
+      "SKILL.md:518",
+      "SKILL.md:519",
+      "SKILL.md:520"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 18322,
+      "kind": "text"
+    },
+    {
+      "file": "references/design-principles.md",
+      "bytes": 4981,
+      "kind": "text"
+    },
+    {
+      "file": "references/retries-and-waiters.md",
+      "bytes": 5824,
+      "kind": "text"
+    }
+  ]
+}

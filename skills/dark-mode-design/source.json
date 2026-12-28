@@ -1,0 +1,70 @@
+{
+  "id": "dark-mode-design",
+  "name": "Dark Mode Design",
+  "description": "Translates an existing light-mode UI palette into dark mode with surface elevation hierarchies, color desaturation, contrast rebalancing, media adjustments, and accessibility checks.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend",
+      "design/graphic"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ui-design/skills/dark-mode-design",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "02487651d1878e064ac9a5c35a5d5d2e59dd7c86c74ca46ffbed2dc93d49b592",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dark-mode-design/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dark-mode-design/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "card-sort-analysis",
+  "name": "Card Sort Analysis",
+  "description": "Analyses open or closed card sorting study results to build similarity matrices, identify mental-model groupings, flag ambiguous cards, and propose an information architecture and label set.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-research/skills/card-sort-analysis",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "96679900ab2dbe888a1ecb470ffe1e05cfba1ee30116fdf9f2e75046ab4dc62d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/card-sort-analysis/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/card-sort-analysis/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

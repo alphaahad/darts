@@ -1,0 +1,187 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\postgres-best-practices",
+  "content_sha256": "9f15cb5fe228ca4ff364fee923979a4376e36a0cb5a88ab58a26cc1ddab99eab",
+  "files": 16,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:7"
+    ],
+    "www.apache.org": [
+      "LICENSE:4",
+      "LICENSE:196"
+    ],
+    "www.postgresql.org": [
+      "SKILL.md:27",
+      "references/transaction-isolation.md:316"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 31,
+      "detail": "destructive operation: The reference guides include illustrative destructive SQL and administrative examples (such as `DROP TABLE`, `VACUUM FULL`, `pg_terminate",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/bulk-loading.md",
+      "line": 162,
+      "detail": "destructive operation: DROP TABLE staging_orders;",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/bulk-loading.md",
+      "line": 242,
+      "detail": "destructive operation: DROP TABLE orders_old;",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/bulk-loading.md",
+      "line": 311,
+      "detail": "destructive operation: DROP TABLE events_2023_q1;",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/logical-replication.md",
+      "line": 69,
+      "detail": "destructive operation: -- WARNING: FOR ALL TABLES prevents later ADD/DROP TABLE modifications.",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/logical-replication.md",
+      "line": 205,
+      "detail": "destructive operation: ALTER PUBLICATION my_pub DROP TABLE old_table;",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/logical-replication.md",
+      "line": 208,
+      "detail": "destructive operation: ALTER PUBLICATION my_pub DROP TABLE table_a, table_b;",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/logical-replication.md",
+      "line": 510,
+      "detail": "destructive operation: DROP TABLE pg_temp.exact_row_counts;",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/major-version-upgrades.md",
+      "line": 312,
+      "detail": "recursive delete: rm -rf /var/lib/postgresql/16/main  # be very careful with this",
+      "hard": false
+    },
+    {
+      "rule": "R16",
+      "check": "shell-pattern",
+      "file": "references/performance-diagnostics.md",
+      "line": 331,
+      "detail": "destructive operation: | `AccessExclusiveLock` | ALTER TABLE, DROP TABLE, VACUUM FULL | Everything |",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 290,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 11358,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 4451,
+      "kind": "text"
+    },
+    {
+      "file": "references/backup-restore.md",
+      "bytes": 12110,
+      "kind": "text"
+    },
+    {
+      "file": "references/bulk-loading.md",
+      "bytes": 8886,
+      "kind": "text"
+    },
+    {
+      "file": "references/connection-pooling.md",
+      "bytes": 9419,
+      "kind": "text"
+    },
+    {
+      "file": "references/hot-standby.md",
+      "bytes": 7375,
+      "kind": "text"
+    },
+    {
+      "file": "references/indexing.md",
+      "bytes": 10271,
+      "kind": "text"
+    },
+    {
+      "file": "references/logical-replication.md",
+      "bytes": 17306,
+      "kind": "text"
+    },
+    {
+      "file": "references/major-version-upgrades.md",
+      "bytes": 10270,
+      "kind": "text"
+    },
+    {
+      "file": "references/performance-diagnostics.md",
+      "bytes": 15894,
+      "kind": "text"
+    },
+    {
+      "file": "references/query-optimization.md",
+      "bytes": 11274,
+      "kind": "text"
+    },
+    {
+      "file": "references/query-patterns.md",
+      "bytes": 13489,
+      "kind": "text"
+    },
+    {
+      "file": "references/schema-design.md",
+      "bytes": 11074,
+      "kind": "text"
+    },
+    {
+      "file": "references/security-roles.md",
+      "bytes": 15487,
+      "kind": "text"
+    },
+    {
+      "file": "references/transaction-isolation.md",
+      "bytes": 13487,
+      "kind": "text"
+    }
+  ]
+}

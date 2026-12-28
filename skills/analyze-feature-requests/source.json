@@ -1,0 +1,71 @@
+{
+  "id": "analyze-feature-requests",
+  "name": "Analyze Feature Requests",
+  "description": "Categorizes customer feature requests into themes, evaluates strategic alignment and Opportunity Score, and prioritizes top items with rationale, alternatives, high-risk assumptions, and validation tests.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/analyst"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/analyze-feature-requests",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "fe221e2f27d4b1dd4a322e5e2f453a7d726ba7fb4fff400aceae60d400132bbb",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/analyze-feature-requests/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/analyze-feature-requests/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

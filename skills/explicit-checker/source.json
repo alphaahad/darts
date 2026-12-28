@@ -1,0 +1,69 @@
+{
+  "id": "explicit-checker",
+  "name": "Explicit Content Checker",
+  "description": "Scans song lyrics for explicit language, verifies track-level and album-level explicit metadata flags against streaming distributor requirements, and reports mismatches.",
+  "categories": {
+    "primary": "design/music-audio",
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "media/editing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/explicit-checker",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Bitwize Music Studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "86c17697c6498aa6aaefbf0f3788b5d71467dcf7c84e43ab8490879ec883183b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/explicit-checker/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/explicit-checker/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

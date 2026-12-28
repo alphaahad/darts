@@ -1,0 +1,72 @@
+{
+  "id": "homepage-audit",
+  "name": "Homepage Conversion Audit",
+  "description": "Audits homepages and landing pages using page-type scoring weights, a 6-section conversion rubric, headline rewrites, an impact-by-effort prioritization matrix, and a self-critique pass.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/product-marketing",
+      "media/copywriting"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "homepage-audit",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e7dbe41bf7d12381a41329318ad74b9d1208b296e873ac20df8d9fc33c5bc6fc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/homepage-audit/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/homepage-audit/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

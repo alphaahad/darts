@@ -1,0 +1,71 @@
+{
+  "id": "design-token-audit",
+  "name": "Design Token Audit",
+  "description": "Audits design token adoption across code and design files to measure coverage, detect hard-coded visual values and drift, and plan token migrations.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "designer-toolkit/skills/design-token-audit",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "8148d1403eae6a9708ec7c6060be51b9e4e9743164297a32332f4f910a064886",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-token-audit/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-token-audit/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

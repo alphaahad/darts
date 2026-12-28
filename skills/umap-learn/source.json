@@ -1,0 +1,70 @@
+{
+  "id": "umap-learn",
+  "name": "UMAP-Learn Dimensionality Reduction",
+  "description": "Applies umap-learn for nonlinear dimensionality reduction, 2D/3D visualization, clustering preprocessing with HDBSCAN, supervised/semi-supervised UMAP, DensMAP, AlignedUMAP, and Parametric UMAP with verified 0.5.12 API contracts.",
+  "categories": {
+    "primary": "data/scientist",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/ml-ai"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/umap-learn",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "556a58c84a466bab784c6dd87cb6fbb5e94f552c546607a2c8bfbc32c3eecb03",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/umap-learn/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/umap-learn/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

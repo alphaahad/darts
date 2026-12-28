@@ -1,0 +1,74 @@
+{
+  "id": "postgres-best-practices",
+  "name": "Postgres Best Practices",
+  "description": "Comprehensive PostgreSQL 14-18 engineering reference covering schema design, indexing, EXPLAIN query optimization, SQL patterns, diagnostics, replication, backups, roles/RLS, bulk loading, pooling, and major upgrades.",
+  "categories": {
+    "primary": "engineering/backend",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/data-eng",
+      "engineering/architecture"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/neondatabase/agent-skills",
+    "path": "vendor/github.com/neondatabase/postgres-skills/skills/postgres-best-practices",
+    "commit": "7fe7e4b6a1f8782c4c7f479f26c61bba45707fbb",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Neon",
+      "url": "https://github.com/neondatabase",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "9f15cb5fe228ca4ff364fee923979a4376e36a0cb5a88ab58a26cc1ddab99eab",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/postgres-best-practices/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/postgres-best-practices/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

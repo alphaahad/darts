@@ -1,0 +1,71 @@
+{
+  "id": "pestle-analysis",
+  "name": "PESTLE Analysis",
+  "description": "Conducts a structured macro-environmental PESTLE analysis across Political, Economic, Social, Technological, Legal, and Environmental factors with impact/likelihood scoring and contingency plans.",
+  "categories": {
+    "primary": "business/strategy",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "business/business-analyst"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/pestle-analysis",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "7d659ba900fe8c8906a561d488ffa5e318ed50fdc31397fe8a03515695deb611",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/pestle-analysis/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/pestle-analysis/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

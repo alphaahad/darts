@@ -1,0 +1,72 @@
+{
+  "id": "design-token",
+  "name": "Design Token Architecture",
+  "description": "Defines and organizes design tokens across color, spacing, typography, elevation, border, and motion using global, alias, and component tiers with systematic naming and theming rules.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend",
+      "design/brand"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-systems/skills/design-token",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b0e26656a474af04cc876e3a014ac05949badcb204ebf4138eeef6c7e928904d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-token/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-token/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

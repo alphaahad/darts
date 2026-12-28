@@ -1,0 +1,71 @@
+{
+  "id": "review-resume",
+  "name": "PM Resume Review",
+  "description": "Reviews Product Manager resumes against 10 structured criteria including professional summary, XYZ+S impact bullets, conciseness, job-posting keyword tailoring, section ordering, and standard titles.",
+  "categories": {
+    "primary": "everyday/career",
+    "audience": [
+      "professional",
+      "students"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "people/recruiting"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-toolkit/skills/review-resume",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "2b97c99198efea983cf72e22a9165718d6badc7646068ff344236eb76cf4d618",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/review-resume/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/review-resume/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "anthropics-tech-debt",
+  "name": "Tech Debt Management",
+  "description": "Systematically identifies, categorizes across six debt types, and prioritizes technical debt using an Impact, Risk, and Effort formula to produce a phased remediation plan.",
+  "categories": {
+    "primary": "engineering/eng-management",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/architecture",
+      "engineering/code-review"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/tech-debt",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "474b326d771d3e0c36095974f2ea01804acfbcc3df20180a3f0295be62aa4922",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/anthropics-tech-debt/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/anthropics-tech-debt/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

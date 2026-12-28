@@ -1,0 +1,69 @@
+{
+  "id": "empathy-map",
+  "name": "Empathy Map",
+  "description": "Builds a structured Says, Thinks, Does, and Feels empathy map with user goals, pain points, design implications, and research gaps from qualitative user research data.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-research/skills/empathy-map",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d4c436996b141b81dad69e83087a94a1f0142860ca87b3cba0dcaea424aa0f49",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/empathy-map/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/empathy-map/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

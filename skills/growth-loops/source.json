@@ -1,0 +1,70 @@
+{
+  "id": "growth-loops",
+  "name": "Growth Loops",
+  "description": "Evaluates five product-led growth loop types (viral, usage, collaboration, user-generated, and referral) to design compounding acquisition flywheels and metrics.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/growth-loops",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "fd3180e219dffe2acf25743c93c0416fa845912b7d640d6d40a16b6c27c0a4c1",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/growth-loops/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/growth-loops/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

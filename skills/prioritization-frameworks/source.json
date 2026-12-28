@@ -1,0 +1,70 @@
+{
+  "id": "prioritization-frameworks",
+  "name": "Prioritization Frameworks",
+  "description": "Reference guide comparing 9 product prioritization frameworks including Opportunity Score, ICE, RICE, Kano, MoSCoW, Eisenhower Matrix, and Weighted Decision Matrix with formulas and guidance.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/project-management",
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-execution/skills/prioritization-frameworks",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "be8131ebe8cfafcaaf0433b266d2dbf88eca1ac08ec211b6b7a1fbcd16ee3fe4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prioritization-frameworks/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prioritization-frameworks/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

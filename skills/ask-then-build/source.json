@@ -1,0 +1,70 @@
+{
+  "id": "ask-then-build",
+  "name": "Ask Then Build",
+  "description": "Clarifies a software feature, change, or refactor by asking targeted multiple-choice questions one at a time, recording decisions in project docs, and producing a concise build prompt.",
+  "categories": {
+    "primary": "engineering/fullstack",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/ask-then-build",
+    "commit": "2041cd2132d8484d977a702c8a2e7c065a0fdf00",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5b86943a19ac399cb00ffe980f8489b90f106b6f3fe1758f9f5804174d3b0c14",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/ask-then-build/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/ask-then-build/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

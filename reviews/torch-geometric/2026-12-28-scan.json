@@ -1,0 +1,160 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\torch-geometric",
+  "content_sha256": "9ea20d48c8ee0294d9cba98425bffbaf82fab0533d5e849272a7e1cccbb7cdee",
+  "files": 10,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "3dvision.princeton.edu": [
+      "references/review.md:37"
+    ],
+    "captum.ai": [
+      "references/explainability.md:130"
+    ],
+    "data.pyg.org": [
+      "SKILL.md:30",
+      "SKILL.md:34",
+      "references/review.md:7",
+      "references/review.md:34",
+      "references/review.md:39"
+    ],
+    "deepchemdata.s3-us-west-1.amazonaws.com": [
+      "references/review.md:33"
+    ],
+    "faust.is.tue.mpg.de": [
+      "references/review.md:38"
+    ],
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:13",
+      "SKILL.md:37",
+      "references/review.md:3",
+      "references/review.md:31"
+    ],
+    "modelnet.cs.princeton.edu": [
+      "references/review.md:37"
+    ],
+    "ogb.stanford.edu": [
+      "references/review.md:41",
+      "references/review.md:41",
+      "references/review.md:41"
+    ],
+    "pypi.org": [
+      "references/review.md:3"
+    ],
+    "pytorch-geometric.readthedocs.io": [
+      "SKILL.md:37",
+      "references/custom_datasets.md:219",
+      "references/custom_datasets.md:219",
+      "references/custom_datasets.md:219",
+      "references/explainability.md:227"
+    ],
+    "pytorch.org": [
+      "SKILL.md:24"
+    ],
+    "raw.githubusercontent.com": [
+      "references/review.md:32"
+    ],
+    "sbert.net": [
+      "references/custom_datasets.md:219",
+      "references/review.md:41"
+    ],
+    "shapenet.cs.stanford.edu": [
+      "references/review.md:36"
+    ],
+    "snap.stanford.edu": [
+      "references/review.md:39"
+    ],
+    "www.chrsmrrs.com": [
+      "references/review.md:32"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 25,
+      "detail": "package install (check pinning): uv pip install torch==2.14.1",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 26,
+      "detail": "package install (check pinning): uv pip install torch-geometric==2.8.0.post1",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 33,
+      "detail": "package install (check pinning): uv pip install --only-binary=:all: \"pyg-lib==0.9.0+pt214\" \\",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "references/explainability.md",
+      "line": 140,
+      "detail": "package install (check pinning): Requires `uv pip install captum==0.9.0` for the reviewed runtime. Avoid blindly installing the PyG `full` extra: its released m",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 297,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE.md",
+      "bytes": 1068,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 21707,
+      "kind": "text"
+    },
+    {
+      "file": "references/custom_datasets.md",
+      "bytes": 10735,
+      "kind": "text"
+    },
+    {
+      "file": "references/explainability.md",
+      "bytes": 8799,
+      "kind": "text"
+    },
+    {
+      "file": "references/heterogeneous.md",
+      "bytes": 9334,
+      "kind": "text"
+    },
+    {
+      "file": "references/link_prediction.md",
+      "bytes": 10826,
+      "kind": "text"
+    },
+    {
+      "file": "references/message_passing.md",
+      "bytes": 5114,
+      "kind": "text"
+    },
+    {
+      "file": "references/review.md",
+      "bytes": 7134,
+      "kind": "text"
+    },
+    {
+      "file": "references/scaling.md",
+      "bytes": 11340,
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owl-listener-experience-map",
+  "name": "Experience Map",
+  "description": "Maps end-to-end multi-channel user experience ecosystems across lifecycle phases, user actions, touchpoints, channels, emotions, pain points, and cross-team opportunities.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ux-strategy/skills/experience-map",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b46fa906cfe025268e6dedae0c29ab2bde671a681a516b1d6b68bf162293794b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/owl-listener-experience-map/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/owl-listener-experience-map/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

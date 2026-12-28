@@ -1,0 +1,33 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\beachhead-segment",
+  "content_sha256": "13afa1cdf558e3a28cd0f34b8d5a0c570cb2f911f72c85ca850454c2ebddcc5b",
+  "files": 3,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:6"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 252,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1068,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 5519,
+      "kind": "text"
+    }
+  ]
+}

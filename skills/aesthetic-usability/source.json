@@ -1,0 +1,71 @@
+{
+  "id": "aesthetic-usability",
+  "name": "Aesthetic-Usability Effect",
+  "description": "Applies the Aesthetic-Usability Effect to evaluate visual polish, spacing, alignment, and design consistency without masking underlying usability flaws.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/graphic"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ui-design/skills/aesthetic-usability",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "1afaa69343991ce6bab81a3dbbf8a3eea24f8645cd2bb47329dacd0ecf335baf",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/aesthetic-usability/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/aesthetic-usability/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

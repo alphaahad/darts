@@ -1,0 +1,71 @@
+{
+  "id": "phuryn-metrics-dashboard",
+  "name": "Product Metrics Dashboard",
+  "description": "Designs a layered product metrics dashboard defining the North Star Metric, input levers, health guardrails, business metrics, visualization layouts, review cadence, and alert thresholds.",
+  "categories": {
+    "primary": "product/analyst",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "data/bi"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/metrics-dashboard",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "051a1b3f1ec12c1a9e2251090707c0d7612ff80767fb0b248ed6e0484d9286f4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/phuryn-metrics-dashboard/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phuryn-metrics-dashboard/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

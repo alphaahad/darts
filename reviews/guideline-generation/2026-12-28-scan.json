@@ -1,0 +1,47 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\guideline-generation",
+  "content_sha256": "96efab57a2258b42b5d6d7d4c2ef4f77e5c17cd5ef528acc392d616d3ba04cf3",
+  "files": 5,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:15"
+    ],
+    "www.apache.org": [
+      "LICENSE:4",
+      "LICENSE:196"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 370,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 11607,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 6759,
+      "kind": "text"
+    },
+    {
+      "file": "references/confidence-scoring.md",
+      "bytes": 4980,
+      "kind": "text"
+    },
+    {
+      "file": "references/guideline-template.md",
+      "bytes": 7122,
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\voice-extractor",
+  "content_sha256": "5da423af2f2124b845667dc2861e3e1f69c888c76c6660f6d214dd52620c01ef",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "github.com": [
+      "CHANGES.md:3",
+      "VOICE-GUIDE-TEMPLATE.md:1"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 293,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1069,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 8262,
+      "kind": "text"
+    },
+    {
+      "file": "VOICE-GUIDE-TEMPLATE.md",
+      "bytes": 3815,
+      "kind": "text"
+    }
+  ]
+}

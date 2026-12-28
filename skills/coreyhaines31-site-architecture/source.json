@@ -1,0 +1,71 @@
+{
+  "id": "coreyhaines31-site-architecture",
+  "name": "Site Architecture",
+  "description": "Plans and restructures website information architecture including page hierarchies, ASCII trees, Mermaid sitemaps, URL patterns, navigation specs, internal linking, and SEO-safe migrations.",
+  "categories": {
+    "primary": "marketing/seo",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/site-architecture",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "bf71a34c59adedcb8081909bb2d864e4d2c7ac9f213c3d7a1c73e6b9e7cbb441",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/coreyhaines31-site-architecture/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/coreyhaines31-site-architecture/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "provider-configuration",
+  "name": "Terraform Provider Configuration",
+  "description": "Guides implementation of Terraform Plugin Framework provider authentication, credential provider chains, unknown-value guards, secret redaction, configure-time validation, and hermetic unit tests.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend",
+      "engineering/security"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/provider-configuration",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "e05bcc97750d1ef37a399b537964baeddf5f295466653a62f817240b09b1053c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/provider-configuration/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/provider-configuration/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

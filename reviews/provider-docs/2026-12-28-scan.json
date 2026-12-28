@@ -1,0 +1,44 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-docs",
+  "content_sha256": "a845e11e21de4f27ded9f7ea24de09f257155a35a85137c6639af9eb87420980",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developer.hashicorp.com": [
+      "references/hashicorp-provider-docs.md:4",
+      "references/hashicorp-provider-docs.md:142"
+    ],
+    "github.com": [
+      "references/hashicorp-provider-docs.md:144"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 4022,
+      "kind": "text"
+    },
+    {
+      "file": "agents/openai.yaml",
+      "bytes": 343,
+      "kind": "text"
+    },
+    {
+      "file": "references/hashicorp-provider-docs.md",
+      "bytes": 5516,
+      "kind": "text"
+    }
+  ]
+}

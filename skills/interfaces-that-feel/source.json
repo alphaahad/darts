@@ -1,0 +1,71 @@
+{
+  "id": "interfaces-that-feel",
+  "name": "Interfaces That Feel",
+  "description": "Applies an emotional-resonance lens to flat but functional UIs, translating user emotional states into concrete copy voice, timing, easing curves, and interaction-layer improvements.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/motion",
+      "media/copywriting"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "interaction-design/skills/interfaces-that-feel",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e97fe81018597a948798eb74b513a7eef2574495e858a355a9995de8df9a3715",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/interfaces-that-feel/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/interfaces-that-feel/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

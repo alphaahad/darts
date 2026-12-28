@@ -1,0 +1,47 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-configuration",
+  "content_sha256": "e05bcc97750d1ef37a399b537964baeddf5f295466653a62f817240b09b1053c",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developer.hashicorp.com": [
+      "SKILL.md:28"
+    ],
+    "example.com": [
+      "SKILL.md:189"
+    ],
+    "github.com": [
+      "SKILL.md:85",
+      "references/case-studies.md:11"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 14094,
+      "kind": "text"
+    },
+    {
+      "file": "references/case-studies.md",
+      "bytes": 6272,
+      "kind": "text"
+    },
+    {
+      "file": "references/credential-chain.md",
+      "bytes": 18130,
+      "kind": "text"
+    }
+  ]
+}

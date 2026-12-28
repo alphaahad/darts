@@ -1,0 +1,71 @@
+{
+  "id": "receiving-code-review",
+  "name": "Receiving Code Review",
+  "description": "Structured engineering workflow for evaluating code review feedback with technical verification, clarifying ambiguities, YAGNI checks, and reasoned pushback before implementing changes.",
+  "categories": {
+    "primary": "engineering/code-review",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/obra/superpowers",
+    "path": "skills/receiving-code-review",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Jesse Vincent",
+      "url": "https://github.com/obra",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jesse Vincent",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "18d1a522149b9cdf6a513e53e3a54d7e4df00118ad6f43b0fc03f27abb779b64",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/receiving-code-review/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/receiving-code-review/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

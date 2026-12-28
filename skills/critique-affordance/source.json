@@ -1,0 +1,71 @@
+{
+  "id": "critique-affordance",
+  "name": "Critique Affordance",
+  "description": "Evaluates a rendered UI screen's interactive affordances across clickability signals, state visibility, CTA clarity, and action discoverability, producing Observation/Problem/Fix ratings.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend",
+      "design/graphic"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "visual-critique/skills/critique-affordance",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "c8f03027316f00aba02a82f01ec870bb62c7d79a7798479764ad9ea35242d9c8",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/critique-affordance/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/critique-affordance/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

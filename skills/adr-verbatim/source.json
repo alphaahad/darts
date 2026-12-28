@@ -1,0 +1,71 @@
+{
+  "id": "adr-verbatim",
+  "name": "ADR Verbatim",
+  "description": "Records concise Architecture Decision Records (ADRs) that preserve the user's stated decisions and context without conversational noise, invented requirements, or speculative rationale.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/eng-management",
+      "media/technical-writing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/adr-verbatim",
+    "commit": "2041cd2132d8484d977a702c8a2e7c065a0fdf00",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "994285ea5f7aa8a9ef1c201eeb1d43df79ddb209138f9ff83eff4510b90cbbe4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/adr-verbatim/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/adr-verbatim/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

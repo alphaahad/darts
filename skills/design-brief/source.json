@@ -1,0 +1,70 @@
+{
+  "id": "design-brief",
+  "name": "Design Brief",
+  "description": "Creates a structured 7-section project design brief covering project overview, problem statement, target audience, measurable goals, scope and constraints, context, and deliverables.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/graphic"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ux-strategy/skills/design-brief",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3ecd0084be0f3bbca16819f5bb3501d10189008031e1283b6c1b0abb79080e4c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-brief/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-brief/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

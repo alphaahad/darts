@@ -1,0 +1,71 @@
+{
+  "id": "researchers-biographical",
+  "name": "Biographical Researcher",
+  "description": "Researches public personal backgrounds, interviews, profiles, motivations, and humanizing details for documentary projects using a four-tier source hierarchy, verification checklists, and privacy/ethical guidelines.",
+  "categories": {
+    "primary": "media/journalism",
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "education/researchers",
+      "media/creative-writing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/researchers-biographical",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Bitwize Music Studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "211b342496247e217fc5e6fdfe88a6a14ea1c0e48e868a975f2bec500857531f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/researchers-biographical/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/researchers-biographical/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

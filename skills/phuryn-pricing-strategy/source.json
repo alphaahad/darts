@@ -1,0 +1,71 @@
+{
+  "id": "phuryn-pricing-strategy",
+  "name": "Pricing Strategy",
+  "description": "Designs product pricing strategies covering value delivery, pricing model comparison, competitive positioning, tier and value-metric design, Van Westendorp sensitivity analysis, and experiments.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/strategy",
+      "marketing/product-marketing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/pricing-strategy",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "dc6a68f3b13271ce81783e3f8cef9b1195c2a5e77ab9dc1d6973925ebdad9023",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/phuryn-pricing-strategy/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phuryn-pricing-strategy/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\umap-learn",
+  "content_sha256": "556a58c84a466bab784c6dd87cb6fbb5e94f552c546607a2c8bfbc32c3eecb03",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:14",
+      "SKILL.md:391",
+      "SKILL.md:470",
+      "SKILL.md:472"
+    ],
+    "hdbscan.readthedocs.io": [
+      "references/api_reference.md:545"
+    ],
+    "pypi.org": [
+      "SKILL.md:471"
+    ],
+    "umap-learn.readthedocs.io": [
+      "SKILL.md:469",
+      "references/api_reference.md:3",
+      "references/api_reference.md:543",
+      "references/api_reference.md:543",
+      "references/api_reference.md:543"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 31,
+      "detail": "package install (check pinning): uv pip install umap-learn==0.5.12",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 203,
+      "detail": "package install (check pinning): uv pip install hdbscan==0.8.44",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "SKILL.md",
+      "line": 347,
+      "detail": "package install (check pinning): uv pip install \"umap-learn[parametric-umap]==0.5.12\"",
+      "hard": false
+    },
+    {
+      "rule": "R11",
+      "check": "shell-pattern",
+      "file": "references/api_reference.md",
+      "line": 223,
+      "detail": "package install (check pinning): Install with `uv pip install \"umap-learn[parametric-umap]==0.5.12\"`. The released module imports TensorFlow and Keras 3 (`keras",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 292,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE.md",
+      "bytes": 1068,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 20767,
+      "kind": "text"
+    },
+    {
+      "file": "references/api_reference.md",
+      "bytes": 28544,
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "micro-interaction-spec",
+  "name": "Micro-Interaction Spec",
+  "description": "Specifies a single UI micro-interaction for design-to-engineering handoff, covering triggers, rules, visual/audio/haptic feedback, timing, loops, modes, and reduced-motion accessibility.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/motion",
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "interaction-design/skills/micro-interaction-spec",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "27723e118318ffae0dcab6ae2070c150d17079f9312868213404d05e177d8515",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/micro-interaction-spec/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/micro-interaction-spec/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

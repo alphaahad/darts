@@ -1,0 +1,75 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\sms",
+  "content_sha256": "0cef751788fe7f79fc83c187cb0abda435e5ecd91ca070084ec48ed826993347",
+  "files": 7,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developers.facebook.com": [
+      "references/whatsapp.md:250",
+      "references/whatsapp.md:251",
+      "references/whatsapp.md:252",
+      "references/whatsapp.md:254",
+      "references/whatsapp.md:255"
+    ],
+    "github.com": [
+      "SKILL.md:330",
+      "SKILL.md:334",
+      "SKILL.md:335",
+      "SKILL.md:336",
+      "SKILL.md:337"
+    ],
+    "www.facebook.com": [
+      "references/whatsapp.md:253"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R5",
+      "check": "injection-phrase",
+      "file": "references/whatsapp.md",
+      "line": 40,
+      "detail": "- **Outside the window**: you can only send a **pre-approved template**. Free-form sends fail (error 131047, \"Re-engagement message\").",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 1069,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 18397,
+      "kind": "text"
+    },
+    {
+      "file": "evals/evals.json",
+      "bytes": 11269,
+      "kind": "text"
+    },
+    {
+      "file": "references/compliance.md",
+      "bytes": 7833,
+      "kind": "text"
+    },
+    {
+      "file": "references/platforms.md",
+      "bytes": 9865,
+      "kind": "text"
+    },
+    {
+      "file": "references/sequence-templates.md",
+      "bytes": 7070,
+      "kind": "text"
+    },
+    {
+      "file": "references/whatsapp.md",
+      "bytes": 16194,
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "motion-system",
+  "name": "Motion System",
+  "description": "Defines a product-wide motion design token layer including duration scales, semantic easing curves, choreography rules, and global prefers-reduced-motion accessibility overrides.",
+  "categories": {
+    "primary": "design/motion",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-systems/skills/motion-system",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "0ee31b1f082b732e6f01acf1acdcd29a95debd4cded555d4de9762ea0e4c7341",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/motion-system/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/motion-system/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

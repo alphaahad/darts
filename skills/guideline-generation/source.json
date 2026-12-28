@@ -1,0 +1,74 @@
+{
+  "id": "guideline-generation",
+  "name": "Brand Voice Guideline Generation",
+  "description": "Synthesizes structured brand voice guidelines with tone-by-context matrices, terminology tables, confidence scoring, PII redaction, and open questions from source materials.",
+  "categories": {
+    "primary": "marketing/brand",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "analyse",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/content",
+      "design/brand"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "partner-built/brand-voice/skills/guideline-generation",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "96efab57a2258b42b5d6d7d4c2ef4f77e5c17cd5ef528acc392d616d3ba04cf3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/guideline-generation/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/guideline-generation/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

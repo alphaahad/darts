@@ -1,0 +1,71 @@
+{
+  "id": "phuryn-value-proposition",
+  "name": "Value Proposition",
+  "description": "Crafts segment-specific value propositions using a 6-part Jobs-to-be-Done framework (Who, Why, What Before, How, What After, Alternatives) with worked examples and positioning output.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/product-marketing",
+      "business/founder"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/value-proposition",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "f6b483198bd8cad1ad6978ae10dbb310106188dd9616f1dbd4aef5024edd3654",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/phuryn-value-proposition/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/phuryn-value-proposition/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

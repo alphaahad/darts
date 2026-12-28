@@ -1,0 +1,70 @@
+{
+  "id": "opportunity-framework",
+  "name": "Opportunity Framework",
+  "description": "Identifies, evaluates, and prioritises design and product opportunities into a ranked roadmap using Impact-Effort, RICE scoring, Kano model, and Value vs Complexity frameworks.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ux-strategy/skills/opportunity-framework",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ff7768bb97c7b791fdf9ca6b33ad324046d371a135dafaa04dc7b50482b32dfc",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/opportunity-framework/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/opportunity-framework/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

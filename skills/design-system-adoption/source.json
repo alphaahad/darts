@@ -1,0 +1,70 @@
+{
+  "id": "design-system-adoption",
+  "name": "Design System Adoption",
+  "description": "Builds adoption strategies, education programs, enablement guides, and adoption metrics to increase design system usage across design and engineering teams.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/ops",
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "designer-toolkit/skills/design-system-adoption",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "213e7fe50fb597e4204309ceb60f0be58772d84a5b0c124bf0a8347d1a5f5902",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-system-adoption/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-system-adoption/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

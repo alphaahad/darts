@@ -1,0 +1,70 @@
+{
+  "id": "strategy-red-team",
+  "name": "Strategy Red-Team",
+  "description": "Stress-tests a PRD, roadmap, or strategy by steelmanning and attacking load-bearing assumptions, ranking failure modes by impact, likelihood, and test cost with concrete kill criteria.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/strategy",
+      "business/founder"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-execution/skills/strategy-red-team",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "c16999fd26015ecb912277e937951d563d09f937a1cda5a1710671fc69589f76",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/strategy-red-team/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/strategy-red-team/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

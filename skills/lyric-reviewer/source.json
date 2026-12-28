@@ -1,0 +1,70 @@
+{
+  "id": "lyric-reviewer",
+  "name": "Lyric Reviewer",
+  "description": "Audits song lyrics against a 14-point quality checklist covering rhyme, prosody, pronunciation and homographs, POV/tense, structure, flow, documentary sourcing, length, density, verse-chorus echo, and artist names.",
+  "categories": {
+    "primary": "design/music-audio",
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "media/editing",
+      "media/creative-writing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/lyric-reviewer",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Bitwize Music Studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "10bdb295cff8f676366d045c016b7e54c8e4425ab7d2adec8302b19a6d816c0e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/lyric-reviewer/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/lyric-reviewer/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

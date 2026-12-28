@@ -1,0 +1,54 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-test-patterns",
+  "content_sha256": "e6d03293ec4d78124b995805a3303b8dfff55c7b887187799466bf5c3999f575",
+  "files": 5,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developer.hashicorp.com": [
+      "SKILL.md:26",
+      "references/checks.md:6",
+      "references/checks.md:7",
+      "references/ephemeral.md:8",
+      "references/sweepers.md:7"
+    ],
+    "github.com": [
+      "SKILL.md:23",
+      "SKILL.md:24",
+      "SKILL.md:273"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 12993,
+      "kind": "text"
+    },
+    {
+      "file": "references/checks.md",
+      "bytes": 6844,
+      "kind": "text"
+    },
+    {
+      "file": "references/ephemeral.md",
+      "bytes": 6002,
+      "kind": "text"
+    },
+    {
+      "file": "references/sweepers.md",
+      "bytes": 2403,
+      "kind": "text"
+    }
+  ]
+}

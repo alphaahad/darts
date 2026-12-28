@@ -1,0 +1,40 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\azure-verified-modules",
+  "content_sha256": "d1375c1f057f07365abdaad8ec06c4b3f962ce14efc42e7b3a198b65cf070852",
+  "files": 2,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "azure.github.io": [
+      "SKILL.md:13",
+      "SKILL.md:14"
+    ],
+    "github.com": [
+      "SKILL.md:481"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ],
+    "www.terraform.io": [
+      "SKILL.md:270"
+    ],
+    "xxx.yyy": [
+      "SKILL.md:41"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 16300,
+      "kind": "text"
+    }
+  ]
+}

@@ -431,10 +431,17 @@ esearch-finance, and aligned
 - Documented token-saving MCP usage in `site/src/templates/clients.html` and `developers.html`; added `tests/test_mcp_efficiency.py`.
 - Tuned shared search ranking in `api/_search.py` and `site/src/assets/search.js` (damping generic format words like `plan`/`guide`/`checklist` to `0.35x` when domain terms are present, adding `+2.5` per matched specific term, and adding `linkedin`/`distribution`/`grow` synonyms) so `include_top: true` selects sharper #1 matches; updated `tests/search-fixtures.json` and parity tests.
 
+## 2026-12-28 - Batch 013 prepared (176 Class A skills awaiting sign-off) & MCP directory pack
+
+- **Batch 013 discovery & full-file high-reasoning safety reviews**: audited **240** strictly deduplicated original-author candidates across 15 repositories (every file downloaded at its exact 40-hex commit into scratch, scanned with `scan_skill.py`, and read in full across 7 parallel high-reasoning waves against `SAFETY.md v1.2` and `CREDITS.md`).
+- **Prepared (`awaiting-sign-off`, Risk Class A)**: **176** standalone Class A skills (`129` clean unmodified, `47` modified with visible top-of-file notices and `CHANGES.md` for `R9`/`R11`/`R14`/`R16`/`R21`/`R23`/`R24`) copied into `skills/` with full `reviews/<id>/2026-12-28-checklist.md` and `2026-12-28-scan.json` records. Zero skills self-approved; approval by human maintainer (`alphaahad`) will raise approved count from `2,838` to **`3,014`**.
+- **Deferred / dropped / rejected**: **37** Class B/C candidates deferred out of this Class A batch; **27** dropped or rejected (including `fable-safe-prompt` rejected under `R3`/`R20` for safety-classifier evasion — `reviews/rejected/fable-safe-prompt.md` — and `k-dense-ai-scvi-tools` dropped under `R22` for frontmatter/repo-root licence ambiguity).
+- **Release & distribution pack**: added `docs/MCP-DIRECTORY-SUBMISSIONS.md` with copy-paste submission metadata for Official MCP Registry (`mcp-publisher publish`), Smithery, Glama, PulseMCP, and Awesome MCP Servers, plus `v1.0.0` soak/tag checklist.
+
 ## Open items
 
-- **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).
-- **Next chunk (Phase 3 + R13 audit)**: MCP/CLI conformance tests across 3+
-  client configs and `research-ops` `~/.config/research-ops/` `R13` audit.
-- **Approved Class B/C skills** still due periodic re-review.
+- **Batch 013 awaiting human sign-off (`176` Class A skills)**: all `176` prepared skills in `candidates/batch-013/` are scanned (`0` hard failures), read in full, and ready for maintainer sign-off (`2,838 -> 3,014` approved).
+- **Cap-held awaiting queue (`41` Class B/C skills)**: **41** `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap until non-PM skills dilute share below `15%`).
+- **Directory submissions & `v1.0.0` soak**: submit `server.json` to Official MCP Registry / Glama / Smithery / PulseMCP (see `docs/MCP-DIRECTORY-SUBMISSIONS.md`), observe live `/stats/` + monthly monitor for 30 days, then tag `v1.0.0`.
+- **Periodic re-reviews**: monitored automatically on the 1st of each month by `.github/workflows/monthly-monitor.yml`.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).

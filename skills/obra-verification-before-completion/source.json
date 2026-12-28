@@ -1,0 +1,70 @@
+{
+  "id": "obra-verification-before-completion",
+  "name": "Verification Before Completion",
+  "description": "Enforces evidence-first engineering discipline by requiring fresh execution and full output inspection of local test, lint, and build commands before claiming work is complete or fixed.",
+  "categories": {
+    "primary": "engineering/qa",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack",
+      "engineering/code-review"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/obra/superpowers",
+    "path": "skills/verification-before-completion",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Jesse Vincent",
+      "url": "https://github.com/obra",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jesse Vincent",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "00e0f5cc32ea07f3be96207f3730ac92d37b0a536fcb81503b46f8adfb033168",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/obra-verification-before-completion/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/obra-verification-before-completion/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

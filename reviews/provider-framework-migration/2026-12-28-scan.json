@@ -1,0 +1,35 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-framework-migration",
+  "content_sha256": "c226b2ce4f08062a95a04c6674f5cb64adf555787095060e24561d2b47524e6a",
+  "files": 3,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developer.hashicorp.com": [
+      "SKILL.md:34"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 8812,
+      "kind": "text"
+    },
+    {
+      "file": "references/schema-mapping.md",
+      "bytes": 6224,
+      "kind": "text"
+    }
+  ]
+}

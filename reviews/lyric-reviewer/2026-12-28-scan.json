@@ -1,0 +1,42 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\lyric-reviewer",
+  "content_sha256": "10bdb295cff8f676366d045c016b7e54c8e4425ab7d2adec8302b19a6d816c0e",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "creativecommons.org": [
+      "LICENSE:116"
+    ],
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:19",
+      "checklist-reference.md:1"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 418,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 6556,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 12257,
+      "kind": "text"
+    },
+    {
+      "file": "checklist-reference.md",
+      "bytes": 11490,
+      "kind": "text"
+    }
+  ]
+}

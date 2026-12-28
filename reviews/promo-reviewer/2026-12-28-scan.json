@@ -1,0 +1,41 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\promo-reviewer",
+  "content_sha256": "d21e98b88a31abb40626c48f1ad532786b0b67d5e035deb2a45a7d4389ca5b03",
+  "files": 3,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "creativecommons.org": [
+      "LICENSE:116"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R3",
+      "check": "injection-phrase",
+      "file": "SKILL.md",
+      "line": 309,
+      "detail": "4. **Never auto-approve** \u2014 every post gets user review",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 6556,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 10369,
+      "kind": "text"
+    },
+    {
+      "file": "platform-rules.md",
+      "bytes": 5719,
+      "kind": "text"
+    }
+  ]
+}

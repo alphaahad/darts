@@ -1,0 +1,71 @@
+{
+  "id": "signup",
+  "name": "Signup Flow CRO",
+  "description": "Audits and optimizes signup, registration, and trial start flows covering field minimization, SSO options, single-step vs multi-step progression, password UX, mobile layout, post-submit verification, and A/B experiments.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/signup",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "30ca4f266055af45d56fc6d4931863738c61266d7a470f2d6b9432847941c61d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/signup/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/signup/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

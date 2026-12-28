@@ -7,9 +7,9 @@ Thousands of skills and plugins for AI agents (Claude, Gemini and others) are sh
 Darts collects the good ones, checks them properly, and credits the people who made them.
 
 <!-- darts-facts:start -->
-> **Status: 2,838 skills approved, 41 awaiting sign-off.**
+> **Status: 2,838 skills approved, 217 awaiting sign-off.**
 > Approved: 2,393 Class A (instructions only), 217 Class B (local code), 228 Class C (goes online).
-> Awaiting: 0 A, 14 B, 27 C. Across 19 markets and 135 roles.
+> Awaiting: 176 A, 14 B, 27 C. Across 19 markets and 135 roles.
 > Class B/C queue: 41 skills, 41 sandbox reports, 10 independent second reviews.
 > See [FLOW.md](FLOW.md) for the whole journey and [DECISIONS.md](DECISIONS.md) for the dated log.
 <!-- darts-facts:end -->

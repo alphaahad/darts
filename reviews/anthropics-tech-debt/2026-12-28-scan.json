@@ -1,0 +1,28 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\anthropics-tech-debt",
+  "content_sha256": "474b326d771d3e0c36095974f2ea01804acfbcc3df20180a3f0295be62aa4922",
+  "files": 2,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "www.apache.org": [
+      "LICENSE:4",
+      "LICENSE:196"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 11607,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 1458,
+      "kind": "text"
+    }
+  ]
+}

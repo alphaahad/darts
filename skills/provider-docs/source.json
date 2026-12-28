@@ -1,0 +1,73 @@
+{
+  "id": "provider-docs",
+  "name": "Terraform Provider Docs",
+  "description": "Creates, updates, and reviews Terraform Registry provider documentation using HashiCorp patterns, schema descriptions, example file conventions, action page rules, and tfplugindocs templates.",
+  "categories": {
+    "primary": "media/technical-writing",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "write",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/devops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/provider-docs",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "a845e11e21de4f27ded9f7ea24de09f257155a35a85137c6639af9eb87420980",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/provider-docs/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/provider-docs/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

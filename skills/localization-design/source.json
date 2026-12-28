@@ -1,0 +1,69 @@
+{
+  "id": "localization-design",
+  "name": "Localization Design",
+  "description": "Designs UI and design systems for global locales covering text expansion, RTL layout and icon mirroring, CSS logical properties, non-Latin script typography, cultural color/icon review, and locale formats.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-systems/skills/localization-design",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "74f7491e41928e1922686b8be2f6183e491395e7e264c7289542f61374b831c9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/localization-design/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/localization-design/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

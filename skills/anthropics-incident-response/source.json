@@ -1,0 +1,74 @@
+{
+  "id": "anthropics-incident-response",
+  "name": "Incident Response Workflow",
+  "description": "Guides engineering teams through incident triage (SEV1-SEV4), factual status update drafting, mitigation tracking, and blameless postmortem writing with 5 Whys root-cause analysis.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend",
+      "engineering/eng-management"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "path": "engineering/skills/incident-response",
+    "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "anthropics",
+      "url": "https://github.com/anthropics",
+      "role": "author"
+    }
+  ],
+  "license": "Apache-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [
+    "verified-creator"
+  ],
+  "content_sha256": "ae15b23610e17884dee3ee82c4f47ef1ddf2a3cdb5047fdc482d87053f574f63",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/anthropics-incident-response/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/anthropics-incident-response/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

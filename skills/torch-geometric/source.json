@@ -1,0 +1,71 @@
+{
+  "id": "torch-geometric",
+  "name": "PyTorch Geometric (PyG)",
+  "description": "Reference guide for building and scaling Graph Neural Networks in PyTorch Geometric, covering Data/HeteroData, message passing, link prediction, NeighborLoader sampling, custom datasets, and GNN explainability.",
+  "categories": {
+    "primary": "engineering/ml-ai",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "data/scientist",
+      "education/researchers"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "path": "skills/torch-geometric",
+    "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE.md",
+  "copyright": "Copyright (c) 2025 K-Dense Inc.",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9ea20d48c8ee0294d9cba98425bffbaf82fab0533d5e849272a7e1cccbb7cdee",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/torch-geometric/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/torch-geometric/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

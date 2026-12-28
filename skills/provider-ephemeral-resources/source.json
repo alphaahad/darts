@@ -1,0 +1,74 @@
+{
+  "id": "provider-ephemeral-resources",
+  "name": "Terraform Provider Ephemeral Resources",
+  "description": "Guides implementation of Terraform Plugin Framework ephemeral resources (Open/Renew/Close lifecycle, Sensitive schemas, Private lease storage, and echo-provider testing) so secrets never persist to state.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend",
+      "engineering/security"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/provider-ephemeral-resources",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "3d3b4f697db36e40929f5f35e42470a4d10dd6b00291143c56fedfb225c91ff4",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/provider-ephemeral-resources/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/provider-ephemeral-resources/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "linkedin-authority-builder",
+  "name": "LinkedIn Authority Builder",
+  "description": "Builds a structured LinkedIn thought-leadership content system with positioning checks, 3-5 content pillars, post templates, a 4-week dated calendar, starter hooks, and a 30-day review protocol.",
+  "categories": {
+    "primary": "marketing/social",
+    "audience": [
+      "professional",
+      "freelancers",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/content",
+      "marketing/brand"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "linkedin-authority-builder",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "dd45f6db99a2df1ee03ba1ae07c2e034ca91e04527e27f46376bcf6e62e7f9dd",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/linkedin-authority-builder/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/linkedin-authority-builder/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

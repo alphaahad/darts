@@ -1,0 +1,70 @@
+{
+  "id": "interview-script",
+  "name": "Customer Interview Script",
+  "description": "Generates a structured customer discovery interview script following The Mom Test and Jobs to Be Done principles, with warm-up, past-behavior exploration, probing prompts, wrap-up, and a note-taking template.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/interview-script",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "af0f336e2e15577cf33f3bcf23da03ac67cc41b3ab5775f9d1504d6e229dc484",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/interview-script/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/interview-script/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

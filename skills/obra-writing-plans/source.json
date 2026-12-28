@@ -1,0 +1,70 @@
+{
+  "id": "obra-writing-plans",
+  "name": "Writing Implementation Plans",
+  "description": "Writes detailed, bite-sized TDD implementation plans from a spec with explicit file boundaries, interfaces, test assertions, verification commands, local commits, and a five-point self-review checklist.",
+  "categories": {
+    "primary": "engineering/architecture",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack",
+      "engineering/eng-management"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/obra/superpowers",
+    "path": "skills/writing-plans",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Jesse Vincent",
+      "url": "https://github.com/obra",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jesse Vincent",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "6fe242ab716fdf4022d85183ed0238cc7cfd6ee007a665d1543605ebc5c72e94",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/obra-writing-plans/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/obra-writing-plans/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

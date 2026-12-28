@@ -315,26 +315,38 @@ flowchart TD
   P29S0 --> P29S1
   P29S1 --> P29S2
   P29S2 --> P29S3
+  subgraph P30[2026-12-28 - Batch 013 prepared (176 Class A skills awaiting sign-off) and MCP directory pack]
+    P30S0["Batch 013 discovery and full-file high-reasoning safety reviews: audited 240 strictl ..."]
+    P30S1["Prepared (awaiting-sign-off, Risk Class A)"]
+    P30S2["Deferred / dropped / rejected"]
+    P30S3["Release and distribution pack"]
+  end
+  P29S3 --> P30S0
+  P30S0 --> P30S1
+  P30S1 --> P30S2
+  P30S2 --> P30S3
   subgraph NOW[Current work]
-    N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
+    N1["Registry: 2838 approved (A 2393, B 217, C 228) and 217 awaiting sign-off (A 176, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P29S3 --> N1
+  P30S3 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Remaining awaiting queue (41 — all Class B/C)"]
-    O1["Next chunk (Phase 3 + R13 audit)"]
-    O2["Approved Class B/C skills still due periodic re-review."]
-    O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
+    O0["Batch 013 awaiting human sign-off (176 Class A skills)"]
+    O1["Cap-held awaiting queue (41 Class B/C skills)"]
+    O2["Directory submissions and v1.0.0 soak"]
+    O3["Periodic re-reviews"]
+    O4["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
   end
   N1 --> O0
   O0 -.-> O1
   O1 -.-> O2
   O2 -.-> O3
+  O3 -.-> O4
   classDef now fill:#fff4d6,stroke:#b58900,stroke-width:2px
   classDef open fill:#eef2f7,stroke:#6b7a90,stroke-dasharray:4 3
   class N1,N2,N3,N4 now
-  class O0,O1,O2,O3 open
+  class O0,O1,O2,O3,O4 open
 ```

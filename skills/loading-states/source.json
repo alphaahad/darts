@@ -1,0 +1,71 @@
+{
+  "id": "loading-states",
+  "name": "Loading States",
+  "description": "Guides designing waiting experiences with skeleton screens, spinners, progressive loading, optimistic UI, duration thresholds, and reduced-motion accessibility.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "accessibility"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "plan",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "interaction-design/skills/loading-states",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "de0c7f952a6a4ef1c3b0fa4999c6a9fdbc2c717e80cd34c604d4ed584183a2b9",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/loading-states/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/loading-states/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

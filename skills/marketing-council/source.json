@@ -1,0 +1,72 @@
+{
+  "id": "marketing-council",
+  "name": "Marketing Council",
+  "description": "Convenes a simulated advisory board of 12 legendary marketers grounded in bundled framework dossiers to surface conflicting viewpoints, map strategic trade-offs, and synthesize next steps.",
+  "categories": {
+    "primary": "marketing/brand",
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/growth",
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/marketing-council",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "4aed4dd526cb4f97679395f47d9e94032a3537d990f8141935a5da6976d8e17b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/marketing-council/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/marketing-council/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

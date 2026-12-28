@@ -1,0 +1,71 @@
+{
+  "id": "dummy-dataset",
+  "name": "Dummy Dataset",
+  "description": "Generates realistic mock datasets for testing and demos with custom schemas, distributions, and business constraints in CSV, JSON, SQL INSERT, or Python script formats.",
+  "categories": {
+    "primary": "data/analyst",
+    "audience": [
+      "professional",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "create",
+      "build"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/qa",
+      "engineering/data-eng"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-execution/skills/dummy-dataset",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ebe4adf5314c8fc9f51384a60e8ce542b2f19a821dc4d2aa3f6f1e7305e502e3",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/dummy-dataset/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/dummy-dataset/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

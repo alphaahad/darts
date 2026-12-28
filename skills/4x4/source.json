@@ -1,0 +1,71 @@
+{
+  "id": "4x4",
+  "name": "4x4 Decision Framework",
+  "description": "Guides the user through 4 rounds of 4 concise open questions across product, software design, execution, and edge cases to surface 16 high-impact decisions before presenting an implementation plan.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/architecture",
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/davidondrej/skills",
+    "path": "skills/4x4",
+    "commit": "2041cd2132d8484d977a702c8a2e7c065a0fdf00",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "David Ondrej",
+      "url": "https://github.com/davidondrej",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 David Ondrej",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "2349eedcbfea9f46f74485ce2dc4cc91f2f4c083990453d63f5f2bd212df1bc5",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/4x4/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/4x4/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

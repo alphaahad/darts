@@ -1,0 +1,70 @@
+{
+  "id": "product-strategy",
+  "name": "Product Strategy Canvas",
+  "description": "Builds a comprehensive product strategy using the 9-section Product Strategy Canvas covering vision, market segments, relative costs, value propositions, trade-offs, metrics, growth, capabilities, and defensibility.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/product-strategy",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "13c30de1ed3b8de46f9d5c97868644356d570f3340d9bb5f8777af1c9812417c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/product-strategy/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/product-strategy/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

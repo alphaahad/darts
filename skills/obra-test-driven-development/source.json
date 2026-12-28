@@ -1,0 +1,70 @@
+{
+  "id": "obra-test-driven-development",
+  "name": "Test-Driven Development",
+  "description": "Enforces a strict Red-Green-Refactor TDD workflow paired with guidelines for writing behavior-focused, non-tautological tests that avoid mock-only assertions and verify the full project test suite.",
+  "categories": {
+    "primary": "engineering/qa",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack",
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/obra/superpowers",
+    "path": "skills/test-driven-development",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Jesse Vincent",
+      "url": "https://github.com/obra",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jesse Vincent",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "3d9eb4b7bc358aa25f1ce2ca7c50574ec95852223a88f7038bb70829de70766c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/obra-test-driven-development/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/obra-test-driven-development/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

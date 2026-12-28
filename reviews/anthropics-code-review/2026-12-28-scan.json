@@ -1,0 +1,37 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\anthropics-code-review",
+  "content_sha256": "58099edc5a6f8eb8f5801c5e0b46e71ee8c4b5e841020599ba570029e2fbd14a",
+  "files": 3,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:8"
+    ],
+    "www.apache.org": [
+      "LICENSE:4",
+      "LICENSE:196"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 334,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 11607,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 3520,
+      "kind": "text"
+    }
+  ]
+}

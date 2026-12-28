@@ -1,0 +1,72 @@
+{
+  "id": "vault-cleanup-auditor",
+  "name": "Obsidian Vault Cleanup Auditor",
+  "description": "Audits a local Obsidian vault using standard read-only shell utilities to find stale drafts, incomplete notes, duplicate filenames, and empty folders, saving a dated Markdown report without modifying notes.",
+  "categories": {
+    "primary": "everyday/organising",
+    "audience": [
+      "everyone",
+      "freelancers",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "organise"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "media/creators",
+      "everyday/digital-help"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "vault-cleanup-auditor",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "b53bc1737a81ae78ae4a68168e612a62529983c30315292f5e1cafa1f07e5d98",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/vault-cleanup-auditor/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/vault-cleanup-auditor/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

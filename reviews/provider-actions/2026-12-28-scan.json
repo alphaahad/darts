@@ -1,0 +1,41 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-actions",
+  "content_sha256": "6d69a7bc266b9b66f45da27cd039ec0bf2cffcc57fcaf6993e60ee5eb10e9d43",
+  "files": 2,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "danielmschmidt.de": [
+      "SKILL.md:514"
+    ],
+    "developer.hashicorp.com": [
+      "SKILL.md:17",
+      "SKILL.md:18",
+      "SKILL.md:510",
+      "SKILL.md:511"
+    ],
+    "github.com": [
+      "SKILL.md:479",
+      "SKILL.md:512",
+      "SKILL.md:513"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 17274,
+      "kind": "text"
+    }
+  ]
+}

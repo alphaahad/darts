@@ -1,0 +1,71 @@
+{
+  "id": "layout-grid",
+  "name": "Layout Grid Systems",
+  "description": "Defines responsive digital layout grid systems covering columns, gutters, margins, breakpoints, grid types, responsive adaptation patterns, and developer handoff specs.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "beginner",
+    "task": [
+      "plan",
+      "create"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/graphic",
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ui-design/skills/layout-grid",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "70768d7af6142f95bc2dcb90a43b9c4c19b07eb63e8e4230536db5cd0142e47f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/layout-grid/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/layout-grid/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

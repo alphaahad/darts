@@ -1,0 +1,86 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\video",
+  "content_sha256": "9940bddacde6979fa27449f0108852a5d071ebdf2125f64c59d1dcd33cfee50f",
+  "files": 8,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "docs.dev.runwayml.com": [
+      "SKILL.md:366"
+    ],
+    "github.com": [
+      "CHANGES.md:3",
+      "SKILL.md:9",
+      "SKILL.md:71",
+      "SKILL.md:344",
+      "SKILL.md:363"
+    ],
+    "hyperframes.heygen.com": [
+      "SKILL.md:62"
+    ],
+    "mcp.heygen.com": [
+      "SKILL.md:186"
+    ],
+    "www.heygen.com": [
+      "SKILL.md:197"
+    ],
+    "www.remotion.dev": [
+      "SKILL.md:77",
+      "SKILL.md:365"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [
+    {
+      "rule": "R13",
+      "check": "credential-path",
+      "file": "references/product-demo-recording.md",
+      "line": 177,
+      "detail": ".env file: **API keys:** the TTS key belongs in an environment variable (e.g. `ELEVENLABS_API_KEY`) or a secret manager, loaded by the script at runtime. Never ",
+      "hard": false
+    }
+  ],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 385,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1069,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 20049,
+      "kind": "text"
+    },
+    {
+      "file": "evals/evals.json",
+      "bytes": 14569,
+      "kind": "text"
+    },
+    {
+      "file": "references/ai-video-prompting.md",
+      "bytes": 5248,
+      "kind": "text"
+    },
+    {
+      "file": "references/code-rendered-product-films.md",
+      "bytes": 8825,
+      "kind": "text"
+    },
+    {
+      "file": "references/edit-anatomy.md",
+      "bytes": 7593,
+      "kind": "text"
+    },
+    {
+      "file": "references/product-demo-recording.md",
+      "bytes": 11653,
+      "kind": "text"
+    }
+  ]
+}

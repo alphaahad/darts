@@ -1,0 +1,70 @@
+{
+  "id": "prioritize-features",
+  "name": "Prioritize Feature Backlog",
+  "description": "Evaluates a product feature backlog by impact, effort, risk, and strategic alignment using Opportunity Score and ICE/RICE frameworks to recommend the top 5 priorities with trade-offs.",
+  "categories": {
+    "primary": "product/pm",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/strategy",
+      "product/ops"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/prioritize-features",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "ed89cbc67c15f6cb14ba37d239ce28d27359d4ccdcf73a19ccb497b82287f0d6",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/prioritize-features/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/prioritize-features/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "owl-listener-competitive-analysis",
+  "name": "UX Competitive Analysis",
+  "description": "Analyses direct, indirect, and aspirational rival products from a UX perspective across key design dimensions, producing a feature comparison matrix and opportunity map.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ux-strategy/skills/competitive-analysis",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "d3ee0f4637aeaa171f1a1b5dbd49cd8532c671b7deafc419dc7a7e93eb2482a0",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/owl-listener-competitive-analysis/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/owl-listener-competitive-analysis/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

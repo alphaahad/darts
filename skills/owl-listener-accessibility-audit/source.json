@@ -1,0 +1,71 @@
+{
+  "id": "owl-listener-accessibility-audit",
+  "name": "Accessibility Audit",
+  "description": "Audits an existing digital interface against WCAG 2.2 POUR principles, producing structured findings with severity ratings, user impact, remediation steps, and code examples.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "accessibility"
+    ],
+    "level": "intermediate",
+    "task": [
+      "check",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/frontend",
+      "engineering/qa"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-systems/skills/accessibility-audit",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "5dd5893c0d92991561d6e04cf987ad218a2c3f07158b2a804e0d2053a322b03b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/owl-listener-accessibility-audit/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/owl-listener-accessibility-audit/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

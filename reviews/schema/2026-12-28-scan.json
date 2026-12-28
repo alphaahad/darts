@@ -1,0 +1,73 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\schema",
+  "content_sha256": "1a4b1efda7c774a07774953f327b9da872bc125d2c9fe4c1c20f19fc844bdddb",
+  "files": 4,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developers.google.com": [
+      "SKILL.md:70",
+      "SKILL.md:72",
+      "SKILL.md:73",
+      "SKILL.md:74",
+      "references/schema-examples.md:47"
+    ],
+    "example.com": [
+      "references/schema-examples.md:28",
+      "references/schema-examples.md:29",
+      "references/schema-examples.md:54",
+      "references/schema-examples.md:69",
+      "references/schema-examples.md:75"
+    ],
+    "facebook.com": [
+      "references/schema-examples.md:33"
+    ],
+    "linkedin.com": [
+      "references/schema-examples.md:32"
+    ],
+    "nextjs.org": [
+      "references/schema-examples.md:392"
+    ],
+    "schema.org": [
+      "SKILL.md:109",
+      "SKILL.md:161",
+      "references/schema-examples.md:25",
+      "references/schema-examples.md:51",
+      "references/schema-examples.md:66"
+    ],
+    "search.google.com": [
+      "SKILL.md:123"
+    ],
+    "twitter.com": [
+      "references/schema-examples.md:31"
+    ],
+    "validator.schema.org": [
+      "SKILL.md:124"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 1069,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 6914,
+      "kind": "text"
+    },
+    {
+      "file": "evals/evals.json",
+      "bytes": 9815,
+      "kind": "text"
+    },
+    {
+      "file": "references/schema-examples.md",
+      "bytes": 9298,
+      "kind": "text"
+    }
+  ]
+}

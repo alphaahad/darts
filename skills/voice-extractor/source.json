@@ -1,0 +1,72 @@
+{
+  "id": "voice-extractor",
+  "name": "Voice Extractor",
+  "description": "Extracts a writer's authentic communication voice from writing samples into a structured Voice Guide covering core energy, signature phrases, confidence zones, anti-patterns, and validation tests.",
+  "categories": {
+    "primary": "media/copywriting",
+    "audience": [
+      "professional",
+      "freelancers",
+      "everyone"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/content",
+      "marketing/brand"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "voice-extractor",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "5da423af2f2124b845667dc2861e3e1f69c888c76c6660f6d214dd52620c01ef",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/voice-extractor/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/voice-extractor/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

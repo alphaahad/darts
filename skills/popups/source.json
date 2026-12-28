@@ -1,0 +1,71 @@
+{
+  "id": "popups",
+  "name": "Popup & Modal CRO",
+  "description": "Designs and audits popups, modals, slide-ins, sticky bars, and announcement banners covering trigger timing, value-first copy formulas, frequency capping, GDPR/WCAG compliance, mobile rules, and A/B test ideas.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/design",
+      "marketing/product-marketing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/popups",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "02225c5d538f4ecc502bce81b448bf5260eeb08fb0da53c686e17602f4ca9eab",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/popups/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/popups/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

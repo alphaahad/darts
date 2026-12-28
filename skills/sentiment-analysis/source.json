@@ -1,0 +1,70 @@
+{
+  "id": "sentiment-analysis",
+  "name": "User Feedback Sentiment Analysis",
+  "description": "Synthesizes large-scale user feedback (surveys, reviews, CSVs, transcripts) into distinct user segments with Jobs-to-be-Done, sentiment scores (-1 to +1), pain points, fit assessments, and prioritized actions.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/analyst",
+      "data/analyst"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-market-research/skills/sentiment-analysis",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "bb4cd357b0790ed78665e647311207737f2fa93393e172a136cc29ed4b11925d",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/sentiment-analysis/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/sentiment-analysis/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

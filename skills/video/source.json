@@ -1,0 +1,71 @@
+{
+  "id": "video",
+  "name": "Video",
+  "description": "Guides marketing video production across programmatic video (Hyperframes, Remotion), AI video prompting, AI avatars, edit-anatomy beat sheets, scripted Playwright demos, and code-rendered product films.",
+  "categories": {
+    "primary": "design/photo-video",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/content",
+      "media/creators"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/video",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "9940bddacde6979fa27449f0108852a5d071ebdf2125f64c59d1dcd33cfee50f",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/video/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/video/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

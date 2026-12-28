@@ -1,0 +1,72 @@
+{
+  "id": "beachhead-segment",
+  "name": "Beachhead Segment Analysis",
+  "description": "Identifies and scores the initial beachhead market segment for a product launch across burning pain, willingness to pay, winnable market share, and referral potential, with a 90-day acquisition plan.",
+  "categories": {
+    "primary": "marketing/product-marketing",
+    "audience": [
+      "professional",
+      "small-business"
+    ],
+    "level": "intermediate",
+    "task": [
+      "analyse",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "business/founder",
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/beachhead-segment",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "13afa1cdf558e3a28cd0f34b8d5a0c570cb2f911f72c85ca850454c2ebddcc5b",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/beachhead-segment/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/beachhead-segment/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\coreyhaines31-site-architecture",
+  "content_sha256": "bf71a34c59adedcb8081909bb2d864e4d2c7ac9f213c3d7a1c73e6b9e7cbb441",
+  "files": 8,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "example.com": [
+      "references/navigation-patterns.md:226",
+      "references/navigation-patterns.md:227"
+    ],
+    "github.com": [
+      "CHANGES.md:3",
+      "references/platforms-and-migration.md:1"
+    ],
+    "schema.org": [
+      "references/navigation-patterns.md:202",
+      "references/navigation-patterns.md:203",
+      "references/navigation-patterns.md:207",
+      "references/navigation-patterns.md:211",
+      "references/navigation-patterns.md:223"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "CHANGES.md",
+      "bytes": 377,
+      "kind": "text"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1069,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 13554,
+      "kind": "text"
+    },
+    {
+      "file": "evals/evals.json",
+      "bytes": 8235,
+      "kind": "text"
+    },
+    {
+      "file": "references/mermaid-templates.md",
+      "bytes": 4922,
+      "kind": "text"
+    },
+    {
+      "file": "references/navigation-patterns.md",
+      "bytes": 10733,
+      "kind": "text"
+    },
+    {
+      "file": "references/platforms-and-migration.md",
+      "bytes": 9582,
+      "kind": "text"
+    },
+    {
+      "file": "references/site-type-templates.md",
+      "bytes": 9624,
+      "kind": "text"
+    }
+  ]
+}

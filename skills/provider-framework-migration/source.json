@@ -1,0 +1,73 @@
+{
+  "id": "provider-framework-migration",
+  "name": "Terraform Provider Framework Migration",
+  "description": "Guides incremental migration of Terraform provider resources and data sources from Plugin SDKv2 to the Plugin Framework, covering muxing, schema translation, null-vs-zero traps, and state-compatibility verification.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "specialist",
+      "professional"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/backend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/provider-framework-migration",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "c226b2ce4f08062a95a04c6674f5cb64adf555787095060e24561d2b47524e6a",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/provider-framework-migration/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/provider-framework-migration/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "folder": "C:\\Users\\ahadn\\OneDrive\\Desktop\\skilling\\skills\\provider-ephemeral-resources",
+  "content_sha256": "3d3b4f697db36e40929f5f35e42470a4d10dd6b00291143c56fedfb225c91ff4",
+  "files": 2,
+  "code_files": 0,
+  "code_lines": 0,
+  "suggested_min_class": "A",
+  "domains": {
+    "developer.hashicorp.com": [
+      "SKILL.md:28"
+    ],
+    "mozilla.org": [
+      "LICENSE:360"
+    ]
+  },
+  "hard_failures": 0,
+  "findings": [],
+  "inventory": [
+    {
+      "file": "LICENSE",
+      "bytes": 16726,
+      "kind": "text"
+    },
+    {
+      "file": "SKILL.md",
+      "bytes": 9338,
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "owl-listener-interview-script",
+  "name": "User Interview Script",
+  "description": "Writes structured qualitative user interview guides with timed sections, JTBD probing questions, facilitator notes, and guardrails to eliminate leading or yes/no questions.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "write",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm",
+      "product/design"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "design-research/skills/interview-script",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "fde39234f9ea7d65c57b2085a6bae4be725a567778f4e5041288558752fd5b66",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/owl-listener-interview-script/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/owl-listener-interview-script/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

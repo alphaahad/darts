@@ -1,0 +1,73 @@
+{
+  "id": "tweet-draft-reviewer",
+  "name": "Tweet Draft Reviewer",
+  "description": "Reviews single or folder-based tweet drafts against 8 voice and specificity rules, returning a 1-10 score, rule-by-rule breakdown, and automatic rewrites for drafts scoring below 7.",
+  "categories": {
+    "primary": "marketing/social",
+    "audience": [
+      "everyone",
+      "professional",
+      "freelancers"
+    ],
+    "level": "beginner",
+    "task": [
+      "check",
+      "write",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "media/creators",
+      "media/copywriting"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/brianrwagner/ai-marketing-skills",
+    "path": "tweet-draft-reviewer",
+    "commit": "4925f84454348cb756d979d30239b0db967d239c",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Brian Wagner",
+      "url": "https://github.com/brianrwagner",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Brian Wagner",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ff9b1f89f066d18f4bb05920b9acd01d92db51574fd70be66932cd25aa0b8d06",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/tweet-draft-reviewer/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/tweet-draft-reviewer/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

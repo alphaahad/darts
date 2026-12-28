@@ -1,0 +1,70 @@
+{
+  "id": "color-system",
+  "name": "Color System",
+  "description": "Builds systematic, WCAG-compliant product color systems covering brand, neutral, semantic, and extended palettes, tonal scales, contrast requirements, color-blindness checks, and dark-mode mappings.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "create",
+      "plan"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "design/brand",
+      "engineering/frontend"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "ui-design/skills/color-system",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e4a6a231fc1eed11e9475d09c6a564f3c7a99db8429ce017b79a149717901df2",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/color-system/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/color-system/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

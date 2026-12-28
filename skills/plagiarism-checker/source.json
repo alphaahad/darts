@@ -1,0 +1,70 @@
+{
+  "id": "plagiarism-checker",
+  "name": "Lyric Plagiarism Checker",
+  "description": "Checks song lyrics for unintended borrowing against existing songs using read-only web searches and LLM knowledge, reporting HIGH, MEDIUM, and LOW overlap findings with an explicit not-legal-advice boundary.",
+  "categories": {
+    "primary": "design/music-audio",
+    "audience": [
+      "everyone",
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "media/creative-writing",
+      "media/editing"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "path": "skills/plagiarism-checker",
+    "commit": "f43666fb5885981e3a6bda3f40c59d3295124cea",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Bitwize Music Studio",
+      "url": "https://github.com/bitwize-music-studio",
+      "role": "author"
+    }
+  ],
+  "license": "CC0-1.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "e4aee9fa347aab3d05b205d7335828006795f1466425c724251f9b1e81a1c480",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/plagiarism-checker/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/plagiarism-checker/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "azure-verified-modules",
+  "name": "Azure Verified Modules",
+  "description": "Reference guide and compliance checklist covering mandatory Azure Verified Modules (AVM) requirements, code style, variable/output standards, and breaking-change rules for Terraform Azure modules.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "advanced",
+    "task": [
+      "build",
+      "check"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/architecture"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/hashicorp/agent-skills",
+    "path": "plugins/terraform/skills/azure-verified-modules",
+    "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "HashiCorp",
+      "url": "https://github.com/hashicorp",
+      "role": "author"
+    }
+  ],
+  "license": "MPL-2.0",
+  "license_file": "LICENSE",
+  "copyright": null,
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [
+    "verified-creator",
+    "copyleft"
+  ],
+  "content_sha256": "d1375c1f057f07365abdaad8ec06c4b3f962ce14efc42e7b3a198b65cf070852",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/azure-verified-modules/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/azure-verified-modules/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

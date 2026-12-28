@@ -1,0 +1,70 @@
+{
+  "id": "design-negotiation",
+  "name": "Design Negotiation",
+  "description": "Guides designers in advocating for design quality, scope, timelines, and headcount with PMs, engineers, and leadership using user evidence, explicit trade-offs, and shared business goals.",
+  "categories": {
+    "primary": "product/design",
+    "audience": [
+      "professional",
+      "specialist"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "business/strategy"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/owl-listener/designer-skills",
+    "path": "designer-toolkit/skills/design-negotiation",
+    "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "MC Dean",
+      "url": "https://github.com/owl-listener",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 MC Dean",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "afb6e8a99a8c759d6496b28f8a586d422a7eb1ef2681ef19ec612ff7970a3a2e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/design-negotiation/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/design-negotiation/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

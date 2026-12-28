@@ -1,0 +1,72 @@
+{
+  "id": "coreyhaines31-marketing-ideas",
+  "name": "Marketing Ideas for SaaS",
+  "description": "Recommends tailored SaaS growth and marketing tactics from a categorized library of 139 ideas plus a guerrilla marketing deep-dive, filtered by stage, budget, and timeline.",
+  "categories": {
+    "primary": "marketing/growth",
+    "audience": [
+      "professional",
+      "small-business",
+      "freelancers"
+    ],
+    "level": "intermediate",
+    "task": [
+      "plan",
+      "analyse"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "marketing/product-marketing",
+      "business/founder"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "path": "skills/marketing-ideas",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Corey Haines",
+      "url": "https://github.com/coreyhaines31",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Corey Haines",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": false,
+  "changes_file": null,
+  "labels": [],
+  "content_sha256": "ad2c1ca73fd37c96ba878996d3f64fbdbb987e381f424fb19d5bf885ddefab3e",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/coreyhaines31-marketing-ideas/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/coreyhaines31-marketing-ideas/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

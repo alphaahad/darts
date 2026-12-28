@@ -1,0 +1,69 @@
+{
+  "id": "using-git-worktrees",
+  "name": "Using Git Worktrees",
+  "description": "Sets up isolated feature workspaces by detecting existing worktrees or submodules, preferring native harness worktree tools, falling back to git worktree add with gitignore verification, and running baseline tests.",
+  "categories": {
+    "primary": "engineering/devops",
+    "audience": [
+      "professional"
+    ],
+    "level": "intermediate",
+    "task": [
+      "organise",
+      "automate"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "engineering/fullstack"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/obra/superpowers",
+    "path": "skills/using-git-worktrees",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Jesse Vincent",
+      "url": "https://github.com/obra",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2025 Jesse Vincent",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "fe1baeb58f064fb39e8a9ddf2fe8b0d52ae9320d0dc6382b6c82ff2ea5a6019c",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/using-git-worktrees/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/using-git-worktrees/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}

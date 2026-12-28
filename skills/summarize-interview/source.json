@@ -1,0 +1,69 @@
+{
+  "id": "summarize-interview",
+  "name": "Summarize Customer Interview",
+  "description": "Transforms a customer interview transcript into a plain-language markdown summary covering Jobs to Be Done, satisfaction signals, key insights, and dated action items.",
+  "categories": {
+    "primary": "product/research",
+    "audience": [
+      "professional"
+    ],
+    "level": "beginner",
+    "task": [
+      "analyse",
+      "write"
+    ],
+    "tools": [
+      "claude"
+    ],
+    "also": [
+      "product/pm"
+    ]
+  },
+  "source": {
+    "url": "https://github.com/phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/summarize-interview",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "retrieved": "2026-12-28"
+  },
+  "authors": [
+    {
+      "name": "Pawel Huryn",
+      "url": "https://github.com/phuryn",
+      "role": "author"
+    }
+  ],
+  "license": "MIT",
+  "license_file": "LICENSE",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "notice_file": null,
+  "basis": "licence",
+  "permission": null,
+  "inspired_by": null,
+  "modified": true,
+  "changes_file": "CHANGES.md",
+  "labels": [],
+  "content_sha256": "f3b1b91cae64305d17702f154049a06687a539d5106ac030bc19eb2c29d35782",
+  "risk_class": "A",
+  "capabilities": {
+    "executes_code": false,
+    "filesystem": {
+      "read": "working-folder",
+      "write": "working-folder"
+    },
+    "network": [],
+    "credentials": [],
+    "installs_packages": [],
+    "persistent_changes": false,
+    "destructive_actions": []
+  },
+  "review": {
+    "standard_version": "1.2",
+    "status": "awaiting-sign-off",
+    "ai_assisted": true,
+    "scan_report": "reviews/summarize-interview/2026-12-28-scan.json",
+    "sandbox_report": null,
+    "checklist": "reviews/summarize-interview/2026-12-28-checklist.md",
+    "approved": null,
+    "next_review_due": null
+  }
+}
