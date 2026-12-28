@@ -451,6 +451,17 @@ esearch-finance, and aligned
 - **Multilingual starter pages (`Horizon 3.2`)**: added `es`, `fr`, `de`, `hi`, `pt` editions of `everyday`, `job-seekers`, and `teachers` (`15` pages at `/for/<segment>/<lang>/` via `site/src/i18n/` and `build_translations()`), `<html lang>`, language switcher pills, `hreflang` alternates, and `tests/test_kits_and_i18n.py`.
 - **Search v2 & live health fix (`Horizon 3.4`)**: added `9` fallback synonym groups (`plumber`, `escrow`, `401k`, `taxation`, `dissertation`, `bibliography`, `k8s`, `groceries`, `passport`) to both `api/_search.py` and `site/src/assets/search.js` (`0` zero-result misses on the 41-query battery; `22/22` parity fixtures passing), fixed `scripts/check_live_health.py` to validate both `/api/v1` and `/api/v1/skills`, and synced `docs/AUTOMATION.md`, `docs/README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `site/README.md`, and `.github/PULL_REQUEST_TEMPLATE.md`.
 
+## 2026-12-29 - Comprehensive 15-Domain E2E QA Audit (228 checks, 6 fixes)
+
+- Executed full 15-domain E2E QA across the repository, `3,055` skill folders (`3,014` approved + `41` awaiting), offline RSA-2048 verification of all `3,014` signatures (`0` invalid, tamper test exit `1`), `3,231` built HTML files (`126,754` internal links, `0` broken), Search v2 (`41/41` queries, `22/22` parity fixtures), live MCP v3.1.0, REST API v1, cookieless analytics, CLI, Phase 5 workflows, `159` unit tests, and live 4-viewport Chrome QA (`1440px`/`768px`/`390px`/`360px`) — documented item-by-item in `reviews/E2E-QA-REPORT-2026-12-29.md`.
+- **6 defects found & fixed with regression tests (`tests/test_kits_and_i18n.py`)**:
+  1. `scripts/build_site.py`: copy root `server.json` into `site/dist/server.json` so `https://darts.surf/server.json` serves HTTP `200` (was `404`).
+  2. `site/src/clients.json` & `scripts/build_site.py`: added `antigravity` client setup page (`/clients/antigravity/`) and dynamic `Remote MCP for 11 clients` nav subtitle.
+  3. `site/src/assets/site.css`: removed inherited `max-height: 22rem` on `.search-results-full .result-list` so `/search/` displays full-height results.
+  4. `site/src/assets/site.css`: added mobile top padding on `.pre-wrap pre` (`<=680px`) so the floating `Copy` button never overlaps code lines.
+  5. `scripts/audit_r23.py`: added Chinese R23 boundary patterns (`482/482` regulated skills matched, `0` false positives on `block-deal-monitor`/`wjs-trading-diary`) and gated writing `reviews/R23-AUDIT-2026-12-21.md` behind `--write`.
+  6. `tests/test_pr_triage.py`: captured stdout in `test_main_end_to_end` so `unittest` runs cleanly with `0` warnings and `0` stdout noise.
+
 ## Open items
 
 - **Cap-held awaiting queue (`41` Class B/C skills)**: **41** `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap until non-PM skills dilute share below `15%`).

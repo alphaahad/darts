@@ -343,13 +343,19 @@ flowchart TD
   P32S1 --> P32S2
   P32S2 --> P32S3
   P32S3 --> P32S4
+  subgraph P33[2026-12-29 - Comprehensive 15-Domain E2E QA Audit (228 checks, 6 fixes)]
+    P33S0["Executed full 15-domain E2E QA across the repository, 3,055 skill folders (3,014 app ..."]
+    P33S1["6 defects found and fixed with regression tests (tests/test_kits_and_i18n.py): 1 ..."]
+  end
+  P32S4 --> P33S0
+  P33S0 --> P33S1
   subgraph NOW[Current work]
     N1["Registry: 3014 approved (A 2569, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P32S4 --> N1
+  P33S1 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Cap-held awaiting queue (41 Class B/C skills)"]

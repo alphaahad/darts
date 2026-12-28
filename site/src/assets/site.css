@@ -438,6 +438,7 @@ body:not(.home) .site-head {
 .search-results mark { background: rgba(214,56,26,.14); color: inherit; font-weight: 600; }
 .search-page .search { max-width: 46rem; }
 .search-results-full { max-width: 46rem; }
+.search-results-full .result-list { max-height: none; overflow-y: visible; }
 
 /* ---------- Blur-to-sharp Scroll Reveal & Staggered Line Draw */
 .reveal-blur {
@@ -856,6 +857,7 @@ th, td { text-align: left; padding: .6rem .75rem .6rem 0; border-bottom: 1px sol
   .stats-split { grid-template-columns: 1fr; gap: 1rem; }
 }
 @media (max-width: 680px) {
+  .pre-wrap pre { padding-top: 3.5rem; padding-right: 1rem; }
   .stats-hero-right { align-items: flex-start; }
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats-grid-3 { grid-template-columns: 1fr; }

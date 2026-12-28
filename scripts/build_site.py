@@ -319,10 +319,15 @@ class Site:
         nav = []
         if not hasattr(self, "_kit_total"):
             self._kit_total = len(list((ROOT / "kits").glob("*.json"))) if (ROOT / "kits").is_dir() else 0
+        if not hasattr(self, "_client_total"):
+            try:
+                self._client_total = len(json.loads((SRC / "clients.json").read_text(encoding="utf-8")))
+            except (OSError, json.JSONDecodeError):
+                self._client_total = 10
         nav_items = [
             ("browse", "markets/", "Browse Fields", "19 fields & 135 roles"),
             ("kits", "kits/", "Curated Kits", f"{self._kit_total} ready-to-use bundles"),
-            ("clients", "clients/", "Client Setup", "Remote MCP for 10 clients"),
+            ("clients", "clients/", "Client Setup", f"Remote MCP for {self._client_total} clients"),
             ("proof", "proof/", "Proof Sheet", "Audits, hashes & signing"),
             ("stats", "stats/", "Stats", "Live activity & funnels"),
             ("policy", "policy/", "Policy Packs", "Filtered JSON packs"),
@@ -1301,6 +1306,8 @@ class Site:
         shutil.copytree(SRC / "assets", DIST / "assets", dirs_exist_ok=True)
         if (ROOT / "keys").is_dir():
             shutil.copytree(ROOT / "keys", DIST / "keys", dirs_exist_ok=True)
+        if (ROOT / "server.json").is_file():
+            shutil.copy2(ROOT / "server.json", DIST / "server.json")
         self.build_home()
         self.build_markets()
         for s in self.skills:

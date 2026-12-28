@@ -172,8 +172,10 @@ class RepoChecks(unittest.TestCase):
         (tmp / "files.json").write_text(json.dumps(files_for("community-demo")), encoding="utf-8")
         (tmp / "commits.json").write_text(json.dumps([{"sha": "c" * 40, "commit": {"message": SIGNED}}]), encoding="utf-8")
         out = tmp / "out.md"
-        rc = pt.main(["--pr-root", str(tmp), "--base-root", str(ROOT), "--files", str(tmp / "files.json"),
-                      "--commits", str(tmp / "commits.json"), "--out", str(out)])
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()):
+            rc = pt.main(["--pr-root", str(tmp), "--base-root", str(ROOT), "--files", str(tmp / "files.json"),
+                          "--commits", str(tmp / "commits.json"), "--out", str(out)])
         self.assertEqual(rc, 0)
         text = out.read_text(encoding="utf-8")
         self.assertIn("`community-demo`", text)

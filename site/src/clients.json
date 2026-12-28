@@ -36,6 +36,15 @@
     "skills": "Prefer local folders? Unzip a dart into the skills folder your Gemini CLI setup uses and restart the session."
   },
   {
+    "id": "antigravity",
+    "name": "Antigravity",
+    "summary": "Add Darts as a remote MCP server in Antigravity's mcp_config.json, or unzip skills into ~/.gemini/config/skills/.",
+    "config_title": "~/.gemini/antigravity/mcp_config.json",
+    "config_lang": "json",
+    "config": "{\n  \"mcpServers\": {\n    \"darts\": {\n      \"url\": \"https://darts.surf/api/mcp\"\n    }\n  }\n}",
+    "skills": "To keep a dart locally, unzip it into ~/.gemini/config/skills/ (personal) or .agents/skills/ (one project) and reload."
+  },
+  {
     "id": "codex",
     "name": "Codex",
     "summary": "Add Darts to the Codex config.toml as an MCP server.",

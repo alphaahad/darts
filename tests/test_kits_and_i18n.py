@@ -52,7 +52,24 @@ class KitsTests(unittest.TestCase):
     def test_build_site_nav_uses_dynamic_kit_count(self):
         src = (ROOT / "scripts" / "build_site.py").read_text(encoding="utf-8")
         self.assertIn("_kit_total", src)
+        self.assertIn("_client_total", src)
+        self.assertIn('DIST / "server.json"', src)
         self.assertNotIn('"7 ready-to-use bundles"', src)
+
+    def test_antigravity_client_and_css_qa_guards(self):
+        clients = json.loads((ROOT / "site" / "src" / "clients.json").read_text(encoding="utf-8"))
+        ids = {c["id"] for c in clients}
+        self.assertIn("antigravity", ids)
+        self.assertGreaterEqual(len(clients), 11)
+        css = (ROOT / "site" / "src" / "assets" / "site.css").read_text(encoding="utf-8")
+        self.assertIn(".search-results-full .result-list { max-height: none; overflow-y: visible; }", css)
+        self.assertIn(".pre-wrap pre { padding-top: 3.5rem; padding-right: 1rem; }", css)
+
+    def test_audit_r23_recognizes_chinese_boundary_wording(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import audit_r23
+        self.assertIsNotNone(audit_r23.BOUNDARY.search("本技能输出仅供信息参考，不构成投资建议。"))
+        self.assertIsNotNone(audit_r23.BOUNDARY.search("非投资建议：请咨询持牌投资顾问。"))
 
 
 class I18nTests(unittest.TestCase):
