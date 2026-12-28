@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import html
 import io
 import json
@@ -301,6 +302,16 @@ class Site:
                 self.by_role[r].append(s)
 
     # -- layout
+    def _asset_version(self) -> str:
+        if not hasattr(self, "_asset_v"):
+            h = hashlib.sha256()
+            for name in ("site.css", "site.js", "search.js", "stats.js", "footer-dots.js"):
+                p = SRC / "assets" / name
+                if p.is_file():
+                    h.update(p.read_bytes())
+            self._asset_v = h.hexdigest()[:8]
+        return self._asset_v
+
     def page(self, rel_path: str, title: str, body: str, description: str, current: str = "", body_class: str = "", root_override: str | None = None):
         depth = rel_path.count("/")
         root = root_override if root_override is not None else ("../" * depth)
@@ -323,7 +334,7 @@ class Site:
         out = self.tpl["base"].substitute(
             title=esc(title), description=esc(description), canonical=esc(canonical), root=root, body=body,
             nav="\n".join(nav), preview_banner=banner, body_class=body_class,
-            intro_script=intro, repo=REPO_URL, year=dt.date.today().year,
+            intro_script=intro, repo=REPO_URL, year=dt.date.today().year, asset_v=self._asset_version(),
         )
         dest = DIST / rel_path
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -1085,28 +1096,30 @@ class Site:
             ("Batch candidates processed", f"{candidates:,}", f"Across {len(batches)} intake batches"),
             ("Curated kits", f"{len(getattr(self, 'kits', [])):,}", "Bundles of approved darts, one job each"),
             ("Segment landing pages", f"{len(list((SRC / 'templates').glob('for-*.html'))):,}", "Generated from /for/<segment>/ templates"),
-            ("Download counts", "not tracked", "Zero-tracker site: downloads are served without cookies or beacons"),
+            ("Download counts", "tracked (aggregate)", "Cookieless daily totals via /api/event — see Live activity above"),
         ]
         pc = self._proof_counts(ROOT)
         clean = pc["verdicts"].get("CLEAN", 0)
         flagged = pc["verdicts"].get("REVIEW", 0)
+        unrecorded = max(0, pc["reports"] - clean - flagged)
         review_rows = [
-            ("Sandbox reports", f"{pc['reports']:,}", f"{clean:,} clean, {flagged:,} flagged for follow-up"),
+            ("Sandbox reports", f"{pc['reports']:,}", f"{clean:,} clean, {flagged:,} flagged, {unrecorded:,} unrecorded"),
             ("Rejected skills", f"{pc['rejected']:,}", "Public rejection records"),
         ]
         mk = "\n".join(
-            f'  <div class="dl-row"><dt>{esc(name)}</dt><dd>{n:,} approved darts</dd></div>'
+            f'  <div class="dl-row"><dt>{esc(name)}</dt><dd>{n:,}</dd></div>'
             for name, n in sorted(market_counts.items(), key=lambda kv: (-kv[1], kv[0]))
         )
         self.page("stats/index.html", "Stats | Darts",
                   self.tpl["stats"].substitute(
                       root="../",
+                      asset_v=self._asset_version(),
                       registry="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in registry),
                       markets=mk,
                       review="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in review_rows),
-                      mcp_note=esc("The MCP server records only aggregate call counts and client names (for example 'claude-desktop') "
-                                   "with no IP addresses, cookies, or per-user identities. "
-                                   "Live 7-day and 30-day totals appear above once storage is connected."),
+                      mcp_note=esc("The MCP server and public API v1 record only anonymous aggregate call counts, "
+                                   "top public skill IDs, and MCP client names (for example 'claude-desktop') — never IP addresses, "
+                                   "cookies, or per-user identities. Live 7-day and 30-day totals appear above."),
                   ),
                   "Aggregate registry, market, review and MCP statistics for Darts.", "stats")
 

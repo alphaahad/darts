@@ -1,40 +1,67 @@
-<div class="wrap prose-page">
-<h1>Stats</h1>
-<p class="lead">Aggregate numbers for the Darts registry and anonymous usage totals across the website, MCP v3, and public API v1.</p>
-
-<section id="live-analytics" class="live-analytics" aria-labelledby="live-analytics-heading">
-  <div class="stats-head">
+<div class="wrap stats-page">
+  <header class="stats-hero">
     <div>
-      <h2 id="live-analytics-heading">Live activity</h2>
-      <p class="small" id="live-analytics-updated">Loading&hellip;</p>
+      <span class="caption-mono">+ (Telemetry &amp; Registry)</span>
+      <h1>Stats</h1>
+      <p class="lead">Live anonymous usage totals across the website, MCP v3, and public API v1 — plus the full state of the Darts registry.</p>
     </div>
-    <div class="range-toggle" role="group" aria-label="Time window">
-      <button type="button" class="range-btn active" data-metrics-days="7" aria-pressed="true">7 days</button>
-      <button type="button" class="range-btn" data-metrics-days="30" aria-pressed="false">30 days</button>
+    <div class="stats-hero-right">
+      <div class="live-status" id="live-analytics-status"><span class="live-dot-sm" aria-hidden="true"></span><span id="live-analytics-updated">Loading&hellip;</span></div>
+      <div class="range-toggle" role="group" aria-label="Time window">
+        <button type="button" class="range-btn active" data-metrics-days="7" aria-pressed="true">7 days</button>
+        <button type="button" class="range-btn" data-metrics-days="30" aria-pressed="false">30 days</button>
+      </div>
     </div>
-  </div>
-  <div id="live-analytics-body">
-    <p class="small">Loading aggregate counts&hellip;</p>
-  </div>
-  <p class="small">Privacy guarantee: cookieless daily totals only. No cookies, no IP addresses, no user or session IDs, no raw search text, and no third-party scripts. Browser Do Not Track (<code>DNT: 1</code>) and Global Privacy Control (<code>GPC</code>) opt out completely.</p>
-</section>
+  </header>
 
-<h2>Registry</h2>
-<dl class="dl">
+  <section id="live-analytics" class="live-analytics" aria-labelledby="live-analytics-heading">
+    <h2 id="live-analytics-heading" class="visually-hidden">Live activity</h2>
+    <div id="live-analytics-body">
+      <p class="stats-loading">Loading aggregate counts&hellip;</p>
+    </div>
+    <p class="stats-privacy">Privacy guarantee: cookieless daily totals only. No cookies, no IP addresses, no user or session IDs, no raw search text, and no third-party scripts. Browser Do Not Track (<code>DNT: 1</code>) and Global Privacy Control (<code>GPC</code>) opt out automatically.</p>
+  </section>
+
+  <section class="stats-section" aria-labelledby="registry-heading">
+    <div class="stats-section-head">
+      <h2 id="registry-heading">Registry</h2>
+      <span class="caption-mono">Rebuilt on every deploy</span>
+    </div>
+    <dl class="stats-dl">
 $registry
-</dl>
+    </dl>
+  </section>
 
-<h2>Markets</h2>
-<dl class="dl">
+  <div class="stats-split">
+    <section class="stats-section" aria-labelledby="markets-heading">
+      <div class="stats-section-head">
+        <h2 id="markets-heading">Markets</h2>
+        <span class="caption-mono">19 fields</span>
+      </div>
+      <dl class="stats-dl stats-dl-compact">
 $markets
-</dl>
+      </dl>
+    </section>
 
-<h2>Review and sandbox</h2>
-<dl class="dl">
+    <div class="stats-split-side">
+      <section class="stats-section" aria-labelledby="review-heading">
+        <div class="stats-section-head">
+          <h2 id="review-heading">Review &amp; sandbox</h2>
+          <span class="caption-mono">SAFETY.md v1.2</span>
+        </div>
+        <dl class="stats-dl">
 $review
-</dl>
+        </dl>
+      </section>
 
-<h2>MCP clients</h2>
-<p>$mcp_note</p>
+      <section class="stats-section" aria-labelledby="mcp-heading">
+        <div class="stats-section-head">
+          <h2 id="mcp-heading">MCP &amp; API tracking</h2>
+          <span class="caption-mono">Aggregate only</span>
+        </div>
+        <p class="small">$mcp_note</p>
+      </section>
+    </div>
+  </div>
 </div>
-<script src="${root}assets/stats.js" defer></script>
+<script src="${root}assets/stats.js?v=$asset_v" defer></script>

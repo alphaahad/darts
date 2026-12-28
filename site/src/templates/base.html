@@ -17,9 +17,9 @@
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${root}assets/site.css">
-<script src="${root}assets/search.js" defer></script>
-<script src="${root}assets/site.js" defer></script>
+<link rel="stylesheet" href="${root}assets/site.css?v=$asset_v">
+<script src="${root}assets/search.js?v=$asset_v" defer></script>
+<script src="${root}assets/site.js?v=$asset_v" defer></script>
 </head>
 <body class="$body_class" data-root="$root">$intro_script
 <a class="skip" href="#main">Skip to content</a>
@@ -126,6 +126,6 @@ $body
     <canvas id="dart-dots" class="dart-dots"></canvas>
   </div>
 </footer>
-<script src="${root}assets/footer-dots.js" defer></script>
+<script src="${root}assets/footer-dots.js?v=$asset_v" defer></script>
 </body>
 </html>
