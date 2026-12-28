@@ -420,6 +420,16 @@ esearch-finance, and aligned
 - Fixed long URL overflow on skill pages (`min-width: 0` on `.skill-grid > *`, `overflow-wrap: anywhere`), upgraded mobile tap targets (`.copy`, `[data-clear]`, `.facets button`, `.range-btn`) to `44px` (`2.75rem`), added focus trap + scroll lock to the navigation drawer, added `/kits/` to the drawer and Kits/Clients/Proof/Stats to the footer, hashed all assets in `_asset_version()` (`intro.js`, `hero-mural.jpg`, `favicon.svg` now versioned), polished `/policy/` into `.pack-card` panels, updated `/proof/` sandbox counts (`33 unrecorded`), and replaced `Zero Tracking` in `home.html` with `No Cookies`.
 - Added deterministic regression guards in `tests/test_fe_sanity.py` (CSP inline-style/handler ban, `?v=` cache-busting, stale copy/mojibake ban, and critical CSS presence).
 
+## 2026-12-28 - Darts MCP v3.1 Token Efficiency & Full-Screen Navigation
+
+- Replaced the clipped side navigation drawer and left floating card with a full-screen expanding-band navigation overlay (`100vw x 100dvh`, scrollable on short/mobile screens, hover height expansion, full-screen click takeover, bfcache `pageshow` reset).
+- Upgraded remote MCP server (`api/mcp.py`, `server.json`) to **v3.1.0** with zero breaking changes:
+  - Added `resources/templates/list` (`darts://skills/{id}/{path}`, ~60 tok) and cursor-paginated `resources/list` (50 items/page, eliminating the 359 KB / ~90k-token unpaginated payload).
+  - Added `include_top: true` on `find_dart` to return matches + #1 skill's pinned `SKILL.md` (with credit & Class B/C safety notice) in one round-trip (cutting 3 LLM turns to 2).
+  - Switched `find_dart` (default `limit=3`, 160-char snippets) and `list_fields` to compact JSON (`separators=(",", ":")`).
+  - Added `detail="outline"` and `section="<heading>"` progressive disclosure, redundant YAML frontmatter stripping, 12-entry file manifest cap, and a bounded in-process skill file cache on `get_dart`.
+- Documented token-saving MCP usage in `site/src/templates/clients.html` and `developers.html`; added `tests/test_mcp_efficiency.py`.
+
 ## Open items
 
 - **Remaining awaiting queue (41 — all Class B/C)**: **41** cap-held `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap).

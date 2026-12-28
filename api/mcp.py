@@ -38,9 +38,12 @@ def _track(counters: list[str], **kwargs) -> None:
 MAX_BODY = 32768
 MAX_QUERY = 500
 MAX_RESOURCE_BYTES = 100 * 1024
+MAX_SNIPPET_CHARS = 160
+MAX_MANIFEST_ENTRIES = 12
+RESOURCES_PAGE_SIZE = 50
 PROTOCOL_VERSION = "2025-06-18"
 SUPPORTED_PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
-SERVER_INFO = {"name": "darts-mcp", "version": "3.0.0"}
+SERVER_INFO = {"name": "darts-mcp", "version": "3.1.0"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,79}$")
 REPO_RAW = "https://raw.githubusercontent.com/alphaahad/darts/main"
 SKILLS_DIR = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "skills"))
@@ -49,6 +52,8 @@ RATE_LIMIT = 60
 RATE_WINDOW = 60.0
 
 _INDEX_CACHE: list[dict] | None = None
+_FILE_CACHE: dict[tuple[str, str, str], str] = {}
+_FILE_CACHE_MAX = 64
 
 _RATE_LOCK = threading.Lock()
 _RATE_BUCKETS: dict[str, tuple[float, float]] = {}
@@ -146,21 +151,30 @@ def _load_index() -> list[dict]:
 # --------------------------------------------------------------------------- skills
 
 def _read_skill_file(skill_id: str, filename: str) -> str | None:
-    """Read a skill file from the local checkout, else from GitHub raw."""
+    """Read a skill file from the local checkout, else from GitHub raw (cached per SKILLS_DIR)."""
+    cache_key = (SKILLS_DIR, skill_id, filename)
+    cached = _FILE_CACHE.get(cache_key)
+    if cached is not None:
+        return cached
     local_path = os.path.join(SKILLS_DIR, skill_id, *filename.split("/"))
     if os.path.isfile(local_path):
         try:
             with open(local_path, encoding="utf-8") as f:
-                return f.read()
+                text = f.read()
         except (UnicodeDecodeError, OSError):
             return None
-    url = f"{REPO_RAW}/skills/{skill_id}/{urllib.parse.quote(filename, safe='/')}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Darts-MCP/1.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=8) as r:
-            return r.read().decode("utf-8")
-    except (urllib.error.HTTPError, urllib.error.URLError, UnicodeDecodeError):
-        return None
+    else:
+        url = f"{REPO_RAW}/skills/{skill_id}/{urllib.parse.quote(filename, safe='/')}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Darts-MCP/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=8) as r:
+                text = r.read().decode("utf-8")
+        except (urllib.error.HTTPError, urllib.error.URLError, UnicodeDecodeError):
+            return None
+    if len(_FILE_CACHE) >= _FILE_CACHE_MAX:
+        _FILE_CACHE.pop(next(iter(_FILE_CACHE)))
+    _FILE_CACHE[cache_key] = text
+    return text
 
 
 def _github_entries(skill_id: str, rel: str) -> list | None:
@@ -265,12 +279,20 @@ def _log_client_info(params: dict) -> None:
     print(json.dumps({"event": "mcp_client_info", "client": name, "version": version}), flush=True)
 
 
+def _truncate_desc(text: str | None, limit: int = MAX_SNIPPET_CHARS) -> str:
+    s = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(s) <= limit:
+        return s
+    cut = s[:limit].rsplit(" ", 1)[0] or s[:limit]
+    return cut.rstrip(".,;:- ") + "…"
+
+
 def _match(item: dict) -> dict:
     sid = item.get("id")
     return {
         "id": sid,
         "name": item.get("n") or item.get("name"),
-        "description": item.get("d") or item.get("description"),
+        "description": _truncate_desc(item.get("d") or item.get("description")),
         "field": f"{item.get('m', '')} / {item.get('r', '')}".strip(" /"),
         "risk_class": item.get("k") or item.get("c") or item.get("risk_class") or "A",
         "licence": item.get("l") or "",
@@ -337,9 +359,13 @@ def _tool_find_dart(args: dict) -> dict:
     if not query and not filters:
         return _text_error("Missing required 'query' string (or give at least one filter: market, role, risk_class, licence, network).")
 
-    limit = args.get("limit", 5)
+    limit = args.get("limit", 3)
     if isinstance(limit, bool) or not isinstance(limit, int) or not 1 <= limit <= 10:
         return _text_error("Invalid 'limit': must be an integer between 1 and 10.")
+
+    include_top = args.get("include_top", False)
+    if not isinstance(include_top, bool):
+        return _text_error("Invalid 'include_top': must be true or false.")
 
     items = _load_index()
     ranked = _search_skills(items, query) if query else items
@@ -348,24 +374,59 @@ def _tool_find_dart(args: dict) -> dict:
     matches = [_match(item) for item in ranked[:limit]]
     if not matches:
         _track(["mcp:find_zero"])
-    return {"content": [{"type": "text", "text": json.dumps({"matches": matches}, indent=2)}]}
+    content = [{"type": "text", "text": json.dumps({"matches": matches}, ensure_ascii=False, separators=(",", ":"))}]
+    if include_top and matches:
+        top_id = matches[0]["id"]
+        top_res = _render_skill_doc(top_id, detail="full", section=None, approved_ids={it.get("id") for it in items})
+        if top_res is not None:
+            _track(["mcp:get_dart"], skill_mcp=top_id)
+            content.append({"type": "text", "text": top_res})
+    return {"content": content}
 
 
-def _tool_get_dart(args: dict) -> dict:
-    skill_id = args.get("id")
-    if not isinstance(skill_id, str):
-        return _text_error("Invalid skill id.")
-    skill_id = skill_id.strip().lower()
-    if not ID_RE.match(skill_id):
-        return _text_error("Invalid skill id.")
+_FRONTMATTER_RE = re.compile(r"\A---\r?\n.*?\r?\n---\r?\n+", re.S)
 
-    approved_ids = {it.get("id") for it in _load_index()}
+
+def _strip_frontmatter(md: str) -> str:
+    cleaned = _FRONTMATTER_RE.sub("", md, count=1)
+    return re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+
+
+def _parse_sections(body: str) -> list[tuple[str, str]]:
+    """Split markdown into [(heading_title, section_text), ...] on ## / ### headings."""
+    lines = body.splitlines()
+    sections: list[tuple[str, list[str]]] = []
+    cur_head = "Overview"
+    cur_buf: list[str] = []
+    for ln in lines:
+        m = re.match(r"^(#{1,3})\s+(.+?)\s*$", ln)
+        if m and len(m.group(1)) >= 2:
+            if cur_buf:
+                sections.append((cur_head, cur_buf))
+            cur_head = m.group(2).strip()
+            cur_buf = [ln]
+        else:
+            cur_buf.append(ln)
+    if cur_buf:
+        sections.append((cur_head, cur_buf))
+    return [(h, "\n".join(buf).strip()) for h, buf in sections if "\n".join(buf).strip()]
+
+
+def _render_skill_doc(
+    skill_id: str,
+    *,
+    detail: str = "full",
+    section: str | None = None,
+    approved_ids: set | None = None,
+) -> str | None:
+    if approved_ids is None:
+        approved_ids = {it.get("id") for it in _load_index()}
     if skill_id not in approved_ids:
-        return _text_error(f"Skill '{skill_id}' not found in approved registry.")
+        return None
 
     skill_md = _read_skill_file(skill_id, "SKILL.md")
     if not skill_md:
-        return _text_error(f"Could not load SKILL.md for '{skill_id}'.")
+        return None
 
     src_raw = _read_skill_file(skill_id, "source.json")
     try:
@@ -382,22 +443,75 @@ def _tool_get_dart(args: dict) -> dict:
             "Review commands/URLs and confirm with the user before executing.]\n"
         )
     licence = meta.get("licence") or meta.get("license") or "See source"
+    authors = ", ".join(a.get("name", "") for a in (meta.get("authors") or []) if isinstance(a, dict) and a.get("name"))
+    credit_part = f" | Author: {authors}" if authors else ""
     header = (
         f"# {meta.get('name', skill_id)} ({skill_id})\n"
-        f"Risk Class: {risk} | Licence: {licence} | "
+        f"Risk Class: {risk} | Licence: {licence}{credit_part} | "
         f"URL: https://darts.surf/skills/{skill_id}/{note}\n\n"
     )
 
+    body = _strip_frontmatter(skill_md)
+    if section:
+        want = section.strip().lower()
+        secs = _parse_sections(body)
+        matched = [txt for h, txt in secs if want in h.lower()]
+        if matched:
+            rendered_body = "\n\n".join(matched)
+        else:
+            avail = ", ".join(h for h, _ in secs)
+            rendered_body = f"No section matched '{section}'. Available sections: {avail}"
+    elif detail == "outline":
+        secs = _parse_sections(body)
+        toc = [f"- {h} (~{max(1, len(txt) // 4)} tok)" for h, txt in secs]
+        desc = meta.get("description") or ""
+        rendered_body = (
+            (f"{desc}\n\n" if desc else "")
+            + f"## Outline (~{max(1, len(body) // 4)} tok full)\n"
+            + "\n".join(toc)
+            + "\n\nCall get_dart with detail='full' or section='<heading>' to load instructions."
+        )
+    else:
+        rendered_body = body
+
     manifest = _skill_manifest(skill_id)
     if manifest:
-        listing = "\n".join(f"- {path}" for path in manifest)
+        shown = manifest[:MAX_MANIFEST_ENTRIES]
+        listing = "\n".join(f"- {path}" for path in shown)
+        if len(manifest) > MAX_MANIFEST_ENTRIES:
+            listing += f"\n- ... +{len(manifest) - MAX_MANIFEST_ENTRIES} more (read via resources/read)"
     else:
         listing = "(file manifest unavailable from this deployment)"
     footer = (
         f"\n\n## Files in this skill\n{listing}\n\n"
         f"Download as zip: https://darts.surf/downloads/dart-{skill_id}.zip"
     )
-    return {"content": [{"type": "text", "text": header + skill_md + footer}]}
+    return header + rendered_body + footer
+
+
+def _tool_get_dart(args: dict) -> dict:
+    skill_id = args.get("id")
+    if not isinstance(skill_id, str):
+        return _text_error("Invalid skill id.")
+    skill_id = skill_id.strip().lower()
+    if not ID_RE.match(skill_id):
+        return _text_error("Invalid skill id.")
+
+    detail = args.get("detail", "full")
+    if not isinstance(detail, str) or detail not in ("full", "outline"):
+        return _text_error("Invalid 'detail': must be 'full' or 'outline'.")
+    section = args.get("section")
+    if section is not None and (not isinstance(section, str) or len(section) > 120):
+        return _text_error("Invalid 'section': must be a string (max 120 characters).")
+
+    approved_ids = {it.get("id") for it in _load_index()}
+    if skill_id not in approved_ids:
+        return _text_error(f"Skill '{skill_id}' not found in approved registry.")
+
+    rendered = _render_skill_doc(skill_id, detail=detail, section=section, approved_ids=approved_ids)
+    if not rendered:
+        return _text_error(f"Could not load SKILL.md for '{skill_id}'.")
+    return {"content": [{"type": "text", "text": rendered}]}
 
 
 def _tool_list_fields(_args: dict) -> dict:
@@ -407,23 +521,42 @@ def _tool_list_fields(_args: dict) -> dict:
         m = str(it.get("m") or "other")
         counts[m] = counts.get(m, 0) + 1
     fields = [{"field": k, "count": v} for k, v in sorted(counts.items(), key=lambda x: -x[1])]
-    return {"content": [{"type": "text", "text": json.dumps({"total": len(items), "fields": fields}, indent=2)}]}
+    return {"content": [{"type": "text", "text": json.dumps({"total": len(items), "fields": fields}, ensure_ascii=False, separators=(",", ":"))}]}
 
 
 # --------------------------------------------------------------------------- resources
 
-def _resources_list() -> list[dict]:
-    resources = []
+RESOURCE_TEMPLATES = [
+    {
+        "uriTemplate": "darts://skills/{id}/{path}",
+        "name": "Darts skill file",
+        "description": "Read SKILL.md or any text file inside an approved Darts skill folder.",
+        "mimeType": "text/markdown",
+    }
+]
+
+
+def _resources_list(cursor: str | None = None) -> dict:
+    offset = 0
+    if cursor is not None:
+        if not isinstance(cursor, str) or not cursor.isdigit():
+            raise RpcError(-32602, "Invalid cursor.")
+        offset = int(cursor)
+    valid = []
     for item in _load_index():
         sid = item.get("id")
         if not isinstance(sid, str) or not ID_RE.match(sid):
             continue
-        resources.append({
+        valid.append({
             "uri": f"darts://skills/{sid}/SKILL.md",
             "name": f"{item.get('n') or item.get('name') or sid} (SKILL.md)",
             "mimeType": "text/markdown",
         })
-    return resources
+    page = valid[offset:offset + RESOURCES_PAGE_SIZE]
+    out: dict = {"resources": page}
+    if offset + RESOURCES_PAGE_SIZE < len(valid):
+        out["nextCursor"] = str(offset + RESOURCES_PAGE_SIZE)
+    return out
 
 
 def _tool_read_resource(params: dict) -> dict:
@@ -462,32 +595,37 @@ def _tool_read_resource(params: dict) -> dict:
 TOOLS = [
     {
         "name": "find_dart",
-        "description": "Search Darts' safety-reviewed AI skills by natural-language task or keyword, optionally filtered by market, role, risk class, licence or network access.",
+        "description": "Search Darts' safety-reviewed AI skills. Call once per task with 2-5 keywords (default limit=3). Set include_top=true to also receive the #1 skill's instructions in the same round-trip.",
         "inputSchema": {
             "type": "object",
             "properties": {
-                "query": {"type": "string", "description": "Task description or keywords (e.g. 'sprint reports from jira'), max 500 characters. Optional when a filter is given."},
-                "market": {"type": "string", "description": "Filter by market name or id (e.g. 'Software Engineering' or 'engineering')."},
-                "role": {"type": "string", "description": "Filter by role name or id (e.g. 'Code Review & Quality')."},
-                "risk_class": {"type": "string", "enum": ["A", "B", "C"], "description": "Filter by risk class: A instructions only, B runs local code, C goes online."},
-                "licence": {"type": "string", "description": "Filter by licence (case-insensitive, e.g. 'MIT')."},
-                "network": {"type": "boolean", "description": "true: only skills declared to use network; false: only skills declared to use none."},
-                "limit": {"type": "integer", "description": "Max results (1-10, default 5)."},
+                "query": {"type": "string", "description": "Task or keywords (max 500 chars). Optional when a filter is given."},
+                "market": {"type": "string", "description": "Market name or id (e.g. 'engineering')."},
+                "role": {"type": "string", "description": "Role name or id."},
+                "risk_class": {"type": "string", "enum": ["A", "B", "C"], "description": "A instructions only, B local code, C online."},
+                "licence": {"type": "string", "description": "SPDX licence (case-insensitive, e.g. 'MIT')."},
+                "network": {"type": "boolean", "description": "true: uses network; false: offline only."},
+                "limit": {"type": "integer", "description": "Max results (1-10, default 3)."},
+                "include_top": {"type": "boolean", "description": "true: attach the #1 skill's SKILL.md directly to avoid a second call (default false)."},
             },
         },
     },
     {
         "name": "get_dart",
-        "description": "Fetch the pinned, safety-reviewed SKILL.md instructions, file manifest and zip URL for an approved Darts skill by id.",
+        "description": "Fetch an approved skill's pinned SKILL.md, file list and zip URL. Use detail='outline' or section='<heading>' to inspect large skills with minimal tokens.",
         "inputSchema": {
             "type": "object",
-            "properties": {"id": {"type": "string", "description": "Skill id from find_dart (e.g. 'write-spec')."}},
+            "properties": {
+                "id": {"type": "string", "description": "Skill id from find_dart."},
+                "detail": {"type": "string", "enum": ["full", "outline"], "description": "'full' (default) or 'outline' (headings + token estimates)."},
+                "section": {"type": "string", "description": "Optional heading substring to load only matching section(s)."},
+            },
             "required": ["id"],
         },
     },
     {
         "name": "list_fields",
-        "description": "List every field in Darts with its approved skill count.",
+        "description": "List all 19 Darts fields and approved skill counts (only needed when browsing categories).",
         "inputSchema": {"type": "object", "properties": {}},
     },
 ]
@@ -669,7 +807,9 @@ class handler(BaseHTTPRequestHandler):
             self._send(200, {"jsonrpc": "2.0", "id": rid, "result": fn(args)})
         elif method == "resources/list":
             _track(["mcp:resources_list"])
-            self._send(200, {"jsonrpc": "2.0", "id": rid, "result": {"resources": _resources_list()}})
+            self._send(200, {"jsonrpc": "2.0", "id": rid, "result": _resources_list(params.get("cursor"))})
+        elif method == "resources/templates/list":
+            self._send(200, {"jsonrpc": "2.0", "id": rid, "result": {"resourceTemplates": RESOURCE_TEMPLATES}})
         elif method == "resources/read":
             uri = str(params.get("uri") or "")
             sid = uri[len("darts://skills/"):].partition("/")[0] if uri.startswith("darts://skills/") else ""

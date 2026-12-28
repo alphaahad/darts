@@ -305,13 +305,21 @@ flowchart TD
   P28S0 --> P28S1
   P28S1 --> P28S2
   P28S2 --> P28S3
+  subgraph P29[2026-12-28 - Darts MCP v3.1 Token Efficiency and Full-Screen Navigation]
+    P29S0["Replaced the clipped side navigation drawer and left floating card with a full-scree ..."]
+    P29S1["Upgraded remote MCP server (api/mcp.py, server.json) to v3.1.0 with zero breaking ch ..."]
+    P29S2["Documented token-saving MCP usage in site/src/templates/clients.html and developers. ..."]
+  end
+  P28S3 --> P29S0
+  P29S0 --> P29S1
+  P29S1 --> P29S2
   subgraph NOW[Current work]
     N1["Registry: 2838 approved (A 2393, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
     N2["Class B/C queue: sandbox reports 41/41"]
     N3["Independent second reviews: 10/41 written"]
     N4["Maintainer sign-off: pending for all 41 queued skills"]
   end
-  P28S3 --> N1
+  P29S2 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Remaining awaiting queue (41 — all Class B/C)"]

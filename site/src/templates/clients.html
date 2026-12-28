@@ -5,4 +5,11 @@
 $cards
 </div>
 <p class="small">Snippets follow each client's documented format as of December 2026. Clients change their configuration keys; if a snippet is rejected, check the client's current documentation. The MCP server is stateless, read-only and needs no API key.</p>
+<h2>Keeping token usage low</h2>
+<ul>
+  <li><strong>One server beats 50 local plugins:</strong> Darts MCP adds only ~400 schema tokens to your session instead of loading dozens of local skill files into every prompt.</li>
+  <li><strong>Single-call search + load:</strong> Agents can pass <code>include_top: true</code> to <code>find_dart</code> to get the top skill's pinned <code>SKILL.md</code> in one round-trip (cutting 3 LLM turns to 2).</li>
+  <li><strong>Progressive disclosure for big skills:</strong> Use <code>get_dart(id, detail="outline")</code> to inspect headings first and pull only the needed <code>section</code>.</li>
+  <li><strong>Fresh chats for unrelated tasks:</strong> Starting a new thread keeps earlier task outputs out of the prompt history.</li>
+</ul>
 </div>

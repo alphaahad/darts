@@ -46,7 +46,7 @@
 <h2>Machine-readable extras</h2>
 <dl class="dl">
   <div class="dl-row"><dt><a href="../policy/">Policy packs</a></dt><dd>Pre-filtered skill lists (<code>class-a-only</code>, <code>no-network</code>, <code>permissive-licences</code>) as JSON.</dd></div>
-  <div class="dl-row"><dt><code>/api/mcp</code></dt><dd>Remote MCP server for AI clients: <code>find_dart</code> with structured filters, <code>get_dart</code>, <code>list_fields</code>.</dd></div>
+  <div class="dl-row"><dt><code>/api/mcp</code></dt><dd>Remote MCP v3.1 server for AI clients: compact <code>find_dart</code> (with <code>include_top: true</code> single-call load), <code>get_dart</code> (<code>detail="outline"</code> and <code>section</code>), <code>list_fields</code>, <code>resources/templates/list</code>, and paginated <code>resources/list</code>.</dd></div>
   <div class="dl-row"><dt><code>/api/health</code></dt><dd>Uptime-friendly health check returning service status, version and time.</dd></div>
   <div class="dl-row"><dt><code>/search-index.json</code></dt><dd>The static search index that powers the site search.</dd></div>
 </dl>
