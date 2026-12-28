@@ -23,6 +23,12 @@
     give: 1, please: 1, best: 1, should: 1, could: 1
   };
 
+  var GENERIC = {
+    plan: 1, plans: 1, planning: 1, guide: 1, guides: 1, checklist: 1, template: 1, templates: 1,
+    builder: 1, writer: 1, helper: 1, assistant: 1, workflow: 1, framework: 1, playbook: 1,
+    system: 1, process: 1, strategy: 1, overview: 1, summary: 1, basic: 1, basics: 1
+  };
+
   var SYNONYMS = {
     jira: ["sprint", "agile", "backlog", "ticket", "pm", "scrum", "roadmap"],
     sprint: ["agile", "scrum", "standup", "retrospective", "product", "jira"],
@@ -33,7 +39,10 @@
     budget: ["finance", "expense", "money", "ledger", "cash"],
     lease: ["rent", "tenant", "contract", "legal", "landlord"],
     accessibility: ["wcag", "aria", "contrast", "a11y", "screenreader"],
-    email: ["outreach", "newsletter", "reply", "cold", "inbox"]
+    email: ["outreach", "newsletter", "reply", "cold", "inbox"],
+    linkedin: ["social", "content", "outreach", "marketing", "post", "newsletter", "personal"],
+    distribution: ["marketing", "launch", "growth", "social", "channel", "content", "campaign"],
+    grow: ["growth", "marketing", "acquisition", "launch", "audience", "distribution"]
   };
 
   function terms(q) {
@@ -60,10 +69,11 @@
   function search(items, q) {
     var ts = terms(q);
     if (!ts.length) return [];
+    var hasSpecific = ts.some(function (t) { return !GENERIC[t]; });
     prepare(items);
     var out = [];
     items.forEach(function (it) {
-      var score = 0, all = true;
+      var score = 0, all = true, specHits = 0;
       ts.forEach(function (t) {
         var s = 0;
         if (stemMatch(it._n, t)) s += 8;
@@ -78,9 +88,11 @@
           });
         }
         if (!s) all = false;
+        else if (hasSpecific && GENERIC[t]) s *= 0.35;
+        else specHits += 1;
         score += s;
       });
-      if (score > 0) out.push({ it: it, score: score + (all ? 10 : 0) });
+      if (score > 0) out.push({ it: it, score: score + (all ? 10 : 0) + specHits * 2.5 });
     });
     out.sort(function (a, b) { return b.score - a.score || a.it.n.localeCompare(b.it.n); });
     return out.map(function (o) { return o.it; });

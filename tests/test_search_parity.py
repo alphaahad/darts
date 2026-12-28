@@ -28,6 +28,14 @@ class SearchParityTest(unittest.TestCase):
                 got = [it["id"] for it in search(self.items, case["query"])[:5]]
                 self.assertEqual(got, case["top"], case["query"])
 
+    def test_generic_words_do_not_outscore_domain_terms(self) -> None:
+        sample = [
+            {"id": "generic-plan", "n": "Learner Re-engagement Plan", "d": "Plan to re-engage students.", "m": "Education", "r": "Teaching", "kw": "plan"},
+            {"id": "linkedin-growth", "n": "Growth Distribution Backlog", "d": "Grow product distribution on LinkedIn and social channels.", "m": "Marketing", "r": "Growth", "kw": "linkedin distribution growth"},
+        ]
+        got = [it["id"] for it in search(sample, "LinkedIn distribution plan grow")]
+        self.assertEqual(got[0], "linkedin-growth")
+
 
 if __name__ == "__main__":
     unittest.main()

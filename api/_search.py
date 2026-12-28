@@ -30,6 +30,12 @@ STOP = {
     "give", "please", "best", "should", "could",
 }
 
+GENERIC = {
+    "plan", "plans", "planning", "guide", "guides", "checklist", "template", "templates",
+    "builder", "writer", "helper", "assistant", "workflow", "framework", "playbook",
+    "system", "process", "strategy", "overview", "summary", "basic", "basics",
+}
+
 SYNONYMS = {
     "jira": ["sprint", "agile", "backlog", "ticket", "pm", "scrum", "roadmap"],
     "sprint": ["agile", "scrum", "standup", "retrospective", "product", "jira"],
@@ -41,6 +47,9 @@ SYNONYMS = {
     "lease": ["rent", "tenant", "contract", "legal", "landlord"],
     "accessibility": ["wcag", "aria", "contrast", "a11y", "screenreader"],
     "email": ["outreach", "newsletter", "reply", "cold", "inbox"],
+    "linkedin": ["social", "content", "outreach", "marketing", "post", "newsletter", "personal"],
+    "distribution": ["marketing", "launch", "growth", "social", "channel", "content", "campaign"],
+    "grow": ["growth", "marketing", "acquisition", "launch", "audience", "distribution"],
 }
 
 # JS sorts equal scores with String#localeCompare. ICU's order for the ASCII
@@ -110,11 +119,13 @@ def search(items: list[dict], query: str) -> list[dict]:
     ts = terms(query)
     if not ts:
         return []
+    has_specific = any(t not in GENERIC for t in ts)
     scored: list[tuple[dict, float]] = []
     for it in items:
         f = _fields(it)
         score = 0.0
         matched_all = True
+        spec_hits = 0
         for t in ts:
             s = 0.0
             if stem_match(f["_n"], t):
@@ -136,8 +147,13 @@ def search(items: list[dict], query: str) -> list[dict]:
                         s = max(s, 1.8)
             if not s:
                 matched_all = False
+            else:
+                if has_specific and t in GENERIC:
+                    s *= 0.35
+                else:
+                    spec_hits += 1
             score += s
         if score > 0:
-            scored.append((it, score + (10.0 if matched_all else 0.0)))
+            scored.append((it, score + (10.0 if matched_all else 0.0) + spec_hits * 2.5))
     scored.sort(key=lambda pair: (-pair[1], _collate_key(pair[0].get("n") or "")))
     return [it for it, _ in scored]

@@ -429,6 +429,7 @@ esearch-finance, and aligned
   - Switched `find_dart` (default `limit=3`, 160-char snippets) and `list_fields` to compact JSON (`separators=(",", ":")`).
   - Added `detail="outline"` and `section="<heading>"` progressive disclosure, redundant YAML frontmatter stripping, 12-entry file manifest cap, and a bounded in-process skill file cache on `get_dart`.
 - Documented token-saving MCP usage in `site/src/templates/clients.html` and `developers.html`; added `tests/test_mcp_efficiency.py`.
+- Tuned shared search ranking in `api/_search.py` and `site/src/assets/search.js` (damping generic format words like `plan`/`guide`/`checklist` to `0.35x` when domain terms are present, adding `+2.5` per matched specific term, and adding `linkedin`/`distribution`/`grow` synonyms) so `include_top: true` selects sharper #1 matches; updated `tests/search-fixtures.json` and parity tests.
 
 ## Open items
 
