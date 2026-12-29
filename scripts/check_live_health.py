@@ -125,14 +125,34 @@ def run_offline_checks() -> list[str]:
     except Exception as e:
         errors.append(f"offline api/health.py error: {e}")
 
-    # 2. api/v1.py
+    # 2. api/v1.py (offline deterministic fixture so this works without site/dist/ or network)
     try:
         v1_mod = importlib.import_module("api.v1")
         root_body = v1_mod.route({})
         for err in validate_v1_root(root_body):
             errors.append(f"offline /api/v1 schema error: {err}")
 
-        skills_body = v1_mod.route({"route": "skills", "limit": "1"})
+        prev_cache = getattr(v1_mod, "_INDEX_CACHE", None)
+        if prev_cache is None:
+            v1_mod._INDEX_CACHE = [{
+                "id": "pdf",
+                "n": "PDF toolkit",
+                "d": "Work with PDF files.",
+                "m": "Everyday Life",
+                "mi": "everyday",
+                "r": "Documents",
+                "ri": "documents",
+                "k": "B",
+                "a": "Anthropic",
+                "l": "Apache-2.0",
+                "su": "https://github.com/anthropics/skills",
+                "h": "0" * 64,
+                "net": False,
+            }]
+        try:
+            skills_body = v1_mod.route({"route": "skills", "limit": "1"})
+        finally:
+            v1_mod._INDEX_CACHE = prev_cache
         for err in validate_v1_index(skills_body):
             errors.append(f"offline /api/v1/skills schema error: {err}")
     except Exception as e:

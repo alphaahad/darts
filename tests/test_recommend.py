@@ -103,8 +103,10 @@ class RecommendTests(unittest.TestCase):
             seen_urls.append(req.full_url)
             return _FakeResp(fake_gemini)
 
+        import contextlib, io
         with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test-key", "GEMINI_MODEL": "gemini-custom-test"}), \
-             mock.patch("urllib.request.urlopen", side_effect=fake_urlopen):
+             mock.patch("urllib.request.urlopen", side_effect=fake_urlopen), \
+             contextlib.redirect_stdout(io.StringIO()):
             st, body = self._post({
                 "query": "merge and extract pdf pages",
                 "candidates": [{"id": "pdf", "n": "PDF toolkit", "d": "Work with PDFs"}],
