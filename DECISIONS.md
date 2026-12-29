@@ -477,6 +477,7 @@ esearch-finance, and aligned
 - **Schema.org JSON-LD (100% CSP-safe)**: emitted `WebSite` (`SearchAction`) + `Organization` on `/`, `SoftwareApplication` + `BreadcrumbList` on all `3,014` skill pages, `CollectionPage` + `BreadcrumbList` on all `12` kit pages, `HowTo` + `BreadcrumbList` on all `11` client setup pages, and `FAQPage` matching the new AEO FAQ section on `/about/`.
 - **GEO / LLM discovery & indexing**: `scripts/build_site.py` now generates `/llms.txt` and `/llms-full.txt`, adds `<lastmod>` dates to `sitemap.xml`, explicitly welcomes AI search crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) in `robots.txt`, and publishes the static IndexNow verification key alongside `scripts/ping_indexnow.py`.
 - **Programmatic on-page SEO**: keyword-tuned titles for skill, kit, and client pages, plus automatic **More in `<Role>`** internal cross-links (up to 6 related skills) on every skill page; covered by `tests/test_seo_geo.py`.
+- **Distribution & full-site structured data**: updated GitHub repo homepage/description/10 topics (`gh repo edit`), refreshed `docs/MCP-DIRECTORY-SUBMISSIONS.md` to `3,014` skills / `11` clients, added ready-to-paste Show HN / Reddit / Dev.to kit in `docs/LAUNCH-CONTENT-KIT.md`, added `CollectionPage` + `BreadcrumbList` JSON-LD to all `19` market & `135` role pages, and generated an Atom 1.0 feed at `/feed.xml`.
 
 ## Open items
 

@@ -861,7 +861,22 @@ class Site:
 <h2 id="all">All skills in {esc(m['name'])}</h2>
 {self.skill_list(sorted(mskills, key=lambda s: s['_name'].lower()), root, '<p class="empty">No skills in this field yet. <a href="' + root + 'contribute/">Suggest one</a>.</p>')}
 </div>"""
-            self.page(f"markets/{m['id']}/index.html", f"{m['name']} | Darts", body, m["description"], "browse")
+            m_ld = jsonld_script(
+                {
+                    "@context": "https://schema.org",
+                    "@type": "CollectionPage",
+                    "name": f"{m['name']} AI Skills",
+                    "description": m["description"],
+                    "url": f"{SITE_URL}/markets/{m['id']}/",
+                    "isAccessibleForFree": True,
+                },
+                breadcrumb_ld([
+                    ("Home", f"{SITE_URL}/"),
+                    ("Browse", f"{SITE_URL}/markets/"),
+                    (m["name"], f"{SITE_URL}/markets/{m['id']}/"),
+                ]),
+            )
+            self.page(f"markets/{m['id']}/index.html", f"{m['name']} — Free Safe AI Skills | Darts", body, m["description"], "browse", extra_head=m_ld)
 
             for r in m["roles"]:
                 root = "../../../"
@@ -874,7 +889,23 @@ class Site:
 {reg}
 {self.skill_list(lst, root, self.empty_role(r, root), 'h2')}
 </div>"""
-                self.page(f"markets/{m['id']}/{r['id']}/index.html", f"{r['name']} | {m['name']} | Darts", body, f"Verified Darts for {r['name']}.", "browse")
+                r_ld = jsonld_script(
+                    {
+                        "@context": "https://schema.org",
+                        "@type": "CollectionPage",
+                        "name": f"{r['name']} AI Skills",
+                        "description": f"Safety-reviewed AI assistant skills for {r['name']} ({m['name']}).",
+                        "url": f"{SITE_URL}/markets/{m['id']}/{r['id']}/",
+                        "isAccessibleForFree": True,
+                    },
+                    breadcrumb_ld([
+                        ("Home", f"{SITE_URL}/"),
+                        ("Browse", f"{SITE_URL}/markets/"),
+                        (m["name"], f"{SITE_URL}/markets/{m['id']}/"),
+                        (r["name"], f"{SITE_URL}/markets/{m['id']}/{r['id']}/"),
+                    ]),
+                )
+                self.page(f"markets/{m['id']}/{r['id']}/index.html", f"{r['name']} — Free Safe AI Skills ({m['name']}) | Darts", body, f"Verified Darts for {r['name']}.", "browse", extra_head=r_ld)
 
     def build_home(self):
         root = ""
@@ -1520,6 +1551,35 @@ class Site:
                 sample_ids = ", ".join(x["id"] for x in lst[:5])
                 full.append(f"- [{r['name']}]({SITE_URL}/markets/{m['id']}/{r['id']}/) ({len(lst)}): {sample_ids}")
         (DIST / "llms-full.txt").write_text("\n".join(full) + "\n", encoding="utf-8", newline="\n")
+
+        # Atom 1.0 feed (/feed.xml) for RSS readers, aggregators & GEO crawlers
+        feed_updated = f"{today}T00:00:00Z"
+        feed_entries = []
+        for k in getattr(self, "kits", []):
+            kurl = f"{SITE_URL}/kits/{k['id']}/"
+            feed_entries.append(
+                "  <entry>\n"
+                f"    <id>{esc(kurl)}</id>\n"
+                f"    <title>{esc(k['title'])} ({k['count']} approved skills)</title>\n"
+                f"    <link href=\"{esc(kurl)}\"/>\n"
+                f"    <updated>{feed_updated}</updated>\n"
+                f"    <summary>{esc('Curated Darts kit for ' + k['segment'] + ' — ' + str(k['count']) + ' safety-reviewed, RSA-signed AI skills.')}</summary>\n"
+                "  </entry>"
+            )
+        atom_xml = (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<feed xmlns="http://www.w3.org/2005/Atom">\n'
+            f"  <id>{SITE_URL}/</id>\n"
+            "  <title>Darts — Safety-Reviewed AI Skills &amp; Curated Kits</title>\n"
+            f"  <subtitle>{len(approved):,} approved AI skills across {len(self.markets)} fields and {len(self.roles)} roles.</subtitle>\n"
+            f"  <link href=\"{SITE_URL}/feed.xml\" rel=\"self\" type=\"application/atom+xml\"/>\n"
+            f"  <link href=\"{SITE_URL}/\"/>\n"
+            f"  <updated>{feed_updated}</updated>\n"
+            "  <author><name>Ahad Nadeem</name><uri>https://github.com/alphaahad</uri></author>\n"
+            + "\n".join(feed_entries)
+            + "\n</feed>\n"
+        )
+        (DIST / "feed.xml").write_text(atom_xml, encoding="utf-8", newline="\n")
 
     def build(self):
         # Empty dist/ but keep the folder itself, so a preview server running inside it survives a rebuild.

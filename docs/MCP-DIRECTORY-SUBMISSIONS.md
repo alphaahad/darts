@@ -7,13 +7,13 @@ Everything below is verified live against `https://darts.surf/api/mcp` (`v3.1.0`
 ## Canonical Metadata (Use Everywhere)
 
 - **Name:** `Darts` (`io.github.alphaahad/darts`)
-- **Tagline (≤ 80 chars):** Free, safety-reviewed library of 2,838+ AI agent skills across 19 fields.
-- **Short description:** Remote Streamable HTTP MCP v3.1 server exposing 2,838+ safety-reviewed, RSA-2048 signed, commit-pinned AI skills across 19 fields and 135 roles. Zero API keys, zero login, zero cookies — every maker credited.
+- **Tagline (≤ 80 chars):** Free, safety-reviewed library of 3,014 AI agent skills across 19 fields.
+- **Short description:** Remote Streamable HTTP MCP v3.1 server exposing 3,014 safety-reviewed, RSA-2048 signed, commit-pinned AI skills across 19 fields and 135 roles. Zero API keys, zero login, zero cookies — every maker credited.
 - **Remote MCP Endpoint:** `https://darts.surf/api/mcp` (`streamable-http`, stateless JSON-RPC 2.0, POST)
 - **Website:** `https://darts.surf`
-- **Client Setup Guides (10 clients):** `https://darts.surf/clients/`
+- **Client Setup Guides (11 clients):** `https://darts.surf/clients/`
 - **Repository:** `https://github.com/alphaahad/darts`
-- **Server Manifest:** `https://raw.githubusercontent.com/alphaahad/darts/main/server.json`
+- **Server Manifest:** `https://darts.surf/server.json` (also on GitHub: `https://raw.githubusercontent.com/alphaahad/darts/main/server.json`)
 - **Health Check:** `https://darts.surf/api/health`
 - **Licence:** MIT (code/site) · CC BY 4.0 (policies) · each skill keeps its author's licence
 - **Tools:** `find_dart` (with `include_top: true` single-call load + structured filters), `get_dart` (`detail="outline"` / `section`), `list_fields`
@@ -63,7 +63,7 @@ curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=alphaahad/da
 - **URL:** `https://darts.surf`
 - **Source Repo:** `https://github.com/alphaahad/darts`
 - **Remote Endpoint:** `https://darts.surf/api/mcp`
-- **Blurb:** Free, open-source, safety-reviewed directory of 2,838+ AI assistant skills across 19 fields and 135 roles. Every skill is read line-by-line, pinned to an exact Git commit, RSA-2048 signed, and credited to its maker. Supports single-round-trip `find_dart(include_top=true)` and progressive `get_dart(detail="outline")` for low token usage.
+- **Blurb:** Free, open-source, safety-reviewed directory of 3,014 AI assistant skills across 19 fields and 135 roles. Every skill is read line-by-line, pinned to an exact Git commit, RSA-2048 signed, and credited to its maker. Supports single-round-trip `find_dart(include_top=true)` and progressive `get_dart(detail="outline")` for low token usage.
 
 ---
 
@@ -72,7 +72,7 @@ curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=alphaahad/da
 One-line Markdown entry (under **Aggregators / Knowledge & Memory / Developer Tools**):
 
 ```markdown
-- [Darts](https://github.com/alphaahad/darts) (`https://darts.surf/api/mcp`) - Free, safety-reviewed, RSA-2048 signed library of 2,838+ AI agent skills across 19 fields and 135 roles (remote Streamable HTTP, no API key required).
+- [Darts](https://github.com/alphaahad/darts) (`https://darts.surf/api/mcp`) - Free, safety-reviewed, RSA-2048 signed library of 3,014 AI agent skills across 19 fields and 135 roles (remote Streamable HTTP, no API key required).
 ```
 
 ---

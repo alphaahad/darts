@@ -44,6 +44,7 @@ class SeoGeoTests(unittest.TestCase):
         self.assertIn('property="og:image"', base)
         self.assertIn('content="summary_large_image"', base)
         self.assertIn('name="twitter:image"', base)
+        self.assertIn('type="application/atom+xml"', base)
         about = (ROOT / "site" / "src" / "templates" / "about.html").read_text(encoding="utf-8")
         self.assertIn("Frequently asked questions", about)
 
