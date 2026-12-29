@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import threading
 import time
 from http.server import BaseHTTPRequestHandler
@@ -57,14 +58,17 @@ def _take_token(ip: str) -> bool:
         return True
 
 
+_PREVIEW_ORIGIN_RE = re.compile(r"^https://(?:darts|skilling)(?:-[a-z0-9-]+)?\.vercel\.app$")
+
+
 def _origin_ok(headers) -> bool:
     origin = (headers.get("origin") or "").strip().rstrip("/")
     if not origin:
         return True
     if origin in ALLOWED_ORIGINS:
         return True
-    # Allow preview deployments on vercel.app for same-site testing
-    return origin.startswith("https://") and origin.endswith(".vercel.app")
+    # Allow only this project's Vercel preview deployments
+    return bool(_PREVIEW_ORIGIN_RE.match(origin))
 
 
 def handle_payload(data: dict) -> bool:

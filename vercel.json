@@ -1,4 +1,6 @@
 {
+  "buildCommand": "python3 scripts/build_site.py",
+  "outputDirectory": "site/dist",
   "rewrites": [
     { "source": "/api/v1/skills", "destination": "/api/v1?route=skills" },
     { "source": "/api/v1/skills/:id", "destination": "/api/v1?route=skill&id=:id" },

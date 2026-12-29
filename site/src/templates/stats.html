@@ -19,7 +19,7 @@
     <div id="live-analytics-body">
       <p class="stats-loading">Loading aggregate counts&hellip;</p>
     </div>
-    <p class="stats-privacy">Privacy guarantee: cookieless daily totals only. No cookies, no IP addresses, no user or session IDs, no raw search text, and no third-party scripts. Browser Do Not Track (<code>DNT: 1</code>) and Global Privacy Control (<code>GPC</code>) opt out automatically.</p>
+    <p class="stats-privacy">Privacy guarantee: cookieless daily totals only (stored in Upstash Redis, 90-day retention). No cookies, no IP addresses, no user or session IDs, no raw search text, and no third-party scripts. Optional AI search reranking is click-to-run only (sends the chosen query to Google Gemini). Browser Do Not Track (<code>DNT: 1</code>) and Global Privacy Control (<code>GPC</code>) disable both analytics and AI reranking automatically.</p>
   </section>
 
   <section class="stats-section" aria-labelledby="registry-heading">
@@ -36,7 +36,7 @@ $registry
     <section class="stats-section" aria-labelledby="markets-heading">
       <div class="stats-section-head">
         <h2 id="markets-heading">Markets</h2>
-        <span class="caption-mono">19 fields</span>
+        <span class="caption-mono">$market_count fields</span>
       </div>
       <dl class="stats-dl stats-dl-compact">
 $markets

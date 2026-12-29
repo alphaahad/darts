@@ -345,30 +345,42 @@ flowchart TD
   P32S3 --> P32S4
   subgraph P33[2026-12-29 - Comprehensive 15-Domain E2E QA Audit (228 checks, 6 fixes)]
     P33S0["Executed full 15-domain E2E QA across the repository, 3,055 skill folders (3,014 app ..."]
-    P33S1["6 defects found and fixed with regression tests (tests/test_kits_and_i18n.py): 1 ..."]
+    P33S1["6 defects found and fixed with regression tests (tests/test_kits_and_i18n.py, tests/ ..."]
   end
   P32S4 --> P33S0
   P33S0 --> P33S1
-  subgraph NOW[Current work]
-    N1["Registry: 3014 approved (A 2569, B 217, C 228) and 41 awaiting sign-off (A 0, B 14, C 27)"]
-    N2["Class B/C queue: sandbox reports 41/41"]
-    N3["Independent second reviews: 10/41 written"]
-    N4["Maintainer sign-off: pending for all 41 queued skills"]
+  subgraph P34[2026-12-30 - Independent peer review fixes (Privacy, OSV monitor, live health, Vercel reproducibility, 41 cap-held retirement)]
+    P34S0["AI search privacy and opt-in (/api/recommend)"]
+    P34S1["Origin hardening (/api/event)"]
+    P34S2["Monthly monitor and workflow SHA pinning"]
+    P34S3["Live health and Vercel reproducibility"]
+    P34S4["Source concentration cap resolution (@alphaahad decision)"]
+    P34S5["Docs, dynamic counts, .gitignore and behavioral tests"]
   end
-  P33S1 --> N1
+  P33S1 --> P34S0
+  P34S0 --> P34S1
+  P34S1 --> P34S2
+  P34S2 --> P34S3
+  P34S3 --> P34S4
+  P34S4 --> P34S5
+  subgraph NOW[Current work]
+    N1["Registry: 3014 approved (A 2569, B 217, C 228) and 0 awaiting sign-off (A 0, B 0, C 0)"]
+    N2["Class B/C queue: sandbox reports 0/0"]
+    N3["Independent second reviews: 0/0 written"]
+    N4["Maintainer sign-off: pending for all 0 queued skills"]
+  end
+  P34S5 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
-    O0["Cap-held awaiting queue (41 Class B/C skills)"]
-    O1["Directory submissions and v1.0.0 soak"]
-    O2["Periodic re-reviews"]
-    O3["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
+    O0["Directory submissions and v1.0.0 soak"]
+    O1["Periodic re-reviews"]
+    O2["Agent-behaviour prompt tests in the sandbox harness (deferred, low priority)."]
   end
   N1 --> O0
   O0 -.-> O1
   O1 -.-> O2
-  O2 -.-> O3
   classDef now fill:#fff4d6,stroke:#b58900,stroke-width:2px
   classDef open fill:#eef2f7,stroke:#6b7a90,stroke-dasharray:4 3
   class N1,N2,N3,N4 now
-  class O0,O1,O2,O3 open
+  class O0,O1,O2 open
 ```

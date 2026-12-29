@@ -16,7 +16,9 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
       - name: Run check_stale_reviews (--json)
         id: stale
@@ -42,22 +44,24 @@ jobs:
         id: osv
         run: |
           set -eu
-          # Run check_osv.py and capture its exit code and output
-          # It returns 0 when no CVEs found, 1 when findings
-          # We tolerate network failures with || true since this is read-only monitoring
+          # Exit codes from scripts/check_osv.py:
+          #   0 = clean (0 CVEs found)
+          #   1 = advisories found
+          #   2 / other = network / API failure (skipped-offline)
           set +e
-          OUTPUT=$(python scripts/check_osv.py 2>/dev/null) || true
+          python3 scripts/check_osv.py > osv-summary.txt 2>&1
+          OSV_RC=$?
           set -e
-          echo "$OUTPUT" > osv-summary.txt
-          # Determine status based on output and exit code
-          if [ -n "$OUTPUT" ] && [ "$OUTPUT" != "offline-scan-skipped" ]; then
+          if [ "$OSV_RC" -eq 0 ]; then
+            echo "osv_status=clean" >> "$GITHUB_OUTPUT"
+          elif [ "$OSV_RC" -eq 1 ]; then
             echo "osv_status=advisories-found" >> "$GITHUB_OUTPUT"
           else
-            echo "osv_status=clean" >> "$GITHUB_OUTPUT"
+            echo "osv_status=skipped-offline" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: monthly-monitor-reports
           path: |
@@ -67,8 +71,8 @@ jobs:
 
       - name: Write step summary
         run: |
-          echo "## Phase 5 Monthly Monitoring Summary" >> $GITHUB_STEP_SUMMARY
-          echo "- Stale/reviews-due skills: ${{ steps.stale.outputs.stale_count }}" >> $GITHUB_STEP_SUMMARY
-          echo "- Skills due within 30 days: ${{ steps.stale.outputs.due_soon_count }}" >> $GITHUB_STEP_SUMMARY
-          echo "- OSV scan: ${{ steps.osv.outputs.osv_status }} CVE advisories found" >> $GITHUB_STEP_SUMMARY
-          echo "- Report: monthly-report.md attached as artifact" >> $GITHUB_STEP_SUMMARY
+          echo "## Phase 5 Monthly Monitoring Summary" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Stale/reviews-due skills: ${{ steps.stale.outputs.stale_count }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Skills due within 30 days: ${{ steps.stale.outputs.due_soon_count }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- OSV scan status: ${{ steps.osv.outputs.osv_status }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Report: monthly-report.md attached as artifact" >> "$GITHUB_STEP_SUMMARY"

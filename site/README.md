@@ -39,7 +39,7 @@ Only skills with `review.status` `approved` are public. Everything read from a s
 
 ## Rules for the site
 
-- No cookies, no third-party trackers, no personal data or raw search text. Same-origin cookieless aggregate counts post to `/api/event` (honours DNT/GPC) and are published publicly on `/stats/` via `/api/metrics`. A strict Content Security Policy in every page allows only the site's own files (`'self'`).
+- No cookies, no third-party trackers, and no IP addresses or user IDs stored. Same-origin cookieless aggregate counts post to `/api/event` (stored in Upstash Redis, 90-day daily buckets, honours DNT/GPC) and are published publicly on `/stats/` via `/api/metrics`. Local search runs entirely in the browser; optional click-to-run AI reranking posts the chosen query and top candidates to `/api/recommend` (Google Gemini, disabled automatically under DNT/GPC, nothing stored by Darts). A strict Content Security Policy in every page allows only the site's own files (`'self'`).
 - Self-hosted SIL-OFL WOFF2 fonts only (`Plus Jakarta Sans` + `JetBrains Mono` in `site/src/assets/fonts/`).
 - Accessibility: WCAG 2.2 AA contrast, keyboard use, 44px targets, reduced motion and reduced transparency respected.
 - Never claim a one-click install: the install steps describe what users actually do.
@@ -49,7 +49,7 @@ Only skills with `review.status` `approved` are public. Everything read from a s
 
 The site is served from Vercel at https://darts.surf:
 
-- **Static output:** the Vercel project serves `site/dist/` as its static output. The output directory is set in the **Vercel project settings**, not in this repository, so a fresh project must be pointed at `site/dist` by hand.
-- **Serverless functions:** `api/` is deployed as Python serverless functions (`/api/mcp`, `/api/recommend`).
+- **Static output:** `vercel.json` codifies `"buildCommand": "python3 scripts/build_site.py"` and `"outputDirectory": "site/dist"`, so fresh deployments reproduce cleanly from the repository. `site/src/proof-counts.json` (CI-verified by `scripts/check_proof_counts.py --check`) supplies `/proof/` counts because `.vercelignore` excludes `reviews/`.
+- **Serverless functions:** `api/` is deployed as Python serverless functions (`/api/mcp`, `/api/v1`, `/api/health`, `/api/event`, `/api/metrics`, `/api/recommend`, plus shared helpers `_analytics.py` and `_search.py`).
 - **Headers and CSP:** `vercel.json` at the repository root carries the security headers and Content Security Policy, plus cache headers for `/downloads/*.zip` and `/assets/*`.
-- **Deployment:** via the Vercel git integration, on push to `main`. Build `site/dist/` first (`python scripts/build_site.py`); nothing is deployed from a local machine.
+- **Deployment:** via the Vercel git integration, on push to `main`. Nothing is deployed from a local machine.

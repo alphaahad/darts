@@ -43,7 +43,7 @@ To conserve user credits and quota while keeping safety standards high:
 ## Website
 
 - Built from `skills/*/source.json` and `taxonomy/taxonomy.json` via `python scripts/build_site.py`.
-- Keep the site strictly zero-cookie, zero third-party trackers, self-hosted WOFF2 fonts (`'self'` CSP), WCAG 2.2 AA, and CSP-compliant (`site/README.md`). Same-origin cookieless aggregate counts only via `/api/event` and `/api/metrics` (respects DNT/GPC).
+- Keep the site strictly zero-cookie, zero third-party trackers, self-hosted WOFF2 fonts (`'self'` CSP), WCAG 2.2 AA, and CSP-compliant (`site/README.md`). Same-origin cookieless aggregate counts only via `/api/event` and `/api/metrics` (Upstash Redis, respects DNT/GPC); AI search reranking (`/api/recommend` -> Google Gemini) is opt-in only and disabled under DNT/GPC.
 
 ## Deployment & GitHub sync (standing rule)
 

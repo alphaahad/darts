@@ -52,5 +52,7 @@ jobs:
         run: python3 scripts/build_flow.py --check
       - name: README is up to date
         run: python3 scripts/check_readme.py
+      - name: Proof counts snapshot is up to date
+        run: python3 scripts/check_proof_counts.py --check
       - name: Site builds
         run: python3 scripts/build_site.py

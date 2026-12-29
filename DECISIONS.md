@@ -454,7 +454,7 @@ esearch-finance, and aligned
 ## 2026-12-29 - Comprehensive 15-Domain E2E QA Audit (228 checks, 6 fixes)
 
 - Executed full 15-domain E2E QA across the repository, `3,055` skill folders (`3,014` approved + `41` awaiting), offline RSA-2048 verification of all `3,014` signatures (`0` invalid, tamper test exit `1`), `3,231` built HTML files (`126,754` internal links, `0` broken), Search v2 (`41/41` queries, `22/22` parity fixtures), live MCP v3.1.0, REST API v1, cookieless analytics, CLI, Phase 5 workflows, `159` unit tests, and live 4-viewport Chrome QA (`1440px`/`768px`/`390px`/`360px`) — documented item-by-item in `reviews/E2E-QA-REPORT-2026-12-29.md`.
-- **6 defects found & fixed with regression tests (`tests/test_kits_and_i18n.py`)**:
+- **6 defects found & fixed with regression tests (`tests/test_kits_and_i18n.py`, `tests/test_pr_triage.py`)**:
   1. `scripts/build_site.py`: copy root `server.json` into `site/dist/server.json` so `https://darts.surf/server.json` serves HTTP `200` (was `404`).
   2. `site/src/clients.json` & `scripts/build_site.py`: added `antigravity` client setup page (`/clients/antigravity/`) and dynamic `Remote MCP for 11 clients` nav subtitle.
   3. `site/src/assets/site.css`: removed inherited `max-height: 22rem` on `.search-results-full .result-list` so `/search/` displays full-height results.
@@ -462,9 +462,17 @@ esearch-finance, and aligned
   5. `scripts/audit_r23.py`: added Chinese R23 boundary patterns (`482/482` regulated skills matched, `0` false positives on `block-deal-monitor`/`wjs-trading-diary`) and gated writing `reviews/R23-AUDIT-2026-12-21.md` behind `--write`.
   6. `tests/test_pr_triage.py`: captured stdout in `test_main_end_to_end` so `unittest` runs cleanly with `0` warnings and `0` stdout noise.
 
+## 2026-12-30 - Independent peer review fixes (Privacy, OSV monitor, live health, Vercel reproducibility, 41 cap-held retirement)
+
+- **AI search privacy & opt-in (`/api/recommend`)**: removed automatic background posting of raw search queries in `site/src/assets/site.js`; replaced with an explicit click-to-run **Improve ranking with AI** button (disabled automatically under DNT/GPC). Added server-side DNT/GPC handling, project-scoped Vercel preview origin matching, and `GEMINI_MODEL` env configuration (2-model cap) in `api/recommend.py`. Unified privacy disclosures naming Upstash Redis (90-day cookieless counters) and Google Gemini (opt-in AI rerank) across `about.html`, `stats.html`, `site/README.md`, `AGENTS.md`, and `CLAUDE.md`.
+- **Origin hardening (`/api/event`)**: restricted preview origin allowlist from wildcard `*.vercel.app` to project-scoped `^https://(?:darts|skilling)(?:-[a-z0-9-]+)?\.vercel\.app$`.
+- **Monthly monitor & workflow SHA pinning**: fixed `.github/workflows/monthly-monitor.yml` OSV exit-code handling (`0=clean`, `1=advisories-found`, `2/other=skipped-offline`, preserving stderr in `osv-summary.txt`), pinned all `@v4` actions (`checkout`, `upload-artifact`, `download-artifact`) to full commit SHAs across all workflows, and quoted dispatch args in `upstream-watch.yml`.
+- **Live health & Vercel reproducibility**: rewrote `scripts/check_live_health.py` to validate real offline `api.health.health_payload()` and `api.v1.route()` responses and exit non-zero on errors in `--json` mode; codified `buildCommand` and `outputDirectory` in `vercel.json`; added `scripts/check_proof_counts.py` enforced in `checks.yml`.
+- **Source concentration cap resolution (`@alphaahad` decision)**: kept the `15%` cap and cleanly retired the `41` cap-held `mohitagw15856/pm-claude-skills` `awaiting-sign-off` folders from `skills/` (documented in `reviews/RETIRED-CAP-HELD-2026-12-30.md`; historical `reviews/` preserved), clearing `awaiting-sign-off` to **0**.
+- **Docs, dynamic counts, `.gitignore` & behavioral tests**: synced `CLAUDE.md`, `docs/AUTOMATION.md`, `site/README.md`, `README.md`; made market/role counts dynamic in `build_site.py` and `stats.html`; added `brag-output/` to `.gitignore`; added behavioral tests in `tests/test_recommend.py`, `tests/test_check_live_health.py`, and `tests/test_analytics.py`.
+
 ## Open items
 
-- **Cap-held awaiting queue (`41` Class B/C skills)**: **41** `mohitagw15856/pm-claude-skills` B/C skills (second-reviewed & fixed; held under the `1,282` grandfathering cap until non-PM skills dilute share below `15%`).
 - **Directory submissions & `v1.0.0` soak**: submit `server.json` to Official MCP Registry / Glama / Smithery / PulseMCP (see `docs/MCP-DIRECTORY-SUBMISSIONS.md`), observe live `/stats/` + monthly monitor for 30 days, then tag `v1.0.0`.
 - **Periodic re-reviews**: monitored automatically on the 1st of each month by `.github/workflows/monthly-monitor.yml`.
 - **Agent-behaviour prompt tests** in the sandbox harness (deferred, low priority).

@@ -325,7 +325,7 @@ class Site:
             except (OSError, json.JSONDecodeError):
                 self._client_total = 10
         nav_items = [
-            ("browse", "markets/", "Browse Fields", "19 fields & 135 roles"),
+            ("browse", "markets/", "Browse Fields", f"{len(self.markets)} fields & {len(self.roles)} roles"),
             ("kits", "kits/", "Curated Kits", f"{self._kit_total} ready-to-use bundles"),
             ("clients", "clients/", "Client Setup", f"Remote MCP for {self._client_total} clients"),
             ("proof", "proof/", "Proof Sheet", "Audits, hashes & signing"),
@@ -1188,6 +1188,7 @@ class Site:
                       root="../",
                       asset_v=self._asset_version(),
                       registry="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in registry),
+                      market_count=str(len(self.markets)),
                       markets=mk,
                       review="\n".join(f'  <div class="dl-row"><dt>{esc(l)}</dt><dd><strong>{v}</strong> &mdash; {esc(d)}</dd></div>' for l, v, d in review_rows),
                       mcp_note=esc("The MCP server and public API v1 record only anonymous aggregate call counts, "

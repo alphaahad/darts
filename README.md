@@ -7,10 +7,10 @@ Thousands of skills and plugins for AI agents (Claude, Gemini and others) are sh
 Darts collects the good ones, checks them properly, and credits the people who made them.
 
 <!-- darts-facts:start -->
-> **Status: 3,014 skills approved, 41 awaiting sign-off.**
+> **Status: 3,014 skills approved, 0 awaiting sign-off.**
 > Approved: 2,569 Class A (instructions only), 217 Class B (local code), 228 Class C (goes online).
-> Awaiting: 0 A, 14 B, 27 C. Across 19 markets and 135 roles.
-> Class B/C queue: 41 skills, 41 sandbox reports, 10 independent second reviews.
+> Awaiting: 0 A, 0 B, 0 C. Across 19 markets and 135 roles.
+> Class B/C queue: 0 skills, 0 sandbox reports, 0 independent second reviews.
 > See [FLOW.md](FLOW.md) for the whole journey and [DECISIONS.md](DECISIONS.md) for the dated log.
 <!-- darts-facts:end -->
 
@@ -52,7 +52,7 @@ candidates/                 skills found but not yet reviewed
 taxonomy/taxonomy.json      markets, roles and audiences (source of TAXONOMY.md)
 templates/                  blank source.json, checklist and letters
 schema/source.schema.json   the rules every source.json must follow
-api/mcp.py, api/v1.py, api/health.py   MCP server, public API v1 and health check
+api/                        serverless functions: mcp.py, v1.py, health.py, event.py, metrics.py, recommend.py (+ _analytics.py, _search.py)
 cli/darts.py                single-file CLI: search, install, verify
 keys/                       public signing key and trust model
 signatures/registry.json    signed content hashes for every approved skill

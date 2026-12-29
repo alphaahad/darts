@@ -95,6 +95,12 @@ class TestAnalyticsPrivacyAndHelpers(unittest.TestCase):
         self.assertTrue(callable(v1._track))
         self.assertTrue(callable(metrics.handler.do_GET))
 
+    def test_event_origin_guard_rejects_foreign_vercel_preview(self):
+        self.assertTrue(event._origin_ok({"origin": "https://darts.surf"}))
+        self.assertTrue(event._origin_ok({"origin": "https://darts-git-main.vercel.app"}))
+        self.assertFalse(event._origin_ok({"origin": "https://evil-app.vercel.app"}))
+        self.assertFalse(event._origin_ok({"origin": "https://evil-darts.vercel.app"}))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -10,7 +10,7 @@ All GitHub Actions workflows run with least-privilege permissions and **never** 
 | `.github/workflows/upstream-watch.yml` | Weekly cron (`0 3 * * 1`), `workflow_dispatch` | `contents: read` | Runs `scripts/check_upstream_drift.py` on a rotating weekly slice (1/4 of upstream repos per week, all repos monthly) to flag upstream `security`/`CVE`/`fix:` commits touching pinned skill paths. Read-only digest artifact. |
 | `.github/workflows/pr-skill-triage.yml` | `pull_request` (skills, reviews, kits, schema, policy) | `contents: read`, `pull-requests: read` | Step 1 of PR triage: checks out trusted base scripts and PR head **as data only** (`persist-credentials: false`), runs `python3 -I base/scripts/pr_triage.py`, uploads `triage-comment.md` artifact. |
 | `.github/workflows/pr-skill-triage-comment.yml` | `workflow_run` (`PR skill triage`) | `actions: read`, `pull-requests: write` | Step 2 of PR triage: never checks out PR code; downloads `triage-comment.md`, verifies marker & PR number, and posts/updates one sticky checklist comment. |
-| `.github/workflows/scan-full.yml` | Manual `workflow_dispatch` / weekly schedule (`scan-full`) | `contents: read` | **Manual maintainer-only** full-repo scanner (never modified or triggered automatically). |
+| `.github/workflows/scan-full.yml` | Manual `workflow_dispatch` only | `contents: read` | **Manual maintainer-only** full-repo scanner (never modified or triggered automatically). |
 
 ## Related scripts
 
@@ -19,3 +19,4 @@ All GitHub Actions workflows run with least-privilege permissions and **never** 
 - `scripts/check_stale_reviews.py` — checks past-due (`> 60` days) and upcoming (`<= 30` days) review dates.
 - `scripts/monthly_report.py` — generates monthly registry and monitoring status report.
 - `scripts/check_live_health.py` — verifies `/api/health`, `/api/v1`, and `/api/v1/skills` shapes offline or against `--url https://darts.surf`.
+- `scripts/check_proof_counts.py` — verifies or regenerates `site/src/proof-counts.json` against `reviews/` (enforced in `checks.yml`).

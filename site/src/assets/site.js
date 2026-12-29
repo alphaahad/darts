@@ -133,33 +133,49 @@
         renderList(found, ts, q, null);
         if (status) status.textContent = found.length === 1 ? "1 skill found." : found.length + " skills found.";
 
-        if (ts.length >= 3 && typeof AbortController !== "undefined") {
-          aiTimer = setTimeout(function () {
-            if (input.value.trim() !== q) return;
-            aiAbort = new AbortController();
-            var payload = {
-              query: q.slice(0, 240),
-              candidates: found.slice(0, 35).map(function (it) {
-                return { id: it.id, n: it.n, d: it.d, m: it.m, r: it.r, kw: it.kw || "" };
-              })
-            };
-            fetch(root + "api/recommend", {
-              method: "POST",
-              credentials: "omit",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(payload),
-              signal: aiAbort.signal
-            }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
-              if (!data || !data.ok || !Array.isArray(data.recommendations) || !data.recommendations.length) return;
+        if (!noTrack && ts.length >= 3 && typeof AbortController !== "undefined") {
+          var optin = document.createElement("div");
+          optin.className = "result-ai-optin";
+          optin.innerHTML =
+            '<button type="button" class="btn-ai-rerank" data-ai-rerank>Improve ranking with AI</button>' +
+            '<span class="result-ai-note">Optional: sends this query and top matches to Google Gemini.</span>';
+          results.insertBefore(optin, results.firstChild);
+          var aiBtn = optin.querySelector("[data-ai-rerank]");
+          if (aiBtn) {
+            aiBtn.addEventListener("click", function () {
               if (input.value.trim() !== q) return;
-              var recMap = {};
-              data.recommendations.forEach(function (rec, idx) {
-                if (rec && rec.id) recMap[rec.id] = { idx: idx, reason: rec.reason || "" };
+              aiBtn.disabled = true;
+              aiBtn.textContent = "Ranking\u2026";
+              aiAbort = new AbortController();
+              var payload = {
+                query: q.slice(0, 240),
+                candidates: found.slice(0, 35).map(function (it) {
+                  return { id: it.id, n: it.n, d: it.d, m: it.m, r: it.r, kw: it.kw || "" };
+                })
+              };
+              fetch(root + "api/recommend", {
+                method: "POST",
+                credentials: "omit",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(payload),
+                signal: aiAbort.signal
+              }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+                if (!data || !data.ok || !Array.isArray(data.recommendations) || !data.recommendations.length) {
+                  aiBtn.textContent = "AI ranking unavailable";
+                  return;
+                }
+                if (input.value.trim() !== q) return;
+                var recMap = {};
+                data.recommendations.forEach(function (rec, idx) {
+                  if (rec && rec.id) recMap[rec.id] = { idx: idx, reason: rec.reason || "" };
+                });
+                renderList(found, ts, q, recMap);
+                track({ event: "search_ai" });
+              }).catch(function () {
+                aiBtn.textContent = "AI ranking unavailable";
               });
-              renderList(found, ts, q, recMap);
-              track({ event: "search_ai" });
-            }).catch(function () { /* keep local Layer 1 results silently */ });
-          }, 500);
+            });
+          }
         }
       }).catch(function () {
         results.hidden = false;

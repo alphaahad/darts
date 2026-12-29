@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import math
 import os
+import re
 import threading
 import time
 import urllib.error
@@ -19,20 +20,18 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler
 
 MAX_BODY = 32768
-MODELS = (
-    "gemini-3.8-flash",
-    "gemini-3.6-flash",
-    "gemini-3.5-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
+DEFAULT_MODELS = (
     "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
 )
 
-ALLOWED_ORIGINS = (
+ALLOWED_ORIGINS = frozenset({
     "https://darts.surf",
+    "https://www.darts.surf",
     "http://127.0.0.1:8000",
     "http://localhost:8000",
-)
+})
+_PREVIEW_ORIGIN_RE = re.compile(r"^https://(?:darts|skilling)(?:-[a-z0-9-]+)?\.vercel\.app$")
 RATE_LIMIT = 20
 RATE_WINDOW = 60.0
 
@@ -40,9 +39,31 @@ _RATE_LOCK = threading.Lock()
 _RATE_BUCKETS: dict[str, tuple[float, float]] = {}
 
 
+def _configured_models() -> tuple[str, ...]:
+    env_model = os.environ.get("GEMINI_MODEL", "").strip()
+    if env_model:
+        out = [env_model]
+        for m in DEFAULT_MODELS:
+            if m != env_model:
+                out.append(m)
+        return tuple(out[:2])
+    return DEFAULT_MODELS
+
+
+def _is_dnt(headers) -> bool:
+    return (
+        (headers.get("DNT") or "").strip() == "1"
+        or (headers.get("Sec-GPC") or "").strip() == "1"
+    )
+
+
+def _match_origin(origin: str) -> bool:
+    return origin in ALLOWED_ORIGINS or bool(_PREVIEW_ORIGIN_RE.match(origin))
+
+
 def _origin_allowed(headers) -> bool:
     origin = (headers.get("Origin") or "").strip().rstrip("/")
-    if origin and origin in ALLOWED_ORIGINS:
+    if origin and _match_origin(origin):
         return True
     referer = (headers.get("Referer") or "").strip()
     if referer:
@@ -50,7 +71,7 @@ def _origin_allowed(headers) -> bool:
             parts = urllib.parse.urlsplit(referer)
         except ValueError:  # malformed URL
             return False
-        if f"{parts.scheme}://{parts.netloc}" in ALLOWED_ORIGINS:
+        if _match_origin(f"{parts.scheme}://{parts.netloc}"):
             return True
     return False
 
@@ -98,6 +119,10 @@ class handler(BaseHTTPRequestHandler):
         self.wfile.write(raw)
 
     def do_POST(self) -> None:
+        if _is_dnt(self.headers):
+            self._send(200, {"ok": False, "reason": "dnt_opt_out"})
+            return
+
         if not _origin_allowed(self.headers):
             self._send(403, {"ok": False, "reason": "origin_not_allowed"})
             return
@@ -175,7 +200,7 @@ class handler(BaseHTTPRequestHandler):
 
         t0 = time.monotonic()
         last_err = "upstream_error"
-        for model in MODELS:
+        for model in _configured_models():
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
             req = urllib.request.Request(
                 url, data=req_data, headers={"Content-Type": "application/json"}, method="POST"

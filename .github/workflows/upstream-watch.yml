@@ -28,7 +28,9 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
       - name: Build upstream drift digest
         env:
@@ -37,14 +39,14 @@ jobs:
           REPO: ${{ github.event.inputs.repo }}
         run: |
           set -eu
-          ARGS=""
-          if [ -n "${SLICE}" ]; then ARGS="${ARGS} --slice ${SLICE}"; fi
-          if [ -n "${REPO}" ]; then ARGS="${ARGS} --repo ${REPO}"; fi
-          python scripts/check_upstream_drift.py ${ARGS} --out upstream-drift.md --json upstream-drift.json > /dev/null
+          args=(scripts/check_upstream_drift.py --out upstream-drift.md --json upstream-drift.json)
+          if [ -n "${SLICE}" ]; then args+=(--slice "${SLICE}"); fi
+          if [ -n "${REPO}" ]; then args+=(--repo "${REPO}"); fi
+          python3 "${args[@]}" > /dev/null
           cat upstream-drift.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload digest
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: upstream-drift-digest
           path: |

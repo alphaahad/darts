@@ -9,7 +9,7 @@
 <h2>What we promise</h2>
 <dl class="dl">
   <div class="dl-row"><dt>Free</dt><dd>No paid tiers, no paid placement. Nobody can buy a better spot.</dd></div>
-  <div class="dl-row"><dt>No cookies, no third-party trackers</dt><dd>This site sets no cookies, loads nothing from other companies, and stores no IP addresses, user IDs, or raw search text. Same-origin cookieless aggregate counts (visible on <a href="${root}stats/">Stats</a>) measure overall traffic and tool usage; browser Do Not Track and Global Privacy Control opt out automatically.</dd></div>
+  <div class="dl-row"><dt>No cookies, no third-party trackers</dt><dd>This site sets no cookies, loads no third-party scripts or fonts, and stores no IP addresses, user IDs, or raw search text. Same-origin cookieless aggregate counts (stored in Upstash Redis, 90-day daily buckets, visible on <a href="${root}stats/">Stats</a>) measure overall traffic and tool usage. Local search runs entirely in your browser; if you explicitly click <strong>Improve ranking with AI</strong> on a multi-word search, that query and the top candidate names are sent to Google Gemini to rerank results (nothing is stored by Darts). Browser Do Not Track (<code>DNT: 1</code>) and Global Privacy Control (<code>GPC</code>) disable both analytics beacons and AI reranking automatically.</dd></div>
   <div class="dl-row"><dt>No account</dt><dd>You can browse and download everything without signing up.</dd></div>
   <div class="dl-row"><dt>Open</dt><dd>The rules, every review record and every rejection reason are public on <a href="$repo" rel="noopener">GitHub</a>.</dd></div>
 </dl>
@@ -28,7 +28,6 @@
   }
 }</code></pre>
 <p class="small">Exposes the tools <code>find_dart</code>, <code>get_dart</code> and <code>list_fields</code>, plus MCP resources for each skill's <code>SKILL.md</code> and other text files. Class B and C skills include a safety notice so your client's permission prompt still gates scripts or network calls.</p>
-<p class="small">When a search has enough terms, the query and a short list of candidate skill names and descriptions are sent to Google Gemini to rerank the results. No account data and no cookies are sent, and local search always works without it.</p>
 
 <h2>Licences</h2>
 <p>Each skill keeps its author's own licence. The website and tools are MIT licensed. The safety standard and credits policy are CC BY 4.0, so others can reuse them.</p>
