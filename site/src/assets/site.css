@@ -727,6 +727,9 @@ body:not(.home) main { padding-top: 5.5rem; }
 .copy .copy-label.out { opacity: 0; filter: blur(4px); }
 
 .facts { position: relative; background: #fff; color: #111; border: 1.5px solid #111; padding: .85rem 1rem; font-size: .875rem; }
+.related-list { list-style: none; margin: .75rem 0 0; padding: 0; border-top: 1px solid var(--rule); }
+.related-list li { padding: .6rem 0; border-bottom: 1px solid var(--rule); line-height: 1.45; }
+.related-list a { font-weight: 600; }
 .fl-title { font: 700 1.5rem/1 var(--sans); letter-spacing: -.03em; margin: 0; }
 .fl-sub { margin: .25rem 0 .45rem; font-weight: 500; color: var(--ink-2); padding-bottom: .45rem; border-bottom: 4px solid #111; }
 .fl-risk { display: grid; grid-template-columns: auto 1fr; gap: .75rem; padding: .5rem 0; border-bottom: 2px solid #111; }

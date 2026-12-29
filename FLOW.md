@@ -363,13 +363,23 @@ flowchart TD
   P34S2 --> P34S3
   P34S3 --> P34S4
   P34S4 --> P34S5
+  subgraph P35[2026-12-30 - Zero-budget SEO, GEO and AEO foundation (Part A)]
+    P35S0["Social preview card (og:image)"]
+    P35S1["Schema.org JSON-LD (100% CSP-safe)"]
+    P35S2["GEO / LLM discovery and indexing"]
+    P35S3["Programmatic on-page SEO"]
+  end
+  P34S5 --> P35S0
+  P35S0 --> P35S1
+  P35S1 --> P35S2
+  P35S2 --> P35S3
   subgraph NOW[Current work]
     N1["Registry: 3014 approved (A 2569, B 217, C 228) and 0 awaiting sign-off (A 0, B 0, C 0)"]
     N2["Class B/C queue: sandbox reports 0/0"]
     N3["Independent second reviews: 0/0 written"]
     N4["Maintainer sign-off: pending for all 0 queued skills"]
   end
-  P34S5 --> N1
+  P35S3 --> N1
   N1 --> N2 --> N3 --> N4
   subgraph OPEN[Open items]
     O0["Directory submissions and v1.0.0 soak"]

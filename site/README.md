@@ -32,7 +32,7 @@ Then open http://127.0.0.1:8000/. Search loads `search-index.json`, so it needs 
 - `site/src/clients.json`: client setup snippets rendered to `/clients/<id>/`.
 - `kits/*.json`: 12 kit definitions rendered to `/kits/<id>/` plus `downloads/dart-kit-<id>.zip`.
 - `signatures/registry.json` and `keys/`: copied to `/signatures/<id>.json` and `/keys/` when present.
-- Generated pages: `/proof/`, `/stats/`, `/policy/` (with `class-a-only.json`, `no-network.json`, `permissive-licences.json`) and `/developers/`.
+- Generated pages: `/proof/`, `/stats/`, `/policy/` (with `class-a-only.json`, `no-network.json`, `permissive-licences.json`), `/developers/`, plus SEO/GEO artifacts (`/sitemap.xml` with `<lastmod>`, `/robots.txt`, `/llms.txt`, `/llms-full.txt`, IndexNow key file, JSON-LD structured data, and `og-card.png`).
 - `site/src/assets/`: `site.css`, `site.js` and the favicon, copied as they are.
 
 Only skills with `review.status` `approved` are public. Everything read from a skill is HTML-escaped, and only `http(s)` links are written.

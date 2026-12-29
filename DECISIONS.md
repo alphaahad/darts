@@ -471,6 +471,13 @@ esearch-finance, and aligned
 - **Source concentration cap resolution (`@alphaahad` decision)**: kept the `15%` cap and cleanly retired the `41` cap-held `mohitagw15856/pm-claude-skills` `awaiting-sign-off` folders from `skills/` (documented in `reviews/RETIRED-CAP-HELD-2026-12-30.md`; historical `reviews/` preserved), clearing `awaiting-sign-off` to **0**.
 - **Docs, dynamic counts, `.gitignore` & behavioral tests**: synced `CLAUDE.md`, `docs/AUTOMATION.md`, `site/README.md`, `README.md`; made market/role counts dynamic in `build_site.py` and `stats.html`; added `brag-output/` to `.gitignore`; added behavioral tests in `tests/test_recommend.py`, `tests/test_check_live_health.py`, and `tests/test_analytics.py`.
 
+## 2026-12-30 - Zero-budget SEO, GEO & AEO foundation (Part A)
+
+- **Social preview card (`og:image`)**: generated `1200×630` Swiss Atelier `site/src/assets/og-card.png` and wired `og:image`, `twitter:image`, and `twitter:card="summary_large_image"` into `site/src/templates/base.html`.
+- **Schema.org JSON-LD (100% CSP-safe)**: emitted `WebSite` (`SearchAction`) + `Organization` on `/`, `SoftwareApplication` + `BreadcrumbList` on all `3,014` skill pages, `CollectionPage` + `BreadcrumbList` on all `12` kit pages, `HowTo` + `BreadcrumbList` on all `11` client setup pages, and `FAQPage` matching the new AEO FAQ section on `/about/`.
+- **GEO / LLM discovery & indexing**: `scripts/build_site.py` now generates `/llms.txt` and `/llms-full.txt`, adds `<lastmod>` dates to `sitemap.xml`, explicitly welcomes AI search crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) in `robots.txt`, and publishes the static IndexNow verification key alongside `scripts/ping_indexnow.py`.
+- **Programmatic on-page SEO**: keyword-tuned titles for skill, kit, and client pages, plus automatic **More in `<Role>`** internal cross-links (up to 6 related skills) on every skill page; covered by `tests/test_seo_geo.py`.
+
 ## Open items
 
 - **Directory submissions & `v1.0.0` soak**: submit `server.json` to Official MCP Registry / Glama / Smithery / PulseMCP (see `docs/MCP-DIRECTORY-SUBMISSIONS.md`), observe live `/stats/` + monthly monitor for 30 days, then tag `v1.0.0`.

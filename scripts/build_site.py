@@ -85,6 +85,26 @@ def fmt_date(value) -> str:
     return f"{d.day} {d.strftime('%B')} {d.year}"
 
 
+def jsonld_script(*objs: dict) -> str:
+    """Serialize one or more schema.org JSON-LD dicts safely for <head>."""
+    parts = []
+    for obj in objs:
+        raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        parts.append(f'<script type="application/ld+json">{raw}</script>\n')
+    return "".join(parts)
+
+
+def breadcrumb_ld(items: list[tuple[str, str]]) -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": idx, "name": name, "item": url}
+            for idx, (name, url) in enumerate(items, start=1)
+        ],
+    }
+
+
 def page_url(rel_path: str) -> str:
     """Public URL for a generated file: index.html maps to its folder."""
     path = rel_path[: -len("index.html")] if rel_path.endswith("index.html") else rel_path
@@ -287,6 +307,7 @@ class Site:
         self.tpl = {p.stem: string.Template(p.read_text(encoding="utf-8")) for p in (SRC / "templates").glob("*.html")}
         self.taxonomy, self.markets, self.roles = load_taxonomy()
         self.pages: list[str] = []
+        self.page_lastmod: dict[str, str] = {}
         statuses = {"approved"} | ({"awaiting-sign-off"} if self.preview else set())
         self.skills, self.warnings = load_skills(statuses, self.roles)
         if args.sample or (self.preview and len(self.skills) < SAMPLE_MIN):
@@ -313,7 +334,8 @@ class Site:
         return self._asset_v
 
     def page(self, rel_path: str, title: str, body: str, description: str, current: str = "", body_class: str = "",
-             root_override: str | None = None, html_lang: str = "en-GB", extra_head: str = ""):
+             root_override: str | None = None, html_lang: str = "en-GB", extra_head: str = "",
+             lastmod: str | None = None):
         depth = rel_path.count("/")
         root = root_override if root_override is not None else ("../" * depth)
         nav = []
@@ -356,10 +378,13 @@ class Site:
         intro = f'\n<script src="{root}assets/intro.js?v={av}"></script>' if body_class == "home" else ""
         canonical = page_url(rel_path)
         self.pages.append(rel_path)
+        if lastmod:
+            self.page_lastmod[rel_path] = lastmod
         out = self.tpl["base"].substitute(
             title=esc(title), description=esc(description), canonical=esc(canonical), root=root, body=body,
             nav="\n".join(nav), home_cur=home_cur, preview_banner=banner, body_class=body_class,
-            intro_script=intro, repo=REPO_URL, year=dt.date.today().year, asset_v=self._asset_version(),
+            intro_script=intro, repo=REPO_URL, year=dt.date.today().year, asset_v=av,
+            og_image=esc(f"{SITE_URL}/assets/og-card.png?v={av}"),
             html_lang=esc(html_lang), extra_head=extra_head,
         )
         dest = DIST / rel_path
@@ -712,6 +737,20 @@ class Site:
         if ib:
             extra_credit.append("Inspired by " + link(ib.get("url"), ib.get("name")) + (f" by {esc(ib['author'])}" if ib.get("author") else "") + ".")
 
+        related = [x for x in self.by_role.get(cats["primary"], []) if x["id"] != s["id"]][:6]
+        if related:
+            rel_rows = "".join(
+                f'<li><a href="{root}skills/{esc(x["id"])}/">{esc(x["_name"])}</a>'
+                f' <span class="small">&mdash; {esc(x["description"][:110])}</span></li>'
+                for x in related
+            )
+            related_html = (
+                f'<section aria-labelledby="related"><h2 id="related">More in {esc(r["name"])}</h2>'
+                f'<ul class="related-list">{rel_rows}</ul></section>'
+            )
+        else:
+            related_html = ""
+
         body = f"""<div class="wrap skill-page">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{root}markets/">Browse</a></li><li><a href="{root}markets/{m['id']}/">{esc(m['name'])}</a></li><li><a href="{root}markets/{m['id']}/{r['id']}/">{esc(r['name'])}</a></li></ol></nav>
 <header class="skill-head">
@@ -744,11 +783,40 @@ class Site:
       <dl class="dl">{rec_html}</dl>
       <p class="small">Found a problem with this skill? Please <a href="mailto:ahadnadeem16@gmail.com?subject=Darts%20Security%20Report%3A%20{html.escape(s['id'])}&body=Skill%3A%20{html.escape(s['id'])}%0AWhat%20you%20found%3A%20">email ahadnadeem16@gmail.com privately</a>, not in a public issue. Wrote this skill? You can <a href="{root}credits/#your-rights">correct your credit or ask us to remove it</a>.</p>
     </section>
+    {related_html}
   </div>
   <aside class="skill-side" aria-label="Skill facts">{self.facts_label(s, root)}</aside>
 </div>
 </div>"""
-        self.page(f"skills/{s['id']}/index.html", f"{s['_name']} | Darts", body, s["description"][:160], "browse")
+        author_names = [a.get("name") for a in s.get("authors", []) if a.get("name")]
+        skill_ld = {
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            "name": s["_name"],
+            "description": s["description"][:300],
+            "applicationCategory": m["name"],
+            "operatingSystem": "Any",
+            "isAccessibleForFree": True,
+            "url": f"{SITE_URL}/skills/{s['id']}/",
+            "license": s.get("license") or "",
+            "author": [{"@type": "Person", "name": nm} for nm in author_names] if author_names else {"@type": "Organization", "name": "Darts contributors"},
+        }
+        crumb_ld = breadcrumb_ld([
+            ("Home", f"{SITE_URL}/"),
+            ("Browse", f"{SITE_URL}/markets/"),
+            (m["name"], f"{SITE_URL}/markets/{m['id']}/"),
+            (r["name"], f"{SITE_URL}/markets/{m['id']}/{r['id']}/"),
+            (s["_name"], f"{SITE_URL}/skills/{s['id']}/"),
+        ])
+        self.page(
+            f"skills/{s['id']}/index.html",
+            f"{s['_name']} — Free Safe AI Skill for {r['name']} | Darts",
+            body,
+            s["description"][:160],
+            "browse",
+            extra_head=jsonld_script(skill_ld, crumb_ld),
+            lastmod=rv.get("approved"),
+        )
 
     def empty_role(self, r, root):
         return f"""<div class="empty"><p><strong>No skills here yet.</strong> We list a skill only after it passes review, so some kinds of work are still empty.</p>
@@ -832,9 +900,31 @@ class Site:
             count=esc(count_txt), n_markets=len(self.markets), n_roles=len(self.roles), repo=REPO_URL,
             asset_v=self._asset_version(),
         )
+        home_ld = [
+            {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "name": "Darts",
+                "url": f"{SITE_URL}/",
+                "description": f"Free, safety-reviewed, RSA-signed AI assistant skills across {len(self.markets)} fields and {len(self.roles)} roles.",
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": f"{SITE_URL}/search/?q={{search_term_string}}",
+                    "query-input": "required name=search_term_string",
+                },
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                "name": "Darts",
+                "url": f"{SITE_URL}/",
+                "sameAs": [REPO_URL],
+                "founder": {"@type": "Person", "name": "Ahad Nadeem", "url": "https://github.com/alphaahad"},
+            },
+        ]
         self.page("index.html", "Darts: precision verified skills for your AI assistant", body,
                   "Free, safety-reviewed skills (Darts) that teach Claude, Gemini and Codex how to handle everyday life and work cleanly.",
-                  body_class="home")
+                  body_class="home", extra_head=jsonld_script(*home_ld))
 
     def build_static(self):
         pages = {
@@ -844,9 +934,48 @@ class Site:
             "about": ("About | Darts", "Free, non-commercial, no cookies or third-party trackers, self-hosted.", "about"),
             "search": ("Search | Darts", "Search all verified Darts.", ""),
         }
+        about_faq_ld = jsonld_script({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "What is a Dart (AI agent skill)?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "A Dart is a reusable folder of plain-text instructions (SKILL.md) and optional helper scripts that teaches an AI assistant like Claude, Cursor, Antigravity, Gemini CLI, or Codex how to perform a specific real-world task reliably. Every Dart on darts.surf is pinned to an exact commit, safety-reviewed line by line, RSA-2048 signed, and credited to its original author.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "How do I connect Darts MCP to my AI client?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Add the remote MCP endpoint https://darts.surf/api/mcp to your client's MCP configuration. No API key or account is required. Setup snippets for 11 clients live at https://darts.surf/clients/.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "What is the difference between Risk Class A, B, and C?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Class A skills are plain instructions only (no scripts, no network). Class B skills run local code with pinned dependencies and no runtime network access. Class C skills contact explicitly declared HTTPS domains or use user-supplied credentials.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Is Darts free and open source?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Darts is 100% free and non-commercial with no paid tiers, no accounts, and no ad trackers. Every skill keeps its author's original open licence, and all review records are public on GitHub.",
+                    },
+                },
+            ],
+        })
         for key, (title, desc, cur) in pages.items():
             body = self.tpl[key].substitute(root="../", repo=REPO_URL)
-            self.page(f"{key}/index.html", title, body, desc, cur)
+            self.page(f"{key}/index.html", title, body, desc, cur,
+                      extra_head=about_faq_ld if key == "about" else "")
         dev_body = self.tpl["developers"].substitute(root="../", repo=REPO_URL)
         self.page("developers/index.html", "Public API v1 | Darts",
                   dev_body,
@@ -935,8 +1064,24 @@ class Site:
                 count_text=f"{len(chosen)} approved {'dart' if len(chosen) == 1 else 'darts'} in this kit.",
                 skill_rows="\n".join(rows),
             )
-            self.page(f"kits/{kid}/index.html", f"{k['title']} | Darts",
-                      body, f"Kit: {k['title']} — {len(chosen)} approved darts for {k['segment']}.", "kits")
+            kit_ld = jsonld_script(
+                {
+                    "@context": "https://schema.org",
+                    "@type": "CollectionPage",
+                    "name": k["title"],
+                    "description": k["job"].strip(),
+                    "url": f"{SITE_URL}/kits/{kid}/",
+                    "isAccessibleForFree": True,
+                },
+                breadcrumb_ld([
+                    ("Home", f"{SITE_URL}/"),
+                    ("Curated Kits", f"{SITE_URL}/kits/"),
+                    (k["title"], f"{SITE_URL}/kits/{kid}/"),
+                ]),
+            )
+            self.page(f"kits/{kid}/index.html", f"{k['title']} — Free AI Skill Bundle | Darts",
+                      body, f"Kit: {k['title']} — {len(chosen)} approved darts for {k['segment']}.", "kits",
+                      extra_head=kit_ld)
             self.kits.append({"id": kid, "title": k["title"], "segment": k["segment"], "count": len(chosen),
                               "size": out.stat().st_size})
             cards.append(
@@ -1020,8 +1165,25 @@ class Site:
                 root="../../", name=esc(c["name"]), summary=esc(c["summary"]),
                 config_title=esc(c["config_title"]), config=esc(c["config"]), skills=esc(c["skills"]),
             )
-            self.page(f"clients/{c['id']}/index.html", f"{c['name']} setup | Darts",
-                      body, f"How to connect {c['name']} to Darts.", "clients")
+            client_ld = jsonld_script(
+                {
+                    "@context": "https://schema.org",
+                    "@type": "HowTo",
+                    "name": f"Connect Darts MCP to {c['name']}",
+                    "description": c["summary"],
+                    "step": [
+                        {"@type": "HowToStep", "name": f"Open {c['config_title']}", "text": c["summary"]},
+                        {"@type": "HowToStep", "name": "Add the Darts remote MCP server", "text": "Point your client to https://darts.surf/api/mcp (no API key required)."},
+                    ],
+                },
+                breadcrumb_ld([
+                    ("Home", f"{SITE_URL}/"),
+                    ("Client Setup", f"{SITE_URL}/clients/"),
+                    (c["name"], f"{SITE_URL}/clients/{c['id']}/"),
+                ]),
+            )
+            self.page(f"clients/{c['id']}/index.html", f"Connect Darts MCP to {c['name']} (Free Setup Guide) | Darts",
+                      body, f"How to connect {c['name']} to Darts.", "clients", extra_head=client_ld)
 
     def build_signatures(self):
         reg = ROOT / "signatures" / "registry.json"
@@ -1285,16 +1447,79 @@ class Site:
 
     def build_seo(self):
         # 404.html is an error page, so it stays out of the sitemap.
-        urls = [page_url(p) for p in dict.fromkeys(self.pages) if p != "404.html"]
+        today = dt.date.today().isoformat()
+        unique_pages = [p for p in dict.fromkeys(self.pages) if p != "404.html"]
         (DIST / "robots.txt").write_text(
-            f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
-        entries = "\n".join(f"  <url><loc>{esc(u)}</loc></url>" for u in urls)
+            "# Darts allows standard and AI search crawlers to index public pages.\n"
+            f"# LLM overview: {SITE_URL}/llms.txt\n\n"
+            "User-agent: *\n"
+            "Allow: /\n\n"
+            "User-agent: OAI-SearchBot\n"
+            "Allow: /\n\n"
+            "User-agent: PerplexityBot\n"
+            "Allow: /\n\n"
+            "User-agent: Claude-SearchBot\n"
+            "Allow: /\n\n"
+            f"Sitemap: {SITE_URL}/sitemap.xml\n",
+            encoding="utf-8",
+        )
+        entries = "\n".join(
+            f"  <url><loc>{esc(page_url(p))}</loc><lastmod>{esc(self.page_lastmod.get(p) or today)}</lastmod></url>"
+            for p in unique_pages
+        )
         (DIST / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             f"{entries}\n</urlset>\n",
             encoding="utf-8",
         )
+        # IndexNow static key verification file at /<key>.txt
+        key_src = SRC / "assets" / "indexnow-key.txt"
+        if key_src.is_file():
+            key = key_src.read_text(encoding="utf-8").strip()
+            if key:
+                (DIST / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
+
+        # GEO / LLM discovery files: /llms.txt and /llms-full.txt
+        approved = self._approved()
+        risk_counts = {k: sum(1 for s in approved if s.get("risk_class") == k) for k in ("A", "B", "C")}
+        clients_data = json.loads((SRC / "clients.json").read_text(encoding="utf-8")) if (SRC / "clients.json").is_file() else []
+
+        llms = [
+            "# Darts",
+            "",
+            f"> Free, non-commercial, safety-reviewed, RSA-2048 signed registry of {len(approved):,} AI assistant skills across {len(self.markets)} fields and {len(self.roles)} roles. Every skill is pinned to an exact upstream commit, credited to its original author, and served via static pages, zip downloads, public REST API v1, and one remote MCP v3.1 server with zero cookies or ad trackers.",
+            "",
+            "## Core Entry Points",
+            f"- [Home]({SITE_URL}/): Search all {len(approved):,} approved skills",
+            f"- [Remote MCP Server]({SITE_URL}/api/mcp): Streamable HTTP MCP v3.1.0 (`find_dart`, `get_dart`, `list_fields`, resources) — no API key required",
+            f"- [MCP Registry Manifest]({SITE_URL}/server.json): Machine-readable MCP v3.1.0 server metadata",
+            f"- [Public REST API v1]({SITE_URL}/developers/): Read-only JSON API (`/api/v1/skills`, `/api/v1/markets`, `/api/v1/export`)",
+            f"- [Client Setup Guides]({SITE_URL}/clients/): Copy-paste MCP configs for {len(clients_data)} clients ({', '.join(c['name'] for c in clients_data)})",
+            f"- [Curated Kits]({SITE_URL}/kits/): {len(getattr(self, 'kits', []))} ready-to-use multi-skill zip bundles",
+            f"- [Safety Standard v1.2]({SITE_URL}/safety/): Risk Classes A ({risk_counts['A']}), B ({risk_counts['B']}), C ({risk_counts['C']}) and rejection rules R1-R24",
+            f"- [Proof & Audit Sheet]({SITE_URL}/proof/): Sandbox verdicts, RSA-2048 public key (`/keys/darts-public-key.json`), and public rejection log",
+            f"- [Live Stats]({SITE_URL}/stats/): Cookieless aggregate activity and registry breakdown",
+            f"- [Full Catalog Summary]({SITE_URL}/llms-full.txt): All {len(self.markets)} fields, {len(self.roles)} roles, and {len(getattr(self, 'kits', []))} kits",
+            "",
+            "## Fields",
+        ]
+        for m in self.markets:
+            n = len({s["id"] for r in m["roles"] for s in self.by_role[f"{m['id']}/{r['id']}"]})
+            llms.append(f"- [{m['name']}]({SITE_URL}/markets/{m['id']}/) ({n} skills): {m['description']}")
+        llms += ["", "## Curated Kits"]
+        for k in getattr(self, "kits", []):
+            llms.append(f"- [{k['title']}]({SITE_URL}/kits/{k['id']}/) ({k['count']} skills)")
+        (DIST / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8", newline="\n")
+
+        full = list(llms) + ["", "## All Roles by Field"]
+        for m in self.markets:
+            full.append(f"\n### {m['name']} ({SITE_URL}/markets/{m['id']}/)")
+            for r in m["roles"]:
+                lst = self.by_role[f"{m['id']}/{r['id']}"]
+                sample_ids = ", ".join(x["id"] for x in lst[:5])
+                full.append(f"- [{r['name']}]({SITE_URL}/markets/{m['id']}/{r['id']}/) ({len(lst)}): {sample_ids}")
+        (DIST / "llms-full.txt").write_text("\n".join(full) + "\n", encoding="utf-8", newline="\n")
 
     def build(self):
         # Empty dist/ but keep the folder itself, so a preview server running inside it survives a rebuild.

@@ -29,6 +29,14 @@
 }</code></pre>
 <p class="small">Exposes the tools <code>find_dart</code>, <code>get_dart</code> and <code>list_fields</code>, plus MCP resources for each skill's <code>SKILL.md</code> and other text files. Class B and C skills include a safety notice so your client's permission prompt still gates scripts or network calls.</p>
 
+<h2>Frequently asked questions</h2>
+<dl class="dl">
+  <div class="dl-row"><dt>What is a Dart (AI agent skill)?</dt><dd>A Dart is a reusable folder of plain-text instructions (<code>SKILL.md</code>) and optional helper scripts that teaches an AI assistant like Claude, Cursor, Antigravity, Gemini CLI, or Codex how to perform a specific real-world task reliably. Every Dart on darts.surf is pinned to an exact commit, safety-reviewed line by line, RSA-2048 signed, and credited to its original author.</dd></div>
+  <div class="dl-row"><dt>How do I connect Darts MCP to my AI client?</dt><dd>Add the single remote MCP endpoint <code>https://darts.surf/api/mcp</code> to your client's MCP configuration. No API key or account is required. Step-by-step snippets for 11 clients live on <a href="${root}clients/">Client setup</a>.</dd></div>
+  <div class="dl-row"><dt>What is the difference between Risk Class A, B, and C?</dt><dd><strong>Class A</strong> skills are plain instructions only (no scripts, no network). <strong>Class B</strong> skills run local code with pinned dependencies and no runtime network access. <strong>Class C</strong> skills contact explicitly declared HTTPS domains or use user-supplied credentials. Full rules live in our <a href="${root}safety/">Safety Standard</a>.</dd></div>
+  <div class="dl-row"><dt>Is Darts free and open source?</dt><dd>Yes. Darts is 100% free and non-commercial with no paid tiers, no accounts, and no ad trackers. Every skill keeps its author's original open licence, and all review records are public on <a href="$repo" rel="noopener">GitHub</a>.</dd></div>
+</dl>
+
 <h2>Licences</h2>
 <p>Each skill keeps its author's own licence. The website and tools are MIT licensed. The safety standard and credits policy are CC BY 4.0, so others can reuse them.</p>
 </div>
